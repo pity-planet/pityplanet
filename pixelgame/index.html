@@ -11,9 +11,10 @@ html,body{margin:0;height:100%;background:var(--k);color:var(--c);font:14px/1.4 
 #hud b{color:var(--r)}
 #wrap{position:relative;flex:1;min-height:0;display:flex;justify-content:center;align-items:center}
 canvas{image-rendering:pixelated;border:3px solid var(--c);background:#000}
-#ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;background:rgba(17,17,17,.82)}
+#ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px;background:rgba(17,17,17,.94)}
 #wrap{flex-direction:column}
 #ov.title{position:static;inset:auto;background:none;justify-content:flex-start;padding:14px 0 0}
+#cimg{height:96px;background:var(--c);padding:6px;border:2px solid var(--c);margin-bottom:8px}#cbar{letter-spacing:2px;color:var(--r);min-height:20px}
 #ov h1{margin:0 0 6px;color:var(--r);font-size:26px}#ov p{margin:6px 0 12px;max-width:320px}
 button{font:inherit;color:var(--c);background:var(--k);border:2px solid var(--c);padding:10px 16px;cursor:pointer}
 #snd,#lang{padding:0 8px;border-width:1px;font-size:12px}
@@ -25,35 +26,97 @@ button.go{border-color:var(--r);color:var(--r)}
 .hide{display:none!important}
 </style></head><body>
 <div id="app">
- <div id="hud"><span><span id="lt">tape</span> <b id="n">0</b>/<span id="N">30</span></span><span><button id="snd">sfx on</button> <button id="lang">EN</button></span><span id="tm">0:00</span></div>
+ <div id="hud"><span><span id="stg">1/4</span> <span id="lt">tape</span> <b id="n">0</b>/<span id="N">18</span></span><span><button id="snd">sfx on</button> <button id="lang">EN</button></span><span id="tm">0:00</span></div>
  <div id="wrap"><canvas id="cv" width="256" height="144"></canvas>
-  <div id="ov" class="title"><h1><img src="../art/t_pityplanet_red.svg" alt="pityplanet" style="height:56px"></h1><div id="sub" style="color:var(--l);margin-top:-4px">tape run</div><p id="ovp"></p><button class="go" id="start">start</button></div></div>
+  <div id="ov" class="title"><img id="cimg" class="hide" alt=""><h1 id="ot"><img src="../art/t_pityplanet_red.svg" alt="pityplanet" style="height:56px"></h1><div id="sub" style="color:var(--l);margin-top:-4px">tape run</div><p id="ovp"></p><div id="cbar"></div><button class="go" id="start">start</button></div></div>
  <div id="pad"><button id="bl">&#9664;</button><button id="br">&#9654;</button><button id="bj">JUMP</button></div>
 </div>
 <script>
 const COL={k:'#111111',c:'#f3ead7',r:'#e0362c',l:'#b9a6e8'};
-const W=256,H=144,GY=120,NEED=30,SPEED=70,GRAV=700,JV=270;
+const W=256,H=144,GY=120,SPEED=70,GRAV=700,JV=270,CRANK=20;
+const ST=[{key:'lighthouse',n:18,card:'black_cat_1'},{key:'ring',n:20,card:'black_cat_2'},{key:'forest',n:20,card:'black_cat_9'},{key:'house',n:18,card:'black_cat_3'}];
+const TOTAL=ST.reduce((a,s)=>a+s.n,0);
 const cv=document.getElementById('cv'),cx=cv.getContext('2d');
 const $=s=>document.getElementById(s);
 const B4=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
 const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
 const RK=rgb(COL.k),RC=rgb(COL.c),RL=rgb(COL.l);
-let S;const inp={l:0,r:0};
+let S=null;const inp={l:0,r:0};
 let rs=1;const rnd=()=>(rs=(rs*16807)%2147483647)/2147483647;
-function reset(){
- rs=Math.floor(Math.random()*1e6)+1;
- S={x:60,h:0,vy:0,dir:1,walk:0,stun:0,got:0,t:0,state:'title',tapes:[],haz:[],plat:[],mounds:[],mood:'happy',moodT:0,tick:0,pop:0,hits:0,cam:0,air:false,end:0};
- let x=330;
- for(let i=0;i<NEED;i++){
-  const k=i%5==4?2:Math.floor(rnd()*3);
-  if(k==0){S.tapes.push({x,b:0,got:0})}
-  else if(k==1){S.haz.push({x:x-60});S.tapes.push({x:x+10,b:0,got:0})}
-  else{S.plat.push({x:x-28,w:58,top:34});S.tapes.push({x,b:34,got:0});if(rnd()<.5)S.haz.push({x:x-70})}
-  if(rnd()<.55)S.haz.push({x:x+150+rnd()*30});
-  x+=330+rnd()*50}
- S.end=x;
- for(let i=0;i<40;i++)S.mounds.push({x:rnd()*S.end*.3,w:50+rnd()*70,h:14+rnd()*22});
-}
+const G={stage:0,t:0,hits:0,done:0,crank:0,state:'title',card:null,next:null,seed:1};
+/* ---------- text ---------- */
+const T={
+en:{tape:'tape',sfx:['sfx on','sfx off'],jump:'JUMP',sw:'한국어',start:'start',cont:'continue',again:'play again',wind:'wind it',
+ prem:'The sun is a red reel, and it has run out of tape. Walk four places on the planet, pick up loose tape, and wind the reel back up.',
+ names:['reel lighthouse','ring station','tape forest','cat house'],
+ how:['Collect the tape. Jump over the static.','The floor moves, and some of it is missing. Jump the gaps, ride the platforms.','Loose tape tangles your feet. You walk slower in it.','Static now paces back and forth. Time your jumps.'],
+ story:['The sun is a red reel on top of the old lighthouse. It ran out of tape. Start at the foot of the tower.',
+  'The tape thread leads up to the ring. Somebody left a station there, and the floor keeps moving.',
+  'Past the ring the tape grows wild. The forest remembers every loose end. Walk slowly.',
+  'A small house waits at the end of the path. Something inside keeps pacing. Wind the reel, then go in.'],
+ crank:'The reel is stuck. Tap JUMP (or the button) to wind it.',
+ endt:'first light',endp:'The reel turns. The sun comes on over a tiny round planet, and a cat finally goes to sleep.',
+ stats:(t,h,b)=>t+' on the clock, '+h+' static hit'+(h==1?'':'s')+' or fall'+(h==1?'':'s')+'. best '+b+'.'},
+ko:{tape:'테이프',sfx:['효과음 켬','효과음 끔'],jump:'점프',sw:'EN',start:'시작',cont:'계속',again:'다시',wind:'감기',
+ prem:'',names:[],how:[],story:[],crank:'',endt:'first light',endp:'',stats:null}};
+// Korean strings written as real text:
+Object.assign(T.ko,{
+ prem:'태양은 빨간 릴인데, 테이프가 다 떨어졌어요. 행성의 네 곳을 걸으며 흩어진 테이프를 모아 릴을 다시 감아요.',
+ names:['릴 등대','고리 정거장','테이프 숲','고양이 집'],
+ how:['테이프를 모으고 정적은 점프로 피해요.','바닥이 움직이고 어떤 곳은 비어 있어요. 틈을 뛰어넘고 발판을 타요.','풀린 테이프가 발에 엉켜요. 안에서는 느리게 걸어요.','이제 정적이 왔다 갔다 해요. 점프 타이밍을 맞춰요.'],
+ story:['태양은 오래된 등대 꼭대기의 빨간 릴이에요. 테이프가 다 떨어졌어요. 탑 아래에서 시작해요.',
+  '테이프 실은 고리로 이어져요. 누군가 거기에 정거장을 두고 갔고, 바닥은 계속 움직여요.',
+  '고리 너머에서 테이프가 제멋대로 자라요. 숲은 풀린 끝을 모두 기억해요. 천천히 걸어요.',
+  '길 끝에 작은 집이 있어요. 안에서 무언가 서성여요. 릴을 감고 들어가요.'],
+ crank:'릴이 걸렸어요. 점프(또는 버튼)를 눌러 감아요.',
+ endp:'릴이 돌아요. 작은 둥근 행성 위로 해가 켜지고, 고양이는 드디어 잠들어요.',
+ stats:(t,h,b)=>'기록 '+t+', 정적·추락 '+h+'번. 최고 '+b+'.'});
+let LANG='ko';try{LANG=localStorage.getItem('pp_lang')||'ko'}catch(e){}if(!T[LANG])LANG='ko';
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+/* ---------- world generation ---------- */
+function gen(si){
+ const o={tapes:[],haz:[],plat:[],pits:[],tang:[],mounds:[],x:0,end:0};
+ let x=330;const n=ST[si].n;
+ const H_=(px,amp,sp)=>o.haz.push({bx:px,x:px,amp:amp||0,sp:sp||0,ph:rnd()*6});
+ for(let i=0;i<n;i++){
+  const r=rnd();
+  if(si==0){
+   const k=i%5==4?2:Math.floor(r*3);
+   if(k==0)o.tapes.push({x,b:0,got:0});
+   else if(k==1){H_(x-60);o.tapes.push({x:x+10,b:0,got:0})}
+   else{o.plat.push({x:x-28,w:58,top:34,amp:0,sp:0,ph:0,base:x-28});o.tapes.push({x,b:34,got:0});if(rnd()<.5)H_(x-70)}
+   if(rnd()<.55)H_(x+150+rnd()*30);
+  }else if(si==1){
+   const k=Math.floor(r*3);
+   if(k==0){o.pits.push({x0:x-20,x1:x+20});o.tapes.push({x,b:30,got:0})}
+   else if(k==1){o.pits.push({x0:x-42,x1:x+42});const bl=x-22;o.plat.push({x:bl,w:44,top:12,amp:24,sp:1.2+rnd()*.6,ph:rnd()*6,base:bl,mv:1});o.tapes.push({x,b:12,got:0})}
+   else{o.plat.push({x:x-28,w:58,top:34,amp:0,sp:0,ph:0,base:x-28});o.tapes.push({x,b:34,got:0});if(rnd()<.5)o.pits.push({x0:x-100,x1:x-62})}
+   if(rnd()<.3)H_(x+170);
+  }else if(si==2){
+   const k=Math.floor(r*3);
+   if(k==0){o.tang.push({x:x-35,w:80});o.tapes.push({x,b:0,got:0})}
+   else if(k==1){o.tang.push({x:x-20,w:100});o.tapes.push({x:x+20,b:0,got:0});H_(x+110)}
+   else{o.plat.push({x:x-28,w:58,top:34,amp:0,sp:0,ph:0,base:x-28});o.tapes.push({x,b:34,got:0})}
+   if(rnd()<.5)o.tang.push({x:x+160,w:70});
+   if(rnd()<.4)H_(x+230);
+  }else{
+   const k=Math.floor(r*3);
+   if(k==0){H_(x-40,36,.8+rnd()*.5);o.tapes.push({x:x+20,b:0,got:0})}
+   else if(k==1){o.plat.push({x:x-28,w:58,top:34,amp:0,sp:0,ph:0,base:x-28});o.tapes.push({x,b:34,got:0});H_(x-85,24,.8+rnd()*.4)}
+   else{H_(x-50,30,1+rnd()*.4);o.tapes.push({x:x+10,b:0,got:0});H_(x+150,0,0)}
+   if(rnd()<.5)H_(x+210,36,.6+rnd()*.5);
+  }
+  x+=380+rnd()*60}
+ o.end=x;
+ for(let i=0;i<40;i++)o.mounds.push({x:rnd()*o.end*.3,w:50+rnd()*70,h:14+rnd()*22});
+ return o}
+function loadStage(si){
+ rs=G.seed*(si+3)%2147483646+1;
+ const o=gen(si);
+ S=Object.assign(o,{si,x:60,h:0,vy:0,dir:1,walk:0,stun:0,got:0,mood:'neutral',moodT:0,tick:S?S.tick:0,pop:0,cam:0,air:false,stand:null,tangled:false});
+ $('n').textContent=0;$('N').textContent=ST[si].n;$('stg').textContent=(si+1)+'/4';updHud()}
+function updHud(){$('tm').textContent=fmt(G.t)}
+/* ---------- cat sprite ---------- */
 function drawCatSprite(c,ox,oy,mood,fr,outline){
  const K=outline?COL.c:COL.k,Rr=outline?COL.c:COL.r;
  const bob=fr?1:0,cell=(x,y,col)=>{c.fillStyle=col;c.fillRect(ox+x*S.dir,oy+y+bob,1,1)};
@@ -72,35 +135,59 @@ function drawCatSprite(c,ox,oy,mood,fr,outline){
  for(let dy=-5;dy<=5;dy++)for(let dx=-5;dx<=5;dx++){const d=dx*dx+dy*dy;if(d<=22)cell(15+dx,-14+dy,Rr);if(!outline){if(d<=3)cell(15+dx,-14+dy,COL.c);if(d<=0)cell(15,-14,COL.k)}}
 }
 function circ(x,y,r,col){cx.fillStyle=col;for(let dy=-r;dy<=r;dy++)for(let dx=-r;dx<=r;dx++)if(dx*dx+dy*dy<=r*r)cx.fillRect(Math.round(x+dx),Math.round(y+dy),1,1)}
+function R_(x,y,w,h,col){cx.fillStyle=col;cx.fillRect(Math.round(x),Math.round(y),w,h)}
+/* ---------- background ---------- */
 const img=cx.createImageData(W,H);
+const D0=[0,.12,0,.45];
 function background(prog){
- const d=img.data,tk=Math.floor(S.tick*7),cam=S.cam;
+ const d=img.data,tk=Math.floor(S.tick*7),cam=S.cam,si=S.si;
+ const pits=S.pits.filter(p=>p.x1>cam-5&&p.x0<cam+W+5);
  for(let y=0;y<H;y++)for(let x=0;x<W;x++){
   const o=(y*W+x)*4,thr=(B4[(y&3)*4+(x&3)]+.5)/16;let col=RK;
-  const wx=x+cam;
+  const wx=x+Math.floor(cam);
   const wob=Math.round(Math.sin(wx*.35+tk*1.7)*.7+Math.sin(wx*.9-tk)*.4);
-  if(y>=GY+wob){col=RC;if(y>GY+12&&(y-GY-12)/(H-GY-12)>thr*.9)col=RL}
-  else if(y==GY+wob-1)col=RK;
+  if(y>=GY+wob){
+   let inPit=false;for(const p of pits)if(wx>p.x0&&wx<p.x1){inPit=true;break}
+   if(inPit)col=RK;
+   else if(si==1){col=RL;if(thr>.5)col=RC}
+   else{col=RC;if(y>GY+12&&(y-GY-12)/(H-GY-12)>thr*.9)col=RL;if(si==2&&y>GY+3&&y<GY+9&&((wx>>1)+y)%5==0)col=RK}
+  }else if(y==GY+wob-1)col=RK;
   else{
-   const sd=Math.hypot(x-205,y-34);const v=prog*Math.max(0,1-sd/170);if(v>thr)col=RL;
-   const h=(((x+Math.floor(cam*.1))*73856093)^(y*19349663))>>>0;if(h%137==0&&col===RK)col=RC}
+   const sd=Math.hypot(x-205,y-34);const v=Math.max(D0[si]*(1-y/GY*.35),prog*Math.max(0,1-sd/170));if(v>thr)col=RL;
+   const h=(((x+Math.floor(cam*.1))*73856093)^(y*19349663))>>>0;if(h%137==0&&col===RK&&si!=3)col=RC}
   d[o]=col[0];d[o+1]=col[1];d[o+2]=col[2];d[o+3]=255}
  cx.putImageData(img,0,0);
- // far mounds (parallax)
  for(const m of S.mounds){const mx=m.x*3-cam*.35;if(mx<-120||mx>W+120)continue;
   for(let xx=-m.w;xx<=m.w;xx++){const hh=Math.round(m.h*(1-(xx/m.w)**2));for(let yy=0;yy<hh;yy++){const X=Math.round(mx+xx),Y=GY-1-yy;if(X<0||X>=W)continue;if(B4[(Y&3)*4+(X&3)]<(yy<2?16:6)){cx.fillStyle=COL.l;cx.fillRect(X,Y,1,1)}}}}
 }
+function props(){
+ const cam=S.cam,si=S.si;
+ if(si==0){for(let i=0;i<30;i++){const X=Math.round(i*820+260-cam*.5);if(X<-20||X>W+20)continue;
+   for(let y=0;y<62;y++){const hw=Math.round(8-y*.07);R_(X-hw,GY-1-y,hw*2,1,COL.k);R_(X-hw,GY-1-y,1,1,COL.c);R_(X+hw-1,GY-1-y,1,1,COL.c);if(y%12==5)R_(X-hw,GY-1-y,hw*2,1,COL.l)}
+   circ(X,GY-68,6,COL.r);circ(X,GY-68,2,COL.c)}}
+ if(si==1){for(let i=-1;i<4;i++){const cx0=200+i*520-cam*.2;for(let a=0;a<6.28;a+=.025){const X=Math.round(cx0+Math.cos(a)*200),Y=Math.round(62+Math.sin(a)*20);if(X<0||X>=W)continue;R_(X,Y,1,2,a<3.14?COL.c:COL.l)}}
+  for(let i=0;i<30;i++){const X=Math.round(i*610+220-cam*.5);if(X<-30||X>W+30)continue;R_(X-12,GY-26,24,26,COL.k);R_(X-12,GY-26,24,1,COL.c);R_(X-12,GY-26,1,26,COL.c);R_(X+11,GY-26,1,26,COL.c);R_(X-7,GY-20,14,8,COL.l);R_(X-1,GY-34,2,8,COL.c);circ(X,GY-36,2,COL.r)}}
+ if(si==2){for(let i=0;i<60;i++){const hx=(i*7919)%997;const X=Math.round(hx*3.1-cam*.6)%(W+120);const XX=X<0?X+W+120:X;if(XX>=W)continue;const L=18+(i*31)%46;for(let y=0;y<L;y++)R_(XX,y,1,1,(y%6<3)?COL.c:((i%4==0)?COL.r:COL.l))}
+  for(let i=0;i<30;i++){const X=Math.round(i*430+160-cam*.45);if(X<-20||X>W+20)continue;for(let y=0;y<56;y++){R_(X-2+Math.round(Math.sin(y*.2+i)*1.5),GY-1-y,4,1,COL.k);R_(X-3+Math.round(Math.sin(y*.2+i)*1.5),GY-1-y,1,1,COL.c)}
+   for(let a=0;a<6.28;a+=.4)R_(X+Math.cos(a)*7,GY-62+Math.sin(a)*7,1,1,COL.r)}}
+ if(si==3){for(let i=0;i<30;i++){const X=Math.round(i*700+300-cam*.4);if(X<-30||X>W+30)continue;R_(X-9,GY-20,18,20,COL.k);for(let k=0;k<9;k++)R_(X-9+k,GY-20-k,18-k*2,1,COL.k);R_(X-9,GY-20,18,1,COL.c);R_(X-2,GY-12,4,5,COL.l)}
+  const X=Math.round(S.end+60-cam);if(X>-90&&X<W+90){R_(X-36,GY-50,72,50,COL.k);R_(X-36,GY-50,72,1,COL.c);R_(X-36,GY-50,1,50,COL.c);R_(X+35,GY-50,1,50,COL.c);for(let k=0;k<40;k++){R_(X-40+k,GY-50-k,80-k*2,1,COL.k);R_(X-40+k,GY-50-k,1,1,COL.c);R_(X+39-k,GY-50-k,1,1,COL.c)}
+   R_(X-8,GY-28,16,28,COL.r);R_(X-28,GY-38,14,12,COL.l);R_(X+14,GY-38,14,12,COL.l);R_(X-1,GY-60,2,8,COL.c)}}
+}
 function reel(prog){
- const sx=205,sy=34,spin=S.tick*(.3+prog*2.2);
+ const sx=205,sy=34,spin=S.tick*(.3+prog*2.2+(G.state=='crank'?G.crank*.35:0));
  for(let dy=-19;dy<=19;dy++)for(let dx=-19;dx<=19;dx++){const d=Math.hypot(dx,dy);if(d>18.5)continue;
   const thr=(B4[((sy+dy)&3)*4+((sx+dx)&3)]+.5)/16;
   cx.fillStyle=d>7?((.12+.88*prog)>thr?COL.r:COL.k):COL.c;cx.fillRect(sx+dx,sy+dy,1,1)}
  for(let i=0;i<3;i++){const a=spin+i*2.094;circ(sx+Math.cos(a)*12,sy+Math.sin(a)*12,3,COL.k)}circ(sx,sy,2,COL.k)}
 function draw(){
- const prog=S.got/NEED,tk=Math.floor(S.tick*7),cam=S.cam;
- background(prog);reel(prog);
+ if(!S)return;
+ const prog=Math.min(1,(G.done+S.got+(G.state=='crank'?G.crank/CRANK*0:0))/TOTAL),tk=Math.floor(S.tick*7),cam=S.cam;
+ background(prog);props();reel(prog);
  for(const p of S.plat){const X=Math.round(p.x-cam);if(X<-80||X>W)continue;
   for(let i=0;i<p.w;i++)for(let j=0;j<6;j++){cx.fillStyle=j<2?COL.c:(j==5?COL.k:((i+j)&1?COL.l:COL.c));cx.fillRect(X+i,GY-p.top+j,1,1)}}
+ for(const z of S.tang){const X=Math.round(z.x-cam);if(X<-110||X>W+10)continue;
+  for(let i=0;i<z.w;i++)for(let j=0;j<12;j++){const h=((i+Math.floor(z.x))*2654435761+j*40503)>>>0;if(h%7<(j<3?5:2)){cx.fillStyle=(h%11==0)?COL.r:((h>>3)%2?COL.c:COL.k);cx.fillRect(X+i,GY-1-j+((h>>5)%2),1,1)}}}
  for(const h of S.haz){const X=h.x-cam;if(X<-20||X>W+20)continue;
   circ(X,GY-3,4,COL.k);for(let i=0;i<9;i++){const a=(i/9)*6.28+tk,r=5+((i*7+tk)%3);cx.fillStyle=(i+tk)%2?COL.l:COL.c;cx.fillRect(Math.round(X+Math.cos(a)*r),Math.round(GY-3+Math.sin(a)*r),1,1)}}
  for(const t of S.tapes){if(t.got)continue;const X=t.x-cam;if(X<-20||X>W+20)continue;const Y=GY-t.b-12+Math.round(Math.sin(S.tick*4+t.x)*1.5);
@@ -110,67 +197,88 @@ function draw(){
   for(const[dx,dy]of[[-1,0],[1,0],[0,-1],[0,1]])drawCatSprite(cx,ox+dx,oy+dy,S.mood,fr,true);
   drawCatSprite(cx,ox,oy,S.mood,fr,false)}
  if(S.pop>0){const t=Math.floor(S.pop*20);cx.fillStyle=COL.c;cx.fillRect(Math.round(S.x-cam)-1,GY-70-t,3,1);cx.fillRect(Math.round(S.x-cam),GY-71-t,1,3)}
+ if(S.tangled&&G.state=='play'){cx.fillStyle=COL.r;cx.fillRect(Math.round(S.x-cam)-4,GY-27,8,1)}
 }
-/* audio */
-const T={en:{tape:'tape',prem:'The sun is a red reel, and it has run out of tape. Run across the planet, pick up 30 loose pieces, and jump over the static.',start:'start',again:'again',sfx:['sfx on','sfx off'],jump:'JUMP',sw:'한국어',
-  winp:(t,h,b)=>'The reel is wound. The sun turns back on. '+t+' on the clock, '+h+' static hit'+(h==1?'':'s')+'. best '+b+'.'},
- ko:{tape:'테이프',prem:'태양은 빨간 릴인데, 테이프가 다 떨어졌어요. 행성을 달리며 흐트러진 테이프 30조각을 주우고, 정적은 점프로 피하세요.',start:'시작',again:'다시',sfx:['효과음 켬','효과음 끔'],jump:'점프',sw:'EN',
-  winp:(t,h,b)=>'릴이 다 감겼어요. 태양이 다시 켜졌습니다. 기록 '+t+', 정적 '+h+'번 맞음. 최고 '+b+'.'}};
-let LANG='ko';try{LANG=localStorage.getItem('pp_lang')||'ko'}catch(e){}if(!T[LANG])LANG='ko';
-function applyLang(){const t=T[LANG];document.documentElement.lang=LANG;$('lt').textContent=t.tape;$('bj').textContent=t.jump;$('lang').textContent=t.sw;sndLabel();
- if(S.state=='win'){$('ovp').textContent=t.winp(fmt(S.t),S.hits,fmt(+localStorage.getItem('pp_tape_best')||S.t));$('start').textContent=t.again}
- else if(S.state=='title'){$('ovp').textContent=t.prem;$('start').textContent=t.start}}
-$('lang').onclick=()=>{LANG=LANG=='ko'?'en':'ko';try{localStorage.setItem('pp_lang',LANG)}catch(e){}applyLang()};
-let AC=null,sfxOn=localStorage.getItem('pp_tape_sfx')!='0';
+/* ---------- audio ---------- */
+let AC=null,sfxOn=true;try{sfxOn=localStorage.getItem('pp_tape_sfx')!='0'}catch(e){}
 function beep(f,d,type='square',t0=0,f2){if(!sfxOn||!AC)return;const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+t0;o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.linearRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(.06,t);g.gain.linearRampToValueAtTime(0,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.02)}
-const SFX={jump:()=>beep(300,.12,'square',0,620),tape:()=>{beep(660,.07);beep(990,.1,'square',.07)},hit:()=>beep(120,.25,'square',0,60),win:()=>[523,659,784,1047].forEach((f,i)=>beep(f,.14,'square',i*.12)),start:()=>beep(440,.08)};
+const SFX={jump:()=>beep(300,.12,'square',0,620),tape:()=>{beep(660,.07);beep(990,.1,'square',.07)},hit:()=>beep(120,.25,'square',0,60),fall:()=>beep(400,.35,'square',0,70),crank:()=>beep(220+G.crank*30,.06),win:()=>[523,659,784,1047].forEach((f,i)=>beep(f,.14,'square',i*.12)),stage:()=>[392,523,659].forEach((f,i)=>beep(f,.12,'square',i*.1)),start:()=>beep(440,.08)};
 function audioInit(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state=='suspended')AC.resume()}
 function sndLabel(){$('snd').textContent=T[LANG].sfx[sfxOn?0:1]}
-$('snd').onclick=()=>{audioInit();sfxOn=!sfxOn;try{localStorage.setItem('pp_tape_sfx',sfxOn?'1':'0')}catch(e){}sndLabel();SFX.start()};sndLabel();
+$('snd').onclick=()=>{audioInit();sfxOn=!sfxOn;try{localStorage.setItem('pp_tape_sfx',sfxOn?'1':'0')}catch(e){}sndLabel();SFX.start()};
 addEventListener('pointerdown',audioInit);addEventListener('keydown',audioInit);
-const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-/* update */
-function support(){ // height of the surface under the cat, or 0
- let best=0;for(const p of S.plat)if(S.x>p.x-4&&S.x<p.x+p.w+4)best=Math.max(best,p.top);return best}
+/* ---------- overlay / cards ---------- */
+function best(){let b=0;try{b=+localStorage.getItem('pp_tape_best2')||0}catch(e){}return b}
+function renderOverlay(){
+ const t=T[LANG],ov=$('ov'),c=G.card;
+ $('lt').textContent=t.tape;$('bj').textContent=t.jump;$('lang').textContent=t.sw;sndLabel();document.documentElement.lang=LANG;
+ if(!c){return}
+ ov.classList.toggle('title',c.kind=='title');
+ const showImg=c.kind=='stage'||c.kind=='end';
+ $('cimg').classList.toggle('hide',!showImg);if(showImg)$('cimg').src='art/'+c.img+'.svg';
+ $('cbar').textContent='';
+ if(c.kind=='title'){$('ot').innerHTML='<img src="../art/t_pityplanet_red.svg" alt="pityplanet" style="height:56px">';$('sub').textContent='tape run';$('ovp').textContent=t.prem;$('start').textContent=t.start}
+ else if(c.kind=='stage'){$('ot').textContent=(c.i+1)+'/4  '+t.names[c.i];$('sub').textContent='';$('ovp').textContent=t.story[c.i]+'\n\n'+t.how[c.i];$('start').textContent=t.cont}
+ else if(c.kind=='crank'){$('ot').textContent=t.names[3];$('sub').textContent='';$('ovp').textContent=t.crank;$('cbar').textContent='▮'.repeat(G.crank)+'▯'.repeat(CRANK-G.crank);$('start').textContent=t.wind}
+ else if(c.kind=='end'){$('ot').textContent=t.endt;$('sub').textContent='';$('ovp').textContent=t.endp+'\n\n'+t.stats(fmt(G.t),G.hits,fmt(best()||G.t));$('start').textContent=t.again}
+ $('ovp').style.whiteSpace='pre-line'}
+function showCard(c,fn){G.card=c;G.next=fn;$('ov').classList.remove('hide');renderOverlay();fit()}
+function hideCard(){$('ov').classList.add('hide');fit()}
+$('start').onclick=()=>{audioInit();if(G.state=='crank'){windIt();return}if(G.next)G.next()};
+$('lang').onclick=()=>{LANG=LANG=='ko'?'en':'ko';try{localStorage.setItem('pp_lang',LANG)}catch(e){}renderOverlay()};
+/* ---------- flow ---------- */
+function toTitle(){G.state='title';G.stage=0;G.t=0;G.hits=0;G.done=0;G.crank=0;G.seed=Math.floor(Math.random()*1e6)+1;loadStage(0);S.state='title';showCard({kind:'title'},()=>stageCard(0))}
+function stageCard(i){G.stage=i;G.state='card';loadStage(i);SFX.stage();showCard({kind:'stage',i,img:ST[i].card},()=>{G.state='play';S.mood='neutral';hideCard();SFX.start()})}
+function stageClear(){
+ G.done+=S.got;S.mood='wide';
+ if(G.stage<3){stageCard(G.stage+1)}
+ else{G.state='crank';G.crank=0;showCard({kind:'crank'},null);}}
+function windIt(){if(G.state!='crank')return;G.crank++;SFX.crank();S.mood=G.crank%2?'happy':'wide';S.moodT=.3;
+ if(G.crank>=CRANK){finish()}else renderOverlay()}
+function finish(){G.state='end';SFX.win();let b=best();if(!b||G.t<b){b=G.t;try{localStorage.setItem('pp_tape_best2',b)}catch(e){}}G.done=TOTAL;S.mood='wide';showCard({kind:'end',img:'black_cat_10'},toTitle)}
+/* ---------- update ---------- */
+function onPit(x){return S.pits.some(p=>x>p.x0&&x<p.x1)}
 function update(dt){
  S.tick+=dt;if(S.pop>0)S.pop-=dt;if(S.moodT>0){S.moodT-=dt;if(S.moodT<=0)S.mood='neutral'}
  S.cam=Math.max(0,Math.min(S.end-W+60,S.x-100));
- if(S.state!='play'){S.walk=0;return}
- S.t+=dt;
+ for(const h of S.haz)if(h.amp)h.x=h.bx+Math.sin(S.tick*h.sp+h.ph)*h.amp;
+ for(const p of S.plat)if(p.mv){const nx=p.base+Math.sin(S.tick*p.sp+p.ph)*p.amp;p.dx=nx-p.x;p.x=nx}
+ if(G.state!='play'){S.walk=0;return}
+ G.t+=dt;
  let mv=(inp.r?1:0)-(inp.l?1:0);
  if(S.stun>0){S.stun-=dt;mv=0}
  S.walk=mv!=0;if(mv)S.dir=mv;
- S.x=Math.max(20,Math.min(S.end,S.x+mv*SPEED*dt));
+ S.tangled=false;for(const z of S.tang)if(S.x>z.x&&S.x<z.x+z.w&&!S.air)S.tangled=true;
+ if(S.stand&&S.stand.dx)S.x+=S.stand.dx;
+ S.x=Math.max(20,Math.min(S.end,S.x+mv*SPEED*(S.tangled?.45:1)*dt));
  const prev=S.h;S.vy-=GRAV*dt;S.h+=S.vy*dt;
- let floor=0;
- for(const p of S.plat)if(S.x>p.x-4&&S.x<p.x+p.w+4&&S.vy<=0&&prev>=p.top-1&&S.h<=p.top)floor=Math.max(floor,p.top);
- if(S.h<=floor&&S.vy<=0){S.h=floor;S.vy=0}
- else if(S.h<=0){S.h=0;S.vy=0}
- // walked off a platform edge: keep falling naturally; resting check
- S.air=!(S.vy==0&&Math.abs(S.h-support())<.01||S.h==0);
- if(S.vy==0&&S.h>0&&Math.abs(S.h-support())>1){S.air=true;S.vy=-1}
- if(S.stun<=0&&S.h<6)for(const h of S.haz)if(Math.abs(h.x-S.x)<9){S.stun=.9;S.hits++;SFX.hit();S.x=Math.max(20,S.x-S.dir*38);S.mood='wary';S.moodT=1.2;break}
- for(const t of S.tapes)if(!t.got&&Math.abs(t.x-S.x)<10&&Math.abs(S.h-t.b)<22){t.got=1;S.got++;SFX.tape();S.pop=.5;S.mood='happy';S.moodT=.8;
-  if(S.got>=NEED){S.state='win';S.mood='wide';SFX.win();win()}}
- $('n').textContent=S.got;$('tm').textContent=fmt(S.t)}
-function jump(){if(S.state=='play'&&!S.air&&S.stun<=0){S.vy=JV;S.air=true;SFX.jump()}}
-function win(){
- let best=+localStorage.getItem('pp_tape_best')||0;if(!best||S.t<best){best=S.t;try{localStorage.setItem('pp_tape_best',best)}catch(e){}}
- $('ov').classList.remove('hide','title');fit();$('ov').querySelector('h1').textContent='first light';
- applyLang()}
-function start(){reset();S.state='play';S.mood='neutral';$('ov').classList.add('hide');SFX.start();fit();$('n').textContent=0;$('N').textContent=NEED;$('tm').textContent='0:00'}
-$('start').onclick=start;
+ let fl=-1e9,on=null;
+ for(const p of S.plat)if(S.x>p.x-4&&S.x<p.x+p.w+4&&S.vy<=0&&prev>=p.top-1&&S.h<=p.top&&p.top>fl){fl=p.top;on=p}
+ if(fl<0&&!onPit(S.x)&&prev>=-1&&S.h<=0&&S.vy<=0){fl=0;on=null}
+ let landed=false;
+ if(fl>-1e8&&S.h<=fl&&S.vy<=0){S.h=fl;S.vy=0;S.stand=on;landed=true}
+ S.air=!landed;if(!landed)S.stand=null;
+ if(S.h<-40){const pit=S.pits.find(p=>S.x>p.x0-60&&S.x<p.x1+60)||{x0:S.x};S.x=Math.max(20,pit.x0-18);S.h=0;S.vy=0;S.stun=.8;G.hits++;S.mood='wary';S.moodT=1.2;SFX.fall();S.stand=null}
+ if(S.stun<=0&&S.h<6)for(const h of S.haz)if(Math.abs(h.x-S.x)<9){S.stun=.9;G.hits++;SFX.hit();S.x=Math.max(20,S.x-S.dir*38);S.mood='wary';S.moodT=1.2;break}
+ for(const t of S.tapes)if(!t.got&&Math.abs(t.x-S.x)<10&&Math.abs(S.h-t.b)<22){t.got=1;S.got++;SFX.tape();S.pop=.5;S.mood='happy';S.moodT=.8;$('n').textContent=S.got;
+  if(S.got>=ST[S.si].n){stageClear();break}}
+ updHud()}
+function jump(){
+ if(G.state=='crank'){windIt();return}
+ if(G.state=='play'&&!S.air&&S.stun<=0){S.vy=JV;S.air=true;SFX.jump()}}
+/* ---------- input ---------- */
 function hold(id,key){const b=$(id);const on=e=>{e.preventDefault();inp[key]=1;b.classList.add('on')},off=e=>{e.preventDefault();inp[key]=0;b.classList.remove('on')};
  b.addEventListener('pointerdown',on);for(const t of['pointerup','pointerleave','pointercancel'])b.addEventListener(t,off)}
 hold('bl','l');hold('br','r');
 $('bj').addEventListener('pointerdown',e=>{e.preventDefault();jump()});
-addEventListener('keydown',e=>{const k=e.key;if(k=='ArrowLeft'||k=='a')inp.l=1;if(k=='ArrowRight'||k=='d')inp.r=1;if(k==' '||k=='ArrowUp'||k=='w'){e.preventDefault();jump()}if(k=='Enter'&&S.state!='play')start()});
+addEventListener('keydown',e=>{const k=e.key;if(k=='ArrowLeft'||k=='a')inp.l=1;if(k=='ArrowRight'||k=='d')inp.r=1;if(k==' '||k=='ArrowUp'||k=='w'){e.preventDefault();jump()}if(k=='Enter'&&G.state!='play'&&G.state!='crank'&&G.next)G.next()});
 addEventListener('keyup',e=>{const k=e.key;if(k=='ArrowLeft'||k=='a')inp.l=0;if(k=='ArrowRight'||k=='d')inp.r=0});
 document.addEventListener('contextmenu',e=>e.preventDefault());
-function fit(){const w=$('wrap'),Wd=w.clientWidth,Hd=w.clientHeight-(S&&S.state=='title'?(innerWidth<600?240:150):0);let ww=Math.min(Wd,Hd*16/9);cv.style.width=ww+'px';cv.style.height=ww*9/16+'px'}
+function fit(){const w=$('wrap'),Wd=w.clientWidth,Hd=w.clientHeight-(G.card&&G.card.kind=='title'&&!$('ov').classList.contains('hide')?(innerWidth<600?240:150):0);let ww=Math.min(Wd,Hd*16/9);cv.style.width=ww+'px';cv.style.height=ww*9/16+'px'}
 addEventListener('resize',fit);
-reset();applyLang();fit();let last=performance.now(),acc=0;
+toTitle();fit();
+let last=performance.now(),acc=0;
 function loop(n){acc+=Math.min(.1,(n-last)/1000);last=n;while(acc>=1/60){update(1/60);acc-=1/60}draw();requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
-window.__S=()=>S;window.__inp=inp;window.__step=n=>{for(let i=0;i<n;i++)update(1/60)};window.__jump=jump;
+window.__S=()=>S;window.__G=G;window.__inp=inp;window.__step=n=>{for(let i=0;i<n;i++)update(1/60)};window.__jump=jump;window.__TOTAL=TOTAL;window.__load=i=>{G.stage=i;G.state='play';loadStage(i);hideCard()};
 </script></body></html>
