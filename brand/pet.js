@@ -1,10 +1,11 @@
 /* pityplanet cat companion v2.
    Lives at the bottom of the page. You can pick it up and drop it, pet it, throw it a reel or a fish,
    and it climbs onto things, naps, pokes buttons and follows your cursor.
-   usage: <script src="../brand/pet.js" data-base="../"></script>   off: x on hover, or ?pet=0   on: ?pet=1 */
+   usage: <script src="../brand/pet.js" data-base="../"></script>   hide for this visit: x on hover (comes back on reload), or ?pet=0 */
 (function(){
 var sc=document.currentScript,B=sc.getAttribute('data-base')||'',X=B+'assets/character/expressions/',O=B+'art/objects/';
-try{if(/[?&]pet=0/.test(location.search))localStorage.setItem('pp_pet','off');if(/[?&]pet=1/.test(location.search))localStorage.removeItem('pp_pet');if(localStorage.getItem('pp_pet')==='off')return}catch(e){}
+try{localStorage.removeItem('pp_pet')}catch(e){}
+if(/[?&]pet=0/.test(location.search))return;
 var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
 var F={idle:'e01_normal',sit2:'p10_tail_curl',wag:'p22_happy_wag',tail:'p14_tail_wave',alert:'p06_ears_up_alert',L:'e11_look_left',R:'e12_look_right',U:'e13_look_up',happy:'e05_happy',heart:'x01_heart_eyes',spark:'e10_sparkle',sleep:'e17_sleep_dots',dizzy:'e07_dizzy',curious:'p18_curious',wink:'e06_wink',content:'x14_content',yawn:'x24_yawn',peek:'x22_peek',scared:'p19_scared',nerv:'p23_nervous',blush:'x07_blush',shy:'x13_shy',proud:'p20_proud'};
 var S={en:['hi','hm','ok','almost','not yet','...'],ko:['안녕','음','응','거의','아직','...']};
@@ -145,7 +146,7 @@ function up(e){clearTimeout(hold);if(dragging){endDrag(e);pstart=null;return}
  if(up.c.length>=5){show('dizzy');say('@_@',1800);up.c=[];setTimeout(function(){busy=0;flag('j',false);show('idle')},2000);return}
  var pk=['heart','happy','spark','wink','content'][Math.random()*5|0];show(pk);if(Math.random()<.4)say(S[lang()][Math.random()*S[lang()].length|0],1200);setTimeout(function(){busy=0;flag('j',false);show('idle')},1300)}
 el.addEventListener('pointerup',up);el.addEventListener('pointercancel',function(e){clearTimeout(hold);if(dragging)endDrag(e);pstart=null});
-xb.addEventListener('click',function(e){e.stopPropagation();try{localStorage.setItem('pp_pet','off')}catch(_){}clearInterval(zt);if(item)item.el.remove();dock.remove();el.remove()});
+xb.addEventListener('click',function(e){e.stopPropagation();clearInterval(zt);if(item)item.el.remove();dock.remove();el.remove()});
 
 // ---- page-level: cursor follow, tap to call, armed throw
 addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;mt=Date.now();if(mode==='sleep')wake();idleSince=Date.now()},{passive:true});
