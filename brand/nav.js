@@ -1,7 +1,7 @@
 /* shared site menu for pages without brand/site.css. usage: <script src="../brand/nav.js" data-base="../"></script> */
 (function(){
 var s=document.currentScript,b=s.getAttribute('data-base')||'',p=location.pathname.replace(/index\.html$/,'');
-var L=[['','pityplanet','홈'],['explore.html','explore','탐험'],['play/','play','게임'],['drop/','drop','드롭'],['films/','films','영상'],['posters/','posters','포스터'],['zine/','zine','진'],['instagram/','instagram','인스타'],['sketches/','sketchbook','스케치북'],['bible/','world bible','세계관'],['character/','cat','고양이'],['about/','about','소개']];
+var L=[['','pityplanet','홈'],['play/','play','게임'],['drop/','drop','드롭'],['films/','films','영상'],['posters/','posters','포스터'],['zine/','zine','진'],['instagram/','instagram','인스타'],['sketches/','sketchbook','스케치북'],['bible/','world bible','세계관'],['character/','cat','고양이'],['about/','about','소개']];
 var st=document.createElement('style');
 st.textContent='#ppm{position:fixed;left:8px;top:8px;z-index:2147483000;font:13px/1.2 Miraero,"MiraeroNormal",monospace}#ppm button{font:inherit;background:#0E0B14;color:#F2EDE4;border:2px solid #F2EDE4;padding:6px 10px;cursor:pointer;box-shadow:3px 3px 0 #FF3B4E}#ppm nav{max-height:80vh;overflow:auto;display:none;margin-top:8px;background:#F2EDE4;color:#0E0B14;border:3px solid #0E0B14;box-shadow:5px 5px 0 #0E0B14;min-width:190px}#ppm.o nav{display:block}#ppm a{display:flex;justify-content:space-between;gap:16px;padding:9px 12px;color:inherit;text-decoration:none;border-bottom:1px solid #0E0B14}#ppm a:last-child{border:0}#ppm a:hover,#ppm a.on{background:#B7AEE0}#ppm a i{font-style:normal;opacity:.7}';
 document.head.appendChild(st);
