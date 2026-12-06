@@ -27,5 +27,67 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',gesture);
 bt.addEventListener('click',function(e){e.stopPropagation();
  if(muted){muted=false;set('pp_music','on');ctx?(ctx.state==='suspended'&&ctx.resume(),buf&&!started?play():(gain.gain.cancelScheduledValues(ctx.currentTime),gain.gain.linearRampToValueAtTime(.32,ctx.currentTime+.8))):boot();paint()}
  else{muted=true;set('pp_music','off');if(gain){gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.linearRampToValueAtTime(0,ctx.currentTime+.5)}paint()}});
+window.__ppMuted=function(){return muted};Object.defineProperty(window,'__ppGain',{get:function(){return gain}});Object.defineProperty(window,'__ppCtx',{get:function(){return ctx}});
 document.addEventListener('visibilitychange',function(){if(!ctx)return;if(document.hidden)ctx.suspend();else if(!muted)ctx.resume()});
+})();
+
+/* soft navigation: keep the page (and the music) alive when moving between simple pages */
+(function(){
+if(window.__ppNav)return;window.__ppNav=1;
+var sc=document.currentScript,B=sc.getAttribute('data-base')||'',root=new URL(B||'./',location.href).pathname;
+var OK=/^(|index\.html|about\/|character\/|doodles\/|drop\/|products\/|bible\/|instagram\/|morph\/|paint\/|posters\/|reels\/|sketches\/|webtoon\/|zine\/)(index\.html)?$/;
+function rel(u){var p=u.pathname;if(p.indexOf(root)!==0)return null;return p.slice(root.length)}
+function ok(u){if(u.origin!==location.origin)return false;var r=rel(u);return r!==null&&OK.test(r)}
+var KEEP=/^(ppcat|ppdock|pplb|ppmus|ppmh)$/;
+var busy=false;
+function fadeOut(){var g=window.__ppGain,c=window.__ppCtx;if(g&&c&&!window.__ppMuted()){g.gain.cancelScheduledValues(c.currentTime);g.gain.linearRampToValueAtTime(0,c.currentTime+.25)}}
+function runScripts(list){return list.reduce(function(p,old){return p.then(function(){return new Promise(function(res){
+ var n=document.createElement('script');for(var i=0;i<old.attributes.length;i++)n.setAttribute(old.attributes[i].name,old.attributes[i].value);
+ if(old.src){
+  var f=old.getAttribute('src');if(/(^|\/)brand\/(music|pet|lightbox)\.js/.test(f)){return res()}
+  n.src=old.src;n.onload=n.onerror=function(){res()};document.head.appendChild(n)
+ }else{n.text=old.text;document.head.appendChild(n);res()}
+})})},Promise.resolve())}
+function swap(url,push){
+ if(busy)return;busy=true;
+ fetch(url.href,{credentials:'same-origin'}).then(function(r){if(!r.ok||!/html/.test(r.headers.get('content-type')||''))throw 0;return r.text()}).then(function(t){
+  var d=new DOMParser().parseFromString(t,'text/html');
+  if(push)history.pushState(null,'',url.href);
+  // head: drop page-owned nodes, keep widget styles
+  Array.prototype.slice.call(document.head.children).forEach(function(e){
+   if(e.tagName==='STYLE'&&/#pp(cat|dock|lb|mus|mh)/.test(e.textContent))return;
+   if(e.tagName==='META'&&(e.name==='viewport'||e.getAttribute('charset')))return;
+   e.remove()});
+  var scripts=[];
+  Array.prototype.slice.call(d.head.children).forEach(function(e){
+   if(e.tagName==='SCRIPT'){scripts.push(e);return}
+   if(e.tagName==='META'&&(e.name==='viewport'||e.getAttribute('charset')))return;
+   document.head.appendChild(document.importNode(e,true))});
+  document.title=d.title;
+  // body
+  Array.prototype.slice.call(document.body.children).forEach(function(e){
+   if(KEEP.test(e.id)||/^ppf|ppitem/.test(e.className||''))return;e.remove()});
+  ['class','style'].forEach(function(a){document.body.removeAttribute(a);if(d.body.hasAttribute(a))document.body.setAttribute(a,d.body.getAttribute(a))});
+  document.documentElement.lang=d.documentElement.lang||document.documentElement.lang;
+  Array.prototype.slice.call(d.body.childNodes).forEach(function(e){
+   if(e.nodeType===1&&e.tagName==='SCRIPT'){scripts.push(e);return}
+   document.body.insertBefore(document.importNode(e,true),document.body.firstChild&&document.getElementById('ppcat')||null)});
+  var h=url.hash;scrollTo(0,0);
+  return runScripts(scripts).then(function(){
+   // pages that never included the widgets still get them kept; add them if the page is new to this session
+   if(h){var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView()}
+   busy=false;
+  });
+ }).catch(function(){busy=false;location.href=url.href});
+}
+document.addEventListener('click',function(e){
+ if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target||a.hasAttribute('download'))return;
+ var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;
+ if(u.pathname===location.pathname&&u.search===location.search&&u.hash)return;
+ var here=ok(new URL(location.href));
+ if(here&&ok(u)){e.preventDefault();swap(u,true)}
+ else if(u.pathname!==location.pathname){ if(here&&rel(u)!==null){e.preventDefault();fadeOut();setTimeout(function(){location.href=u.href},260)} }
+},false);
+addEventListener('popstate',function(){var u=new URL(location.href);if(ok(u))swap(u,false);else location.reload()});
 })();
