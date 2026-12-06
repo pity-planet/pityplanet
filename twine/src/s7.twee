@@ -1,0 +1,40 @@
+:: start [letter]
+@clip drift
+Something falls out of the sky and lands next to the pond. It is a cardboard box, no bigger than a cat, with a drawing of a bus on the side. Nothing else. It rattles.
+You open it. Eight things come out. They are sketches that have decided to be objects. They are a bit wobbly. They look pleased to be here.
+You have three places to put things: the house, the pond, and the reel.
+[[Open the parcel->G_pack]]
+
+:: end_unpacked [end]
+@clip desk
+Everything is where it should be. The house smells of soup and has a drum in it. The pond has a leaf and a melon. The sun wears a cap.
+Nobody asked you to do any of this. It is the most organised the planet has ever been. You sit in the middle of it and feel useful, which is new.
+ENDING 1 of 5: A PLACE FOR EVERYTHING
+[[Play again->start]]
+
+:: end_mixed [end]
+@clip pond
+Some of it went where it should and some did not. The planet is a bit more crowded now and a bit more wrong. You like it. The drum is in the pond, and the pond does not seem to mind.
+ENDING 2 of 5: ROUGHLY
+[[Play again->start]]
+
+:: end_chaos [end]
+@clip pile
+Almost nothing is where it belongs. The soup is in the pond. The leaf is in the house. The fan is blowing on the jar.
+That night you sleep in the pot, which is warm, and wake up with a leaf on your face.
+ENDING 3 of 5: THE WRONG DRAWERS
+[[Play again->start]]
+
+:: end_melon [end]
+@clip sun_full
+You put the melon on the reel. The sun is now a watermelon. For one day everything has a pink shadow, and the grass is a colour you do not have a word for.
+You do not eat it. You think about it for the whole day.
+ENDING 4 of 5: THE RED MELON
+[[Play again->start]]
+
+:: end_pond [end]
+@clip sea
+Everything went in the pond. Drum, melon, jar, pot, lamp, fan, leaf, cap. The pond is the happiest it has ever been. It has turned into a kind of shop.
+You walk past it every day. It says hello. You say hello.
+ENDING 5 of 5: THE POND IS FULL
+[[Play again->start]]
