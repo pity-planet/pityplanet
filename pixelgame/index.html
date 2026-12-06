@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>pityplanet / tape run</title>
-<style>
+<style>@font-face{font-family:'Galmuri11';src:url(../fonts/Galmuri11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'GalmuriMono11';src:url(../fonts/GalmuriMono11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'Gaegu';src:url(../fonts/Gaegu-sub.woff2) format('woff2');font-display:block}
 :root{--k:#111;--c:#f3ead7;--r:#e0362c;--l:#b9a6e8}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
-html,body{margin:0;height:100%;background:var(--k);color:var(--c);font:14px/1.4 "SF Mono",Menlo,Consolas,monospace;overflow:hidden;touch-action:none}
+html,body{margin:0;height:100%;background:var(--k);color:var(--c);font:14px/1.4 'GalmuriMono11',monospace;overflow:hidden;touch-action:none}
 #app{height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;padding:8px}
 #hud{display:flex;justify-content:space-between;padding:2px 4px 6px;border-bottom:2px dashed var(--c)}
 #hud b{color:var(--r)}
@@ -26,7 +26,7 @@ button.go{border-color:var(--r);color:var(--r)}
 <div id="app">
  <div id="hud"><span>tape <b id="n">0</b>/<span id="N">30</span></span><button id="snd">sfx on</button><span id="tm">0:00</span></div>
  <div id="wrap"><canvas id="cv" width="160" height="240"></canvas>
-  <div id="ov" class="title"><h1>pityplanet</h1><div style="color:var(--l);margin-top:-4px">tape run</div><p id="ovp">The sun is a red reel, and it has run out of tape. Pick up 30 loose pieces and jump over the static.</p><button class="go" id="start">start</button></div></div>
+  <div id="ov" class="title"><h1><img src="../art/t_pityplanet_red.svg" alt="pityplanet" style="height:56px"></h1><div style="color:var(--l);margin-top:-4px">tape run</div><p id="ovp">The sun is a red reel, and it has run out of tape. Pick up 30 loose pieces and jump over the static.</p><button class="go" id="start">start</button></div></div>
  <div id="pad"><button id="bl">&#9664;</button><button id="bj">JUMP</button><button id="br">&#9654;</button></div>
 </div>
 <script>

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>pityplanet / escape.exe</title>
-<style>
+<style>@font-face{font-family:'Galmuri11';src:url(../fonts/Galmuri11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'GalmuriMono11';src:url(../fonts/GalmuriMono11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'Gaegu';src:url(../fonts/Gaegu-sub.woff2) format('woff2');font-display:block}
 :root{--ink:#111;--cream:#f3ead8;--red:#e8322b;--lilac:#b9a4e6}
 *{box-sizing:border-box}
-body{margin:0;background:#0a0a0a;color:var(--cream);font:15px/1.55 "SFMono-Regular",Menlo,Consolas,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Courier New",monospace}
+body{margin:0;background:#0a0a0a;color:var(--cream);font:15px/1.55 'GalmuriMono11',monospace}
 #app{max-width:760px;margin:0 auto;padding:12px}
 #bar{display:flex;gap:10px;align-items:center;justify-content:space-between;border:2px solid var(--cream);padding:6px 10px;flex-wrap:wrap}
 #bar b{color:var(--red)} .pips{letter-spacing:2px;color:var(--lilac)}
@@ -21,7 +21,7 @@ button.lil{border-color:var(--lilac);color:var(--lilac)} button.lil:hover:not(:d
 #cat{width:128px;height:128px;image-rendering:pixelated;background:#161616;border:2px solid var(--cream)}
 #bubble{margin-top:6px;font-size:13px;min-height:60px;border:2px dashed var(--lilac);padding:4px 6px;text-align:left}
 #stage{flex:1;min-width:0;border:2px solid var(--cream);padding:12px;min-height:340px}
-h2{font-family:"Segoe Print","Bradley Hand","Comic Sans MS","Apple SD Gothic Neo","Malgun Gothic",cursive;margin:.2em 0;font-weight:700;color:var(--lilac)}
+h2{font-family:"Galmuri11",sans-serif;margin:.2em 0;font-weight:700;color:var(--lilac)}
 pre{margin:0;white-space:pre-wrap}
 .term{background:#000;border:2px solid var(--lilac);padding:8px;height:210px;overflow:auto;white-space:pre-wrap}
 .term .me{color:var(--lilac)} .term .err{color:var(--red)}
@@ -42,7 +42,7 @@ input[type=text],textarea{font:inherit;background:#000;color:var(--cream);border
 <body>
 <div id="app">
   <div id="bar">
-    <span>pityplanet/<b>escape.exe</b></span>
+    <span><img src="../art/t_pityplanet_cream.svg" alt="pityplanet" style="height:22px;vertical-align:middle"> <img src="../art/t_escape_lilac.svg" alt="escape" style="height:22px;vertical-align:middle"></span>
     <span id="room">—</span>
     <span class="pips" id="pips"></span>
     <span id="timer">12:00</span>
@@ -394,7 +394,7 @@ function endGame(id){
   $('#gb').oninput=link;link();
   $('#gbpost').onclick=()=>{const t=$('#gb').value.trim();if(!t)return;const o=load();o.gb=(o.gb||[]).concat([{n:G.name,t,e:e.id}]);store(o);$('#gb').value='';link();gbl()};
 }
-const KFONT='"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Courier New",monospace';
+const KFONT='Galmuri11,GalmuriMono11';
 function postcard(cv,e){
   const W=120,H=160,lo=document.createElement('canvas');lo.width=W;lo.height=H;const c=lo.getContext('2d');
   c.fillStyle=COL.ink;c.fillRect(0,0,W,H);

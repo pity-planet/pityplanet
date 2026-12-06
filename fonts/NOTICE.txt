@@ -1,0 +1,3 @@
+Fonts in this folder are subsets of free fonts licensed under the SIL Open Font License 1.1.
+- Galmuri11 and GalmuriMono11 by quiple (Galmuri project): https://github.com/quiple/galmuri
+- Gaegu by JIKJI SOFT / Google Fonts: https://fonts.google.com/specimen/Gaegu
