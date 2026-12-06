@@ -365,16 +365,36 @@ function updateMoon(t) {
 const player = new THREE.Group(); world.add(player);
 const catInner = new THREE.Group(); player.add(catInner);
 const cat = new THREE.Group(); catInner.add(cat);
-let tailBits = [], reelG, legL, legR;
+let tailBits = [], tailBase = [], reelG, legL, legR;
 {
-  const body = mk(new THREE.SphereGeometry(.72, 22, 18), INK, cat, 0, 1.3, 0, false); body.scale.set(1, 1.22, .95); ol(body, 1.07, catOut);
-  // ears: wide base sunk into the head, tilted outward, same size
-  const ear = (x, rz) => { const e = mk(new THREE.ConeGeometry(.5, 1.05, 3), INK, cat, x, 2.05, 0, false); e.rotation.z = rz; e.rotation.y = Math.PI / 2; ol(e, 1.12, catOut); return e; };
-  ear(-.47, .42); ear(.47, -.42);
-  [[-.26, 1.55], [.27, 1.5]].forEach(([x, y]) => { const e = mk(new THREE.SphereGeometry(.1, 8, 6), basic(CREAM), cat, x, y, -.66, false); e.scale.z = .5; });
-  const mkLeg = x => { const g = new THREE.Group(); g.position.set(x, .62, 0); cat.add(g); ol(mk(new THREE.CylinderGeometry(.07, .07, .66, 6), INK, g, 0, -.31, 0, false), 1.45, catOut); return g; };
-  legL = mkLeg(-.3); legR = mkLeg(.3);
-  for (let i = 0; i < 9; i++) { const b = mk(new THREE.SphereGeometry(.1, 6, 5), INK, cat, 0, 1, .7, false); if (i % 2 === 1) { const d = new THREE.Mesh(new THREE.SphereGeometry(.045, 5, 4), basic(CREAM)); d.position.set(0, .07, 0); b.add(d); } tailBits.push(b); }
+  // v3 master (Blender lib.py cat()): s scales Blender units, ground at z=-1.55
+  const s = .62, by = 1.55 * s;
+  const body = mk(new THREE.SphereGeometry(1, 24, 18), INK, cat, 0, by, 0, false); body.scale.set(1.05 * s, 1.2 * s, .95 * s); ol(body, 1.06, catOut);
+  // ears: triangles whose wide base sits on the head's top edge, mirrored, same size
+  [[[-.98, .5], [-.82, 1.72], [-.15, 1.08]], [[.98, .5], [.82, 1.72], [.15, 1.08]]].forEach(pts => {
+    const sh = new THREE.Shape(); pts.forEach((p, i) => i ? sh.lineTo(p[0] * s, p[1] * s) : sh.moveTo(p[0] * s, p[1] * s)); sh.closePath();
+    const geo = new THREE.ExtrudeGeometry(sh, { depth: .46 * s, bevelEnabled: true, bevelSize: .03, bevelThickness: .03, bevelSegments: 1 });
+    geo.translate(0, 0, -.23 * s);
+    const cx = pts.reduce((a, p) => a + p[0], 0) / 3 * s, cy = pts.reduce((a, p) => a + p[1], 0) / 3 * s;
+    geo.translate(-cx, -cy, 0);
+    const e = mk(geo, INK, cat, cx, by + cy, 0, false); ol(e, 1.1, catOut);
+  });
+  [[-.27, .30], [.43, .27]].forEach(([x, z]) => { const e = mk(new THREE.SphereGeometry(.095 * s * 1.3, 12, 8), basic(CREAM), cat, x * s, by + z * s, -.9 * s, false); e.scale.set(1, 1.1, .4); });
+  const mkLeg = (x0, x1) => { const g = new THREE.Group(); g.position.set(x0 * s, .55 * s, 0); cat.add(g); const dx = (x1 - x0) * s; ol(mk(new THREE.CylinderGeometry(.095 * s, .095 * s, .55 * s, 8), INK, g, dx / 2, -.275 * s, 0, false), 1.4, catOut); mk(new THREE.SphereGeometry(.095 * s, 8, 6), INK, g, dx, -.55 * s, 0, false); return g; };
+  legL = mkLeg(-.40, -.44); legR = mkLeg(.32, .36);
+  // tail: the Blender bezier, sampled
+  const tp = [[[.7, -.65], [.5, -.65], [1.68, -.65]], [[1.48, .25], [1.88, -.05], [1.18, .5]], [[1.68, .95], [1.28, .9], [1.9, 1.0]]];
+  const bz = (p0, p1, p2, p3, t) => { const u = 1 - t; return [u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0], u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1]]; };
+  const NT = 22; tailBase = [];
+  for (let k = 0; k < NT; k++) {
+    const f = k / (NT - 1) * 2, seg = Math.min(1, Math.floor(f)), t = f - seg;
+    const A = tp[seg], B = tp[seg + 1];
+    const p = bz(A[0], A[2], B[1], B[0], t); tailBase.push(p);
+    const bit = mk(new THREE.SphereGeometry(.1 * s, 6, 5), INK, cat, 0, 0, 0, false);
+    if (k % 4 === 2) { const d = new THREE.Mesh(new THREE.SphereGeometry(.03, 5, 4), basic(CREAM)); d.position.set(0, 0, -.06); bit.add(d); }
+    tailBits.push(bit);
+  }
+  tailBase.s = s;
   reelG = new THREE.Group(); cat.add(reelG);
   mk(new THREE.CylinderGeometry(.26, .26, .12, 14).rotateX(Math.PI / 2), INK, reelG, 0, 0, 0, false);
   mk(new THREE.TorusGeometry(.28, .05, 6, 16), CREAM, reelG, 0, 0, 0, false);
@@ -619,13 +639,12 @@ function step(dt, t) {
   legL.rotation.x = sw; legR.rotation.x = -sw;
   // tail + reel
   const moving = Math.min(1, Math.abs(speedNow) / 4);
-  let last;
+  const ts = tailBase.s, n = tailBits.length;
   tailBits.forEach((b, i) => {
-    const s = i / (tailBits.length - 1);
-    b.position.set(Math.sin(t * 2.2 - s * 3) * .28 * s + Math.sin(walkT * .5) * .12 * s * moving, 1.05 + s * 1.3, .72 + Math.sin(s * 2.9) * .75);
-    last = b;
+    const f = i / (n - 1), p = tailBase[i];
+    b.position.set(p[0] * ts + Math.sin(t * 2 - f * 3) * .05 * f * (1 + moving), (p[1] + 1.55) * ts, .1 * ts + Math.sin(t * 2.2 - f * 3) * .12 * f);
   });
-  reelG.position.copy(last.position); reelG.position.y += .12; reelG.rotation.y = Math.PI / 2; reelG.children[0].rotation.z += dt * (1 + moving * 6);
+  reelG.position.set(1.8 * ts + 0.04, 2.55 * ts, .1 * ts + Math.sin(t * 2.2 - 3) * .12); reelG.rotation.y = 0; reelG.scale.setScalar(.7); reelG.children[0].rotation.z += dt * (1 + moving * 6);
   // bunnies: follow trail
   if (!trail.length || trail[0].distanceTo(dir) * R > .45) { trail.unshift(dir.clone()); if (trail.length > 60) trail.pop(); }
   bunnies.forEach((b, i) => {
