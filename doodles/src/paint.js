@@ -289,6 +289,8 @@ function showView(id){
  if(id==='shelfv')renderShelf();
  if(id==='paintv')redraw()}
 document.querySelectorAll('.tab').forEach(function(b){b.onclick=function(){showView(b.dataset.v)}});
+function hashView(){var h=location.hash.slice(1);if(h==='films'||h==='reels'||h==='morph'){showView('filmv');var el=document.getElementById(h);if(el&&h!=='films')el.scrollIntoView()}else if(h==='paint')showView('paintv');else if(h==='shelf')showView('shelfv');else if(h==='note')showView('notev')}
+addEventListener('hashchange',hashView);
 function renderGal(){$('#gal').innerHTML=SUBJ.map(function(s,i){return '<button class="gt" data-i="'+i+'" style="--u:url('+s[3]+')"><span class="m"></span>'+(lang==='ko'?s[2]:s[1])+'</button>'}).join('')}
 $('#gal').addEventListener('click',function(e){var b=e.target.closest('.gt');if(!b)return;loadSubject(+b.dataset.i).then(function(){showView('paintv');window.scrollTo(0,0);var on=$('#strip .on');if(on)on.scrollIntoView({inline:'center',block:'nearest'})})});
 
@@ -406,5 +408,5 @@ refreshCount();
 var start=0;var q=new URLSearchParams(location.search).get('s');
 if(q){for(var i=0;i<SUBJ.length;i++)if(SUBJ[i][0]===q)start=i}
 loadSubject(start).then(function(){return loadDraft(start)}).then(function(){S().painted=S().used.some(Boolean);updateTime();redraw();renderStrip()});
-requestAnimationFrame(frame);
+requestAnimationFrame(frame);hashView();
 })();
