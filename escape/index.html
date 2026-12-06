@@ -211,8 +211,14 @@ const ART={};
 function preloadArt(){MOODS.forEach(m=>{const i=new Image();i.onload=()=>{ART[m]=i;if(G.mood===m)drawCat()};i.onerror=()=>{ART[m]=false};i.src=ART_BASE+'cat_'+m+'.png'})}
 function rng(seed){let s=seed>>>0||1;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
 const V3=new Image();V3.onload=()=>{drawCat();const c=$('#pc');if(G.ended&&c)postcard(c,ENDINGS.find(x=>x.id===G.ending));const b=$('#bigc canvas');if(b)drawCatTo(b,G.mood,3)};V3.src='art/cat_v3.png';
+const LEGACY={dot:'e01_normal',wide:'e02_wide_eyes',happy:'e05_happy',sleepy:'e04_sleepy',sad:'e08_sad',side:'e11_look_left'};
+const EIMG={};
+function exprImg(id){if(!EIMG[id]){const i=new Image();i.onload=()=>{if(G.mood===id||LEGACY[G.mood]===id){drawCat();const b=$('#bigc canvas');if(b)drawCatTo(b,G.mood,3)}const c=$('#pc');if(G.ended&&c)postcard(c,ENDINGS.find(x=>x.id===G.ending))};i.onerror=()=>{i.failed=1};i.src='../assets/character/expressions/'+id+'.png';EIMG[id]=i}return EIMG[id]}
+function spriteMood(m){m=LEGACY[m]||m;if(/happy|content|love|sparkle|star|blush|heart|proud|wag|cheeky|smug/.test(m))return 'happy';if(/sleep|yawn|tired|bored|lazy/.test(m))return 'sleepy';if(/sad|cry|tear|worried|scared|trembl|nervous|sweat|sulk/.test(m))return 'sad';if(/wide|surprised|peek|alert|curious|question|spacey|focused|one_big/.test(m))return 'wide';if(/side|look|glance|grumpy|angry|squint/.test(m))return 'side';return 'dot'}
 function drawCatTo(cv,mood,seed){
   const ctx=cv.getContext('2d');ctx.clearRect(0,0,cv.width,cv.height);
+  const ei=exprImg(LEGACY[mood]||mood);
+  if(ei.complete&&ei.naturalWidth){const w=cv.width,h=cv.height,sc=Math.min(w/ei.naturalWidth,h/ei.naturalHeight)*.96,dw=ei.naturalWidth*sc,dh=ei.naturalHeight*sc;ctx.imageSmoothingEnabled=true;ctx.drawImage(ei,(w-dw)/2,(h-dh)/2,dw,dh);return}
   if(V3.complete&&V3.naturalWidth){
     // v3 master: ears grow out of the head. Eyes are re-drawn per mood on top.
     const w=cv.width,h=cv.height,sc=Math.min(w/1336,h/1424)*.96,dw=1336*sc,dh=1424*sc,ox=(w-dw)/2,oy=(h-dh)/2,f=sc;
@@ -259,7 +265,9 @@ function drawCatTo(cv,mood,seed){
   ctx.putImageData(d,0,0);
 }
 function drawCat(){drawCatTo($('#cat'),G.mood,3)}
-function say(text,mood){G.bubKo=text||'';if(mood){G.mood=mood;drawCat()}$('#bubble').textContent=text||''}
+function setMood(m){G.mood=m;drawCat();const b=$('#bigc canvas');if(b)drawCatTo(b,m,3)}
+function say(text,mood){G.bubKo=text||'';G.baseMood=mood||G.baseMood||G.mood;if(mood)setMood(mood);$('#bubble').textContent=text||''}
+function flashMood(m,ms){setMood(m);clearTimeout(flashMood.t);flashMood.t=setTimeout(()=>{if(!G.ended)setMood(G.baseMood||'e01_normal')},ms||1400)}
 
 /* ============ dithered planet (title/postcard) ============ */
 const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
@@ -326,10 +334,11 @@ function catSprite(mood){
   });
   return CATCACHE[mood]=c;
 }
-function drawCatSpr(ctx,px,py,mood){ctx.imageSmoothingEnabled=false;const c=catSprite(mood);ctx.drawImage(c,px,py,c.width*2,c.height*2)}
+function drawCatSpr(ctx,px,py,mood){ctx.imageSmoothingEnabled=false;const c=catSprite(spriteMood(mood));ctx.drawImage(c,px,py,c.width*2,c.height*2)}
 
 const DOODLES=[["azalea_11", "철쭉"], ["bench_12", "벤치"], ["bicycle_10", "자전거"], ["bird_on_wire_7", "전선 위의 새"], ["bus_1", "버스"], ["camera_6", "카메라"], ["cassette_tape_12", "테이프"], ["city_skyline_6", "도시 윤곽"], ["cloud_6", "구름"], ["coffee_cup_1", "커피잔"], ["crescent_moon_2", "초승달"], ["cx_bike_lamp_4", "자전거와 가로등"], ["cx_bird_wire_city_5", "도시의 전선과 새"], ["cx_cafe_4", "카페"], ["cx_city_night_2", "밤의 도시"], ["cx_ducks_pond_6", "연못의 오리들"], ["cx_fireworks_city_5", "도시의 불꽃놀이"], ["cx_fish_bowl_5", "어항"], ["cx_garden_5", "정원"], ["cx_mountain_village_8", "산마을"], ["cx_picnic_5", "소풍"], ["cx_tiger_forest_7", "숲속의 호랑이"]];
-const DIMG={};DOODLES.forEach(d=>{const i=new Image();i.src='art/doodles/'+d[0]+'.svg';DIMG[d[0]]=i});
+const DIMG={};DOODLES.concat([['cat_1'],['cat_3'],['cat_9']]).forEach(d=>{const i=new Image();i.src='art/doodles/'+d[0]+'.svg';DIMG[d[0]]=i});
+const WALLIMG={poster:'cat_1',draw:'cat_3',draw5:'cat_9'};
 /* ============ rooms ============ */
 const FLOORC=[COL.lilac,COL.cream,COL.lilac,COL.red,COL.lilac];
 function buildFloor(n,R){
@@ -355,7 +364,7 @@ function mk(n){
     o('note',4,0,'note',()=>talk(['벽에 붙은 쪽지:','"열쇠 = 꼬리 끝에 달린 동그랗고 빨간 것.','영어로 4글자. 한글로는 2글자. 터미널에 입력할 것."']),{solid:true});
     o('poster',11,0,'poster',()=>talk(['고양이 그림 밑에 낙서가 있다.','"귀 둘, 눈 둘, 릴 하나, 다리 둘."']));
     o('shelf',15,1,'shelf',()=>{talk(['일기장을 펼친다.','"1일차: 나는 작다. 행성도 작다. 괜찮다."','"2일차: 릴을 떨어뜨렸다. 기계 속으로 굴러갔다."','"3일차: 슬플 때는 나를 센다. 귀 2, 눈 2, 릴 1, 다리 2."','"4일차: 누가 깨어나고 있다. 다정하게 대하자."'],()=>{
-        once('diary',()=>{G.cur++;say('...내 일기 읽었네.','wide');toast('호기심 +1');hud()})})});
+        once('diary',()=>{G.cur++;say('...내 일기 읽었네.','x06_sweat');toast('호기심 +1');hud()})})});
     o('term',9,1,'term',()=>openTerminal());
     o('crate',3,9,'crate',()=>talk(['빈 상자. 안에는 먼지와 털 한 가닥.']));
     o('plant',16,8,'plant',()=>talk(['작은 화분. 이 행성엔 식물도 작다.']));
@@ -365,7 +374,7 @@ function mk(n){
     const fr=[[5,3],[15,2],[8,9],[16,8],[11,5],[2,2],[17,5],[10,10]];
     fr.forEach((p,i)=>o('frag'+i,p[0],p[1],'reel',null,{solid:false,item:i}));
     o('machine',9,1,'machine',()=>openTape());
-    o('plant2',18,10,'plant',()=>{once('rewind',()=>{G.cur++;say('...대부분은 거기까지 안 가는데.','wide');hud();toast('호기심 +1')});
+    o('plant2',18,10,'plant',()=>{once('rewind',()=>{G.cur++;say('...대부분은 거기까지 안 가는데.','x10_spacey');hud();toast('호기심 +1')});
       talk(['화분 뒤에 숨은 테이프 한 조각을 되감아 듣는다.','"...행성이 생기기 전에 웅웅 소리가 있었다. 어둠 속에서 갸르릉거리는 소리 같다."'])});
     o('crate2',3,3,'crate',()=>talk(['테이프 상자. 텅 비었다. 조각들은 방 곳곳에 흩어졌다.']));
     o('stack',13,9,'stack',()=>talk(['쌓인 낡은 테이프. 전부 같은 이야기의 같은 부분만 녹음돼 있다.']));
@@ -374,7 +383,7 @@ function mk(n){
   if(n===3){
     o('panel',9,1,'panel',()=>{if(!G.flags.knob){talk(['다이얼에 손잡이가 없다. 돌릴 수가 없다.','근처 상자에 있지 않을까?']);return}openDial()});
     o('draw',4,0,'draw',()=>talk(['벽화: 고양이 그림 옆에 숫자 칸이 네 개 있다.','"귀 ▢ 눈 ▢ 릴 ▢ 다리 ▢"','...고양이를 세어 보면 될 것 같다.']));
-    o('brick',16,9,'brick',()=>{once('peek',()=>{G.cur++;say('...그거 읽지 마.','wide');hud();toast('호기심 +1')});
+    o('brick',16,9,'brick',()=>{once('peek',()=>{G.cur++;say('...그거 읽지 마.','x13_shy');hud();toast('호기심 +1')});
       talk(['헐거운 벽돌을 빼 보니 안쪽에 긁은 글씨가 있다.','"행성이 둥근 건 고양이가 둥글게 말고 자기 때문이다."'])});
     o('plant3',2,2,'plant',()=>talk(['고리 행성 무늬 화분.']));
     o('crate3',15,3,'crate',()=>{if(once('knob',()=>{toast('다이얼 손잡이를 얻었다');talk(['상자를 뒤져 낡은 손잡이를 찾았다.'])}))return;talk(['상자는 이미 비었다.'])});
@@ -382,7 +391,7 @@ function mk(n){
   }
   if(n===4){
     o('radio',3,2,'radio',()=>{if(G.playing)return;if(!G.flags.batt){talk(['라디오가 꺼져 있다. 건전지가 없다.','근처 상자를 뒤져 보자.']);return}talk(['라디오가 지직거린다.','발판 네 개가 바닥에서 번쩍일 거야. 같은 순서로 밟아 봐.'],()=>playSeq())});
-    o('radio2',16,2,'radio',()=>{if(!G.flags.batt){talk(['라디오가 꺼져 있다. 건전지가 없다.','근처 상자를 뒤져 보자.']);return}once('noise',()=>{G.cur++;say('...그거 내 목소리야.','wide');hud();toast('호기심 +1')});
+    o('radio2',16,2,'radio',()=>{if(!G.flags.batt){talk(['라디오가 꺼져 있다. 건전지가 없다.','근처 상자를 뒤져 보자.']);return}once('noise',()=>{G.cur++;say('...그거 내 목소리야.','x22_peek');hud();toast('호기심 +1')});
       talk(['삐 소리 사이의 잡음에 귀를 기울인다.','"...거기 누구 있어?" 아주 작은 목소리. 고양이 목소리 같다.'])});
     o('crate4',3,9,'crate',()=>{if(once('batt',()=>{toast('건전지를 얻었다');talk(['상자에서 건전지를 찾았다.'])}))return;talk(['상자는 이미 비었다.'])});
     o('plant4',17,9,'plant',()=>talk(['안테나 옆에서도 화분은 자란다.']));
@@ -390,9 +399,9 @@ function mk(n){
     R.padCol=[COL.red,COL.lilac,COL.cream,COL.green];
   }
   if(n===5){
-    o('draw5',9,0,'draw',()=>{once('look',()=>{G.cur++;say('어두울 때 그린 거야.','wide');hud();toast('호기심 +1')});
+    o('draw5',9,0,'draw',()=>{once('look',()=>{G.cur++;say('어두울 때 그린 거야.','x13_shy');hud();toast('호기심 +1')});
       talk(['크레용으로 그린 해 그림. 얼굴이 있다.','그 옆에 낡은 테이프들, 닳은 방석들.'])});
-    o('pillow',6,6,'pillow',()=>{once('sit',()=>{G.trust++;say('...조금만 더 있다 갈래?','happy');hud();toast('신뢰 +1')});
+    o('pillow',6,6,'pillow',()=>{once('sit',()=>{G.trust++;say('...조금만 더 있다 갈래?','x07_blush');hud();toast('신뢰 +1')});
       talk(['아주 큰 방석에 앉아 본다. 고양이가 옆으로 와서 기댄다. 따뜻하다.'])},{solid:false});
     o('stack5',15,3,'stack',()=>talk(['쌓인 테이프. 맨 위에 "다시 켜지면 같이 듣기"라고 적혀 있다.']));
     o('rm',16,6,'machine',()=>finalChoice());
@@ -401,6 +410,7 @@ function mk(n){
   const PL={1:[[2,3],[13,3],[17,4],[10,9]],2:[[2,8],[14,5],[5,10],[17,3]],3:[[3,8],[10,9],[17,4],[11,4]],4:[[5,6],[14,6],[10,2],[14,9]],5:[[3,3],[4,9],[10,4],[17,9],[13,5]]};
   (PL[n]||[]).forEach((p,i)=>{const d=DOODLES[(n*5+i*3)%DOODLES.length];
     R.objs.push({id:'dd'+i,x:p[0],y:p[1],spr:'draw',img:d[0],solid:true,act:()=>talk(['벽에 손으로 그린 낙서: "'+d[1]+'"','고양이가 그린 걸까? 서명이 없다.'])})});
+  R.objs.forEach(ob=>{if(WALLIMG[ob.id])ob.img=WALLIMG[ob.id]});
   R.wallset=new Set(R.wall.map(p=>p.join(',')));
   R.floor=buildFloor(n,R);
   return R;
@@ -426,11 +436,11 @@ function enterRoom(n){
 /* ============ cat voice ============ */
 function tone(){return G.trust>=3?'warm':G.trust<0?'cold':'mid'}
 const LINES={
-  0:{warm:['...','dot'],mid:['...므르?','dot'],cold:['','side']},
-  1:{warm:['테이프 들려? 내가 제일 좋아하는 거야.','happy'],mid:['오래된 테이프야. 내가 만든 것 같아.','dot'],cold:['조용히 해 줘.','side']},
-  2:{warm:['다이얼이 널 좋아하나 봐.','happy'],mid:['나를 세어 봐. 내가 답이야.','wide'],cold:['너 좀 거칠다.','side']},
-  3:{warm:['누가 부르고 있어. 다정한 사람이면 좋겠다.','happy'],mid:['삐. 삐. 나 삐 소리 좋아해.','dot'],cold:['여기 너무 시끄러워.','sad']},
-  4:{warm:['여기까지 와 줬구나. 고마워.','happy'],mid:['방을 찾았네. 이제 어떡할래?','wide'],cold:['가져가도 돼. 말리지 않을게.','sad']}
+  0:{warm:['...','e05_happy'],mid:['...므르?','p18_curious'],cold:['','x03_side_eye']},
+  1:{warm:['테이프 들려? 내가 제일 좋아하는 거야.','p22_happy_wag'],mid:['오래된 테이프야. 내가 만든 것 같아.','e01_normal'],cold:['조용히 해 줘.','x03_side_eye']},
+  2:{warm:['다이얼이 널 좋아하나 봐.','x14_content'],mid:['나를 세어 봐. 내가 답이야.','p20_proud'],cold:['너 좀 거칠다.','e09_grumpy']},
+  3:{warm:['누가 부르고 있어. 다정한 사람이면 좋겠다.','x17_sparkles'],mid:['삐. 삐. 나 삐 소리 좋아해.','p18_curious'],cold:['여기 너무 시끄러워.','x21_trembling']},
+  4:{warm:['여기까지 와 줬구나. 고마워.','x01_heart_eyes'],mid:['방을 찾았네. 이제 어떡할래?','p06_ears_up_alert'],cold:['가져가도 돼. 말리지 않을게.','x08_worried']}
 };
 function roomCat(r){const l=LINES[r][tone()];say(l[0],l[1]||'dot')}
 const ROOMS=['','부팅','테이프','고리','신호','고양이'];
@@ -444,6 +454,8 @@ setInterval(()=>{
   if(!G.started||G.ended)return;
   const r=rem();$('#timer').textContent=fmt(r);$('#timer').style.color=r<90?COL.red:COL.cream;
   if(r<=0)endGame('eclipse');
+  if(r<90&&!G.flags.rush){G.flags.rush=1;G.baseMood='x21_trembling';setMood('x21_trembling')}
+  if(G.mode==='walk'&&G.R&&Date.now()-(G.lastMove||G.t0)>20000&&Date.now()-(G.idleAt||0)>20000){G.idleAt=Date.now();G.idleMood=1;G.idleI=((G.idleI||0)+1)%3;setMood(['x15_bored','x19_tired','x24_yawn'][G.idleI])}
 },250);
 let toastT;
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>e.style.display='none',2200)}
@@ -506,7 +518,7 @@ function openTerminal(){
   const inp=$('#tin');
   inp.addEventListener('keydown',e=>{
     if(e.key==='Enter'){const w=inp.value.trim().toLowerCase();inp.value='';
-      if(w==='reel'||w==='릴'){$('#tmsg').textContent='[ok] 릴 확인. 문이 열린다...';say('므르!','happy');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},700)}
+      if(w==='reel'||w==='릴'){$('#tmsg').textContent='[ok] 릴 확인. 문이 열린다...';say('므르!','e10_sparkle');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},700)}
       else $('#tmsg').textContent='거부됨: '+(w||'(없음)')+'. 해는 계속 꺼져 있다.'}
     else if(e.key==='Escape')closePanel();
     e.stopPropagation();
@@ -527,8 +539,8 @@ function openTape(){
   draw();
   $('#clr').onclick=()=>{G.tape=[];draw()};$('#tcl').onclick=closePanel;
   $('#play').onclick=()=>{
-    if(G.tape.join()==='0,1,2,3,4'){say('...그게 이야기야.','sad');$('#msg').textContent='테이프가 깨끗하게 재생된다. 기계가 딸깍 열린다.';G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
-    else{$('#msg').textContent='치지직. 그런 이야기가 아니었다.';say('아니야, 행성에서 시작했어.','side')}
+    if(G.tape.join()==='0,1,2,3,4'){say('...그게 이야기야.','e21_tearing_up');$('#msg').textContent='테이프가 깨끗하게 재생된다. 기계가 딸깍 열린다.';G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
+    else{$('#msg').textContent='치지직. 그런 이야기가 아니었다.';say('아니야, 행성에서 시작했어.','p17_sulk')}
   };
 }
 /* ---- dial (room 3) ---- */
@@ -546,8 +558,8 @@ function openDial(){
     d.innerHTML=`<button data-d="${i}" data-s="1" tabindex="-1">▲</button><div class="n" data-n="${i}">${v}</div><button data-d="${i}" data-s="-1" tabindex="-1">▼</button>`;$('#dials').appendChild(d)});
     $('#dials').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=+b.dataset.d;sel=i;G.dial[i]=(G.dial[i]+ +b.dataset.s+10)%10;draw()})};
   const turn=()=>{
-    if(G.dial.join()===CODE.join()){$('#msg').textContent='딸깍. 고리 문이 열린다.';say('나를 제대로 셌네.','happy');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
-    else{$('#msg').textContent='다이얼이 갈리는 소리. 틀린 숫자.';say('다시 세어 봐. 천천히.','dot')}};
+    if(G.dial.join()===CODE.join()){$('#msg').textContent='딸깍. 고리 문이 열린다.';say('나를 제대로 셌네.','x18_wink_star');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
+    else{$('#msg').textContent='다이얼이 갈리는 소리. 틀린 숫자.';say('다시 세어 봐. 천천히.','x16_question')}};
   draw();$('#turn').onclick=turn;$('#dcl').onclick=closePanel;
 }
 /* ---- signal (room 4): walk on pads ---- */
@@ -561,10 +573,10 @@ function playSeq(){
   setTimeout(step,400);
 }
 function padStep(i){
-  if(G.playing)return;flashPad(i,200);G.input.push(i);const n=G.round+3,k=G.input.length-1;
-  if(G.input[k]!==G.seq[k]){G.input=[];toast('틀린 삐. 라디오에서 다시 들으세요.');say('거의 맞았어! 다시.','dot');return}
+  if(G.playing)return;flashPad(i,200);flashMood('e10_sparkle',500);G.input.push(i);const n=G.round+3,k=G.input.length-1;
+  if(G.input[k]!==G.seq[k]){G.input=[];flashMood('x09_surprised',900);toast('틀린 삐. 라디오에서 다시 들으세요.');say('거의 맞았어! 다시.','p18_curious');return}
   if(G.input.length===n){G.round++;G.input=[];
-    if(G.round>=4){toast('라디오가 조용해진다. 문이 열린다.');say('...좋았어.','happy');G.doorOpen=true}
+    if(G.round>=4){toast('라디오가 조용해진다. 문이 열린다.');say('...좋았어.','x14_content');G.doorOpen=true}
     else toast('좋아요! 라디오를 다시 조사해 더 긴 신호를 들으세요. ('+(G.round+1)+'/4)')}
 }
 /* ---- room 5 final ---- */
@@ -578,9 +590,9 @@ function finalChoice(){
 function catTalk(){
   const r=G.room;
   ask('고양이가 당신을 올려다본다.',[
-    {t:'쓰다듬는다',f:()=>{if(once('pet'+r,()=>{G.trust++;say(tone()==='warm'?'므르르...':'...! 므르.','happy');toast('신뢰 +1');hud()}))return;talk(['고양이가 이미 충분히 쓰다듬어졌다는 얼굴이다.'])}},
+    {t:'쓰다듬는다',f:()=>{if(once('pet'+r,()=>{G.trust++;say(tone()==='warm'?'므르르...':'...! 므르.',tone()==='warm'?'x11_love':'x07_blush');toast('신뢰 +1');hud()}))return;talk(['고양이가 이미 충분히 쓰다듬어졌다는 얼굴이다.'])}},
     {t:'말을 건다',f:()=>{const l=LINES[r-1][tone()];say(l[0]||'...',l[1]||'dot');talk([l[0]||'(고양이는 말이 없다)'])}},
-    {t:'밀친다',f:()=>{if(once('push'+r,()=>{G.trust--;say('...!!','sad');toast('신뢰 -1');hud()}))return;talk(['고양이가 멀찍이 떨어져 앉는다.'])}},
+    {t:'밀친다',f:()=>{if(once('push'+r,()=>{G.trust--;say('...!!','x09_surprised');setTimeout(()=>{if(G.mood==='x09_surprised')setMood('x08_worried')},1200);toast('신뢰 -1');hud()}))return;talk(['고양이가 멀찍이 떨어져 앉는다.'])}},
     {t:'그만둔다',f:null}]);
 }
 
@@ -595,13 +607,14 @@ function step(k){
   G.px=nx;G.py=ny;afterStep();
 }
 function afterStep(){
+  G.lastMove=Date.now();if(G.idleMood){G.idleMood=0;setMood(G.baseMood||'e01_normal')}
   const R=G.R;
   // cat follows
   if(G.trail.length){const t=G.trail[G.trail.length-1];if(!(t[0]===G.px&&t[1]===G.py)){G.cx=t[0];G.cy=t[1]}}
   if(G.cx===G.px&&G.cy===G.py){G.cx=G.trail.length?G.trail[G.trail.length-1][0]:G.px-1;G.cy=G.trail.length?G.trail[G.trail.length-1][1]:G.py}
   // pickups
   R.objs.forEach(ob=>{if(ob.item!==undefined&&!ob.got&&ob.x===G.px&&ob.y===G.py){ob.got=true;ob.x=-9;if(!G.frags.includes(ob.item))G.frags.push(ob.item);
-    toast('테이프 조각 '+G.frags.length+'/8: "'+FRAGS[ob.item]+'"')}});
+    flashMood('p06_ears_up_alert',1200);toast('테이프 조각 '+G.frags.length+'/8: "'+FRAGS[ob.item]+'"')}});
   // pads
   const pi=padAt(G.px,G.py);if(R.pads){if(pi>=0&&pi!==G.lastPad)padStep(pi);G.lastPad=pi}
   // exit
@@ -664,7 +677,7 @@ function frame(){
   vc.save();drawSpr(vc,G.doorOpen?'dooro':'door',R.doorX*TS,R.doorY*TS,2);vc.restore();
   // entities by y
   const ents=[];
-  R.objs.forEach(ob=>{if(ob.x<0)return;ents.push({y:ob.y,f:()=>{if(ob.img){const im=DIMG[ob.img];if(im&&im.complete&&im.naturalWidth){vc.imageSmoothingEnabled=true;const w=38,h=Math.min(44,w*im.naturalHeight/im.naturalWidth);vc.drawImage(im,ob.x*TS+8-w/2,ob.y*TS+TS-h,w,h);vc.imageSmoothingEnabled=false}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2)}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2);if(ob.item!==undefined){const b=Math.sin(t/200+ob.x)*1.5;vc.fillStyle=COL.cream;vc.fillRect(ob.x*TS+6,ob.y*TS-2+b,4,2)}}})});
+  R.objs.forEach(ob=>{if(ob.x<0)return;ents.push({y:ob.y,f:()=>{if(ob.img){const im=DIMG[ob.img];if(im&&im.complete&&im.naturalWidth){vc.imageSmoothingEnabled=true;const w=38,h=Math.min(44,w*im.naturalHeight/im.naturalWidth);vc.drawImage(im,ob.x*TS+8-w/2,ob.y===0?2:ob.y*TS+TS-h,w,h);vc.imageSmoothingEnabled=false}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2)}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2);if(ob.item!==undefined){const b=Math.sin(t/200+ob.x)*1.5;vc.fillStyle=COL.cream;vc.fillRect(ob.x*TS+6,ob.y*TS-2+b,4,2)}}})});
   ents.push({y:G.cy,f:()=>{const bob=Math.sin(t/300)>.6?-1:0;drawCatSpr(vc,G.cx*TS-7,G.cy*TS+bob-9,G.mood)}});
   ents.push({y:G.py,f:()=>{const bob=Math.sin(t/260)>.7?-1:0;drawSpr(vc,'player',G.px*TS,G.py*TS+bob,2)}});
   ents.sort((a,b)=>a.y-b.y).forEach(e=>e.f());
@@ -679,7 +692,7 @@ requestAnimationFrame(frame);
 
 /* ============ title ============ */
 function title(){
-  G.room=0;G.mode='title';G.R=null;G.started=false;G.ended=false;hud();say('...안녕?','dot');
+  G.room=0;G.mode='title';G.R=null;G.started=false;G.ended=false;hud();say('...안녕?','p18_curious');
   $('#view').style.display='none';closeDlgSilent();
   const sv=load(),seen=Object.keys(sv.seen||{}).length;
   const cv=planetCanvas(120,80,32,{ring:true,lx:-.7,ly:-.4});
@@ -703,19 +716,19 @@ function makeSeq(name){let h=7;for(const c of name)h=(h*31+c.charCodeAt(0))>>>0;
 
 /* ============ endings ============ */
 const ENDINGS=[
- {id:'firstlight',title:'첫 빛',en:'FIRST LIGHT',mood:'happy',sun:true,tag:'해가 켜졌다.',
+ {id:'firstlight',title:'첫 빛',en:'FIRST LIGHT',mood:'x02_star_eyes',sun:true,tag:'해가 켜졌다.',
   text:['빨간 릴을 꼬리 끝에 다시 달아 준다.','딸깍, 해가 켜진다. 크림색 빛이 작은 행성 전체에 퍼진다.','고양이가 천천히 눈을 깜빡인다. 고맙다는 뜻이다.']},
- {id:'slowdawn',title:'느린 새벽',en:'SLOW DAWN',mood:'sleepy',sun:true,tag:'삐뚤빼뚤한 해돋이.',
+ {id:'slowdawn',title:'느린 새벽',en:'SLOW DAWN',mood:'x24_yawn',sun:true,tag:'삐뚤빼뚤한 해돋이.',
   text:['릴은 돌려줬지만, 이 행성을 제대로 둘러보지는 않았다.','해가 느릿느릿, 조금 삐딱하게 떠오른다.','"다음엔 둘러봐 줘." 고양이가 말한다.']},
- {id:'nightshift',title:'밤샘 근무',en:'NIGHT SHIFT',mood:'happy',sun:false,tag:'어둠이 따뜻해.',
+ {id:'nightshift',title:'밤샘 근무',en:'NIGHT SHIFT',mood:'x14_content',sun:false,tag:'어둠이 따뜻해.',
   text:['릴을 가진 채 그대로 있는다. 고양이가 옆에서 몸을 만다.','행성은 어두운 채로, 따뜻하다.','둘은 반짝이는 작은 것들로 자기들만의 빛을 만든다.']},
- {id:'thief',title:'도둑',en:'THIEF',mood:'sad',sun:false,tag:'차가운 쪽.',
+ {id:'thief',title:'도둑',en:'THIEF',mood:'x05_crying',sun:false,tag:'차가운 쪽.',
   text:['릴을 주머니에 넣자 문이 열린다.','밖은 춥고, 행성은 어둡다.','뒤에서 아주 작은 고양이가 지켜본다. 따라오지는 않는다.']},
- {id:'stay',title:'머무르기',en:'STAY',mood:'sleepy',sun:false,tag:'아무 일도 없었다. 좋았다.',
+ {id:'stay',title:'머무르기',en:'STAY',mood:'x12_sleep_zz',sun:false,tag:'아무 일도 없었다. 좋았다.',
   text:['앉는다. 고양이도 앉는다.','한참 동안 아무 일도 일어나지 않는다.','그러다 릴이 저절로 아주 조금 돈다.']},
- {id:'underside',title:'행성의 뒷면',en:'UNDERSIDE',mood:'wide',sun:false,lilac:true,tag:'행성에는 뒷면이 있다.',
+ {id:'underside',title:'행성의 뒷면',en:'UNDERSIDE',mood:'p06_ears_up_alert',sun:false,lilac:true,tag:'행성에는 뒷면이 있다.',
   text:['꼬리를 따라 행성 뒤쪽 어둠으로 들어간다.','두 번째 해가 있다. 빨갛지 않고 라일락색이다.','"뒷면을 찾았네." 고양이가 돌아보며 말한다.']},
- {id:'eclipse',title:'일식',en:'ECLIPSE',mood:'dot',sun:false,tag:'시간이 다 됐다.',
+ {id:'eclipse',title:'일식',en:'ECLIPSE',mood:'x10_spacey',sun:false,tag:'시간이 다 됐다.',
   text:['타이머가 0이 된다.','행성이 자기 그림자 속으로 미끄러진다.','고양이의 눈만 불빛이다. "다시 할래?" 고양이가 묻는다.']}
 ];
 function endGame(id){
