@@ -50,7 +50,7 @@ export const PLACES = [
 ];
 
 // kind: d = DROP 01, v = impossible product, i = instrument
-// img: poster basename in img/p (en/ko), obj: pengpt sketch in ../art/objects, at: place id
+// img: poster basename in img/p (en/ko), obj: sketch in ../art/objects, at: place id
 export const PRODUCTS = [
   // DROP 01 (24), texts from the v3 render sheets (drop01/source_3d_v3/copy3.py)
   { id: 'd1', k: 'd', img: 'd1', obj: 'tape_reel_11', at: 'lighthouse',
@@ -272,7 +272,7 @@ export const UI = {
       ['The day', 'The planet follows your clock. It is light in the afternoon and dark at night. At about seven in the evening the static rain falls for twenty minutes, and things come out that do not come out at other times.'],
       ['The things', 'Forty-eight objects, none of them for sale and none of them real. One or two get left on the doorstep each day. The cat acts like it has never seen them before.'],
     ],
-    credits: 'Font: MiraeroNormal © 2016 Damheo Lee, MIT License. Handwriting and sketches: pengpt (Apache-2.0). 3D: three.js (MIT), Blender renders. Made by @pityplanet.',
+    credits: 'Font: MiraeroNormal © 2016 Damheo Lee, MIT License. Handwriting and sketches by @pityplanet. 3D: three.js (MIT).',
   },
   ko: {
     act: '릴 감기', secret: '숨은 곳', secrets: '숨은 곳', smallFound: '작은 물건', falling: '근처에 뭔가 떨어진다.', smalls: '작은 물건', shelf: '선반 위 #개', phases: { dawn: '새벽', morning: '아침', afternoon: '오후', evening: '저녁', night: '밤' },
@@ -297,6 +297,6 @@ export const UI = {
       ['하루', '낮에는 환하고 밤에는 어둡다. 저녁 일곱 시 무렵에는 비가 이십 분쯤 내리는데, 그때만 나오는 것들이 있다.'],
       ['물건들', '물건은 마흔여덟 개다. 파는 것도 아니고 실제로 있는 것도 아니다. 하루에 한두 개씩 문 앞에 놓인다.'],
     ],
-    credits: '글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License. 손글씨와 스케치: pengpt (Apache-2.0). 3D: three.js (MIT), Blender 렌더. 만든 곳 @pityplanet.',
+    credits: '글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License. 손글씨와 스케치 @pityplanet. 3D: three.js (MIT).',
   },
 };

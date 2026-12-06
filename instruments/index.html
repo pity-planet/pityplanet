@@ -65,7 +65,7 @@ footer{max-width:960px;margin:40px auto;padding:0 20px;color:#8d86a6;font-size:1
 <div class="play"><canvas id="drum" width="640" height="420"></canvas><p class="hint" data-en="Tap the skin. Middle is low, edge is high. Space bar works too." data-ko="가죽을 두드려요. 가운데는 낮은 소리, 가장자리는 높은 소리예요. 스페이스바도 돼요."></p></div></section><section class="panel" id="p0"><img class="hero" src="img/i1_s1.jpg" alt="">
 <div class="cap"><h2 data-en="Sun Theremin" data-ko="해 테레민"></h2><p data-en="Wave a hand near the pole. The red reel is the sun, so it gets a little brighter when you come close." data-ko="막대 가까이에서 손을 휘휘 저어 봐요. 빨간 릴은 이 행성의 해라서, 다가가면 조금 밝아져요."></p></div>
 <div class="play"><div id="thm"><div id="sun"></div></div><p class="hint" data-en="Hold and move. Left to right is pitch, up is louder." data-ko="누른 채로 움직여요. 오른쪽으로 갈수록 높은 소리, 위로 갈수록 큰 소리예요."></p></div></section>
-<footer data-en="@pityplanet. Hand drawings by pengpt. Font: MiraeroNormal © 2016 Damheo Lee, MIT License." data-ko="@pityplanet. 손그림은 pengpt가 그렸어요. 글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License."></footer>
+<footer data-en="@pityplanet. Hand drawings. Font: MiraeroNormal © 2016 Damheo Lee, MIT License." data-ko="@pityplanet. 손그림 @pityplanet. 글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License."></footer>
 <script>
 let L=localStorage.pl||((navigator.language||'').startsWith('ko')?'ko':'en');
 function setL(l){L=l;localStorage.pl=l;document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l))}

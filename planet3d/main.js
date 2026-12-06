@@ -379,7 +379,7 @@ const cat = new THREE.Group(); catInner.add(cat);
 const catEyes = [];
 let tailBits = [], tailBase = [], reelG, legL, legR, glowSpr;
 {
-  // v3 master (Blender lib.py cat()): s scales Blender units, ground at z=-1.55
+  // v3 master (cat master): s scales model units, ground at z=-1.55
   const s = .62, by = 1.55 * s;
   const body = mk(new THREE.SphereGeometry(1, 24, 18), INK, cat, 0, by, 0, false); body.scale.set(1.05 * s, 1.2 * s, .95 * s); ol(body, 1.06, catOut);
   // ears: triangles whose wide base sits on the head's top edge, mirrored, same size
@@ -394,7 +394,7 @@ let tailBits = [], tailBase = [], reelG, legL, legR, glowSpr;
   [[-.27, .30], [.43, .27]].forEach(([x, z]) => { const e = mk(new THREE.SphereGeometry(.095 * s * 1.3, 12, 8), basic(CREAM), cat, x * s, by + z * s, -.9 * s, false); e.scale.set(1, 1.1, .4); catEyes.push(e); });
   const mkLeg = (x0, x1) => { const g = new THREE.Group(); g.position.set(x0 * s, .55 * s, 0); cat.add(g); const dx = (x1 - x0) * s; ol(mk(new THREE.CylinderGeometry(.095 * s, .095 * s, .55 * s, 8), INK, g, dx / 2, -.275 * s, 0, false), 1.4, catOut); mk(new THREE.SphereGeometry(.095 * s, 8, 6), INK, g, dx, -.55 * s, 0, false); return g; };
   legL = mkLeg(-.40, -.44); legR = mkLeg(.32, .36);
-  // tail: the Blender bezier, sampled
+  // tail: the master bezier, sampled
   const tp = [[[.7, -.65], [.5, -.65], [1.68, -.65]], [[1.48, .25], [1.88, -.05], [1.18, .5]], [[1.68, .95], [1.28, .9], [1.9, 1.0]]];
   const bz = (p0, p1, p2, p3, t) => { const u = 1 - t; return [u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0], u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1]]; };
   const NT = 22; tailBase = [];
