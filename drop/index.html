@@ -34,12 +34,12 @@ footer{max-width:1100px;margin:50px auto 40px;padding:0 18px;color:#9a93b8;font-
 <footer>@pityplanet. Text font: Miraero Normal, Copyright (c) 2016 Damheo Lee, MIT License. Drawings and 3D by @pityplanet.</footer>
 <script>
 var L=localStorage.pl||localStorage.pp_lang||((navigator.language||'').slice(0,2)=='ko'?'ko':'en'),V=localStorage.pp_drop_view||'sc',D=null;
-var KEY={ins:'I',drop:'D',imp:'X'};
+var KEY={ins:'DROP 01 / No.',drop:'DROP 02 / No.',imp:'DROP 03 / No.'};function lab(k,n){return KEY[k]+n}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
 var POS=[1,9,13,14,15,16,17,18,19,20,24];
 function buildP(){var p=document.querySelector('#posters .pg');p.innerHTML=POS.map(function(n){var q=String(n).padStart(2,'0');return '<img loading="lazy" src="../posters/img/'+L+'/t'+q+'.webp" data-full="../posters/img/'+L+'/'+q+'.webp" alt="poster '+n+'">'}).join('')}
 function build(){buildP();if(!D)return;['ins','drop','imp'].forEach(function(k){var sec=document.getElementById(k),g=sec.querySelector('.g'),s=sec.querySelector('.s');g.innerHTML='';s.innerHTML='';
- D[k].forEach(function(it){var nm=L=='ko'?it.ko:it.en,no=KEY[k]+String(it.n).padStart(2,'0'),big=it.img[L][0];
+ D[k].forEach(function(it){var nm=L=='ko'?it.ko:it.en,no=lab(k,it.n),big=it.img[L][0];
   var c=document.createElement('div');c.className='c';c.setAttribute('data-nolb','');c.onclick=function(){openM(k,D[k].indexOf(it))};c.innerHTML='<img loading="lazy" src="'+it.thumb[L]+'" data-full="'+big+'" alt="'+esc(nm)+'"><span>'+esc(nm)+'<i>'+no+'</i></span>';g.appendChild(c);
   var a=document.createElement('article');var cp=L=='ko'?it.cko:it.cen;
   a.innerHTML='<h3>'+esc(nm)+'<i>'+no+'</i></h3>'+(cp?'<p>'+esc(cp)+'</p>':'')+(it.link?'<a class="go" href="../instruments/">'+(L=='ko'?'직접 쳐 보기 →':'play it →')+'</a>':'')+it.img[L].map(function(u,i){return '<img loading="lazy" src="'+u+'" data-full="'+u+'" alt="'+esc(nm)+'">'}).join('');s.appendChild(a)})})}
@@ -49,7 +49,7 @@ function showM(){var it=D[pk][pi],nm=L=='ko'?it.ko:it.en,imgs=it.img[L],po=it.po
  var h='<div class="col"><img src="'+imgs[pj]+'" alt="'+esc(nm)+'">'+(imgs.length>1?'<div class="th">'+imgs.map(function(u,n){return '<img src="'+u+'" data-j="'+n+'"'+(n==pj?' class="on"':'')+' alt="">'}).join('')+'</div>':'')+'</div>';
  if(po)h+='<div class="col"><img src="'+po+'" alt="'+esc(nm)+' poster"><span class="lb">'+(L=='ko'?'포스터':'poster')+'</span></div>';
  var r=PM.querySelector('.row');r.className='row'+(po?'':' one');r.innerHTML=h;
- PM.querySelector('.cap').innerHTML='<b>'+esc(nm)+'</b><i>'+KEY[pk]+String(it.n).padStart(2,'0')+'</i>'+(cp?'<p>'+esc(cp)+'</p>':'')+(it.link?'<p><a href="../instruments/">'+(L=='ko'?'직접 쳐 보기 →':'play it →')+'</a></p>':'');
+ PM.querySelector('.cap').innerHTML='<b>'+esc(nm)+'</b><i>'+lab(pk,it.n)+'</i>'+(cp?'<p>'+esc(cp)+'</p>':'')+(it.link?'<p><a href="../instruments/">'+(L=='ko'?'직접 쳐 보기 →':'play it →')+'</a></p>':'');
  r.querySelectorAll('.th img').forEach(function(t){t.onclick=function(){pj=+t.dataset.j;showM()}})}
 function stepM(d){var n=D[pk].length;pi=(pi+d+n)%n;pj=0;showM()}
 function closeM(){PM.classList.remove("o");pk=null;document.body.style.overflow=""}
