@@ -250,7 +250,8 @@ export const KIND = {
 
 export const UI = {
   en: {
-    act: 'Wind the reel', secret: 'Hidden spot', secrets: 'hidden', smallFound: 'Small things', falling: 'Something is falling nearby.', smalls: 'small things', shelf: 'on the shelf', phases: { dawn: 'dawn', morning: 'morning', afternoon: 'afternoon', evening: 'evening', night: 'night' },
+    act: 'Wind the reel', secret: 'Hidden spot', secrets: 'hidden', smallFound: 'Small things', falling: 'Something is falling nearby.', smalls: 'small things', shelf: '# on the shelf', phases: { dawn: 'dawn', morning: 'morning', afternoon: 'afternoon', evening: 'evening', night: 'night' },
+    paint: 'Paint', aPaint: 'Dab', paintHint: 'Pick a colour. Walk to colour the ground, or press the button for a big dab. C turns it off.',
     aPlay: 'Play', takeBack: 'Take it back', aWind: 'Wind the reel', aTalk: 'Talk', aPick: 'Pick up', aCast: 'Cast a line', aReel: 'Reel in!', aWait: 'Waiting', aLook: 'Look closely', aPlant: 'Plant a tape seed', aHarvest: 'Pick the flower', aCheck: 'Check the seed', aClimb: 'Climb',
     gotAway: 'It got away.', putBack: 'You looked at it for a while and put it back.', wound: 'You wind the line in.', doorstep: 'Something new is on the doorstep.', planted: 'Planted. It takes a little while.', growing: 'Still growing.', putDownMsg: 'Put down here.', pickedUp: 'Back in the pocket.', putDown: 'Put it down here', give: 'Gave it away',
     pThings: 'Things', pSmall: 'Small things', pBook: 'Notebook', none: 'nothing yet', moment: 'A quiet moment', haveGift: 'They gave you something.', hereFor: 'Thanks. They gave you one back.',
@@ -274,7 +275,8 @@ export const UI = {
     credits: 'Font: MiraeroNormal © 2016 Damheo Lee, MIT License. Handwriting and sketches: pengpt (Apache-2.0). 3D: three.js (MIT), Blender renders. Made by @pityplanet.',
   },
   ko: {
-    act: '릴 감기', secret: '숨은 곳', secrets: '숨은 곳', smallFound: '작은 물건', falling: '근처에 뭔가 떨어진다.', smalls: '작은 물건', shelf: '선반 위', phases: { dawn: '새벽', morning: '아침', afternoon: '오후', evening: '저녁', night: '밤' },
+    act: '릴 감기', secret: '숨은 곳', secrets: '숨은 곳', smallFound: '작은 물건', falling: '근처에 뭔가 떨어진다.', smalls: '작은 물건', shelf: '선반 위 #개', phases: { dawn: '새벽', morning: '아침', afternoon: '오후', evening: '저녁', night: '밤' },
+    paint: '색칠', aPaint: '콕 찍기', paintHint: '색을 고르세요. 걸으면 땅에 색이 묻고, 버튼을 누르면 크게 찍힙니다. C를 누르면 끕니다.',
     aPlay: '연주하기', takeBack: '도로 넣기', aWind: '릴 감기', aTalk: '말 걸기', aPick: '집어 들기', aCast: '낚싯줄 던지기', aReel: '당겨!', aWait: '기다리는 중', aLook: '가까이 보기', aPlant: '테이프 씨앗 심기', aHarvest: '꽃 따기', aCheck: '씨앗 보기', aClimb: '올라가기',
     gotAway: '놓쳤다.', putBack: '한참 들여다보다가 도로 놓아 주었다.', wound: '낚싯줄을 감았다.', doorstep: '문 앞에 새 물건이 놓여 있다.', planted: '심었다. 조금 걸린다.', growing: '아직 자라는 중이다.', putDownMsg: '여기에 두었다.', pickedUp: '주머니에 도로 넣었다.', putDown: '여기 두기', give: '건넸다',
     pThings: '물건', pSmall: '작은 물건', pBook: '수첩', none: '아직 없음', moment: '조용한 순간', haveGift: '뭔가를 건네주었다.', hereFor: '고마워요. 하나 돌려받았다.',

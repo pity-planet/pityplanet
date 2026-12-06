@@ -33,6 +33,10 @@ button.red:hover{background:var(--c);border-color:var(--c)}
 #counts b{color:var(--r);font-weight:normal}
 #top .sp{flex:1}
 #top button{padding:5px 10px}
+#pal{z-index:5;position:absolute;left:50%;transform:translateX(-50%);bottom:calc(52px + env(safe-area-inset-bottom));display:flex;gap:8px;padding:8px 10px;background:rgba(20,18,30,.55);border-radius:20px}
+#pal.hide{display:none}
+#pal button{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.5);color:#222;font:inherit;cursor:pointer;padding:0}
+#pal button.on{border-color:#fff;transform:scale(1.2)}
 #bar{position:absolute;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px}
 #toast{position:absolute;left:50%;top:calc(60px + env(safe-area-inset-top));transform:translateX(-50%);max-width:min(480px,92vw);background:var(--k);border:2px solid var(--l);padding:8px 14px;text-align:center;opacity:0;transition:opacity .35s;pointer-events:none}
 #toast.on{opacity:1}
@@ -92,11 +96,13 @@ button.red:hover{background:var(--c);border-color:var(--c)}
     <img class="wm" src="img/wordmark_cream.svg" alt="pityplanet" id="b-home">
     <div id="counts"></div>
     <div class="sp"></div>
+    <button id="b-paint"></button>
     <button id="b-snd">♪</button>
     <button id="b-lang2">한</button>
   </div>
   <div id="toast"></div>
   <div id="bubble"></div>
+  <div id="pal" class="hide"></div>
   <div id="bar">
     <button id="b-map"></button>
     <button id="b-act"></button>

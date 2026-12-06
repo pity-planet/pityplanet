@@ -22,6 +22,7 @@ const rand = rng(48);
 let save = { found: [], visited: [], secrets: [], small: {}, ground: null, placed: [], day: 0, garden: [null, null, null, null, null, null], book: {}, friends: {}, lang: (navigator.language || '').startsWith('ko') ? 'ko' : 'en', mute: false };
 try { Object.assign(save, JSON.parse(localStorage.getItem('pp3d') || '{}')); const sl = localStorage.getItem('pp_lang') || new URLSearchParams(location.search).get('lang'); if (sl === 'ko' || sl === 'en') save.lang = sl; } catch (e) { }
 if (typeof save.small !== 'object' || !save.small) save.small = {};
+if (!Array.isArray(save.paint)) save.paint = [];
 if (!Array.isArray(save.garden) || save.garden.length !== 6) save.garden = [null, null, null, null, null, null];
 const persist = () => { try { localStorage.setItem('pp3d', JSON.stringify(save)); localStorage.setItem('pp_lang', save.lang); } catch (e) { } };
 let T = UI[save.lang];
@@ -108,7 +109,7 @@ function vnoise(x, y, z) {
     col.set([t.r, t.g, t.b], i * 3);
   }
   geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
-  const planet = new THREE.Mesh(geo, mat(0xffffff, { vertexColors: true })); world.add(planet);
+  const planet = new THREE.Mesh(geo, mat(0xffffff, { vertexColors: true })); world.add(planet); window.__pgeo = geo; window.__pbase = col.slice();
   const core = new THREE.Mesh(new THREE.SphereGeometry(R - 0.3, 16, 12), basic(INK)); world.add(core);
 }
 
@@ -533,7 +534,7 @@ let toastTimer, lastLabel = 'aWind';
 function toast(html, ms = 3200) { const t = $('toast'); t.innerHTML = html; t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), ms); }
 const L = () => save.lang;
 const pName = p => p[L()][0];
-function updateCounts() { const h = clockH(), hh = Math.floor(h), mi = Math.floor((h - hh) * 60); $('counts').innerHTML = `<b>${String(hh).padStart(2, '0')}:${String(mi).padStart(2, '0')}</b> ${T.phases[phaseOf(h)]} &middot; ${save.found.length} ${T.shelf}`; $('b-pocket').textContent = T.pocket; }
+function updateCounts() { const h = clockH(), hh = Math.floor(h), mi = Math.floor((h - hh) * 60); $('counts').innerHTML = `<b>${String(hh).padStart(2, '0')}:${String(mi).padStart(2, '0')}</b> ${T.phases[phaseOf(h)]} &middot; ${T.shelf.replace("#", save.found.length)}`; $('b-pocket').textContent = T.pocket; $('b-paint').textContent = T.paint; }
 function applyLang() {
   T = UI[L()]; document.documentElement.lang = L();
   $('h-tag').textContent = T.tag; $('h-line').textContent = T.heroLine; $('b-start').textContent = T.start; $('b-about').textContent = T.aboutBtn;
@@ -604,6 +605,7 @@ $('top').addEventListener('click', () => unlockAudio());
 /* ---------- input ---------- */
 const keys = {};
 window.addEventListener('keydown', e => {
+  if (e.code === 'KeyC' && mode === 'play') setPaint(!paintOn);
   if (e.repeat && ['Space'].includes(e.code)) return;
   keys[e.code] = true; unlockAudio();
   if (e.code === 'KeyM') { $('mapL').classList.contains('hide') ? openL('mapL') : closeL(); }
@@ -842,6 +844,7 @@ function windReel() {
 }
 function ctxNow() {
   const dir = ppos.clone().normalize();
+  if (paintOn) return { label: 'aPaint', run: () => dab(dir, 4.6, true) };
   if (fishing) return fishing.phase === 'bite' ? { label: 'aReel', run: reelIn } : { label: 'aWait', run: () => { endFishing(); toast(`<small>${T.wound}</small>`, 1800); } };
   const n = nearNpc(); if (n) return { label: 'aTalk', run: () => talk(n) };
   let po = null, pd = 2.1; placedObjs.forEach(o => { const d = ang(dir, o.d); if (d < pd) { pd = d; po = o; } });
@@ -852,10 +855,47 @@ function ctxNow() {
   if (waterAt(dir)) return { label: 'aCast', run: () => castLine(dir) };
   return { label: 'aWind', run: windReel };
 }
+
+/* painting: chill colouring of the planet, saved on this device */
+const PAL = ['#e8402a', '#b9a3ff', '#f3ead8', '#f2c14e', '#7fb0e0', '#8fd0a0', '#1a1a1a', null];
+let paintOn = false, palIdx = 0, lastDab = null;
+const _pc = new THREE.Color();
+function paintVerts(d, r, ci) {
+  const g = window.__pgeo, pos = g.attributes.position, col = g.attributes.color, cs = Math.cos(r / R);
+  if (ci !== null) _pc.set(PAL[ci]);
+  for (let i = 0; i < pos.count; i++) {
+    const dot = (pos.getX(i) * d.x + pos.getY(i) * d.y + pos.getZ(i) * d.z) / R;
+    if (dot < cs) continue;
+    if (ci === null) col.setXYZ(i, window.__pbase[i * 3], window.__pbase[i * 3 + 1], window.__pbase[i * 3 + 2]);
+    else col.setXYZ(i, _pc.r, _pc.g, _pc.b);
+  }
+  col.needsUpdate = true;
+}
+function dab(dir, r, sound) {
+  const d = dir.clone().normalize(), ci = palIdx >= PAL.length - 1 ? null : palIdx;
+  paintVerts(d, r, ci);
+  save.paint.push([+d.x.toFixed(3), +d.y.toFixed(3), +d.z.toFixed(3), r, ci === null ? -1 : ci]);
+  if (save.paint.length > 900) save.paint.splice(0, save.paint.length - 900);
+  persist(); lastDab = d;
+  if (sound) { sfx.place(); hopT = .001; }
+}
+function replayPaint() {
+  window.__pgeo.attributes.color.array.set(window.__pbase);
+  save.paint.forEach(p => paintVerts(new THREE.Vector3(p[0], p[1], p[2]), p[3], p[4] < 0 ? null : p[4]));
+}
+replayPaint();
+function buildPal() {
+  const el = $('pal'); el.innerHTML = '';
+  PAL.forEach((c, i) => { const b = document.createElement('button'); b.className = i === palIdx ? 'on' : ''; b.style.background = c || '#fff'; if (!c) b.textContent = '×'; b.onclick = () => { palIdx = i; buildPal(); }; el.appendChild(b); });
+}
+function setPaint(v) { paintOn = v; $('pal').classList.toggle('hide', !v); $('b-paint').style.opacity = v ? 1 : .6; if (v) buildPal(); lastDab = null; if (v) toast(`<small>${T.paintHint}</small>`, 3600); }
+$('b-paint').onclick = () => setPaint(!paintOn);
+function paintTrail() { if (!paintOn) return; const d = ppos.clone().normalize(); if (!lastDab || ang(d, lastDab) > 1.6) dab(d, 3.4, false); }
 function act() { if (mode !== 'play' || paused || locked) return; unlockAudio(); ctxNow().run(); }
 let clockT = 0, dayT = 30, doorWait = 2;
 function cozy(dt, t, dir, moving) {
   if (mode === 'play' && !paused && !locked) { const c = ctxNow(); if (c.label !== lastLabel) { lastLabel = c.label; $('b-act').textContent = T[c.label]; } }
+  if (moving) paintTrail();
   clockT -= dt; if (clockT <= 0) { clockT = 15; updateCounts(); }
   dayT -= dt; if (dayT <= 0) { dayT = 60; checkDay(); }
   if (pendingDoorToast && mode === 'play') { doorWait -= dt; if (doorWait <= 0) { pendingDoorToast = false; toast(`<small>${T.doorstep}</small>`, 3600); } }
@@ -1045,7 +1085,7 @@ function frame(now) {
   fpsAcc += dt; fpsN++;
   if (fpsN >= 90) { const avg = fpsAcc / fpsN; if (avg > .03 && pr > 1) { pr = Math.max(1, pr - .25); renderer.setPixelRatio(pr); resize(); } fpsAcc = 0; fpsN = 0; }
 }
-applyLang(); $('b-snd').style.opacity = save.mute ? .4 : 1;
+applyLang(); $('b-paint').textContent = T.paint; $('b-snd').style.opacity = save.mute ? .4 : 1;
 if (!loadTotal) $('b-start').disabled = false;
 requestAnimationFrame(frame);
 
