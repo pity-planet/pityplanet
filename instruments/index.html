@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pityplanet instruments</title>
+<style>
+@font-face{font-family:Mir;src:url(MiraeroSub.ttf)}
+:root{--bk:#111016;--cr:#ece2c8;--rd:#eb1c30;--li:#c4b0f0}
+*{box-sizing:border-box}body{margin:0;background:var(--bk);color:var(--cr);font-family:Mir,sans-serif;font-size:17px;line-height:1.5}
+header{padding:28px 20px 8px;max-width:960px;margin:auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header img{height:54px}header h1{margin:0;font-size:30px;font-weight:400}
+.lang button,.tab{background:none;border:2px solid var(--cr);color:var(--cr);font:inherit;padding:4px 12px;border-radius:99px;cursor:pointer}
+.lang button.on,.tab.on{background:var(--cr);color:var(--bk)}
+.sub{max-width:960px;margin:0 auto;padding:0 20px 12px;color:var(--li)}
+.tabs{max-width:960px;margin:0 auto;padding:8px 20px;display:flex;gap:8px;flex-wrap:wrap}.n{color:var(--rd)}.tab.on .n{color:var(--rd)}
+.panel{display:none;max-width:960px;margin:0 auto;padding:8px 20px 30px}.panel.on{display:block}
+.hero{width:100%;border-radius:10px;display:block}
+.cap h2{font-weight:400;font-size:34px;margin:16px 0 0}.cap p{margin:4px 0 14px;max-width:640px}
+.play{background:#1b1a24;border:2px solid #2e2c3d;border-radius:12px;padding:18px;text-align:center}
+.hint{color:#8d86a6;margin:12px 0 0;font-size:15px}
+#piano{display:flex;gap:10px;justify-content:center;align-items:flex-end;height:260px}
+#piano .t{width:44px;border-radius:8px 8px 4px 4px;background:var(--cr);cursor:pointer;position:relative;transition:transform .08s;touch-action:none;user-select:none}
+#piano .t.mid{background:var(--rd)}#piano .t b{position:absolute;bottom:6px;width:100%;text-align:center;color:var(--bk);font-weight:400;font-size:15px}
+#piano .t.hit{transform:translateY(8px);filter:brightness(1.3)}
+#harp{position:relative;height:260px;touch-action:none;user-select:none;background:linear-gradient(#14131b,#1b1a24);border-radius:8px;margin:0 auto;max-width:640px}
+#harp i{position:absolute;top:10px;bottom:10px;width:3px;background:var(--cr);border-radius:2px;transform-origin:center}
+#harp i.hit{animation:vib .5s}@keyframes vib{0%{transform:translateX(6px)}25%{transform:translateX(-5px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}100%{transform:none}}
+#drum{max-width:100%;background:#14131b;border-radius:8px;touch-action:none}
+#thm{position:relative;height:300px;background:radial-gradient(circle at 50% 100%,#2a2440,#14131b);border-radius:8px;touch-action:none;user-select:none;cursor:crosshair;overflow:hidden;max-width:640px;margin:0 auto}
+#sun{position:absolute;width:44px;height:44px;border-radius:50%;background:var(--rd);border:6px solid var(--cr);box-shadow:0 0 0 6px #111,0 0 20px 4px rgba(235,28,48,.4);left:50%;top:60%;transform:translate(-50%,-50%);transition:box-shadow .1s}
+.more{max-width:960px;margin:20px auto 0;padding:0 20px}.more h3{font-weight:400;font-size:28px;margin:0}.more p{color:var(--li);margin:2px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+figure{margin:0}figure img{width:100%;border-radius:8px;display:block}figcaption b{display:block;font-weight:400;font-size:22px;margin-top:6px}figcaption span{color:#bdb5a0;font-size:15px}
+footer{max-width:960px;margin:40px auto;padding:0 20px;color:#8d86a6;font-size:14px}
+#gate{position:fixed;inset:0;background:rgba(17,16,22,.85);display:flex;align-items:center;justify-content:center;font-size:26px;cursor:pointer;z-index:9}
+.lang{position:fixed;top:14px;right:14px;display:flex;gap:6px;z-index:5;background:rgba(17,16,22,.7);padding:4px;border-radius:99px}
+.hero0{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;background:radial-gradient(circle at 50% 40%,#241f38,#111016 70%)}
+.hero0 .logo{width:min(900px,92vw)}.slogan{font-size:34px;margin:10px 0 0;color:var(--li)}.tag{margin:0 0 28px;color:#bdb5a0}
+.enter{border:2px solid var(--rd);color:var(--cr);padding:8px 26px;border-radius:99px;text-decoration:none;font-size:20px}.enter:hover{background:var(--rd)}
+.about{max-width:700px;margin:0 auto;padding:60px 20px 20px}.about h2{font-weight:400;font-size:34px;margin:0 0 10px;color:var(--rd)}.about p{font-size:20px;margin:0 0 14px}
+</style></head><body>
+<div id="gate" data-en="tap to start sound" data-ko="눌러서 소리 켜기"></div>
+<div class="lang"><button data-l="en" class="on">EN</button><button data-l="ko">한국어</button></div>
+<section class="hero0"><img class="logo" src="img/logo_cream.png" alt="pityplanet">
+<p class="slogan" data-en="pity, but go" data-ko="pity, but go"></p>
+<p class="tag" data-en="a tiny planet, one black cat, one red sun" data-ko="작은 행성 하나, 검은 고양이 한 마리, 빨간 해 하나"></p>
+<a class="enter" href="#about" data-en="come in" data-ko="들어가기"></a></section>
+<section class="about" id="about"><h2 data-en="About" data-ko="소개"></h2>
+<p data-en="pityplanet is a tiny planet with one black cat on it. The cat's tail ends in a red reel, and that reel is the only sun there is." data-ko="pityplanet은 검은 고양이 한 마리가 사는 작은 행성이에요. 꼬리 끝의 빨간 릴이 이 행성의 하나뿐인 해예요."></p>
+<p data-en="Things on the planet make noise. Eight of them are here: found, built, or just left lying around. Four of them work on this page. Try them." data-ko="이 행성의 물건들은 소리가 나요. 여덟 개가 여기 있어요. 주워 온 것, 만든 것, 그냥 굴러다니던 것. 네 개는 이 페이지에서 직접 칠 수 있어요. 한번 쳐보세요."></p></section>
+<p class="sub" data-en="Eight things from the planet that make noise. Four of them work here." data-ko="행성에서 온 소리 나는 물건 여덟 개. 여기서 네 개는 직접 칠 수 있어요."></p>
+<nav class="tabs"><button class="tab" data-t="1"><span class="n">No.2</span> <span data-en="Ring Piano" data-ko="고리 피아노"></span></button><button class="tab" data-t="2"><span class="n">No.3</span> <span data-en="Tail Harp" data-ko="꼬리 하프"></span></button><button class="tab" data-t="3"><span class="n">No.4</span> <span data-en="Moon Drum" data-ko="달 북"></span></button><button class="tab" data-t="0"><span class="n">No.1</span> <span data-en="Sun Theremin" data-ko="해 테레민"></span></button></nav>
+<section class="panel" id="p1"><img class="hero" src="img/i2_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Ring Piano" data-ko="고리 피아노"></h2><p data-en="A small planet with a ring and nine tines on top. The ring is where you hang your thumbs when they get tired." data-ko="고리 달린 작은 행성 위에 쇠막대가 아홉 개. 고리는 엄지가 지칠 때 걸어두는 데예요."></p></div>
+<div class="play"><div id="piano"></div><p class="hint" data-en="Keys A S D F G H J K L, or tap the tines." data-ko="키보드 A S D F G H J K L, 또는 막대를 눌러요."></p></div></section><section class="panel" id="p2"><img class="hero" src="img/i3_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Tail Harp" data-ko="꼬리 하프"></h2><p data-en="Ten tape strings stretched inside a tail. Strum slowly. The cat feels it at the other end." data-ko="꼬리 안쪽에 테이프 줄이 열 개. 천천히 쓸어보세요. 반대쪽 끝에서 고양이가 느껴요."></p></div>
+<div class="play"><div id="harp"></div><p class="hint" data-en="Drag across the strings, or keys 1 to 0." data-ko="줄 위로 쓸어요. 키보드 1~0도 돼요."></p></div></section><section class="panel" id="p3"><img class="hero" src="img/i4_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Moon Drum" data-ko="달 북"></h2><p data-en="Craters on the skin, ten triangle ears round the rim. The middle is low, the edge is high. You can also sit on it." data-ko="가죽에는 크레이터, 테두리에는 세모 귀 열 개. 가운데는 낮고 가장자리는 높아요. 위에 앉아도 돼요."></p></div>
+<div class="play"><canvas id="drum" width="640" height="420"></canvas><p class="hint" data-en="Tap the skin. Middle is low, edge is high. Space bar works too." data-ko="가죽을 두드려요. 가운데는 낮고 가장자리는 높아요. 스페이스바도 돼요."></p></div></section><section class="panel" id="p0"><img class="hero" src="img/i1_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Sun Theremin" data-ko="해 테레민"></h2><p data-en="Wave a hand near the pole. The red reel is the sun, so it gets a little brighter when you come close." data-ko="막대 옆에서 손을 흔들어요. 빨간 릴이 해라서, 가까이 가면 조금 밝아져요."></p></div>
+<div class="play"><div id="thm"><div id="sun"></div></div><p class="hint" data-en="Hold and move. Left to right is pitch, up is louder." data-ko="누른 채 움직여요. 왼쪽에서 오른쪽은 음높이, 위쪽은 큰 소리."></p></div></section>
+<div class="more"><h3 data-en="The rest of the shelf" data-ko="나머지 선반"></h3><p data-en="These four are not playable yet. The cat says they are working on it." data-ko="이 네 개는 아직 칠 수 없어요. 고양이는 작업 중이라고 해요."></p><div class="grid"><figure><img loading="lazy" src="img/i5_s2.jpg"><figcaption><b data-en="Ear Horn" data-ko="귀 나팔"></b><span data-en="A triangle bell on a bent neck. It plays nothing. It only brings far sounds closer." data-ko="목이 휜 세모 나팔. 소리를 내진 않아요. 먼 소리를 가까이 데려올 뿐이에요."></span></figcaption></figure><figure><img loading="lazy" src="img/i6_s1.jpg"><figcaption><b data-en="Sun Crank" data-ko="해 크랭크"></b><span data-en="Turn the red reel and tape comes out of the slot. Nobody has found the end yet." data-ko="빨간 릴을 돌리면 틈에서 테이프가 나와요. 끝을 찾은 사람은 아직 없어요."></span></figcaption></figure><figure><img loading="lazy" src="img/i7_s2.jpg"><figcaption><b data-en="Dot Chimes" data-ko="점 종"></b><span data-en="Five hanging dots, one of them red. They are the cat's eyes, only bigger and with opinions." data-ko="매달린 점 다섯 개, 하나는 빨강. 고양이 눈인데 더 크고 할 말이 많아요."></span></figcaption></figure><figure><img loading="lazy" src="img/i8_s1.jpg"><figcaption><b data-en="Orbit Gong" data-ko="궤도 징"></b><span data-en="Hit the sun. A small lilac moon goes around once and forgets why." data-ko="해를 치면 작은 보라색 달이 한 바퀴 돌고, 왜 돌았는지는 잊어요."></span></figcaption></figure></div></div>
+<footer data-en="@pityplanet. Hand drawings by pengpt. Font: MiraeroNormal © 2016 Damheo Lee, MIT License." data-ko="@pityplanet. 손그림은 pengpt. 글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License."></footer>
+<script>
+let L=localStorage.pl||((navigator.language||'').startsWith('ko')?'ko':'en');
+function setL(l){L=l;localStorage.pl=l;document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l))}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));setL(L);
+const AC=new (window.AudioContext||window.webkitAudioContext)();
+document.getElementById('gate').onclick=e=>{AC.resume();e.currentTarget.remove()};
+document.addEventListener('pointerdown',()=>AC.resume());
+const out=AC.createGain();out.gain.value=.7;const comp=AC.createDynamicsCompressor();out.connect(comp);comp.connect(AC.destination);
+function env(g,t,a,d,peak){g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(peak,t+a);g.gain.exponentialRampToValueAtTime(.0001,t+d)}
+// tabs
+const tabs=[...document.querySelectorAll('.tab')],panels=[...document.querySelectorAll('.panel')];
+function show(i){tabs.forEach(t=>t.classList.toggle('on',+t.dataset.t==i));panels.forEach(p=>p.classList.toggle('on',p.id=='p'+i));cur=i}
+let cur=1;tabs.forEach(t=>t.onclick=()=>show(+t.dataset.t));show(1);
+// piano
+const pf=[261.63,293.66,329.63,392,440,523.25,587.33,659.25,783.99],pk='asdfghjkl'.split('');
+function kal(f){const t=AC.currentTime;for(const [m,d,p] of [[1,1.8,.5],[5.4,.18,.12],[2,.6,.12]]){const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f*m;env(g,t,.003,d,p);o.connect(g);g.connect(out);o.start(t);o.stop(t+d+.1)}}
+const pn=document.getElementById('piano');
+pf.forEach((f,i)=>{const d=document.createElement('div');d.className='t'+(i==4?' mid':'');d.style.height=(120+ (4-Math.abs(i-4))*28)+'px';d.innerHTML='<b>'+pk[i].toUpperCase()+'</b>';
+ const hit=()=>{kal(f);d.classList.add('hit');setTimeout(()=>d.classList.remove('hit'),110)};d.onpointerdown=hit;d._h=hit;pn.appendChild(d)});
+// harp (karplus-strong buffers)
+const hf=[196,220,261.63,293.66,329.63,392,440,523.25,587.33,659.25],hb=[];
+hf.forEach(f=>{const sr=AC.sampleRate,N=Math.floor(sr*2.2),b=AC.createBuffer(1,N,sr),d=b.getChannelData(0),p=Math.round(sr/f),r=new Float32Array(p);for(let i=0;i<p;i++)r[i]=Math.random()*2-1;for(let i=0;i<N;i++){const j=i%p,k=(i+1)%p;d[i]=r[j];r[j]=.4985*(r[j]+r[k])}hb.push(b)});
+const hg=document.getElementById('harp'),hs=[];
+hf.forEach((f,i)=>{const s=document.createElement('i');s.style.left=(8+i*(84/9))+'%';hg.appendChild(s);hs.push(s)});
+function pluck(i){const s=AC.createBufferSource(),g=AC.createGain();s.buffer=hb[i];g.gain.value=.6;s.connect(g);g.connect(out);s.start();hs[i].classList.remove('hit');void hs[i].offsetWidth;hs[i].classList.add('hit')}
+let lastS=-1,hd=false;
+function hpos(e){const r=hg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100;let b=-1,bd=99;hs.forEach((s,i)=>{const dd=Math.abs(8+i*(84/9)-x);if(dd<bd){bd=dd;b=i}});return bd<4.5?b:-1}
+hg.onpointerdown=e=>{hd=true;hg.setPointerCapture(e.pointerId);const i=hpos(e);lastS=i;if(i>=0)pluck(i)};
+hg.onpointermove=e=>{if(!hd)return;const i=hpos(e);if(i>=0&&i!=lastS)pluck(i);if(i>=0)lastS=i};
+hg.onpointerup=()=>{hd=false;lastS=-1};
+// drum
+const dc=document.getElementById('drum'),dx=dc.getContext('2d');let rip=[];
+function drum(r){const t=AC.currentTime,f=95+r*150,o=AC.createOscillator(),g=AC.createGain();o.frequency.setValueAtTime(f*1.8,t);o.frequency.exponentialRampToValueAtTime(f*.6,t+.25);env(g,t,.004,.55,.9);o.connect(g);g.connect(out);o.start(t);o.stop(t+.7);
+ const n=AC.createBufferSource(),nb=AC.createBuffer(1,AC.sampleRate*.1,AC.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;n.buffer=nb;const bp=AC.createBiquadFilter();bp.type='bandpass';bp.frequency.value=900+r*3000;const ng=AC.createGain();env(ng,t,.001,.09,.35*(.3+r));n.connect(bp);bp.connect(ng);ng.connect(out);n.start(t)}
+function dpos(e){const b=dc.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*640,y=(e.clientY-b.top)/b.height*420;return[x,y]}
+dc.onpointerdown=e=>{const[x,y]=dpos(e),cx=320,cy=210,rr=Math.min(1,Math.hypot((x-cx)/200,(y-cy)/150));drum(rr);rip.push({x,y,t:0})};
+function draw(){dx.clearRect(0,0,640,420);dx.fillStyle='#ece2c8';dx.beginPath();dx.ellipse(320,210,200,150,0,0,7);dx.fill();dx.lineWidth=14;dx.strokeStyle='#111016';dx.stroke();
+ dx.fillStyle='#bdb298';[[250,170,34],[400,230,48],[330,290,22],[280,250,16]].forEach(c=>{dx.beginPath();dx.ellipse(c[0],c[1],c[2],c[2]*.75,0,0,7);dx.fill()});
+ for(let a=0;a<10;a++){const th=a/10*6.283,x=320+Math.cos(th)*226,y=210+Math.sin(th)*172;dx.save();dx.translate(x,y);dx.rotate(th+1.57);dx.fillStyle='#c4b0f0';dx.beginPath();dx.moveTo(-9,0);dx.lineTo(9,0);dx.lineTo(0,-26);dx.fill();dx.restore()}
+ rip=rip.filter(r=>r.t<1);rip.forEach(r=>{r.t+=.03;dx.strokeStyle=`rgba(235,28,48,${1-r.t})`;dx.lineWidth=4;dx.beginPath();dx.arc(r.x,r.y,10+r.t*90,0,7);dx.stroke()});requestAnimationFrame(draw)}draw();
+// theremin
+const th=document.getElementById('thm'),sun=document.getElementById('sun');let to=null;
+function tstart(){const t=AC.currentTime,o=AC.createOscillator(),o2=AC.createOscillator(),g=AC.createGain(),lf=AC.createOscillator(),lg=AC.createGain();o.type='sine';o2.type='triangle';const g2=AC.createGain();g2.gain.value=.15;lf.frequency.value=5.2;lg.gain.value=4;lf.connect(lg);lg.connect(o.frequency);lg.connect(o2.frequency);g.gain.value=0;o.connect(g);o2.connect(g2);g2.connect(g);g.connect(out);o.start();o2.start();lf.start();to={o,o2,g,lf}}
+function tmove(e){const r=th.getBoundingClientRect(),x=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),y=Math.min(1,Math.max(0,(e.clientY-r.top)/r.height)),f=130*Math.pow(2,x*3.5),v=Math.pow(1-y,1.5)*.8;
+ to.o.frequency.setTargetAtTime(f,AC.currentTime,.03);to.o2.frequency.setTargetAtTime(f,AC.currentTime,.03);to.g.gain.setTargetAtTime(v,AC.currentTime,.05);
+ sun.style.left=x*100+'%';sun.style.top=y*100+'%';sun.style.boxShadow=`0 0 0 6px #111,0 0 ${10+v*60}px ${4+v*14}px rgba(235,28,48,${.3+v*.6})`}
+th.onpointerdown=e=>{th.setPointerCapture(e.pointerId);tstart();tmove(e)};th.onpointermove=e=>{if(to)tmove(e)};
+th.onpointerup=()=>{if(!to)return;to.g.gain.setTargetAtTime(0,AC.currentTime,.05);const k=to;setTimeout(()=>{k.o.stop();k.o2.stop();k.lf.stop()},400);to=null};
+// keys
+const down=new Set();
+addEventListener('keydown',e=>{if(e.repeat||e.metaKey||e.ctrlKey)return;const k=e.key.toLowerCase();AC.resume();
+ if(cur==1){const i=pk.indexOf(k);if(i>=0)pn.children[i]._h()}
+ else if(cur==2){const i='1234567890'.indexOf(k);if(i>=0)pluck(i)}
+ else if(cur==3&&k==' '){e.preventDefault();drum(0);rip.push({x:320,y:210,t:0})}});
+</script></body></html>
