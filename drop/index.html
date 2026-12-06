@@ -47,4 +47,4 @@ function render(){var u=UI[LANG];document.documentElement.lang=LANG;document.tit
 document.addEventListener("click",function(e){var t=e.target;if(t.dataset&&t.dataset.p){var m=document.getElementById("m_"+t.dataset.p);m.src=t.src;[].forEach.call(t.parentNode.children,function(x){x.className=""});t.className="on"}});
 lg.onclick=function(){LANG=LANG=="ko"?"en":"ko";localStorage.setItem("pp_lang",LANG);render()};
 render();
-</script></body></html>
+</script><script src="../brand/nav.js" data-base="../"></script></body></html>
