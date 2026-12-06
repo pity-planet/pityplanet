@@ -2,71 +2,91 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <title>pityplanet / escape.exe</title>
-<style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
+<style>
+@font-face{font-family:"Miraero";src:url("../fonts/MiraeroNormal.woff2") format("woff2");font-display:swap}
 :root{--ink:#111;--cream:#f3ead8;--red:#e8322b;--lilac:#b9a4e6}
 *{box-sizing:border-box}
-body{margin:0;background:#0a0a0a;color:var(--cream);font:15px/1.55 'Miraero',monospace}
-#app{max-width:760px;margin:0 auto;padding:12px}
+body{margin:0;background:#0a0a0a;color:var(--cream);font:16px/1.55 "Miraero","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+#app{max-width:860px;margin:0 auto;padding:10px}
 #bar{display:flex;gap:10px;align-items:center;justify-content:space-between;border:2px solid var(--cream);padding:6px 10px;flex-wrap:wrap}
-#bar b{color:var(--red)} .pips{letter-spacing:2px;color:var(--lilac)}
+#bar b{color:var(--red)} .pips{letter-spacing:2px;color:var(--lilac);font-size:13px}
 button{font:inherit;background:var(--ink);color:var(--cream);border:2px solid var(--cream);padding:6px 12px;cursor:pointer;margin:3px 3px 3px 0}
-button:hover:not(:disabled){background:var(--cream);color:var(--ink)}
+button:hover:not(:disabled),button:focus{background:var(--cream);color:var(--ink);outline:none}
 button:disabled{opacity:.35;cursor:default}
-button.red{border-color:var(--red);color:var(--red)} button.red:hover:not(:disabled){background:var(--red);color:var(--ink)}
-button.lil{border-color:var(--lilac);color:var(--lilac)} button.lil:hover:not(:disabled){background:var(--lilac);color:var(--ink)}
-#main{display:flex;gap:12px;margin-top:12px;align-items:flex-start}
-#catbox{width:150px;flex:none;text-align:center}
-#cat{width:128px;height:128px;image-rendering:pixelated;background:#161616;border:2px solid var(--cream)}
-#bubble{margin-top:6px;font-size:13px;min-height:60px;border:2px dashed var(--lilac);padding:4px 6px;text-align:left}
-#stage{flex:1;min-width:0;border:2px solid var(--cream);padding:12px;min-height:340px}
-h2{font-family:'Miraero',sans-serif;margin:.2em 0;font-weight:700;color:var(--lilac)}
+button.red{border-color:var(--red);color:var(--red)} button.red:hover:not(:disabled),button.red:focus{background:var(--red);color:var(--ink)}
+button.lil{border-color:var(--lilac);color:var(--lilac)} button.lil:hover:not(:disabled),button.lil:focus{background:var(--lilac);color:var(--ink)}
+#main{display:flex;gap:10px;margin-top:10px;align-items:flex-start}
+#catbox{width:140px;flex:none;text-align:center}
+#cat{width:112px;height:112px;image-rendering:pixelated;background:#161616;border:2px solid var(--cream)}
+#bubble{margin-top:6px;font-size:13px;min-height:64px;border:2px dashed var(--lilac);padding:4px 6px;text-align:left}
+#wrap{flex:1;min-width:0;position:relative;border:2px solid var(--cream);background:#000}
+#view{display:block;width:100%;image-rendering:pixelated;aspect-ratio:320/192}
+#title{padding:14px}
+h2{font-family:inherit;margin:.2em 0;font-weight:700;color:var(--lilac)}
 pre{margin:0;white-space:pre-wrap}
-.term{background:#000;border:2px solid var(--lilac);padding:8px;height:210px;overflow:auto;white-space:pre-wrap}
-.term .me{color:var(--lilac)} .term .err{color:var(--red)}
-input[type=text],textarea{font:inherit;background:#000;color:var(--cream);border:2px solid var(--cream);padding:6px;width:100%}
+#toast{position:absolute;top:6px;left:6px;right:6px;text-align:center;background:rgba(0,0,0,.85);border:2px solid var(--lilac);padding:4px 8px;font-size:13px;display:none;pointer-events:none}
+#dlg{position:absolute;left:6px;right:6px;bottom:6px;background:#000;border:2px solid var(--cream);padding:8px 10px;display:none;font-size:14px}
+#dlg .ch{display:block;margin:2px 0;padding:1px 6px}
+#dlg .ch.sel{background:var(--cream);color:var(--ink)}
+#dlg .nx{float:right;color:var(--lilac)}
+#panel{position:absolute;inset:8px;background:rgba(0,0,0,.96);border:2px solid var(--lilac);padding:10px;display:none;overflow:auto}
 .frag{display:block;width:100%;text-align:left}
 .slot{border:2px dashed var(--lilac);min-height:34px;padding:4px 8px;margin:4px 0}
 .dial{display:inline-flex;flex-direction:column;align-items:center;margin-right:10px}
-.dial .n{font-size:34px;border:2px solid var(--cream);width:54px;text-align:center;background:#000}
-.pads{display:grid;grid-template-columns:repeat(2,96px);gap:8px;margin:8px 0}
-.pad{height:78px;font-size:30px;border-width:3px;margin:0}
-.pad.on{background:var(--cream)!important;color:var(--ink)!important}
+.dial .n{font-size:32px;border:2px solid var(--cream);width:50px;text-align:center;background:#000}
+.dial.sel .n{border-color:var(--red);color:var(--red)}
+input[type=text],textarea{font:inherit;background:#000;color:var(--cream);border:2px solid var(--cream);padding:6px;width:100%}
 .msg{min-height:24px;color:var(--lilac);margin:6px 0}
 .small{font-size:12px;opacity:.75}
+#pad{display:none;margin-top:8px;justify-content:space-between;align-items:center;user-select:none}
+#pad .dp{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,46px);gap:4px}
+#pad button{margin:0;padding:0;height:100%;font-size:20px}
+@media(pointer:coarse){#pad{display:flex}}
 #pc{max-width:100%;image-rendering:pixelated;border:2px solid var(--cream)}
-@media(max-width:560px){#main{flex-direction:column}#catbox{width:100%;display:flex;gap:8px;text-align:left}#bubble{flex:1;margin:0}}
+@media(max-width:600px){#main{flex-direction:column}#catbox{width:100%;display:flex;gap:8px;text-align:left}#bubble{flex:1;margin:0}}
 </style>
 </head>
 <body>
 <div id="app">
   <div id="bar">
-    <span><img src="../art/t_pityplanet_cream.svg" alt="pityplanet" style="height:22px;vertical-align:middle"> <img src="../art/t_escape_lilac.svg" alt="escape" style="height:22px;vertical-align:middle"></span>
+    <span>pityplanet/<b>escape.exe</b></span>
     <span id="room">—</span>
     <span class="pips" id="pips"></span>
     <span id="timer">12:00</span>
-    <button id="hintbtn" disabled>힌트 (-20초)</button>
+    <button id="langbtn">EN</button><button id="hintbtn" disabled>힌트 (-20초)</button>
   </div>
   <div id="main">
     <div id="catbox"><canvas id="cat" width="64" height="64"></canvas><div id="bubble"></div></div>
-    <div id="stage"></div>
+    <div id="wrap">
+      <canvas id="view" width="320" height="192"></canvas>
+      <div id="title"></div>
+      <div id="toast"></div><div id="dlg"></div><div id="panel"></div>
+    </div>
   </div>
-  <p class="small">작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.</p>
+  <div id="pad">
+    <div class="dp"><span></span><button data-k="ArrowUp">▲</button><span></span><button data-k="ArrowLeft">◀</button><button data-k="ArrowDown">▼</button><button data-k="ArrowRight">▶</button></div>
+    <div><button data-k="Enter" class="red" id="padA" style="width:70px;height:60px">조사</button><button data-k="Escape" id="padB" style="width:60px;height:60px">닫기</button></div>
+  </div>
+  <p class="small" id="credit">Font: Miraero Normal © 2016 Damheo Lee, MIT License (../fonts/LICENSE-MiraeroNormal.txt)</p>
+  <p class="small" id="foot">방향키로 걷고 · 스페이스/엔터로 조사 · Esc로 닫기. 작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.</p>
 </div>
 <script>
 /* ============ constants & state ============ */
-const COL={ink:'#111111',cream:'#f3ead8',red:'#e8322b',lilac:'#b9a4e6'};
-const SAVE='pp_escape_v1';
+const COL={ink:'#111111',cream:'#f3ead8',red:'#e8322b',lilac:'#b9a4e6',green:'#9ad0a0',mid:'#7a7468'};
+const SAVE='pp_escape_v2';
 const GUEST_REPO='pity-planet/pityplanet';
-const ART_BASE='art/';           // art/cat_<mood>.png 를 넣으면 그려진 고양이 대신 손그림으로 교체됨 (README 참고)
+const ART_BASE='art/';
 const MOODS=['dot','wide','happy','sleepy','sad','side'];
 const params=new URLSearchParams(location.search);
 const LIMIT=+(params.get('t')||720);
-const EXTRA_COST=15, HINT_COST=20;
+const HINT_COST=20;
 const $=s=>document.querySelector(s);
-const G={name:'',room:0,cur:0,trust:0,hints:0,t0:0,penalty:0,flags:{},ended:false,started:false,
-         tape:[],dial:[0,0,0,0],seq:[],round:0,input:[],playing:false,hintLevel:0,mood:'dot',ending:null};
+const TS=16,MW=20,MH=12;
+const G={name:'',room:0,cur:0,trust:0,hints:0,t0:0,penalty:0,flags:{},ended:false,started:false,mode:'title',
+  px:2,py:6,face:'right',trail:[],cx:1,cy:6,frags:[],tape:[],dial:[0,0,0,0],seq:[],round:0,input:[],playing:false,
+  hintLevel:0,mood:'dot',ending:null,lit:-1,R:null,doorOpen:false};
 window.G=G;
 function load(){try{return JSON.parse(localStorage.getItem(SAVE))||{}}catch(e){return{}}}
 function store(o){try{localStorage.setItem(SAVE,JSON.stringify(o))}catch(e){}}
@@ -75,7 +95,112 @@ const fmt=s=>{s=Math.ceil(s);return String(Math.floor(s/60)).padStart(2,'0')+':'
 function once(k,fn){if(G.flags[k])return false;G.flags[k]=1;fn();return true}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 
-/* ============ cat drawing (swappable art) ============ */
+/* ============ i18n: Korean is the source text, English is applied by dictionary ============ */
+let LANG=(params.get('lang')||(function(){try{return localStorage.getItem('pp_lang')}catch(e){return null}})()||'ko')==='en'?'en':'ko';
+const EN=(a=>{const o={};for(let i=0;i<a.length;i+=2)o[a[i]]=a[i+1];return o})([
+`아주 작은 행성의 잠긴 방에서 눈을 뜹니다. 해가 꺼져 있고, 빨간 릴이 없어졌어요.`,`You wake up in a locked room on a very small planet. The sun is off, and a red reel is missing.`,
+`방향키로 걸어 다니며 물건을 조사하고, 퍼즐을 풀어 방 다섯 개를 지나가세요. 약 10분. 고양이가 따라다닙니다. 선택이 결말을 바꿉니다.`,`Walk with the arrow keys, examine things, solve puzzles and pass through five rooms. About 10 minutes. A cat follows you. Your choices change the ending.`,
+`엽서에 적을 이름:`,`Name for the postcard:`,`이름`,`name`,`눈을 뜬다`,`wake up`,`본 엔딩:`,`Endings found:`,
+`방명록`,`Guestbook`,`엽서 저장 (png)`,`save postcard (png)`,`다시 하기`,`play again`,`여기에 남기기`,`post here`,`pityplanet 에 보내기`,`send to pityplanet`,
+`고양이에게(그리고 우리에게) 한 줄 남겨 주세요`,`leave a line for the cat (and for us)`,
+`벽에 붙은 쪽지:`,`A note stuck to the wall:`,`"열쇠 = 꼬리 끝에 달린 동그랗고 빨간 것.`,`"KEY = the round red thing at the end of a tail.`,`영어로 4글자. 한글로는 2글자. 터미널에 입력할 것."`,`4 letters in English. 2 in Korean. Type it into the terminal."`,
+`고양이 그림 밑에 낙서가 있다.`,`There is scribbling under the cat drawing.`,`"귀 둘, 눈 둘, 릴 하나, 다리 둘."`,`"Two ears, two eyes, one reel, two legs."`,
+`일기장을 펼친다.`,`You open the diary.`,`"1일차: 나는 작다. 행성도 작다. 괜찮다."`,`"Day 1: I am small. The planet is small. It's fine."`,`"2일차: 릴을 떨어뜨렸다. 기계 속으로 굴러갔다."`,`"Day 2: I dropped the reel. It rolled into the machine."`,
+`"3일차: 슬플 때는 나를 센다. 귀 2, 눈 2, 릴 1, 다리 2."`,`"Day 3: When I'm sad I count myself. Ears 2, eyes 2, reel 1, legs 2."`,`"4일차: 누가 깨어나고 있다. 다정하게 대하자."`,`"Day 4: Someone is waking up. Be nice."`,
+`...내 일기 읽었네.`,`...you read my diary.`,`호기심 +1`,`curious +1`,`신뢰 +1`,`trust +1`,`신뢰 -1`,`trust -1`,
+`빈 상자. 안에는 먼지와 털 한 가닥.`,`An empty box. Dust and one strand of fur inside.`,`작은 화분. 이 행성엔 식물도 작다.`,`A small pot. Even the plants are small on this planet.`,
+`터미널`,`Terminal`,`[ok] 전원`,`[ok] power`,`[ok] 귀: 2`,`[ok] ears: 2`,`[!!] 해: OFF`,`[!!] sun: OFF`,`[!!] 열쇠: 없음`,`[!!] key: missing`,`[..] 단어를 기다리는 중`,`[..] waiting for a word`,
+`열쇠 단어:`,`Key word:`,`입력 후 엔터`,`type, then enter`,`닫기 (Esc)`,`close (Esc)`,`닫기`,`close`,`[ok] 릴 확인. 문이 열린다...`,`[ok] reel accepted. The door unlocks...`,`오른쪽 문이 열렸다`,`The door on the right opened`,`(없음)`,`(none)`,`므르!`,`mrr!`,
+`테이프 기계. 조각을 끼울 칸이 다섯 개 있다.`,`A tape machine. It has five slots for pieces.`,`방 안을 돌아다니며 흩어진 테이프를 더 주워 오자.`,`Let's walk around and pick up the scattered tapes.`,
+`...대부분은 거기까지 안 가는데.`,`...most people don't go that far back.`,`화분 뒤에 숨은 테이프 한 조각을 되감아 듣는다.`,`You rewind a tape piece hidden behind the pot.`,`"...행성이 생기기 전에 웅웅 소리가 있었다. 어둠 속에서 갸르릉거리는 소리 같다."`,`"...before the planet there was a hum. Like purring in the dark."`,
+`테이프 상자. 텅 비었다. 조각들은 방 곳곳에 흩어졌다.`,`A tape box. Empty. The pieces are scattered around the room.`,`쌓인 낡은 테이프. 전부 같은 이야기의 같은 부분만 녹음돼 있다.`,`Stacked old tapes. They all hold the same part of the same story.`,
+`옛날에 작은 행성이 있었어`,`once there was a small planet`,`해가 하나 있었지`,`it had one sun`,`해는 빨간 릴이었어`,`the sun was a red reel`,`고양이가 그걸 떨어뜨렸어`,`a cat dropped it`,`그리고 어둠이 들어왔어`,`and the dark came in`,
+`테이프 기계`,`Tape machine`,`이야기 순서대로 놓고 재생하세요.`,`Put them in story order, then press play.`,`(비어 있음)`,`(empty)`,`재생`,`play`,`비우기`,`clear`,
+`테이프가 깨끗하게 재생된다. 기계가 딸깍 열린다.`,`The tape plays clean. The machine clicks open.`,`치지직. 그런 이야기가 아니었다.`,`Static. That's not how the story went.`,`...그게 이야기야.`,`...that's the story.`,`아니야, 행성에서 시작했어.`,`no, it started with the planet.`,
+`고리 다이얼`,`Ring dial`,`◀▶ 칸 선택 · ▲▼ 숫자 · 엔터 돌리기`,`◀▶ select · ▲▼ number · enter to turn`,`돌린다`,`turn`,`딸깍. 고리 문이 열린다.`,`Click. The ring door opens.`,`다이얼이 갈리는 소리. 틀린 숫자.`,`The dials grind. Wrong number.`,`나를 제대로 셌네.`,`you counted me right.`,`다시 세어 봐. 천천히.`,`count again. slowly.`,
+`벽화: 고양이 그림 옆에 숫자 칸이 네 개 있다.`,`A mural: four number boxes next to a cat drawing.`,`"귀 ▢ 눈 ▢ 릴 ▢ 다리 ▢"`,`"ears ▢ eyes ▢ reel ▢ legs ▢"`,`...고양이를 세어 보면 될 것 같다.`,`...maybe counting the cat will do.`,
+`...그거 읽지 마.`,`...don't read that.`,`헐거운 벽돌을 빼 보니 안쪽에 긁은 글씨가 있다.`,`You pull out a loose brick. Something is scratched on the inside.`,`"행성이 둥근 건 고양이가 둥글게 말고 자기 때문이다."`,`"The planet is round because the cat sleeps curled up."`,
+`고리 행성 무늬 화분.`,`A pot with a ringed-planet pattern.`,`상자. 안에 낡은 다이얼 손잡이가 가득하다.`,`A box full of old dial knobs.`,
+`라디오가 지직거린다.`,`The radio crackles.`,`발판 네 개가 바닥에서 번쩍일 거야. 같은 순서로 밟아 봐.`,`Four floor pads will flash. Step on them in the same order.`,
+`...그거 내 목소리야.`,`...that's my voice.`,`삐 소리 사이의 잡음에 귀를 기울인다.`,`You listen to the noise between the beeps.`,`"...거기 누구 있어?" 아주 작은 목소리. 고양이 목소리 같다.`,`"...is anyone there?" A tiny voice. It sounds like the cat.`,
+`안테나 부품 상자.`,`A box of antenna parts.`,`안테나 옆에서도 화분은 자란다.`,`Even next to the antenna, the pot grows.`,
+`당신 차례. 같은 순서로 발판을 밟으세요.`,`Your turn. Step on the pads in the same order.`,`틀린 삐. 라디오에서 다시 들으세요.`,`Wrong beep. Listen again at the radio.`,`거의 맞았어! 다시.`,`almost! again.`,
+`라디오가 조용해진다. 문이 열린다.`,`The radio goes quiet. The door opens.`,`...좋았어.`,`...that was nice.`,
+`어두울 때 그린 거야.`,`i drew that when it was dark.`,`크레용으로 그린 해 그림. 얼굴이 있다.`,`A sun drawn in crayon. It has a face.`,`그 옆에 낡은 테이프들, 닳은 방석들.`,`Next to it, old tapes and worn cushions.`,
+`...조금만 더 있다 갈래?`,`...stay a bit longer?`,`아주 큰 방석에 앉아 본다. 고양이가 옆으로 와서 기댄다. 따뜻하다.`,`You sit on the huge cushion. The cat comes over and leans on you. Warm.`,
+`쌓인 테이프. 맨 위에 "다시 켜지면 같이 듣기"라고 적혀 있다.`,`Stacked tapes. On top it says "when it turns on again, listen together".`,
+`기계 속에서 빨간 릴이 빛난다. 어떻게 할까?`,`The red reel glows inside the machine. What do you do?`,`릴을 돌려준다`,`give the reel back`,`릴을 가진다`,`keep the reel`,`기다린다`,`wait`,`꼬리를 따라 어둠 속으로`,`follow the tail into the dark`,`아직 정하지 않는다`,`not yet`,
+`고양이가 당신을 올려다본다.`,`The cat looks up at you.`,`쓰다듬는다`,`pet it`,`말을 건다`,`talk to it`,`밀친다`,`push it away`,`그만둔다`,`never mind`,
+`므르르...`,`mrrr...`,`...! 므르.`,`...! mrr.`,`...!!`,`...!!`,`고양이가 이미 충분히 쓰다듬어졌다는 얼굴이다.`,`The cat looks like it has been petted enough.`,`(고양이는 말이 없다)`,`(the cat says nothing)`,`고양이가 멀찍이 떨어져 앉는다.`,`The cat sits far away.`,
+`문이 잠겨 있다.`,`The door is locked.`,`주변을 조사하고 퍼즐을 풀어 보자.`,`Let's look around and solve the puzzle.`,
+`...안녕?`,`...hi?`,`...므르?`,`...mrr?`,`테이프 들려? 내가 제일 좋아하는 거야.`,`can you hear the tape? it's my favorite.`,`오래된 테이프야. 내가 만든 것 같아.`,`it's an old tape. i think i made it.`,`조용히 해 줘.`,`quiet, please.`,
+`다이얼이 널 좋아하나 봐.`,`the dial likes you.`,`나를 세어 봐. 내가 답이야.`,`count me. i'm the answer.`,`너 좀 거칠다.`,`you're a bit rough.`,`누가 부르고 있어. 다정한 사람이면 좋겠다.`,`someone is calling. i hope they're kind.`,`삐. 삐. 나 삐 소리 좋아해.`,`beep. beep. i like beeps.`,`여기 너무 시끄러워.`,`it's too loud here.`,
+`여기까지 와 줬구나. 고마워.`,`you came all this way. thank you.`,`방을 찾았네. 이제 어떡할래?`,`you found the room. what now?`,`가져가도 돼. 말리지 않을게.`,`you can take it. i won't stop you.`,
+`부팅`,`Boot`,`테이프`,`Tape`,`고리`,`Ring`,`신호`,`Signal`,`고양이`,`Cat`,`끝`,`the end`,`힌트 (-20초)`,`hint (-20s)`,
+`벽의 쪽지와 책장의 일기를 조사해 보세요. 터미널은 위쪽 가운데에 있어요.`,`Examine the wall note and the diary on the shelf. The terminal is at the top center.`,
+`열쇠는 꼬리 끝에 달린 동그랗고 빨간 것. 터미널에 4글자 영어 단어를 입력해요.`,`The key is the round red thing at the end of a tail. Type a 4-letter English word into the terminal.`,`터미널에 reel (또는 릴) 을 입력하세요.`,`Type reel into the terminal.`,
+`방 곳곳에 테이프 조각 다섯 개가 떨어져 있어요. 걸어서 주워 보세요.`,`Five tape pieces lie around the room. Walk over them to pick them up.`,`다 줍고 위쪽 기계를 조사해 이야기 순서대로 놓으세요.`,`Once you have all five, examine the machine at the top and put them in story order.`,`순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠`,`Order: planet / sun / reel / cat dropped it / dark`,
+`벽화와 자기 옆을 따라다니는 고양이를 세어 보세요.`,`Count the cat in the mural and the one following you.`,`귀, 눈, 릴, 다리 순서예요.`,`Ears, eyes, reel, legs, in that order.`,`2 2 1 2`,`2 2 1 2`,
+`라디오를 조사하면 바닥 발판 네 개가 순서대로 빛나요.`,`Examine the radio and four floor pads light up in order.`,`같은 순서로 발판 위를 걸어가세요. 라운드마다 하나씩 길어져요.`,`Walk onto the pads in the same order. Each round adds one.`,`꼼수는 없어요. 천천히 보고 따라 걸으세요.`,`No tricks. Watch slowly and walk it.`,
+`여기엔 틀린 선택이 없어요. 방을 둘러보고 고양이와 이야기해 보세요.`,`There are no wrong choices here. Look around and talk to the cat.`,`호기심이 많으면 숨은 선택지가 나와요 (호기심 ◆◆◆◆).`,`If you're curious enough, a hidden choice appears (curious ◆◆◆◆).`,`다정하고 호기심 많게 굴고 릴을 돌려주면 가장 환한 결말이에요.`,`Be kind and curious, give the reel back, and you get the brightest ending.`,
+`첫 빛`,`First Light`,`느린 새벽`,`Slow Dawn`,`밤샘 근무`,`Night Shift`,`도둑`,`Thief`,`머무르기`,`Stay`,`행성의 뒷면`,`Underside`,`일식`,`Eclipse`,
+`해가 켜졌다.`,`The sun came on.`,`삐뚤빼뚤한 해돋이.`,`A crooked sunrise.`,`어둠이 따뜻해.`,`The dark is warm.`,`차가운 쪽.`,`The cold side.`,`아무 일도 없었다. 좋았다.`,`Nothing happened. It was nice.`,`행성에는 뒷면이 있다.`,`The planet has a back.`,`시간이 다 됐다.`,`Time ran out.`,
+`빨간 릴을 꼬리 끝에 다시 달아 준다.`,`You put the red reel back on the tail.`,`딸깍, 해가 켜진다. 크림색 빛이 작은 행성 전체에 퍼진다.`,`Click, the sun comes on. Cream light spreads across the whole little planet.`,`고양이가 천천히 눈을 깜빡인다. 고맙다는 뜻이다.`,`The cat blinks slowly. It means thank you.`,
+`릴은 돌려줬지만, 이 행성을 제대로 둘러보지는 않았다.`,`You returned the reel, but never really looked around this planet.`,`해가 느릿느릿, 조금 삐딱하게 떠오른다.`,`The sun rises slowly, a little crooked.`,`"다음엔 둘러봐 줘." 고양이가 말한다.`,`"Look around next time," says the cat.`,
+`릴을 가진 채 그대로 있는다. 고양이가 옆에서 몸을 만다.`,`You keep the reel and stay. The cat curls up beside you.`,`행성은 어두운 채로, 따뜻하다.`,`The planet stays dark, and warm.`,`둘은 반짝이는 작은 것들로 자기들만의 빛을 만든다.`,`The two of you make your own light from small shiny things.`,
+`릴을 주머니에 넣자 문이 열린다.`,`You pocket the reel and the door opens.`,`밖은 춥고, 행성은 어둡다.`,`Outside it's cold, and the planet is dark.`,`뒤에서 아주 작은 고양이가 지켜본다. 따라오지는 않는다.`,`Behind you a very small cat watches. It doesn't follow.`,
+`앉는다. 고양이도 앉는다.`,`You sit. The cat sits.`,`한참 동안 아무 일도 일어나지 않는다.`,`For a long while nothing happens.`,`그러다 릴이 저절로 아주 조금 돈다.`,`Then the reel turns by itself, just a little.`,
+`꼬리를 따라 행성 뒤쪽 어둠으로 들어간다.`,`You follow the tail into the dark behind the planet.`,`두 번째 해가 있다. 빨갛지 않고 라일락색이다.`,`There is a second sun. It isn't red. It's lilac.`,`"뒷면을 찾았네." 고양이가 돌아보며 말한다.`,`"You found the back," says the cat, looking over.`,
+`타이머가 0이 된다.`,`The timer hits zero.`,`행성이 자기 그림자 속으로 미끄러진다.`,`The planet slides into its own shadow.`,`고양이의 눈만 불빛이다. "다시 할래?" 고양이가 묻는다.`,`The cat's eyes are the only lights. "Again?" it asks.`,
+`므르.`,`mrr.`,`작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.`,`A small black cat lives on a small planet. The red reel at the end of its tail is the planet's sun.`
+]);
+const RANK={'빠름':'fast','보통':'steady','느림':'slow'};
+function trCore(c){
+  if(EN[c]!==undefined)return EN[c];
+  if(c.includes('\n'))return c.split('\n').map(trCore).join('\n');
+  let m;
+  if(m=c.match(/^방 (\d)\/5 · (.+)$/))return 'room '+m[1]+'/5 · '+trCore(m[2]);
+  if(m=c.match(/^테이프 조각 (\d)\/5: "(.+)"$/))return 'tape piece '+m[1]+'/5: "'+trCore(m[2])+'"';
+  if(m=c.match(/^힌트: (.+)$/))return 'hint: '+trCore(m[1]);
+  if(m=c.match(/^잘 보세요 — 라운드 (\d)\/3$/))return 'Watch closely — round '+m[1]+'/3';
+  if(m=c.match(/^좋아요! 라디오를 다시 조사해 더 긴 신호를 들으세요\. \((\d)\/3\)$/))return 'Good! Examine the radio again for a longer signal. ('+m[1]+'/3)';
+  if(m=c.match(/^지금 가진 조각: (\d)\/5$/))return 'Pieces so far: '+m[1]+'/5';
+  if(m=c.match(/^거부됨: (.*)\. 해는 계속 꺼져 있다\.$/))return 'denied: '+trCore(m[1])+'. The sun stays off.';
+  if(m=c.match(/^엔딩 · .+$/))return 'ENDING ·';
+  if(m=c.match(/^(.*) · 호기심 (-?\d+) · 신뢰 (-?\d+) · 힌트 (\d+) · 남은 시간 (\S+) \((.+)\)$/))return m[1]+' · curious '+m[2]+' · trust '+m[3]+' · hints '+m[4]+' · '+m[5]+' left ('+(RANK[m[6]]||m[6])+')';
+  if(c.includes(' · ')&&/[가-힣]/.test(c))return c.split(' · ').map(trStr).join(' · ');
+  return c;
+}
+function trStr(s){
+  if(!/[가-힣]/.test(s))return s;
+  const m=s.match(/^(\s*[▶■◆◇♥♡✕]*\s*)([\s\S]*?)(\s*)$/);
+  return m[1]+trCore(m[2])+m[3];
+}
+function tr(s){return LANG==='en'?trStr(s):s}
+function trNode(n){
+  if(n.nodeType===3){const v=trStr(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}
+  else if(n.nodeType===1){if(n.tagName==='SCRIPT'||n.tagName==='STYLE')return;
+    if(n.hasAttribute&&n.hasAttribute('placeholder')){const p=n.getAttribute('placeholder'),v=trStr(p);if(v!==p)n.setAttribute('placeholder',v)}
+    n.childNodes.forEach(trNode)}
+}
+new MutationObserver(ms=>{if(LANG!=='en')return;ms.forEach(m=>{if(m.type==='characterData')trNode(m.target);else if(m.type==='attributes')trNode(m.target);else m.addedNodes.forEach(trNode)})})
+  .observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['placeholder']});
+function applyStatic(){
+  const en=LANG==='en';document.documentElement.lang=en?'en':'ko';
+  $('#hintbtn').textContent=en?'hint (-20s)':'힌트 (-20초)';
+  $('#langbtn').textContent=en?'한국어':'EN';
+  $('#padA').textContent=en?'examine':'조사';$('#padB').textContent=en?'close':'닫기';
+  $('#foot').textContent=en?'Walk with the arrow keys · space/enter to examine · Esc to close. A small black cat lives on a small planet. The red reel at the end of its tail is the planet\'s sun.':'방향키로 걷고 · 스페이스/엔터로 조사 · Esc로 닫기. 작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.';
+}
+function setLang(l){
+  LANG=l;try{localStorage.setItem('pp_lang',l)}catch(e){}
+  closeDlgSilent();held=null;if(G.mode==='dlg'||G.mode==='panel')G.mode='walk';
+  $('#toast').style.display='none';applyStatic();hud();say(G.bubKo||'',G.mood);
+  if(G.ended)showEnding(G.ending);else if(!G.started)title();
+  if(l==='en')trNode(document.body);
+}
+
+/* ============ big cat portrait (swappable art) ============ */
 const ART={};
 function preloadArt(){MOODS.forEach(m=>{const i=new Image();i.onload=()=>{ART[m]=i;if(G.mood===m)drawCat()};i.onerror=()=>{ART[m]=false};i.src=ART_BASE+'cat_'+m+'.png'})}
 function rng(seed){let s=seed>>>0||1;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
@@ -111,9 +236,9 @@ function drawCatTo(cv,mood,seed){
   ctx.putImageData(d,0,0);
 }
 function drawCat(){drawCatTo($('#cat'),G.mood,3)}
-function say(text,mood){if(mood){G.mood=mood;drawCat()}$('#bubble').textContent=text||''}
+function say(text,mood){G.bubKo=text||'';if(mood){G.mood=mood;drawCat()}$('#bubble').textContent=text||''}
 
-/* ============ dithered planet ============ */
+/* ============ dithered planet (title/postcard) ============ */
 const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
 function hex(h){return[1,3,5].map(i=>parseInt(h.substr(i,2),16))}
 function drawPlanet(ctx,cx,cy,r,o){
@@ -133,6 +258,126 @@ function drawPlanet(ctx,cx,cy,r,o){
 }
 function planetCanvas(w,h,r,o){const c=document.createElement('canvas');c.width=w;c.height=h;drawPlanet(c.getContext('2d'),w>>1,h>>1,r,o);return c}
 
+/* ============ sprites (8px bitmaps drawn at 2x) ============ */
+const PAL={k:COL.ink,c:COL.cream,r:COL.red,l:COL.lilac,g:COL.green,m:COL.mid};
+const SPR={
+ player:["..llll..",".llllll.",".lkllkl.",".llllll.","..llll..",".llllll.","..l..l..","..l..l.."],
+ term:["cccccccc","ckkkkkkc","ckgggkkc","ckkkkkkc","ckgkgkkc","cccccccc","..cccc..",".cccccc."],
+ note:["cccccc..","cmmmmc..","cccccc..","cmmmmc..","cccccc..","cmmc.c..","cccccc..","........"],
+ shelf:["cccccccc","crlclrlc","cccccccc","clrclrcc","cccccccc","crlcrlcc","cccccccc","c......c"],
+ door:["cccccccc","ckkkkkkc","ckkkkkkc","ckkkrkkc","ckkkkkkc","ckkkkkkc","ckkkkkkc","cccccccc"],
+ dooro:["llllllll","l......l","l......l","l......l","l......l","l......l","l......l","llllllll"],
+ reel:["........","..cccc..",".cckkcc.",".ckrrkc.",".ckrrkc.",".cckkcc.","..cccc..","........"],
+ machine:["cccccccc","cmmmmmmc","cckrrkcc","cckrrkcc","cmmmmmmc","ckcckccc","cmmmmmmc","cccccccc"],
+ plant:["..g.g...",".ggggg..","..ggg...","...c....","..ccc...",".ccccc..",".cllllc.",".cccccc."],
+ panel:["cccccccc","ckkkkkkc","ckcckccc","ckkkkkkc","ckccckcc","ckkkkkkc","ckrrrrkc","cccccccc"],
+ radio:["...c....","..c.....","cccccccc","ckkkkkkc","ckckckkc","ckkkkkkc","ckrkkgkc","cccccccc"],
+ pillow:["........",".llllll.","llllllll","llcllcll","llllllll",".llllll.","........","........"],
+ draw:["cccccccc","cmmmrmmc","cmmrrrmc","cmmmrmmc","cmkmmkmc","cmmkkmmc","cmmmmmmc","cccccccc"],
+ stack:["........","........","cccccccc","ckkkrkkc","cccccccc","ckrkkkkc","cccccccc","........"],
+ brick:["mmmmmmmm","mccmmccm","mmmmmmmm","cmmccmmc","mmmmmmmm","mccmmccm","mmmmmmmm","cmmccmmc"],
+ crate:["cccccccc","c.c..c.c","..c..c..","cccccccc","..c..c..","c.c..c.c","cccccccc","........"],
+ poster:["cccccccc","cmmmmmmc","cmcmmcmc","cmkkkkmc","ckckkckc","cmkkkkmc","cmkmmkmc","cccccccc"]
+};
+function drawSpr(ctx,name,px,py,s){const b=SPR[name];s=s||2;for(let y=0;y<b.length;y++)for(let x=0;x<b[y].length;x++){const ch=b[y][x];if(ch==='.')continue;ctx.fillStyle=PAL[ch];ctx.fillRect(px+x*s,py+y*s,s,s)}}
+const CATSPR=[".c....c...",".cc..cc...","cckkkkcc..","ckckkckc..","ckkkkkkc.r",".cckkcc.cr","..k..k....","..k..k...."];
+function drawCatSpr(ctx,px,py,mood){
+  const b=CATSPR.map(r=>r.split(''));
+  if(mood==='sad'||mood==='sleepy'){b[3]="ckkkkkkc..".split('');b[4]="ckckkckc.r".split('')}
+  if(mood==='happy'){b[3]="ckkkkkkc..".split('');b[2]="cckckkcc..".split('')} // simple smile-ish
+  for(let y=0;y<8;y++)for(let x=0;x<10;x++){const ch=b[y][x];if(ch==='.')continue;ctx.fillStyle=PAL[ch];ctx.fillRect(px+x*2-2,py+y*2,2,2)}
+}
+
+/* ============ rooms ============ */
+const FLOORC=[COL.lilac,COL.cream,COL.lilac,COL.red,COL.lilac];
+function buildFloor(n,R){
+  const cv=document.createElement('canvas');cv.width=MW*TS;cv.height=MH*TS;const c=cv.getContext('2d');
+  c.fillStyle='#0d0d0d';c.fillRect(0,0,cv.width,cv.height);
+  const col=hex(FLOORC[n-1]),img=c.getImageData(0,0,cv.width,cv.height);
+  for(let y=TS;y<(MH-1)*TS;y++)for(let x=TS;x<(MW-1)*TS;x++){
+    const s=.08+.3*(1-x/cv.width)*(1-y/cv.height)+.02*n;const th=(BAYER[(y&3)*4+(x&3)]+.5)/16;
+    if(s>th*.9){const i=(y*cv.width+x)*4;img.data[i]=col[0];img.data[i+1]=col[1];img.data[i+2]=col[2];img.data[i+3]=255}}
+  c.putImageData(img,0,0);
+  // walls
+  c.fillStyle='#1c1c1c';
+  for(let x=0;x<MW;x++)for(let y=0;y<MH;y++)if(x==0||y==0||x==MW-1||y==MH-1||R.wallset.has(x+','+y)){
+    c.fillStyle='#1b1b1b';c.fillRect(x*TS,y*TS,TS,TS);c.fillStyle=COL.cream;
+    for(let i=0;i<TS;i+=4){c.fillRect(x*TS+i,y*TS+((x+y+(i>>2))&1)*8+2,2,2)}
+  }
+  return cv;
+}
+function mk(n){
+  const R={n,objs:[],wall:[],doorX:MW-1,doorY:6,start:[2,6]};
+  const o=(id,x,y,spr,act,extra)=>{const ob=Object.assign({id,x,y,spr,solid:true,act},extra||{});R.objs.push(ob);return ob};
+  if(n===1){
+    o('note',4,0,'note',()=>talk(['벽에 붙은 쪽지:','"열쇠 = 꼬리 끝에 달린 동그랗고 빨간 것.','영어로 4글자. 한글로는 2글자. 터미널에 입력할 것."']),{solid:true});
+    o('poster',11,0,'poster',()=>talk(['고양이 그림 밑에 낙서가 있다.','"귀 둘, 눈 둘, 릴 하나, 다리 둘."']));
+    o('shelf',15,1,'shelf',()=>{talk(['일기장을 펼친다.','"1일차: 나는 작다. 행성도 작다. 괜찮다."','"2일차: 릴을 떨어뜨렸다. 기계 속으로 굴러갔다."','"3일차: 슬플 때는 나를 센다. 귀 2, 눈 2, 릴 1, 다리 2."','"4일차: 누가 깨어나고 있다. 다정하게 대하자."'],()=>{
+        once('diary',()=>{G.cur++;say('...내 일기 읽었네.','wide');toast('호기심 +1');hud()})})});
+    o('term',9,1,'term',()=>openTerminal());
+    o('crate',3,9,'crate',()=>talk(['빈 상자. 안에는 먼지와 털 한 가닥.']));
+    o('plant',16,8,'plant',()=>talk(['작은 화분. 이 행성엔 식물도 작다.']));
+    R.wall.push([7,5],[7,6],[12,7],[13,7]);
+  }
+  if(n===2){
+    const fr=[[5,3],[15,2],[8,9],[16,8],[11,5]];
+    fr.forEach((p,i)=>o('frag'+i,p[0],p[1],'reel',null,{solid:false,item:i}));
+    o('machine',9,1,'machine',()=>openTape());
+    o('plant2',18,10,'plant',()=>{once('rewind',()=>{G.cur++;say('...대부분은 거기까지 안 가는데.','wide');hud();toast('호기심 +1')});
+      talk(['화분 뒤에 숨은 테이프 한 조각을 되감아 듣는다.','"...행성이 생기기 전에 웅웅 소리가 있었다. 어둠 속에서 갸르릉거리는 소리 같다."'])});
+    o('crate2',3,3,'crate',()=>talk(['테이프 상자. 텅 비었다. 조각들은 방 곳곳에 흩어졌다.']));
+    o('stack',13,9,'stack',()=>talk(['쌓인 낡은 테이프. 전부 같은 이야기의 같은 부분만 녹음돼 있다.']));
+    R.wall.push([6,6],[7,6],[12,3],[12,4]);
+  }
+  if(n===3){
+    o('panel',9,1,'panel',()=>openDial());
+    o('draw',4,0,'draw',()=>talk(['벽화: 고양이 그림 옆에 숫자 칸이 네 개 있다.','"귀 ▢ 눈 ▢ 릴 ▢ 다리 ▢"','...고양이를 세어 보면 될 것 같다.']));
+    o('brick',16,9,'brick',()=>{once('peek',()=>{G.cur++;say('...그거 읽지 마.','wide');hud();toast('호기심 +1')});
+      talk(['헐거운 벽돌을 빼 보니 안쪽에 긁은 글씨가 있다.','"행성이 둥근 건 고양이가 둥글게 말고 자기 때문이다."'])});
+    o('plant3',2,2,'plant',()=>talk(['고리 행성 무늬 화분.']));
+    o('crate3',15,3,'crate',()=>talk(['상자. 안에 낡은 다이얼 손잡이가 가득하다.']));
+    R.wall.push([6,4],[6,5],[13,7],[13,8]);
+  }
+  if(n===4){
+    o('radio',3,2,'radio',()=>{if(G.playing)return;talk(['라디오가 지직거린다.','발판 네 개가 바닥에서 번쩍일 거야. 같은 순서로 밟아 봐.'],()=>playSeq())});
+    o('radio2',16,2,'radio',()=>{once('noise',()=>{G.cur++;say('...그거 내 목소리야.','wide');hud();toast('호기심 +1')});
+      talk(['삐 소리 사이의 잡음에 귀를 기울인다.','"...거기 누구 있어?" 아주 작은 목소리. 고양이 목소리 같다.'])});
+    o('crate4',3,9,'crate',()=>talk(['안테나 부품 상자.']));
+    o('plant4',17,9,'plant',()=>talk(['안테나 옆에서도 화분은 자란다.']));
+    R.pads=[[7,4],[11,4],[7,7],[11,7]]; // top-left cell of 2x2 pads
+    R.padCol=[COL.red,COL.lilac,COL.cream,COL.green];
+  }
+  if(n===5){
+    o('draw5',9,0,'draw',()=>{once('look',()=>{G.cur++;say('어두울 때 그린 거야.','wide');hud();toast('호기심 +1')});
+      talk(['크레용으로 그린 해 그림. 얼굴이 있다.','그 옆에 낡은 테이프들, 닳은 방석들.'])});
+    o('pillow',6,6,'pillow',()=>{once('sit',()=>{G.trust++;say('...조금만 더 있다 갈래?','happy');hud();toast('신뢰 +1')});
+      talk(['아주 큰 방석에 앉아 본다. 고양이가 옆으로 와서 기댄다. 따뜻하다.'])},{solid:false});
+    o('stack5',15,3,'stack',()=>talk(['쌓인 테이프. 맨 위에 "다시 켜지면 같이 듣기"라고 적혀 있다.']));
+    o('rm',16,6,'machine',()=>finalChoice());
+    R.wall.push([12,9],[13,9]);
+  }
+  R.wallset=new Set(R.wall.map(p=>p.join(',')));
+  R.floor=buildFloor(n,R);
+  return R;
+}
+function solidAt(x,y){
+  const R=G.R;if(x<0||y<0||x>=MW||y>=MH)return true;
+  if(x===R.doorX&&y===R.doorY)return !G.doorOpen;
+  if(x===0||y===0||x===MW-1||y===MH-1||R.wallset.has(x+','+y))return true;
+  return R.objs.some(ob=>ob.solid&&ob.x===x&&ob.y===y);
+}
+function objAt(x,y){return G.R.objs.find(ob=>ob.x===x&&ob.y===y&&ob.act)||null}
+function padAt(x,y){const R=G.R;if(!R.pads)return -1;for(let i=0;i<4;i++){const p=R.pads[i];if(x>=p[0]&&x<p[0]+2&&y>=p[1]&&y<p[1]+2)return i}return -1}
+
+function enterRoom(n){
+  G.room=n;G.hintLevel=0;G.R=mk(n);G.doorOpen=false;G.mode='walk';G.playing=false;G.lit=-1;
+  G.px=G.R.start[0];G.py=G.R.start[1];G.face='right';G.cx=G.px-1;G.cy=G.py;G.trail=[];
+  if(n===2)G.frags=[];
+  if(n===4){G.round=0;G.input=[]}
+  $('#title').style.display='none';$('#view').style.display='block';
+  hud();roomCat(n-1);toast('방 '+n+'/5 · '+ROOMS[n]);
+}
+
 /* ============ cat voice ============ */
 function tone(){return G.trust>=3?'warm':G.trust<0?'cold':'mid'}
 const LINES={
@@ -143,12 +388,11 @@ const LINES={
   4:{warm:['여기까지 와 줬구나. 고마워.','happy'],mid:['방을 찾았네. 이제 어떡할래?','wide'],cold:['가져가도 돼. 말리지 않을게.','sad']}
 };
 function roomCat(r){const l=LINES[r][tone()];say(l[0],l[1]||'dot')}
-
-/* ============ HUD ============ */
 const ROOMS=['','부팅','테이프','고리','신호','고양이'];
 function hud(){
-  $('#room').textContent=G.room?('방 '+G.room+'/5 · '+ROOMS[G.room]):(G.ended?'끝':'—');
-  $('#pips').textContent='호기심 '+'◆'.repeat(Math.max(0,G.cur))+'◇'.repeat(Math.max(0,5-G.cur))+'  신뢰 '+(G.trust>=0?'♥'.repeat(G.trust)+'♡'.repeat(Math.max(0,5-G.trust)):'✕'.repeat(-G.trust));
+  const en=LANG==='en';
+  $('#room').textContent=G.room?(en?'room '+G.room+'/5 · '+['','Boot','Tape','Ring','Signal','Cat'][G.room]:'방 '+G.room+'/5 · '+ROOMS[G.room]):(G.ended?(en?'the end':'끝'):'—');
+  $('#pips').textContent=(en?'curious ':'호기심 ')+'◆'.repeat(Math.max(0,G.cur))+'◇'.repeat(Math.max(0,5-G.cur))+(en?'  trust ':'  신뢰 ')+(G.trust>=0?'♥'.repeat(G.trust)+'♡'.repeat(Math.max(0,5-G.trust)):'✕'.repeat(-G.trust));
   $('#hintbtn').disabled=!G.room||G.ended;
 }
 setInterval(()=>{
@@ -156,207 +400,273 @@ setInterval(()=>{
   const r=rem();$('#timer').textContent=fmt(r);$('#timer').style.color=r<90?COL.red:COL.cream;
   if(r<=0)endGame('eclipse');
 },250);
-function extra(label,key,cls,fn,free){
-  const b=document.createElement('button');b.textContent=label+(free?'':' (-'+EXTRA_COST+'초)');b.className=cls||'';b.dataset.key=key;
-  if(G.flags[key])b.disabled=true;
-  b.onclick=()=>{if(G.flags[key])return;G.flags[key]=1;b.disabled=true;if(!free)G.penalty+=EXTRA_COST;fn();hud()};
-  return b;
-}
-function stage(html){const s=$('#stage');s.innerHTML=html;return s}
-function enter(n){G.room=n;G.hintLevel=0;hud();roomCat(n-1)}
+let toastT;
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>e.style.display='none',2200)}
+const HINTS={
+  1:['벽의 쪽지와 책장의 일기를 조사해 보세요. 터미널은 위쪽 가운데에 있어요.','열쇠는 꼬리 끝에 달린 동그랗고 빨간 것. 터미널에 4글자 영어 단어를 입력해요.','터미널에 reel (또는 릴) 을 입력하세요.'],
+  2:['방 곳곳에 테이프 조각 다섯 개가 떨어져 있어요. 걸어서 주워 보세요.','다 줍고 위쪽 기계를 조사해 이야기 순서대로 놓으세요.','순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠'],
+  3:['벽화와 자기 옆을 따라다니는 고양이를 세어 보세요.','귀, 눈, 릴, 다리 순서예요.','2 2 1 2'],
+  4:['라디오를 조사하면 바닥 발판 네 개가 순서대로 빛나요.','같은 순서로 발판 위를 걸어가세요. 라운드마다 하나씩 길어져요.','꼼수는 없어요. 천천히 보고 따라 걸으세요.'],
+  5:['여기엔 틀린 선택이 없어요. 방을 둘러보고 고양이와 이야기해 보세요.','호기심이 많으면 숨은 선택지가 나와요 (호기심 ◆◆◆◆).','다정하고 호기심 많게 굴고 릴을 돌려주면 가장 환한 결말이에요.']
+};
 $('#hintbtn').onclick=()=>{
   if(!G.room||G.ended)return;
   const H=HINTS[G.room];G.hints++;G.penalty+=HINT_COST;
-  const t=H[Math.min(G.hintLevel,H.length-1)];G.hintLevel++;
-  const m=$('#msg');if(m)m.textContent='힌트: '+t;
+  const t=H[Math.min(G.hintLevel,H.length-1)];G.hintLevel++;toast('힌트: '+t);
+  $('#hintbtn').blur();
 };
+
+/* ============ dialog & panels ============ */
+let dlgState=null;
+function talk(lines,done){
+  G.mode='dlg';dlgState={type:'talk',lines:lines.slice(),i:0,done};showTalk();
+}
+function showTalk(){const d=$('#dlg');d.style.display='block';d.innerHTML=esc(dlgState.lines[dlgState.i])+'<span class="nx">'+(dlgState.i<dlgState.lines.length-1?'▶ space':'■ space')+'</span>'}
+function ask(text,choices){
+  G.mode='dlg';dlgState={type:'ask',text,choices,sel:0};showAsk();
+}
+function showAsk(){const d=$('#dlg');d.style.display='block';
+  d.innerHTML=esc(dlgState.text)+dlgState.choices.map((c,i)=>'<span class="ch'+(i===dlgState.sel?' sel':'')+'" data-i="'+i+'">'+(i===dlgState.sel?'▶ ':'  ')+esc(c.t)+'</span>').join('');
+  d.querySelectorAll('.ch').forEach(e=>{e.onclick=()=>{dlgState.sel=+e.dataset.i;confirmAsk()}});
+}
+function closeDlg(){$('#dlg').style.display='none';dlgState=null;if(G.mode==='dlg')G.mode='walk'}
+function confirmAsk(){const c=dlgState.choices[dlgState.sel];closeDlg();if(c.f)c.f()}
+function dlgKey(e){
+  if(dlgState.type==='talk'){
+    if(['Enter',' ','z','Z'].includes(e.key)){if(dlgState.i<dlgState.lines.length-1){dlgState.i++;showTalk()}else{const d=dlgState.done;closeDlg();if(d)d()}}
+  }else{
+    if(e.key==='ArrowUp'){dlgState.sel=(dlgState.sel+dlgState.choices.length-1)%dlgState.choices.length;showAsk()}
+    else if(e.key==='ArrowDown'){dlgState.sel=(dlgState.sel+1)%dlgState.choices.length;showAsk()}
+    else if(['Enter',' ','z','Z'].includes(e.key))confirmAsk();
+    else if(e.key==='Escape'){closeDlg()}
+  }
+}
+let panelKeys=null;
+function openPanel(html,keys){G.mode='panel';const p=$('#panel');p.innerHTML=html;p.style.display='block';panelKeys=keys||null;
+  const f=p.querySelector('input,button');if(f)f.focus();return p}
+function closePanel(){$('#panel').style.display='none';panelKeys=null;if(G.mode==='panel')G.mode='walk';document.activeElement&&document.activeElement.blur()}
+function panelNav(e){
+  if(e.key==='Escape'){closePanel();return}
+  if(panelKeys&&panelKeys(e))return;
+  const bs=[...$('#panel').querySelectorAll('button:not(:disabled)')];if(!bs.length)return;
+  let i=bs.indexOf(document.activeElement);
+  if(e.key==='ArrowDown'||e.key==='ArrowRight'){bs[(i+1)%bs.length].focus();e.preventDefault()}
+  else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){bs[(i-1+bs.length)%bs.length].focus();e.preventDefault()}
+}
+
+/* ---- terminal (room 1) ---- */
+function openTerminal(){
+  const p=openPanel(`<h2>터미널</h2><pre class="small">[ok] 전원\n[ok] 귀: 2\n[!!] 해: OFF\n[!!] 열쇠: 없음\n[..] 단어를 기다리는 중</pre>
+  <p>열쇠 단어:</p><input type="text" id="tin" autocomplete="off" spellcheck="false" placeholder="입력 후 엔터"><div class="msg" id="tmsg"></div><button id="tclose">닫기 (Esc)</button>`);
+  const inp=$('#tin');
+  inp.addEventListener('keydown',e=>{
+    if(e.key==='Enter'){const w=inp.value.trim().toLowerCase();inp.value='';
+      if(w==='reel'||w==='릴'){$('#tmsg').textContent='[ok] 릴 확인. 문이 열린다...';say('므르!','happy');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},700)}
+      else $('#tmsg').textContent='거부됨: '+(w||'(없음)')+'. 해는 계속 꺼져 있다.'}
+    else if(e.key==='Escape')closePanel();
+    e.stopPropagation();
+  });
+  $('#tclose').onclick=closePanel;
+}
+/* ---- tape (room 2) ---- */
+const FRAGS=['옛날에 작은 행성이 있었어','해가 하나 있었지','해는 빨간 릴이었어','고양이가 그걸 떨어뜨렸어','그리고 어둠이 들어왔어'];
+function openTape(){
+  G.tape=[];
+  if(G.frags.length<5){talk(['테이프 기계. 조각을 끼울 칸이 다섯 개 있다.','지금 가진 조각: '+G.frags.length+'/5','방 안을 돌아다니며 흩어진 테이프를 더 주워 오자.']);return}
+  const p=openPanel(`<h2>테이프 기계</h2><p>이야기 순서대로 놓고 재생하세요.</p><div id="pool"></div><div class="slot" id="slot"></div>
+  <button id="play" class="red">재생</button><button id="clr">비우기</button><button id="tcl">닫기</button><div class="msg" id="msg"></div>`);
+  const order=[3,0,4,2,1];
+  const draw=()=>{const pool=$('#pool');pool.innerHTML='';order.forEach(i=>{const b=document.createElement('button');b.className='frag';b.textContent=FRAGS[i];b.dataset.i=i;b.disabled=G.tape.includes(i);
+      b.onclick=()=>{G.tape.push(i);draw();const nb=pool.querySelector('button:not(:disabled)');if(nb)nb.focus()};pool.appendChild(b)});
+    $('#slot').textContent=G.tape.map(i=>FRAGS[i]).join(' / ')||'(비어 있음)'};
+  draw();
+  $('#clr').onclick=()=>{G.tape=[];draw()};$('#tcl').onclick=closePanel;
+  $('#play').onclick=()=>{
+    if(G.tape.join()==='0,1,2,3,4'){say('...그게 이야기야.','sad');$('#msg').textContent='테이프가 깨끗하게 재생된다. 기계가 딸깍 열린다.';G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
+    else{$('#msg').textContent='치지직. 그런 이야기가 아니었다.';say('아니야, 행성에서 시작했어.','side')}
+  };
+}
+/* ---- dial (room 3) ---- */
+const CODE=[2,2,1,2];
+function openDial(){
+  let sel=0;
+  const p=openPanel(`<h2>고리 다이얼</h2><p class="small">◀▶ 칸 선택 · ▲▼ 숫자 · 엔터 돌리기</p><div id="dials"></div><button id="turn" class="red">돌린다</button><button id="dcl">닫기</button><div class="msg" id="msg"></div>`,e=>{
+    if(e.key==='ArrowLeft'){sel=(sel+3)%4;draw();return true}
+    if(e.key==='ArrowRight'){sel=(sel+1)%4;draw();return true}
+    if(e.key==='ArrowUp'){G.dial[sel]=(G.dial[sel]+1)%10;draw();return true}
+    if(e.key==='ArrowDown'){G.dial[sel]=(G.dial[sel]+9)%10;draw();return true}
+    if(e.key==='Enter'&&document.activeElement.tagName!=='BUTTON'){turn();return true}
+    return false});
+  const draw=()=>{$('#dials').innerHTML='';G.dial.forEach((v,i)=>{const d=document.createElement('div');d.className='dial'+(i===sel?' sel':'');
+    d.innerHTML=`<button data-d="${i}" data-s="1" tabindex="-1">▲</button><div class="n" data-n="${i}">${v}</div><button data-d="${i}" data-s="-1" tabindex="-1">▼</button>`;$('#dials').appendChild(d)});
+    $('#dials').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=+b.dataset.d;sel=i;G.dial[i]=(G.dial[i]+ +b.dataset.s+10)%10;draw()})};
+  const turn=()=>{
+    if(G.dial.join()===CODE.join()){$('#msg').textContent='딸깍. 고리 문이 열린다.';say('나를 제대로 셌네.','happy');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
+    else{$('#msg').textContent='다이얼이 갈리는 소리. 틀린 숫자.';say('다시 세어 봐. 천천히.','dot')}};
+  draw();$('#turn').onclick=turn;$('#dcl').onclick=closePanel;
+}
+/* ---- signal (room 4): walk on pads ---- */
+function beep(i){try{const A=window._ac||(window._ac=new (window.AudioContext||window.webkitAudioContext)());const o=A.createOscillator(),g=A.createGain();
+  o.type='square';o.frequency.value=[262,330,392,523][i];g.gain.value=.05;o.connect(g);g.connect(A.destination);o.start();o.stop(A.currentTime+.18)}catch(e){}}
+function flashPad(i,ms){G.lit=i;beep(i);setTimeout(()=>{if(G.lit===i)G.lit=-1},ms)}
+function playSeq(){
+  if(G.playing)return;G.playing=true;G.input=[];const n=G.round+3;let k=0;
+  toast('잘 보세요 — 라운드 '+(G.round+1)+'/3');
+  const step=()=>{if(k>=n){G.playing=false;toast('당신 차례. 같은 순서로 발판을 밟으세요.');return}flashPad(G.seq[k],420);k++;setTimeout(step,560)};
+  setTimeout(step,400);
+}
+function padStep(i){
+  if(G.playing)return;flashPad(i,200);G.input.push(i);const n=G.round+3,k=G.input.length-1;
+  if(G.input[k]!==G.seq[k]){G.input=[];toast('틀린 삐. 라디오에서 다시 들으세요.');say('거의 맞았어! 다시.','dot');return}
+  if(G.input.length===n){G.round++;G.input=[];
+    if(G.round>=3){toast('라디오가 조용해진다. 문이 열린다.');say('...좋았어.','happy');G.doorOpen=true}
+    else toast('좋아요! 라디오를 다시 조사해 더 긴 신호를 들으세요. ('+(G.round+1)+'/3)')}
+}
+/* ---- room 5 final ---- */
+function finalChoice(){
+  const ch=[{t:'릴을 돌려준다',f:()=>endGame(G.cur>=3?'firstlight':'slowdawn')},{t:'릴을 가진다',f:()=>endGame(G.trust>=3?'nightshift':'thief')},{t:'기다린다',f:()=>endGame('stay')}];
+  if(G.cur>=4)ch.push({t:'꼬리를 따라 어둠 속으로',f:()=>endGame('underside')});
+  ch.push({t:'아직 정하지 않는다',f:null});
+  ask('기계 속에서 빨간 릴이 빛난다. 어떻게 할까?',ch);
+}
+/* ---- cat interaction ---- */
+function catTalk(){
+  const r=G.room;
+  ask('고양이가 당신을 올려다본다.',[
+    {t:'쓰다듬는다',f:()=>{if(once('pet'+r,()=>{G.trust++;say(tone()==='warm'?'므르르...':'...! 므르.','happy');toast('신뢰 +1');hud()}))return;talk(['고양이가 이미 충분히 쓰다듬어졌다는 얼굴이다.'])}},
+    {t:'말을 건다',f:()=>{const l=LINES[r-1][tone()];say(l[0]||'...',l[1]||'dot');talk([l[0]||'(고양이는 말이 없다)'])}},
+    {t:'밀친다',f:()=>{if(once('push'+r,()=>{G.trust--;say('...!!','sad');toast('신뢰 -1');hud()}))return;talk(['고양이가 멀찍이 떨어져 앉는다.'])}},
+    {t:'그만둔다',f:null}]);
+}
+
+/* ============ movement & input ============ */
+const DIRS={ArrowUp:[0,-1,'up'],ArrowDown:[0,1,'down'],ArrowLeft:[-1,0,'left'],ArrowRight:[1,0,'right']};
+function step(k){
+  if(G.mode!=='walk'||!G.R)return;
+  const d=DIRS[k];G.face=d[2];const nx=G.px+d[0],ny=G.py+d[1];
+  if(nx===G.cx&&ny===G.cy){/* swap with cat */ G.cx=G.px;G.cy=G.py;G.px=nx;G.py=ny;afterStep();return}
+  if(solidAt(nx,ny))return;
+  G.trail.push([G.px,G.py]);if(G.trail.length>3)G.trail.shift();
+  G.px=nx;G.py=ny;afterStep();
+}
+function afterStep(){
+  const R=G.R;
+  // cat follows
+  if(G.trail.length){const t=G.trail[G.trail.length-1];if(!(t[0]===G.px&&t[1]===G.py)){G.cx=t[0];G.cy=t[1]}}
+  if(G.cx===G.px&&G.cy===G.py){G.cx=G.trail.length?G.trail[G.trail.length-1][0]:G.px-1;G.cy=G.trail.length?G.trail[G.trail.length-1][1]:G.py}
+  // pickups
+  R.objs.forEach(ob=>{if(ob.item!==undefined&&!ob.got&&ob.x===G.px&&ob.y===G.py){ob.got=true;ob.x=-9;if(!G.frags.includes(ob.item))G.frags.push(ob.item);
+    toast('테이프 조각 '+G.frags.length+'/5: "'+FRAGS[ob.item]+'"')}});
+  // pads
+  const pi=padAt(G.px,G.py);if(R.pads){if(pi>=0&&pi!==G.lastPad)padStep(pi);G.lastPad=pi}
+  // exit
+  if(G.px===R.doorX&&G.py===R.doorY&&G.doorOpen){if(G.room<5)enterRoom(G.room+1)}
+}
+function interact(){
+  if(G.mode!=='walk')return;
+  const f=DIRS[{up:'ArrowUp',down:'ArrowDown',left:'ArrowLeft',right:'ArrowRight'}[G.face]];
+  const cand=[[G.px+f[0],G.py+f[1]],[G.px+1,G.py],[G.px-1,G.py],[G.px,G.py+1],[G.px,G.py-1],[G.px,G.py]];
+  for(const [x,y] of cand){
+    if(x===G.cx&&y===G.cy){catTalk();return}
+    const ob=objAt(x,y);if(ob){ob.act();return}
+    if(x===G.R.doorX&&y===G.R.doorY&&!G.doorOpen){talk(['문이 잠겨 있다.','주변을 조사하고 퍼즐을 풀어 보자.']);return}
+  }
+}
+let held=null,holdT=null;
+function press(k){
+  if(!G.started&&G.mode!=='title')return;
+  if(G.mode==='dlg'){dlgKey({key:k});return}
+  if(G.mode==='panel'){panelNav({key:k,preventDefault(){}});return}
+  if(DIRS[k])step(k);
+  else if(k==='Enter'||k===' '||k==='z'||k==='Z')interact();
+}
+addEventListener('keydown',e=>{
+  if(e.target&&e.target.tagName==='TEXTAREA')return;
+  if(e.target&&e.target.tagName==='INPUT'&&e.target.type==='text'){return}
+  if(G.mode==='title')return;
+  if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();
+  if(G.mode==='panel'){
+    if(e.key==='Enter'&&document.activeElement&&document.activeElement.tagName==='BUTTON')return; // native click
+    if(e.key===' '&&document.activeElement&&document.activeElement.tagName==='BUTTON')return;
+    panelNav(e);return}
+  if(e.repeat&&G.mode==='dlg')return;
+  if(G.mode==='dlg'){dlgKey(e);return}
+  if(DIRS[e.key]){
+    if(!e.repeat)step(e.key);
+    held=e.key;clearTimeout(holdT);holdT=setTimeout(function rep(){if(held){step(held);holdT=setTimeout(rep,120)}},220);
+  }else if(!e.repeat&&['Enter',' ','z','Z'].includes(e.key))interact();
+});
+addEventListener('keyup',e=>{if(e.key===held){held=null;clearTimeout(holdT)}});
+document.querySelectorAll('#pad button').forEach(b=>{
+  const k=b.dataset.k;
+  b.addEventListener('pointerdown',e=>{e.preventDefault();
+    if(DIRS[k]){press(k);held=k;clearTimeout(holdT);holdT=setTimeout(function rep(){if(held){step(held);holdT=setTimeout(rep,120)}},220)}else press(k)});
+  b.addEventListener('pointerup',()=>{held=null;clearTimeout(holdT)});b.addEventListener('pointerleave',()=>{held=null;clearTimeout(holdT)});
+});
+
+/* ============ render ============ */
+const view=$('#view'),vc=view.getContext('2d');vc.imageSmoothingEnabled=false;
+function frame(){
+  requestAnimationFrame(frame);
+  if(!G.R||G.mode==='title'||G.ended)return;
+  const R=G.R,t=Date.now();
+  vc.drawImage(R.floor,0,0);
+  // pads
+  if(R.pads)R.pads.forEach((p,i)=>{const on=G.lit===i;vc.fillStyle=on?R.padCol[i]:'#1a1a1a';vc.fillRect(p[0]*TS+1,p[1]*TS+1,TS*2-2,TS*2-2);
+    vc.strokeStyle=R.padCol[i];vc.lineWidth=2;vc.strokeRect(p[0]*TS+2,p[1]*TS+2,TS*2-4,TS*2-4);
+    vc.fillStyle=on?'#111':R.padCol[i];vc.font='bold 14px monospace';vc.textAlign='center';vc.fillText(['●','▲','■','◆'][i],p[0]*TS+TS,p[1]*TS+TS+5)});
+  // door
+  vc.save();drawSpr(vc,G.doorOpen?'dooro':'door',R.doorX*TS,R.doorY*TS,2);vc.restore();
+  // entities by y
+  const ents=[];
+  R.objs.forEach(ob=>{if(ob.x<0)return;ents.push({y:ob.y,f:()=>{drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2);if(ob.item!==undefined){const b=Math.sin(t/200+ob.x)*1.5;vc.fillStyle=COL.cream;vc.fillRect(ob.x*TS+6,ob.y*TS-2+b,4,2)}}})});
+  ents.push({y:G.cy,f:()=>{const bob=Math.sin(t/300)>.6?-1:0;drawCatSpr(vc,G.cx*TS+3,G.cy*TS+bob-1,G.mood)}});
+  ents.push({y:G.py,f:()=>{const bob=Math.sin(t/260)>.7?-1:0;drawSpr(vc,'player',G.px*TS,G.py*TS+bob,2)}});
+  ents.sort((a,b)=>a.y-b.y).forEach(e=>e.f());
+  // interact hint
+  if(G.mode==='walk'){
+    const nb=[[G.px+1,G.py],[G.px-1,G.py],[G.px,G.py+1],[G.px,G.py-1]];
+    const hit=nb.find(([x,y])=>(x===G.cx&&y===G.cy)||objAt(x,y)||(x===R.doorX&&y===R.doorY&&!G.doorOpen));
+    if(hit){vc.fillStyle=COL.cream;vc.font='bold 10px monospace';vc.textAlign='center';vc.fillText('▼',G.px*TS+8,G.py*TS-3)}
+  }
+}
+requestAnimationFrame(frame);
 
 /* ============ title ============ */
 function title(){
-  G.room=0;hud();say('...안녕?','dot');
+  G.room=0;G.mode='title';G.R=null;G.started=false;G.ended=false;hud();say('...안녕?','dot');
+  $('#view').style.display='none';closeDlgSilent();
   const sv=load(),seen=Object.keys(sv.seen||{}).length;
   const cv=planetCanvas(120,80,32,{ring:true,lx:-.7,ly:-.4});
-  stage(`<pre style="color:var(--lilac);font-size:12px;line-height:1.1">
+  const t=$('#title');t.style.display='block';
+  t.innerHTML=`<pre style="font-family:Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace;color:var(--lilac);font-size:12px;line-height:1.1;white-space:pre">
  ___  _ _        ___  _                  _
 | _ \\(_) |_ _  _| _ \\| |__ _ _ _  ___| |_
 |  _/| |  _| || |  _/| / _\` | ' \\/ -_)  _|
 |_|  |_|\\__|\\_, |_|  |_\\__,_|_||_\\___|\\__|
             |__/            e s c a p e . e x e</pre>
   <div id="tp"></div>
-  <p>아주 작은 행성의 잠긴 터미널에서 눈을 뜹니다.<br>해가 꺼져 있고, 빨간 릴이 없어졌어요.<br>찾아 주세요. 약 10분. 선택이 결말을 바꿉니다.</p>
+  <p>아주 작은 행성의 잠긴 방에서 눈을 뜹니다. 해가 꺼져 있고, 빨간 릴이 없어졌어요.<br>방향키로 걸어 다니며 물건을 조사하고, 퍼즐을 풀어 방 다섯 개를 지나가세요. 약 10분. 고양이가 따라다닙니다. 선택이 결말을 바꿉니다.</p>
   <p>엽서에 적을 이름:<br><input type="text" id="nm" maxlength="14" placeholder="이름" value="${esc(sv.name||'')}"></p>
   <button id="go" class="red">눈을 뜬다</button>
-  <p class="small">본 엔딩: <span id="seen">${seen}</span>/${ENDINGS.length}</p>`);
+  <p class="small">본 엔딩: <span id="seen">${seen}</span>/${ENDINGS.length}</p>`;
   cv.style.cssText='width:240px;image-rendering:pixelated;border:2px solid var(--cream)';$('#tp').appendChild(cv);
+  $('#nm').addEventListener('keydown',e=>{if(e.key==='Enter')$('#go').click()});
   $('#go').onclick=()=>{
-    G.name=($('#nm').value.trim()||'손님').slice(0,14);const v=load();v.name=G.name;store(v);
-    Object.assign(G,{cur:0,trust:0,hints:0,penalty:0,flags:{},ended:false,started:true,tape:[],dial:[0,0,0,0],round:0,input:[],t0:Date.now(),ending:null});
-    G.seq=makeSeq(G.name);room1();
+    G.name=($('#nm').value.trim()||(LANG==='en'?'guest':'손님')).slice(0,14);const v=load();v.name=G.name;store(v);
+    Object.assign(G,{cur:0,trust:0,hints:0,penalty:0,flags:{},ended:false,started:true,tape:[],frags:[],dial:[0,0,0,0],round:0,input:[],t0:Date.now(),ending:null,lastPad:-1});
+    G.seq=makeSeq(G.name);document.activeElement.blur();enterRoom(1);
   };
 }
+function closeDlgSilent(){$('#dlg').style.display='none';$('#panel').style.display='none';dlgState=null}
 function makeSeq(name){let h=7;for(const c of name)h=(h*31+c.charCodeAt(0))>>>0;const r=rng(h),a=[];for(let i=0;i<5;i++)a.push(Math.floor(r()*4));return a}
-
-/* ============ room 1: boot terminal ============ */
-const FILES={
- 'boot.log':'[ok] 전원\n[ok] 귀: 2\n[!!] 해: OFF\n[!!] 열쇠: 없음\n[..] 단어를 기다리는 중',
- 'note.txt':'열쇠 = 꼬리 끝에 달린 동그랗고 빨간 것.\n영어로 4글자. "boot" 뒤에 입력할 것.',
- 'diary.txt':'1일차: 나는 작다. 행성도 작다. 괜찮다.\n2일차: 릴을 떨어뜨렸다. 기계 속으로 굴러갔다.\n3일차: 슬플 때는 나를 센다. 귀 2, 눈 2, 릴 1, 다리 2.\n4일차: 누가 깨어나고 있다. 다정하게 대하자.'
-};
-function room1(){
-  enter(1);
-  stage(`<h2>방 1 · 부팅</h2>
-  <pre class="small">  .  *  .   __
- *    .  /  \\  *   잠긴 터미널. "help" 를 입력해 보세요.
-   .  *  \\__/  .</pre>
-  <div class="term" id="term"></div>
-  <input type="text" id="cmd" autocomplete="off" spellcheck="false" placeholder="명령어를 입력하고 엔터">
-  <div><button data-c="help">help</button><button data-c="ls">ls</button><button data-c="cat note.txt">cat note.txt</button><button data-c="cat diary.txt">cat diary.txt</button></div>
-  <div class="msg" id="msg"></div>`);
-  const term=$('#term'),inp=$('#cmd');
-  const out=(t,c)=>{const d=document.createElement('div');d.textContent=t;if(c)d.className=c;term.appendChild(d);term.scrollTop=1e5};
-  out('pityplanet bios 0.1\n해가 꺼져 있습니다.\n');
-  const run=line=>{
-    out('> '+line,'me');const low=line.trim().toLowerCase(),a=low.split(/\s+/),c=a[0];
-    if(!c)return;
-    if(c==='help')out('help  ls  cat <파일>  boot <단어>\n(그 밖에도 할 수 있는 말이 있을지도 몰라요)');
-    else if(c==='ls')out(Object.keys(FILES).join('  '));
-    else if(c==='cat'){const f=FILES[a[1]];if(!f)out('cat: 그런 파일 없음','err');else{out(f);
-        if(a[1]==='diary.txt')once('diary',()=>{G.cur++;say('...내 일기 읽었네.','wide');out('(호기심이 조금 커졌다)')})}}
-    else if(c==='boot'){
-      if(a[1]==='reel'||a[1]==='릴'){out('[ok] 릴 확인. 터미널 잠금 해제 중...');say('므르!','happy');setTimeout(()=>tape(),700)}
-      else out('거부됨: '+(a[1]||'(없음)')+'. 해는 계속 꺼져 있다.','err')}
-    else if(/^(hello|hi|hey|안녕)/.test(low)){
-      if(!once('hello',()=>{G.trust++;say('...안녕. 인사해 줬네.','happy');out('작은 목소리: 안녕.')}))out('고양이가 고개를 끄덕인다.')}
-    else if(/^(rm|kill|shutup|꺼져|닥쳐)/.test(low)){
-      once('rm',()=>{G.trust--;say('그건 좀 별로야.','sad');out('rm: cat: 거부됨. 고양이가 당신을 쳐다본다.','err')})||out('고양이는 이제 쳐다보지 않는다.','err')}
-    else out('알 수 없는 명령: '+c+'. help 를 입력해 보세요','err');
-    hud();
-  };
-  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){run(inp.value);inp.value=''}});
-  document.querySelectorAll('button[data-c]').forEach(b=>b.onclick=()=>run(b.dataset.c));
-  inp.focus();
-}
-
-/* ============ room 2: tape ============ */
-const FRAGS=['옛날에 작은 행성이 있었어','해가 하나 있었지','해는 빨간 릴이었어','고양이가 그걸 떨어뜨렸어','그리고 어둠이 들어왔어'];
-const SHUF=[3,0,4,2,1];
-function tape(){
-  enter(2);G.tape=[];
-  stage(`<h2>방 2 · 테이프</h2>
-  <p>테이프 기계가 이야기 조각 다섯 개를 뱉었어요. 순서대로 놓고 재생하세요.</p>
-  <div id="pool"></div><div class="slot" id="slot"></div>
-  <button id="play" class="red">재생</button><button id="clr">비우기</button>
-  <div id="ex"></div><div class="msg" id="msg"></div>`);
-  const draw=()=>{
-    $('#pool').innerHTML='';SHUF.forEach(i=>{const b=document.createElement('button');b.className='frag';b.textContent=FRAGS[i];b.dataset.i=i;b.disabled=G.tape.includes(i);
-      b.onclick=()=>{G.tape.push(i);draw()};$('#pool').appendChild(b)});
-    $('#slot').textContent=G.tape.map(i=>FRAGS[i]).join(' / ')||'(비어 있음)';
-  };draw();
-  $('#clr').onclick=()=>{G.tape=[];draw()};
-  $('#play').onclick=()=>{
-    if(G.tape.join()==='0,1,2,3,4'){say('...그게 이야기야.','sad');$('#msg').textContent='테이프가 깨끗하게 재생된다. 기계가 딸깍 열린다.';setTimeout(ring,800)}
-    else{$('#msg').textContent='치지직. 그런 이야기가 아니었다.';say('아니야, 행성에서 시작했어.','side')}
-  };
-  const ex=$('#ex');
-  ex.appendChild(extra('처음보다 더 되감기','rewind','lil',()=>{G.cur++;$('#msg').textContent='행성이 생기기 전에 웅웅 소리가 있었다. 어둠 속에서 고양이가 갸르릉거리는 소리 같다.';say('...대부분은 거기까지 안 가는데.','wide')}));
-  ex.appendChild(extra('고양이와 같이 흥얼거리기','hum','lil',()=>{G.trust++;say('므르 므르 므르.','happy');$('#msg').textContent='당신이 흥얼거린다. 고양이도 음이 틀린 채 따라 한다.'}));
-  ex.appendChild(extra('테이프 음소거','mute','',()=>{G.trust--;say('...그거 좋아했는데.','sad');$('#msg').textContent='정적. 고양이가 움찔한다.'},true));
-}
-
-/* ============ room 3: ring dial ============ */
-const CODE=[2,2,1,2];
-function ring(){
-  enter(3);
-  stage(`<h2>방 3 · 고리</h2>
-  <pre class="small">      ___
-  ___/   \\___     고리를 두른 행성.
- (   \\___/   )    문에는 다이얼 네 개.
-  \\___     ___/   고양이를 세어 보세요: 귀, 눈, 릴, 다리.
-      \\___/</pre>
-  <div id="dials"></div><button id="turn" class="red">돌린다</button>
-  <div id="ex"></div><div class="msg" id="msg"></div>`);
-  const draw=()=>{$('#dials').innerHTML='';G.dial.forEach((v,i)=>{const d=document.createElement('div');d.className='dial';
-    d.innerHTML=`<button data-d="${i}" data-s="1">▲</button><div class="n" data-n="${i}">${v}</div><button data-d="${i}" data-s="-1">▼</button>`;$('#dials').appendChild(d)});
-    $('#dials').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=+b.dataset.d;G.dial[i]=(G.dial[i]+ +b.dataset.s+10)%10;draw()})};
-  draw();
-  $('#turn').onclick=()=>{
-    if(G.dial.join()===CODE.join()){$('#msg').textContent='딸깍. 고리 문이 열린다.';say('나를 제대로 셌네.','happy');setTimeout(signal,800)}
-    else{$('#msg').textContent='다이얼이 갈리는 소리. 틀린 숫자.';say('다시 세어 봐. 천천히.','dot')}
-  };
-  const ex=$('#ex');
-  ex.appendChild(extra('다이얼 뒤를 들여다본다','peek','lil',()=>{G.cur++;$('#msg').textContent='금속에 긁어 쓴 글씨: "행성이 둥근 건 고양이가 둥글게 말고 자기 때문이다."';say('...그거 읽지 마.','wide')}));
-  ex.appendChild(extra('고양이가 버튼을 누르게 한다','press','lil',()=>{G.trust++;say('(살살 누른다)','happy');$('#msg').textContent='고양이가 막대 다리로 다이얼을 톡 건드린다. 뿌듯해 보인다.'}));
-  ex.appendChild(extra('문을 걷어찬다','kick','',()=>{G.trust--;say('!!','sad');$('#msg').textContent='아야. 아무 일도 없다. 고양이가 뒷걸음질 친다.'},true));
-}
-
-/* ============ room 4: signal ============ */
-const PAD=[['●',COL.red],['▲',COL.lilac],['■',COL.cream],['◆','#9ad0a0']];
-function beep(i){try{const A=window._ac||(window._ac=new (window.AudioContext||window.webkitAudioContext)());const o=A.createOscillator(),g=A.createGain();
-  o.type='square';o.frequency.value=[262,330,392,523][i];g.gain.value=.05;o.connect(g);g.connect(A.destination);o.start();o.stop(A.currentTime+.18)}catch(e){}}
-function signal(){
-  enter(4);G.round=0;G.input=[];
-  stage(`<h2>방 4 · 신호</h2>
-  <p>라디오가 패턴을 지직거립니다. 보고, 똑같이 따라 치세요. 세 라운드, 점점 길어집니다.</p>
-  <button id="listen" class="red">듣기</button> <span id="rd">라운드 1/3</span>
-  <div class="pads" id="pads"></div>
-  <div id="ex"></div><div class="msg" id="msg"></div>`);
-  PAD.forEach((p,i)=>{const b=document.createElement('button');b.className='pad';b.dataset.p=i;b.textContent=p[0];b.style.color=p[1];b.style.borderColor=p[1];
-    b.onclick=()=>press(i);$('#pads').appendChild(b)});
-  $('#listen').onclick=()=>play();
-  const ex=$('#ex');
-  ex.appendChild(extra('삐 소리 사이의 잡음을 듣는다','noise','lil',()=>{G.cur++;$('#msg').textContent='삐 소리 밑에서 아주 작은 목소리: "...거기 누구 있어?" 고양이 목소리 같다.';say('...그거 내 목소리야.','wide')}));
-  ex.appendChild(extra('삐- 하고 인사해 준다','beephi','lil',()=>{G.trust++;beep(1);say('!! 들렸대.','happy');$('#msg').textContent='당신이 인사 삐를 보낸다. 라디오가 두 번 삐삐 답한다.'}));
-  ex.appendChild(extra('신호를 방해한다','jam','',()=>{G.trust--;say('...너무 시끄러워.','sad');$('#msg').textContent='온통 잡음. 고양이가 귀를 막는다.'},true));
-  function flash(i,ms){const b=document.querySelector('.pad[data-p="'+i+'"]');b.classList.add('on');beep(i);setTimeout(()=>b.classList.remove('on'),ms*.8)}
-  function play(){
-    if(G.playing)return;G.playing=true;G.input=[];const n=G.round+3;let k=0;
-    const step=()=>{if(k>=n){G.playing=false;$('#msg').textContent='당신 차례.';return}flash(G.seq[k],420);k++;setTimeout(step,520)};
-    $('#msg').textContent='...';setTimeout(step,300);
-  }
-  function press(i){
-    if(G.playing)return;flash(i,200);G.input.push(i);const n=G.round+3,k=G.input.length-1;
-    if(G.input[k]!==G.seq[k]){G.input=[];$('#msg').textContent='틀린 삐. 다시 들어 보세요.';say('거의 맞았어! 다시.','dot');return}
-    if(G.input.length===n){G.round++;G.input=[];
-      if(G.round>=3){$('#msg').textContent='라디오가 조용해진다. 해치가 열린다.';say('...좋았어.','happy');setTimeout(catRoom,900)}
-      else{$('#rd').textContent='라운드 '+(G.round+1)+'/3';$('#msg').textContent='좋아요. 듣기를 눌러 더 긴 신호를 들으세요.'}}
-  }
-}
-
-/* ============ room 5: the cat ============ */
-function catRoom(){
-  enter(5);
-  const big=document.createElement('canvas');big.width=64;big.height=64;
-  stage(`<h2>방 5 · 고양이</h2><div id="bigc"></div>
-  <p id="narr">작고 둥근 방. 아주 작은 고양이가 아주 큰 방석에 앉아 있다. 둘 사이 기계 속에서 빨간 릴이 빛난다.</p>
-  <div id="ex"></div><div id="fin"></div><div class="msg" id="msg"></div>`);
-  big.style.cssText='width:160px;image-rendering:pixelated;background:#161616;border:2px solid var(--cream)';$('#bigc').appendChild(big);
-  const redraw=()=>drawCatTo(big,G.mood,3);redraw();
-  $('#ex').appendChild(extra('방을 둘러본다','look','lil',()=>{G.cur++;$('#msg').textContent='방석들. 쌓인 낡은 테이프들. 크레용으로 그린 해 그림. 얼굴이 있다.';say('어두울 때 그린 거야.','wide');redraw()}));
-  $('#ex').appendChild(extra('고양이 옆에 앉는다','sit','lil',()=>{G.trust++;$('#msg').textContent='앉는다. 고양이가 기대 온다. 따뜻하다.';say('...조금만 더 있다 갈래?','happy');redraw()}));
-  const fin=$('#fin');
-  const ch=(label,key,cls,fn)=>{const b=document.createElement('button');b.textContent=label;b.className=cls;b.dataset.key=key;b.onclick=fn;fin.appendChild(b)};
-  fin.innerHTML='<p>릴을 어떻게 할까요?</p>';
-  ch('릴을 돌려준다','give','red',()=>endGame(G.cur>=3?'firstlight':'slowdawn'));
-  ch('릴을 가진다','keep','',()=>endGame(G.trust>=3?'nightshift':'thief'));
-  ch('기다린다','wait','',()=>endGame('stay'));
-  if(G.cur>=4)ch('꼬리를 따라 어둠 속으로','follow','lil',()=>endGame('underside'));
-}
-
-/* ============ hints ============ */
-const HINTS={
-  1:['ls 와 cat 으로 파일을 읽어 보세요.','note.txt 에 꼬리 끝에 달린 것이라고 적혀 있어요. 4글자.','boot reel 이라고 입력하세요.'],
-  2:['행성이 먼저고, 어둠이 마지막이에요.','해는 릴이었고, 고양이가 떨어뜨렸어요.','순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠'],
-  3:['구석에 있는 고양이를 세어 보세요.','귀, 눈, 릴, 다리 순서예요.','2 2 1 2'],
-  4:['불이 켜지는 패드 순서를 보고 그대로 따라 하세요.','라운드마다 한 번씩 더 길어져요.','꼼수는 없어요. 천천히 들으세요.'],
-  5:['여기엔 틀린 선택이 없어요.','호기심이 많으면 숨은 문이 열려요 (호기심 ◆◆◆◆).','다정하고 호기심 많게 굴고 릴을 돌려주면 가장 환한 결말이에요.']
-};
 
 /* ============ endings ============ */
 const ENDINGS=[
  {id:'firstlight',title:'첫 빛',en:'FIRST LIGHT',mood:'happy',sun:true,tag:'해가 켜졌다.',
   text:['빨간 릴을 꼬리 끝에 다시 달아 준다.','딸깍, 해가 켜진다. 크림색 빛이 작은 행성 전체에 퍼진다.','고양이가 천천히 눈을 깜빡인다. 고맙다는 뜻이다.']},
  {id:'slowdawn',title:'느린 새벽',en:'SLOW DAWN',mood:'sleepy',sun:true,tag:'삐뚤빼뚤한 해돋이.',
-  text:['릴은 돌려줬지만, 고양이에게 아무것도 묻지 않았다.','해가 느릿느릿, 조금 삐딱하게 떠오른다.','"다음엔 둘러봐 줘." 고양이가 말한다.']},
+  text:['릴은 돌려줬지만, 이 행성을 제대로 둘러보지는 않았다.','해가 느릿느릿, 조금 삐딱하게 떠오른다.','"다음엔 둘러봐 줘." 고양이가 말한다.']},
  {id:'nightshift',title:'밤샘 근무',en:'NIGHT SHIFT',mood:'happy',sun:false,tag:'어둠이 따뜻해.',
   text:['릴을 가진 채 그대로 있는다. 고양이가 옆에서 몸을 만다.','행성은 어두운 채로, 따뜻하다.','둘은 반짝이는 작은 것들로 자기들만의 빛을 만든다.']},
  {id:'thief',title:'도둑',en:'THIEF',mood:'sad',sun:false,tag:'차가운 쪽.',
@@ -369,12 +679,15 @@ const ENDINGS=[
   text:['타이머가 0이 된다.','행성이 자기 그림자 속으로 미끄러진다.','고양이의 눈만 불빛이다. "다시 할래?" 고양이가 묻는다.']}
 ];
 function endGame(id){
-  if(G.ended)return;G.ended=true;G.ending=id;G.left=rem();
+  if(G.ended)return;G.ended=true;G.ending=id;G.left=rem();closeDlgSilent();held=null;showEnding(id)}
+function showEnding(id){
   const e=ENDINGS.find(x=>x.id===id);const v=load();v.seen=v.seen||{};v.seen[id]=1;store(v);
-  G.room=0;hud();say(e.id==='thief'?'...':'므르.',e.mood);
+  G.room=0;G.mode='title';hud();say(e.id==='thief'?'...':'므르.',e.mood);
   const rank=G.left>=300?'빠름':G.left>=120?'보통':'느림';
   const seen=Object.keys(v.seen).length;
-  stage(`<h2 id="etitle">엔딩 · ${e.title} <span class="small">${e.en}</span></h2>
+  $('#view').style.display='none';
+  const t=$('#title');t.style.display='block';
+  t.innerHTML=`<h2 id="etitle">엔딩 · ${e.title} <span class="small">${e.en}</span></h2>
   <p>${e.text.map(esc).join('<br>')}</p>
   <p class="small">${esc(G.name)} · 호기심 ${G.cur} · 신뢰 ${G.trust} · 힌트 ${G.hints} · 남은 시간 ${fmt(G.left)} (${rank})</p>
   <canvas id="pc" width="480" height="640" style="width:300px"></canvas>
@@ -384,17 +697,17 @@ function endGame(id){
   <h2>방명록</h2>
   <textarea id="gb" rows="2" maxlength="240" placeholder="고양이에게(그리고 우리에게) 한 줄 남겨 주세요"></textarea>
   <button id="gbpost">여기에 남기기</button><a id="gbgh" target="_blank" rel="noopener"><button type="button">pityplanet 에 보내기</button></a>
-  <div id="gblist" class="small"></div>`);
+  <div id="gblist" class="small"></div>`;
   $('#elist').innerHTML=ENDINGS.map(x=>v.seen[x.id]?('◆ '+x.title):'◇ ???').join(' · ');
   postcard($('#pc'),e);
   $('#save').onclick=()=>{$('#pc').toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='pityplanet_'+e.id+'.png';document.body.appendChild(a);a.click();a.remove()})};
-  $('#again').onclick=()=>{G.started=false;title()};
+  $('#again').onclick=()=>{title()};
   const gbl=()=>{const l=(load().gb||[]).slice(-5).reverse();$('#gblist').innerHTML=l.map(g=>'<div>• '+esc(g.n)+': '+esc(g.t)+'</div>').join('')};gbl();
-  const link=()=>{const t=$('#gb').value.trim();$('#gbgh').href='https://github.com/'+GUEST_REPO+'/issues/new?title='+encodeURIComponent('guestbook: '+e.en)+'&body='+encodeURIComponent(t+'\n\n— '+G.name+' ('+e.id+')')};
+  const link=()=>{const tx=$('#gb').value.trim();$('#gbgh').href='https://github.com/'+GUEST_REPO+'/issues/new?title='+encodeURIComponent('guestbook: '+e.en)+'&body='+encodeURIComponent(tx+'\n\n— '+G.name+' ('+e.id+')')};
   $('#gb').oninput=link;link();
-  $('#gbpost').onclick=()=>{const t=$('#gb').value.trim();if(!t)return;const o=load();o.gb=(o.gb||[]).concat([{n:G.name,t,e:e.id}]);store(o);$('#gb').value='';link();gbl()};
+  $('#gbpost').onclick=()=>{const tx=$('#gb').value.trim();if(!tx)return;const o=load();o.gb=(o.gb||[]).concat([{n:G.name,t:tx,e:e.id}]);store(o);$('#gb').value='';link();gbl()};
 }
-const KFONT='Miraero';
+const KFONT='"Miraero","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif';
 function postcard(cv,e){
   const W=120,H=160,lo=document.createElement('canvas');lo.width=W;lo.height=H;const c=lo.getContext('2d');
   c.fillStyle=COL.ink;c.fillRect(0,0,W,H);
@@ -407,17 +720,19 @@ function postcard(cv,e){
   const x=cv.getContext('2d');x.imageSmoothingEnabled=false;x.fillStyle=COL.cream;x.fillRect(0,0,480,640);
   x.fillStyle=COL.ink;x.fillRect(16,16,448,448);x.drawImage(lo,0,0,W,H*.75,16,16,448,448);
   x.fillStyle=COL.ink;x.textAlign='center';
-  x.font='bold 40px '+KFONT;x.fillText(e.title,240,522);
-  x.font='16px '+KFONT;x.fillText(e.en,240,546);
-  x.font='18px '+KFONT;x.fillText(G.name+' 에게',240,574);
-  x.fillText('"'+e.tag+'"',240,598);
-  x.font='13px '+KFONT;x.fillText('호기심 '+G.cur+'  신뢰 '+G.trust+'  남은 시간 '+fmt(G.left)+'  힌트 '+G.hints,240,618);
+  x.font='bold 40px '+KFONT;x.fillText(LANG==='en'?e.en:e.title,240,522);
+  x.font='16px '+KFONT;x.fillText(LANG==='en'?e.title+' ('+e.en+')':e.en,240,546);
+  x.font='18px '+KFONT;x.fillText(LANG==='en'?'for '+G.name:G.name+' 에게',240,574);
+  x.fillText('"'+tr(e.tag)+'"',240,598);
+  x.font='13px '+KFONT;x.fillText(LANG==='en'?'curious '+G.cur+'  trust '+G.trust+'  '+fmt(G.left)+' left  hints '+G.hints:'호기심 '+G.cur+'  신뢰 '+G.trust+'  남은 시간 '+fmt(G.left)+'  힌트 '+G.hints,240,618);
   x.fillStyle=COL.red;x.fillText('pityplanet · escape.exe',240,634);
   for(let i=16;i<464;i+=4){x.fillStyle=COL.ink;x.fillRect(i,484+((i>>2)&1)*2,2,2)}
 }
 
 /* ============ boot ============ */
-preloadArt();drawCat();title();
+$('#langbtn').onclick=()=>setLang(LANG==='en'?'ko':'en');
+if(document.fonts&&document.fonts.load){document.fonts.load('16px Miraero','가a').then(()=>{const c=$('#pc');if(G.ended&&c)postcard(c,ENDINGS.find(x=>x.id===G.ending))})}
+preloadArt();applyStatic();drawCat();title();if(LANG==='en')trNode(document.body);
 </script>
-<div style="position:fixed;left:6px;bottom:3px;z-index:9;font:10px Miraero,monospace;color:#B7AEE0;opacity:.7;pointer-events:none">font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License</div></body>
+</body>
 </html>
