@@ -67,10 +67,10 @@ input[type=text],textarea{font:inherit;background:#000;color:var(--cream);border
   </div>
   <div id="pad">
     <div class="dp"><span></span><button data-k="ArrowUp">▲</button><span></span><button data-k="ArrowLeft">◀</button><button data-k="ArrowDown">▼</button><button data-k="ArrowRight">▶</button></div>
-    <div><button data-k="Enter" class="red" id="padA" style="width:70px;height:60px">조사</button><button data-k="Escape" id="padB" style="width:60px;height:60px">닫기</button></div>
+    <div><button data-k="Enter" class="red" id="padA" style="width:84px;height:60px">살펴보기</button><button data-k="Escape" id="padB" style="width:60px;height:60px">닫기</button></div>
   </div>
   <p class="small" id="credit">made by @pityplanet · Font: Miraero Normal © 2016 Damheo Lee, MIT License (../fonts/LICENSE-MiraeroNormal.txt)</p>
-  <p class="small" id="foot">방향키로 걷고 · 스페이스/엔터로 조사 · Esc로 닫기. 작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.</p>
+  <p class="small" id="foot">방향키로 걷고 · 스페이스/엔터로 살펴보기 · Esc로 닫기. 작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.</p>
 </div>
 <script>
 /* ============ constants & state ============ */
@@ -99,8 +99,8 @@ function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','
 let LANG=(params.get('lang')||(function(){try{return localStorage.getItem('pp_lang')}catch(e){return null}})()||'ko')==='en'?'en':'ko';
 const EN=(a=>{const o={};for(let i=0;i<a.length;i+=2)o[a[i]]=a[i+1];return o})([
 `아주 작은 행성의 잠긴 방에서 눈을 뜹니다. 해가 꺼져 있고, 빨간 릴이 없어졌어요.`,`You wake up in a locked room on a very small planet. The sun is off, and a red reel is missing.`,
-`방향키로 걸어 다니며 물건을 조사하고, 퍼즐을 풀어 방 다섯 개를 지나가세요. 약 10분. 고양이가 따라다닙니다. 선택이 결말을 바꿉니다.`,`Walk with the arrow keys, examine things, solve puzzles and pass through five rooms. About 10 minutes. A cat follows you. Your choices change the ending.`,
-`엽서에 적을 이름:`,`Name for the postcard:`,`이름`,`name`,`눈을 뜬다`,`wake up`,`본 엔딩:`,`Endings found:`,
+`방향키로 걸어 다니며 물건을 살펴보고, 퍼즐을 풀어 방 다섯 개를 지나가세요. 약 10분. 고양이가 따라다닙니다. 선택이 결말을 바꿉니다.`,`Walk with the arrow keys, examine things, solve puzzles and pass through five rooms. About 10 minutes. A cat follows you. Your choices change the ending.`,
+`엽서에 적을 이름:`,`Name for the postcard:`,`이름`,`name`,`눈을 뜬다`,`wake up`,`찾은 엔딩:`,`Endings found:`,
 `방명록`,`Guestbook`,`엽서 저장 (png)`,`save postcard (png)`,`다시 하기`,`play again`,`여기에 남기기`,`post here`,`pityplanet 에 보내기`,`send to pityplanet`,
 `고양이에게(그리고 우리에게) 한 줄 남겨 주세요`,`leave a line for the cat (and for us)`,
 `벽에 붙은 쪽지:`,`A note stuck to the wall:`,`"열쇠 = 꼬리 끝에 달린 동그랗고 빨간 것.`,`"KEY = the round red thing at the end of a tail.`,`영어로 4글자. 한글로는 2글자. 터미널에 입력할 것."`,`4 letters in English. 2 in Korean. Type it into the terminal."`,
@@ -117,31 +117,31 @@ const EN=(a=>{const o={};for(let i=0;i<a.length;i+=2)o[a[i]]=a[i+1];return o})([
 `옛날에 작은 행성이 있었어`,`once there was a small planet`,`해가 하나 있었지`,`it had one sun`,`해는 빨간 릴이었어`,`the sun was a red reel`,`고양이가 그걸 떨어뜨렸어`,`a cat dropped it`,`그리고 어둠이 들어왔어`,`and the dark came in`,
 `테이프 기계`,`Tape machine`,`이야기 순서대로 놓고 재생하세요.`,`Put them in story order, then press play.`,`(비어 있음)`,`(empty)`,`재생`,`play`,`비우기`,`clear`,
 `테이프가 깨끗하게 재생된다. 기계가 딸깍 열린다.`,`The tape plays clean. The machine clicks open.`,`치지직. 그런 이야기가 아니었다.`,`Static. That's not how the story went.`,`...그게 이야기야.`,`...that's the story.`,`아니야, 행성에서 시작했어.`,`no, it started with the planet.`,
-`고리 다이얼`,`Ring dial`,`◀▶ 칸 선택 · ▲▼ 숫자 · 엔터 돌리기`,`◀▶ select · ▲▼ number · enter to turn`,`돌린다`,`turn`,`딸깍. 고리 문이 열린다.`,`Click. The ring door opens.`,`다이얼이 갈리는 소리. 틀린 숫자.`,`The dials grind. Wrong number.`,`나를 제대로 셌네.`,`you counted me right.`,`다시 세어 봐. 천천히.`,`count again. slowly.`,
+`고리 다이얼`,`Ring dial`,`◀▶ 칸 선택 · ▲▼ 숫자 · 엔터 돌리기`,`◀▶ select · ▲▼ number · enter to turn`,`돌린다`,`turn`,`딸깍. 고리 문이 열린다.`,`Click. The ring door opens.`,`다이얼이 드르륵 돌아간다. 숫자가 안 맞는다.`,`The dials grind. Wrong number.`,`나를 제대로 셌네.`,`you counted me right.`,`다시 세어 봐. 천천히.`,`count again. slowly.`,
 `벽화: 고양이 그림 옆에 숫자 칸이 네 개 있다.`,`A mural: four number boxes next to a cat drawing.`,`"귀 ▢ 눈 ▢ 릴 ▢ 다리 ▢"`,`"ears ▢ eyes ▢ reel ▢ legs ▢"`,`...고양이를 세어 보면 될 것 같다.`,`...maybe counting the cat will do.`,
 `...그거 읽지 마.`,`...don't read that.`,`헐거운 벽돌을 빼 보니 안쪽에 긁은 글씨가 있다.`,`You pull out a loose brick. Something is scratched on the inside.`,`"행성이 둥근 건 고양이가 둥글게 말고 자기 때문이다."`,`"The planet is round because the cat sleeps curled up."`,
 `고리 행성 무늬 화분.`,`A pot with a ringed-planet pattern.`,`상자. 안에 낡은 다이얼 손잡이가 가득하다.`,`A box full of old dial knobs.`,
 `라디오가 지직거린다.`,`The radio crackles.`,`발판 네 개가 바닥에서 번쩍일 거야. 같은 순서로 밟아 봐.`,`Four floor pads will flash. Step on them in the same order.`,
 `...그거 내 목소리야.`,`...that's my voice.`,`삐 소리 사이의 잡음에 귀를 기울인다.`,`You listen to the noise between the beeps.`,`"...거기 누구 있어?" 아주 작은 목소리. 고양이 목소리 같다.`,`"...is anyone there?" A tiny voice. It sounds like the cat.`,
 `안테나 부품 상자.`,`A box of antenna parts.`,`안테나 옆에서도 화분은 자란다.`,`Even next to the antenna, the pot grows.`,
-`당신 차례. 같은 순서로 발판을 밟으세요.`,`Your turn. Step on the pads in the same order.`,`틀린 삐. 라디오에서 다시 들으세요.`,`Wrong beep. Listen again at the radio.`,`거의 맞았어! 다시.`,`almost! again.`,
+`이제 직접 해 볼 차례예요. 같은 순서로 발판을 밟아 보세요.`,`Your turn. Step on the pads in the same order.`,`순서가 달랐어요. 라디오로 다시 들어 보세요.`,`Wrong beep. Listen again at the radio.`,`거의 맞았어! 다시.`,`almost! again.`,
 `라디오가 조용해진다. 문이 열린다.`,`The radio goes quiet. The door opens.`,`...좋았어.`,`...that was nice.`,
 `어두울 때 그린 거야.`,`i drew that when it was dark.`,`크레용으로 그린 해 그림. 얼굴이 있다.`,`A sun drawn in crayon. It has a face.`,`그 옆에 낡은 테이프들, 닳은 방석들.`,`Next to it, old tapes and worn cushions.`,
 `...조금만 더 있다 갈래?`,`...stay a bit longer?`,`아주 큰 방석에 앉아 본다. 고양이가 옆으로 와서 기댄다. 따뜻하다.`,`You sit on the huge cushion. The cat comes over and leans on you. Warm.`,
 `쌓인 테이프. 맨 위에 "다시 켜지면 같이 듣기"라고 적혀 있다.`,`Stacked tapes. On top it says "when it turns on again, listen together".`,
 `기계 속에서 빨간 릴이 빛난다. 어떻게 할까?`,`The red reel glows inside the machine. What do you do?`,`릴을 돌려준다`,`give the reel back`,`릴을 가진다`,`keep the reel`,`기다린다`,`wait`,`꼬리를 따라 어둠 속으로`,`follow the tail into the dark`,`아직 정하지 않는다`,`not yet`,
-`고양이가 당신을 올려다본다.`,`The cat looks up at you.`,`쓰다듬는다`,`pet it`,`말을 건다`,`talk to it`,`밀친다`,`push it away`,`그만둔다`,`never mind`,
-`므르르...`,`mrrr...`,`...! 므르.`,`...! mrr.`,`...!!`,`...!!`,`고양이가 이미 충분히 쓰다듬어졌다는 얼굴이다.`,`The cat looks like it has been petted enough.`,`(고양이는 말이 없다)`,`(the cat says nothing)`,`고양이가 멀찍이 떨어져 앉는다.`,`The cat sits far away.`,
-`문이 잠겨 있다.`,`The door is locked.`,`주변을 조사하고 퍼즐을 풀어 보자.`,`Let's look around and solve the puzzle.`,
+`고양이가 올려다본다.`,`The cat looks up at you.`,`쓰다듬는다`,`pet it`,`말을 건다`,`talk to it`,`밀친다`,`push it away`,`그만둔다`,`never mind`,
+`므르르...`,`mrrr...`,`...! 므르.`,`...! mrr.`,`...!!`,`...!!`,`고양이가 "이제 됐어" 하는 얼굴이다.`,`The cat looks like it has been petted enough.`,`(고양이는 말이 없다)`,`(the cat says nothing)`,`고양이가 멀찍이 떨어져 앉는다.`,`The cat sits far away.`,
+`문이 잠겨 있다.`,`The door is locked.`,`주변을 살펴보고 퍼즐을 풀어 보자.`,`Let's look around and solve the puzzle.`,
 `...안녕?`,`...hi?`,`...므르?`,`...mrr?`,`테이프 들려? 내가 제일 좋아하는 거야.`,`can you hear the tape? it's my favorite.`,`오래된 테이프야. 내가 만든 것 같아.`,`it's an old tape. i think i made it.`,`조용히 해 줘.`,`quiet, please.`,
 `다이얼이 널 좋아하나 봐.`,`the dial likes you.`,`나를 세어 봐. 내가 답이야.`,`count me. i'm the answer.`,`너 좀 거칠다.`,`you're a bit rough.`,`누가 부르고 있어. 다정한 사람이면 좋겠다.`,`someone is calling. i hope they're kind.`,`삐. 삐. 나 삐 소리 좋아해.`,`beep. beep. i like beeps.`,`여기 너무 시끄러워.`,`it's too loud here.`,
 `여기까지 와 줬구나. 고마워.`,`you came all this way. thank you.`,`방을 찾았네. 이제 어떡할래?`,`you found the room. what now?`,`가져가도 돼. 말리지 않을게.`,`you can take it. i won't stop you.`,
 `부팅`,`Boot`,`테이프`,`Tape`,`고리`,`Ring`,`신호`,`Signal`,`고양이`,`Cat`,`끝`,`the end`,`힌트 (-20초)`,`hint (-20s)`,
-`벽의 쪽지와 책장의 일기를 조사해 보세요. 터미널은 위쪽 가운데에 있어요.`,`Examine the wall note and the diary on the shelf. The terminal is at the top center.`,
+`벽의 쪽지와 책장의 일기를 읽어 보세요. 터미널은 위쪽 가운데에 있어요.`,`Examine the wall note and the diary on the shelf. The terminal is at the top center.`,
 `열쇠는 꼬리 끝에 달린 동그랗고 빨간 것. 터미널에 4글자 영어 단어를 입력해요.`,`The key is the round red thing at the end of a tail. Type a 4-letter English word into the terminal.`,`터미널에 reel (또는 릴) 을 입력하세요.`,`Type reel into the terminal.`,
-`방 곳곳에 테이프 조각 여덟 개가 떨어져 있어요. 걸어서 주워 보세요. (이야기가 되는 건 다섯 개예요)`,`Eight tape pieces lie around the room. Walk over them to pick them up. (Five of them make the story.)`,`다 줍고 위쪽 기계를 조사해 이야기 순서대로 놓으세요.`,`Once you have all five, examine the machine at the top and put them in story order.`,`순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠`,`Order: planet / sun / reel / cat dropped it / dark`,
+`방 곳곳에 테이프 조각 여덟 개가 떨어져 있어요. 걸어서 주워 보세요. (이야기가 되는 건 다섯 개예요)`,`Eight tape pieces lie around the room. Walk over them to pick them up. (Five of them make the story.)`,`다 줍고 위쪽 기계에 이야기 순서대로 놓아 보세요.`,`Once you have all five, examine the machine at the top and put them in story order.`,`순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠`,`Order: planet / sun / reel / cat dropped it / dark`,
 `벽화와 자기 옆을 따라다니는 고양이를 세어 보세요.`,`Count the cat in the mural and the one following you.`,`귀, 눈, 릴, 다리 순서예요.`,`Ears, eyes, reel, legs, in that order.`,`2 2 1 2`,`2 2 1 2`,
-`다이얼에 손잡이가 없다면 상자를 뒤져 보세요.`,`If the dial has no knob, search the boxes.`,`라디오가 꺼져 있다면 근처 상자에서 건전지를 찾아 보세요.`,`If the radio is off, look for a battery in a nearby box.`,`라디오를 조사하면 바닥 발판 네 개가 순서대로 빛나요.`,`Examine the radio and four floor pads light up in order.`,`같은 순서로 발판 위를 걸어가세요. 라운드마다 하나씩 길어져요 (총 4라운드).`,`Walk onto the pads in the same order. Each round adds one (4 rounds).`,`꼼수는 없어요. 천천히 보고 따라 걸으세요.`,`No tricks. Watch slowly and walk it.`,
+`다이얼에 손잡이가 없다면 상자를 뒤져 보세요.`,`If the dial has no knob, search the boxes.`,`라디오가 꺼져 있다면 근처 상자에서 건전지를 찾아 보세요.`,`If the radio is off, look for a battery in a nearby box.`,`라디오를 살펴보면 바닥 발판 네 개가 순서대로 빛나요.`,`Examine the radio and four floor pads light up in order.`,`같은 순서로 발판 위를 걸어가세요. 한 판 지날 때마다 하나씩 길어져요 (모두 4판).`,`Walk onto the pads in the same order. Each round adds one (4 rounds).`,`꼼수는 없어요. 천천히 보고 따라 걸으세요.`,`No tricks. Watch slowly and walk it.`,
 `여기엔 틀린 선택이 없어요. 방을 둘러보고 고양이와 이야기해 보세요.`,`There are no wrong choices here. Look around and talk to the cat.`,`호기심이 많으면 숨은 선택지가 나와요 (호기심 ◆◆◆◆).`,`If you're curious enough, a hidden choice appears (curious ◆◆◆◆).`,`다정하고 호기심 많게 굴고 릴을 돌려주면 가장 환한 결말이에요.`,`Be kind and curious, give the reel back, and you get the brightest ending.`,
 `첫 빛`,`First Light`,`느린 새벽`,`Slow Dawn`,`밤샘 근무`,`Night Shift`,`도둑`,`Thief`,`머무르기`,`Stay`,`행성의 뒷면`,`Underside`,`일식`,`Eclipse`,
 `해가 켜졌다.`,`The sun came on.`,`삐뚤빼뚤한 해돋이.`,`A crooked sunrise.`,`어둠이 따뜻해.`,`The dark is warm.`,`차가운 쪽.`,`The cold side.`,`아무 일도 없었다. 좋았다.`,`Nothing happened. It was nice.`,`행성에는 뒷면이 있다.`,`The planet has a back.`,`시간이 다 됐다.`,`Time ran out.`,
@@ -169,11 +169,11 @@ function trCore(c){
   if(m=c.match(/^얻었다: (.+)$/))return 'got: '+(ITEMEN[m[1]]||m[1]);
   if(m=c.match(/^(.+) (\d)\/3$/))return trCore(m[1])+' '+m[2]+'/3';
   if(m=c.match(/^힌트: (.+)$/))return 'hint: '+trCore(m[1]);
-  if(m=c.match(/^잘 보세요 — 라운드 (\d)\/4$/))return 'Watch closely — round '+m[1]+'/4';
-  if(m=c.match(/^좋아요! 라디오를 다시 조사해 더 긴 신호를 들으세요\. \((\d)\/4\)$/))return 'Good! Examine the radio again for a longer signal. ('+m[1]+'/4)';
+  if(m=c.match(/^잘 보세요\. \((\d)\/4\)$/))return 'Watch closely — round '+m[1]+'/4';
+  if(m=c.match(/^좋아요! 라디오를 다시 켜서 더 긴 신호를 들어 보세요\. \((\d)\/4\)$/))return 'Good! Examine the radio again for a longer signal. ('+m[1]+'/4)';
   if(m=c.match(/^지금 가진 조각: (\d+)개\. 아직 이야기가 비어 있다\.$/))return 'Pieces so far: '+m[1]+'. The story still has gaps.';
   if(m=c.match(/^벽에 손으로 그린 낙서: "(.+)"$/))return 'A doodle drawn by hand on the wall: "'+(DOODLE_EN[m[1]]||m[1])+'"';
-  if(m=c.match(/^거부됨: (.*)\. 해는 계속 꺼져 있다\.$/))return 'denied: '+trCore(m[1])+'. The sun stays off.';
+  if(m=c.match(/^\[(.*)\] 아니다\. 해는 그대로 꺼져 있다\.$/))return 'denied: '+trCore(m[1])+'. The sun stays off.';
   if(m=c.match(/^엔딩 · .+$/))return 'ENDING ·';
   if(m=c.match(/^(.*) · 호기심 (-?\d+) · 신뢰 (-?\d+) · 힌트 (\d+) · 남은 시간 (\S+) \((.+)\)$/))return m[1]+' · curious '+m[2]+' · trust '+m[3]+' · hints '+m[4]+' · '+m[5]+' left ('+(RANK[m[6]]||m[6])+')';
   if(c.includes(' · ')&&/[가-힣]/.test(c))return c.split(' · ').map(trStr).join(' · ');
@@ -197,8 +197,8 @@ function applyStatic(){
   const en=LANG==='en';document.documentElement.lang=en?'en':'ko';
   $('#hintbtn').textContent=en?'hint (-20s)':'힌트 (-20초)';
   $('#langbtn').textContent=en?'한국어':'EN';
-  $('#padA').textContent=en?'examine':'조사';$('#padB').textContent=en?'close':'닫기';
-  $('#foot').textContent=en?'Walk with the arrow keys · space/enter to examine · Esc to close. A small black cat lives on a small planet. The red reel at the end of its tail is the planet\'s sun.':'방향키로 걷고 · 스페이스/엔터로 조사 · Esc로 닫기. 작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.';
+  $('#padA').textContent=en?'examine':'살펴보기';$('#padB').textContent=en?'close':'닫기';
+  $('#foot').textContent=en?'Walk with the arrow keys · space/enter to examine · Esc to close. A small black cat lives on a small planet. The red reel at the end of its tail is the planet\'s sun.':'방향키로 걷고 · 스페이스/엔터로 살펴보기 · Esc로 닫기. 작은 행성에 작고 검은 고양이가 산다. 꼬리 끝의 빨간 릴이 이 행성의 해다.';
 }
 function setLang(l){
   LANG=l;try{localStorage.setItem('pp_lang',l)}catch(e){}
@@ -463,10 +463,10 @@ setInterval(()=>{
 let toastT;
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toastT);toastT=setTimeout(()=>e.style.display='none',2200)}
 const HINTS={
-  1:['벽의 쪽지와 책장의 일기를 조사해 보세요. 터미널은 위쪽 가운데에 있어요.','열쇠는 꼬리 끝에 달린 동그랗고 빨간 것. 터미널에 4글자 영어 단어를 입력해요.','터미널에 reel (또는 릴) 을 입력하세요.'],
-  2:['방 곳곳에 테이프 조각 여덟 개가 떨어져 있어요. 걸어서 주워 보세요. (이야기가 되는 건 다섯 개예요)','다 줍고 위쪽 기계를 조사해 이야기 순서대로 놓으세요.','순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠'],
+  1:['벽의 쪽지와 책장의 일기를 읽어 보세요. 터미널은 위쪽 가운데에 있어요.','열쇠는 꼬리 끝에 달린 동그랗고 빨간 것. 터미널에 4글자 영어 단어를 입력해요.','터미널에 reel (또는 릴) 을 입력하세요.'],
+  2:['방 곳곳에 테이프 조각 여덟 개가 떨어져 있어요. 걸어서 주워 보세요. (이야기가 되는 건 다섯 개예요)','다 줍고 위쪽 기계에 이야기 순서대로 놓아 보세요.','순서: 행성 / 해 / 릴 / 고양이가 떨어뜨림 / 어둠'],
   3:['다이얼에 손잡이가 없다면 상자를 뒤져 보세요.','벽화와 자기 옆을 따라다니는 고양이를 세어 보세요.','귀, 눈, 릴, 다리 순서예요.','2 2 1 2'],
-  4:['라디오가 꺼져 있다면 근처 상자에서 건전지를 찾아 보세요.','라디오를 조사하면 바닥 발판 네 개가 순서대로 빛나요.','같은 순서로 발판 위를 걸어가세요. 라운드마다 하나씩 길어져요 (총 4라운드).','꼼수는 없어요. 천천히 보고 따라 걸으세요.'],
+  4:['라디오가 꺼져 있다면 근처 상자에서 건전지를 찾아 보세요.','라디오를 살펴보면 바닥 발판 네 개가 순서대로 빛나요.','같은 순서로 발판 위를 걸어가세요. 한 판 지날 때마다 하나씩 길어져요 (모두 4판).','꼼수는 없어요. 천천히 보고 따라 걸으세요.'],
   5:['여기엔 틀린 선택이 없어요. 방을 둘러보고 고양이와 이야기해 보세요.','호기심이 많으면 숨은 선택지가 나와요 (호기심 ◆◆◆◆).','다정하고 호기심 많게 굴고 릴을 돌려주면 가장 환한 결말이에요.']
 };
 $('#hintbtn').onclick=()=>{
@@ -522,7 +522,7 @@ function openTerminal(){
   inp.addEventListener('keydown',e=>{
     if(e.key==='Enter'){const w=inp.value.trim().toLowerCase();inp.value='';
       if(w==='reel'||w==='릴'){$('#tmsg').textContent='[ok] 릴 확인. 문이 열린다...';say('므르!','e10_sparkle');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},700)}
-      else $('#tmsg').textContent='거부됨: '+(w||'(없음)')+'. 해는 계속 꺼져 있다.'}
+      else $('#tmsg').textContent='['+(w||'(없음)')+'] 아니다. 해는 그대로 꺼져 있다.'}
     else if(e.key==='Escape')closePanel();
     e.stopPropagation();
   });
@@ -562,7 +562,7 @@ function openDial(code,ttl){code=code||CODE;
     $('#dials').querySelectorAll('button').forEach(b=>b.onclick=()=>{const i=+b.dataset.d;sel=i;G.dial[i]=(G.dial[i]+ +b.dataset.s+10)%10;draw()})};
   const turn=()=>{
     if(G.dial.join()===code.join()){$('#msg').textContent=G.scn===2?K('딸깍. 문이 열린다.','Click. The gate opens.'):'딸깍. 고리 문이 열린다.';say('나를 제대로 셌네.','x18_wink_star');G.doorOpen=true;setTimeout(()=>{closePanel();toast('오른쪽 문이 열렸다')},800)}
-    else{$('#msg').textContent='다이얼이 갈리는 소리. 틀린 숫자.';say('다시 세어 봐. 천천히.','x16_question')}};
+    else{$('#msg').textContent='다이얼이 드르륵 돌아간다. 숫자가 안 맞는다.';say('다시 세어 봐. 천천히.','x16_question')}};
   draw();$('#turn').onclick=turn;$('#dcl').onclick=closePanel;
 }
 /* ---- signal (room 4): walk on pads ---- */
@@ -571,16 +571,16 @@ function beep(i){try{const A=window._ac||(window._ac=new (window.AudioContext||w
 function flashPad(i,ms){G.lit=i;beep(i);setTimeout(()=>{if(G.lit===i)G.lit=-1},ms)}
 function playSeq(){
   if(G.playing)return;G.playing=true;G.input=[];const n=G.round+3;let k=0;
-  toast('잘 보세요 — 라운드 '+(G.round+1)+'/4');
-  const step=()=>{if(k>=n){G.playing=false;toast('당신 차례. 같은 순서로 발판을 밟으세요.');return}flashPad(G.seq[k],420);k++;setTimeout(step,560)};
+  toast('잘 보세요. ('+(G.round+1)+'/4)');
+  const step=()=>{if(k>=n){G.playing=false;toast('이제 직접 해 볼 차례예요. 같은 순서로 발판을 밟아 보세요.');return}flashPad(G.seq[k],420);k++;setTimeout(step,560)};
   setTimeout(step,400);
 }
 function padStep(i){
   if(G.playing)return;flashPad(i,200);flashMood('e10_sparkle',500);G.input.push(i);const n=G.round+3,k=G.input.length-1;
-  if(G.input[k]!==G.seq[k]){G.input=[];flashMood('x09_surprised',900);toast('틀린 삐. 라디오에서 다시 들으세요.');say('거의 맞았어! 다시.','p18_curious');return}
+  if(G.input[k]!==G.seq[k]){G.input=[];flashMood('x09_surprised',900);toast('순서가 달랐어요. 라디오로 다시 들어 보세요.');say('거의 맞았어! 다시.','p18_curious');return}
   if(G.input.length===n){G.round++;G.input=[];
     if(G.round>=4){toast('라디오가 조용해진다. 문이 열린다.');say('...좋았어.','x14_content');G.doorOpen=true}
-    else toast('좋아요! 라디오를 다시 조사해 더 긴 신호를 들으세요. ('+(G.round+1)+'/4)')}
+    else toast('좋아요! 라디오를 다시 켜서 더 긴 신호를 들어 보세요. ('+(G.round+1)+'/4)')}
 }
 /* ---- room 5 final ---- */
 function finalChoice(){
@@ -593,8 +593,8 @@ function finalChoice(){
 /* ---- cat interaction ---- */
 function catTalk(){
   const r=G.room;
-  ask('고양이가 당신을 올려다본다.',[
-    {t:'쓰다듬는다',f:()=>{if(once('pet'+r,()=>{G.trust++;say(tone()==='warm'?'므르르...':'...! 므르.',tone()==='warm'?'x11_love':'x07_blush');toast('신뢰 +1');hud()}))return;talk(['고양이가 이미 충분히 쓰다듬어졌다는 얼굴이다.'])}},
+  ask('고양이가 올려다본다.',[
+    {t:'쓰다듬는다',f:()=>{if(once('pet'+r,()=>{G.trust++;say(tone()==='warm'?'므르르...':'...! 므르.',tone()==='warm'?'x11_love':'x07_blush');toast('신뢰 +1');hud()}))return;talk(['고양이가 "이제 됐어" 하는 얼굴이다.'])}},
     {t:'말을 건다',f:()=>{const l=(G.scn===2?LINES2:LINES)[r-1][tone()];say(l[0]||'...',l[1]||'dot');talk([l[0]||'(고양이는 말이 없다)'])}},
     {t:'밀친다',f:()=>{if(once('push'+r,()=>{G.trust--;say('...!!','x09_surprised');setTimeout(()=>{if(G.mood==='x09_surprised')setMood('x08_worried')},1200);toast('신뢰 -1');hud()}))return;talk(['고양이가 멀찍이 떨어져 앉는다.'])}},
     {t:'그만둔다',f:null}]);
@@ -644,7 +644,7 @@ function interact(){
   for(const [x,y] of cand){
     if(x===G.cx&&y===G.cy){catTalk();return}
     const ob=objAt(x,y);if(ob){ob.act();return}
-    if(x===G.R.doorX&&y===G.R.doorY&&!G.doorOpen){if(G.R.doorAct){G.R.doorAct();return}talk(['문이 잠겨 있다.','주변을 조사하고 퍼즐을 풀어 보자.']);return}
+    if(x===G.R.doorX&&y===G.R.doorY&&!G.doorOpen){if(G.R.doorAct){G.R.doorAct();return}talk(['문이 잠겨 있다.','주변을 살펴보고 퍼즐을 풀어 보자.']);return}
   }
 }
 let held=null,holdT=null;
@@ -726,10 +726,10 @@ const LINES2={
   4:{warm:[K('여기 올라오면 바람이 좋아.','The wind is nice up here.'),'x01_heart_eyes'],mid:[K('세어 보자. 하나, 둘, 셋...','Let\'s count. One, two, three...'),'p06_ears_up_alert'],cold:[K('빨리 세고 가. 추워.','Count fast and go. It\'s cold.'),'x08_worried']}
 };
 const HINTS2={
-  1:[K('팻말 세 개를 오른쪽 불 켜진 칸 세 곳으로 밀어 넣으세요. 가운데 벽의 틈으로 지나가야 해요.','Push the three signs onto the three lit squares on the right. You have to go through the gap in the middle wall.'),K('팻말은 밀기만 되고 당기기는 안 돼요. 먼저 한 줄(가운데 줄)로 보낸 다음, 오른쪽에서 위아래로 밀어 자리를 맞추세요.','Signs can only be pushed, not pulled. Get each one to the middle row first, then push it up or down on the right side.'),K('막히면 왼쪽 위 시간표를 조사해서 팻말을 처음 자리로 되돌리세요.','If you get stuck, examine the timetable at top left to put the signs back.')],
-  2:[K('세 가게가 각자 원하는 걸 말해 줘요. 전부 들어 보세요.','The three stalls tell you what they want. Hear them all.'),K('바닥에 떨어진 은행잎을 주워서 시작하세요. 잎 → 오리구이 → 항아리 → 열쇠 순서예요.','Start by picking up the ginkgo leaf on the floor. Leaf → roast duck → jar → key.'),K('열쇠를 얻으면 오른쪽 문을 조사하세요.','Once you have the key, examine the door on the right.')],
+  1:[K('팻말 세 개를 오른쪽 불 켜진 칸 세 곳으로 밀어 넣으세요. 가운데 벽의 틈으로 지나가야 해요.','Push the three signs onto the three lit squares on the right. You have to go through the gap in the middle wall.'),K('팻말은 밀기만 되고 당길 순 없어요. 먼저 가운데 줄로 보낸 다음, 오른쪽에서 위나 아래로 밀어 칸을 맞추세요.','Signs can only be pushed, not pulled. Get each one to the middle row first, then push it up or down on the right side.'),K('막히면 왼쪽 위 시간표를 살펴보고 팻말을 처음 자리로 되돌리세요.','If you get stuck, examine the timetable at top left to put the signs back.')],
+  2:[K('세 가게가 각자 원하는 걸 말해 줘요. 전부 들어 보세요.','The three stalls tell you what they want. Hear them all.'),K('바닥에 떨어진 은행잎을 주워서 시작하세요. 잎 → 오리구이 → 항아리 → 열쇠 순서예요.','Start by picking up the ginkgo leaf on the floor. Leaf → roast duck → jar → key.'),K('열쇠를 얻으면 오른쪽 문으로 가 보세요.','Once you have the key, examine the door on the right.')],
   3:[K('개울에는 돌이 놓여 있어요. 한 번 밟고 떠나면 그 돌은 가라앉아요.','There are stones in the stream. A stone sinks once you step off it.'),K('돌 위의 별 세 개를 모두 주워야 문이 열려요. 지름길은 별을 놓치게 돼요.','You need all three stars on the stones. Shortcuts make you miss a star.'),K('첫 돌에서 오른쪽 한 칸, 위로 두 칸(별), 오른쪽 두 칸, 아래로 네 칸(별), 오른쪽 두 칸, 위로 두 칸(별) 순서로 가 보세요.','From the first stone: one right, two up (star), two right, four down (star), two right, two up (star).')],
-  4:[K('위쪽 팻말에 무엇을 세라고 적혀 있어요.','The sign at the top says what to count.'),K('비둘기, 가로등, 철쭉, 호랑이 순서로 몇 개인지 세어 보세요. 다른 그림은 세지 않아요.','Count pigeons, street lamps, azaleas and tigers, in that order. Ignore everything else.'),K('3 2 4 1','3 2 4 1')],
+  4:[K('위쪽 팻말에 뭘 세라고 적혀 있어요.','The sign at the top says what to count.'),K('비둘기, 가로등, 철쭉, 호랑이 순서로 몇 개인지 세어 보세요. 다른 그림은 세지 않아요.','Count pigeons, street lamps, azaleas and tigers, in that order. Ignore everything else.'),K('3 2 4 1','3 2 4 1')],
   5:[K('여기엔 틀린 선택이 없어요. 둘러보고 고양이와 이야기해 보세요.','There are no wrong choices here. Look around and talk to the cat.'),K('호기심이 많으면 숨은 선택지가 나와요 (호기심 ◆◆◆◆).','If you\'re curious enough, a hidden choice appears (curious ◆◆◆◆).'),K('다정하고 호기심 많게 굴고 릴을 돌려주면 가장 환한 결말이에요.','Be kind and curious, give the reel back, and you get the brightest ending.')]
 };
 /* ---- room builders ---- */
@@ -760,7 +760,7 @@ function mk2(n){
       else if(G.flags['got_'+gain]||G.inv.includes(gain))talk(done);
       else talk(ask)},{sz:44});
     const ob1=stall('duck',9,2,'roast_duck_1',IT_LEAF,IT_DUCK,
-      [K('오리구이 가게. "포장하려면 은행잎이 필요해. 잎 있니?"','A roast duck stall. "I need a ginkgo leaf to wrap it. Got one?"')],
+      [K('오리구이 가게. "포장할 은행잎이 필요한데, 있니?"','A roast duck stall. "I need a ginkgo leaf to wrap it. Got one?"')],
       [K('"오, 이 잎이면 딱이야!" 오리구이를 포장해 준다.','"Oh, this leaf is perfect!" It wraps up a roast duck for you.')],
       [K('"오늘은 이미 팔았어."','"Already sold for today."')]);
     const ob2=stall('galbi',4,2,'tteokgalbi_1',IT_DUCK,IT_JAR,
@@ -768,9 +768,9 @@ function mk2(n){
       [K('"오리구이다! 대신 이 항아리를 가져가."','"Roast duck! Take this jar in exchange."')],
       [K('"항아리는 이미 줬잖아."','"I already gave you the jar."')]);
     const ob3=stall('table',14,2,'baekban_table_1',IT_JAR,IT_KEY,
-      [K('백반집. "빈 항아리가 하나 필요해. 반찬을 담게."','A set-meal table. "I need an empty jar to hold side dishes."')],
-      [K('"딱 맞는 항아리네!" 낡은 열쇠를 건네 준다.','"A perfect jar!" It hands you an old key.')],
-      [K('"열쇠는 이미 줬어. 문에 써 봐."','"I already gave you the key. Try it on the door."')]);
+      [K('백반집. "반찬 담을 빈 항아리가 하나 필요해."','A set-meal table. "I need an empty jar to hold side dishes."')],
+      [K('"딱 맞는 항아리네!" 낡은 열쇠를 건네준다.','"A perfect jar!" It hands you an old key.')],
+      [K('"열쇠는 벌써 줬잖아. 문에 대 봐."','"I already gave you the key. Try it on the door."')]);
     o('melon',2,9,'mudeung_watermelon_1',()=>{once('melon',()=>{G.cur++;say(K('...그 수박 속은 비밀이야.','...the inside of that watermelon is a secret.'),'x13_shy');toast('호기심 +1');hud()});talk([K('수박을 두드려 본다. 속이 비어 있다.','You knock on the watermelon. It\'s hollow.'),K('안에 쪽지가 들어 있다: "시장에서는 바꾸는 게 제일 빠르다."','There\'s a note inside: "At the market, swapping is the fastest way."')])},{sz:30});
     o('stall',5,9,'market_stall_2',T([K('빈 가판. 주인은 어디 갔을까.','An empty stall. Where did the owner go?')]),{sz:44});
     o('pot',12,9,'duck_pot_1',T([K('보글보글 끓는 냄비. 아직 팔 수 없다고 한다.','A bubbling pot. Not for sale yet, apparently.')]),{sz:30});
@@ -794,8 +794,8 @@ function mk2(n){
         else if(R.stones.has(k)){c.fillStyle='#1b3347';c.beginPath();c.ellipse(x*TS+8,y*TS+8,6,4,0,0,7);c.fill()}}
       R.starPos.forEach((p,i)=>{if(!R.stars[i]){c.fillStyle=COL.red;c.font='bold 12px monospace';c.textAlign='center';c.fillText('★',p[0]*TS+8,p[1]*TS+13+Math.sin(t/250+i)*1.5)}})};
     o('otter',4,3,'otter_2',()=>{talk([K('물가의 수달. "건너려고? 돌은 한 번 밟고 나면 가라앉아."','An otter by the water. "Crossing? A stone sinks once you step off it."'),K('"별 세 개를 다 주워야 저쪽 문이 열려. 물에 빠지면 처음부터야."','"You have to pick up all three stars for the door over there. If you fall in, you start over."')])},{sz:40});
-    o('bridge',16,9,'stream_bridge_1',()=>{once('br',()=>{G.cur++;say(K('...다리 밑 낙서 봤구나.','...you saw the scribble under the bridge.'),'x10_spacey');toast('호기심 +1');hud()});talk([K('다리 밑에 낙서가 있다.','There\'s a scribble under the bridge.'),K('"지름길은 별을 놓친다. 별은 맨 먼저 위로, 그다음 아래로, 마지막으로 가운데."','"Shortcuts miss stars. First up, then down, last the middle."')])},{sz:44});
-    o('pigeon',16,3,'pigeon_1',T([K('비둘기가 강 건너 돌들을 구경하고 있다.','A pigeon is watching the stones across the water.')]),{sz:30});
+    o('bridge',16,9,'stream_bridge_1',()=>{once('br',()=>{G.cur++;say(K('...다리 밑 낙서 봤구나.','...you saw the scribble under the bridge.'),'x10_spacey');toast('호기심 +1');hud()});talk([K('다리 밑에 낙서가 있다.','There\'s a scribble under the bridge.'),K('"지름길로 가면 별을 놓친다. 별은 위, 아래, 가운데 순서로."','"Shortcuts miss stars. First up, then down, last the middle."')])},{sz:44});
+    o('pigeon',16,3,'pigeon_1',T([K('비둘기가 개울 건너 돌들을 구경하고 있다.','A pigeon is watching the stones across the water.')]),{sz:30});
     o('stone2',3,9,'ginkgo_tree_2',T([K('은행나무. 잎이 물 위로 떨어진다.','A ginkgo tree. Its leaves drift onto the water.')]),{sz:40});
   }
   if(n===4){
@@ -805,10 +805,10 @@ function mk2(n){
     cnt('aza',['azalea_1','azalea_2','azalea_3','azalea_4'],[[6,4],[17,5],[10,10],[14,9]],K('철쭉.','An azalea.'),30);
     cnt('tig',['tiger_2'],[[13,7]],K('호랑이. 조용히 앉아 있다.','A tiger, sitting quietly.'),40);
     cnt('gk',['ginkgo_tree_1','ginkgo_tree_3','ginkgo_tree_2','ginkgo_tree_1','ginkgo_tree_3'],[[2,2],[8,7],[17,10],[5,6]],K('은행나무.','A ginkgo tree.'),40);
-    o('gk_secret',9,3,'ginkgo_tree_2',()=>{once('gks',()=>{G.cur++;say(K('...나무 뒤는 내 비밀 자리야.','...behind the tree is my secret spot.'),'x13_shy');toast('호기심 +1');hud()});talk([K('나무 뒤에 쪽지가 끼워져 있다.','A note is tucked behind the tree.'),K('"센 사람만 지나갈 수 있다. 세지 않는 것도 있다."','"Only those who count may pass. Some things aren\'t counted."')])},{sz:40});
+    o('gk_secret',9,3,'ginkgo_tree_2',()=>{once('gks',()=>{G.cur++;say(K('...나무 뒤는 내 비밀 자리야.','...behind the tree is my secret spot.'),'x13_shy');toast('호기심 +1');hud()});talk([K('나무 뒤에 쪽지가 끼워져 있다.','A note is tucked behind the tree.'),K('"센 사람만 지나간다. 세지 않는 것도 있다."','"Only those who count may pass. Some things aren\'t counted."')])},{sz:40});
     cnt('drum',['drum_1','drum_2'],[[11,9],[18,2]],K('북. 두드리면 울릴 것 같지만 지금은 아니다.','A drum. Tempting to hit, but not now.'),30);
     cnt('fan',['fan_1','fan_2'],[[3,10],[14,4]],K('선풍기. 돌아가지 않는다.','A fan. It isn\'t spinning.'),30);
-    o('sign',9,1,'bus_stop_1',T([K('언덕 위 팻말:','A sign on the hill:'),K('"세어 보세요. 비둘기, 가로등, 철쭉, 호랑이. 이 순서로 몇 개씩인지."','"Count them. Pigeons, street lamps, azaleas, tigers. How many of each, in that order?"'),K('문의 네 칸에 숫자를 맞추면 지나갈 수 있다.','Set the numbers in the four boxes of the gate and you may pass.')]),{sz:30});
+    o('sign',9,1,'bus_stop_1',T([K('언덕 위 팻말:','A sign on the hill:'),K('"세어 보세요. 비둘기, 가로등, 철쭉, 호랑이가 각각 몇 개인지, 이 순서대로."','"Count them. Pigeons, street lamps, azaleas, tigers. How many of each, in that order?"'),K('문에 있는 네 칸에 숫자를 맞추면 열린다.','Set the numbers in the four boxes of the gate and you may pass.')]),{sz:30});
     R.doorAct=()=>openDial([3,2,4,1],K('언덕 문','Hill gate'));
   }
   if(n===5){
@@ -842,12 +842,12 @@ function title(){
   const t=$('#title');t.style.display='block';
   t.innerHTML=`<img src="../assets/logo/logo_cream_transparent.png" alt="pityplanet" style="display:block;width:min(440px,100%);margin:0 0 4px"><div class="small" style="margin-bottom:8px;letter-spacing:3px">e s c a p e . e x e</div>
   <div id="tp"></div>
-  <p>아주 작은 행성의 잠긴 방에서 눈을 뜹니다. 해가 꺼져 있고, 빨간 릴이 없어졌어요.<br>방향키로 걸어 다니며 물건을 조사하고, 퍼즐을 풀어 방 다섯 개를 지나가세요. 약 10분. 고양이가 따라다닙니다. 선택이 결말을 바꿉니다.</p>
+  <p>아주 작은 행성의 잠긴 방에서 눈을 뜹니다. 해가 꺼져 있고, 빨간 릴이 없어졌어요.<br>방향키로 걸어 다니며 물건을 살펴보고, 퍼즐을 풀어 방 다섯 개를 지나가세요. 약 10분. 고양이가 따라다닙니다. 선택이 결말을 바꿉니다.</p>
   <p>엽서에 적을 이름:<br><input type="text" id="nm" maxlength="14" placeholder="이름" value="${esc(sv.name||'')}"></p>
   <button id="go" class="red">눈을 뜬다</button>
-  <p class="small" style="margin:10px 0 2px">${K('새 시나리오 · 막차 — 멈춘 버스, 시장, 개울, 언덕을 지나 고양이의 집까지. 퍼즐 5개, 약 10분.','New scenario · Last Bus — past a parked bus, a market, a stream and a hill, all the way to the cat\'s home. 5 puzzles, about 10 minutes.')}</p>
+  <p class="small" style="margin:10px 0 2px">${K('새 시나리오 「막차」: 멈춘 버스, 시장, 개울, 언덕을 지나 고양이의 집까지. 퍼즐 5개, 약 10분.','New scenario · Last Bus — past a parked bus, a market, a stream and a hill, all the way to the cat\'s home. 5 puzzles, about 10 minutes.')}</p>
   <button id="go2" class="red">${K('막차를 기다린다','wait for the last bus')}</button>
-  <p class="small">본 엔딩: <span id="seen">${seen}</span>/${ENDINGS.length}</p>`;
+  <p class="small">찾은 엔딩: <span id="seen">${seen}</span>/${ENDINGS.length}</p>`;
   cv.style.cssText='width:240px;image-rendering:pixelated;border:2px solid var(--cream)';$('#tp').appendChild(cv);
   $('#nm').addEventListener('keydown',e=>{if(e.key==='Enter')$('#go').click()});
   const begin=scn=>{
@@ -899,7 +899,7 @@ function showEnding(id){
   <p class="small">${esc(G.name)} · 호기심 ${G.cur} · 신뢰 ${G.trust} · 힌트 ${G.hints} · 남은 시간 ${fmt(G.left)} (${rank})</p>
   <canvas id="pc" width="480" height="640" style="width:300px"></canvas>
   <div><button id="save" class="red">엽서 저장 (png)</button><button id="again">다시 하기</button></div>
-  <p>본 엔딩: <b id="seenc">${seen}</b>/${ENDINGS.length}</p>
+  <p>찾은 엔딩: <b id="seenc">${seen}</b>/${ENDINGS.length}</p>
   <div id="elist" class="small"></div>
   <h2>방명록</h2>
   <textarea id="gb" rows="2" maxlength="240" placeholder="고양이에게(그리고 우리에게) 한 줄 남겨 주세요"></textarea>
