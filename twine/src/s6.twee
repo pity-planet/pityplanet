@@ -1,0 +1,128 @@
+:: start [letter]
+Every evening at eight you do the weather.
+There is a tin can on a string. The string goes from the can to the pond, and the pond listens. Whatever you say into the can will be the weather tomorrow. Nobody asked you to take this job. It has just always been yours.
+Tonight you have not decided what to say.
+[[Pick up the can->can]]
+[[Skip it. Go to bed->skip]]
+[[Check what the weather is now->now]]
+
+:: now [night]
+You look at the sky. There are some clouds. They are about the size of cats. Nothing is falling.
+This is the weather you said yesterday. You said "some clouds." It was meant to be a warm-up for something better.
+[[Pick up the can->can]]
+[[Skip it. Go to bed->skip]]
+
+:: can [letter]
+You hold the can in both paws. It smells of old soup.
+You clear your throat, in the sense of thinking about clearing it. The pond goes quiet. It is a good audience.
+What is the weather tomorrow?
+[[Rain->rain]]
+[[Fog->fog]]
+[[Snow->snow]]
+[[Say what you actually think will happen->true]]
+
+:: rain [pond]
+"Rain," you say. "A light, steady rain from about nine. A bit heavier by the afternoon."
+The pond makes a happy noise. It had been hoping for that. It has wanted rain for a long time and had been too shy to say.
+[[Go to bed->nightrain]]
+[[Add: only on the left side->left]]
+
+:: left [pond]
+"Only on the left side," you add. You are not sure why. It sounds like something a professional would say.
+The can is quiet. Then, in a small voice, from somewhere far off, the lamp post: "I'm on the left side."
+[[Take it back->takeback]]
+[[Say it again, firmly->nightrain]]
+
+:: takeback [pond]
+"Correction," you say. "Rain, but the lamp post is excluded."
+That makes it worse. Now the lamp post is the only dry thing on the planet. It will be very noticeable.
+[[Go to bed->nightrain]]
+
+:: nightrain [night]
+You go to bed. In the night you hear it start. Rain on the roof of nothing, since you have no roof.
+It is a good rain. The pond rises. Slowly, then more.
+[[Go and look->end_rain]]
+
+:: fog [pond]
+"Fog," you say. "Thick, but low. You will be able to see your own feet."
+The pond is a bit disappointed, but it is polite. It says nothing.
+Then you add, because it seems like a natural thing, "Visibility will improve around noon."
+[[Go to bed->nightfog]]
+[[Add: but not for you->notforyou]]
+
+:: notforyou [pond]
+You do not know why you said that. It was just the next thing in your mouth.
+The can goes quiet in a way that is almost a nod.
+[[Go to bed->nightfog]]
+
+:: nightfog [night]
+You sleep well. In the morning you cannot see the end of your own tail. The reel is a small red smudge somewhere behind you.
+You have to walk very slowly. You have to feel the way with your whiskers.
+[[Walk out into it->end_fog]]
+
+:: snow [pond]
+"Snow," you say.
+There is a pause. The pond says, in the quiet way it has, that the planet has never had snow.
+"That's true," you say. "But we haven't tried."
+[[Say: heavy snow, all day->nightsnow]]
+[[Say: a very small amount, just to test->test]]
+
+:: test [pond]
+"A very small amount, just to test. One flake. Maybe two."
+You put the can down and go to bed feeling like you have been responsible.
+[[Go to bed->nightsnow]]
+
+:: nightsnow [night]
+In the morning there is a white thing on the grass. You do not have a word for it, but it is cold and you like it.
+It is on your ears. It is on the lamp post. The reel steams a little, the way a hot cup does in winter.
+[[Go out in it->end_snow]]
+
+:: true [letter]
+You think about what is actually going to happen. You do not really know. You say so.
+"Tomorrow will be like today," you say. "A bit grey. The sun will go round. Then it will stop."
+The pond is silent for a long time. Then it says, very quietly, thank you.
+[[Go to bed->nighttrue]]
+
+:: nighttrue [night]
+You go to bed. You sleep. It is a perfectly ordinary night.
+In the morning the weather is exactly what you said. You can tell, because it is the first time you have not been surprised by it.
+[[Go out->end_true]]
+
+:: skip [night]
+You do not do the weather. You go to bed.
+At ten past eight you feel something shift. At half past you hear a very small sound from the pond, like a throat being cleared in the next room.
+[[Sleep anyway->end_skip]]
+
+:: end_rain [end]
+By morning the pond is the size of the planet's left half. It is a sea, a small one, and it has a shore. There is a bottle on it.
+The lamp post stands in the middle, dry, with a little circle of clear air round it, and does not say anything.
+You did this. You wanted to say sorry, but the pond is happy, and you would be lying.
+ENDING 1 of 5: THE SEA
+[[Play again->start]]
+
+:: end_fog [end]
+You walk for a long time. You find the pond, and then lose it. You find the lamp post by walking into it. "Excuse me," it says.
+At noon the fog thins, as you said it would, and you can see that you are standing exactly where you started. Everything else has moved a little to the left.
+ENDING 2 of 5: LOW VISIBILITY
+[[Play again->start]]
+
+:: end_snow [end]
+You spend the whole day in it. You roll in it. You put your face in it. It melts on your face and you sneeze.
+At sunset the snow goes pink. The next day it is gone and the planet is wet and smells different. You say to the pond: "I'd like that one again."
+"Ask nicely," says the pond.
+ENDING 3 of 5: ONE FLAKE, MAYBE TWO
+[[Play again->start]]
+
+:: end_true [end]
+The day is a bit grey. The sun goes round. At the end it stops, and you sit down in the dark with the pond and say nothing.
+It is fine. It is a good day, in the way plain days are. You do not have to be clever.
+Tomorrow you will do the weather again. You may say the same thing.
+ENDING 4 of 5: AS EXPECTED
+[[Play again->start]]
+
+:: end_skip [end]
+In the morning the weather is the same as yesterday's. And the day before. You check, and it has been the same for as long as you can remember.
+Maybe the weather has never needed you. Maybe it only ever wanted somebody to ask it.
+You pick up the can again that evening anyway.
+ENDING 5 of 5: NO REPORT
+[[Play again->start]]

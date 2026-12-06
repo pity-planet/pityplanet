@@ -1,0 +1,111 @@
+:: start [sea]
+A bottle washes up on the planet. This should not happen. The planet has no sea. It has a pond, and the pond is about the size of a dinner plate.
+The bottle is lilac. It has a cork. Inside is a strip of black tape, rolled up, with cream writing on it.
+[[Pick it up->pick]]
+[[Look at the pond first->pond]]
+[[Ignore it and sleep->nap]]
+
+:: pond [sea]
+You look at the pond. It is the same pond. There is a leaf in it, as usual, which you have been meaning to take out.
+The bottle is sitting at the edge with a little water running off it. There is no wave. Nothing has gone in the pond and nothing has come out of it. The bottle is just there.
+[[Pick it up->pick]]
+[[Take the leaf out->leaf]]
+
+:: leaf [sea]
+You take the leaf out. It was a good leaf. You put it on the grass.
+The pond looks different without it. Emptier, a bit. You feel you have done something that cannot be undone, and you did it on a Tuesday.
+[[Pick up the bottle->pick]]
+
+:: nap [night]
+You sleep. It is a good sleep, with no dreams, only a general warmth.
+When you wake up the bottle has rolled closer. It is touching your tail. It is not in a hurry.
+[[Pick it up->pick]]
+
+:: pick [bottle]
+The cork comes out with a pop. The tape unrolls by itself and hangs in the air in a line between your ears.
+The cream letters say: "IS ANYONE THERE. I AM ALSO SMALL."
+You read it twice. The second time it says the same thing.
+[[Write back->write]]
+[[Read the rest of the tape->again]]
+[[Put it back in the pond->throw]]
+
+:: again [bottle]
+Under the first line there is a smaller line that you missed. It says: "I LIVE WHERE THE SUN IS BLUE."
+You look at your tail. The red reel seems to turn away from you a little.
+[[Write back->write]]
+[[Put it back in the pond->throw]]
+
+:: throw [sea]
+The bottle goes in with a plop. The pond ripples once and is flat again.
+A second bottle comes up. Same lilac, same cork. It has been waiting right under the first one.
+[[Open this one->write]]
+[[Walk away->end_quiet]]
+
+:: write [letter]
+You do not have a pencil. You have a tail with a red reel, and a piece of tape.
+You put the tape against the reel, and it picks up whatever you are thinking. It does this without being asked. You did not know it could.
+What are you thinking?
+[[Hello. I am a cat.->hello]]
+[[Come and visit.->visit]]
+[[Nothing. Just hum.->hum]]
+[[What is blue about it?->blue]]
+
+:: hello [letter]
+You think the words clearly. The tape takes them. You put the tape in the bottle and the bottle in the pond, and the pond tilts a little to one side, like it is leaning to hear.
+[[Wait->wait]]
+
+:: visit [letter]
+The tape records it. Then it adds, on its own, "BRING SNACKS."
+That was not you. Somebody else is already editing.
+[[Wait->wait]]
+
+:: hum [letter]
+You hum one note. The tape keeps it, and also the sound of you being slightly nervous, which you had not noticed until you heard it.
+[[Wait->wait]]
+
+:: blue [letter]
+You think: what is blue about it. The tape takes this and the bottle goes in the pond.
+For a while nothing happens. Then the tape comes back with a single word on it, "EVERYTHING."
+You are not sure whether that is an answer.
+[[Wait->wait]]
+
+:: wait [night]
+Not much happens for a bit. A star blinks. A moth walks around the pond and leaves.
+Then the pond goes blue.
+Something comes up through it. It is a square of blue light, and a patch of fog the shape of a hand, and in the fog there is another bottle.
+[[Open it->reply]]
+
+:: reply [bottle]
+The reply is on the same tape in the same cream letters.
+"I AM A CAT TOO. MINE IS WHITE. I THINK WE ARE THE SAME CAT, ONE STEP APART."
+[[Believe it->end_same]]
+[[Don't believe it->doubt]]
+
+:: doubt [bottle]
+You think at the tape: prove it.
+The tape curls a new line up. "I KNOW YOUR SUN IS SHY."
+You have not told anyone that. You did not know it yourself until now.
+[[All right, believe it->end_same]]
+[[Ask something it can't know->end_test]]
+
+:: end_same [end]
+You meet at the edge of the pond. You are black and they are white. You both stand there with your paws not quite touching.
+You laugh without any mouth. They laugh in the same way, at the same time, which is a bit much.
+For one afternoon you swap reels. Yours is red and theirs is blue. The sky comes out purple for a while and then goes back.
+ENDING 1 of 3: THE OTHER CAT
+[[Play again->start]]
+
+:: end_quiet [end]
+You walk away. The bottles come up behind you, one after another, and pile on the shore. Every one of them has the same line on it.
+You never answer. But sometimes you look back and the pile is smaller. Someone is collecting them.
+Whoever it is writes the replies to themselves.
+ENDING 2 of 3: THE PILE
+[[Play again->start]]
+
+:: end_test [end]
+You ask: what is under my pillow? The tape is quiet for a long time.
+Then it writes: "NOTHING. YOU DON'T HAVE A PILLOW. YOU ARE A CAT ON A PLANET."
+That is correct. It is also a bit rude. You like them for it.
+You never find out who they are. You keep writing anyway. They keep answering. The answers get slightly shorter and slightly ruder, and you look forward to them.
+ENDING 3 of 3: PEN PAL
+[[Play again->start]]
