@@ -72,17 +72,17 @@ const T={en:{tape:'tape',sfx:['sfx on','sfx off'],jump:'JUMP',sw:'한국어',sta
  sec:'secret found!',
  stats:(g,b)=>'tape '+g.tapes+', best streak x'+g.best+', secrets '+g.secrets+'/'+ST.length+', '+fmt(g.t)+'. best '+b+'.'},
 ko:{}};
-Object.assign(T.ko,{tape:'테이프',sfx:['효과음 켬','효과음 끔'],jump:'점프',sw:'EN',start:'시작',cont:'출발!',again:'다시',
- prem:'태양은 빨간 릴인데, 테이프가 다 떨어졌어요. 행성을 달리며 흩어진 테이프를 모아 릴을 다시 튕겨 살려요.',
- names:['릴 등대','고리 정거장','테이프 숲','고양이 집','병 해변'],
- how:['스프링과 털실 공 위에서 튕겨요. 점프를 길게 누르면 더 높이 가요. 연속으로 주우면 콤보!','틈을 조심해요. 움직이는 발판을 타요. 높은 곳에서 무언가 반짝여요.','상승 바람이에요! 바람 안에서 점프를 누르고 있으면 떠올라요.','쿠션은 밟으면 무너져요. 멈추지 말고 가요.','발판이 파도에 맞춰 오르내려요. 방울을 터뜨리며 건너요.'],
- story:['태양은 오래된 등대 꼭대기의 빨간 릴이에요. 테이프가 다 떨어졌어요. 탑 아래에서 시작해요.',
-  '테이프 실은 고리로 이어져요. 누군가 거기에 정거장을 두고 갔고, 바닥은 계속 움직여요.',
-  '고리 너머에서 테이프가 제멋대로 자라요. 숲은 풀린 끝을 모두 기억하고, 바람은 당신 편이에요.',
-  '길 끝에 작은 집이 있어요. 마지막 길은 폭신하고 조금 흔들려요.','집 뒤로 땅이 끝나는 조용한 해변이 있어요. 테이프가 든 병들이 떠밀려 와요. 릴이 바로 앞이에요.'],
- fin:'릴 위에 내려앉는 순간 점프를 눌러요!',endt:'first light',endp:'릴이 돌아요. 작은 둥근 행성 위로 해가 켜지고, 고양이는 드디어 잠들어요.',
- sec:'비밀 발견!',
- stats:(g,b)=>'테이프 '+g.tapes+', 최고 연속 x'+g.best+', 비밀 '+g.secrets+'/'+ST.length+', '+fmt(g.t)+'. 최고 '+b+'.'});
+Object.assign(T.ko,{tape:'테이프',sfx:['효과음 켜기','효과음 끄기'],jump:'점프',sw:'EN',start:'시작',cont:'가자!',again:'다시 하기',
+  prem:'이 행성의 해는 빨간 릴이에요. 그런데 테이프가 다 풀려서 여기저기 흩어졌어요. 달리면서 테이프를 주워다 해를 다시 켜 주세요.',
+  names:['릴 등대','고리 정거장','테이프 숲','고양이 집','병 해변'],
+  how:['스프링이랑 털실 공을 밟으면 튀어 올라요. 점프를 꾹 누르면 더 높이 올라가요. 쉬지 않고 주우면 콤보가 쌓여요.','바닥이 끊긴 곳이 있어요. 움직이는 발판을 타고 건너세요. 높은 데서 뭔가 반짝거려요.','바람이 불어 올라와요! 바람 속에서 점프를 누르고 있으면 둥실 떠요.','쿠션은 밟고 있으면 꺼져요. 멈추지 말고 계속 가요.','발판이 파도 따라 오르락내리락해요. 방울을 밟아서 터뜨리며 건너가요.'],
+  story:['해는 오래된 등대 꼭대기에 달린 빨간 릴이에요. 테이프가 다 풀려 버려서, 탑 밑에서부터 주우러 가요.',
+   '테이프가 고리를 따라 길게 이어져 있어요. 누가 여기 정거장을 만들어 놨는데, 바닥이 자꾸 움직여요.',
+   '고리를 지나면 테이프가 제멋대로 자라는 숲이에요. 바람이 도와줄 거예요.',
+   '길 끝에 작은 집이 보여요. 마지막 구간은 푹신해서 발이 자꾸 빠져요.','집 뒤에는 땅이 끝나는 조용한 바닷가가 있어요. 테이프가 든 병이 파도에 밀려와요. 릴이 바로 코앞이에요.'],
+  fin:'릴에 내려앉을 때 맞춰서 점프!',endt:'first light',endp:'릴이 다시 돌아가요. 작은 행성에 해가 뜨고, 고양이는 이제야 잠들어요.',
+  sec:'비밀 찾았다!',
+  stats:(g,b)=>'테이프 '+g.tapes+'개 · 최고 콤보 x'+g.best+' · 비밀 '+g.secrets+'/'+ST.length+' · '+fmt(g.t)+' (최고 기록 '+b+')'});
 let LANG='ko';try{LANG=localStorage.getItem('pp_lang')||'ko'}catch(e){}if(!T[LANG])LANG='ko';
 const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
 /* ---------- cat sprites: the 72 expression masters, pixelated ---------- */
@@ -298,7 +298,7 @@ function renderOverlay(){
  $('cbar').textContent='';
  if(c.kind=='title'){$('ot').innerHTML='<img src="../assets/logo/logo_ink.svg" alt="pityplanet" style="height:108px;display:block;margin:0 auto">';$('sub').textContent='tape run';$('ovp').textContent=t.prem;$('start').textContent=t.start}
  else if(c.kind=='stage'){$('ot').textContent=(c.i+1)+'/'+ST.length+'  '+t.names[c.i];$('sub').textContent='';$('ovp').textContent=t.story[c.i]+'\n\n'+t.how[c.i];$('start').textContent=t.cont}
- else if(c.kind=='end'){$('ot').textContent=t.endt;$('sub').textContent='';$('ovp').textContent=t.endp+'\n\n'+t.stats(G,fmt(best()||G.t))+(G.secrets>=ST.length?'\n'+(LANG=='ko'?'비밀을 모두 찾았어요!':'All secrets found!'):'')+'\n\n@pityplanet';$('start').textContent=t.again}
+ else if(c.kind=='end'){$('ot').textContent=t.endt;$('sub').textContent='';$('ovp').textContent=t.endp+'\n\n'+t.stats(G,fmt(best()||G.t))+(G.secrets>=ST.length?'\n'+(LANG=='ko'?'비밀을 전부 찾았어요!':'All secrets found!'):'')+'\n\n@pityplanet';$('start').textContent=t.again}
  $('ovp').style.whiteSpace='pre-line';
  if(G.state=='finale')$('tip').textContent=t.fin+'  '+(S.fin?S.fin.wind:0)+'/'+WINDS}
 function showCard(c,fn){G.card=c;G.next=fn;$('ov').classList.remove('hide');$('tip').textContent='';renderOverlay();fit()}
