@@ -1,133 +1,112 @@
 :: start [sun]
-The planet is small. You can walk around it before breakfast, and you do, most days, because there is nothing else to do before breakfast.
-You are a black cat. Round body, two ears of the same size, legs like sticks. At the end of your tail there is a red reel with tape on it. The reel is the sun. When it turns it is day. This has never been explained to you and you have not asked.
+@clip sun_slow
+The planet is small. You can walk around it before breakfast, and you do, because there is nothing else to do before breakfast.
+You are a black cat. At the end of your tail there is a red reel with tape on it. The reel is the sun. When it turns it is day.
 This morning it turns slowly. Tick. A long gap. Tick.
-[[Look at the reel->look]]
-[[Look at the sky->sky]]
-[[Have breakfast first->breakfast]]
+You have about forty seconds of daylight left, give or take. Walk around. Touch things. Fix it.
+[[Go->HUB]]
 
-:: breakfast [lamp]
+:: bowl [sun]
+@clip bowl
 Breakfast is a bowl of something grey. You eat it. It tastes like the bowl.
-The shadow of the bowl on the grass is exactly where it was yesterday when you finished, and the day before. Today it is a little shorter than it should be. The sun is not moving across the sky properly.
-You put the bowl down on the shadow. That does not fix anything.
-[[Look at the reel->look]]
-[[Look at the sky->sky]]
+The shadow of the bowl is a little shorter than it was yesterday. You put the bowl down on the shadow. This does not fix anything.
+[[Back->HUB]]
 
-:: look [reel]
-The tape on the reel has all slid to one side. The red plastic wobbles when you turn your head. It makes a noise like a shopping trolley.
-It is not broken. You have seen broken things on the planet and this does not look like them. It looks like it wants someone to do something.
-[[Count the ticks->count]]
-[[Pull the tape->pull]]
-[[Go and ask the lamp post->lamp]]
-
-:: count [reel]
-You count. Tick, one, two, three, four, five, six, seven, tick.
-Yesterday it was one, two, tick. You are fairly sure of that, though you did not count yesterday.
-You count again to be sure. It is eight this time.
-[[Pull the tape->pull]]
-[[Go and ask the lamp post->lamp]]
-
-:: sky [stars]
-There are too many stars. They only come out when the sun is slow, and there are about forty of them, in the daytime, in the wrong places.
-A small cream light comes down and lands on your nose. It is a moth. It is made of paper, folded once, and it does not seem to know that.
+:: moth [moth]
+@clip moth
+A moth lands on your nose. It is made of paper, folded once, and does not seem to know that.
+You catch it carefully. It sits in your paw, looking proud.
 @set moth
-[[Follow the moth->lamp]]
-[[Brush it off and look at the reel->look]]
+[[Back->HUB]]
 
 :: lamp [lamp]
-At the edge of the planet there is a lamp post, taller than it needs to be. It has never been on. You are not sure what it would light.
-"You have to wind it," the lamp post says. It does not move when it talks. "Everyone forgets. The sun is just a tape. Somebody has to rewind it."
-"Who is everyone?" you ask.
-"Cats," says the lamp post. "There was a ledger. I have it somewhere."
-If you came with the moth, it lands on the lamp post and folds its wings in a way that looks like agreement.
-[[Wind the reel->wind]]
+@clip lamp
+"You have to wind it," says the lamp post. It does not move when it talks. "Everyone forgets. The sun is a tape. Somebody has to rewind it."
+"Who is everyone?"
+"Cats," says the lamp post. "I used to keep a list."
+[[Ask for the list->ledger]]
 [[Ask what happens if you don't->nowind]]
-[[Ask the lamp post for the ledger->ledger]]
-[[Show the moth to the lamp post->mothhelp|if:moth]]
+[[Show it the moth->mothhelp|if:moth]]
+[[Back->HUB]]
 
 :: ledger [lamp]
-The ledger is a very thin book. It has one column of names and a second column of dates. The names are all your name, in handwriting that gets worse the further down you read.
-The last date is a long time ago. Next to it someone has written "will do it tomorrow."
-You close the ledger and give it back. The lamp post puts it away somewhere you cannot see.
-[[Wind the reel->wind]]
-[[Ask what happens if you don't->nowind]]
-
-:: pull [reel]
-You take the end of the tape and pull. It comes out in a long cream strip and lies across the grass in loops. There is a lot more of it than you expected.
-The reel starts to spin on its own. Day, night, day. The light goes on and off with your pulse. You feel sick, a little, in the part of your head behind your eyes.
-[[Push the tape back in->wind]]
-[[Leave it and see what happens->rush]]
+@clip lamp
+The ledger is very thin. One column of names, one of dates. Every name is yours, in handwriting that gets worse as you read down.
+The last entry says "will do it tomorrow."
+[[Back->HUB]]
 
 :: nowind [stars]
-"Then it gets quiet," says the lamp post. "The sun gets small and red. The stars come down low. You can see a lot of things."
+@clip stars_night
+"Then it gets quiet," says the lamp post. "The sun goes small and red. The stars come down low. You see a lot of things."
 "Does anything grow?"
 "No."
 "Is it bad?"
-"I have been here a long time," says the lamp post. "I have not decided."
-[[Wind the reel->wind]]
-[[Let it go quiet->night]]
+"I have been here a long time. I have not decided."
+[[Let it go quiet->end_night]]
+[[Back->HUB]]
 
 :: mothhelp [moth]
-The moth unfolds itself. Now it is a small paper key with a plus sign for a handle. It looks proud of this.
-There is a slot on the side of the reel that you have never seen. You are a cat and you can see most slots. The key fits. You turn it three times and it clicks, and the tape slides in by itself, tight and flat.
-@set key
-[[Turn it one more time->end_key]]
+@clip key
+The moth unfolds into a small paper key with a plus sign for a handle. It looks very pleased.
+There is a slot on the side of the reel that you have never noticed. The key fits.
+[[Turn it->end_key]]
+[[Not yet->HUB]]
 
-:: wind [reel]
-To wind the reel you hold it in both paws, which is awkward because it is attached to you. You end up lying on your side with your tail in your lap.
-You turn. The tape goes back on. The reel clicks every turn, a small, dry click.
-After a while the light on the grass goes yellow and the grass seems to notice. It leans.
-[[Keep going to the end->end_wound]]
-[[Stop halfway and rest->end_half]]
-[[Keep going, but it has started to jam->jam]]
+:: reel [reel]
+@clip reel
+You look at your own tail. The tape has slid all to one side. The reel wobbles like a shopping trolley.
+[[Wind it->G_wind]]
+[[Pull the tape->pull]]
+[[Leave it->HUB]]
 
-:: jam [reel]
-Near the end the reel stops. You push. It does not turn. A bit of tape has folded over on itself and is stuck in the gap.
-You could pick it out with a claw. You could also hit the reel. Both of these have occurred to you.
-[[Use a claw->end_wound]]
-[[Hit it->rush]]
+:: pull [reel]
+@clip reel_jam
+You pull the end of the tape. A long cream strip comes out and lies on the grass in loops. There was a lot more tape than you thought.
+The reel spins by itself. Day, night, day, night. You feel sick behind the eyes.
+[[Push it back in and wind->G_wind]]
+[[Let it spin->end_spin]]
 
-:: rush [stars]
-Days go by. You count a few, then stop. Grass grows tall and falls over. A night is two seconds long. The lamp post lights up once, by itself, and goes out again.
-You are not hungry or tired. You are very awake, in a way you have not been before.
-[[Grab the reel and wind it->wind]]
-[[Ride it out->end_spin]]
-
-:: night [stars]
-The sun goes down to a small red dot at the end of your tail. The sky opens. There is more of it than there was.
-You lie on your back. The stars are close enough to count by pointing, so you do. They smell a bit like coins.
-[[Stay a while->end_night]]
+:: bed [night]
+@clip stars_night
+There is a bed. It is a flat patch of grass with a dent in it. You could lie down here and let the day finish however it finishes.
+[[Lie down->R_bed]]
+[[Not yet->HUB]]
 
 :: end_wound [end]
+@clip sun_full
 The reel makes a high clean sound when it is full. Then it is morning, a proper one, with warm grass and short shadows.
-The lamp post is just a lamp post now. It does not say anything. You find that you miss it a little.
-You put your name in the ledger, with a date. You write the date neatly.
+The lamp post is just a lamp post now. It says nothing. You miss it a bit.
+You write your name in the ledger, with the date. You write it neatly.
 ENDING 1 of 5: A FULL DAY
 [[Play again->start]]
 
 :: end_half [end]
-You stop with the reel half full. The light stays gold. It is always about five in the afternoon.
-Nothing grows fast. Nothing falls over. Your bowl has the same grey stuff in it that it had an hour ago and the hour before.
+@clip sun_slow
+You lie down with the reel half full. The light stays gold. It is always about five in the afternoon.
+Nothing grows fast. Nothing falls over. The grey stuff in your bowl is exactly as it was an hour ago.
 You decide this is fine. You are still deciding.
 ENDING 2 of 5: FIVE O'CLOCK
 [[Play again->start]]
 
 :: end_key [end]
+@clip key
 The key turns, and the reel does not wind. It purrs.
-The sun was not tired. It wanted somebody to say hello first, and the moth had known that, because moths know things about light.
-Now the sun goes round by itself. On top of the lamp post a small plus sign blinks on and off. You think it is saying thank you but it could be a warning.
+The sun was not tired. It wanted somebody to say hello first, and the moth knew that, because moths know things about light.
+On top of the lamp post a small plus sign blinks. It could be thank you. It could be a warning.
 ENDING 3 of 5: THE KEY
 [[Play again->start]]
 
 :: end_spin [end]
-You let it spin. Days go past like cards being dealt. You see the planet a hundred times, and some of them it has two cats on it, and one of them it has none. You wave at all of them.
-When the reel finally slows down you are exactly one afternoon older. Nobody tells you what happened to the rest.
+@clip spin_days
+The tape runs out in every direction. Days go past like cards being dealt. You see the planet a hundred times. Sometimes it has two cats on it, and once it has none. You wave at all of them.
+When the reel finally slows you are exactly one afternoon older.
 ENDING 4 of 5: A HUNDRED MORNINGS
 [[Play again->start]]
 
 :: end_night [end]
-The red dot gets smaller. You fall asleep with your head on your own tail.
-When you wake up the stars have moved. They are in the shape of a word. You can nearly read it. It starts with the same letter as your name, or the same letter as the planet's.
+@clip stars_night
+The sun goes down to a red dot at the end of your tail. You fall asleep with your head on it.
+When you wake the stars have arranged themselves into a word. You can nearly read it.
 The sun is not gone. It is shut, like an eye.
 ENDING 5 of 5: THE LONG NIGHT
 [[Play again->start]]

@@ -1,98 +1,45 @@
 :: start [desk]
-Overnight a small wooden desk has appeared next to the pond. There is a bell on it, and a hand-lettered sign: LOST AND FOUND. OPEN.
-There is also a chair, and the chair is the right size for you. That is what bothers you most.
-[[Ring the bell->ring]]
-[[Sit in the chair->sit]]
-[[Walk around the desk->around]]
-
-:: around [desk]
-The desk has a back. The back is a bit nicer than the front. There is a drawer, and a mug that says WORLD'S OKAYEST CLERK, and a calendar with every day crossed out except today.
-Nobody has been sitting here. The mug is still warm.
-[[Ring the bell->ring]]
-[[Sit in the chair->sit]]
-
-:: ring [desk]
-You ring the bell. It makes a flat little ding.
-A moment later, from nowhere, a small cough. Then a queue starts to form. You can't see anyone. You can only tell because the grass has begun to bend in a line.
-[[Sit down and begin->sit]]
-
-:: sit [desk]
-You sit. The chair fits. That is worse than if it did not.
-In the drawer there is a ledger, a rubber stamp, and a shelf behind the drawer that you hadn't noticed, with things on it. A sock with no match. A Tuesday, folded small. Three names, on cards. A sunset, in a jar.
-The first person in the queue is a sock. It is a sock with no foot in it. It has opinions.
-[[Look through the shelf->shelf]]
-[[Serve the sock->sock]]
-
-:: shelf [desk]
-You go through the shelf. The sock is on it already, which is odd. There is a name on a card that says "KEN" and nothing else. There is the Tuesday. There is a space at the end of the shelf with a small label on it, and the label says your name.
-There is nothing in the space.
-[[Serve the sock->sock]]
-
-:: sock [desk]
-"I've lost my foot," says the sock. "Have you seen one?"
-You look at the shelf. You have not seen one. You say so.
-"I thought not," says the sock. "I thought I would ask anyway. It seemed polite."
-[[Tell it to wait->wait]]
-[[Give it the Tuesday->tuesday]]
-
-:: wait [desk]
-The sock waits. It is very good at it. After a while it sits down, in the sense that it lies flat.
-The next one in the line is a name. It is a person's name with nobody attached. It is the word "KEN", floating about a head's height off the ground. It would like to find its person.
-[[Look for Ken->ken]]
-[[Give Ken the sock to look after->sockken]]
-
-:: tuesday [desk]
-You unfold the Tuesday. It was folded very small and it has creases. The sock puts its non-foot into the Tuesday and sighs.
-"That's nice," it says. "It fits. Thank you. I've been looking for that one for ages."
-You did not know the Tuesday was a foot. Nobody did.
-[[Serve the next one->wait]]
-
-:: ken [desk]
-You look in the ledger for Ken. There are a great many. One of them has the same handwriting as yours. It says "KEN, lost, last seen: here, today."
-You look up. The name is looking at you, in the way a name does.
-"Is it me?" it says. "I've never been sure."
-[[Tell it yes->kenyes]]
-[[Tell it you don't know->kenno]]
-
-:: sockken [desk]
-The sock and the name look at each other. They have a lot in common. They both lost something and neither knows what.
-They go and sit by the pond together. You see them from the desk for the rest of the day, side by side, not talking.
-[[Close the desk->close]]
-
-:: kenyes [desk]
-"Oh," says the name. It settles. It drops down to the grass and lies there, small. "Good. I'll stay, then."
-A tiny cat-sized hat falls out of the air onto the grass where Ken is. Whoever Ken was, they have just been found.
-[[Close the desk->close]]
-
-:: kenno [desk]
-"That's fair," says the name. "Neither do I."
-It floats off. You can see it for a while, going slowly around the planet, politely asking the grass.
-[[Close the desk->close]]
+@clip desk
+Overnight a small wooden desk has appeared next to the pond. On it is a hand-lettered sign: LOST AND FOUND. OPEN.
+There is a chair. The chair is the right size for you. That bothers you more than the desk does.
+A queue is forming. You cannot see it. You can only tell because the grass is bending in a line.
+Behind the desk there is a shelf with a Tuesday on it, a hat, a jar of evening, a door and a button.
+[[Sit down and open the desk->G_desk]]
 
 :: close [desk]
-It is late. The queue has gone. The sock is asleep. The jar with the sunset in it has gone a deeper colour and you do not know why.
-You look at the shelf. The space at the end is still empty. It has your name on it.
-You could put something there. You could leave it. You could ask what it is for.
-[[Put the sock's foot there->end_clerk]]
-[[Ask what it is for->end_claim]]
+@clip closed
+It is late. The queue has gone. The jar of evening has gone a deeper colour and you do not know why.
+You look at the shelf. At the end there is an empty space, with a label. The label has your name on it.
+[[Put the Tuesday in the space->end_clerk]]
+[[Ask what the space is for->end_claim]]
+[[Take the sign down and go home->end_closed]]
+
+:: closeperfect [desk]
+@clip closed
+You did not get one wrong. The shelf noticed. At the end of it there is an empty space with a label that says your name, and the space is glowing a little, like something is about to be handed over.
+[[Ask what the space is for->end_claim]]
+[[Put the Tuesday in the space->end_clerk]]
 [[Take the sign down and go home->end_closed]]
 
 :: end_clerk [end]
-You have no sock's foot. But you put the Tuesday in the space, since it was already out, and the shelf closes up like a mouth. It seems satisfied.
-You sit at the desk again the next day. There is a queue. You are not sure that you have chosen this, but you have not stopped.
+@clip desk
+You put the Tuesday in the space, since it was already out. The shelf closes up like a mouth. It seems satisfied.
+You sit at the desk again the next day. There is a queue. You are not sure you chose this, but you have not stopped.
 ENDING 1 of 3: THE CLERK
 [[Play again->start]]
 
 :: end_claim [end]
+@clip sock
 You say it out loud: what is this space for?
-The shelf thinks about it. Then something drops into the space with a small soft sound. It is a day, folded very small, with a date on it. It is a day you do not remember having.
+Something drops into it with a small soft sound. It is a day, folded very small, with a date on it. A day you do not remember having.
 You unfold it. It is a normal one. You spent it asleep in the sun. It is yours and you are glad to have it back.
 ENDING 2 of 3: CLAIMED
 [[Play again->start]]
 
 :: end_closed [end]
-You take the sign down. You put the bell in the drawer and lock it.
-In the morning the desk has gone. The pond is the same. There is one sock on the grass, lying flat, and a card on it that says "THANKS FOR ASKING."
+@clip closed
+You take the sign down and lock the bell in the drawer.
+In the morning the desk has gone. There is one sock on the grass, lying flat, with a card on it that says "THANKS FOR ASKING."
 You do not know what you did. You have the feeling you did it right.
 ENDING 3 of 3: CLOSED FOR THE DAY
 [[Play again->start]]

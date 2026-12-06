@@ -1,83 +1,107 @@
 :: start [hole]
-There is a hole in the planet that was not there yesterday.
-It is small and round and very black. Blacker than you, which does not happen. Cold air comes up out of it and smells like a basement where someone keeps old tapes.
-You live on a small planet. A new hole is a large event.
-[[Look into it->look]]
-[[Drop a pebble in->pebble]]
-[[Go home->home]]
+@clip hole
+There is a hole in the planet that was not there yesterday. It is small and round and blacker than you, which does not happen.
+Cold air comes up out of it and smells like a basement where someone keeps old tapes.
+There are three pebbles lying around. There is also your house, which is more of a lean-to.
+[[Go->HUB]]
+
+:: pickpebble [hole]
+@clip pebble
+You pick up a pebble. It is a good one. Round, slightly warm, no opinions.
+@set have
+@set pebbles+
+[[Back->HUB]]
 
 :: home [night]
-You go home and lie down. You do not sleep.
-The hole hums. It is very quiet, but you can hear it from here. It is the noise a fridge makes at night when you are the only one awake.
-After an hour you go back.
-[[Go back to the hole->look]]
+@clip stone
+Your house has one chair and one blanket. You could go in, lie down, and cover the hole with something flat in the morning.
+[[Lie down and ignore it->end_home]]
+[[Back->HUB]]
 
-:: pebble [hole]
-You drop in a pebble. Nothing for a long time. Then one small tick, a long way down.
-After that another pebble comes up and lands near your feet. It is not the one you dropped. It is cream-coloured, and somebody has drawn a face on it with a very fine pen.
-@set pebble
-[[Look into the hole->look]]
-[[Put the pebble in your pocket and go home->end_home|if:pebble]]
-
-:: look [hole]
-You lie down on your stomach and put your head over the edge. There are ladders. There are far too many of them, going in every direction, painted with a thin cream line.
+:: hole [hole]
+@clip hole
+You lean over the edge. There are ladders. Far too many of them, going in every direction, painted with a thin cream line.
 At the bottom there is a red light. It looks like a sun. It is not yours.
-[[Climb down->down]]
-[[Say hello->shout]]
+[[Drop a pebble->R_drop|have]]
 [[Listen->listen]]
+[[Say hello->shout]]
+[[Climb down->G_climb]]
+[[Back->HUB]]
+
+:: dropfirst [hole]
+@clip hole
+You drop the pebble. Nothing for a long time. Then one small tick, very far down.
+[[Back->HUB]]
+
+:: dropface [hole]
+@clip pebble
+You drop the pebble. Tick. Then, a moment later, a pebble comes up and lands at your feet. It is not the one you dropped. It is cream-coloured, and someone has drawn a face on it with a very fine pen.
+It winks. Or it is the light.
+@set face
+[[Back->HUB]]
+
+:: dropmore [hole]
+@clip hole
+Tick. Tick. The hole is keeping count, you feel. You are not sure what it is counting toward.
+[[Back->HUB]]
 
 :: listen [hole]
-You listen. The hum is made of other hums. One is a fridge and one is a person breathing, and under them there is something slow and rhythmic that you think is a tape running.
-A long way down, someone coughs. It is a polite cough.
-[[Climb down->down]]
-[[Say hello->shout]]
+@clip hole
+You listen. The hum is made of other hums. One is a fridge. One is someone breathing. Under both there is something slow and rhythmic that you think is a tape running.
+A long way down, somebody coughs. It is a polite cough.
+[[Back->HUB]]
 
 :: shout [hole]
+@clip hole
 You think "hello", since you have no mouth.
 It echoes anyway. A voice from below says: "HELLO. MIND THE THIRD RUNG."
-You count the rungs on the first ladder. There are only two, and then a gap.
-[[Climb down carefully->down]]
-[[Don't trust it->end_home]]
+@set heard
+[[Back->HUB]]
 
 :: down [dark]
-The ladder is cold. It takes a long time. At the bottom there is a long room that looks like the inside of a cassette.
-There are two huge reels, one on each side. They turn very slowly. A strip of tape runs between them across the whole room, like a bridge.
-Someone is sitting on the tape. It is a cat-shaped thing made of static. It looks up when you land.
-[[Walk out onto the tape->walk]]
+@clip cassette
+The ladder is cold. At the bottom there is a long room that looks like the inside of a cassette. Two huge reels turn slowly on either side, and a strip of tape runs between them like a bridge.
+Someone is sitting on the tape. It is a cat-shaped thing made of static.
+[[Walk out onto the tape->G_walk]]
 [[Talk to the static cat->talk]]
 
 :: talk [dark]
-"I live here," says the static cat. "I keep the tape tidy. You are the first to come down in a while. The last one only stayed ten minutes."
+@clip static_cat
+"I live here," says the static cat. "I keep the tape tidy. You are the first to come down in a while. The last one stayed ten minutes."
 "Everything up there was recorded down here first. Your sun, your pond, your sleep. I only press play."
-It says this like it is an apology.
+It says this like an apology.
 [[Ask to rewind something->rewind]]
 [[Ask who presses play for them->deep]]
 
-:: walk [dark]
-You step on. The tape sags and makes a thin sound under your paws, one long note, a sort of G.
-Halfway across you see there are pictures printed on it, frame after frame. Every frame is your planet, very small, at a different time.
+:: tapefall [dark]
+@clip cassette
+You fall off the tape. It is a short fall. You land on more tape, lower down, and nothing hurts.
+Frames drift past you. Every frame is your planet, very small, at a different time.
 [[Look closer->rewind]]
-[[Run->end_run]]
 
 :: deep [dark]
-The static cat does not say anything for a while. Then it says, "Good question. I had assumed it was you."
+@clip static_cat
+The static cat says nothing for a while. Then: "Good question. I had assumed it was you."
 You both think about that.
 [[Offer to take over->end_keeper]]
 [[Leave it alone->rewind]]
 
 :: rewind [dark]
+@clip cassette
 "Pick a frame," says the static cat.
-In one frame the planet has two cats. In one it has no sun. In one you are asleep, on your side, with your tail across your face, exactly as you are lying right now somewhere above.
+In one the planet has two cats. In one it has no sun. In one you are asleep, on your side, with your tail across your face, exactly as you are lying somewhere above.
 [[Pick the one with two cats->end_two]]
 [[Pick the one where you're asleep->end_wake]]
 
 :: end_home [end]
-You climb back up. Or you never went down. The hole closes, or you cover it with a flat stone, whichever is easier to remember.
+@clip stone
+You go in. You lie down. In the morning you cover the hole with a flat stone, and that is that.
 Life goes on. Sometimes the stone hums.
 ENDING 1 of 5: THE FLAT STONE
 [[Play again->start]]
 
 :: end_run [end]
+@clip tape_ribbon
 You run the length of the tape. It unspools behind you and the room goes dark one section at a time.
 You reach the far ladder out of breath, with a ribbon of tape trailing from your tail.
 Up top, your reel has more tape on it than before. Somebody has given you extra. It is not clear if this is a gift or a mistake.
@@ -85,6 +109,7 @@ ENDING 2 of 5: EXTRA TAPE
 [[Play again->start]]
 
 :: end_keeper [end]
+@clip static_cat
 "All right," says the static cat, and goes into the wall like a stain of old light.
 You sit where it was sitting. Above you the planet goes on, small and red and fine. You press play.
 Somewhere a cat wakes up and wonders about a hole.
@@ -92,13 +117,15 @@ ENDING 3 of 5: THE KEEPER
 [[Play again->start]]
 
 :: end_two [end]
+@clip two_cats
 The frame lights up. You climb into it carefully, the way you get into a bath that is too hot.
-When you come out there are two cats on the planet, and neither of you can say for sure which one was first.
+When you come out there are two cats on the planet, and neither of you can say which one was first.
 You share the reel. You take turns. It works better than you would have guessed.
 ENDING 4 of 5: TWO OF US
 [[Play again->start]]
 
 :: end_wake [end]
+@clip pebble
 You pick the one where you are asleep, and the room goes soft.
 You wake up in your own bed. The hole is gone. On the pillow there is a cream pebble with a face drawn on it.
 It winks. Or it is the light.

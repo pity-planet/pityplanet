@@ -1,95 +1,66 @@
 :: start [night]
-Another planet has drifted up next to yours. It is grey and round, about the same size, and it is close enough that you can see there is a house on it.
-The gap between the two is a bit more than two of you, nose to tail. Nothing has ever been this close. You do not have a word for it.
-[[Watch it->watch]]
-[[Shout across->shout]]
-[[Measure the gap->measure]]
+@clip two_planets
+Another planet has drifted up next to yours. It is grey and round, about the same size, and close enough that you can see a house on it.
+The gap is a bit more than two of you, nose to tail. Nothing has ever been this close. You do not have a word for it.
+You could look at the house. You could look at the edge of your planet, where the gap is. You have four pieces of tape on your reel, and tape is long.
+[[Go->HUB]]
 
-:: watch [night]
-You watch for a long time. The grey planet turns slowly. Its house has one window. In the window a light goes on, then off, then on.
-Whoever is in there is also watching.
-[[Shout across->shout]]
-[[Measure the gap->measure]]
-
-:: shout [night]
-You shout. It is not loud, because you do not have a mouth, but sound is not the only way to shout.
-In the window of the house a very small figure stops. It lifts one paw and waves. Then it points at you, at your tail, and mimes something round.
-It wants to know what the red thing is.
+:: house [house]
+@clip window
+The house has one window. A light in it goes on, then off, then on. Whoever is in there is watching you too.
+A very small figure comes to the window and points at your tail. It mimes something round. It wants to know what the red thing is.
 [[Hold up your tail->tail]]
-[[Measure the gap->measure]]
+[[Back->HUB]]
 
 :: tail [reel]
-You hold up your tail. The reel catches the light and throws a small red circle on the grey planet.
-The figure in the window is very still. Then it nods, very slowly, like someone who has seen their first sunrise and is trying to look unsurprised.
-[[Measure the gap->measure]]
+@clip window
+You hold up your tail. The reel throws a small red circle on the grey planet.
+The figure in the window goes very still. Then it nods slowly, like someone who has seen their first sunrise and is trying not to look surprised.
+[[Back->HUB]]
 
-:: measure [reel]
-Your own length, nose to tail, is one. The gap is a bit over two. Your tail has some tape on the reel, and tape is long.
-You think you could get most of the way across.
-[[Unwind the tape->unroll]]
-[[Don't. Go home->end_home]]
+:: edge [night]
+@clip two_planets
+Your own length, nose to tail, is one. The gap is a bit over two. You think you could throw tape across and hook the chimney.
+Every throw uses up a piece of tape, and the sun gets a little smaller each time.
+[[Unwind the tape and throw->G_throw]]
+[[Go home instead->end_home]]
+[[Back->HUB]]
 
-:: unroll [reel]
-You pull the tape off the reel. It comes out in a pale ribbon and the sun gets smaller and darker as it does. The grass starts to go a bit grey at the edges.
-You have enough to cross one length. You are not sure you have enough to cross two, and still be a sun at the end.
-[[Throw it across->throw]]
-[[Take more tape, as much as it takes->more]]
-
-:: more [reel]
-You pull until your paws start to hurt. The sun is the size of a cherry now. It is night most of the time and a sort of dusk the rest.
-It is enough. You are a little frightened by how much it is.
-[[Throw it across->throw]]
-
-:: throw [reel]
-You swing the end of the tape and let go. It goes across, loops twice in the air, and hooks onto the chimney of the grey house.
-The tape holds. It hums a little, as taut things do.
-[[Tie your end to the lamp post->tie]]
-[[Pull the tape to see if it holds->pull]]
-
-:: pull [reel]
-You pull. The chimney tips. The grey planet leans in an inch. The figure in the window grabs the frame and glares at you.
-You let go. The tape goes slack and the planet leans back. You decide never to do that again.
-[[Tie your end to the lamp post->tie]]
+:: noTape [night]
+@clip drift
+The last piece of tape falls into the dark. The reel is nearly bare. The sun is the size of a pea.
+You are not crossing anything today.
+[[Go home->end_home]]
 
 :: tie [lamp]
-The lamp post at the edge of the planet is very good at being tied to. It does not mind. It says "ow" once, to be polite.
-Now there is a thin line between the two planets, over the dark. Nobody has ever made one before.
-[[Cross it->cross]]
-[[Wait for them to cross->waitfor]]
+@clip tape_ribbon
+The tape holds. It hums a little, as taut things do. You tie your end to the lamp post, which is very good at being tied to. It says "ow" once, to be polite.
+Now there is a thin line between two planets, over the dark. Nobody has ever made one before.
+[[Cross it->G_cross]]
+[[Go home->end_home]]
 
-:: waitfor [night]
-You wait. The figure from the window climbs out on its roof and looks at the tape. It puts a paw on it and then takes it off.
-It does not cross. It sits down on the roof. It looks like it would like you to come.
-[[Cross it->cross]]
-[[Go back home->end_home]]
-
-:: cross [reel]
-You go out on the tape. It is narrower than you thought. You keep your tail up, with the red reel, and the ribbon of tape runs along under your paws like a road.
-Halfway across you look down. There is no floor.
-[[Keep looking down->down]]
-[[Hurry->knock]]
-
-:: down [night]
-You look for a long time. It is not scary. It is large.
-There are no stars below you, which you expected. What you did not expect is that it looks like the inside of a cat, and that it is looking back.
-You have the feeling that you were allowed to see that.
-[[Go on->knock]]
+:: fallrope [night]
+@clip cross
+You fall. It is a short fall, onto the tape, which is stretchier than it looks. You climb back on with your whiskers bent.
+[[Try again->G_cross]]
 
 :: knock [house]
-You get to the other planet. The grass is grey and very soft, and there is no sun at all. The only light comes from the window.
-You knock. The door is opened by the small figure. It is a grey cat, the same size as you, with two ears of the same size and a thin tail with nothing on the end of it.
+@clip window
+The other planet's grass is grey and soft and there is no sun at all. The only light is the window.
+The small figure opens the door. It is a grey cat, your size, with two ears of the same size and a thin tail with nothing on the end.
 "I have been looking at your sun for a long time," it says. "I didn't want to ask."
-[[Offer to share your sun->offer]]
 [[Ask what they do without one->ask]]
+[[Offer to share your sun->offer]]
 
 :: ask [house]
-"I have the lamp," says the grey cat. "It's all right. It's small. I tell myself it's the same thing."
-The house inside is one room, with a bed, and a table, and a lamp the size of a thumb.
-"I sleep a lot," it says.
+@clip window
+"I have the lamp," says the grey cat. "It's small. I tell myself it's the same thing."
+Inside there is one room, a bed, a table, and a lamp the size of a thumb. "I sleep a lot," it says.
 [[Offer to share your sun->offer]]
 
 :: offer [reel]
-"For tonight," you say. You are not sure you mean it. You say it anyway.
+@clip window
+"For tonight," you say. You are not sure you mean it.
 The grey cat looks at your reel. "Does it hurt?"
 "No. It's a bit heavy."
 The grey cat thinks about this for some time.
@@ -98,29 +69,33 @@ The grey cat thinks about this for some time.
 [[Cut the tape and go home->end_cut]]
 
 :: end_lend [end]
+@clip window
 You take the reel off your tail. It comes off easily. You have never done it before.
-The grey cat hangs it in the window. All night the grey planet is red and warm. You sit on the roof with your tail, which feels very light. You do not sleep.
+The grey cat hangs it in the window. All night the grey planet is red and warm. You sit on the roof with a tail that feels very light.
 In the morning you carry it home across the tape. You have a feeling you will be asked again.
 ENDING 1 of 4: A NIGHT LOAN
 [[Play again->start]]
 
 :: end_stay [end]
-You stay, with the reel on your tail, and sit in the one chair. The grey cat sits on the bed. Between you the house is red.
-Meanwhile your own planet goes dark. You can see it from the window. It gets smaller. You tell yourself it is fine. It is a bit rude to leave it.
+@clip window
+You stay, with the reel on your tail, in the only chair. The grey cat sits on the bed. Between you the house is red.
+Your own planet goes dark behind you. You can see it from the window. It gets smaller. You tell yourself it is fine. It is a bit rude to leave it.
 You stay a very long time.
 ENDING 2 of 4: STAYING
 [[Play again->start]]
 
 :: end_cut [end]
-"I'm sorry," you say, "I have to go."
-You walk back along the tape and you cut it at the chimney with one claw. The grey planet drifts off, slowly, the figure in the window getting smaller.
-It waves the whole time. You wave back until you cannot see it. Your reel is much shorter now, but it still turns.
+@clip drift
+"I'm sorry," you say. "I have to go."
+You walk back along the tape and cut it at the chimney with one claw. The grey planet drifts off slowly, the figure in the window getting smaller.
+It waves the whole time. You wave back until you cannot see it. Your reel is shorter now, but it still turns.
 ENDING 3 of 4: CUT
 [[Play again->start]]
 
 :: end_home [end]
-You do not cross. You go home and eat your grey stuff in the bowl.
+@clip drift
+You go home and eat your grey stuff from the bowl.
 The other planet drifts on. A light in its window goes on, then off, then on. After a few nights it stops.
-You keep your tape wound up. It is just in case.
+You keep your tape wound up. Just in case.
 ENDING 4 of 4: THE GAP
 [[Play again->start]]

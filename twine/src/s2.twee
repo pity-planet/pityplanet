@@ -1,111 +1,95 @@
 :: start [sea]
-A bottle washes up on the planet. This should not happen. The planet has no sea. It has a pond, and the pond is about the size of a dinner plate.
-The bottle is lilac. It has a cork. Inside is a strip of black tape, rolled up, with cream writing on it.
-[[Pick it up->pick]]
-[[Look at the pond first->pond]]
-[[Ignore it and sleep->nap]]
+@clip pond
+A bottle has washed up on the planet. This should not happen. The planet has no sea. It has a pond, about the size of a dinner plate.
+The bottle is lilac, with a cork. Inside is black tape with cream writing on it.
+You can pick it up, or put it back, or leave. The pond is listening either way.
+[[Go->HUB]]
 
 :: pond [sea]
-You look at the pond. It is the same pond. There is a leaf in it, as usual, which you have been meaning to take out.
-The bottle is sitting at the edge with a little water running off it. There is no wave. Nothing has gone in the pond and nothing has come out of it. The bottle is just there.
-[[Pick it up->pick]]
-[[Take the leaf out->leaf]]
-
-:: leaf [sea]
-You take the leaf out. It was a good leaf. You put it on the grass.
-The pond looks different without it. Emptier, a bit. You feel you have done something that cannot be undone, and you did it on a Tuesday.
-[[Pick up the bottle->pick]]
-
-:: nap [night]
-You sleep. It is a good sleep, with no dreams, only a general warmth.
-When you wake up the bottle has rolled closer. It is touching your tail. It is not in a hurry.
-[[Pick it up->pick]]
+@clip pond
+You look at the pond. It looks back. There is no leaf in it today. You are a little disappointed. You had a plan for the leaf.
+[[Back->HUB]]
 
 :: pick [bottle]
-The cork comes out with a pop. The tape unrolls by itself and hangs in the air in a line between your ears.
-The cream letters say: "IS ANYONE THERE. I AM ALSO SMALL."
-You read it twice. The second time it says the same thing.
-[[Write back->write]]
-[[Read the rest of the tape->again]]
-[[Put it back in the pond->throw]]
+@clip bottle
+The cork comes out with a pop. The tape unrolls on its own and hangs in the air between your ears.
+"IS ANYONE THERE. I AM ALSO SMALL."
+Under it, smaller: "I LIVE WHERE THE SUN IS BLUE."
+[[Write back->G_tape]]
+[[Put the bottle back in the pond->throwback]]
+[[Back->HUB]]
 
-:: again [bottle]
-Under the first line there is a smaller line that you missed. It says: "I LIVE WHERE THE SUN IS BLUE."
-You look at your tail. The red reel seems to turn away from you a little.
-[[Write back->write]]
-[[Put it back in the pond->throw]]
-
-:: throw [sea]
+:: throwback [sea]
+@clip bottle
 The bottle goes in with a plop. The pond ripples once and is flat again.
-A second bottle comes up. Same lilac, same cork. It has been waiting right under the first one.
-[[Open this one->write]]
+Then another bottle comes up. Same lilac, same cork. It was waiting right under the first one.
+@set bottles+
+[[Back->HUB]]
+
+:: leave [night]
+@clip pond
+The path goes off the edge of the planet. You have never followed it. It is more of a suggestion.
 [[Walk away->end_quiet]]
-
-:: write [letter]
-You do not have a pencil. You have a tail with a red reel, and a piece of tape.
-You put the tape against the reel, and it picks up whatever you are thinking. It does this without being asked. You did not know it could.
-What are you thinking?
-[[Hello. I am a cat.->hello]]
-[[Come and visit.->visit]]
-[[Nothing. Just hum.->hum]]
-[[What is blue about it?->blue]]
-
-:: hello [letter]
-You think the words clearly. The tape takes them. You put the tape in the bottle and the bottle in the pond, and the pond tilts a little to one side, like it is leaning to hear.
-[[Wait->wait]]
-
-:: visit [letter]
-The tape records it. Then it adds, on its own, "BRING SNACKS."
-That was not you. Somebody else is already editing.
-[[Wait->wait]]
+[[Stay->HUB]]
 
 :: hum [letter]
-You hum one note. The tape keeps it, and also the sound of you being slightly nervous, which you had not noticed until you heard it.
-[[Wait->wait]]
+@clip tape_ribbon
+You send an empty tape. The pond takes it, thinks, and gives it back unchanged, with a faint sound of someone breathing on it.
+"Nothing" is also a message. You are told this in tiny letters at the end of the tape.
+[[Back->HUB]]
 
-:: blue [letter]
-You think: what is blue about it. The tape takes this and the bottle goes in the pond.
-For a while nothing happens. Then the tape comes back with a single word on it, "EVERYTHING."
-You are not sure whether that is an answer.
-[[Wait->wait]]
-
-:: wait [night]
-Not much happens for a bit. A star blinks. A moth walks around the pond and leaves.
-Then the pond goes blue.
-Something comes up through it. It is a square of blue light, and a patch of fog the shape of a hand, and in the fog there is another bottle.
-[[Open it->reply]]
-
-:: reply [bottle]
-The reply is on the same tape in the same cream letters.
+:: sameq [letter]
+@clip tape_ribbon
+You send your words. The pond tilts a little to one side, like it is leaning to hear.
+Some time later it goes blue. Something comes up through it: a patch of fog the shape of a hand, and in the fog a second bottle.
 "I AM A CAT TOO. MINE IS WHITE. I THINK WE ARE THE SAME CAT, ONE STEP APART."
 [[Believe it->end_same]]
-[[Don't believe it->doubt]]
 
-:: doubt [bottle]
-You think at the tape: prove it.
-The tape curls a new line up. "I KNOW YOUR SUN IS SHY."
-You have not told anyone that. You did not know it yourself until now.
-[[All right, believe it->end_same]]
-[[Ask something it can't know->end_test]]
+:: testq [letter]
+@clip tape_ribbon
+You ask about the pillow. The tape is quiet for a long time.
+"NOTHING. YOU DON'T HAVE A PILLOW. YOU ARE A CAT ON A PLANET."
+That is correct. It is also a bit rude. You like them for it.
+[[Write back anyway->end_test]]
+
+:: bluereply [letter]
+@clip sun_blue
+You send: sun, blue. The pond goes completely still. Then it goes the colour you said.
+A small round blue light comes up out of the water and sits there, very bright, looking embarrassed.
+"HI. I HAVE NEVER MET A RED ONE."
+[[Hold up your tail->end_blue]]
 
 :: end_same [end]
-You meet at the edge of the pond. You are black and they are white. You both stand there with your paws not quite touching.
-You laugh without any mouth. They laugh in the same way, at the same time, which is a bit much.
-For one afternoon you swap reels. Yours is red and theirs is blue. The sky comes out purple for a while and then goes back.
-ENDING 1 of 3: THE OTHER CAT
+@clip two_cats
+You meet at the edge of the pond. You are black and they are white. Your paws are not quite touching.
+You both laugh without mouths, at the same time, which is a bit much.
+For one afternoon you swap reels. Yours is red and theirs is blue. The sky goes purple for a while and then goes back.
+ENDING 1 of 5: THE OTHER CAT
 [[Play again->start]]
 
 :: end_quiet [end]
-You walk away. The bottles come up behind you, one after another, and pile on the shore. Every one of them has the same line on it.
+@clip pile
+You walk away. Behind you the bottles keep coming up and piling on the shore. Every one of them has the same line on it.
 You never answer. But sometimes you look back and the pile is smaller. Someone is collecting them.
-Whoever it is writes the replies to themselves.
-ENDING 2 of 3: THE PILE
+ENDING 2 of 5: THE PILE
+[[Play again->start]]
+
+:: end_pile [end]
+@clip pile
+Every time you put one back, two come up. By the fifth the pond is just bottles with water in the gaps.
+They clink. It sounds like a very small party. You are not invited. You are the only one there.
+ENDING 3 of 5: TOO MANY BOTTLES
 [[Play again->start]]
 
 :: end_test [end]
-You ask: what is under my pillow? The tape is quiet for a long time.
-Then it writes: "NOTHING. YOU DON'T HAVE A PILLOW. YOU ARE A CAT ON A PLANET."
-That is correct. It is also a bit rude. You like them for it.
+@clip tape_ribbon
 You never find out who they are. You keep writing anyway. They keep answering. The answers get slightly shorter and slightly ruder, and you look forward to them.
-ENDING 3 of 3: PEN PAL
+ENDING 4 of 5: PEN PAL
+[[Play again->start]]
+
+:: end_blue [end]
+@clip sun_blue
+The blue sun and your red reel sit side by side on the grass and make a purple shadow neither of them expected.
+You do not say anything. Neither does the sun. It is the best conversation you have had all year.
+ENDING 5 of 5: THE BLUE SUN
 [[Play again->start]]
