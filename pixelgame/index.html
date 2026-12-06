@@ -401,4 +401,4 @@ let last=performance.now(),acc=0;
 function loop(n){acc+=Math.min(.1,(n-last)/1000);last=n;while(acc>=1/60){update(1/60);acc-=1/60}draw();requestAnimationFrame(loop)}
 loadCat().then(()=>{toTitle();fit();requestAnimationFrame(loop)});
 window.__S=()=>S;window.__G=G;window.__inp=inp;window.__step=n=>{for(let i=0;i<n;i++)update(1/60)};window.__jump=jumpPress;window.__load=i=>{G.stage=i;G.state='play';loadStage(i);hideCard()};window.__fin=()=>{startFinale()};
-</script><div style="position:fixed;left:6px;bottom:3px;z-index:9;font:10px Miraero,monospace;color:#6b6280;opacity:.8;pointer-events:none">font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License</div></body></html>
+</script><div style="position:fixed;left:6px;bottom:3px;z-index:9;font:10px Miraero,monospace;color:#6b6280;opacity:.8;pointer-events:none">made by @pityplanet / font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License</div></body></html>
