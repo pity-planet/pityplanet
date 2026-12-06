@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>pityplanet / products</title>
+<style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
+:root{--k:#0E0B14;--c:#F2EDE4;--r:#FF3B4E;--l:#B7AEE0}
+*{box-sizing:border-box}html,body{margin:0;background:var(--k);color:var(--c);font:16px/1.6 'Miraero',monospace}
+a{color:var(--l)}header{max-width:1100px;margin:0 auto;padding:34px 18px 6px}header img{height:110px;display:block}
+.sub{color:var(--l);margin:8px 0 0;max-width:640px}
+.lang{position:fixed;top:10px;right:10px;z-index:5;display:flex;gap:6px}.lang button{background:var(--k);color:var(--c);border:2px solid var(--c);font:inherit;padding:4px 12px;cursor:pointer}.lang button.on{background:var(--c);color:var(--k)}
+nav.idx{max-width:1100px;margin:14px auto 0;padding:0 18px;display:flex;gap:8px;flex-wrap:wrap}nav.idx a{border:1px solid var(--l);padding:3px 10px;text-decoration:none;font-size:14px}
+section{max-width:1100px;margin:0 auto;padding:40px 18px 6px}section h2{font-weight:400;font-size:30px;margin:0 0 4px}.cnt{color:var(--l);font-size:14px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:16px}
+.c{display:block;text-decoration:none;color:inherit;border:2px solid #2a2440;background:#14101e;cursor:pointer;padding:0;font:inherit;text-align:left}
+.c:hover,.c:focus-visible{border-color:var(--r);outline:0}.c img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover;background:#000}
+.c span{display:flex;justify-content:space-between;gap:8px;padding:7px 9px;font-size:14px}.c span i{font-style:normal;color:var(--l);font-size:12px;white-space:nowrap}
+#lb{position:fixed;inset:0;background:rgba(8,6,12,.95);z-index:10;display:none;flex-direction:column;align-items:center;justify-content:center;padding:14px}#lb.o{display:flex}
+#lb img{max-width:min(94vw,900px);max-height:78vh;object-fit:contain;border:2px solid #2a2440}
+#lb .cap{max-width:760px;text-align:center;margin-top:10px;font-size:15px}#lb .cap b{font-weight:400;font-size:22px;display:block}
+#lb button{position:absolute;background:var(--k);color:var(--c);border:2px solid var(--c);font:inherit;font-size:20px;padding:6px 14px;cursor:pointer}
+#lb .x{top:12px;right:12px}#lb .p{left:10px;top:50%}#lb .n{right:10px;top:50%}#lb .dots{margin-top:6px;color:var(--l);font-size:13px}
+footer{max-width:1100px;margin:50px auto 40px;padding:0 18px;color:#9a93b8;font-size:12px}
+</style></head><body>
+<div class="lang"><button data-l="en">EN</button><button data-l="ko">한국어</button></div>
+<header><img src="../brand/logo_cream.svg" alt="pityplanet"><p class="sub" data-en="48 things that do not exist yet. every one has the cat on it. click one to see it bigger." data-ko="아직 세상에 없는 물건 48개. 전부 고양이가 붙어 있다. 누르면 크게 볼 수 있다."></p></header>
+<nav class="idx"><a href="#drop" data-en="drop 01 / 24" data-ko="드롭 01 / 24"></a><a href="#imp" data-en="impossible / 16" data-ko="불가능한 것들 / 16"></a><a href="#ins" data-en="instruments / 8" data-ko="악기 / 8"></a></nav>
+<section id="drop"><h2 data-en="DROP 01 first light" data-ko="DROP 01 first light"></h2><div class="cnt" data-en="24 everyday things from the planet" data-ko="행성에서 온 일상 물건 24개"></div><div class="g" id="gd"></div></section>
+<section id="imp"><h2 data-en="impossible things" data-ko="불가능한 것들"></h2><div class="cnt" data-en="16 things that could not be made, made anyway" data-ko="만들 수 없는 것 16개, 그래도 만들었다"></div><div class="g" id="gi"></div></section>
+<section id="ins"><h2 data-en="instruments" data-ko="악기"></h2><div class="cnt" data-en="8 instruments, they make sound. opens the instruments page" data-ko="소리가 나는 악기 8개. 악기 페이지로 이동"></div><div class="g" id="gn"></div></section>
+<div id="lb"><button class="x" aria-label="close">×</button><button class="p" aria-label="prev">‹</button><button class="n" aria-label="next">›</button><img alt=""><div class="cap"></div><div class="dots"></div></div>
+<footer>@pityplanet. Text font: Miraero Normal, Copyright (c) 2016 Damheo Lee, MIT License. Hand drawings: pengpt-style strokes. 3D: Blender.</footer>
+<script src="../brand/nav.js" data-base="../"></script>
+<script>
+var L=localStorage.pl||localStorage.pp_lang||((navigator.language||'').slice(0,2)=='ko'?'ko':'en');
+var INS=[['Ear Horn','귀 나팔'],['Sun Crank','해 크랭크'],['Dot Chimes','점 종'],['Orbit Gong','궤도 징'],['Ring Piano','고리 피아노'],['Tail Harp','꼬리 하프'],['Moon Drum','달 북'],['Sun Theremin','해 테레민']];
+var D,cur=null,idx=0;
+function t(o,k){return o[k][L]||o[k].en||o[k]}
+function setL(l){L=l;localStorage.pl=l;localStorage.pp_lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.dataset[l]});
+ document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l==l)});if(D)build();if(cur)show()}
+function card(it,pre,kind){var b=document.createElement('button');b.className='c';var im=it.img[L][0];
+ b.innerHTML='<img loading="lazy" src="img/'+im+'_t.webp" alt=""><span>'+(L=='ko'?it.ko:it.en)+'<i>'+kind+String(it.n).padStart(2,'0')+'</i></span>';
+ b.onclick=function(){cur=it;idx=0;show()};return b}
+function build(){var a=document.getElementById('gd'),b=document.getElementById('gi'),c=document.getElementById('gn');a.innerHTML=b.innerHTML=c.innerHTML='';
+ D.drop.forEach(function(x){a.appendChild(card(x,'d','D'))});D.imp.forEach(function(x){b.appendChild(card(x,'i','I'))});
+ INS.forEach(function(x,i){var e=document.createElement('a');e.className='c';e.href='../instruments/';e.innerHTML='<img loading="lazy" src="../instruments/img/i'+(i+1)+'_s1.jpg" alt=""><span>'+(L=='ko'?x[1]:x[0])+'<i>M'+String(i+1).padStart(2,'0')+'</i></span>';c.appendChild(e)})}
+var lb=document.getElementById('lb');
+function show(){var arr=cur.img[L];if(idx>=arr.length)idx=0;lb.querySelector('img').src='img/'+arr[idx]+'.webp';
+ var cp=cur.cen?(L=='ko'?cur.cko:cur.cen):'';lb.querySelector('.cap').innerHTML='<b>'+(L=='ko'?cur.ko:cur.en)+'</b>'+cp;
+ lb.querySelector('.dots').textContent=(idx+1)+' / '+arr.length;lb.classList.add('o')}
+function go(d){var n=cur.img[L].length;idx=(idx+d+n)%n;show()}
+lb.querySelector('.x').onclick=function(){lb.classList.remove('o');cur=null};lb.querySelector('.p').onclick=function(){go(-1)};lb.querySelector('.n').onclick=function(){go(1)};
+lb.onclick=function(e){if(e.target==lb){lb.classList.remove('o');cur=null}};
+document.addEventListener('keydown',function(e){if(!cur)return;if(e.key=='Escape'){lb.classList.remove('o');cur=null}if(e.key=='ArrowLeft')go(-1);if(e.key=='ArrowRight')go(1)});
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setL(b.dataset.l)}});
+fetch('data.json').then(function(r){return r.json()}).then(function(j){D=j;setL(L)});
+setL(L);
+</script></body></html>
