@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>pityplanet / walk</title>
+<meta name="theme-color" content="#0E0B14">
+<style>
+@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
+:root{--k:#0E0B14;--c:#F2EDE4;--r:#FF3B4E;--l:#B7AEE0}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{word-break:keep-all;overflow-wrap:break-word}
+html,body{margin:0;height:100%;background:var(--k);color:var(--c);font:15px/1.55 'Miraero',monospace;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+button{font:inherit;color:var(--c);background:var(--k);border:2px solid var(--c);padding:8px 14px;cursor:pointer;border-radius:0}
+button:hover,button:focus-visible{background:var(--c);color:var(--k);outline:none}
+button.red{background:var(--r);border-color:var(--r);color:var(--k)}
+button.red:hover{background:var(--c);border-color:var(--c)}
+.hide{display:none!important}
+.layer{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:16px}
+/* hero */
+#hero{flex-direction:column;justify-content:flex-start;gap:12px;padding-top:max(18px,3vh);text-align:center;background:radial-gradient(ellipse at 50% 40%,rgba(14,11,20,.2),rgba(14,11,20,.78) 80%);overflow:auto}
+#hero .logo{width:min(400px,70vw);height:auto;display:block;margin:0 auto}
+#hero p{max-width:30em;margin:0 auto;color:var(--c)}
+#hero .tag{color:var(--l);letter-spacing:.08em}
+#hero .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#loadbar{width:min(260px,60vw);height:6px;background:#2a2238;margin:0 auto}
+#loadbar i{display:block;height:100%;width:0;background:var(--r)}
+/* hud */
+#hud{position:fixed;inset:0;pointer-events:none}
+#hud>*{pointer-events:auto}
+#top{position:absolute;left:10px;right:10px;top:calc(8px + env(safe-area-inset-top));display:flex;gap:8px;align-items:flex-start}
+#top .wm{width:130px;height:auto;background:var(--k);border:2px solid var(--c);padding:3px 8px;cursor:pointer}
+#counts{background:var(--k);border:2px solid var(--c);padding:3px 10px;white-space:nowrap}
+#counts b{color:var(--r);font-weight:normal}
+#top .sp{flex:1}
+#top button{padding:5px 10px}
+#bar{position:absolute;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px}
+#toast{position:absolute;left:50%;top:calc(60px + env(safe-area-inset-top));transform:translateX(-50%);max-width:min(480px,92vw);background:var(--k);border:2px solid var(--l);padding:8px 14px;text-align:center;opacity:0;transition:opacity .35s;pointer-events:none}
+#toast.on{opacity:1}
+#toast small{display:block;color:var(--l)}
+#hintArrow{position:absolute;left:50%;top:38%;width:46px;height:46px;margin:-23px 0 0 -23px;pointer-events:none;opacity:0;transition:opacity .4s}
+#hintArrow svg{width:100%;height:100%}
+#stick{position:absolute;left:calc(18px + env(safe-area-inset-left));bottom:calc(22px + env(safe-area-inset-bottom));width:132px;height:132px;border:2px solid var(--c);border-radius:50%;background:rgba(14,11,20,.55);touch-action:none;display:none}
+#stick i{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--r);border:2px solid var(--k)}
+@media (pointer:coarse){#stick{display:block}#keys{display:none}}
+#keys{position:absolute;left:14px;bottom:calc(12px + env(safe-area-inset-bottom));color:var(--l);font-size:12px;max-width:44vw}
+/* panels */
+.panel{width:min(760px,100%);background:rgba(14,11,20,.96);border:2px solid var(--c);max-width:min(900px,96vw);max-height:92vh;overflow:auto;padding:16px;touch-action:pan-y}
+.panel h2{margin:0 0 10px;font-weight:normal;font-size:20px;color:var(--c)}
+.panel .x{float:right}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+#grid button{aspect-ratio:1;padding:0;position:relative;background:#171226;border:2px solid #3a3050;overflow:hidden}
+#grid button.f{border-color:var(--c);background:var(--k)}
+#grid button img{width:100%;height:100%;object-fit:contain;display:block}
+#grid button:not(.f) img{filter:brightness(0);opacity:.35}
+#grid button span{position:absolute;left:2px;bottom:0;font-size:11px;color:var(--l)}
+#card{display:flex;gap:14px;flex-wrap:wrap}
+#card img.poster{width:min(420px,100%);height:auto;border:2px solid var(--c);background:var(--k)}
+#card .t{flex:1;min-width:200px}
+#card .k{color:var(--l);font-size:13px}
+#card h3{margin:2px 0 8px;font-weight:normal;font-size:22px;color:var(--r)}
+#mapc{width:100%;height:auto;aspect-ratio:2/1;background:#171226;border:2px solid var(--c);display:block}
+.about h3{margin:14px 0 2px;font-weight:normal;color:var(--r)}
+.about p{margin:0}
+.credit{color:var(--l);font-size:12px;margin-top:16px}
+#notice{position:fixed;left:8px;bottom:3px;font-size:10px;color:var(--l);opacity:.75;pointer-events:none}
+</style></head>
+<body>
+<canvas id="gl"></canvas>
+
+<div id="hero" class="layer">
+  <img class="logo" src="img/logo_cream.svg" alt="pityplanet">
+  <div class="tag" id="h-tag"></div>
+  <p id="h-line"></p>
+  <div id="loadbar"><i></i></div>
+  <div class="row">
+    <button class="red" id="b-start" disabled></button>
+    <button id="b-about"></button>
+    <button id="b-lang">한국어</button>
+  </div>
+  <div class="tag" style="font-size:12px" id="h-ctl"></div>
+</div>
+
+<div id="hud" class="hide">
+  <div id="top">
+    <img class="wm" src="img/wordmark_cream.svg" alt="pityplanet" id="b-home">
+    <div id="counts"></div>
+    <div class="sp"></div>
+    <button id="b-snd">♪</button>
+    <button id="b-lang2">한</button>
+  </div>
+  <div id="toast"></div>
+  <div id="hintArrow"><svg viewBox="0 0 40 40"><path d="M20 3 L34 30 L20 24 L6 30 Z" fill="#FF3B4E" stroke="#0E0B14" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+  <div id="bar">
+    <button id="b-map"></button>
+    <button id="b-hint"></button>
+    <button id="b-pocket"></button>
+  </div>
+  <div id="keys"></div>
+  <div id="stick"><i></i></div>
+</div>
+
+<div id="pocket" class="layer hide"><div class="panel">
+  <button class="x" data-close></button><h2 id="p-title"></h2>
+  <div id="grid"></div>
+</div></div>
+
+<div id="cardL" class="layer hide"><div class="panel">
+  <button class="x" data-close></button>
+  <div id="card"></div>
+</div></div>
+
+<div id="mapL" class="layer hide"><div class="panel">
+  <button class="x" data-close></button><h2 id="m-title"></h2>
+  <canvas id="mapc" width="720" height="360"></canvas>
+</div></div>
+
+<div id="aboutL" class="layer hide"><div class="panel about">
+  <button class="x" data-close></button>
+  <img src="img/wordmark_cream.svg" alt="pityplanet" style="height:46px;width:auto;display:block;margin-bottom:6px">
+  <div id="a-body"></div>
+  <div class="credit" id="a-credit"></div>
+</div></div>
+
+<div id="notice">font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License &middot; @pityplanet</div>
+
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<script type="module" src="./main.js"></script>
+</body></html>
