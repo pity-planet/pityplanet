@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bottle Mail — pityplanet</title>
+<style>
+:root{--k:#0d0b10;--c:#f3ead2;--r:#e0322b;--l:#b9a6e8}
+body{margin:0;background:var(--k);color:var(--c);font:17px/1.6 "Courier New",monospace}
+main{max-width:640px;margin:0 auto;padding:20px}
+canvas{width:100%;image-rendering:pixelated;border:2px solid var(--c);display:block;background:#000}
+h1{font-size:14px;letter-spacing:.2em;color:var(--l);margin:0 0 12px;font-weight:normal}
+pre{color:var(--r);line-height:1.1;font-size:13px;margin:12px 0}
+p{margin:.8em 0}
+a.c{display:block;color:var(--c);text-decoration:none;border:1px solid var(--l);padding:8px 12px;margin:8px 0;cursor:pointer}
+a.c:hover,a.c:focus{background:var(--r);color:var(--k);border-color:var(--r)}
+a.c:before{content:"> "}
+.end{color:var(--r);letter-spacing:.1em}
+footer{margin-top:30px;font-size:12px;color:var(--l)}
+</style></head><body><main>
+<h1>PITYPLANET / Bottle Mail</h1>
+<canvas id="cv" width="160" height="70"></canvas>
+<pre id="cat"></pre><div id="tx"></div><div id="ch"></div>
+<footer><a href="index.html" style="color:inherit">&lt; all stories</a></footer></main>
+<script>
+const P={"start": {"art": "sea", "text": ["A bottle washes up on the planet.", "This is strange, because the planet has no sea. It has a pond the size of a plate.", "The bottle is lilac. Inside is a rolled strip of tape, black, with writing in cream."], "ch": [["Pick it up", "pick", null], ["Leave it and nap", "nap", null]], "set": []}, "nap": {"art": "night", "text": ["You nap. When you wake, the bottle has rolled closer to your tail.", "It is patient, as bottles are."], "ch": [["Pick it up", "pick", null]], "set": []}, "pick": {"art": "bottle", "text": ["The cork comes out with a little pop. The tape unrolls on its own and floats in a line between your ears.", "It says, in cream letters: \"IS ANYONE THERE? I AM ALSO SMALL.\""], "ch": [["Write back", "write", null], ["Read it again", "again", null], ["Throw it back in the pond", "throw", null]], "set": []}, "again": {"art": "bottle", "text": ["Below the first line, in smaller letters you missed: \"I live where the sun is blue.\"", "A blue sun. You look at your red reel. It feels a little shy."], "ch": [["Write back", "write", null], ["Throw it back", "throw", null]], "set": []}, "throw": {"art": "sea", "text": ["The bottle plops. The pond ripples once and goes still.", "Then a second bottle surfaces, same lilac, same cork. Persistent."], "ch": [["Open this one", "write", null], ["Walk away", "end_quiet", null]], "set": []}, "write": {"art": "letter", "text": ["You have no pencil. You have a tail with a red reel, and a ribbon of tape.", "You press the tape against the reel and it records, somehow, whatever you think.", "What do you say?"], "ch": [["Say: \"Hello. I am a cat.\"", "hello", null], ["Say: \"Come visit.\"", "visit", null], ["Say nothing, just hum", "hum", null]], "set": []}, "hello": {"art": "letter", "text": ["You think the words very clearly. The tape drinks them.", "Into the bottle it goes. Into the pond. The pond tilts, as if the planet breathed in."], "ch": [["Wait", "wait", null]], "set": []}, "visit": {"art": "letter", "text": ["The tape records, and then, uninvited, it adds: \"BRING SNACKS.\"", "That was not you. Someone else is already editing."], "ch": [["Wait", "wait", null]], "set": []}, "hum": {"art": "letter", "text": ["You hum a note. The tape records the exact hum, plus the faint sound of you being slightly nervous."], "ch": [["Wait", "wait", null]], "set": []}, "wait": {"art": "night", "text": ["Nothing for a while. A star blinks. A moth walks around the pond, then leaves.", "Then the pond goes blue.", "A shape rises. A square of blue light, a hand-shaped patch of fog, and a second bottle in it."], "ch": [["Open it", "reply", null]], "set": []}, "reply": {"art": "bottle", "text": ["The reply is on the same tape, in the same cream letters.", "\"I AM A CAT TOO. MINE IS WHITE. I THINK WE ARE THE SAME CAT, ONE STEP APART.\""], "ch": [["Believe it", "end_same", null], ["Doubt it", "doubt", null]], "set": []}, "doubt": {"art": "bottle", "text": ["\"Prove it,\" you think, to the tape.", "The tape curls a line of text: \"I KNOW YOUR SUN IS SHY.\"", "You did not tell it that."], "ch": [["Believe it", "end_same", null], ["Ask for something that cannot be known", "end_test", null]], "set": []}, "end_same": {"art": "end", "text": ["You meet at the edge of the pond, paws not quite touching.", "You are black, they are white. You both laugh in the same silent way, without mouths.", "You trade reels for an afternoon. Yours is red, theirs is blue. The sky is purple, briefly.", "ENDING 1 of 3: THE OTHER CAT"], "ch": [["Play again", "start", null]], "set": []}, "end_quiet": {"art": "end", "text": ["You walk away. The bottles pile up on the shore, each with the same line.", "You never answer. But sometimes you glance, and the pile is a little smaller.", "Someone is collecting them. Whoever it is writes back to themselves.", "ENDING 2 of 3: THE PILE"], "ch": [["Play again", "start", null]], "set": []}, "end_test": {"art": "end", "text": ["You ask: \"What is under my pillow?\" The tape goes silent for a long time.", "It writes: \"NOTHING. YOU DO NOT OWN A PILLOW. YOU ARE A CAT ON A PLANET.\"", "It is correct. It is also a little rude, which you find charming.", "You never find out who they are. You keep writing anyway.", "ENDING 3 of 3: PEN PAL"], "ch": [["Play again", "start", null]], "set": []}};
+const CAT=`  /\\_/\\
+ ( o o )  ~~(@)
+  \\___/--'
+   | |`;
+const B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+const cv=document.getElementById('cv'),x=cv.getContext('2d');
+const COL={k:[13,11,16],c:[243,234,210],r:[224,50,43],l:[185,166,232]};
+function scene(art,t){
+ const W=160,H=70,im=x.createImageData(W,H);
+ const sun={sun:[110,28,16],reel:[80,35,22],stars:[130,30,6],lamp:[60,30,10],moth:[100,20,8],letter:[80,30,6],sea:[110,28,5],bottle:[80,40,9],night:[120,25,4],hole:[80,60,28],dark:[80,35,30],end:[80,32,14]}[art]||[100,30,10];
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){
+  let v=j/H*0.35; // sky gradient
+  let col='k';
+  const d=Math.hypot(i-sun[0],j-sun[1]);
+  const gr=Math.hypot(i-80,(j-(H+60))*1.0);
+  if(art=='hole'||art=='dark'){const h=Math.hypot(i-80,(j-58)*2.2);v=h<sun[2]?0.02:0.6-h/160; col=h<sun[2]?'k':'l';}
+  else{ v=Math.max(0,0.5-d/70); col='r';
+   if(gr<70){v=0.5+ (70-gr)/140; col='c';}
+   if(art=='bottle'||art=='sea'||art=='letter'){ if(j>50){v=0.3+0.2*Math.sin(i/6+t/400+j);col='l';} }
+  }
+  if(art=='stars'||art=='night'){ if(((i*7+j*13)%37)==0){v=1;col='c';} }
+  const th=(B[(j%4)*4+(i%4)]+0.5)/16;
+  const on=v>th; const c=COL[on?col:'k'];
+  const o=(j*W+i)*4;im.data[o]=c[0];im.data[o+1]=c[1];im.data[o+2]=c[2];im.data[o+3]=255;
+ }
+ x.putImageData(im,0,0);
+}
+let art='sun',flags={};
+function go(id){
+ const p=P[id];art=p.art;
+ (p.set||[]).forEach(f=>flags[f]=1);
+ document.getElementById('cat').textContent=p.art=='end'?'':CAT;
+ document.getElementById('tx').innerHTML=p.text.map(l=>'<p'+(l.startsWith('ENDING')?' class="end"':'')+'>'+l.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</p>').join('');
+ const c=document.getElementById('ch');c.innerHTML='';
+ p.ch.forEach(([lab,to,cond])=>{if(cond&&!flags[cond])return;
+  const a=document.createElement('a');a.className='c';a.tabIndex=0;a.textContent=lab;
+  a.onclick=()=>{if(to=='start')flags={};go(to)};a.onkeydown=e=>{if(e.key=='Enter')a.onclick()};c.appendChild(a)});
+ scene(art,0);window.scrollTo(0,0);
+}
+setInterval(()=>scene(art,performance.now()),150);
+go('start');
+</script></body></html>

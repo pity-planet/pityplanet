@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shy Sun — pityplanet</title>
+<style>
+:root{--k:#0d0b10;--c:#f3ead2;--r:#e0322b;--l:#b9a6e8}
+body{margin:0;background:var(--k);color:var(--c);font:17px/1.6 "Courier New",monospace}
+main{max-width:640px;margin:0 auto;padding:20px}
+canvas{width:100%;image-rendering:pixelated;border:2px solid var(--c);display:block;background:#000}
+h1{font-size:14px;letter-spacing:.2em;color:var(--l);margin:0 0 12px;font-weight:normal}
+pre{color:var(--r);line-height:1.1;font-size:13px;margin:12px 0}
+p{margin:.8em 0}
+a.c{display:block;color:var(--c);text-decoration:none;border:1px solid var(--l);padding:8px 12px;margin:8px 0;cursor:pointer}
+a.c:hover,a.c:focus{background:var(--r);color:var(--k);border-color:var(--r)}
+a.c:before{content:"> "}
+.end{color:var(--r);letter-spacing:.1em}
+footer{margin-top:30px;font-size:12px;color:var(--l)}
+</style></head><body><main>
+<h1>PITYPLANET / The Shy Sun</h1>
+<canvas id="cv" width="160" height="70"></canvas>
+<pre id="cat"></pre><div id="tx"></div><div id="ch"></div>
+<footer><a href="index.html" style="color:inherit">&lt; all stories</a></footer></main>
+<script>
+const P={"start": {"art": "sun", "text": ["The planet is small enough to walk around before breakfast.", "You are a round black cat with two equal triangle ears and a red reel at the end of your tail. The reel is the planet's only sun. When it spins, it is day.", "Today it is spinning slowly. Tick. Tick. Tick."], "ch": [["Look at the reel", "look", null], ["Check the sky", "sky", null]], "set": []}, "look": {"art": "reel", "text": ["The tape on the reel is nearly all on one side. The red plastic wobbles when you turn your head.", "Something is wrong. Not broken, just tired."], "ch": [["Pull the tape gently", "pull", null], ["Ask the old lamp post", "lamp", null]], "set": []}, "sky": {"art": "stars", "text": ["The stars are brighter than they should be. They only come out when the sun is slow.", "A cream dot of light drifts down and lands on your nose. It is a moth made of paper."], "ch": [["Follow the moth", "lamp", null], ["Brush it off and look at the reel", "look", null]], "set": ["moth"]}, "lamp": {"art": "lamp", "text": ["A lamp post stands at the edge of the planet, taller than a cat should be able to explain.", "\"You have to wind it,\" says the lamp, without moving. \"Everyone forgets. The sun is just a very long song nobody remembers to rewind.\"", "If you brought the moth, it lands on the lamp and flickers like a nod."], "ch": [["Wind the reel by hand", "wind", null], ["Ask what happens if you do not", "nowind", null], ["Ask the moth for help", "mothhelp", "moth"]], "set": []}, "pull": {"art": "reel", "text": ["You tug the tape. It comes out in a long cream ribbon, curling over the grass.", "Too much. The reel spins wildly, and the day flashes bright, dark, bright, dark."], "ch": [["Stuff it back in", "wind", null], ["Let it spin", "rush", null]], "set": []}, "nowind": {"art": "stars", "text": ["\"Then it gets quiet,\" says the lamp. \"Long night. Stars up close. You can see everything, but nothing grows.\"", "\"Some cats like that. Not many come back from liking it.\""], "ch": [["Wind the reel", "wind", null], ["Choose the long night", "night", null]], "set": []}, "mothhelp": {"art": "moth", "text": ["The paper moth unfolds into a tiny key shaped like a plus sign.", "It fits a slot on the side of the reel you never noticed. Three turns, and the tape tightens by itself."], "ch": [["Turn the key", "end_key", null]], "set": ["key"]}, "wind": {"art": "reel", "text": ["You hold the reel with both paws, which is difficult, because it is attached to you.", "Round and round. The tape slides back. Each turn makes a small click, like a very polite door.", "Halfway, the light gets warm. You feel it on your ears."], "ch": [["Keep winding to the end", "end_wound", null], ["Stop halfway and rest", "end_half", null]], "set": []}, "rush": {"art": "stars", "text": ["The days go by like pages. Morning, night, morning. The grass grows and falls over.", "You are dizzy. You are also, for the first time, extremely awake."], "ch": [["Grab the reel and wind it", "wind", null], ["Ride it out", "end_spin", null]], "set": []}, "night": {"art": "stars", "text": ["The sun slows to a faint red coal. The sky opens like a window.", "You lie on your back. The stars are close enough to touch, and they smell like cold pennies."], "ch": [["Stay a little longer", "end_night", null]], "set": []}, "end_wound": {"art": "end", "text": ["The reel sings once, a clear note like a spoon on a glass. Then full morning.", "The planet is warm, and the shadows are sharp and short. The lamp post turns out to be only a lamp post.", "You are a small cat with a small sun. It is enough.", "ENDING 1 of 5: A FULL DAY"], "ch": [["Play again", "start", null]], "set": []}, "end_half": {"art": "end", "text": ["You rest with the reel half wound. The light stays gold, always almost evening.", "Nothing grows fast and nothing dies. You decide this is a kind of kindness.", "ENDING 2 of 5: ALMOST EVENING"], "ch": [["Play again", "start", null]], "set": []}, "end_key": {"art": "end", "text": ["The key turns, and the reel purrs. It is not winding. It is humming.", "You realise the sun was never tired. It was waiting to be asked.", "Now it runs on its own, and on the lamp post a tiny plus sign blinks, a thank you.", "ENDING 3 of 5: THE KEY"], "ch": [["Play again", "start", null]], "set": []}, "end_spin": {"art": "end", "text": ["You let it spin. Days like cards shuffled. You see a hundred versions of the planet.", "In one of them there are two cats. In one, none. You wave at all of them.", "When it finally slows, you are older by exactly one afternoon.", "ENDING 4 of 5: A HUNDRED MORNINGS"], "ch": [["Play again", "start", null]], "set": []}, "end_night": {"art": "end", "text": ["The coal fades to a red pinprick. You sleep.", "When you wake, the stars have rearranged themselves into a word. You can almost read it.", "It is a good night, a very long one. The sun is not gone, only closed.", "ENDING 5 of 5: THE LONG NIGHT"], "ch": [["Play again", "start", null]], "set": []}};
+const CAT=`  /\\_/\\
+ ( o o )  ~~(@)
+  \\___/--'
+   | |`;
+const B=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5];
+const cv=document.getElementById('cv'),x=cv.getContext('2d');
+const COL={k:[13,11,16],c:[243,234,210],r:[224,50,43],l:[185,166,232]};
+function scene(art,t){
+ const W=160,H=70,im=x.createImageData(W,H);
+ const sun={sun:[110,28,16],reel:[80,35,22],stars:[130,30,6],lamp:[60,30,10],moth:[100,20,8],letter:[80,30,6],sea:[110,28,5],bottle:[80,40,9],night:[120,25,4],hole:[80,60,28],dark:[80,35,30],end:[80,32,14]}[art]||[100,30,10];
+ for(let j=0;j<H;j++)for(let i=0;i<W;i++){
+  let v=j/H*0.35; // sky gradient
+  let col='k';
+  const d=Math.hypot(i-sun[0],j-sun[1]);
+  const gr=Math.hypot(i-80,(j-(H+60))*1.0);
+  if(art=='hole'||art=='dark'){const h=Math.hypot(i-80,(j-58)*2.2);v=h<sun[2]?0.02:0.6-h/160; col=h<sun[2]?'k':'l';}
+  else{ v=Math.max(0,0.5-d/70); col='r';
+   if(gr<70){v=0.5+ (70-gr)/140; col='c';}
+   if(art=='bottle'||art=='sea'||art=='letter'){ if(j>50){v=0.3+0.2*Math.sin(i/6+t/400+j);col='l';} }
+  }
+  if(art=='stars'||art=='night'){ if(((i*7+j*13)%37)==0){v=1;col='c';} }
+  const th=(B[(j%4)*4+(i%4)]+0.5)/16;
+  const on=v>th; const c=COL[on?col:'k'];
+  const o=(j*W+i)*4;im.data[o]=c[0];im.data[o+1]=c[1];im.data[o+2]=c[2];im.data[o+3]=255;
+ }
+ x.putImageData(im,0,0);
+}
+let art='sun',flags={};
+function go(id){
+ const p=P[id];art=p.art;
+ (p.set||[]).forEach(f=>flags[f]=1);
+ document.getElementById('cat').textContent=p.art=='end'?'':CAT;
+ document.getElementById('tx').innerHTML=p.text.map(l=>'<p'+(l.startsWith('ENDING')?' class="end"':'')+'>'+l.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</p>').join('');
+ const c=document.getElementById('ch');c.innerHTML='';
+ p.ch.forEach(([lab,to,cond])=>{if(cond&&!flags[cond])return;
+  const a=document.createElement('a');a.className='c';a.tabIndex=0;a.textContent=lab;
+  a.onclick=()=>{if(to=='start')flags={};go(to)};a.onkeydown=e=>{if(e.key=='Enter')a.onclick()};c.appendChild(a)});
+ scene(art,0);window.scrollTo(0,0);
+}
+setInterval(()=>scene(art,performance.now()),150);
+go('start');
+</script></body></html>

@@ -89,4 +89,4 @@ document.getElementById("gbs").onclick=function(){var v=document.getElementById(
  var a=JSON.parse(localStorage.getItem("pp_gb")||"[]");a.push({t:new Date().toISOString(),v:v});localStorage.setItem("pp_gb",JSON.stringify(a));
  try{navigator.clipboard.writeText("[pityplanet guestbook] "+v)}catch(e){}document.getElementById("gbm").textContent="saved. send the copied text to pityplanet."};
 hub();
-</script></body></html>
+</script><nav style="position:fixed;right:10px;bottom:10px;z-index:9;font:12px monospace;background:#0E0B14;border:1px solid #B7AEE0;padding:8px 10px;line-height:1.7"><a style="color:#F2EDE4" href="escape/">escape room</a><br><a style="color:#F2EDE4" href="pixelgame/">pixel game</a><br><a style="color:#F2EDE4" href="twine/">stories</a></nav></body></html>
