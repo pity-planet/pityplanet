@@ -170,7 +170,7 @@ function trCore(c){
   if(m=c.match(/^(.+) (\d)\/3$/))return trCore(m[1])+' '+m[2]+'/3';
   if(m=c.match(/^힌트: (.+)$/))return 'hint: '+trCore(m[1]);
   if(m=c.match(/^잘 보세요\. \((\d)\/4\)$/))return 'Watch closely — round '+m[1]+'/4';
-  if(m=c.match(/^좋아요! 라디오를 다시 켜서 더 긴 신호를 들어 보세요\. \((\d)\/4\)$/))return 'Good! Examine the radio again for a longer signal. ('+m[1]+'/4)';
+  if(m=c.match(/^좋아요! 라디오를 다시 켜서 더 긴 신호를 들어 보세요\. \((\d)\/4\)$/))return 'Good. Examine the radio again for a longer signal. ('+m[1]+'/4)';
   if(m=c.match(/^지금 가진 조각: (\d+)개\. 아직 이야기가 비어 있다\.$/))return 'Pieces so far: '+m[1]+'. The story still has gaps.';
   if(m=c.match(/^벽에 손으로 그린 낙서: "(.+)"$/))return 'A doodle drawn by hand on the wall: "'+(DOODLE_EN[m[1]]||m[1])+'"';
   if(m=c.match(/^\[(.*)\] 아니다\. 해는 그대로 꺼져 있다\.$/))return 'denied: '+trCore(m[1])+'. The sun stays off.';
@@ -577,10 +577,10 @@ function playSeq(){
 }
 function padStep(i){
   if(G.playing)return;flashPad(i,200);flashMood('e10_sparkle',500);G.input.push(i);const n=G.round+3,k=G.input.length-1;
-  if(G.input[k]!==G.seq[k]){G.input=[];flashMood('x09_surprised',900);toast('순서가 달랐어요. 라디오로 다시 들어 보세요.');say('거의 맞았어! 다시.','p18_curious');return}
+  if(G.input[k]!==G.seq[k]){G.input=[];flashMood('x09_surprised',900);toast('순서가 달랐어요. 라디오로 다시 들어 보세요.');say('거의 맞았어. 다시.','p18_curious');return}
   if(G.input.length===n){G.round++;G.input=[];
     if(G.round>=4){toast('라디오가 조용해진다. 문이 열린다.');say('...좋았어.','x14_content');G.doorOpen=true}
-    else toast('좋아요! 라디오를 다시 켜서 더 긴 신호를 들어 보세요. ('+(G.round+1)+'/4)')}
+    else toast('좋아요. 라디오를 다시 켜서 더 긴 신호를 들어 보세요. ('+(G.round+1)+'/4)')}
 }
 /* ---- room 5 final ---- */
 function finalChoice(){
@@ -617,7 +617,7 @@ function step(k){
     const k1=nx+','+ny;
     if(R.water(nx,ny)&&!(R.stones.has(k1)&&!R.sunk.has(k1))){
       G.px=R.start[0];G.py=R.start[1];G.cx=G.px-1;G.cy=G.py;G.trail=[];R.resetStones();
-      toast(K('풍덩! 처음 자리로 돌아간다','Splash! Back to the start'));flashMood('x09_surprised',1200);return}}
+      toast(K('풍덩. 처음 자리로 돌아간다','Splash. Back to the start'));flashMood('x09_surprised',1200);return}}
   G.trail.push([G.px,G.py]);if(G.trail.length>3)G.trail.shift();
   G.px=nx;G.py=ny;afterStep();if(bx&&R.checkBoxes)R.checkBoxes();
 }
@@ -761,15 +761,15 @@ function mk2(n){
       else talk(ask)},{sz:44});
     const ob1=stall('duck',9,2,'roast_duck_1',IT_LEAF,IT_DUCK,
       [K('오리구이 가게. "포장할 은행잎이 필요한데, 있니?"','A roast duck stall. "I need a ginkgo leaf to wrap it. Got one?"')],
-      [K('"오, 이 잎이면 딱이야!" 오리구이를 포장해 준다.','"Oh, this leaf is perfect!" It wraps up a roast duck for you.')],
+      [K('"오, 이 잎이면 딱이야." 오리구이를 포장해 준다.','"Oh, this leaf is perfect." It wraps up a roast duck for you.')],
       [K('"오늘은 이미 팔았어."','"Already sold for today."')]);
     const ob2=stall('galbi',4,2,'tteokgalbi_1',IT_DUCK,IT_JAR,
       [K('떡갈비 가게. "오리구이가 먹고 싶다. 바꿔 줄 사람 없나?"','A rissole stall. "I\'m craving roast duck. Anyone want to swap?"')],
-      [K('"오리구이다! 대신 이 항아리를 가져가."','"Roast duck! Take this jar in exchange."')],
+      [K('"오리구이네. 대신 이 항아리를 가져가."','"Roast duck. Take this jar in exchange."')],
       [K('"항아리는 이미 줬잖아."','"I already gave you the jar."')]);
     const ob3=stall('table',14,2,'baekban_table_1',IT_JAR,IT_KEY,
       [K('백반집. "반찬 담을 빈 항아리가 하나 필요해."','A set-meal table. "I need an empty jar to hold side dishes."')],
-      [K('"딱 맞는 항아리네!" 낡은 열쇠를 건네준다.','"A perfect jar!" It hands you an old key.')],
+      [K('"딱 맞는 항아리네." 낡은 열쇠를 건네준다.','"A perfect jar." It hands you an old key.')],
       [K('"열쇠는 벌써 줬잖아. 문에 대 봐."','"I already gave you the key. Try it on the door."')]);
     o('melon',2,9,'mudeung_watermelon_1',()=>{once('melon',()=>{G.cur++;say(K('...그 수박 속은 비밀이야.','...the inside of that watermelon is a secret.'),'x13_shy');toast('호기심 +1');hud()});talk([K('수박을 두드려 본다. 속이 비어 있다.','You knock on the watermelon. It\'s hollow.'),K('안에 쪽지가 들어 있다: "시장에서는 바꾸는 게 제일 빠르다."','There\'s a note inside: "At the market, swapping is the fastest way."')])},{sz:30});
     o('stall',5,9,'market_stall_2',T([K('빈 가판. 주인은 어디 갔을까.','An empty stall. Where did the owner go?')]),{sz:44});

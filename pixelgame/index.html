@@ -60,28 +60,28 @@ const SCEN=[
  [{f:'cloud_6',h:16,par:.1,per:520,off:60,y:12,t:'l'},{f:'cloud_6',h:12,par:.14,per:700,off:340,y:30,t:'l'},{f:'gj_crane_4',h:28,par:.35,per:1400,off:300,y:20,t:'i'},{f:'airplane_1',h:14,par:.15,per:900,off:600,y:40,t:'i'},{f:'balloon_3',h:22,par:.5,per:700,off:150,y:36,t:'i'},{f:'umbrella_10',h:28,par:1,per:1500,off:420,gnd:1,t:'i'},{f:'anchor_1',h:22,par:1,per:800,off:90,gnd:1,t:'i'},{f:'bottle_3',h:18,par:1,per:520,off:240,gnd:1,t:'i'},{f:'bucket_3',h:14,par:1,per:950,off:610,gnd:1,t:'i'},{f:'duck_12',h:14,par:1,per:1200,off:1000,gnd:1,t:'i'},{f:'gj_otter_stream_8',h:20,par:1,per:2100,off:1500,gnd:1,t:'i'},{f:'gj_turtle_3',h:14,par:1,per:1700,off:1300,gnd:1,t:'i'},{f:'fish_7',h:12,par:.9,per:620,off:50,gnd:1,t:'l'}]];
 const ASP={"crescent_moon_2":[250,247],"cloud_6":[251,189],"city_skyline_6":[248,238],"cx_mountain_village_8":[250,194],"bird_on_wire_7":[250,235],"cx_city_night_2":[252,272],"bus_1":[261,174],"bench_12":[252,205],"bicycle_10":[264,200],"cx_bike_lamp_4":[239,250],"cx_tiger_forest_7":[154,123],"azalea_11":[236,221],"cx_garden_5":[266,192],"cx_ducks_pond_6":[269,166],"cx_cafe_4":[264,166],"coffee_cup_1":[258,258],"cx_picnic_5":[258,224],"cx_fish_bowl_5":[290,240],"gj_mudeungsan_1":[182,252],"gj_pagoda_1":[184,265],"tape_reel_11":[270,284],"street_lamp_4":[205,277],"planet_ring_5":[260,258],"stars_8":[268,254],"airplane_1":[261,168],"vending_machine_9":[274,250],"bush_3":[271,186],"butterfly_1":[257,236],"gj_deer_4":[190,238],"gj_ginkgo_tree_4":[207,231],"bed_1":[260,240],"candle_2":[124,246],"book_3":[260,258],"bowl_2":[259,202],"gj_hanok_5":[242,174],"gj_lantern_7":[202,253],"bread_1":[265,182],"anchor_1":[224,266],"bottle_3":[154,270],"duck_12":[272,232],"umbrella_10":[266,243],"bucket_3":[232,254],"gj_otter_stream_8":[250,164],"gj_turtle_3":[262,166],"balloon_3":[220,252],"gj_crane_4":[217,230],"fish_7":[251,182]};
 /* ---------- text ---------- */
-const T={en:{tape:'tape',sfx:['sfx on','sfx off'],jump:'JUMP',sw:'한국어',start:'start',cont:'go!',again:'play again',
+const T={en:{tape:'tape',sfx:['sfx on','sfx off'],jump:'JUMP',sw:'한국어',start:'start',cont:'go',again:'play again',
  prem:'The sun is a red reel, and it has run out of tape. Run across the planet, grab loose tape, and bounce the reel back to life.',
  names:['reel lighthouse','ring station','tape forest','cat house','bottle shore'],
- how:['Bounce on springs and yarn balls. Hold JUMP to go higher. Chain pickups for a streak.','Mind the gaps. Hop the moving platforms. Something sparkles up high.','Updrafts! Hold JUMP inside a breeze to float up.','Cushions crumble when you stand on them. Keep moving.','Platforms bob on the tide. Pop the bubbles to bounce across.'],
+ how:['Bounce on springs and yarn balls. Hold JUMP to go higher. Chain pickups for a streak.','Mind the gaps. Hop the moving platforms. Something sparkles up high.','Updrafts. Hold JUMP inside a breeze to float up.','Cushions crumble when you stand on them. Keep moving.','Platforms bob on the tide. Pop the bubbles to bounce across.'],
  story:['The sun is a red reel on top of the old lighthouse. It ran out of tape. Start at the foot of the tower.',
   'The tape thread leads up to the ring. Somebody left a station there, and the floor keeps moving.',
   'Past the ring the tape grows wild. The forest remembers every loose end, and the wind is on your side.',
   'A small house waits at the end of the path. The last stretch is soft and a little wobbly.','Behind the house the land runs out at a quiet shore. Bottles drift in with loose tape inside. The reel is just ahead.'],
- fin:'Tap JUMP the moment you land on the reel!',endt:'first light',endp:'The reel spins. The sun comes on over a tiny round planet, and a cat finally goes to sleep.',
- sec:'secret found!',
+ fin:'Tap JUMP the moment you land on the reel.',endt:'first light',endp:'The reel spins. The sun comes on over a tiny round planet, and a cat finally goes to sleep.',
+ sec:'secret found',
  stats:(g,b)=>'tape '+g.tapes+', best streak x'+g.best+', secrets '+g.secrets+'/'+ST.length+', '+fmt(g.t)+'. best '+b+'.'},
 ko:{}};
-Object.assign(T.ko,{tape:'테이프',sfx:['효과음 켜기','효과음 끄기'],jump:'점프',sw:'EN',start:'시작',cont:'가자!',again:'다시 하기',
+Object.assign(T.ko,{tape:'테이프',sfx:['효과음 켜기','효과음 끄기'],jump:'점프',sw:'EN',start:'시작',cont:'가자',again:'다시 하기',
   prem:'이 행성의 해는 빨간 릴이에요. 그런데 테이프가 다 풀려서 여기저기 흩어졌어요. 달리면서 테이프를 주워다 해를 다시 켜 주세요.',
   names:['릴 등대','고리 정거장','테이프 숲','고양이 집','병 해변'],
-  how:['스프링이랑 털실 공을 밟으면 튀어 올라요. 점프를 꾹 누르면 더 높이 올라가요. 쉬지 않고 주우면 콤보가 쌓여요.','바닥이 끊긴 곳이 있어요. 움직이는 발판을 타고 건너세요. 높은 데서 뭔가 반짝거려요.','바람이 불어 올라와요! 바람 속에서 점프를 누르고 있으면 둥실 떠요.','쿠션은 밟고 있으면 꺼져요. 멈추지 말고 계속 가요.','발판이 파도 따라 오르락내리락해요. 방울을 밟아서 터뜨리며 건너가요.'],
+  how:['스프링이랑 털실 공을 밟으면 튀어 올라요. 점프를 꾹 누르면 더 높이 올라가요. 쉬지 않고 주우면 콤보가 쌓여요.','바닥이 끊긴 곳이 있어요. 움직이는 발판을 타고 건너세요. 높은 데서 뭔가 반짝거려요.','바람이 불어 올라와요. 바람 속에서 점프를 누르고 있으면 둥실 떠요.','쿠션은 밟고 있으면 꺼져요. 멈추지 말고 계속 가요.','발판이 파도 따라 오르락내리락해요. 방울을 밟아서 터뜨리며 건너가요.'],
   story:['해는 오래된 등대 꼭대기에 달린 빨간 릴이에요. 테이프가 다 풀려 버려서, 탑 밑에서부터 주우러 가요.',
    '테이프가 고리를 따라 길게 이어져 있어요. 누가 여기 정거장을 만들어 놨는데, 바닥이 자꾸 움직여요.',
    '고리를 지나면 테이프가 제멋대로 자라는 숲이에요. 바람이 도와줄 거예요.',
    '길 끝에 작은 집이 보여요. 마지막 구간은 푹신해서 발이 자꾸 빠져요.','집 뒤에는 땅이 끝나는 조용한 바닷가가 있어요. 테이프가 든 병이 파도에 밀려와요. 릴이 바로 코앞이에요.'],
-  fin:'릴에 내려앉을 때 맞춰서 점프!',endt:'first light',endp:'릴이 다시 돌아가요. 작은 행성에 해가 뜨고, 고양이는 이제야 잠들어요.',
-  sec:'비밀 찾았다!',
+  fin:'릴에 내려앉을 때 맞춰서 점프',endt:'first light',endp:'릴이 다시 돌아가요. 작은 행성에 해가 뜨고, 고양이는 이제야 잠들어요.',
+  sec:'비밀 찾았다',
   stats:(g,b)=>'테이프 '+g.tapes+'개 · 최고 콤보 x'+g.best+' · 비밀 '+g.secrets+'/'+ST.length+' · '+fmt(g.t)+' (최고 기록 '+b+')'});
 let LANG='ko';try{LANG=localStorage.getItem('pp_lang')||'ko'}catch(e){}if(!T[LANG])LANG='ko';
 const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
@@ -298,7 +298,7 @@ function renderOverlay(){
  $('cbar').textContent='';
  if(c.kind=='title'){$('ot').innerHTML='<img src="../assets/logo/logo_ink.svg" alt="pityplanet" style="height:108px;display:block;margin:0 auto">';$('sub').textContent='tape run';$('ovp').textContent=t.prem;$('start').textContent=t.start}
  else if(c.kind=='stage'){$('ot').textContent=(c.i+1)+'/'+ST.length+'  '+t.names[c.i];$('sub').textContent='';$('ovp').textContent=t.story[c.i]+'\n\n'+t.how[c.i];$('start').textContent=t.cont}
- else if(c.kind=='end'){$('ot').textContent=t.endt;$('sub').textContent='';$('ovp').textContent=t.endp+'\n\n'+t.stats(G,fmt(best()||G.t))+(G.secrets>=ST.length?'\n'+(LANG=='ko'?'비밀을 전부 찾았어요!':'All secrets found!'):'')+'\n\n@pityplanet';$('start').textContent=t.again}
+ else if(c.kind=='end'){$('ot').textContent=t.endt;$('sub').textContent='';$('ovp').textContent=t.endp+'\n\n'+t.stats(G,fmt(best()||G.t))+(G.secrets>=ST.length?'\n'+(LANG=='ko'?'비밀을 전부 찾았어요':'All secrets found'):'')+'\n\n@pityplanet';$('start').textContent=t.again}
  $('ovp').style.whiteSpace='pre-line';
  if(G.state=='finale')$('tip').textContent=t.fin+'  '+(S.fin?S.fin.wind:0)+'/'+WINDS}
 function showCard(c,fn){G.card=c;G.next=fn;$('ov').classList.remove('hide');$('tip').textContent='';renderOverlay();fit()}
