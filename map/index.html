@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>pityplanet / map</title>
+<style>@font-face{font-family:Mira;src:url(../fonts/MiraeroNormal.woff2) format("woff2")}
+html,body{margin:0;height:100%;background:#F2EDE4;font-family:Mira,sans-serif;overflow:hidden}
+.ko{display:none}html[lang=ko] .ko{display:inline}html[lang=ko] .en{display:none}
+#mv{position:fixed;left:0;right:0;bottom:0;top:81px;overflow:hidden;background:#F2EDE4;touch-action:none;cursor:grab;user-select:none}
+#mv img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;display:none}
+#mv .bt{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
+#mv button{font:inherit;font-size:22px;min-width:42px;height:42px;border:3px solid #0E0B14;background:#F2EDE4;cursor:pointer;padding:0 10px}
+#mv .hint{position:absolute;left:12px;bottom:12px;font-size:14px;background:#F2EDE4;border:2px solid #0E0B14;padding:2px 10px}
+</style>
+<script>var l=localStorage.getItem("pp_lang")||((navigator.language||"").slice(0,2)=="ko"?"ko":"en");document.documentElement.lang=l</script></head><body>
+<div id="mv" data-nolb><img id="mi" src="mapview_en.webp" alt="pityplanet map" draggable="false"><img id="mk" src="mapview_ko.webp" alt="pityplanet 지도" draggable="false">
+<div class="hint"><span class="en">scroll or pinch to zoom, drag to move</span><span class="ko">휠이나 두 손가락으로 확대, 끌어서 이동</span></div>
+<div class="bt"><button type="button" id="mz1">+</button><button type="button" id="mz2">&minus;</button><button type="button" id="mz0" style="font-size:15px"><span class="en">fit</span><span class="ko">맞춤</span></button></div></div>
+<script>(function(){var mv=document.getElementById("mv"),S=1,X=0,Y=0,F=1,N=2400,pts={},d0=0;
+function ap(){var a=document.getElementById("mi"),b=document.getElementById("mk"),k=document.documentElement.lang==="ko";a.style.display=k?"none":"block";b.style.display=k?"block":"none";[a,b].forEach(function(e){e.style.width=N+"px";e.style.height=N+"px";e.style.transform="translate("+X+"px,"+Y+"px) scale("+S+")"})}
+function clamp(){var w=mv.clientWidth,h=mv.clientHeight,sz=N*S;X=sz<=w?(w-sz)/2:Math.min(0,Math.max(w-sz,X));Y=sz<=h?(h-sz)/2:Math.min(0,Math.max(h-sz,Y))}
+function zoom(f,cx,cy){var n=Math.min(F*8,Math.max(F,S*f));f=n/S;X=cx-(cx-X)*f;Y=cy-(cy-Y)*f;S=n;clamp();ap()}
+function fit(){var w=mv.clientWidth,h=mv.clientHeight;F=Math.min(w,h)/N;S=F;X=0;Y=0;clamp();ap()}
+mv.addEventListener("wheel",function(e){e.preventDefault();var r=mv.getBoundingClientRect();zoom(e.deltaY<0?1.2:1/1.2,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+mv.addEventListener("dblclick",function(e){var r=mv.getBoundingClientRect();if(S>F*1.5)fit();else zoom(3,e.clientX-r.left,e.clientY-r.top)});
+mv.addEventListener("pointerdown",function(e){if(e.target.closest("button"))return;mv.setPointerCapture(e.pointerId);pts[e.pointerId]=[e.clientX,e.clientY];d0=0;mv.style.cursor="grabbing"});
+mv.addEventListener("pointermove",function(e){if(!pts[e.pointerId])return;var ids=Object.keys(pts),o=pts[e.pointerId];
+ if(ids.length===1){X+=e.clientX-o[0];Y+=e.clientY-o[1];pts[e.pointerId]=[e.clientX,e.clientY];clamp();ap()}
+ else{pts[e.pointerId]=[e.clientX,e.clientY];var a=pts[ids[0]],b=pts[ids[1]],dd=Math.hypot(a[0]-b[0],a[1]-b[1]);if(d0){var r=mv.getBoundingClientRect();zoom(dd/d0,(a[0]+b[0])/2-r.left,(a[1]+b[1])/2-r.top)}d0=dd}});
+function up(e){delete pts[e.pointerId];d0=0;mv.style.cursor="grab"}
+mv.addEventListener("pointerup",up);mv.addEventListener("pointercancel",up);
+function bz(id,f){document.getElementById(id).onclick=function(){zoom(f,mv.clientWidth/2,mv.clientHeight/2)}}
+bz("mz1",1.5);bz("mz2",1/1.5);document.getElementById("mz0").onclick=fit;
+addEventListener("resize",fit);new MutationObserver(ap).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});fit()})();</script>
+<script src="../brand/nav.js" data-base="../"></script>
+</body></html>
