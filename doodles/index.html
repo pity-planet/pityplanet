@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>pityplanet / doodles</title>
+<style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
+html,body{margin:0;background:#0E0B14;color:#F2EDE4;font:15px/1.5 'Miraero',monospace}a{color:#B7AEE0}
+header{padding:22px 18px 6px;max-width:1100px;margin:0 auto}header img{height:50px}
+#g{max-width:1100px;margin:0 auto;padding:10px 18px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+#g div{border:1px dashed #3a3358;padding:8px;text-align:center;font-size:11px;color:#9a93b8}#g img{width:100%;height:110px;object-fit:contain;display:block;margin-bottom:4px}
+#lg{position:fixed;right:10px;top:10px;font:13px 'Miraero';background:#0E0B14;color:#F2EDE4;border:1px solid #B7AEE0;padding:5px 9px;cursor:pointer}</style></head><body>
+<button id="lg"></button><header><img src="../art/t_pityplanet_cream.svg" alt="pityplanet"><p id="d"></p></header><div id="g"></div>
+<script>var LANG=localStorage.getItem("pp_lang")||((navigator.language||"").slice(0,2)=="ko"?"ko":"en");
+var OB=["azalea_11", "bench_12", "bicycle_10", "bird_on_wire_7", "boombox_1", "bus_1", "camera_6", "cassette_tape_12", "city_skyline_6", "cloud_6", "coffee_cup_1", "crescent_moon_2", "cx_band_5", "cx_bike_lamp_4", "cx_bird_wire_city_5", "cx_cafe_4", "cx_city_night_2", "cx_ducks_pond_6", "cx_fireworks_city_5", "cx_fish_bowl_5", "cx_garden_5", "cx_mountain_village_8", "cx_picnic_5", "cx_tiger_forest_7", "duck_12", "fireworks_8", "fish_7", "ginkgo_leaf_11", "gj_azalea_branch_7", "gj_baseball_7", "gj_crane_4", "gj_deer_4", "gj_drum_1", "gj_fan_1", "gj_ginkgo_tree_4", "gj_hanok_5", "gj_lantern_7", "gj_magpie_7", "gj_mudeung_watermelon_4", "gj_mudeungsan_1", "gj_otter_4", "gj_otter_fish_7", "gj_otter_stream_8", "gj_pagoda_1", "gj_penguin_1", "gj_pigeon_6", "gj_pigeon_ginkgo_1"];
+function r(){d.innerHTML=(LANG=="ko"?"pengpt가 그린 손그림 모음. 형태가 무너져도 그대로 둡니다.":"Hand drawings by pengpt. Wobbly forms are kept as they are.")+' <a href="../">'+(LANG=="ko"?"행성으로":"to the planet")+'</a> / <a href="../drop/">drop</a>';lg.textContent=LANG=="ko"?"EN":"한글";
+g.innerHTML=OB.map(function(n){return '<div><img src="../art/objects/'+n+'.svg" alt="">'+n.replace(/_\d+$/,"").replace(/_/g," ")+'</div>'}).join('')}
+lg.onclick=function(){LANG=LANG=="ko"?"en":"ko";localStorage.setItem("pp_lang",LANG);r()};r();</script></body></html>
