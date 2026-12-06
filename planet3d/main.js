@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { PLACES, PRODUCTS, KIND, UI } from './data.js';
+import { PLACES, PRODUCTS, KIND, UI, FISH, CRITTERS, SMALLINFO, RES } from './data.js';
 
 /* ---------- constants ---------- */
 const R = 30;
@@ -7,14 +7,22 @@ const INK = 0x0E0B14, CREAM = 0xF2EDE4, RED = 0xFF3B4E, LILAC = 0xB7AEE0;
 const rad = d => d * Math.PI / 180;
 const dirFrom = (lat, lon) => new THREE.Vector3(Math.cos(rad(lat)) * Math.cos(rad(lon)), Math.sin(rad(lat)), Math.cos(rad(lat)) * Math.sin(rad(lon)));
 const SUN = dirFrom(20, 0);
+const qs = new URLSearchParams(location.search);
+const hourOverride = qs.get('h') !== null && qs.get('h') !== '' ? parseFloat(qs.get('h')) : null;
+function clockH() { if (hourOverride !== null) return hourOverride; const d = new Date(); return d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600; }
+const dayKey = () => { const d = new Date(); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); };
+function phaseOf(h) { return h < 5 ? 'night' : h < 7.5 ? 'dawn' : h < 11.5 ? 'morning' : h < 17 ? 'afternoon' : h < 19.5 ? 'evening' : 'night'; }
+const isRain = h => qs.get('rain') === '1' || (h >= 19 && h < 19.34);
 const Y = new THREE.Vector3(0, 1, 0), X = new THREE.Vector3(1, 0, 0), Z = new THREE.Vector3(0, 0, 1);
 const $ = id => document.getElementById(id);
 function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; };
 const rand = rng(48);
 
 /* ---------- save / language ---------- */
-let save = { found: [], visited: [], secrets: [], small: 0, lang: (navigator.language || '').startsWith('ko') ? 'ko' : 'en', mute: false };
+let save = { found: [], visited: [], secrets: [], small: {}, ground: null, placed: [], day: 0, garden: [null, null, null, null, null, null], book: {}, friends: {}, lang: (navigator.language || '').startsWith('ko') ? 'ko' : 'en', mute: false };
 try { Object.assign(save, JSON.parse(localStorage.getItem('pp3d') || '{}')); const sl = localStorage.getItem('pp_lang') || new URLSearchParams(location.search).get('lang'); if (sl === 'ko' || sl === 'en') save.lang = sl; } catch (e) { }
+if (typeof save.small !== 'object' || !save.small) save.small = {};
+if (!Array.isArray(save.garden) || save.garden.length !== 6) save.garden = [null, null, null, null, null, null];
 const persist = () => { try { localStorage.setItem('pp3d', JSON.stringify(save)); localStorage.setItem('pp_lang', save.lang); } catch (e) { } };
 let T = UI[save.lang];
 
@@ -187,7 +195,7 @@ const tangent = (placeId, bearing, dist) => offsetDir(P[placeId].dir, bearing, d
 }
 // Cat House
 {
-  const g = group('house', 1.9);
+  const g = group('house', 1.9); P.house.g = g;
   mk(new THREE.SphereGeometry(3, 22, 12, 0, Math.PI * 2, 0, Math.PI / 2), INK, g, 0, 0, 0, false);
   const tri = new THREE.Shape(); tri.moveTo(-.5, 0); tri.lineTo(.5, 0); tri.lineTo(0, 1.1); tri.closePath();
   const wg = new THREE.ShapeGeometry(tri);
@@ -267,6 +275,7 @@ const tangent = (placeId, bearing, dist) => offsetDir(P[placeId].dir, bearing, d
   mk(new THREE.ConeGeometry(.1, .35, 4), INK, sorter, 0, 1.55, -.3, false).rotation.x = -Math.PI / 2;
   [-.1, .1].forEach(x => mk(new THREE.CylinderGeometry(.03, .03, .45), INK, sorter, x, .3, 0, false));
   anim.push((t) => { bell.rotation.z = Math.sin(t * 1.4) * .04; sorter.rotation.y = Math.sin(t * .4) * .5; });
+  P.station.sorter = sorter;
   collide(P.station.dir, 3.4);
   world.userData.stationBell = bell;
 }
@@ -452,25 +461,55 @@ function loadDone() { loadedN++; const b = document.querySelector('#loadbar i');
 const objs = [...new Set(PRODUCTS.map(p => p.obj))]; loadTotal = objs.length;
 objs.forEach(o => stickers[o] = makeSticker(o));
 
-const placedDirs = [];
-const items = [];
-{
-  const rr = rng(7);
-  PRODUCTS.forEach((p, idx) => {
-    const pl = P[p.at]; let d, tries = 0;
-    do {
-      d = offsetDir(pl.dir, rr() * 6.28, pl.r * .45 + rr() * (pl.r * .8 + 3));
-      tries++;
-    } while (tries < 80 && (colliders.some(c => c.p.distanceTo(d.clone().multiplyScalar(R)) < c.r + 1.4) || placedDirs.some(o => o.distanceTo(d) * R < 4.5) || (p.at !== 'sea' && d.dot(P.sea.dir) > Math.cos(12.5 / R)) || d.dot(P.dent.dir) > Math.cos(3.8 / R) || d.dot(P.sock.dir) > Math.cos(7.8 / R) && p.at !== 'sock' ));
-    placedDirs.push(d);
-    const g = new THREE.Group(); placeOn(g, d, rr() * 6, heightAt(d)); world.add(g);
-    const base = mk(new THREE.CylinderGeometry(.9, .9, .08, 16), basic(0xB7AEE0, { transparent: true, opacity: .7 }), g, 0, .08, 0, false);
-    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: stickers[p.obj], depthWrite: true })); sp.scale.setScalar(2.1); sp.position.y = 2.3; g.add(sp);
-    const ray = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, 2, 4), basic(CREAM, { transparent: true, opacity: .5 })); ray.position.y = 1.1; g.add(ray);
-    items.push({ p, g, sp, d, base, got: save.found.includes(p.id), ph: rr() * 6 });
-    if (save.found.includes(p.id)) g.visible = false;
-  });
+/* ---------- things: on the ground, owned, put down ---------- */
+const PBY = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+const r3 = v => [+v.x.toFixed(3), +v.y.toFixed(3), +v.z.toFixed(3)];
+const fromArr = a => new THREE.Vector3(a[0], a[1], a[2]).normalize();
+const ground = [], placedObjs = [];
+function makeStandee(p, scale, ray) {
+  const g = new THREE.Group();
+  mk(new THREE.CylinderGeometry(.8, .8, .08, 16), basic(0xB7AEE0, { transparent: true, opacity: .7 }), g, 0, .08, 0, false);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: stickers[p.obj], depthWrite: true })); sp.scale.setScalar(scale); sp.position.y = scale * 1.05; g.add(sp);
+  if (ray) { const r = new THREE.Mesh(new THREE.CylinderGeometry(.04, .04, 2, 4), basic(CREAM, { transparent: true, opacity: .5 })); r.position.y = 1.1; g.add(r); }
+  return { g, sp };
 }
+function addGround(id, d) {
+  const p = PBY[id]; if (!p) return null;
+  const s = makeStandee(p, 2.1, true); placeOn(s.g, d, rand() * 6, heightAt(d)); world.add(s.g);
+  const o = { id, p, g: s.g, sp: s.sp, d: d.clone(), ph: rand() * 6 }; ground.push(o); return o;
+}
+function addPlaced(id, d) {
+  const p = PBY[id]; if (!p) return null;
+  const s = makeStandee(p, 1.7, false); placeOn(s.g, d, rand() * 6, heightAt(d)); world.add(s.g);
+  const o = { id, p, g: s.g, sp: s.sp, d: d.clone() }; placedObjs.push(o); return o;
+}
+function saveGround() { save.ground = ground.map(o => ({ id: o.id, d: r3(o.d) })); persist(); }
+function spawnSpotFor(p) {
+  const pl = P[p.at], rr = Math.random; let d, tries = 0;
+  do { d = offsetDir(pl.dir, rr() * 6.28, pl.r * .45 + rr() * (pl.r * .8 + 3)); tries++; }
+  while (tries < 80 && (colliders.some(c => c.p.distanceTo(d.clone().multiplyScalar(R)) < c.r + 1.4) || ground.some(o => o.d.distanceTo(d) * R < 4.5) || (p.at !== 'sea' && d.dot(P.sea.dir) > Math.cos(12.5 / R)) || d.dot(P.dent.dir) > Math.cos(3.8 / R) || (d.dot(P.sock.dir) > Math.cos(7.8 / R) && p.at !== 'sock')));
+  return d;
+}
+function doorDir() { return P.house.g.localToWorld(new THREE.Vector3(0, 0, -4.6)).normalize(); }
+function unownedIds() { const on = new Set([...save.found, ...ground.map(o => o.id)]); return PRODUCTS.filter(p => !on.has(p.id)).map(p => p.id); }
+function pickRandom(a) { return a[Math.floor(Math.random() * a.length)]; }
+let pendingDoorToast = false;
+function checkDay() {
+  const today = dayKey(); if (save.day === today) return;
+  save.day = today;
+  let n = 0;
+  for (let i = 0; i < 2; i++) {
+    const left = unownedIds(); if (!left.length || ground.length >= 16) break;
+    const d = offsetDir(doorDir(), Math.random() * 6.28, 1.8 + Math.random() * 2.2); addGround(pickRandom(left), d); n++;
+  }
+  saveGround(); if (n) pendingDoorToast = true;
+}
+// initial state
+if (Array.isArray(save.ground)) save.ground.forEach(g => { if (PBY[g.id] && !save.found.includes(g.id)) addGround(g.id, fromArr(g.d)); });
+else { const ids = PRODUCTS.map(p => p.id).filter(i => !save.found.includes(i)).sort(() => Math.random() - .5).slice(0, 10); ids.forEach(i => addGround(i, spawnSpotFor(PBY[i]))); saveGround(); }
+save.placed.forEach(o => { if (PBY[o.id]) addPlaced(o.id, fromArr(o.d)); });
+checkDay();
+const items = ground; // (older name)
 
 /* ---------- audio ---------- */
 let ac;
@@ -490,17 +529,17 @@ const sfx = {
 function unlockAudio() { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { } } if (ac && ac.state === 'suspended') ac.resume(); }
 
 /* ---------- ui ---------- */
-let toastTimer;
+let toastTimer, lastLabel = 'aWind';
 function toast(html, ms = 3200) { const t = $('toast'); t.innerHTML = html; t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), ms); }
 const L = () => save.lang;
 const pName = p => p[L()][0];
-function updateCounts() { $('counts').innerHTML = `${T.found} <b>${save.found.length}</b>/${PRODUCTS.length} &middot; ${T.places} <b>${save.visited.length}</b>/${PLACES.length} &middot; ${T.secrets} <b>${save.secrets.length}</b>/${SECRETS.length}`; }
+function updateCounts() { const h = clockH(), hh = Math.floor(h), mi = Math.floor((h - hh) * 60); $('counts').innerHTML = `<b>${String(hh).padStart(2, '0')}:${String(mi).padStart(2, '0')}</b> ${T.phases[phaseOf(h)]} &middot; ${save.found.length} ${T.shelf}`; $('b-pocket').textContent = T.pocket; }
 function applyLang() {
   T = UI[L()]; document.documentElement.lang = L();
   $('h-tag').textContent = T.tag; $('h-line').textContent = T.heroLine; $('b-start').textContent = T.start; $('b-about').textContent = T.aboutBtn;
   $('b-lang').textContent = L() === 'en' ? '한국어' : 'English'; $('b-lang2').textContent = L() === 'en' ? '한' : 'EN';
   $('h-ctl').textContent = T.controls; $('keys').textContent = T.controls;
-  $('b-map').textContent = T.map; $('b-hint').textContent = T.hint; $('b-act').textContent = T.act; $('b-pocket').textContent = T.pocket + ' ' + save.found.length + '/' + PRODUCTS.length;
+  $('b-map').textContent = T.map; $('b-act').textContent = T[lastLabel] || T.aWind;
   $('p-title').textContent = T.pocket; $('m-title').textContent = T.map;
   document.querySelectorAll('[data-close]').forEach(b => b.textContent = T.close);
   $('a-body').innerHTML = '<h2>' + T.aboutTitle + '</h2>' + T.about.map(s => `<h3>${s[0]}</h3><p>${s[1]}</p>`).join('');
@@ -508,17 +547,25 @@ function applyLang() {
   updateCounts(); buildGrid();
 }
 function buildGrid() {
-  const g = $('grid'); g.innerHTML = '';
-  PRODUCTS.forEach((p, i) => {
-    const f = save.found.includes(p.id), b = document.createElement('button'); if (f) b.className = 'f';
-    b.innerHTML = `<img src="../art/objects/${p.obj}.svg" alt=""><span>${String(i + 1).padStart(2, '0')}</span>`;
-    b.title = f ? pName(p) : T.unknown; b.onclick = () => f ? showCard(p) : toast(T.notYet, 1400); g.appendChild(b);
+  const pb = $('pbody'); if (!pb) return;
+  pb.innerHTML = `<h3>${T.pThings}</h3><div id="grid"></div><h3>${T.pSmall}</h3><div class="chips" id="psmall"></div><h3>${T.pBook}</h3><div class="chips" id="pbook"></div>`;
+  const g = $('grid');
+  PRODUCTS.forEach(p => {
+    const f = save.found.includes(p.id), out = save.placed.some(o => o.id === p.id), b = document.createElement('button'); b.className = f ? (out ? 'f out' : 'f') : 'un';
+    b.innerHTML = `<img src="../art/objects/${p.obj}.svg" alt="">`; b.title = f ? pName(p) : T.unknown;
+    if (f) b.onclick = () => showCard(p); g.appendChild(b);
   });
+  const sm = Object.keys(save.small).filter(k => save.small[k] > 0);
+  $('psmall').innerHTML = sm.length ? sm.map(k => `<span class="f">${SMALLINFO[k][L()]} &times;${save.small[k]}</span>`).join('') : `<span>${T.none}</span>`;
+  const bk = [...FISH, ...CRITTERS].filter(x => save.book[x.id]);
+  $('pbook').innerHTML = bk.length ? bk.map(x => `<span class="f" title="${x[L()][1]}">${x[L()][0]} &times;${save.book[x.id]}</span>`).join('') : `<span>${T.none}</span>`;
 }
 function showCard(p) {
-  const f = L(), pl = P[p.at];
+  const f = L(), out = save.placed.some(o => o.id === p.id);
   $('card').innerHTML = `<img class="poster" src="img/p/${p.img}_${f}.jpg" alt="" onerror="if(!this.dataset.e){this.dataset.e=1;this.src='img/p/${p.img}_en.jpg'}else{this.onerror=null;this.style.padding='30px';this.style.background='#0E0B14';this.src='../art/objects/${p.obj}.svg'}">` +
-    `<div class="t"><div class="k">${KIND[p.k][f]} &middot; ${T.whereFound} ${pl[f][0]}</div><h3>${p[f][0]}</h3><p>${p[f][1]}</p></div>`;
+    `<div class="t"><div class="k">${KIND[p.k][f]}</div><h3>${p[f][0]}</h3><p>${p[f][1]}</p><div class="row">${out ? `<button id="c-take">${T.takeBack}</button>` : `<button class="red" id="c-put">${T.putDown}</button>`}</div></div>`;
+  if (out) $('c-take').onclick = () => { takeBack(p.id); showCard(p); toast(`<small>${T.pickedUp}</small>`, 1400); };
+  else $('c-put').onclick = () => putDown(p.id);
   openL('cardL');
 }
 const layers = ['pocket', 'cardL', 'mapL', 'aboutL'];
@@ -533,28 +580,20 @@ $('b-about').onclick = () => openL('aboutL');
 $('b-lang').onclick = $('b-lang2').onclick = () => { save.lang = L() === 'en' ? 'ko' : 'en'; persist(); applyLang(); };
 $('b-snd').onclick = () => { save.mute = !save.mute; persist(); $('b-snd').style.opacity = save.mute ? .4 : 1; unlockAudio(); };
 $('b-home').onclick = () => { setMode('hero'); };
-let hintT = 0, hintCool = 0;
-$('b-hint').onclick = () => {
-  const left = items.filter(i => !i.got); if (!left.length) { toast(T.hintOff, 1600); return; }
-  hintT = 5;
-};
 function drawMap() {
   const c = $('mapc'), x = c.getContext('2d'), W = c.width, H = c.height;
   x.fillStyle = '#171226'; x.fillRect(0, 0, W, H);
   const sx = lon => ((((lon + 180) % 360) + 360) % 360) / 360 * W, sy = lat => (90 - lat) / 180 * H;
-  // night shade
-  const g = x.createLinearGradient(0, 0, W, 0); g.addColorStop(0, 'rgba(0,0,0,.5)'); g.addColorStop(.25, 'rgba(0,0,0,0)'); g.addColorStop(.75, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.5)');
-  // sun at lon 0 -> x = W/2 ; night around the edges
-  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  { const sl = (clockH() - 12) * 15; for (let i = 0; i < 90; i++) { const lon = i / 90 * 360 - 180; let dl = Math.abs(((lon - sl + 540) % 360) - 180); const a = Math.max(0, Math.min(.62, (dl - 60) / 60 * .62)); x.fillStyle = `rgba(0,0,0,${a})`; x.fillRect(i * W / 90, 0, W / 90 + 1, H); } }
   x.strokeStyle = '#3a3050'; x.lineWidth = 1; for (let i = 1; i < 12; i++) { x.beginPath(); x.moveTo(i * W / 12, 0); x.lineTo(i * W / 12, H); x.stroke(); } for (let i = 1; i < 6; i++) { x.beginPath(); x.moveTo(0, i * H / 6); x.lineTo(W, i * H / 6); x.stroke(); }
   x.font = '13px Miraero, monospace'; x.textBaseline = 'middle';
   PLACES.forEach(p => {
     if (p.moving) return; const v = save.visited.includes(p.id), px = sx(p.lon), py = sy(p.lat);
     x.beginPath(); x.arc(px, py, v ? 6 : 5, 0, 7); if (v) { x.fillStyle = '#F2EDE4'; x.fill(); } else { x.strokeStyle = '#B7AEE0'; x.lineWidth = 2; x.stroke(); }
-    x.fillStyle = v ? '#F2EDE4' : '#B7AEE0'; x.fillText(v ? p[L()][0] : '?', Math.min(px + 9, W - 100), py);
+    x.fillStyle = v ? '#F2EDE4' : '#B7AEE0'; x.fillText(p[L()][0], Math.min(px + 9, W - 130), py);
   });
   // sun
-  x.fillStyle = '#FF3B4E'; x.beginPath(); x.arc(sx(0), sy(20), 4, 0, 7); x.fill();
+  const sunLon = (clockH() - 12) * 15; x.fillStyle = '#FF3B4E'; x.beginPath(); x.arc(sx(sunLon), sy(20), 5, 0, 7); x.fill();
   // player
   const pd = ppos.clone().normalize(); const lat = Math.asin(pd.y) * 180 / Math.PI, lon = Math.atan2(pd.z, pd.x) * 180 / Math.PI;
   x.fillStyle = '#FF3B4E'; x.strokeStyle = '#F2EDE4'; x.lineWidth = 2; x.beginPath(); x.arc(sx(lon), sy(lat), 7, 0, 7); x.fill(); x.stroke();
@@ -569,7 +608,6 @@ window.addEventListener('keydown', e => {
   keys[e.code] = true; unlockAudio();
   if (e.code === 'KeyM') { $('mapL').classList.contains('hide') ? openL('mapL') : closeL(); }
   if (e.code === 'KeyP') { $('pocket').classList.contains('hide') ? (buildGrid(), openL('pocket')) : closeL(); }
-  if (e.code === 'KeyH') $('b-hint').click();
   if (e.code === 'Space' || e.code === 'KeyE') act();
   if (e.code === 'Escape') closeL();
   if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code) && mode !== 'hero') e.preventDefault();
@@ -638,18 +676,19 @@ SECRETS.forEach(s => s.t = 0);
 function unlock(id) {
   const s = SECRETS.find(x => x.id === id); if (!s || save.secrets.includes(id)) return;
   save.secrets.push(id); persist(); updateCounts(); hopT = .001; sfx.secret();
-  toast(`<small>${T.secret} ${save.secrets.length}/${SECRETS.length}</small>${s[L()][0]}<small>${s[L()][1]}</small>`, 7500);
+  toast(`<small>${T.moment}</small>${s[L()][0]}<small>${s[L()][1]}</small>`, 7500);
   if (s.fall) setTimeout(() => spawnFall(ppos.clone().normalize()), 1800);
   if (id === 'night') for (let i = 0; i < 3; i++) setTimeout(() => burst(ppos.clone().normalize().multiplyScalar(R + 14 + i * 2)), 400 + i * 700);
 }
 const SMALL = [
-  { en: ['A button', 'One button. It does not match the others.'], ko: ['단추', '단추 하나. 다른 것들과 안 맞는다.'], geo: () => new THREE.CylinderGeometry(.4, .4, .12, 12), col: CREAM },
-  { en: ['A spoon', 'Just a spoon. The cat likes it.'], ko: ['숟가락', '그냥 숟가락이다. 고양이가 좋아한다.'], geo: () => new THREE.CapsuleGeometry(.12, .9, 3, 6), col: 0xd8d2c4 },
-  { en: ['Half a stamp', 'The other half has never been found.'], ko: ['반쪽 우표', '나머지 반쪽은 아직 못 찾았다.'], geo: () => new THREE.BoxGeometry(.7, .06, .5), col: LILAC },
-  { en: ['One sock', 'The pair is somewhere else.'], ko: ['양말 한 짝', '짝은 다른 데 있다.'], geo: () => new THREE.CapsuleGeometry(.25, .8, 3, 6), col: 0x8a8795 },
-  { en: ['A key', 'A great many keys here, and one lock.'], ko: ['열쇠', '열쇠는 아주 많은데 자물쇠는 하나뿐이다.'], geo: () => new THREE.BoxGeometry(.18, .06, .9), col: CREAM },
+  { id: 'button', en: ['A button', 'One button. It does not match the others.'], ko: ['단추', '단추 하나. 다른 것들과 안 맞는다.'], geo: () => new THREE.CylinderGeometry(.4, .4, .12, 12), col: CREAM },
+  { id: 'spoon', en: ['A spoon', 'Just a spoon. The cat likes it.'], ko: ['숟가락', '그냥 숟가락이다. 고양이가 좋아한다.'], geo: () => new THREE.CapsuleGeometry(.12, .9, 3, 6), col: 0xd8d2c4 },
+  { id: 'stamp', en: ['Half a stamp', 'The other half has never been found.'], ko: ['반쪽 우표', '나머지 반쪽은 아직 못 찾았다.'], geo: () => new THREE.BoxGeometry(.7, .06, .5), col: LILAC },
+  { id: 'sock', en: ['One sock', 'The pair is somewhere else.'], ko: ['양말 한 짝', '짝은 다른 데 있다.'], geo: () => new THREE.CapsuleGeometry(.25, .8, 3, 6), col: 0x8a8795 },
+  { id: 'key', en: ['A key', 'A great many keys here, and one lock.'], ko: ['열쇠', '열쇠는 아주 많은데 자물쇠는 하나뿐이다.'], geo: () => new THREE.BoxGeometry(.18, .06, .9), col: CREAM },
 ];
 const smalls = [];
+const dusk1 = new THREE.Color(0xFF9A6A);
 function spawnFall(near) {
   if (smalls.length >= 3) return;
   const d = offsetDir(near, rand() * 6.28, 7 + rand() * 7), def = SMALL[Math.floor(rand() * SMALL.length)];
@@ -658,14 +697,189 @@ function spawnFall(near) {
   toast(`<small>${T.falling}</small>`, 2400);
 }
 let climbHold = false;
-function act() {
-  if (mode !== 'play' || paused || locked) return; unlockAudio();
-  const dir = ppos.clone().normalize();
-  if (ang(dir, P.ladder.dir) < 3.4) { locked = true; climbT = 0; climbHold = false; sfx.wind(); return; }
-  hopT = .001; windT = 1.8; sfx.wind();
+/* ---------- cozy layer: neighbours, fishing, critters, garden ---------- */
+function forwardDir(dist) { const a = dist / R; return new THREE.Vector3(0, Math.cos(a), -Math.sin(a)).applyQuaternion(pq).normalize(); }
+const bubble = $('bubble'); let bubbleT = 0, bubbleGet = null;
+function say(name, text, getPos) { bubble.innerHTML = `<small>${name}</small>${text}`; bubble.classList.add('on'); bubbleT = 5; bubbleGet = getPos; }
+const NPC = {};
+{
+  const bun = new THREE.Group(); placeOn(bun, P.sock.dir, 0, 2.2); world.add(bun);
+  const body = mk(new THREE.IcosahedronGeometry(.6, 1), LILAC, bun, 0, .6, 0);
+  [-.2, .2].forEach(x => mk(new THREE.SphereGeometry(.07, 6, 5), basic(INK), body, x, .1, -.55, false));
+  NPC.bunny = { id: 'bunny', pos: () => bun.localToWorld(new THREE.Vector3(0, .8, 0)) };
+  NPC.sorter = { id: 'sorter', pos: () => P.station.sorter.localToWorld(new THREE.Vector3(0, 1.2, 0)) };
+  NPC.lamp = { id: 'lamp', pos: () => P.house.g.localToWorld(new THREE.Vector3(2.4, .9, -3.2)) };
+  anim.push(t => { body.position.y = .6 + Math.sin(t * 1.5) * .04; body.scale.y = 1 + Math.sin(t * 1.5) * .04; });
+}
+function nearNpc() { let best = null, bd = 5.2; for (const k in NPC) { const d = NPC[k].pos().distanceTo(ppos); if (d < bd) { bd = d; best = NPC[k]; } } return best; }
+const lastLine = {};
+function giveProduct(id, who) {
+  if (!save.found.includes(id)) save.found.push(id); persist(); updateCounts(); sfx.pick(); hopT = .001;
+  const pr = PBY[id]; setTimeout(() => toast(`<small>${T.hereFor}</small>${pr[L()][0]}<small>${pr[L()][1]}</small>`, 5200), 1800);
+}
+function talk(n) {
+  const h = clockH(), ph = phaseOf(h), cat = rainOn ? 'rain' : (ph === 'night' || ph === 'dawn' ? 'night' : 'day'), RS = RES[n.id], name = RS[L()];
+  const keys = Object.keys(save.small).filter(k => save.small[k] > 0); let text;
+  if (keys.length) {
+    const k = pickRandom(keys); save.small[k]--; save.friends[n.id] = (save.friends[n.id] || 0) + 1; text = pickRandom(RS.thanks[L()]);
+    toast(`<small>${T.give}: ${SMALLINFO[k][L()]}</small>`, 2200); sfx.place();
+    if (save.friends[n.id] % 3 === 0) { const left = unownedIds(); if (left.length) giveProduct(pickRandom(left), n.id); }
+  } else {
+    const arr = RS.lines[L()][cat]; let line, tries = 0; do { line = pickRandom(arr); tries++; } while (line === lastLine[n.id] && tries < 6 && arr.length > 1);
+    lastLine[n.id] = line; text = line;
+  }
+  persist(); hopT = .001; say(name, text, n.pos);
+}
+// fishing
+let fishing = null;
+const bobber = new THREE.Group(); bobber.visible = false; world.add(bobber);
+mk(new THREE.SphereGeometry(.24, 8, 6), CREAM, bobber, 0, .1, 0, true); mk(new THREE.SphereGeometry(.13, 6, 5), basic(RED), bobber, 0, .3, 0, false);
+const bangSpr = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); x.fillStyle = '#FF3B4E'; x.font = 'bold 54px Miraero, monospace'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('!', 32, 34); const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false })); s.scale.setScalar(.9); s.position.set(0, 3.1, 0); s.visible = false; cat.add(s); return s; })();
+function waterAt(dir) { if (ang(dir, P.sea.dir) < 16) return 'sea'; if (ang(dir, P.puddle.dir) < 3.8) return 'puddle'; return null; }
+function castLine(dir) { fishing = { phase: 'wait', t: 2.5 + Math.random() * 5.5, bt: 0, where: waterAt(dir), sp: null, d: forwardDir(3), o: dir.clone() }; bobber.visible = true; hopT = .001; tone(520, 0, .15, 'triangle', .08); tone(380, .1, .25, 'sine', .06); }
+function pickFish(where) {
+  const night = phaseOf(clockH()) === 'night', pool = FISH.filter(f => f.where === where && (!f.night || night)); let tot = pool.reduce((a, f) => a + f.w, 0), r = Math.random() * tot;
+  for (const f of pool) { r -= f.w; if (r <= 0) return f; } return pool[0];
+}
+function endFishing() { fishing = null; bobber.visible = false; bangSpr.visible = false; }
+function reelIn() {
+  const f = fishing.sp; endFishing(); if (!f) return;
+  save.book[f.id] = (save.book[f.id] || 0) + 1; persist(); hopT = .001; sfx.pick();
+  toast(`<small>${T.putBack}</small>${f[L()][0]}<small>${f[L()][1]}</small>`, 5200);
+}
+// critters
+const crits = []; let critT = 0;
+const CHOME = { tape_snail: () => P.forest.dir, reel_moth: () => P.lighthouse.dir }, CHR = { tape_snail: 11, reel_moth: 14 };
+function makeCrit(type) {
+  const g = new THREE.Group();
+  if (type === 'tape_snail') { const b = mk(new THREE.SphereGeometry(.3, 8, 6), CREAM, g, 0, .2, 0, true); b.scale.set(1.5, .7, 1); mk(new THREE.CylinderGeometry(.26, .26, .26, 10).rotateZ(Math.PI / 2), LILAC, g, 0, .45, .08, true); }
+  else if (type === 'reel_moth') { mk(new THREE.CapsuleGeometry(.07, .25, 3, 6), INK, g, 0, 0, 0, false).rotation.x = Math.PI / 2; g.userData.w = [-1, 1].map(s => { const w = new THREE.Mesh(new THREE.CircleGeometry(.3, 6), basic(0xFF5566, { side: THREE.DoubleSide })); w.rotation.x = Math.PI / 2; const wg = new THREE.Group(); wg.add(w); w.position.x = s * .2; g.add(wg); wg.userData.s = s; return wg; }); }
+  else { const b = mk(new THREE.CapsuleGeometry(.14, .3, 3, 6), 0x8c889a, g, 0, .2, 0, false); b.rotation.x = Math.PI / 2; [-.08, .08].forEach(x => mk(new THREE.ConeGeometry(.07, .14, 4), 0x8c889a, g, x, .36, -.14, false)); }
+  world.add(g); return g;
+}
+function orient(o, d, v, lift) {
+  const up = d, f = v, right = new THREE.Vector3().crossVectors(f, up).normalize();
+  o.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(right, up, f.clone().negate())); o.position.copy(d).multiplyScalar(R + lift);
+}
+function spawnCrit(type) {
+  let d; const home = CHOME[type] && CHOME[type]();
+  d = home ? offsetDir(home, Math.random() * 6.28, 3 + Math.random() * (CHR[type] - 3)) : offsetDir(ppos.clone().normalize(), Math.random() * 6.28, 6 + Math.random() * 6);
+  const v = new THREE.Vector3().crossVectors(d, new THREE.Vector3(Math.random() - .5, Math.random() - .5, Math.random() - .5)).normalize();
+  crits.push({ type, d, v, g: makeCrit(type), ph: Math.random() * 6, vis: true });
+}
+function critWant() { const h = clockH(); return { tape_snail: h >= 7 && h < 18.5 && !rainOn ? 5 : 0, reel_moth: (h >= 17.5 || h < 6.5) ? 5 : 0, static_mouse: rainOn ? 3 : 0 }; }
+const critPos = c => c.g.position;
+function updateCrits(dt, t, dir) {
+  critT -= dt;
+  if (critT <= 0) {
+    critT = 1.2; const want = critWant();
+    for (const type in want) { const have = crits.filter(c => c.type === type); if (have.length < want[type]) spawnCrit(type); else if (have.length > want[type]) { const c = have[0]; world.remove(c.g); crits.splice(crits.indexOf(c), 1); } }
+  }
+  const q = new THREE.Quaternion(), ax = new THREE.Vector3();
+  crits.forEach(c => {
+    const sp = c.type === 'tape_snail' ? .25 : c.type === 'reel_moth' ? 1.1 : 2.2;
+    ax.crossVectors(c.d, c.v).normalize(); q.setFromAxisAngle(ax, sp * dt / R); c.d.applyQuaternion(q); c.v.applyQuaternion(q);
+    q.setFromAxisAngle(c.d, (Math.random() - .5) * dt * 4); c.v.applyQuaternion(q);
+    const home = CHOME[c.type] && CHOME[c.type]();
+    if (home && ang(c.d, home) > CHR[c.type]) { const tt = home.clone().sub(c.d.clone().multiplyScalar(home.dot(c.d))).normalize(); c.v.lerp(tt, dt * 2).normalize(); }
+    c.v.sub(c.d.clone().multiplyScalar(c.v.dot(c.d))).normalize();
+    const lift = heightAt(c.d) + (c.type === 'reel_moth' ? 1.6 + Math.sin(t * 2 + c.ph) * .6 : 0);
+    orient(c.g, c.d, c.v, lift);
+    if (c.type === 'static_mouse') { c.vis = Math.sin(t * 7 + c.ph) > -.4; c.g.visible = c.vis; }
+    if (c.g.userData.w) c.g.userData.w.forEach(w => w.rotation.z = w.userData.s * Math.sin(t * 28 + c.ph) * .8);
+  });
+}
+function critNear() { let best = null, bd = 2.4; crits.forEach(c => { if (!c.vis) return; const d = c.g.position.distanceTo(ppos); if (d < bd) { bd = d; best = c; } }); return best; }
+function lookCrit(c) {
+  const info = CRITTERS.find(x => x.id === c.type); save.book[c.type] = (save.book[c.type] || 0) + 1; persist(); hopT = .001; sfx.pick();
+  world.remove(c.g); crits.splice(crits.indexOf(c), 1); critT = 6;
+  toast(`<small>${T.putBack}</small>${info[L()][0]}<small>${info[L()][1]}</small>`, 5200);
+}
+// garden
+const patches = [], growK = parseFloat(qs.get('grow') || '1');
+{
+  const dk = mat(0x4a4268), stemM = mat(0x6d8a6a), cm = mat(CREAM), lm = mat(LILAC);
+  for (let i = 0; i < 6; i++) {
+    const d = offsetDir(P.house.dir, 2.3 + i * .5, 8.4), g = groupAt(d, i); 
+    mk(new THREE.CylinderGeometry(1, 1.1, .12, 14), dk, g, 0, .05, 0, false);
+    const stem = new THREE.Mesh(new THREE.CylinderGeometry(.05, .07, 1, 5), mat(0x5d7f66)); g.add(stem);
+    const head = new THREE.Mesh(new THREE.IcosahedronGeometry(1, 0), cm); g.add(head);
+    const eye = new THREE.Mesh(new THREE.SphereGeometry(.18, 6, 5), cm); eye.position.set(0, 0, -.5); head.add(eye);
+    patches.push({ d, g, stem, head, eye, cm, lm });
+  }
+}
+const stageOf = s => { if (!s) return 0; const age = (Date.now() - s.t) * growK / 60000; return age < 2 ? 1 : age < 10 ? 2 : 3; };
+function updateGarden(t) {
+  patches.forEach((p, i) => {
+    const st = stageOf(save.garden[i]); p.stem.visible = st > 0; p.head.visible = st > 0;
+    if (st > 0) { const h = [0, .5, .9, 1.3][st]; p.stem.scale.y = h; p.stem.position.y = h / 2 + .1; p.head.position.y = h + .15; p.head.scale.setScalar([0, .16, .28, .55][st]); p.head.material = st === 3 ? p.lm : p.cm; p.eye.visible = st === 3; p.g.rotation.z = Math.sin(t * 1.4 + i) * .03; }
+  });
+}
+function tendPatch(i) {
+  const st = stageOf(save.garden[i]);
+  if (st === 0) { save.garden[i] = { t: Date.now() }; persist(); hopT = .001; sfx.place(); toast(`<small>${T.planted}</small>`, 2600); }
+  else if (st < 3) toast(`<small>${T.growing}</small>`, 2000);
+  else { save.garden[i] = null; save.small.flower = (save.small.flower || 0) + 1; persist(); hopT = .001; sfx.pick(); toast(`<small>${T.smallFound}</small>${SMALLINFO.flower[L()]}`, 3200); }
+  updateGarden(moonT);
+}
+// things put down
+function putDown(id) {
+  if (!save.found.includes(id) || save.placed.some(o => o.id === id)) return;
+  const d = forwardDir(2.6); save.placed.push({ id, d: r3(d) }); addPlaced(id, d); persist(); closeL(); toast(`<small>${T.putDownMsg}</small>`, 1800); sfx.place(); hopT = .001;
+}
+function takeBack(id) {
+  const i = placedObjs.findIndex(o => o.id === id); if (i >= 0) { world.remove(placedObjs[i].g); placedObjs.splice(i, 1); }
+  save.placed = save.placed.filter(o => o.id !== id); persist();
+}
+function playInstrument(o) {
+  const sc = [392, 440, 523, 587, 659, 784]; hopT = .001;
+  for (let i = 0; i < 5; i++) tone(sc[Math.floor(Math.random() * sc.length)], i * .2, .5, 'triangle', .1);
+  burst(o.g.position.clone().multiplyScalar(1 + 2.4 / R));
+}
+function windReel() {
+  const dir = ppos.clone().normalize(); hopT = .001; windT = 1.8; sfx.wind();
   if (ang(dir, P.lighthouse.dir) < 8) { noon = 7; windT = 3.2; setTimeout(() => unlock('light'), 1500); } else noon = Math.max(noon, 2.5);
 }
+function ctxNow() {
+  const dir = ppos.clone().normalize();
+  if (fishing) return fishing.phase === 'bite' ? { label: 'aReel', run: reelIn } : { label: 'aWait', run: () => { endFishing(); toast(`<small>${T.wound}</small>`, 1800); } };
+  const n = nearNpc(); if (n) return { label: 'aTalk', run: () => talk(n) };
+  let po = null, pd = 2.1; placedObjs.forEach(o => { const d = ang(dir, o.d); if (d < pd) { pd = d; po = o; } });
+  if (po) return po.p.k === 'i' ? { label: 'aPlay', run: () => playInstrument(po) } : { label: 'aPick', run: () => { takeBack(po.id); toast(`<small>${T.pickedUp}</small>`, 1600); sfx.pick(); hopT = .001; } };
+  if (ang(dir, P.ladder.dir) < 3.4) return { label: 'aClimb', run: () => { locked = true; climbT = 0; climbHold = false; sfx.wind(); } };
+  const c = critNear(); if (c) return { label: 'aLook', run: () => lookCrit(c) };
+  for (let i = 0; i < patches.length; i++) if (ang(dir, patches[i].d) < 1.9) { const st = stageOf(save.garden[i]); return { label: st === 0 ? 'aPlant' : st === 3 ? 'aHarvest' : 'aCheck', run: () => tendPatch(i) }; }
+  if (waterAt(dir)) return { label: 'aCast', run: () => castLine(dir) };
+  return { label: 'aWind', run: windReel };
+}
+function act() { if (mode !== 'play' || paused || locked) return; unlockAudio(); ctxNow().run(); }
+let clockT = 0, dayT = 30, doorWait = 2;
+function cozy(dt, t, dir, moving) {
+  if (mode === 'play' && !paused && !locked) { const c = ctxNow(); if (c.label !== lastLabel) { lastLabel = c.label; $('b-act').textContent = T[c.label]; } }
+  clockT -= dt; if (clockT <= 0) { clockT = 15; updateCounts(); }
+  dayT -= dt; if (dayT <= 0) { dayT = 60; checkDay(); }
+  if (pendingDoorToast && mode === 'play') { doorWait -= dt; if (doorWait <= 0) { pendingDoorToast = false; toast(`<small>${T.doorstep}</small>`, 3600); } }
+  // fishing
+  if (fishing) {
+    if (moving || ang(dir, fishing.o) > 1.2) { endFishing(); toast(`<small>${T.wound}</small>`, 1600); }
+    else {
+      bobber.position.copy(fishing.d).multiplyScalar(R + heightAt(fishing.d) + .05 + Math.sin(t * 2) * .04 - (fishing.phase === 'bite' ? .12 + Math.abs(Math.sin(t * 18)) * .1 : 0));
+      if (fishing.phase === 'wait') { fishing.t -= dt; if (fishing.t <= 0) { fishing.phase = 'bite'; fishing.bt = 1.9; fishing.sp = pickFish(fishing.where); bangSpr.visible = true; tone(880, 0, .12, 'square', .06); tone(1100, .1, .15, 'square', .06); } }
+      else { fishing.bt -= dt; if (fishing.bt <= 0) { endFishing(); toast(`<small>${T.gotAway}</small>`, 2000); } }
+    }
+  }
+  updateCrits(dt, t, dir);
+  if (Math.floor(t * 2) !== Math.floor((t - dt) * 2)) updateGarden(t);
+  // bubble
+  if (bubbleT > 0) {
+    bubbleT -= dt; const v = bubbleGet ? bubbleGet().clone().project(camera) : null;
+    if (v && v.z < 1) { bubble.style.left = ((v.x + 1) / 2 * innerWidth) + 'px'; bubble.style.top = ((1 - v.y) / 2 * innerHeight - 8) + 'px'; }
+    if (bubbleT <= 0 || (moving && bubbleT < 3.4)) { bubble.classList.remove('on'); bubbleT = 0; }
+  }
+}
 function life(dt, t, dir) {
+  const h = clockH(); SUN.copy(dirFrom(20, (h - 12) * 15)); sunLight.position.copy(SUN).multiplyScalar(100); rainOn = isRain(h);
+  { const e = dir.dot(SUN), k = 1 - THREE.MathUtils.smoothstep(e, 0, .4); sunLight.color.setHex(0xFFF0D8).lerp(dusk1, k * .85); }
   const moving = Math.abs(speedNow) > .4 || Math.abs(input.x) > .1 || keys.ArrowLeft || keys.ArrowRight || keys.KeyA || keys.KeyD;
   if (moving || locked) idleT = 0; else idleT += dt;
   const rockNear = ang(dir, P.rock.dir) < 5;
@@ -692,6 +906,7 @@ function life(dt, t, dir) {
   if (noon > 0) noon = Math.max(0, noon - dt);
   const nk = Math.min(1, noon);
   sunLight.intensity = 3.4 + nk * 3; hemi.intensity = .5 + nk * .6;
+  cozy(dt, t, dir, moving);
   // dwell spots
   if (mode === 'play') SECRETS.forEach(s => {
     if (s.manual || save.secrets.includes(s.id)) return;
@@ -704,8 +919,8 @@ function life(dt, t, dir) {
     if (!s.landed) { s.vy += 26 * dt; s.y -= s.vy * dt; if (s.y <= .4) { s.y = .4; s.landed = true; burst(s.d.clone().multiplyScalar(R + 1)); tone(130, 0, .25, 'sine', .2); } }
     placeOn(s.mesh, s.d, 0, heightAt(s.d) + s.y); s.mesh.quaternion.multiply(s.q);
     if (s.landed && ang(dir, s.d) < 1.9 && mode === 'play') {
-      world.remove(s.mesh); smalls.splice(i, 1); save.small = (save.small || 0) + 1; persist(); hopT = .001; sfx.pick();
-      toast(`<small>${T.smallFound} ${save.small}</small>${s.def[L()][0]}<small>${s.def[L()][1]}</small>`, 4200);
+      world.remove(s.mesh); smalls.splice(i, 1); save.small[s.def.id] = (save.small[s.def.id] || 0) + 1; persist(); hopT = .001; sfx.pick();
+      toast(`<small>${T.smallFound}</small>${s.def[L()][0]}<small>${s.def[L()][1]}</small>`, 4200);
     }
   }
 }
@@ -763,8 +978,8 @@ function step(dt, t) {
     b.position.lerp(tmp2, Math.min(1, dt * 10)); b.rotation.y += dt;
   });
   // rain at dusk
-  const dusk = THREE.MathUtils.smoothstep(-dir.dot(SUN), .15, .6);
-  rain.material.opacity = dusk * .85;
+  rainK += ((rainOn ? 1 : 0) - rainK) * Math.min(1, dt * .5);
+  const dusk = rainK; rain.material.opacity = dusk * .85;
   if (dusk > .02) { const a = rain.geometry.attributes.position; for (let i = 0; i < rainN; i++) { let y = a.getY(i) - dt * 5; if (y < 0) y += 12; a.setY(i, y); } a.needsUpdate = true; rain.position.y = R * 0; }
   // places
   moonT = t; updateMoon(t);
@@ -781,24 +996,10 @@ function step(dt, t) {
   const db = Math.acos(Math.min(1, dir.dot(P.bell.dir))) * R;
   if (db < 3 && bellPost.userData.cd <= 0 && mode === 'play') { bellPost.userData.cd = 4; bellPost.userData.sw = 1; sfx.bell(); bellRings++; if (bellRings === 4) unlock('bell'); }
   bellPost.userData.sw = (bellPost.userData.sw || 0) * Math.pow(.4, dt); bellPost.rotation.z = Math.sin(t * 14) * .5 * bellPost.userData.sw;
-  // products
-  items.forEach(it => {
-    if (it.got) return;
-    it.sp.position.y = 2.3 + Math.sin(t * 1.6 + it.ph) * .25;
-    if (mode === 'play' && it.d.dot(dir) > Math.cos(2.0 / R)) collect(it);
-  });
+  // things on the ground
+  ground.forEach(it => { it.sp.position.y = 2.2 + Math.sin(t * 1.6 + it.ph) * .25; });
+  for (let i = ground.length - 1; i >= 0; i--) { const it = ground[i]; if (mode === 'play' && it.d.dot(dir) > Math.cos(2.0 / R)) collect(it); }
   anim.forEach(f => f(t, dt));
-  // hint arrow
-  const arrow = $('hintArrow');
-  if (hintT > 0 && mode === 'play') {
-    hintT -= dt; let best = null, bd = 9;
-    items.forEach(it => { if (!it.got) { const d = Math.acos(Math.min(1, it.d.dot(dir))); if (d < bd) { bd = d; best = it; } } });
-    if (best) {
-      const v = best.d.clone().applyQuaternion(pq.clone().invert()); const ang = Math.atan2(v.x, -v.z);
-      arrow.style.opacity = 1; arrow.style.transform = `rotate(${ang}rad) translateY(${bd * R < 12 ? -34 : -70}px)`;
-      if (hintT > 4.9) toast(bd * R < 12 ? T.hintNear : '', 1200);
-    }
-  } else arrow.style.opacity = 0;
   // sea slow-walk dip handled by heightAt; camera
   const k = 1 - Math.exp(-dt * 7);
   cq.slerp(pq, k);
@@ -811,11 +1012,11 @@ function step(dt, t) {
   } else followCam(camPos, camQ, cq);
   camera.position.copy(camPos); camera.quaternion.copy(camQ);
 }
-let moonT = 0;
+let moonT = 0, rainK = 0, rainOn = false;
 function collect(it) {
-  hopT = .001; it.got = true; it.g.visible = false; save.found.push(it.p.id); persist(); updateCounts(); sfx.pick();
-  $('b-pocket').textContent = T.pocket + ' ' + save.found.length + '/' + PRODUCTS.length;
-  toast(`<small>${T.foundIt} ${save.found.length}/${PRODUCTS.length}</small>${it.p[L()][0]}<small>${it.p[L()][1]}</small>`, 4800);
+  const i = ground.indexOf(it); if (i < 0) return; ground.splice(i, 1); world.remove(it.g);
+  hopT = .001; if (!save.found.includes(it.id)) save.found.push(it.id); saveGround(); updateCounts(); sfx.pick();
+  toast(`<small>${T.foundIt}</small>${it.p[L()][0]}<small>${it.p[L()][1]}</small>`, 4800);
   burst(it.g.position.clone().multiplyScalar(1 + 2.3 / R));
   if (save.found.length === PRODUCTS.length) setTimeout(() => { sfx.all(); toast(T.all, 8000); }, 2500);
 }
@@ -853,5 +1054,7 @@ window.__pp = {
   teleport(dir) { setPlayer(dir, P.lighthouse.dir); cq.copy(pq); trail.length = 0; },
   tpPlace(id) { const d = P[id].dir.clone(); setPlayer(offsetDir(d, 1, 4), d); cq.copy(pq); },
   tpAt(id, dist) { const d = P[id].dir.clone(); setPlayer(offsetDir(d, 1, dist), d); cq.copy(pq); },
+  tpGarden(i) { const d = patches[i].d; setPlayer(offsetDir(d, 1, .5), P.house.dir); cq.copy(pq); },
+  give(id) { if (!save.found.includes(id)) save.found.push(id); },
   setMode, camOff, info: () => JSON.stringify(renderer.info.render), input, keys, get pos() { return ppos.clone(); }, fps: () => 1 / Math.max(1e-3, fpsAcc / Math.max(1, fpsN)),
 };

@@ -63,6 +63,12 @@ button.red:hover{background:var(--c);border-color:var(--c)}
 .about p{margin:0}
 .credit{color:var(--l);font-size:12px;margin-top:16px}
 @media (max-width:620px){#top{left:124px}#top .wm{display:none}#counts{position:fixed;left:10px;top:calc(52px + env(safe-area-inset-top));font-size:12px;padding:2px 8px}#toast{top:calc(92px + env(safe-area-inset-top))}}
+#bubble{position:absolute;transform:translate(-50%,-100%);max-width:min(240px,70vw);background:var(--c);color:var(--k);border:3px solid var(--k);box-shadow:4px 4px 0 var(--l);padding:7px 11px;opacity:0;transition:opacity .25s;pointer-events:none;font-size:14px;line-height:1.45}
+#bubble.on{opacity:1}#bubble small{display:block;color:#6c5fa8;font-size:11px;margin-bottom:1px}
+#pbody h3{margin:14px 0 6px;font-weight:normal;color:var(--l);font-size:14px}
+#pbody .chips{display:flex;flex-wrap:wrap;gap:6px}#pbody .chips span{border:1px solid #3a3050;padding:3px 8px;font-size:13px}#pbody .chips span.f{border-color:var(--c)}
+#grid button.un{cursor:default;opacity:.55}#grid button.out{opacity:.5}#grid button.out::after{content:'';position:absolute;right:4px;top:4px;width:8px;height:8px;background:var(--l);border-radius:50%}
+#card .row{margin-top:12px;display:flex;gap:8px}
 #notice{position:fixed;left:8px;bottom:3px;font-size:10px;color:var(--l);opacity:.75;pointer-events:none}
 </style></head>
 <body>
@@ -90,11 +96,10 @@ button.red:hover{background:var(--c);border-color:var(--c)}
     <button id="b-lang2">한</button>
   </div>
   <div id="toast"></div>
-  <div id="hintArrow"><svg viewBox="0 0 40 40"><path d="M20 3 L34 30 L20 24 L6 30 Z" fill="#FF3B4E" stroke="#0E0B14" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+  <div id="bubble"></div>
   <div id="bar">
     <button id="b-map"></button>
     <button id="b-act"></button>
-    <button id="b-hint"></button>
     <button id="b-pocket"></button>
   </div>
   <div id="keys"></div>
@@ -103,7 +108,7 @@ button.red:hover{background:var(--c);border-color:var(--c)}
 
 <div id="pocket" class="layer hide"><div class="panel">
   <button class="x" data-close></button><h2 id="p-title"></h2>
-  <div id="grid"></div>
+  <div id="pbody"></div>
 </div></div>
 
 <div id="cardL" class="layer hide"><div class="panel">
