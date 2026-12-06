@@ -9,7 +9,7 @@ h1{margin:0;position:relative;z-index:2;pointer-events:none}
 .logo{width:min(760px,86vw);height:auto;display:block}
 .lane{position:absolute;left:0;width:max-content;display:flex;gap:clamp(40px,7vw,90px);align-items:center;will-change:transform;z-index:1;animation:drift linear infinite}
 .lane.r{animation-direction:reverse}
-.lane>span{display:block;flex:none;color:var(--k);opacity:.45}.lane:hover{animation-play-state:paused}.door{position:relative;flex:none;display:block;color:var(--k);text-decoration:none}.door .mask{display:block;transition:transform .2s}.door:hover .mask,.door:focus-visible .mask{transform:rotate(-6deg) scale(1.12)}.door b{position:absolute;left:50%;top:100%;transform:translateX(-50%) rotate(-3deg);white-space:nowrap;font-weight:400;font-size:14px;background:var(--c);padding:1px 6px;opacity:0;transition:opacity .2s;pointer-events:none}.door:hover b,.door:focus-visible b{opacity:1}@media(hover:none){.door b{opacity:.9;font-size:12px}}
+.lane>span{display:block;flex:none;color:var(--k);opacity:.45}.lane:hover{animation-play-state:paused}.win{flex:none;display:block;width:clamp(96px,11vw,130px);aspect-ratio:9/16;border:2px solid var(--k);background:var(--k);overflow:hidden}.win video,.win img{display:block;width:100%;height:100%;object-fit:cover}.door{position:relative;flex:none;display:block;color:var(--k);text-decoration:none}.door .mask{display:block;transition:transform .2s}.door:hover .mask,.door:focus-visible .mask{transform:rotate(-6deg) scale(1.12)}.door b{position:absolute;left:50%;top:100%;transform:translateX(-50%) rotate(-3deg);white-space:nowrap;font-weight:400;font-size:14px;background:var(--c);padding:1px 6px;opacity:0;transition:opacity .2s;pointer-events:none}.door:hover b,.door:focus-visible b{opacity:1}@media(hover:none){.door b{opacity:.9;font-size:12px}}
 @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.lane{animation:none}}
 footer.ft{padding:14px 0;background:var(--c);color:var(--k);border-top:2px solid var(--k)}footer.ft a{color:var(--k)}footer.ft img{filter:invert(1)}footer.ft .wrap{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}footer.ft img{height:22px;width:auto}footer.ft .fl{display:none}footer.ft p{color:var(--k);margin:0;font-size:11px}
@@ -28,6 +28,13 @@ function mk(f,k,door){var s=70+((f.length*37+k*23)%60),u='url(art/objects/'+f+')
 ["l1","l2","l3","l4"].forEach(function(id,k){var el=document.getElementById(id),seq=[];var pick=P.slice(k*8,k*8+8),doors=D.filter(function(d,i){return i%4===k});
 pick.forEach(function(f,i){seq.push(mk(f,k));var d=doors[Math.floor(i/2)];if(i%2===1&&d)seq.push('<a class="door" href="'+d[1]+'"><span class="mask" style="-webkit-mask-image:url(art/objects/'+d[0]+'.svg);mask-image:url(art/objects/'+d[0]+'.svg);width:'+(96+k*4)+'px;height:'+(96+k*4)+'px"></span><b><span class="en">'+d[2]+'</span><span class="ko">'+d[3]+'</span></b></a>')});
 var h=seq.join("");el.innerHTML=h+h});
+var KO=document.documentElement.lang==="ko",lg=KO?"ko":"en",small=innerWidth<700;
+var V=[["l1","v","reels/04_faces_"+lg,"reels/",3],["l2","i","morph/pityplanet_morph_v4","morph/",2],["l3","v","reels/06_tails_"+lg,"reels/",3],["l4","i","morph/pityplanet_morph_v3","morph/",2],["l2","v","reels/01_planet_spin_"+lg,"reels/",6],["l4","v","reels/07_moods_"+lg,"reels/",5]];
+if(small)V=V.slice(0,2);
+V.forEach(function(v){var lane=document.getElementById(v[0]),n=lane.children.length/2,half=n;[0,half].forEach(function(o){var a=document.createElement("a");a.className="win";a.href=v[3];a.setAttribute("aria-label",v[3].replace("/",""));
+ a.innerHTML=v[1]==="v"?'<video muted loop playsinline preload="none" poster="'+v[2]+'.jpg" data-src="'+v[2]+'.mp4"></video>':'<img src="'+v[2]+'.jpg" alt="" loading="lazy">';
+ var ref=lane.children[o+v[4]];lane.insertBefore(a,ref||null)})});
+if("IntersectionObserver"in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var vd=e.target;if(e.isIntersecting){if(!vd.src)vd.src=vd.dataset.src;vd.play().catch(function(){})}else vd.pause()})},{rootMargin:"60px"});[].forEach.call(document.querySelectorAll(".win video"),function(x){io.observe(x)})}
 </script>
 <script>(function(){var L;try{L=localStorage.getItem("pp_lang")}catch(e){}
 var q=/[?&]lang=(en|ko)/.exec(location.search);if(q)L=q[1];if(!L)L=(navigator.language||"").slice(0,2)=="ko"?"ko":"en";
