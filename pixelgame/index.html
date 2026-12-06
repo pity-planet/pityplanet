@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>pityplanet / tape run</title>
-<style>@font-face{font-family:'Galmuri11';src:url(../fonts/Galmuri11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'GalmuriMono11';src:url(../fonts/GalmuriMono11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'Gaegu';src:url(../fonts/Gaegu-sub.woff2) format('woff2');font-display:block}
+<style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
 :root{--k:#111;--c:#f3ead7;--r:#e0362c;--l:#b9a6e8}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
-html,body{margin:0;height:100%;background:var(--k);color:var(--c);font:14px/1.4 'GalmuriMono11',monospace;overflow:hidden;touch-action:none}
+html,body{margin:0;height:100%;background:var(--k);color:var(--c);font:14px/1.4 'Miraero',monospace;overflow:hidden;touch-action:none}
 #app{height:100%;max-width:900px;margin:0 auto;display:flex;flex-direction:column;padding:8px}
 #hud{display:flex;justify-content:space-between;align-items:center;padding:2px 4px 6px;border-bottom:2px dashed var(--c)}
 #hud b{color:var(--r)}
@@ -281,4 +281,4 @@ let last=performance.now(),acc=0;
 function loop(n){acc+=Math.min(.1,(n-last)/1000);last=n;while(acc>=1/60){update(1/60);acc-=1/60}draw();requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
 window.__S=()=>S;window.__G=G;window.__inp=inp;window.__step=n=>{for(let i=0;i<n;i++)update(1/60)};window.__jump=jump;window.__TOTAL=TOTAL;window.__load=i=>{G.stage=i;G.state='play';loadStage(i);hideCard()};
-</script></body></html>
+</script><div style="position:fixed;left:6px;bottom:3px;z-index:9;font:10px Miraero,monospace;color:#B7AEE0;opacity:.7;pointer-events:none">font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License</div></body></html>

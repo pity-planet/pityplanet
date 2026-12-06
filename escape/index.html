@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>pityplanet / escape.exe</title>
-<style>@font-face{font-family:'Galmuri11';src:url(../fonts/Galmuri11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'GalmuriMono11';src:url(../fonts/GalmuriMono11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'Gaegu';src:url(../fonts/Gaegu-sub.woff2) format('woff2');font-display:block}
+<style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
 :root{--ink:#111;--cream:#f3ead8;--red:#e8322b;--lilac:#b9a4e6}
 *{box-sizing:border-box}
-body{margin:0;background:#0a0a0a;color:var(--cream);font:15px/1.55 'GalmuriMono11',monospace}
+body{margin:0;background:#0a0a0a;color:var(--cream);font:15px/1.55 'Miraero',monospace}
 #app{max-width:760px;margin:0 auto;padding:12px}
 #bar{display:flex;gap:10px;align-items:center;justify-content:space-between;border:2px solid var(--cream);padding:6px 10px;flex-wrap:wrap}
 #bar b{color:var(--red)} .pips{letter-spacing:2px;color:var(--lilac)}
@@ -21,7 +21,7 @@ button.lil{border-color:var(--lilac);color:var(--lilac)} button.lil:hover:not(:d
 #cat{width:128px;height:128px;image-rendering:pixelated;background:#161616;border:2px solid var(--cream)}
 #bubble{margin-top:6px;font-size:13px;min-height:60px;border:2px dashed var(--lilac);padding:4px 6px;text-align:left}
 #stage{flex:1;min-width:0;border:2px solid var(--cream);padding:12px;min-height:340px}
-h2{font-family:"Galmuri11",sans-serif;margin:.2em 0;font-weight:700;color:var(--lilac)}
+h2{font-family:'Miraero',sans-serif;margin:.2em 0;font-weight:700;color:var(--lilac)}
 pre{margin:0;white-space:pre-wrap}
 .term{background:#000;border:2px solid var(--lilac);padding:8px;height:210px;overflow:auto;white-space:pre-wrap}
 .term .me{color:var(--lilac)} .term .err{color:var(--red)}
@@ -394,7 +394,7 @@ function endGame(id){
   $('#gb').oninput=link;link();
   $('#gbpost').onclick=()=>{const t=$('#gb').value.trim();if(!t)return;const o=load();o.gb=(o.gb||[]).concat([{n:G.name,t,e:e.id}]);store(o);$('#gb').value='';link();gbl()};
 }
-const KFONT='Galmuri11,GalmuriMono11';
+const KFONT='Miraero';
 function postcard(cv,e){
   const W=120,H=160,lo=document.createElement('canvas');lo.width=W;lo.height=H;const c=lo.getContext('2d');
   c.fillStyle=COL.ink;c.fillRect(0,0,W,H);
@@ -419,5 +419,5 @@ function postcard(cv,e){
 /* ============ boot ============ */
 preloadArt();drawCat();title();
 </script>
-</body>
+<div style="position:fixed;left:6px;bottom:3px;z-index:9;font:10px Miraero,monospace;color:#B7AEE0;opacity:.7;pointer-events:none">font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License</div></body>
 </html>

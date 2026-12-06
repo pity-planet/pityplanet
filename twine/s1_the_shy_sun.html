@@ -1,8 +1,8 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Shy Sun — pityplanet</title>
-<style>@font-face{font-family:'Galmuri11';src:url(../fonts/Galmuri11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'GalmuriMono11';src:url(../fonts/GalmuriMono11-sub.woff2) format('woff2');font-display:block}@font-face{font-family:'Gaegu';src:url(../fonts/Gaegu-sub.woff2) format('woff2');font-display:block}
+<style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
 :root{--k:#0d0b10;--c:#f3ead2;--r:#e0322b;--l:#b9a6e8}
-body{margin:0;background:var(--k);color:var(--c);font:17px/1.6 'Gaegu','Galmuri11',sans-serif}
+body{margin:0;background:var(--k);color:var(--c);font:17px/1.6 'Miraero',sans-serif}
 main{max-width:640px;margin:0 auto;padding:20px}
 canvas{width:100%;image-rendering:pixelated;border:2px solid var(--c);display:block;background:#000}
 h1{font-size:14px;letter-spacing:.2em;color:var(--l);margin:0 0 12px;font-weight:normal}
@@ -13,7 +13,7 @@ a.c:hover,a.c:focus{background:var(--r);color:var(--k);border-color:var(--r)}
 a.c:before{content:"> "}
 .end{color:var(--r);letter-spacing:.1em}
 footer{margin-top:30px;font-size:12px;color:var(--l)}
-pre{font-family:'GalmuriMono11',monospace}</style></head><body><main>
+pre{font-family:'Miraero',monospace}</style></head><body><main>
 <h1><img src="../art/t_the_shy_sun_lilac.svg" alt="PITYPLANET / The Shy Sun" style="height:46px;max-width:100%"></h1>
 <canvas id="cv" width="160" height="70"></canvas>
 <pre id="cat"></pre><div id="tx"></div><div id="ch"></div>
@@ -61,4 +61,4 @@ function go(id){
 }
 setInterval(()=>scene(art,performance.now()),150);
 go('start');
-</script></body></html>
+</script><div style="position:fixed;left:6px;bottom:3px;z-index:9;font:10px Miraero,monospace;color:#B7AEE0;opacity:.7;pointer-events:none">font: MiraeroNormal &copy; 2016 Damheo Lee, MIT License</div></body></html>

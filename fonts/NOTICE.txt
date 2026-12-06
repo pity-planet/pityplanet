@@ -1,4 +1,4 @@
-Fonts in this folder are free fonts licensed under the SIL Open Font License 1.1.
-Files keep the old "-sub" names so existing pages work; they now contain full Latin + Hangul coverage.
-- Galmuri11 and GalmuriMono11 by quiple (Galmuri project): https://github.com/quiple/galmuri
-- Gaegu by JIKJI SOFT / Google Fonts (Latin, Hangul syllables and symbols kept): https://fonts.google.com/specimen/Gaegu
+Fonts used on this site
+- MiraeroNormal (Miraero Normal) v1.10, Copyright (c) 2016 Damheo Lee. MIT License. See LICENSE-MiraeroNormal.txt.
+  The web file MiraeroNormal.woff2 is a subset conversion (Latin, punctuation, Hangul) of the original TTF.
+- Handwritten lettering and drawings: generated with pengpt (greydanus/pengpt, Apache-2.0).
