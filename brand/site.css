@@ -8,8 +8,8 @@ img{max-width:100%;height:auto}
 html[lang=ko] .en,html[lang=en] .ko{display:none!important}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .bar{position:sticky;top:0;z-index:20;background:var(--c);border-bottom:3px solid var(--k)}
-.bar .wrap{display:flex;align-items:center;gap:18px;height:58px}
-.bar .brand img{height:34px;width:auto;display:block}
+.bar .wrap{display:flex;align-items:center;gap:22px;height:84px}
+.bar .brand img{height:66px;width:auto;display:block}
 .bar nav{display:flex;gap:4px 16px;flex:1;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
 .bar nav a{text-decoration:none;font-size:15px;padding:2px 0;border-bottom:3px solid transparent}
 .bar nav a:hover,.bar nav a.on{border-bottom-color:var(--r)}
@@ -31,4 +31,4 @@ footer.ft a{color:var(--l)}
 footer.ft p{max-width:760px;margin:6px 0;color:#cfc8d9}
 .fl{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 18px}
 @media (prefers-reduced-motion:reduce){.band div{animation:none}html{scroll-behavior:auto}}
-@media(max-width:640px){.bar .brand{display:none}body{font-size:16px}}
+@media(max-width:640px){.bar .wrap{height:64px;gap:12px}.bar .brand img{height:48px}body{font-size:16px}}

@@ -3,7 +3,7 @@
    and it climbs onto things, naps, pokes buttons and follows your cursor.
    usage: <script src="../brand/pet.js" data-base="../"></script>   hide for this visit: x on hover (comes back on reload), or ?pet=0 */
 (function(){
-var sc=document.currentScript,B=sc.getAttribute('data-base')||'',X=B+'assets/character/expressions/',O=B+'art/objects/';
+var sc=document.currentScript,B=new URL(sc.getAttribute('data-base')||'./',document.baseURI).href,X=B+'assets/character/expressions/',O=B+'art/objects/';
 try{localStorage.removeItem('pp_pet')}catch(e){}
 if(/[?&]pet=0/.test(location.search))return;
 var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -70,7 +70,7 @@ function loop(now){var dt=Math.min(.05,(now-last)/1000);last=now;var again=false
  else if(mode==='fall'){var pf=innerHeight-by;vy+=2200*dt;by-=vy*dt;x+=vx*dt;vx*=Math.pow(.2,dt);if(x<4){x=4;vx=Math.abs(vx)*.5}if(x>innerWidth-W()-4){x=innerWidth-W()-4;vx=-Math.abs(vx)*.5}var nf=innerHeight-by,cx=x+W()/2,hit=null;
   for(var i=0;i<cands.length;i++){var r=cands[i].getBoundingClientRect();if(r.top>=pf-2&&r.top<=nf+2&&cx>r.left-6&&cx<r.right+6){if(!hit||r.top<hit.top)hit={e:cands[i],top:r.top}}}
   if(hit){perch=hit.e;by=innerHeight-hit.top;var sp_=vy;vy=0;land(sp_)}else if(by<=0){by=0;var sp2=vy;perch=null;vy=0;land(sp2)}else{paint();again=true}}
- else if(mode==='walk'||mode==='chase'){var d=target-x,sp3=(mode==='chase'?190:70)*dt;if(Math.abs(d)<=sp3+.5){x=target;paint();var th=walkTo.then;walkTo.then=null;setMode('sit');if(th)th()}else{x+=Math.sign(d)*sp3;dir=d<0?-1:1;paint();again=true}if(perch)syncPerch()}
+ else if(mode==='walk'||mode==='chase'){var d=target-x,sp3=(mode==='chase'?120:60)*dt;if(Math.abs(d)<=sp3+.5){x=target;paint();var th=walkTo.then;walkTo.then=null;setMode('sit');if(th)th()}else{x+=Math.sign(d)*sp3;dir=d<0?-1:1;paint();again=true}if(perch)syncPerch()}
  // item physics
  if(item){stepItem(dt);again=true}
  if(mode==='fall'||mode==='jump'||mode==='walk'||mode==='chase'||mode==='drag')again=true;
@@ -78,12 +78,12 @@ function loop(now){var dt=Math.min(.05,(now-last)/1000);last=now;var again=false
 
 // ---- items (toy reel / fish)
 function throwItem(kind,px,py){if(item){item.el.remove();item=null}var e=document.createElement('div');e.className='ppitem '+kind;if(kind==='fish')e.innerHTML='<i style="-webkit-mask-image:url('+O+'fish_7.svg);mask-image:url('+O+'fish_7.svg)"></i>';document.body.appendChild(e);
- item={kind:kind,el:e,x:px,y:py,vx:(Math.random()-.5)*260,vy:-260,rot:0,rest:false,born:Date.now(),eating:false};toyHits=0;toyT=Date.now();stepItem(0);wake();idleSince=Date.now();setArmed(null);
+ item={kind:kind,el:e,x:px,y:py,vx:(Math.random()-.5)*110,vy:-170,rot:0,rest:false,born:Date.now(),eating:false};toyHits=0;toyT=Date.now();stepItem(0);wake();idleSince=Date.now();setArmed(null);
  if(perch){perch=null;fall()}if(mode==='walk')setMode('sit');kick()}
 function stepItem(dt){var it=item,s=it.kind==='reel'?26:34,floor=innerHeight-s-2;
- if(dt>0){it.vy+=1800*dt;it.y+=it.vy*dt;it.x+=it.vx*dt;if(it.x<2){it.x=2;it.vx=Math.abs(it.vx)*.6}if(it.x>innerWidth-s-2){it.x=innerWidth-s-2;it.vx=-Math.abs(it.vx)*.6}
-  if(it.y>=floor){it.y=floor;if(Math.abs(it.vy)>140){it.vy=-it.vy*(it.kind==='reel'?.5:.25)}else it.vy=0;it.vx*=Math.pow(.25,dt)*(it.kind==='reel'?1.12:.9)}
-  it.rot+=it.vx*dt*(it.kind==='reel'?1.1:.1)}
+ if(dt>0){it.vy+=950*dt;it.y+=it.vy*dt;it.x+=it.vx*dt;if(it.x<2){it.x=2;it.vx=Math.abs(it.vx)*.6}if(it.x>innerWidth-s-2){it.x=innerWidth-s-2;it.vx=-Math.abs(it.vx)*.6}
+  if(it.y>=floor){it.y=floor;if(Math.abs(it.vy)>140){it.vy=-it.vy*(it.kind==='reel'?.35:.2)}else it.vy=0;it.vx*=Math.pow(.35,dt)}
+  it.rot+=it.vx*dt*(it.kind==='reel'?.7:.1)}
  it.el.style.transform='translate3d('+it.x.toFixed(1)+'px,'+it.y.toFixed(1)+'px,0) rotate('+it.rot.toFixed(0)+'deg)';
  // cat reaction
  if(mode==='drag'||mode==='fall'||mode==='jump'||it.eating)return;
@@ -93,7 +93,7 @@ function stepItem(dt){var it=item,s=it.kind==='reel'?26:34,floor=innerHeight-s-2
  if(Date.now()-it.born>40000){it.el.remove();item=null;return}
  var near=Math.abs(cx-ix)<26&&onGround;
  if(it.kind==='reel'){if(it.done)return;
-  if(near&&(!it.lastHit||Date.now()-it.lastHit>350)){it.lastHit=Date.now();toyHits++;var dr=ix<cx?-1:1;it.vx=dr*(280+Math.random()*120);it.vy=-460;dir=dr;flag('j',false);void el.offsetWidth;flag('j',true);setTimeout(function(){flag('j',false)},500);show(['happy','spark','wag'][toyHits%3]);if(toyHits===1)say('!',900);
+  if(near&&(!it.lastHit||Date.now()-it.lastHit>350)){it.lastHit=Date.now();toyHits++;var dr=ix<cx?-1:1;it.vx=dr*(110+Math.random()*60);it.vy=-300;dir=dr;flag('j',false);void el.offsetWidth;flag('j',true);setTimeout(function(){flag('j',false)},500);show(['happy','spark','wag'][toyHits%3]);if(toyHits===1)say('!',900);
    if(toyHits>=7||Date.now()-toyT>14000){it.done=true;setMode('sit');busy=1;show('content');setTimeout(function(){busy=0;show('idle')},1400);var old=it;setTimeout(function(){if(item===old){old.el.remove();item=null}},6000)}}
   else if(!near){setMode('chase');target=Math.max(4,Math.min(innerWidth-W()-4,ix-W()/2));dir=target<x?-1:1;walkTo.then=null}}
  else if(it.kind==='fish'){if(near){it.eating=true;setMode('sit');flag('e',true);busy=1;show('content');say(tx('yum'),1600);float('♥','r');setTimeout(function(){show('happy')},900);setTimeout(function(){flag('e',false);if(item===it){it.el.remove();item=null}busy=0;show('idle');idleSince=Date.now()-17000},2200)}

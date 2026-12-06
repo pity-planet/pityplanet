@@ -16,7 +16,6 @@ section{max-width:1100px;margin:0 auto;padding:40px 18px 6px;scroll-margin-top:8
 body.sc .g{display:none}body.sc .s{display:block}
 footer{max-width:1100px;margin:50px auto 40px;padding:0 18px;color:#9a93b8;font-size:12px}
 </style></head><body>
-<div class="bar"><button data-l="en">EN</button><button data-l="ko">한국어</button></div>
 <header><a href="../"><img src="../assets/logo/logo_cream_transparent.png" alt="pityplanet"></a><p class="sub" data-en="things that do not exist yet. every one has the cat on it. no prices, nothing to buy. scroll down, or switch to grid." data-ko="아직 세상에 없는 물건들. 전부 고양이가 붙어 있다. 가격도 구매도 없다. 쭉 내려 보거나 격자로 바꿔 보세요."></p></header>
 <div class="ctl"><a href="#ins" data-en="01 instruments" data-ko="01 악기"></a><a href="#drop" data-en="02 first light" data-ko="02 first light"></a><a href="#imp" data-en="03 impossible" data-ko="03 불가능한 것들"></a><span class="sp"></span><button data-v="sc" data-en="scroll" data-ko="스크롤"></button><button data-v="gr" data-en="grid" data-ko="격자"></button></div>
 <section id="ins"><h2 data-en="DROP 01 instruments" data-ko="DROP 01 악기"></h2><div class="cnt" data-en="8 instruments that make sound. press play to try them" data-ko="소리가 나는 악기 8개. 눌러서 직접 쳐 볼 수 있어요"></div><div class="g"></div><div class="s"></div></section>
@@ -36,8 +35,8 @@ function setL(l){L=l;localStorage.pl=l;localStorage.pp_lang=l;document.documentE
  document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.dataset[l]});
  document.querySelectorAll('.bar button').forEach(function(b){b.classList.toggle('on',b.dataset.l==l)});build()}
 function setV(v){V=v;localStorage.pp_drop_view=v;document.body.classList.toggle('sc',v=='sc');document.querySelectorAll('.ctl button').forEach(function(b){b.classList.toggle('on',b.dataset.v==v)})}
-document.querySelectorAll('.bar button').forEach(function(b){b.onclick=function(){setL(b.dataset.l)}});
+document.addEventListener('pplang',function(){setL(localStorage.pp_lang==='ko'?'ko':'en')});
 document.querySelectorAll('.ctl button').forEach(function(b){b.onclick=function(){setV(b.dataset.v)}});
 setL(L);setV(V);fetch('data.json').then(function(r){return r.json()}).then(function(j){D=j;build()});
 </script>
-<script src="../brand/nav.js" data-base="../"></script><script src="../brand/pet.js" data-base="../"></script><script src="../brand/lightbox.js"></script><script src="../brand/music.js" data-base="../"></script></body></html>
+<script src="../brand/nav.js?v=4" data-base="../"></script><script src="../brand/pet.js" data-base="../"></script><script src="../brand/lightbox.js"></script><script src="../brand/music.js?v=2" data-base="../"></script></body></html>

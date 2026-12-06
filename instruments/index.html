@@ -38,7 +38,6 @@ footer{max-width:960px;margin:40px auto;padding:0 20px;color:#8d86a6;font-size:1
 .about{max-width:700px;margin:0 auto;padding:60px 20px 20px}.about h2{font-weight:400;font-size:34px;margin:0 0 10px;color:var(--rd)}.about p{font-size:20px;margin:0 0 14px}
 .drop{margin:14px 0 0;color:var(--rd);font-size:22px;letter-spacing:.1em}.cap .dr{color:var(--rd);font-size:15px;margin:14px 0 0}</style></head><body>
 <div id="gate" data-en="tap to start sound" data-ko="눌러서 소리 켜요"></div>
-<div class="lang"><button data-l="en" class="on">EN</button><button data-l="ko">한국어</button></div>
 <section class="hero0"><img class="logo" src="img/logo_cream.png" alt="pityplanet">
 <p class="drop">DROP 01</p>
 <p class="slogan" data-en="pity, but go" data-ko="pity, but go"></p>
@@ -68,9 +67,9 @@ footer{max-width:960px;margin:40px auto;padding:0 20px;color:#8d86a6;font-size:1
 <div class="play"><div id="thm"><div id="sun"></div></div><p class="hint" data-en="Hold and move. Left to right is pitch, up is louder." data-ko="누른 채로 움직여요. 오른쪽으로 갈수록 높은 소리, 위로 갈수록 큰 소리예요."></p></div></section>
 <footer data-en="@pityplanet. Drawings by @pityplanet. Font: MiraeroNormal © 2016 Damheo Lee, MIT License." data-ko="@pityplanet. 손그림은 @pityplanet이 그렸어요. 글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License."></footer>
 <script>
-let L=localStorage.pl||((navigator.language||'').startsWith('ko')?'ko':'en');
+let L=localStorage.pp_lang||localStorage.pl||((navigator.language||'').startsWith('ko')?'ko':'en');
 function setL(l){L=l;localStorage.pl=l;document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l))}
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l));setL(L);
+document.addEventListener('pplang',()=>setL(localStorage.pp_lang==='ko'?'ko':'en'));setL(L);
 const AC=new (window.AudioContext||window.webkitAudioContext)();
 document.getElementById('gate').onclick=e=>{AC.resume();e.currentTarget.remove()};
 document.addEventListener('pointerdown',()=>AC.resume());
@@ -160,4 +159,4 @@ hc.onpointerup=()=>{hold=false;if(farF){farF.g.gain.setTargetAtTime(.05,AC.curre
 function dh(){hx.clearRect(0,0,640,300);far=far.filter(f=>f.t<1);far.forEach(f=>{f.t+=.012;const k=hold?1:.35,x=f.x+(320-f.x)*(hold?f.t*.5:0),y=f.y+(150-f.y)*(hold?f.t*.5:0);hx.fillStyle=`rgba(196,176,240,${(1-f.t)*(hold?1:.35)})`;hx.beginPath();hx.arc(x,y,(hold?10:3)*(1-f.t*.4),0,7);hx.fill()});
  hx.fillStyle=hold?'#fff3d8':'#ece2c8';hx.beginPath();hx.moveTo(250,60);hx.lineTo(390,60);hx.lineTo(320,230);hx.closePath();hx.fill();hx.fillStyle='#eb1c30';hx.beginPath();hx.moveTo(268,76);hx.lineTo(372,76);hx.lineTo(320,200);hx.closePath();hx.fill();requestAnimationFrame(dh)}dh();
 addEventListener('keydown',e=>{if(e.repeat)return;const k=e.key.toLowerCase();if(cur==6){const i=ck.indexOf(k);if(i>=0)ringDot(i)}if(cur==7&&k==' '){e.preventDefault();gong()}});
-</script><script src="../brand/nav.js" data-base="../"></script><script src="../brand/nav.js" data-base="../"></script></body></html>
+</script><script src="../brand/nav.js?v=4" data-base="../"></script><script src="../brand/nav.js?v=4" data-base="../"></script></body></html>

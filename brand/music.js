@@ -1,7 +1,7 @@
 /* background music: a cozy loop. starts on the first tap/click (browser rule), mute toggle remembered across pages.
    usage: <script src="../brand/music.js" data-base="../"></script> */
 (function(){
-var sc=document.currentScript,B=sc.getAttribute('data-base')||'',URL_=B+'assets/music/cozy_loop.mp3';
+var sc=document.currentScript,B=new URL(sc.getAttribute('data-base')||'./',document.baseURI).href,URL_=B+'assets/music/cozy_loop.mp3';
 var AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 var muted=get('pp_music')==='off',ctx=null,gain=null,src=null,buf=null,started=false,t0=0,off=0,loading=false;
@@ -41,11 +41,11 @@ function ok(u){if(u.origin!==location.origin)return false;var r=rel(u);return r!
 var KEEP=/^(ppcat|ppdock|pplb|ppmus|ppmh)$/;
 var busy=false;
 function fadeOut(){var g=window.__ppGain,c=window.__ppCtx;if(g&&c&&!window.__ppMuted()){g.gain.cancelScheduledValues(c.currentTime);g.gain.linearRampToValueAtTime(0,c.currentTime+.25)}}
-function runScripts(list){return list.reduce(function(p,old){return p.then(function(){return new Promise(function(res){
+function runScripts(list,base){return list.reduce(function(p,old){return p.then(function(){return new Promise(function(res){
  var n=document.createElement('script');for(var i=0;i<old.attributes.length;i++)n.setAttribute(old.attributes[i].name,old.attributes[i].value);
  if(old.src){
   var f=old.getAttribute('src');if(/(^|\/)brand\/(music|pet|lightbox)\.js/.test(f)){return res()}
-  n.src=old.src;n.onload=n.onerror=function(){res()};document.head.appendChild(n)
+  n.src=new URL(f,base).href;n.onload=n.onerror=function(){res()};document.head.appendChild(n)
  }else{n.text=old.text;document.head.appendChild(n);res()}
 })})},Promise.resolve())}
 function swap(url,push){
@@ -73,7 +73,7 @@ function swap(url,push){
    if(e.nodeType===1&&e.tagName==='SCRIPT'){scripts.push(e);return}
    document.body.insertBefore(document.importNode(e,true),document.body.firstChild&&document.getElementById('ppcat')||null)});
   var h=url.hash;scrollTo(0,0);
-  return runScripts(scripts).then(function(){
+  return runScripts(scripts,url.href).then(function(){
    // pages that never included the widgets still get them kept; add them if the page is new to this session
    if(h){var el=document.getElementById(h.slice(1));if(el)el.scrollIntoView()}
    busy=false;
