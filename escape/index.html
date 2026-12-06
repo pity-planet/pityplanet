@@ -19,7 +19,7 @@ button.red{border-color:var(--red);color:var(--red)} button.red:hover:not(:disab
 button.lil{border-color:var(--lilac);color:var(--lilac)} button.lil:hover:not(:disabled),button.lil:focus{background:var(--lilac);color:var(--ink)}
 #main{display:flex;gap:10px;margin-top:10px;align-items:flex-start}
 #catbox{width:140px;flex:none;text-align:center}
-#cat{width:112px;height:112px;image-rendering:pixelated;background:#161616;border:2px solid var(--cream)}
+#cat{width:112px;height:112px;image-rendering:pixelated;background:#f3ead8;border:2px solid var(--cream)}
 #bubble{margin-top:6px;font-size:13px;min-height:64px;border:2px dashed var(--lilac);padding:4px 6px;text-align:left}
 #wrap{flex:1;min-width:0;position:relative;border:2px solid var(--cream);background:#000}
 #view{display:block;width:100%;image-rendering:pixelated;aspect-ratio:320/192}
@@ -210,9 +210,26 @@ function setLang(l){
 const ART={};
 function preloadArt(){MOODS.forEach(m=>{const i=new Image();i.onload=()=>{ART[m]=i;if(G.mood===m)drawCat()};i.onerror=()=>{ART[m]=false};i.src=ART_BASE+'cat_'+m+'.png'})}
 function rng(seed){let s=seed>>>0||1;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+const V3=new Image();V3.onload=()=>{drawCat();const c=$('#pc');if(G.ended&&c)postcard(c,ENDINGS.find(x=>x.id===G.ending));const b=$('#bigc canvas');if(b)drawCatTo(b,G.mood,3)};V3.src='art/cat_v3.png';
 function drawCatTo(cv,mood,seed){
   const ctx=cv.getContext('2d');ctx.clearRect(0,0,cv.width,cv.height);
-  if(ART[mood]){ctx.imageSmoothingEnabled=false;ctx.drawImage(ART[mood],0,0,cv.width,cv.height);return}
+  if(V3.complete&&V3.naturalWidth){
+    // v3 master: ears grow out of the head. Eyes are re-drawn per mood on top.
+    const w=cv.width,h=cv.height,sc=Math.min(w/1336,h/1424)*.96,dw=1336*sc,dh=1424*sc,ox=(w-dw)/2,oy=(h-dh)/2,f=sc;
+    ctx.imageSmoothingEnabled=true;ctx.drawImage(V3,ox,oy,dw,dh);
+    const E=[[355,605],[637,620]],P=(x,y)=>[ox+x*f,oy+y*f];
+    if(mood!=='dot'){
+      ctx.fillStyle='#0d0e15';E.forEach(([x,y])=>{ctx.beginPath();ctx.arc(...P(x,y),60*f,0,7);ctx.fill()});
+      ctx.fillStyle=ctx.strokeStyle='#f0ebe2';ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=20*f;
+      E.forEach(([x,y])=>{
+        if(mood==='wide'){ctx.beginPath();ctx.arc(...P(x,y),56*f,0,7);ctx.fill();ctx.fillStyle='#0d0e15';ctx.beginPath();ctx.arc(...P(x,y),20*f,0,7);ctx.fill();ctx.fillStyle='#f0ebe2'}
+        else if(mood==='happy'){ctx.beginPath();ctx.moveTo(...P(x-46,y+22));ctx.lineTo(...P(x,y-22));ctx.lineTo(...P(x+46,y+22));ctx.stroke()}
+        else if(mood==='sleepy'){ctx.beginPath();ctx.moveTo(...P(x-44,y));ctx.lineTo(...P(x+44,y));ctx.stroke()}
+        else if(mood==='sad'){ctx.beginPath();ctx.arc(...P(x,y+36),36*f,0,7);ctx.fill()}
+        else if(mood==='side'){ctx.beginPath();ctx.arc(...P(x+48,y),38*f,0,7);ctx.fill()}
+      });
+    }
+    return}
   const sc=cv.width/64;ctx.save();ctx.scale(sc,sc);
   const R=rng(seed||7),j=()=>(R()-.5)*1.4;
   const P=(x,y)=>[x+j(),y+j()];
@@ -286,13 +303,30 @@ const SPR={
  poster:["cccccccc","cmmmmmmc","cmcmmcmc","cmkkkkmc","ckckkckc","cmkkkkmc","cmkmmkmc","cccccccc"]
 };
 function drawSpr(ctx,name,px,py,s){const b=SPR[name];s=s||2;for(let y=0;y<b.length;y++)for(let x=0;x<b[y].length;x++){const ch=b[y][x];if(ch==='.')continue;ctx.fillStyle=PAL[ch];ctx.fillRect(px+x*s,py+y*s,s,s)}}
-const CATSPR=[".c....c...",".cc..cc...","cckkkkcc..","ckckkckc..","ckkkkkkc.r",".cckkcc.cr","..k..k....","..k..k...."];
-function drawCatSpr(ctx,px,py,mood){
-  const b=CATSPR.map(r=>r.split(''));
-  if(mood==='sad'||mood==='sleepy'){b[3]="ckkkkkkc..".split('');b[4]="ckckkckc.r".split('')}
-  if(mood==='happy'){b[3]="ckkkkkkc..".split('');b[2]="cckckkcc..".split('')} // simple smile-ish
-  for(let y=0;y<8;y++)for(let x=0;x<10;x++){const ch=b[y][x];if(ch==='.')continue;ctx.fillStyle=PAL[ch];ctx.fillRect(px+x*2-2,py+y*2,2,2)}
+const CATSIL=[".k.....k.....",".kk...kk...rr",".kkk.kkk...rr","kkkkkkkkk.kk.","kkkkkkkkk.k..","kkkkkkkkk.k..","kkkkkkkkkkk..",".kkkkkkk.....",".kkkkkkk.....","..k...k......","..k...k......"];
+const CATCACHE={};
+function catSprite(mood){
+  if(CATCACHE[mood])return CATCACHE[mood];
+  const W=15,H=13,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  const fill=(px,py)=>{const r=CATSIL[py];return r&&r[px]&&r[px]!=='.'?r[px]:null};
+  for(let py=-1;py<=CATSIL.length;py++)for(let px=-1;px<=13;px++){
+    const v=fill(px,py);
+    if(v){x.fillStyle=v==='r'?COL.red:'#0d0e15';x.fillRect(px+1,py+1,1,1)}
+    else if(fill(px-1,py)||fill(px+1,py)||fill(px,py-1)||fill(px,py+1)){x.fillStyle=COL.cream;x.fillRect(px+1,py+1,1,1)}
+  }
+  x.fillStyle=COL.cream;
+  const dot=(ex,ey)=>x.fillRect(ex+1,ey+1,1,1);
+  [2,6].forEach(ex=>{
+    if(mood==='wide'){dot(ex,4);dot(ex+1,4);dot(ex,5);dot(ex+1,5)}
+    else if(mood==='happy'){dot(ex-1,5);dot(ex,4);dot(ex+1,5)}
+    else if(mood==='sleepy'){dot(ex-1,4);dot(ex,4);dot(ex+1,4)}
+    else if(mood==='sad'){dot(ex,5)}
+    else if(mood==='side'){dot(ex+1,4)}
+    else dot(ex,4);
+  });
+  return CATCACHE[mood]=c;
 }
+function drawCatSpr(ctx,px,py,mood){ctx.imageSmoothingEnabled=false;const c=catSprite(mood);ctx.drawImage(c,px,py,c.width*2,c.height*2)}
 
 const DOODLES=[["azalea_11", "철쭉"], ["bench_12", "벤치"], ["bicycle_10", "자전거"], ["bird_on_wire_7", "전선 위의 새"], ["bus_1", "버스"], ["camera_6", "카메라"], ["cassette_tape_12", "테이프"], ["city_skyline_6", "도시 윤곽"], ["cloud_6", "구름"], ["coffee_cup_1", "커피잔"], ["crescent_moon_2", "초승달"], ["cx_bike_lamp_4", "자전거와 가로등"], ["cx_bird_wire_city_5", "도시의 전선과 새"], ["cx_cafe_4", "카페"], ["cx_city_night_2", "밤의 도시"], ["cx_ducks_pond_6", "연못의 오리들"], ["cx_fireworks_city_5", "도시의 불꽃놀이"], ["cx_fish_bowl_5", "어항"], ["cx_garden_5", "정원"], ["cx_mountain_village_8", "산마을"], ["cx_picnic_5", "소풍"], ["cx_tiger_forest_7", "숲속의 호랑이"]];
 const DIMG={};DOODLES.forEach(d=>{const i=new Image();i.src='art/doodles/'+d[0]+'.svg';DIMG[d[0]]=i});
@@ -630,8 +664,8 @@ function frame(){
   vc.save();drawSpr(vc,G.doorOpen?'dooro':'door',R.doorX*TS,R.doorY*TS,2);vc.restore();
   // entities by y
   const ents=[];
-  R.objs.forEach(ob=>{if(ob.x<0)return;ents.push({y:ob.y,f:()=>{if(ob.img){const im=DIMG[ob.img];if(im&&im.complete&&im.naturalWidth)vc.drawImage(im,ob.x*TS-6,ob.y*TS-12,28,28);else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2)}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2);if(ob.item!==undefined){const b=Math.sin(t/200+ob.x)*1.5;vc.fillStyle=COL.cream;vc.fillRect(ob.x*TS+6,ob.y*TS-2+b,4,2)}}})});
-  ents.push({y:G.cy,f:()=>{const bob=Math.sin(t/300)>.6?-1:0;drawCatSpr(vc,G.cx*TS+3,G.cy*TS+bob-1,G.mood)}});
+  R.objs.forEach(ob=>{if(ob.x<0)return;ents.push({y:ob.y,f:()=>{if(ob.img){const im=DIMG[ob.img];if(im&&im.complete&&im.naturalWidth){vc.imageSmoothingEnabled=true;const w=38,h=Math.min(44,w*im.naturalHeight/im.naturalWidth);vc.drawImage(im,ob.x*TS+8-w/2,ob.y*TS+TS-h,w,h);vc.imageSmoothingEnabled=false}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2)}else drawSpr(vc,ob.spr,ob.x*TS,ob.y*TS,2);if(ob.item!==undefined){const b=Math.sin(t/200+ob.x)*1.5;vc.fillStyle=COL.cream;vc.fillRect(ob.x*TS+6,ob.y*TS-2+b,4,2)}}})});
+  ents.push({y:G.cy,f:()=>{const bob=Math.sin(t/300)>.6?-1:0;drawCatSpr(vc,G.cx*TS-7,G.cy*TS+bob-9,G.mood)}});
   ents.push({y:G.py,f:()=>{const bob=Math.sin(t/260)>.7?-1:0;drawSpr(vc,'player',G.px*TS,G.py*TS+bob,2)}});
   ents.sort((a,b)=>a.y-b.y).forEach(e=>e.f());
   // interact hint
@@ -722,6 +756,7 @@ function postcard(cv,e){
   drawPlanet(c,60,40,30,{ring:true,light:e.lilac?COL.lilac:COL.cream,dark:COL.ink,lx:e.sun?-.8:-.2,ly:-.5,gain:e.sun?1.1:.7,bias:e.sun?.05:-.1});
   c.fillStyle=e.sun?COL.red:'#4a1512';c.beginPath();c.arc(e.sun?14:104,e.sun?18:16,6,0,7);c.fill();
   if(e.lilac){c.fillStyle=COL.lilac;c.beginPath();c.arc(104,16,6,0,7);c.fill()}
+  c.fillStyle=COL.cream;c.beginPath();c.arc(60,86,31,0,7);c.fill();
   const ct=document.createElement('canvas');ct.width=ct.height=64;drawCatTo(ct,e.mood,5);
   c.imageSmoothingEnabled=false;c.drawImage(ct,28,54,64,64);
   const x=cv.getContext('2d');x.imageSmoothingEnabled=false;x.fillStyle=COL.cream;x.fillRect(0,0,480,640);
@@ -740,7 +775,7 @@ function postcard(cv,e){
 /* ============ boot ============ */
 $('#langbtn').onclick=()=>setLang(LANG==='en'?'ko':'en');
 if(document.fonts&&document.fonts.load){document.fonts.load('16px Miraero','가a').then(()=>{const c=$('#pc');if(G.ended&&c)postcard(c,ENDINGS.find(x=>x.id===G.ending))})}
-preloadArt();applyStatic();drawCat();title();if(LANG==='en')trNode(document.body);
+applyStatic();drawCat();title();if(LANG==='en')trNode(document.body);
 </script>
 </body>
 </html>
