@@ -159,4 +159,4 @@ hc.onpointerup=()=>{hold=false;if(farF){farF.g.gain.setTargetAtTime(.05,AC.curre
 function dh(){hx.clearRect(0,0,640,300);far=far.filter(f=>f.t<1);far.forEach(f=>{f.t+=.012;const k=hold?1:.35,x=f.x+(320-f.x)*(hold?f.t*.5:0),y=f.y+(150-f.y)*(hold?f.t*.5:0);hx.fillStyle=`rgba(196,176,240,${(1-f.t)*(hold?1:.35)})`;hx.beginPath();hx.arc(x,y,(hold?10:3)*(1-f.t*.4),0,7);hx.fill()});
  hx.fillStyle=hold?'#fff3d8':'#ece2c8';hx.beginPath();hx.moveTo(250,60);hx.lineTo(390,60);hx.lineTo(320,230);hx.closePath();hx.fill();hx.fillStyle='#eb1c30';hx.beginPath();hx.moveTo(268,76);hx.lineTo(372,76);hx.lineTo(320,200);hx.closePath();hx.fill();requestAnimationFrame(dh)}dh();
 addEventListener('keydown',e=>{if(e.repeat)return;const k=e.key.toLowerCase();if(cur==6){const i=ck.indexOf(k);if(i>=0)ringDot(i)}if(cur==7&&k==' '){e.preventDefault();gong()}});
-</script><script src="../brand/nav.js?v=4" data-base="../"></script><script src="../brand/nav.js?v=4" data-base="../"></script></body></html>
+</script><script src="../brand/nav.js?v=6" data-base="../"></script><script src="../brand/nav.js?v=6" data-base="../"></script></body></html>

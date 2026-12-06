@@ -226,4 +226,4 @@ function BAL(o){let pos=0,tilt=0,drift=0,lk=0,rk=0,tt=0;
   o.ends&&o.ends(pos);const cx=30+pos*(W-60);const cy=y-1;x.save();x.translate(cx,cy);x.rotate(tilt*.5);x.translate(-cx,-cy);cat(cx,cy,1,T/80,{});x.restore();
   R(80,150,160,6,C.k);R(80,150,160,1,C.l);R(80,155,160,1,C.l);R(160+tilt*76-3,150,6,6,Math.abs(tilt)>.7?C.r:C.c);R(160,148,1,10,C.l);
   txt(L=='ko'?'← A / D →  균형 잡기':'← A / D →  balance',160,172,C.l,9,'center')}}}
-</script><script src="../brand/nav.js?v=4" data-base="../" data-mode="float"></script></body></html>
+</script><script src="../brand/nav.js?v=6" data-base="../" data-mode="float"></script></body></html>
