@@ -22,6 +22,7 @@ header img{height:54px}header h1{margin:0;font-size:30px;font-weight:400}
 #harp{position:relative;height:260px;touch-action:none;user-select:none;background:linear-gradient(#14131b,#1b1a24);border-radius:8px;margin:0 auto;max-width:640px}
 #harp i{position:absolute;top:10px;bottom:10px;width:3px;background:var(--cr);border-radius:2px;transform-origin:center}
 #harp i.hit{animation:vib .5s}@keyframes vib{0%{transform:translateX(6px)}25%{transform:translateX(-5px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}100%{transform:none}}
+#horn,#crank,#chimes,#gong{max-width:100%;background:#14131b;border-radius:8px;touch-action:none}
 #drum{max-width:100%;background:#14131b;border-radius:8px;touch-action:none}
 #thm{position:relative;height:300px;background:radial-gradient(circle at 50% 100%,#2a2440,#14131b);border-radius:8px;touch-action:none;user-select:none;cursor:crosshair;overflow:hidden;max-width:640px;margin:0 auto}
 #sun{position:absolute;width:44px;height:44px;border-radius:50%;background:var(--rd);border:6px solid var(--cr);box-shadow:0 0 0 6px #111,0 0 20px 4px rgba(235,28,48,.4);left:50%;top:60%;transform:translate(-50%,-50%);transition:box-shadow .1s}
@@ -29,35 +30,42 @@ header img{height:54px}header h1{margin:0;font-size:30px;font-weight:400}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
 figure{margin:0}figure img{width:100%;border-radius:8px;display:block}figcaption b{display:block;font-weight:400;font-size:22px;margin-top:6px}figcaption span{color:#bdb5a0;font-size:15px}
 footer{max-width:960px;margin:40px auto;padding:0 20px;color:#8d86a6;font-size:14px}
-#gate{position:fixed;inset:0;background:rgba(17,16,22,.85);display:flex;align-items:center;justify-content:center;font-size:26px;cursor:pointer;z-index:9}
+#gate{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--cr);color:var(--bk);padding:8px 20px;border-radius:99px;font-size:18px;cursor:pointer;z-index:9;box-shadow:4px 4px 0 var(--rd)}
 .lang{position:fixed;top:14px;right:14px;display:flex;gap:6px;z-index:5;background:rgba(17,16,22,.7);padding:4px;border-radius:99px}
 .hero0{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 20px;background:radial-gradient(circle at 50% 40%,#241f38,#111016 70%)}
 .hero0 .logo{width:min(900px,92vw)}.slogan{font-size:34px;margin:10px 0 0;color:var(--li)}.tag{margin:0 0 28px;color:#bdb5a0}
 .enter{border:2px solid var(--rd);color:var(--cr);padding:8px 26px;border-radius:99px;text-decoration:none;font-size:20px}.enter:hover{background:var(--rd)}
 .about{max-width:700px;margin:0 auto;padding:60px 20px 20px}.about h2{font-weight:400;font-size:34px;margin:0 0 10px;color:var(--rd)}.about p{font-size:20px;margin:0 0 14px}
 </style></head><body>
-<div id="gate" data-en="tap to start sound" data-ko="눌러서 소리 켜기"></div>
+<div id="gate" data-en="tap to start sound" data-ko="눌러서 소리 켜요"></div>
 <div class="lang"><button data-l="en" class="on">EN</button><button data-l="ko">한국어</button></div>
 <section class="hero0"><img class="logo" src="img/logo_cream.png" alt="pityplanet">
 <p class="slogan" data-en="pity, but go" data-ko="pity, but go"></p>
 <p class="tag" data-en="a tiny planet, one black cat, one red sun" data-ko="작은 행성 하나, 검은 고양이 한 마리, 빨간 해 하나"></p>
 <a class="enter" href="#about" data-en="come in" data-ko="들어가기"></a></section>
 <section class="about" id="about"><h2 data-en="About" data-ko="소개"></h2>
-<p data-en="pityplanet is a tiny planet with one black cat on it. The cat's tail ends in a red reel, and that reel is the only sun there is." data-ko="pityplanet은 검은 고양이 한 마리가 사는 작은 행성이에요. 꼬리 끝의 빨간 릴이 이 행성의 하나뿐인 해예요."></p>
-<p data-en="Things on the planet make noise. Eight of them are here: found, built, or just left lying around. Four of them work on this page. Try them." data-ko="이 행성의 물건들은 소리가 나요. 여덟 개가 여기 있어요. 주워 온 것, 만든 것, 그냥 굴러다니던 것. 네 개는 이 페이지에서 직접 칠 수 있어요. 한번 쳐보세요."></p></section>
-<p class="sub" data-en="Eight things from the planet that make noise. Four of them work here." data-ko="행성에서 온 소리 나는 물건 여덟 개. 여기서 네 개는 직접 칠 수 있어요."></p>
-<nav class="tabs"><button class="tab" data-t="1"><span class="n">No.2</span> <span data-en="Ring Piano" data-ko="고리 피아노"></span></button><button class="tab" data-t="2"><span class="n">No.3</span> <span data-en="Tail Harp" data-ko="꼬리 하프"></span></button><button class="tab" data-t="3"><span class="n">No.4</span> <span data-en="Moon Drum" data-ko="달 북"></span></button><button class="tab" data-t="0"><span class="n">No.1</span> <span data-en="Sun Theremin" data-ko="해 테레민"></span></button></nav>
-<section class="panel" id="p1"><img class="hero" src="img/i2_s1.jpg" alt="">
-<div class="cap"><h2 data-en="Ring Piano" data-ko="고리 피아노"></h2><p data-en="A small planet with a ring and nine tines on top. The ring is where you hang your thumbs when they get tired." data-ko="고리 달린 작은 행성 위에 쇠막대가 아홉 개. 고리는 엄지가 지칠 때 걸어두는 데예요."></p></div>
-<div class="play"><div id="piano"></div><p class="hint" data-en="Keys A S D F G H J K L, or tap the tines." data-ko="키보드 A S D F G H J K L, 또는 막대를 눌러요."></p></div></section><section class="panel" id="p2"><img class="hero" src="img/i3_s1.jpg" alt="">
-<div class="cap"><h2 data-en="Tail Harp" data-ko="꼬리 하프"></h2><p data-en="Ten tape strings stretched inside a tail. Strum slowly. The cat feels it at the other end." data-ko="꼬리 안쪽에 테이프 줄이 열 개. 천천히 쓸어보세요. 반대쪽 끝에서 고양이가 느껴요."></p></div>
-<div class="play"><div id="harp"></div><p class="hint" data-en="Drag across the strings, or keys 1 to 0." data-ko="줄 위로 쓸어요. 키보드 1~0도 돼요."></p></div></section><section class="panel" id="p3"><img class="hero" src="img/i4_s1.jpg" alt="">
-<div class="cap"><h2 data-en="Moon Drum" data-ko="달 북"></h2><p data-en="Craters on the skin, ten triangle ears round the rim. The middle is low, the edge is high. You can also sit on it." data-ko="가죽에는 크레이터, 테두리에는 세모 귀 열 개. 가운데는 낮고 가장자리는 높아요. 위에 앉아도 돼요."></p></div>
-<div class="play"><canvas id="drum" width="640" height="420"></canvas><p class="hint" data-en="Tap the skin. Middle is low, edge is high. Space bar works too." data-ko="가죽을 두드려요. 가운데는 낮고 가장자리는 높아요. 스페이스바도 돼요."></p></div></section><section class="panel" id="p0"><img class="hero" src="img/i1_s1.jpg" alt="">
-<div class="cap"><h2 data-en="Sun Theremin" data-ko="해 테레민"></h2><p data-en="Wave a hand near the pole. The red reel is the sun, so it gets a little brighter when you come close." data-ko="막대 옆에서 손을 흔들어요. 빨간 릴이 해라서, 가까이 가면 조금 밝아져요."></p></div>
-<div class="play"><div id="thm"><div id="sun"></div></div><p class="hint" data-en="Hold and move. Left to right is pitch, up is louder." data-ko="누른 채 움직여요. 왼쪽에서 오른쪽은 음높이, 위쪽은 큰 소리."></p></div></section>
-<div class="more"><h3 data-en="The rest of the shelf" data-ko="나머지 선반"></h3><p data-en="These four are not playable yet. The cat says they are working on it." data-ko="이 네 개는 아직 칠 수 없어요. 고양이는 작업 중이라고 해요."></p><div class="grid"><figure><img loading="lazy" src="img/i5_s2.jpg"><figcaption><b data-en="Ear Horn" data-ko="귀 나팔"></b><span data-en="A triangle bell on a bent neck. It plays nothing. It only brings far sounds closer." data-ko="목이 휜 세모 나팔. 소리를 내진 않아요. 먼 소리를 가까이 데려올 뿐이에요."></span></figcaption></figure><figure><img loading="lazy" src="img/i6_s1.jpg"><figcaption><b data-en="Sun Crank" data-ko="해 크랭크"></b><span data-en="Turn the red reel and tape comes out of the slot. Nobody has found the end yet." data-ko="빨간 릴을 돌리면 틈에서 테이프가 나와요. 끝을 찾은 사람은 아직 없어요."></span></figcaption></figure><figure><img loading="lazy" src="img/i7_s2.jpg"><figcaption><b data-en="Dot Chimes" data-ko="점 종"></b><span data-en="Five hanging dots, one of them red. They are the cat's eyes, only bigger and with opinions." data-ko="매달린 점 다섯 개, 하나는 빨강. 고양이 눈인데 더 크고 할 말이 많아요."></span></figcaption></figure><figure><img loading="lazy" src="img/i8_s1.jpg"><figcaption><b data-en="Orbit Gong" data-ko="궤도 징"></b><span data-en="Hit the sun. A small lilac moon goes around once and forgets why." data-ko="해를 치면 작은 보라색 달이 한 바퀴 돌고, 왜 돌았는지는 잊어요."></span></figcaption></figure></div></div>
-<footer data-en="@pityplanet. Hand drawings by pengpt. Font: MiraeroNormal © 2016 Damheo Lee, MIT License." data-ko="@pityplanet. 손그림은 pengpt. 글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License."></footer>
+<p data-en="pityplanet is a tiny planet with one black cat on it. The cat's tail ends in a red reel, and that reel is the only sun there is." data-ko="pityplanet은 검은 고양이 한 마리가 사는 작은 행성이에요. 고양이 꼬리 끝에 달린 빨간 릴이 이 행성의 하나뿐인 해고요."></p>
+<p data-en="Things on the planet make noise. Eight of them are here: found, built, or just left lying around. All of them work on this page. Try them." data-ko="이 행성의 물건들은 전부 소리가 나요. 여덟 개를 모아 놨어요. 주워 온 것도, 만든 것도, 그냥 굴러다니던 것도 있어요. 전부 여기서 직접 쳐 볼 수 있으니 한번 만져 보세요."></p></section>
+<p class="sub" data-en="Eight things from the planet that make noise. All of them work here." data-ko="행성에서 온, 소리 나는 물건 여덟 개. 전부 여기서 쳐 볼 수 있어요."></p>
+<nav class="tabs"><button class="tab" data-t="0"><span class="n">No.1</span> <span data-en="Sun Theremin" data-ko="해 테레민"></span></button><button class="tab" data-t="1"><span class="n">No.2</span> <span data-en="Ring Piano" data-ko="고리 피아노"></span></button><button class="tab" data-t="2"><span class="n">No.3</span> <span data-en="Tail Harp" data-ko="꼬리 하프"></span></button><button class="tab" data-t="3"><span class="n">No.4</span> <span data-en="Moon Drum" data-ko="달 북"></span></button><button class="tab" data-t="4"><span class="n">No.5</span> <span data-en="Ear Horn" data-ko="귀 나팔"></span></button><button class="tab" data-t="5"><span class="n">No.6</span> <span data-en="Sun Crank" data-ko="해 크랭크"></span></button><button class="tab" data-t="6"><span class="n">No.7</span> <span data-en="Dot Chimes" data-ko="점 종"></span></button><button class="tab" data-t="7"><span class="n">No.8</span> <span data-en="Orbit Gong" data-ko="궤도 징"></span></button></nav>
+<section class="panel" id="p4"><img class="hero" src="img/i5_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Ear Horn" data-ko="귀 나팔"></h2><p data-en="A triangle bell on a bent neck. It plays nothing. It only brings far sounds closer." data-ko="목이 구부정한 세모 나팔이에요. 소리는 안 내요. 멀리 있는 소리를 가까이 끌어다 줄 뿐이에요."></p></div>
+<div class="play"><canvas id="horn" width="640" height="300"></canvas><p class="hint" data-en="Hold the horn. Far sounds come close while you do." data-ko="나팔을 꾹 누르고 있어요. 누르는 동안 먼 소리가 가까이 와요."></p></div></section><section class="panel" id="p5"><img class="hero" src="img/i6_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Sun Crank" data-ko="해 크랭크"></h2><p data-en="Turn the red reel and tape comes out of the slot. Nobody has found the end yet." data-ko="빨간 릴을 돌리면 틈에서 테이프가 슬슬 나와요. 끝까지 가 본 사람은 아직 없대요."></p></div>
+<div class="play"><canvas id="crank" width="640" height="300"></canvas><p class="hint" data-en="Drag the reel round and round. Each turn of the crank plays the next note." data-ko="릴을 잡고 빙글빙글 돌려요. 한 칸 돌 때마다 다음 음이 나와요."></p></div></section><section class="panel" id="p6"><img class="hero" src="img/i7_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Dot Chimes" data-ko="점 종"></h2><p data-en="Five hanging dots, one of them red. They are the cat's eyes, only bigger and with opinions." data-ko="매달린 점이 다섯 개고 하나는 빨개요. 고양이 눈이랑 닮았는데 훨씬 크고, 하고 싶은 말도 많아요."></p></div>
+<div class="play"><canvas id="chimes" width="640" height="320"></canvas><p class="hint" data-en="Tap a dot, or keys Q W E R T." data-ko="점을 눌러요. 키보드 Q W E R T도 돼요."></p></div></section><section class="panel" id="p7"><img class="hero" src="img/i8_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Orbit Gong" data-ko="궤도 징"></h2><p data-en="Hit the sun. A small lilac moon goes around once and forgets why." data-ko="해를 치면 작은 보라색 달이 한 바퀴 돌고, 왜 돌았는지는 곧 까먹어요."></p></div>
+<div class="play"><canvas id="gong" width="640" height="320"></canvas><p class="hint" data-en="Hit the sun. Space bar works too." data-ko="해를 눌러요. 스페이스바도 돼요."></p></div></section><section class="panel" id="p1"><img class="hero" src="img/i2_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Ring Piano" data-ko="고리 피아노"></h2><p data-en="A small planet with a ring and nine tines on top. The ring is where you hang your thumbs when they get tired." data-ko="고리 달린 작은 행성 위에 쇠막대 아홉 개. 고리는 엄지 쉴 때 걸어 두는 자리예요."></p></div>
+<div class="play"><div id="piano"></div><p class="hint" data-en="Keys A S D F G H J K L, or tap the tines." data-ko="키보드 A S D F G H J K L을 누르거나 막대를 눌러 보세요."></p></div></section><section class="panel" id="p2"><img class="hero" src="img/i3_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Tail Harp" data-ko="꼬리 하프"></h2><p data-en="Ten tape strings stretched inside a tail. Strum slowly. The cat feels it at the other end." data-ko="꼬리 속에 테이프 줄이 열 개 걸려 있어요. 살살 쓸어 보세요. 반대쪽 끝에서 고양이가 간지러워해요."></p></div>
+<div class="play"><div id="harp"></div><p class="hint" data-en="Drag across the strings, or keys 1 to 0." data-ko="줄 위를 쓱 훑어 보세요. 키보드 1~0도 돼요."></p></div></section><section class="panel" id="p3"><img class="hero" src="img/i4_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Moon Drum" data-ko="달 북"></h2><p data-en="Craters on the skin, ten triangle ears round the rim. The middle is low, the edge is high. You can also sit on it." data-ko="북 가죽엔 크레이터가 있고, 테두리엔 세모 귀가 열 개 달려 있어요. 가운데를 치면 낮은 소리, 가장자리는 높은 소리. 올라앉아도 괜찮아요."></p></div>
+<div class="play"><canvas id="drum" width="640" height="420"></canvas><p class="hint" data-en="Tap the skin. Middle is low, edge is high. Space bar works too." data-ko="가죽을 두드려요. 가운데는 낮은 소리, 가장자리는 높은 소리예요. 스페이스바도 돼요."></p></div></section><section class="panel" id="p0"><img class="hero" src="img/i1_s1.jpg" alt="">
+<div class="cap"><h2 data-en="Sun Theremin" data-ko="해 테레민"></h2><p data-en="Wave a hand near the pole. The red reel is the sun, so it gets a little brighter when you come close." data-ko="막대 가까이에서 손을 휘휘 저어 봐요. 빨간 릴은 이 행성의 해라서, 다가가면 조금 밝아져요."></p></div>
+<div class="play"><div id="thm"><div id="sun"></div></div><p class="hint" data-en="Hold and move. Left to right is pitch, up is louder." data-ko="누른 채로 움직여요. 오른쪽으로 갈수록 높은 소리, 위로 갈수록 큰 소리예요."></p></div></section>
+<footer data-en="@pityplanet. Hand drawings by pengpt. Font: MiraeroNormal © 2016 Damheo Lee, MIT License." data-ko="@pityplanet. 손그림은 pengpt가 그렸어요. 글꼴: MiraeroNormal © 2016 Damheo Lee, MIT License."></footer>
 <script>
 let L=localStorage.pl||((navigator.language||'').startsWith('ko')?'ko':'en');
 function setL(l){L=l;localStorage.pl=l;document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l))}
@@ -112,4 +120,43 @@ addEventListener('keydown',e=>{if(e.repeat||e.metaKey||e.ctrlKey)return;const k=
  if(cur==1){const i=pk.indexOf(k);if(i>=0)pn.children[i]._h()}
  else if(cur==2){const i='1234567890'.indexOf(k);if(i>=0)pluck(i)}
  else if(cur==3&&k==' '){e.preventDefault();drum(0);rip.push({x:320,y:210,t:0})}});
-</script></body></html>
+
+// bell tone
+function bell(f,len,vol){const t=AC.currentTime;[[1,1],[2.76,.5],[5.4,.25],[8.9,.12]].forEach(([m,a])=>{const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f*m;env(g,t,.004,len/(m>1?m:1)+.3,vol*a);o.connect(g);g.connect(out);o.start(t);o.stop(t+len+.5)})}
+// chimes
+const cc=document.getElementById('chimes'),cx=cc.getContext('2d'),dots=[[110,659,.8,0],[220,523,.95,0],[320,392,1.05,1],[420,587,.9,0],[530,784,.75,0]].map(d=>({x:d[0],f:d[1],r:d[2]*46,red:d[3],a:0,v:0,y:150+(Math.random()*40)}));
+const ck='qwert';
+function ringDot(i){bell(dots[i].f,3,.35);dots[i].v=.09}
+cc.onpointerdown=e=>{const b=cc.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*640,y=(e.clientY-b.top)/b.height*320;dots.forEach((d,i)=>{if(Math.hypot((x-d.x)/(d.r*.8),(y-d.y)/(d.r))<1)ringDot(i)})};
+function dc2(){cx.clearRect(0,0,640,320);cx.strokeStyle='#ece2c8';cx.lineWidth=10;cx.beginPath();cx.moveTo(20,20);cx.lineTo(620,20);cx.stroke();
+ dots.forEach(d=>{d.v+=-d.a*.012;d.v*=.985;d.a+=d.v;cx.save();cx.translate(d.x,20);cx.rotate(d.a);cx.strokeStyle='#ece2c8';cx.lineWidth=2;cx.beginPath();cx.moveTo(0,0);cx.lineTo(0,d.y-20-d.r);cx.stroke();cx.translate(0,d.y-20);
+  cx.fillStyle=d.red?'#eb1c30':'#ece2c8';cx.beginPath();cx.ellipse(0,0,d.r*.8,d.r,0,0,7);cx.fill();if(!d.red){cx.fillStyle='#111016';cx.beginPath();cx.ellipse(0,d.r*.1,d.r*.45,d.r*.5,0,0,7);cx.fill()}cx.restore()});requestAnimationFrame(dc2)}dc2();
+// gong
+const gc=document.getElementById('gong'),gx=gc.getContext('2d');let moon=null,shake=0;
+function gong(){const t=AC.currentTime;[1,1.47,2.09,2.57,3.4,4.3].forEach((m,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=92*m*(1+(Math.random()-.5)*.01);env(g,t,.01,5.5/(1+i*.5),.34/(1+i*.35));o.connect(g);g.connect(out);o.start(t);o.stop(t+6)});
+ const nb=AC.createBuffer(1,AC.sampleRate*.4,AC.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=(Math.random()*2-1)*(1-i/nd.length);const n=AC.createBufferSource();n.buffer=nb;const lp=AC.createBiquadFilter();lp.frequency.value=1800;const ng=AC.createGain();ng.gain.value=.25;n.connect(lp);lp.connect(ng);ng.connect(out);n.start(t);
+ moon={a:0,t0:performance.now()};shake=1}
+gc.onpointerdown=e=>{const b=gc.getBoundingClientRect(),x=(e.clientX-b.left)/b.width*640,y=(e.clientY-b.top)/b.height*320;if(Math.hypot(x-320,y-160)<90)gong()};
+function dg(){gx.clearRect(0,0,640,320);gx.strokeStyle='#c4b0f0';gx.lineWidth=2;gx.beginPath();gx.arc(320,160,120,0,7);gx.stroke();
+ shake*=.95;const s=Math.sin(performance.now()/20)*shake*4;gx.fillStyle='#ece2c8';gx.beginPath();gx.arc(320+s,160,84,0,7);gx.fill();gx.fillStyle='#111016';gx.beginPath();gx.arc(320+s,160,64,0,7);gx.fill();gx.fillStyle='#eb1c30';gx.beginPath();gx.arc(320+s,160,36+shake*6,0,7);gx.fill();
+ let a=-1.57;if(moon){const p=(performance.now()-moon.t0)/3200;if(p>=1){bell(1568,1.2,.12);moon=null}else a+=p*6.283}
+ const mx=320+Math.cos(a)*120,my=160+Math.sin(a)*120;gx.fillStyle='#c4b0f0';gx.beginPath();gx.arc(mx,my,14,0,7);gx.fill();requestAnimationFrame(dg)}dg();
+// crank
+const kc=document.getElementById('crank'),kx=kc.getContext('2d');let kang=0,klast=null,ktot=0,knext=0;
+const mel=[523,587,659,784,659,587,523,392,440,523,587,523,440,392,330,392].map(x=>x);
+function kpos(e){const b=kc.getBoundingClientRect();return Math.atan2((e.clientY-b.top)/b.height*300-150,(e.clientX-b.left)/b.width*640-200)}
+kc.onpointerdown=e=>{kc.setPointerCapture(e.pointerId);klast=kpos(e)};
+kc.onpointermove=e=>{if(klast===null)return;const a=kpos(e);let d=a-klast;if(d>3.14)d-=6.283;if(d<-3.14)d+=6.283;klast=a;kang+=d;if(d>0){ktot+=d;while(ktot>knext+.7){knext+=.7;kal(mel[Math.floor(knext/.7)%16]);}}};
+kc.onpointerup=()=>klast=null;
+function dk(){kx.clearRect(0,0,640,300);const L=Math.max(0,ktot)*40;kx.strokeStyle='#ece2c8';kx.lineWidth=8;kx.beginPath();kx.moveTo(250,150);for(let x=0;x<Math.min(L,380);x+=6)kx.lineTo(250+x,150+Math.sin(x/28+ktot)*18);kx.stroke();
+ kx.save();kx.translate(200,150);kx.rotate(kang);kx.fillStyle='#111016';kx.strokeStyle='#ece2c8';kx.lineWidth=6;kx.beginPath();kx.arc(0,0,70,0,7);kx.fill();kx.stroke();kx.fillStyle='#eb1c30';kx.beginPath();kx.arc(0,0,26,0,7);kx.fill();kx.fillStyle='#ece2c8';kx.fillRect(-4,-62,8,28);kx.restore();requestAnimationFrame(dk)}dk();
+// horn
+const hc=document.getElementById('horn'),hx=hc.getContext('2d');let hold=false,farF=null,far=[];
+function hornInit(){if(farF)return;const lp=AC.createBiquadFilter();lp.frequency.value=400;const g=AC.createGain();g.gain.value=.05;const dl=AC.createDelay(1);dl.delayTime.value=.28;const fb=AC.createGain();fb.gain.value=.35;lp.connect(g);g.connect(out);g.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(out);farF={lp,g}}
+setInterval(()=>{if(cur!=4||!farF)return;const f=[523,587,659,784,880,1047,392][Math.floor(Math.random()*7)],t=AC.currentTime,o=AC.createOscillator(),gg=AC.createGain();o.type='triangle';o.frequency.value=f;env(gg,t,.01,1.4,.5);o.connect(gg);gg.connect(farF.lp);o.start(t);o.stop(t+1.6);far.push({x:Math.random()*640,y:Math.random()*300,t:0})},650);
+hc.onpointerdown=e=>{hornInit();hold=true;hc.setPointerCapture(e.pointerId);farF.g.gain.setTargetAtTime(1.2,AC.currentTime,.15);farF.lp.frequency.setTargetAtTime(5000,AC.currentTime,.15)};
+hc.onpointerup=()=>{hold=false;if(farF){farF.g.gain.setTargetAtTime(.05,AC.currentTime,.3);farF.lp.frequency.setTargetAtTime(400,AC.currentTime,.3)}};
+function dh(){hx.clearRect(0,0,640,300);far=far.filter(f=>f.t<1);far.forEach(f=>{f.t+=.012;const k=hold?1:.35,x=f.x+(320-f.x)*(hold?f.t*.5:0),y=f.y+(150-f.y)*(hold?f.t*.5:0);hx.fillStyle=`rgba(196,176,240,${(1-f.t)*(hold?1:.35)})`;hx.beginPath();hx.arc(x,y,(hold?10:3)*(1-f.t*.4),0,7);hx.fill()});
+ hx.fillStyle=hold?'#fff3d8':'#ece2c8';hx.beginPath();hx.moveTo(250,60);hx.lineTo(390,60);hx.lineTo(320,230);hx.closePath();hx.fill();hx.fillStyle='#eb1c30';hx.beginPath();hx.moveTo(268,76);hx.lineTo(372,76);hx.lineTo(320,200);hx.closePath();hx.fill();requestAnimationFrame(dh)}dh();
+addEventListener('keydown',e=>{if(e.repeat)return;const k=e.key.toLowerCase();if(cur==6){const i=ck.indexOf(k);if(i>=0)ringDot(i)}if(cur==7&&k==' '){e.preventDefault();gong()}});
+</script><script src="../brand/nav.js" data-base="../"></script></body></html>
