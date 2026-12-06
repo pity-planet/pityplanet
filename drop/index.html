@@ -13,6 +13,13 @@ section{max-width:1100px;margin:0 auto;padding:40px 18px 6px;scroll-margin-top:8
 .c span{display:flex;justify-content:space-between;gap:8px;padding:7px 9px;font-size:14px}.c span i{font-style:normal;color:var(--l);font-size:12px}
 .s{display:none;margin-top:18px}.s article{max-width:860px;margin:0 auto 70px}.s h3{font-weight:400;font-size:26px;margin:0}.s h3 i{font-style:normal;color:var(--l);font-size:14px;margin-left:8px}
 .s p{margin:2px 0 12px;font-size:17px}.s img{width:100%;display:block;margin-bottom:10px;border:1px solid #2a2440;background:#000;cursor:zoom-in}.s .go{display:inline-block;border:1px solid var(--l);padding:3px 10px;text-decoration:none;font-size:14px;margin-bottom:10px}
+#pm{position:fixed;inset:0;z-index:2147483400;background:rgba(8,6,12,.99);display:none;flex-direction:column;align-items:center;padding:12px 12px 8px;overflow:auto}#pm.o{display:flex}
+#pm .row{display:flex;gap:14px;justify-content:center;align-items:flex-start;width:100%;flex:1;min-height:0}#pm .col{display:flex;flex-direction:column;align-items:center;gap:6px;max-width:48vw}#pm .row.one .col{max-width:90vw}
+#pm .col>img{max-height:68vh;max-width:100%;object-fit:contain;border:2px solid #2a2440;background:#000}#pm .th{display:flex;gap:6px}#pm .th img{height:46px;border:2px solid #2a2440;cursor:pointer;opacity:.6}#pm .th img.on{border-color:var(--r);opacity:1}
+#pm .cap{text-align:center;max-width:820px;margin:8px 0 2px}#pm .cap b{font-weight:400;font-size:22px}#pm .cap i{font-style:normal;color:var(--l);font-size:13px;margin-left:8px}#pm .cap p{margin:2px 0;font-size:15px}
+#pm .lb{font-size:12px;color:var(--l)}#pm button{position:fixed;background:var(--k);color:var(--c);border:2px solid var(--c);font:inherit;font-size:20px;padding:6px 14px;cursor:pointer;z-index:2}#pm .x{top:10px;right:10px}#pm .p{left:8px;top:45%}#pm .n{right:8px;top:45%}
+@media(max-width:760px){#pm .row{flex-direction:column;align-items:center}#pm .col{max-width:94vw}#pm .col>img{max-height:56vh}}
+.c{cursor:pointer}
 body.sc .g{display:none}body.sc .s{display:block}
 footer{max-width:1100px;margin:50px auto 40px;padding:0 18px;color:#9a93b8;font-size:12px}
 .nt{max-width:700px;margin:6px 0 0;color:var(--l);font-size:15px}</style></head><body>
@@ -21,6 +28,7 @@ footer{max-width:1100px;margin:50px auto 40px;padding:0 18px;color:#9a93b8;font-
 <section id="ins"><h2 data-en="DROP 01 instruments" data-ko="DROP 01 악기"></h2><div class="cnt" data-en="8 instruments that make sound. press play to try them" data-ko="소리가 나는 악기 8개. 눌러서 직접 쳐 볼 수 있어요"></div><p class="nt" data-en="Eight instruments: sun theremin, ring piano, tail harp, moon drum, ear horn and three more. They could not be built, but you can play each one on the instruments page." data-ko="악기 여덟 개예요. 해 테레민, 고리 피아노, 꼬리 하프, 달 북, 귀 나팔, 그리고 세 개가 더 있어요. 실제로 만들 수는 없지만 악기 페이지에서 하나씩 쳐 볼 수 있어요."></p><div class="g"></div><div class="s"></div></section>
 <section id="drop"><h2>DROP 02 first light</h2><div class="cnt" data-en="24 everyday things from the planet" data-ko="행성에서 온 일상 물건 24개"></div><p class="nt" data-en="Twenty-four everyday things like a tape measure, a keyring and a sticker sheet, with the cat on them. Each has three pictures made in 3D." data-ko="줄자, 열쇠고리, 스티커 시트 같은 일상 물건 스물네 개에 고양이를 붙였어요. 물건마다 3D로 만든 그림이 세 장씩 있어요."></p><div class="g"></div><div class="s"></div></section>
 <section id="imp"><h2 data-en="DROP 03 impossible things" data-ko="DROP 03 불가능한 것들"></h2><div class="cnt" data-en="16 things that could not be made, made anyway" data-ko="만들 수 없는 것 16개, 그래도 만들었다"></div><p class="nt" data-en="Sixteen things that cannot exist: a reel that keeps the sun, a sticker as big as a planet, a horizon for your pocket, a day in a jar, an umbrella for eclipses." data-ko="만들 수 없는 물건 열여섯 개예요. 해를 지키는 릴, 행성만 한 스티커, 주머니에 넣는 수평선, 병에 담은 하루, 일식 우산 같은 것들이에요."></p><div class="g"></div><div class="s"></div></section>
+<div id="pm" data-nolb><button class="x" aria-label="close">×</button><button class="p" aria-label="prev">‹</button><button class="n" aria-label="next">›</button><div class="row"></div><div class="cap"></div></div>
 <footer>@pityplanet. Text font: Miraero Normal, Copyright (c) 2016 Damheo Lee, MIT License. Drawings and 3D by @pityplanet.</footer>
 <script>
 var L=localStorage.pl||localStorage.pp_lang||((navigator.language||'').slice(0,2)=='ko'?'ko':'en'),V=localStorage.pp_drop_view||'sc',D=null;
@@ -28,10 +36,23 @@ var KEY={ins:'I',drop:'D',imp:'X'};
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
 function build(){if(!D)return;['ins','drop','imp'].forEach(function(k){var sec=document.getElementById(k),g=sec.querySelector('.g'),s=sec.querySelector('.s');g.innerHTML='';s.innerHTML='';
  D[k].forEach(function(it){var nm=L=='ko'?it.ko:it.en,no=KEY[k]+String(it.n).padStart(2,'0'),big=it.img[L][0];
-  var c=document.createElement('div');c.className='c';c.innerHTML='<img loading="lazy" src="'+it.thumb[L]+'" data-full="'+big+'" alt="'+esc(nm)+'"><span>'+esc(nm)+'<i>'+no+'</i></span>';g.appendChild(c);
+  var c=document.createElement('div');c.className='c';c.setAttribute('data-nolb','');c.onclick=function(){openM(k,D[k].indexOf(it))};c.innerHTML='<img loading="lazy" src="'+it.thumb[L]+'" data-full="'+big+'" alt="'+esc(nm)+'"><span>'+esc(nm)+'<i>'+no+'</i></span>';g.appendChild(c);
   var a=document.createElement('article');var cp=L=='ko'?it.cko:it.cen;
   a.innerHTML='<h3>'+esc(nm)+'<i>'+no+'</i></h3>'+(cp?'<p>'+esc(cp)+'</p>':'')+(it.link?'<a class="go" href="../instruments/">'+(L=='ko'?'직접 쳐 보기 →':'play it →')+'</a>':'')+it.img[L].map(function(u,i){return '<img loading="lazy" src="'+u+'" data-full="'+u+'" alt="'+esc(nm)+'">'}).join('');s.appendChild(a)})})}
-function setL(l){L=l;localStorage.pl=l;localStorage.pp_lang=l;document.documentElement.lang=l;
+var PM=document.getElementById('pm'),pk=null,pi=0,pj=0;
+function openM(k,i){pk=k;pi=i;pj=0;showM();PM.classList.add("o");document.body.style.overflow="hidden"}
+function showM(){var it=D[pk][pi],nm=L=='ko'?it.ko:it.en,imgs=it.img[L],po=it.poster?it.poster[L]:null,cp=L=='ko'?it.cko:it.cen;if(pj>=imgs.length)pj=0;
+ var h='<div class="col"><img src="'+imgs[pj]+'" alt="'+esc(nm)+'">'+(imgs.length>1?'<div class="th">'+imgs.map(function(u,n){return '<img src="'+u+'" data-j="'+n+'"'+(n==pj?' class="on"':'')+' alt="">'}).join('')+'</div>':'')+'</div>';
+ if(po)h+='<div class="col"><img src="'+po+'" alt="'+esc(nm)+' poster"><span class="lb">'+(L=='ko'?'포스터':'poster')+'</span></div>';
+ var r=PM.querySelector('.row');r.className='row'+(po?'':' one');r.innerHTML=h;
+ PM.querySelector('.cap').innerHTML='<b>'+esc(nm)+'</b><i>'+KEY[pk]+String(it.n).padStart(2,'0')+'</i>'+(cp?'<p>'+esc(cp)+'</p>':'')+(it.link?'<p><a href="../instruments/">'+(L=='ko'?'직접 쳐 보기 →':'play it →')+'</a></p>':'');
+ r.querySelectorAll('.th img').forEach(function(t){t.onclick=function(){pj=+t.dataset.j;showM()}})}
+function stepM(d){var n=D[pk].length;pi=(pi+d+n)%n;pj=0;showM()}
+function closeM(){PM.classList.remove("o");pk=null;document.body.style.overflow=""}
+PM.querySelector('.x').onclick=closeM;PM.querySelector('.p').onclick=function(){stepM(-1)};PM.querySelector('.n').onclick=function(){stepM(1)};
+PM.onclick=function(e){if(e.target==PM||e.target.classList.contains('row'))closeM()};
+document.addEventListener('keydown',function(e){if(!pk)return;if(e.key=='Escape')closeM();if(e.key=='ArrowLeft')stepM(-1);if(e.key=='ArrowRight')stepM(1)});
+function setL(l){L=l;localStorage.pl=l;localStorage.pp_lang=l;document.documentElement.lang=l;if(pk)showM();
  document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.dataset[l]});
  document.querySelectorAll('.bar button').forEach(function(b){b.classList.toggle('on',b.dataset.l==l)});build()}
 function setV(v){V=v;localStorage.pp_drop_view=v;document.body.classList.toggle('sc',v=='sc');document.querySelectorAll('.ctl button').forEach(function(b){b.classList.toggle('on',b.dataset.v==v)})}
