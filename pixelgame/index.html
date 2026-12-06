@@ -93,7 +93,7 @@ function catSVG(m,legs,ph){
  const dx=ph?-14:0,dy=ph?12:0;
  const tail='M350 360 C420 360 440 300 400 270 C370 250 '+(380+dx)+' '+(205+dy)+' '+(420+dx)+' '+(200+dy);
  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 112 350 352" width="'+SZ*4+'" height="'+SZ*4+'">'+
- '<path d="M150 330 C130 230 190 170 260 175 C340 180 375 250 350 330 C340 380 300 415 245 415 C190 415 160 380 150 330Z" fill="'+INK+'"/><path d="M168 232 L150 118 L242 208Z M288 208 L345 116 L364 238Z" fill="'+INK+'"/>'+E+
+ '<path d="M150 330 C130 230 190 170 260 175 C340 180 375 250 350 330 C340 380 300 415 245 415 C190 415 160 380 150 330Z" fill="'+INK+'"/><path d="M180 212 L152 122 L235 184Z M292 190 L344 120 L342 214Z" fill="'+INK+'"/>'+E+
  '<path d="'+tail+'" fill="none" stroke="'+INK+'" stroke-width="24" stroke-linecap="round"/><path d="'+tail+'" fill="none" stroke="'+CRM+'" stroke-width="5" stroke-dasharray="2 17" stroke-linecap="round"/>'+
  '<circle cx="'+(432+dx)+'" cy="'+(195+dy)+'" r="30" fill="'+INK+'" stroke="'+CRM+'" stroke-width="6"/><circle cx="'+(432+dx)+'" cy="'+(195+dy)+'" r="12" fill="'+RED+'"/>'+
  '<path d="'+L+'" stroke="'+INK+'" stroke-width="22" stroke-linecap="round"/></svg>'}
