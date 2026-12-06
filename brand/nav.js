@@ -6,7 +6,7 @@
 var s=document.currentScript,b=s.getAttribute('data-base')||'',float=s.getAttribute('data-mode')==='float';
 var abs=new URL(b||'./',document.baseURI).href,p=location.pathname.replace(/index\.html$/,'');
 var T=[
-['about/','about','소개',[['about/#bible','world bible','세계관 바이블'],['about/#cat','the cat','고양이'],['about/#zine','lookbook zine','룩북 진']]],
+['about/','about','소개',[['about/#bible','world bible','세계관 바이블'],['about/#cat','the cat','고양이'],['about/#zine','lookbook zine','룩북 진'],['instagram/','instagram','인스타']]],
 ['sketches/','sketchbook','스케치북',[]],
 ['drop/','drop','드롭',[['drop/#ins','01 instruments','01 악기'],['drop/#drop','02 first light','02 first light'],['drop/#imp','03 impossible','03 불가능한 것들']]],
 ['doodles/','doodles','낙서',[['doodles/','doodles','낙서'],['doodles/#paint','paint','칠하기'],['films/','films','영상']]],
