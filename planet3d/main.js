@@ -14,8 +14,8 @@ const rand = rng(48);
 
 /* ---------- save / language ---------- */
 let save = { found: [], visited: [], secrets: [], small: 0, lang: (navigator.language || '').startsWith('ko') ? 'ko' : 'en', mute: false };
-try { Object.assign(save, JSON.parse(localStorage.getItem('pp3d') || '{}')); } catch (e) { }
-const persist = () => { try { localStorage.setItem('pp3d', JSON.stringify(save)); } catch (e) { } };
+try { Object.assign(save, JSON.parse(localStorage.getItem('pp3d') || '{}')); const sl = localStorage.getItem('pp_lang') || new URLSearchParams(location.search).get('lang'); if (sl === 'ko' || sl === 'en') save.lang = sl; } catch (e) { }
+const persist = () => { try { localStorage.setItem('pp3d', JSON.stringify(save)); localStorage.setItem('pp_lang', save.lang); } catch (e) { } };
 let T = UI[save.lang];
 
 /* ---------- renderer ---------- */
