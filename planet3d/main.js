@@ -13,7 +13,7 @@ function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let
 const rand = rng(48);
 
 /* ---------- save / language ---------- */
-let save = { found: [], visited: [], lang: (navigator.language || '').startsWith('ko') ? 'ko' : 'en', mute: false };
+let save = { found: [], visited: [], secrets: [], small: 0, lang: (navigator.language || '').startsWith('ko') ? 'ko' : 'en', mute: false };
 try { Object.assign(save, JSON.parse(localStorage.getItem('pp3d') || '{}')); } catch (e) { }
 const persist = () => { try { localStorage.setItem('pp3d', JSON.stringify(save)); } catch (e) { } };
 let T = UI[save.lang];
@@ -34,7 +34,7 @@ function resize() {
 window.addEventListener('resize', resize); resize();
 
 /* ---------- lights, materials ---------- */
-scene.add(new THREE.HemisphereLight(0xB7AEE0, 0x241c36, 0.5));
+const hemi = new THREE.HemisphereLight(0xB7AEE0, 0x241c36, 0.5); scene.add(hemi);
 const sunLight = new THREE.DirectionalLight(0xFFF0D8, 3.4);
 sunLight.position.copy(SUN).multiplyScalar(100); scene.add(sunLight);
 
@@ -221,6 +221,7 @@ const tangent = (placeId, bearing, dist) => offsetDir(P[placeId].dir, bearing, d
     }
     trees.push(g); collide(d, 1.0);
   }
+  P.forest.keyDir = spots[keyTree];
   anim.push(t => trees.forEach((g, i) => { g.children[0].rotation.z = Math.sin(t * .9 + i) * .03; }));
 }
 // Laundry line
@@ -365,7 +366,8 @@ function updateMoon(t) {
 const player = new THREE.Group(); world.add(player);
 const catInner = new THREE.Group(); player.add(catInner);
 const cat = new THREE.Group(); catInner.add(cat);
-let tailBits = [], tailBase = [], reelG, legL, legR;
+const catEyes = [];
+let tailBits = [], tailBase = [], reelG, legL, legR, glowSpr;
 {
   // v3 master (Blender lib.py cat()): s scales Blender units, ground at z=-1.55
   const s = .62, by = 1.55 * s;
@@ -379,7 +381,7 @@ let tailBits = [], tailBase = [], reelG, legL, legR;
     geo.translate(-cx, -cy, 0);
     const e = mk(geo, INK, cat, cx, by + cy, 0, false); ol(e, 1.1, catOut);
   });
-  [[-.27, .30], [.43, .27]].forEach(([x, z]) => { const e = mk(new THREE.SphereGeometry(.095 * s * 1.3, 12, 8), basic(CREAM), cat, x * s, by + z * s, -.9 * s, false); e.scale.set(1, 1.1, .4); });
+  [[-.27, .30], [.43, .27]].forEach(([x, z]) => { const e = mk(new THREE.SphereGeometry(.095 * s * 1.3, 12, 8), basic(CREAM), cat, x * s, by + z * s, -.9 * s, false); e.scale.set(1, 1.1, .4); catEyes.push(e); });
   const mkLeg = (x0, x1) => { const g = new THREE.Group(); g.position.set(x0 * s, .55 * s, 0); cat.add(g); const dx = (x1 - x0) * s; ol(mk(new THREE.CylinderGeometry(.095 * s, .095 * s, .55 * s, 8), INK, g, dx / 2, -.275 * s, 0, false), 1.4, catOut); mk(new THREE.SphereGeometry(.095 * s, 8, 6), INK, g, dx, -.55 * s, 0, false); return g; };
   legL = mkLeg(-.40, -.44); legR = mkLeg(.32, .36);
   // tail: the Blender bezier, sampled
@@ -400,7 +402,7 @@ let tailBits = [], tailBase = [], reelG, legL, legR;
   mk(new THREE.TorusGeometry(.28, .05, 6, 16), CREAM, reelG, 0, 0, 0, false);
   mk(new THREE.CylinderGeometry(.11, .11, .16, 10).rotateX(Math.PI / 2), RED, reelG, 0, 0, 0, false);
   const glowTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); const g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,90,90,.9)'); g.addColorStop(.4, 'rgba(255,70,90,.25)'); g.addColorStop(1, 'rgba(255,70,90,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
-  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, depthWrite: false, blending: THREE.AdditiveBlending })); glow.scale.setScalar(1.1); reelG.add(glow);
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, depthWrite: false, blending: THREE.AdditiveBlending })); glow.scale.setScalar(1.1); glowSpr = glow; reelG.add(glow);
   const pl = new THREE.PointLight(0xFF6a5a, 7, 14, 2); reelG.add(pl);
 }
 // dust bunnies
@@ -427,6 +429,7 @@ setPlayer(offsetDir(P.house.dir, 1.0, 8), P.lighthouse.dir);
 const cq = pq.clone();
 const input = { x: 0, y: 0, run: false };
 let speedNow = 0, walkT = 0;
+let idleT = 0, sitK = 0, sleepK = 0, blinkT = 3, hopT = 0, windT = 0, noon = 0, locked = false, climbT = -1, extraY = 0, bellRings = 0, fallT = 22 + rand() * 15;
 
 /* ---------- products ---------- */
 const stickers = {};
@@ -480,6 +483,8 @@ const sfx = {
   pick() { tone(660, 0, .25, 'triangle'); tone(990, .09, .35, 'triangle'); tone(1320, .18, .5, 'sine', .07); },
   place() { tone(392, 0, .5, 'sine', .08); tone(523, .12, .7, 'sine', .06); },
   bell() { tone(660, 0, 1.1, 'sine', .14); tone(520, .55, 1.3, 'sine', .1); },
+  wind() { for (let i = 0; i < 7; i++) tone(300 + i * 70, i * .09, .12, 'square', .04); },
+  secret() { [392, 494, 587, 784].forEach((f, i) => tone(f, i * .1, .6, 'sine', .09)); },
   all() { [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, i * .12, .8, 'triangle', .1)); },
 };
 function unlockAudio() { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { } } if (ac && ac.state === 'suspended') ac.resume(); }
@@ -489,13 +494,13 @@ let toastTimer;
 function toast(html, ms = 3200) { const t = $('toast'); t.innerHTML = html; t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), ms); }
 const L = () => save.lang;
 const pName = p => p[L()][0];
-function updateCounts() { $('counts').innerHTML = `${T.found} <b>${save.found.length}</b>/${PRODUCTS.length} &middot; ${T.places} <b>${save.visited.length}</b>/${PLACES.length}`; }
+function updateCounts() { $('counts').innerHTML = `${T.found} <b>${save.found.length}</b>/${PRODUCTS.length} &middot; ${T.places} <b>${save.visited.length}</b>/${PLACES.length} &middot; ${T.secrets} <b>${save.secrets.length}</b>/${SECRETS.length}`; }
 function applyLang() {
   T = UI[L()]; document.documentElement.lang = L();
   $('h-tag').textContent = T.tag; $('h-line').textContent = T.heroLine; $('b-start').textContent = T.start; $('b-about').textContent = T.aboutBtn;
   $('b-lang').textContent = L() === 'en' ? '한국어' : 'English'; $('b-lang2').textContent = L() === 'en' ? '한' : 'EN';
   $('h-ctl').textContent = T.controls; $('keys').textContent = T.controls;
-  $('b-map').textContent = T.map; $('b-hint').textContent = T.hint; $('b-pocket').textContent = T.pocket + ' ' + save.found.length + '/' + PRODUCTS.length;
+  $('b-map').textContent = T.map; $('b-hint').textContent = T.hint; $('b-act').textContent = T.act; $('b-pocket').textContent = T.pocket + ' ' + save.found.length + '/' + PRODUCTS.length;
   $('p-title').textContent = T.pocket; $('m-title').textContent = T.map;
   document.querySelectorAll('[data-close]').forEach(b => b.textContent = T.close);
   $('a-body').innerHTML = '<h2>' + T.aboutTitle + '</h2>' + T.about.map(s => `<h3>${s[0]}</h3><p>${s[1]}</p>`).join('');
@@ -512,7 +517,7 @@ function buildGrid() {
 }
 function showCard(p) {
   const f = L(), pl = P[p.at];
-  $('card').innerHTML = (p.img ? `<img class="poster" src="img/p/${p.img}_${f}.jpg" alt="">` : `<img class="poster" style="padding:30px;background:#0E0B14" src="../art/objects/${p.obj}.svg" alt="">`) +
+  $('card').innerHTML = `<img class="poster" src="img/p/${p.img}_${f}.jpg" alt="" onerror="if(!this.dataset.e){this.dataset.e=1;this.src='img/p/${p.img}_en.jpg'}else{this.onerror=null;this.style.padding='30px';this.style.background='#0E0B14';this.src='../art/objects/${p.obj}.svg'}">` +
     `<div class="t"><div class="k">${KIND[p.k][f]} &middot; ${T.whereFound} ${pl[f][0]}</div><h3>${p[f][0]}</h3><p>${p[f][1]}</p></div>`;
   openL('cardL');
 }
@@ -523,6 +528,7 @@ document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => { close
 ['pocket', 'cardL', 'mapL', 'aboutL'].forEach(id => $(id).addEventListener('pointerdown', e => { if (e.target === $(id)) closeL(); }));
 $('b-pocket').onclick = () => { buildGrid(); openL('pocket'); };
 $('b-map').onclick = () => openL('mapL');
+$('b-act').onclick = () => act();
 $('b-about').onclick = () => openL('aboutL');
 $('b-lang').onclick = $('b-lang2').onclick = () => { save.lang = L() === 'en' ? 'ko' : 'en'; persist(); applyLang(); };
 $('b-snd').onclick = () => { save.mute = !save.mute; persist(); $('b-snd').style.opacity = save.mute ? .4 : 1; unlockAudio(); };
@@ -564,6 +570,7 @@ window.addEventListener('keydown', e => {
   if (e.code === 'KeyM') { $('mapL').classList.contains('hide') ? openL('mapL') : closeL(); }
   if (e.code === 'KeyP') { $('pocket').classList.contains('hide') ? (buildGrid(), openL('pocket')) : closeL(); }
   if (e.code === 'KeyH') $('b-hint').click();
+  if (e.code === 'Space' || e.code === 'KeyE') act();
   if (e.code === 'Escape') closeL();
   if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code) && mode !== 'hero') e.preventDefault();
 });
@@ -601,11 +608,113 @@ function heroCam(outPos, outQ, t) {
   const m = new THREE.Matrix4().lookAt(outPos, new THREE.Vector3(0, 21, 0), Y); outQ.setFromRotationMatrix(m);
 }
 
+
+/* ---------- life: idle poses, hidden spots, small things falling ---------- */
+const zs = [0, 1, 2].map(i => { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); x.fillStyle = '#F2EDE4'; x.font = '44px Miraero, monospace'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('z', 32, 34); const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false })); sp.scale.setScalar(.6 - i * .1); sp.visible = false; cat.add(sp); return sp; });
+const ang = (a, b) => Math.acos(Math.min(1, a.dot(b))) * R;
+const SECRETS = [
+  { id: 'key', dwell: 1.5, r: 2.8, at: () => P.forest.keyDir,
+    en: ['The key that fit', 'One of these keys fits the cat house door. The cat tried it once, then hung it back up.'], ko: ['맞는 열쇠', '이 열쇠들 중 하나가 고양이 집 문에 맞는다. 고양이는 한 번 꽂아 보고 도로 걸어 두었다.'] },
+  { id: 'sock', dwell: 3, r: 2.2, at: () => P.sock.dir,
+    en: ['Sock Hill, a Tuesday', 'There is nothing to see from up here. The cat looks anyway.'], ko: ['양말 언덕, 화요일', '여기서는 볼 게 없다. 고양이는 그래도 본다.'] },
+  { id: 'ladder', manual: true,
+    en: ['The ladder stops', 'Three meters up there is nothing else. The cat sits for a while and comes back down.'], ko: ['사다리는 여기까지', '3미터 위에는 아무것도 없다. 고양이는 잠깐 앉아 있다가 내려온다.'] },
+  { id: 'night', dwell: 7, r: 5, at: () => P.night.dir,
+    en: ['Once a year', 'The cat comes here alone. It looks up for a long time and goes home looking the same.'], ko: ['일 년에 한 번', '고양이는 여기 혼자 온다. 한참 올려다보다가 똑같은 얼굴로 집에 간다.'] },
+  { id: 'dent', dwell: 3, r: 2.4, at: () => P.dent.dir, fall: true,
+    en: ['The Dent', 'Filled in a few times and it keeps coming back. Something is on its way down.'], ko: ['움푹', '몇 번 메웠는데 자꾸 다시 생긴다. 뭔가 떨어질 것 같다.'] },
+  { id: 'bell', manual: true,
+    en: ['The echo', 'Each time it comes back a little lower. The fourth one is below what you can hear.'], ko: ['메아리', '울릴 때마다 조금씩 낮아진다. 네 번째는 들리는 소리보다 낮다.'] },
+  { id: 'puddle', dwell: 3, r: 2.6, at: () => P.puddle.dir,
+    en: ['The One Puddle', 'The cat drinks from it. It has never gone down.'], ko: ['하나뿐인 웅덩이', '고양이가 여기서 물을 마신다. 줄어든 적은 없다.'] },
+  { id: 'house', dwell: 3.5, r: 5.6, at: () => P.house.dir,
+    en: ['The doorstep', 'One thing gets left here every night. In the morning the cat acts like it has never seen it.'], ko: ['문 앞', '매일 밤 뭔가 하나가 놓인다. 아침이면 고양이는 처음 보는 척한다.'] },
+  { id: 'light', manual: true,
+    en: ['Noon on request', 'The reel turns for a moment and the whole planet gets afternoon.'], ko: ['부탁하면 한낮', '릴이 잠깐 돌고 행성 전체가 오후가 된다.'] },
+  { id: 'rock', dwell: 5, r: 4.6, at: () => P.rock.dir,
+    en: ['The loaf', 'The cat sleeps on the Warm Rock in the same shape every time, even when the rock is cold.'], ko: ['식빵', '고양이는 바위가 식어도 매번 같은 식빵 모양으로 잔다.'] },
+];
+SECRETS.forEach(s => s.t = 0);
+function unlock(id) {
+  const s = SECRETS.find(x => x.id === id); if (!s || save.secrets.includes(id)) return;
+  save.secrets.push(id); persist(); updateCounts(); hopT = .001; sfx.secret();
+  toast(`<small>${T.secret} ${save.secrets.length}/${SECRETS.length}</small>${s[L()][0]}<small>${s[L()][1]}</small>`, 7500);
+  if (s.fall) setTimeout(() => spawnFall(ppos.clone().normalize()), 1800);
+  if (id === 'night') for (let i = 0; i < 3; i++) setTimeout(() => burst(ppos.clone().normalize().multiplyScalar(R + 14 + i * 2)), 400 + i * 700);
+}
+const SMALL = [
+  { en: ['A button', 'One button. It does not match the others.'], ko: ['단추', '단추 하나. 다른 것들과 안 맞는다.'], geo: () => new THREE.CylinderGeometry(.4, .4, .12, 12), col: CREAM },
+  { en: ['A spoon', 'Just a spoon. The cat likes it.'], ko: ['숟가락', '그냥 숟가락이다. 고양이가 좋아한다.'], geo: () => new THREE.CapsuleGeometry(.12, .9, 3, 6), col: 0xd8d2c4 },
+  { en: ['Half a stamp', 'The other half has never been found.'], ko: ['반쪽 우표', '나머지 반쪽은 아직 못 찾았다.'], geo: () => new THREE.BoxGeometry(.7, .06, .5), col: LILAC },
+  { en: ['One sock', 'The pair is somewhere else.'], ko: ['양말 한 짝', '짝은 다른 데 있다.'], geo: () => new THREE.CapsuleGeometry(.25, .8, 3, 6), col: 0x8a8795 },
+  { en: ['A key', 'A great many keys here, and one lock.'], ko: ['열쇠', '열쇠는 아주 많은데 자물쇠는 하나뿐이다.'], geo: () => new THREE.BoxGeometry(.18, .06, .9), col: CREAM },
+];
+const smalls = [];
+function spawnFall(near) {
+  if (smalls.length >= 3) return;
+  const d = offsetDir(near, rand() * 6.28, 7 + rand() * 7), def = SMALL[Math.floor(rand() * SMALL.length)];
+  const mesh = mk(def.geo(), def.col, null, 0, 0, 0, true); world.add(mesh);
+  smalls.push({ mesh, d, def, y: 28, vy: 0, landed: false, q: new THREE.Quaternion().setFromAxisAngle(Y, rand() * 6) });
+  toast(`<small>${T.falling}</small>`, 2400);
+}
+let climbHold = false;
+function act() {
+  if (mode !== 'play' || paused || locked) return; unlockAudio();
+  const dir = ppos.clone().normalize();
+  if (ang(dir, P.ladder.dir) < 3.4) { locked = true; climbT = 0; climbHold = false; sfx.wind(); return; }
+  hopT = .001; windT = 1.8; sfx.wind();
+  if (ang(dir, P.lighthouse.dir) < 8) { noon = 7; windT = 3.2; setTimeout(() => unlock('light'), 1500); } else noon = Math.max(noon, 2.5);
+}
+function life(dt, t, dir) {
+  const moving = Math.abs(speedNow) > .4 || Math.abs(input.x) > .1 || keys.ArrowLeft || keys.ArrowRight || keys.KeyA || keys.KeyD;
+  if (moving || locked) idleT = 0; else idleT += dt;
+  const rockNear = ang(dir, P.rock.dir) < 5;
+  sitK += ((idleT > 4 ? 1 : 0) - sitK) * Math.min(1, dt * 3);
+  sleepK += (((idleT > 14 || (rockNear && idleT > 3)) ? 1 : 0) - sleepK) * Math.min(1, dt * 2);
+  cat.scale.set(1 + .05 * sitK + .08 * sleepK, 1 - .1 * sitK - .12 * sleepK, 1 + .05 * sitK + .08 * sleepK);
+  blinkT -= dt; const bl = blinkT < 0 && blinkT > -.14 ? .1 : 1; if (blinkT < -.14) blinkT = 2.5 + rand() * 3;
+  catEyes.forEach(e => e.scale.y = 1.1 * Math.max(.08, Math.min(bl, 1 - sleepK)));
+  zs.forEach((z, i) => { z.visible = sleepK > .5; const k = ((t * .4 + i / 3) % 1); z.position.set(.5 + k * .5, 2.2 + k * 1.2, 0); z.material.opacity = 1 - k; });
+  // hop
+  if (hopT > 0) { hopT += dt / .5; if (hopT >= 1) hopT = 0; }
+  let y = hopT > 0 ? Math.sin(Math.PI * hopT) * .9 : 0;
+  // climb
+  if (climbT >= 0) {
+    climbT += dt; const H = 4.6;
+    let k = climbT < 1.8 ? climbT / 1.8 : climbT < 4.4 ? 1 : 1 - (climbT - 4.4) / .8;
+    k = Math.max(0, Math.min(1, k)); y += H * (k * k * (3 - 2 * k)); sitK = climbT > 1.9 && climbT < 4.4 ? 1 : sitK;
+    if (climbT > 2 && !climbHold) { climbHold = true; unlock('ladder'); }
+    if (climbT > 5.2) { climbT = -1; locked = false; hopT = .001; }
+  }
+  extraY = y;
+  // wind / noon
+  if (windT > 0) windT -= dt;
+  if (noon > 0) noon = Math.max(0, noon - dt);
+  const nk = Math.min(1, noon);
+  sunLight.intensity = 3.4 + nk * 3; hemi.intensity = .5 + nk * .6;
+  // dwell spots
+  if (mode === 'play') SECRETS.forEach(s => {
+    if (s.manual || save.secrets.includes(s.id)) return;
+    if (!moving && ang(dir, s.at()) < s.r) { s.t += dt; if (s.t >= s.dwell) unlock(s.id); } else s.t = 0;
+  });
+  // falling small things
+  if (mode === 'play' && !paused) { fallT -= dt; if (fallT <= 0) { fallT = 40 + rand() * 40; spawnFall(dir); } }
+  for (let i = smalls.length - 1; i >= 0; i--) {
+    const s = smalls[i];
+    if (!s.landed) { s.vy += 26 * dt; s.y -= s.vy * dt; if (s.y <= .4) { s.y = .4; s.landed = true; burst(s.d.clone().multiplyScalar(R + 1)); tone(130, 0, .25, 'sine', .2); } }
+    placeOn(s.mesh, s.d, 0, heightAt(s.d) + s.y); s.mesh.quaternion.multiply(s.q);
+    if (s.landed && ang(dir, s.d) < 1.9 && mode === 'play') {
+      world.remove(s.mesh); smalls.splice(i, 1); save.small = (save.small || 0) + 1; persist(); hopT = .001; sfx.pick();
+      toast(`<small>${T.smallFound} ${save.small}</small>${s.def[L()][0]}<small>${s.def[L()][1]}</small>`, 4200);
+    }
+  }
+}
+
 /* ---------- update ---------- */
 const tmp = new THREE.Vector3(), tmp2 = new THREE.Vector3(), qtmp = new THREE.Quaternion();
 function step(dt, t) {
   // movement
-  if (mode === 'play' && !paused) {
+  if (mode === 'play' && !paused && !locked) {
     let tx = input.x, ty = -input.y;
     if (keys.ArrowLeft || keys.KeyA) tx -= 1; if (keys.ArrowRight || keys.KeyD) tx += 1;
     if (keys.ArrowUp || keys.KeyW) ty += 1; if (keys.ArrowDown || keys.KeyS) ty -= 1;
@@ -633,7 +742,8 @@ function step(dt, t) {
   const dir = ppos.clone().normalize();
   const hgt = heightAt(dir);
   player.position.copy(ppos); player.quaternion.copy(pq);
-  catInner.position.y = hgt + Math.abs(Math.sin(walkT)) * .12 * Math.min(1, Math.abs(speedNow));
+  life(dt, t, dir);
+  catInner.position.y = hgt + Math.abs(Math.sin(walkT)) * .12 * Math.min(1, Math.abs(speedNow)) + extraY;
   cat.rotation.z = Math.sin(walkT) * .06 * Math.min(1, Math.abs(speedNow) / 4);
   const sw = Math.sin(walkT) * .7 * Math.min(1, Math.abs(speedNow) / 3);
   legL.rotation.x = sw; legR.rotation.x = -sw;
@@ -644,7 +754,7 @@ function step(dt, t) {
     const f = i / (n - 1), p = tailBase[i];
     b.position.set(p[0] * ts + Math.sin(t * 2 - f * 3) * .05 * f * (1 + moving), (p[1] + 1.55) * ts, .1 * ts + Math.sin(t * 2.2 - f * 3) * .12 * f);
   });
-  reelG.position.set(1.8 * ts + 0.04, 2.55 * ts, .1 * ts + Math.sin(t * 2.2 - 3) * .12); reelG.rotation.y = 0; reelG.scale.setScalar(.7); reelG.children[0].rotation.z += dt * (1 + moving * 6);
+  reelG.position.set(1.8 * ts + 0.04, 2.55 * ts, .1 * ts + Math.sin(t * 2.2 - 3) * .12); reelG.rotation.y = 0; reelG.scale.setScalar(.7); reelG.children[0].rotation.z += dt * (1 + moving * 6 + (windT > 0 ? 28 : 0)); glowSpr.scale.setScalar(1.1 + Math.min(1, windT) * 1.6 + noon * .15);
   // bunnies: follow trail
   if (!trail.length || trail[0].distanceTo(dir) * R > .45) { trail.unshift(dir.clone()); if (trail.length > 60) trail.pop(); }
   bunnies.forEach((b, i) => {
@@ -669,7 +779,7 @@ function step(dt, t) {
   // bell post
   if (!bellPost.userData.cd) bellPost.userData.cd = 0; bellPost.userData.cd -= dt;
   const db = Math.acos(Math.min(1, dir.dot(P.bell.dir))) * R;
-  if (db < 3 && bellPost.userData.cd <= 0 && mode === 'play') { bellPost.userData.cd = 4; bellPost.userData.sw = 1; sfx.bell(); }
+  if (db < 3 && bellPost.userData.cd <= 0 && mode === 'play') { bellPost.userData.cd = 4; bellPost.userData.sw = 1; sfx.bell(); bellRings++; if (bellRings === 4) unlock('bell'); }
   bellPost.userData.sw = (bellPost.userData.sw || 0) * Math.pow(.4, dt); bellPost.rotation.z = Math.sin(t * 14) * .5 * bellPost.userData.sw;
   // products
   items.forEach(it => {
@@ -703,7 +813,7 @@ function step(dt, t) {
 }
 let moonT = 0;
 function collect(it) {
-  it.got = true; it.g.visible = false; save.found.push(it.p.id); persist(); updateCounts(); sfx.pick();
+  hopT = .001; it.got = true; it.g.visible = false; save.found.push(it.p.id); persist(); updateCounts(); sfx.pick();
   $('b-pocket').textContent = T.pocket + ' ' + save.found.length + '/' + PRODUCTS.length;
   toast(`<small>${T.foundIt} ${save.found.length}/${PRODUCTS.length}</small>${it.p[L()][0]}<small>${it.p[L()][1]}</small>`, 4800);
   burst(it.g.position.clone().multiplyScalar(1 + 2.3 / R));
@@ -742,5 +852,6 @@ window.__pp = {
   get mode() { return mode; }, save, items, P, PLACES, PRODUCTS, colliders,
   teleport(dir) { setPlayer(dir, P.lighthouse.dir); cq.copy(pq); trail.length = 0; },
   tpPlace(id) { const d = P[id].dir.clone(); setPlayer(offsetDir(d, 1, 4), d); cq.copy(pq); },
+  tpAt(id, dist) { const d = P[id].dir.clone(); setPlayer(offsetDir(d, 1, dist), d); cq.copy(pq); },
   setMode, camOff, info: () => JSON.stringify(renderer.info.render), input, keys, get pos() { return ppos.clone(); }, fps: () => 1 / Math.max(1e-3, fpsAcc / Math.max(1, fpsN)),
 };
