@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>pityplanet webtoon</title>
+<style>
+@font-face{font-family:Mira;src:url(MiraeroNormal.woff2) format("woff2")}
+:root{--ink:#0E0B14;--cream:#F2EDE4;--red:#FF3B4E;--lil:#B5ADDF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Mira,sans-serif;font-size:18px;line-height:1.5}
+a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:3px solid var(--ink);display:flex;align-items:center;gap:14px;padding:10px 16px}
+header .brand,.btn,button{white-space:nowrap}header .brand{font-size:20px;text-decoration:none}body{word-break:keep-all}#home h1{font-size:34px}
+header .sp{flex:1}
+button,.btn{font:inherit;background:var(--cream);border:3px solid var(--ink);padding:4px 14px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-block}
+button:hover,.btn:hover{background:var(--lil)}
+#bar{position:fixed;left:0;top:0;height:5px;background:var(--red);width:0;z-index:9}
+.ko{display:none}html[lang=ko] .ko{display:inline}html[lang=ko] .en{display:none}
+#home{max-width:760px;margin:0 auto;padding:40px 18px 80px}
+#home h1{font-size:44px;margin:0 0 6px}
+.eps{display:grid;gap:16px;margin-top:30px}
+.ep{display:flex;gap:16px;align-items:center;border:4px solid var(--ink);padding:10px;text-decoration:none;background:#fff8}
+.ep:hover{background:var(--lil)}
+.ep img{width:120px;height:auto;border:3px solid var(--ink);flex:none}
+.ep b{font-size:26px;display:block;font-weight:normal}
+#reader{display:none}
+#strip{width:100%;max-width:800px;margin:0 auto}
+#strip img{display:block;width:100%;height:auto;margin:0 auto}
+#strip img+img{margin-top:34px}
+.nav{max-width:800px;margin:0 auto;padding:40px 18px 20px;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+footer{max-width:800px;margin:0 auto;padding:10px 18px 60px;font-size:14px;opacity:.75}
+</style></head><body>
+<div id="bar"></div>
+<header><a class="brand" href="./" id="hb">pityplanet <span class="en">webtoon</span><span class="ko">웹툰</span></a><span class="sp"></span><a class="btn" href="../"><span class="en">site</span><span class="ko">사이트</span></a><button id="lg" type="button">한국어</button></header>
+<section id="home">
+<h1><span class="en">A black cat, a tiny planet.</span><span class="ko">검은 고양이와 작은 행성.</span></h1>
+<p><span class="en">Three short episodes to scroll down. Hardly any words. By @pityplanet.</span><span class="ko">내려서 보는 짧은 에피소드 세 편. 글은 거의 없어요. @pityplanet 그림.</span></p>
+<div class="eps" id="eps"></div>
+</section>
+<section id="reader"><div id="strip"></div><div class="nav"><a class="btn" id="prev" href="#"></a><a class="btn" id="top" href="./"><span class="en">all episodes</span><span class="ko">목록</span></a><a class="btn" id="next" href="#"></a></div></section>
+<footer>© @pityplanet · <span class="en">Text set in Miraero Normal (MIT License, Damheo Lee).</span><span class="ko">글꼴: 미래로 Normal (MIT 라이선스, Damheo Lee).</span> <a href="../fonts/LICENSE-MiraeroNormal.txt">license</a></footer>
+<script>
+var EP=[{n:19,en:"Winding",ko:"태엽 감기"},{n:19,en:"Static",ko:"지직 비"},{n:20,en:"Late",ko:"늦잠"}];
+var lang=(function(){try{var s=localStorage.getItem("pp_lang");if(s)return s}catch(e){}return(navigator.language||"").slice(0,2)=="ko"?"ko":"en"})();
+if(/[?&]lang=(en|ko)/.test(location.search))lang=RegExp.$1;
+function pad(i){return(i<10?"0":"")+i}
+function setLang(l){lang=l;try{localStorage.setItem("pp_lang",l)}catch(e){}document.documentElement.lang=l;document.getElementById("lg").textContent=l=="en"?"한국어":"English";render()}
+function render(){
+ var m=location.hash.match(/#ep(\d)/),home=document.getElementById("home"),rd=document.getElementById("reader");
+ if(!m){home.style.display="";rd.style.display="none";document.title="pityplanet webtoon";
+  document.getElementById("eps").innerHTML=EP.map(function(e,i){return '<a class="ep" href="#ep'+(i+1)+'"><img src="ep'+(i+1)+'/'+lang+'/01.webp" alt=""><span><b>'+(lang=="en"?"episode ":"")+(i+1)+(lang=="en"?"":"화")+" · "+e[lang]+"</b>"+(lang=="en"?"scroll down":"아래로 내려 보기")+"</span></a>"}).join("");return}
+ var k=+m[1],e=EP[k-1];if(!e)return;home.style.display="none";rd.style.display="block";window.scrollTo(0,0);
+ document.title=e[lang]+" · pityplanet webtoon";
+ var h="";for(var i=1;i<=e.n;i++)h+='<img loading="'+(i<4?"eager":"lazy")+'" src="ep'+k+"/"+lang+"/"+pad(i)+'.webp" alt="'+e[lang]+" "+i+'">';
+ document.getElementById("strip").innerHTML=h;
+ var p=document.getElementById("prev"),n=document.getElementById("next");
+ p.style.visibility=k>1?"visible":"hidden";p.href="#ep"+(k-1);p.textContent=lang=="en"?"← previous":"← 이전 화";
+ n.style.visibility=k<EP.length?"visible":"hidden";n.href="#ep"+(k+1);n.textContent=lang=="en"?"next →":"다음 화 →";
+}
+document.getElementById("lg").onclick=function(){setLang(lang=="en"?"ko":"en")};
+window.addEventListener("hashchange",render);
+window.addEventListener("scroll",function(){var d=document.documentElement,h=d.scrollHeight-innerHeight;document.getElementById("bar").style.width=(h>0?scrollY/h*100:0)+"%"});
+setLang(lang);
+</script></body></html>
