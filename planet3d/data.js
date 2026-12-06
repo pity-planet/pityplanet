@@ -243,9 +243,9 @@ export const RES = {
 };
 
 export const KIND = {
-  d: { en: 'Drop 01', ko: '드롭 01' },
-  v: { en: 'Impossible', ko: '불가능 상품' },
-  i: { en: 'Instrument', ko: '악기' },
+  d: { en: 'Drop 02', ko: '드롭 02' },
+  v: { en: 'Drop 03 impossible', ko: '드롭 03 불가능 상품' },
+  i: { en: 'Drop 01 instrument', ko: '드롭 01 악기' },
 };
 
 export const UI = {
