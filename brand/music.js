@@ -12,18 +12,18 @@ document.head.appendChild(css);
 var bt=document.createElement('button');bt.id='ppmus';bt.type='button';bt.textContent='♪';document.body.appendChild(bt);
 var hint=document.createElement('div');hint.id='ppmh';
 function label(){var ko=lang()==='ko';bt.setAttribute('aria-label',muted?(ko?'음악 켜기':'music on'):(ko?'음악 끄기':'music off'));bt.title=bt.getAttribute('aria-label');hint.textContent=ko?'아무 데나 누르면 음악이 나와요':'tap anywhere for music'}
-function paint(){bt.classList.toggle('m',muted);bt.classList.toggle('w',!muted&&!started);label()}
+function paint(){bt.classList.toggle('m',muted);label()}
 paint();
-if(!muted){document.body.appendChild(hint);setTimeout(function(){hint.style.opacity='0'},6000);setTimeout(function(){hint.remove()},6600)}
 function pos(){return ctx&&started&&buf?((off+(ctx.currentTime-t0))%buf.duration):parseFloat(get('pp_music_pos')||'0')}
 function save(){if(started&&buf)set('pp_music_pos',pos().toFixed(2))}
 setInterval(save,1500);addEventListener('pagehide',save);
-function play(){if(started||!buf||muted)return;src=ctx.createBufferSource();src.buffer=buf;src.loop=true;src.connect(gain);off=parseFloat(get('pp_music_pos')||'0')%buf.duration||0;t0=ctx.currentTime;src.start(0,off);started=true;gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(0,ctx.currentTime);gain.gain.linearRampToValueAtTime(.32,ctx.currentTime+2.5);hint.remove();paint()}
+function play(){if(started||!buf||muted)return;src=ctx.createBufferSource();src.buffer=buf;src.loop=true;src.connect(gain);off=parseFloat(get('pp_music_pos')||'0')%buf.duration||0;t0=ctx.currentTime;src.start(0,off);started=true;gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(0,ctx.currentTime);gain.gain.linearRampToValueAtTime(.32,ctx.currentTime+.6);hint.remove();paint()}
 function boot(){if(ctx||muted){return}ctx=new AC();gain=ctx.createGain();gain.gain.value=0;gain.connect(ctx.destination);
  if(ctx.state==='suspended')ctx.resume();
  if(!loading){loading=true;fetch(URL_).then(function(r){return r.arrayBuffer()}).then(function(a){return new Promise(function(res,rej){ctx.decodeAudioData(a,res,rej)})}).then(function(b){buf=b;play()}).catch(function(){})}}
 function gesture(){if(muted)return;if(!ctx)boot();else if(ctx.state==='suspended')ctx.resume();if(buf&&!started)play()}
-['pointerdown','keydown','touchend'].forEach(function(ev){addEventListener(ev,function(e){if(e.target===bt)return;gesture()},{passive:true,capture:true})});
+['pointerdown','pointermove','mousemove','keydown','touchstart','touchend','wheel','scroll','click'].forEach(function(ev){addEventListener(ev,function(e){if(e.target===bt)return;gesture()},{passive:true,capture:true})});
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',gesture);else gesture();
 bt.addEventListener('click',function(e){e.stopPropagation();
  if(muted){muted=false;set('pp_music','on');ctx?(ctx.state==='suspended'&&ctx.resume(),buf&&!started?play():(gain.gain.cancelScheduledValues(ctx.currentTime),gain.gain.linearRampToValueAtTime(.32,ctx.currentTime+.8))):boot();paint()}
  else{muted=true;set('pp_music','off');if(gain){gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.linearRampToValueAtTime(0,ctx.currentTime+.5)}paint()}});
