@@ -7,4 +7,5 @@
 - 엽서 PNG 저장, 본 엔딩·방명록은 localStorage(`pp_escape_v2`). 방명록 "보내기"는 GitHub issue 링크.
 - 고양이 그림: `art/cat_<mood>.png` (dot, wide, happy, sleepy, sad, side) = pengpt 손그림이 자동 적용됨. 방 안의 작은 고양이/물건은 코드로 그린 픽셀.
 - 번역: 소스 문장은 한국어, 영어는 index.html 안의 `EN` 사전. 문장을 고치면 사전도 같이 고칠 것.
-- 글꼴: Miraero Normal © 2016 Damheo Lee, MIT License. 사이트 공용 `../fonts/MiraeroNormal.woff2`, 라이선스 전문 `../fonts/LICENSE-MiraeroNormal.txt`, 화면 하단에도 크레딧 표기. 손글씨가 아닌 글자는 모두 이 글꼴.
+- 글꼴: Miraero Normal © 2016 Damheo Lee, MIT License. `fonts/MiraeroNormal-subset.woff2`(게임 글자+KS X 1001 한글만 부분 추출), 라이선스 전문 `fonts/LICENSE-Miraero.txt`, 화면 하단에도 크레딧 표기. 손글씨가 아닌 글자는 모두 이 글꼴.
+- 12/6 업데이트: 퍼즐 보강(가짜 테이프 조각 3개, 다이얼 손잡이·라디오 건전지 찾기, 신호 4라운드), 제한 15분, pengpt 사물 낙서 22종을 `art/doodles/` 에서 방마다 배치(벽 낙서 조사), 확정 로고(`../assets/logo/`)를 타이틀과 엽서에 사용, 제작자 표기 @pityplanet.
