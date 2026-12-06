@@ -2,49 +2,42 @@
 <style>@font-face{font-family:'Miraero';src:url(../fonts/MiraeroNormal.woff2) format('woff2');font-display:block}
 :root{--k:#0E0B14;--c:#F2EDE4;--r:#FF3B4E;--l:#B7AEE0}
 *{box-sizing:border-box}html,body{margin:0;background:var(--k);color:var(--c);font:16px/1.6 'Miraero',monospace}
-a{color:var(--l)}header{max-width:1000px;margin:0 auto;padding:28px 18px 8px}header img.logo{height:130px;display:block}
-.sub{color:var(--l);margin:6px 0 0}.note{color:#9a93b8;font-size:13px}
-nav.idx{max-width:1000px;margin:10px auto;padding:0 18px;display:flex;flex-wrap:wrap;gap:6px}nav.idx a{border:1px solid var(--l);padding:3px 9px;text-decoration:none;font-size:14px}
-.sec{max-width:1000px;margin:0 auto;padding:46px 18px 10px;border-top:1px dashed #3a3358}
-.dd{position:absolute;right:18px;top:30px;height:110px;opacity:.9}.sec{position:relative}.dr{display:flex;gap:14px;margin-top:14px;flex-wrap:wrap}.dr img{height:84px;opacity:.85}.sec h2{font-size:30px;margin:0 0 4px;font-weight:400}.no{color:var(--l);font-size:14px}
-.cp{font-size:18px;margin:6px 0 14px;max-width:640px}.main{width:100%;display:block;border:1px solid #2a2440;background:#000}
-.th{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}.th img{height:74px;border:2px solid #2a2440;cursor:pointer;opacity:.65}.th img.on{border-color:var(--r);opacity:1}
-.grp{max-width:1000px;margin:34px auto 0;padding:0 18px;color:var(--r);font-size:15px;letter-spacing:.1em}
-footer{max-width:1000px;margin:60px auto 40px;padding:0 18px;color:#9a93b8;font-size:12px}
-#lg{position:fixed;right:10px;top:10px;z-index:9;font:13px 'Miraero',monospace;background:var(--k);color:var(--c);border:1px solid var(--l);padding:5px 9px;cursor:pointer}
+a{color:var(--l)}header{max-width:1100px;margin:0 auto;padding:34px 18px 6px}header img{height:110px;display:block}
+.sub{color:var(--l);margin:8px 0 0;max-width:640px}
+.bar{position:fixed;top:10px;right:10px;z-index:5;display:flex;gap:6px}.bar button{background:var(--k);color:var(--c);border:2px solid var(--c);font:inherit;padding:4px 12px;cursor:pointer}.bar button.on{background:var(--c);color:var(--k)}
+.ctl{max-width:1100px;margin:14px auto 0;padding:0 18px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.ctl a{border:1px solid var(--l);padding:3px 10px;text-decoration:none;font-size:14px}.ctl .sp{flex:1}
+.ctl button{background:none;color:var(--c);border:2px solid var(--c);font:inherit;font-size:14px;padding:3px 12px;cursor:pointer}.ctl button.on{background:var(--c);color:var(--k)}
+section{max-width:1100px;margin:0 auto;padding:40px 18px 6px;scroll-margin-top:8px}section h2{font-weight:400;font-size:30px;margin:0 0 4px}.cnt{color:var(--l);font-size:14px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;margin-top:16px}
+.c{border:2px solid #2a2440;background:#14101e}.c img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover;background:#000;cursor:zoom-in}
+.c span{display:flex;justify-content:space-between;gap:8px;padding:7px 9px;font-size:14px}.c span i{font-style:normal;color:var(--l);font-size:12px}
+.s{display:none;margin-top:18px}.s article{max-width:860px;margin:0 auto 70px}.s h3{font-weight:400;font-size:26px;margin:0}.s h3 i{font-style:normal;color:var(--l);font-size:14px;margin-left:8px}
+.s p{margin:2px 0 12px;font-size:17px}.s img{width:100%;display:block;margin-bottom:10px;border:1px solid #2a2440;background:#000;cursor:zoom-in}.s .go{display:inline-block;border:1px solid var(--l);padding:3px 10px;text-decoration:none;font-size:14px;margin-bottom:10px}
+body.sc .g{display:none}body.sc .s{display:block}
+footer{max-width:1100px;margin:50px auto 40px;padding:0 18px;color:#9a93b8;font-size:12px}
 </style></head><body>
-<button id="lg"></button>
-<header><a href="../"><img class="logo" src="../assets/logo/logo_cream_transparent.png" alt="pityplanet"></a><div class="sub" id="t1"></div><div class="note" id="t2"></div></header>
-<nav class="idx" id="idx"></nav><div id="list"></div>
-<footer id="ft"></footer>
+<div class="bar"><button data-l="en">EN</button><button data-l="ko">한국어</button></div>
+<header><a href="../"><img src="../assets/logo/logo_cream_transparent.png" alt="pityplanet"></a><p class="sub" data-en="things that do not exist yet. every one has the cat on it. no prices, nothing to buy. scroll down, or switch to grid." data-ko="아직 세상에 없는 물건들. 전부 고양이가 붙어 있다. 가격도 구매도 없다. 쭉 내려 보거나 격자로 바꿔 보세요."></p></header>
+<div class="ctl"><a href="#ins" data-en="01 instruments" data-ko="01 악기"></a><a href="#drop" data-en="02 first light" data-ko="02 first light"></a><a href="#imp" data-en="03 impossible" data-ko="03 불가능한 것들"></a><span class="sp"></span><button data-v="sc" data-en="scroll" data-ko="스크롤"></button><button data-v="gr" data-en="grid" data-ko="격자"></button></div>
+<section id="ins"><h2 data-en="DROP 01 instruments" data-ko="DROP 01 악기"></h2><div class="cnt" data-en="8 instruments that make sound. press play to try them" data-ko="소리가 나는 악기 8개. 눌러서 직접 쳐 볼 수 있어요"></div><div class="g"></div><div class="s"></div></section>
+<section id="drop"><h2>DROP 02 first light</h2><div class="cnt" data-en="24 everyday things from the planet" data-ko="행성에서 온 일상 물건 24개"></div><div class="g"></div><div class="s"></div></section>
+<section id="imp"><h2 data-en="DROP 03 impossible things" data-ko="DROP 03 불가능한 것들"></h2><div class="cnt" data-en="16 things that could not be made, made anyway" data-ko="만들 수 없는 것 16개, 그래도 만들었다"></div><div class="g"></div><div class="s"></div></section>
+<footer>@pityplanet. Text font: Miraero Normal, Copyright (c) 2016 Damheo Lee, MIT License. Hand drawings: pengpt-style strokes. 3D: Blender.</footer>
 <script>
-var LANG=localStorage.getItem("pp_lang")||((navigator.language||"").slice(0,2)=="ko"?"ko":"en");
-var UI={en:{t1:"drop / things that do not exist (yet)",t2:"No prices. No buy button. These products are imagined, rendered in 3D, and kept here anyway.",g1:"DROP 01 / first light",g2:"EXTRA / small impossible objects",f:"pityplanet is an independent imaginary brand. Nothing here is for sale. Made by @pityplanet. Font: MiraeroNormal (c) 2016 Damheo Lee, MIT License.",shots:["render","spec sheet"],home:"back to the planet"},
-ko:{t1:"드롭 / 아직 없는 물건들",t2:"가격도 구매 버튼도 없어요. 상상해서 3D로 그려 여기 모아 뒀어요.",g1:"DROP 01 / first light",g2:"EXTRA / 작고 불가능한 물건",f:"pityplanet은 지어낸 브랜드예요. 여기 있는 건 팔지 않아요. 만든 이 @pityplanet. 글꼴: MiraeroNormal (c) 2016 Damheo Lee, MIT License.",shots:["렌더","스펙 시트"],home:"행성으로 돌아가기"}};
-var OB=["accordion_2", "airplane_1", "alien_3", "ambulance_2", "anchor_1", "ant_3", "apple_2", "arrow_2", "axe_2", "azalea_11", "backpack_3", "bag_1", "balloon_3", "banana_2", "banjo_1", "barn_1", "basketball_3", "bat_1", "battery_2", "bear_1", "bed_1", "bee_3", "bell_1", "bench_12", "bench_3", "bicycle_1", "bicycle_10", "bird_on_wire_7", "book_1", "book_3", "boombox_1", "boot_1", "bottle_3", "bowl_2", "branch_3", "bread_1", "bridge_2", "broom_1", "bucket_3", "bus_1", "bush_3", "butterfly_1", "cactus_1", "camel_2", "camera_6", "campfire_1", "candle_2", "candy_1", "carrot_3", "cassette_tape_12", "castle_1", "cello_1", "chicken_1", "city_skyline_6", "cloud_6", "coffee_cup_1", "crescent_moon_2", "cx_band_5", "cx_bike_lamp_4", "cx_bird_wire_city_5", "cx_cafe_4", "cx_city_night_2", "cx_ducks_pond_6", "cx_fireworks_city_5", "cx_fish_bowl_5", "cx_garden_5", "cx_mountain_village_8", "cx_picnic_5", "cx_tiger_forest_7", "daisy_1", "deer_3", "dice_2", "dinosaur_2", "dog_1", "doll_3", "dolphin_1", "donut_3", "door_1", "dragon_1", "drum_3", "duck_12", "eagle_3", "egg_1", "elephant_3", "envelope_3", "eye_3", "face_1", "fan_3", "fence_3", "fireworks_8", "fish_7", "flag_3", "flashlight_1", "flute_2", "foot_1", "football_3", "fork_3", "fountain_2", "fox_3", "frog_2", "gate_1", "ghost_1", "ginkgo_leaf_11", "gj_azalea_branch_7", "gj_baseball_7", "gj_crane_4", "gj_deer_4", "gj_drum_1", "gj_fan_1", "gj_ginkgo_tree_4", "gj_hanok_5", "gj_lantern_7", "gj_magpie_7", "gj_mudeung_watermelon_4", "gj_mudeungsan_1", "gj_otter_4", "gj_otter_fish_7", "gj_otter_stream_8", "gj_pagoda_1", "gj_penguin_1", "gj_pigeon_6", "gj_pigeon_ginkgo_1", "gj_rice_ball_3", "gj_rooster_2", "gj_stream_bridge_5", "gj_street_alley_1", "gj_tiger_3", "gj_tiger_baseball_3", "gj_turtle_3", "glasses_3", "globe_2", "glove_3", "goat_3", "gong_1", "grape_1", "grass_2", "guitar_9", "hammer_2", "hand_3", "harmonica_2", "harp_1", "hat_2", "headphones_5", "heart_3", "heater_2", "hedgehog_3", "helicopter_2", "horse_1", "house_1", "island_1", "key_1", "microphone_12", "mountain_7", "piano_keys_10", "pigeon_12", "planet_ring_5", "potted_plant_11", "sneaker_9", "speaker_3", "stars_8", "street_lamp_4", "tape_reel_11", "umbrella_10", "vending_machine_9", "vinyl_record_7", "watermelon_1"];
-var P=[
-{g:1,id:"d1",n:"long tail",k:"긴 꼬리",c:"A tape measure. The tail is the blade and the red reel is a magnetic hook. It measures things by how far a cat could walk.",ck:"줄자입니다. 꼬리가 줄이고 빨간 릴은 자석 고리입니다. 고양이가 걸을 수 있는 거리로 길이를 잽니다.",raw:"d1_raw.jpg",sh:"d1"},
-{g:1,id:"d2",n:"first light",k:"첫 빛",c:"A bedside lamp. The tail is the arm and the red reel is the sun. Pull the tape to dim it.",ck:"침대 옆 램프입니다. 꼬리가 팔이고 빨간 릴이 해입니다. 테이프를 당기면 밝기가 줄어듭니다.",raw:"d2_raw.jpg",sh:"d2"},
-{g:1,id:"d3",n:"night side",k:"밤의 면",c:"An umbrella with a night sky printed inside. Open it and the weather becomes a small planet's evening.",ck:"안쪽에 밤하늘이 그려진 우산입니다. 펴면 날씨가 작은 행성의 저녁이 됩니다.",raw:"d3_raw.jpg",sh:"d3"},
-{g:1,id:"d4",n:"little orbit",k:"작은 궤도",c:"A hand-crank planetarium globe. Turn it slowly and a very small year goes by.",ck:"손으로 돌리는 플라네타리움 지구본입니다. 천천히 돌리면 아주 작은 한 해가 지나갑니다.",raw:"d4_raw.jpg",sh:"d4"},
-{g:1,id:"d5",n:"two dots",k:"두 점",c:"A palm-sized egg companion with two LED dots for eyes. It does not do anything. It stays.",ck:"눈이 LED 점 두 개인 손바닥만 한 동반자입니다. 아무것도 하지 않습니다. 그냥 곁에 있습니다.",raw:"d5_raw.jpg",sh:"d5"},
-{g:1,id:"d6",n:"saturn nap",k:"토성 낮잠",c:"A planet-shaped nap pillow. The ring unzips into a blanket.",ck:"행성 모양 낮잠 베개입니다. 고리를 풀면 담요가 됩니다.",raw:"d6_raw.jpg",sh:"d6"},
-{g:2,id:"v1",n:"sunkeeper reel",k:"썬키퍼 릴",c:"A reel that stores daylight on its tape. Unspool a little noon when the night gets long. One metre of tape is about one afternoon.",ck:"테이프에 햇빛을 저장하는 릴입니다. 밤이 길어지면 정오를 조금 풀어 쓰세요. 테이프 1미터는 대략 오후 하나입니다.",raw:"v1_render.jpg",sh:"v1",enOnly:1},
-{g:2,id:"v2",n:"planet-sized sticker",k:"행성만 한 스티커",c:"One sticker, one planet wide. It peels clean, and the backing paper is also a planet.",ck:"스티커 한 장이 행성 하나만큼 큽니다. 깔끔하게 떨어지고, 뒷종이도 행성입니다.",raw:"v2_render.jpg",sh:"v2",enOnly:1},
-{g:2,id:"v3",n:"pocket horizon",k:"주머니 속 수평선",c:"A keyring that holds exactly one horizon. It is always evening somewhere.",ck:"수평선 하나를 정확히 담은 키링입니다. 어딘가는 언제나 저녁입니다.",raw:"v3_render.jpg",sh:"v3",enOnly:1},
-{g:2,id:"v4",n:"day in a jar",k:"병 속의 하루",c:"One whole day sealed at dawn. Day 004, where nothing happened, is the one everybody asks for.",ck:"새벽에 밀봉한 하루 한 통입니다. 아무 일도 없었던 004일차가 가장 인기가 많습니다.",raw:"v4_render.jpg",sh:"v4",enOnly:1},
-{g:2,id:"v5",n:"eclipse umbrella",k:"일식 우산",c:"It rains shade on purpose. Opens a private eclipse one cat wide. The handle is a reel.",ck:"일부러 그늘을 내리는 우산입니다. 고양이 한 마리 폭의 개인 일식을 엽니다. 손잡이는 릴입니다.",raw:"v5_render.jpg",sh:"v5",enOnly:1},
-{g:2,id:"v6",n:"spare sun",k:"예비 태양",c:"A replacement sun in a blister pack, in case the first one falls off. Warranty: one orbit.",ck:"첫 번째 해가 떨어질 때를 대비한 블리스터 포장 예비 태양입니다. 보증 기간은 한 궤도입니다.",raw:"v6_render.jpg",sh:"v6",enOnly:1}
-];
-function img(p,i){return i==0?p.raw:(p.id[0]=="d"?p.sh+"_"+LANG+".jpg":p.sh+"_sheet.jpg")}
-function render(){var u=UI[LANG];document.documentElement.lang=LANG;document.title="pityplanet / drop";
- t1.textContent=u.t1;t2.textContent=u.t2;ft.innerHTML=u.f+' <a href="../">'+u.home+'</a>';lg.textContent=LANG=="ko"?"EN":"한글";
- var h="",ix="",g=0;P.forEach(function(p){if(p.g!=g){g=p.g;h+='<div class="grp">'+u[g==1?"g1":"g2"]+'</div>'}
-  var nm=LANG=="ko"?p.k+" / "+p.n:p.n;ix+='<a href="#'+p.id+'">'+(LANG=="ko"?p.k:p.n)+'</a>';
-  var nshots=(p.enOnly&&LANG=="ko")?1:2;var th="";for(var i=0;i<nshots;i++)th+='<img src="img/'+img(p,i)+'" data-p="'+p.id+'" class="'+(i?"":"on")+'" alt="">';
-  var cats=["dot","wide","happy","sleepy","sad","side"];h+='<section class="sec" id="'+p.id+'"><img class="dd" src="../escape/art/cat_'+cats[P.indexOf(p)%6]+'.png" alt=""><div class="no">no. '+(P.indexOf(p)+1)+'</div><h2>'+nm+'</h2><p class="cp">'+(LANG=="ko"?p.ck:p.c)+'</p><img class="main" id="m_'+p.id+'" src="img/'+p.raw+'" alt="'+p.n+'"><div class="th">'+th+'</div><div class="dr">'+[0,1,2,3,4].map(function(j){return '<img src="../art/objects/'+OB[(P.indexOf(p)*5+j*7)%OB.length]+'.svg" alt="">'}).join('')+'</div></section>'});
- list.innerHTML=h;idx.innerHTML=ix}
-document.addEventListener("click",function(e){var t=e.target;if(t.dataset&&t.dataset.p){var m=document.getElementById("m_"+t.dataset.p);m.src=t.src;[].forEach.call(t.parentNode.children,function(x){x.className=""});t.className="on"}});
-lg.onclick=function(){LANG=LANG=="ko"?"en":"ko";localStorage.setItem("pp_lang",LANG);render()};
-render();
-</script><script src="../brand/nav.js" data-base="../"></script><script src="../brand/pet.js" data-base="../"></script><script src="../brand/lightbox.js"></script><script src="../brand/music.js" data-base="../"></script></body></html>
+var L=localStorage.pl||localStorage.pp_lang||((navigator.language||'').slice(0,2)=='ko'?'ko':'en'),V=localStorage.pp_drop_view||'sc',D=null;
+var KEY={ins:'I',drop:'D',imp:'X'};
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function build(){if(!D)return;['ins','drop','imp'].forEach(function(k){var sec=document.getElementById(k),g=sec.querySelector('.g'),s=sec.querySelector('.s');g.innerHTML='';s.innerHTML='';
+ D[k].forEach(function(it){var nm=L=='ko'?it.ko:it.en,no=KEY[k]+String(it.n).padStart(2,'0'),big=it.img[L][0];
+  var c=document.createElement('div');c.className='c';c.innerHTML='<img loading="lazy" src="'+it.thumb[L]+'" data-full="'+big+'" alt="'+esc(nm)+'"><span>'+esc(nm)+'<i>'+no+'</i></span>';g.appendChild(c);
+  var a=document.createElement('article');var cp=L=='ko'?it.cko:it.cen;
+  a.innerHTML='<h3>'+esc(nm)+'<i>'+no+'</i></h3>'+(cp?'<p>'+esc(cp)+'</p>':'')+(it.link?'<a class="go" href="../instruments/">'+(L=='ko'?'직접 쳐 보기 →':'play it →')+'</a>':'')+it.img[L].map(function(u,i){return '<img loading="lazy" src="'+u+'" data-full="'+u+'" alt="'+esc(nm)+'">'}).join('');s.appendChild(a)})})}
+function setL(l){L=l;localStorage.pl=l;localStorage.pp_lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.dataset[l]});
+ document.querySelectorAll('.bar button').forEach(function(b){b.classList.toggle('on',b.dataset.l==l)});build()}
+function setV(v){V=v;localStorage.pp_drop_view=v;document.body.classList.toggle('sc',v=='sc');document.querySelectorAll('.ctl button').forEach(function(b){b.classList.toggle('on',b.dataset.v==v)})}
+document.querySelectorAll('.bar button').forEach(function(b){b.onclick=function(){setL(b.dataset.l)}});
+document.querySelectorAll('.ctl button').forEach(function(b){b.onclick=function(){setV(b.dataset.v)}});
+setL(L);setV(V);fetch('data.json').then(function(r){return r.json()}).then(function(j){D=j;build()});
+</script>
+<script src="../brand/nav.js" data-base="../"></script><script src="../brand/pet.js" data-base="../"></script><script src="../brand/lightbox.js"></script><script src="../brand/music.js" data-base="../"></script></body></html>
