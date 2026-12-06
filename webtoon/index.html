@@ -32,13 +32,13 @@ footer{max-width:800px;margin:0 auto;padding:10px 18px 60px;font-size:14px;opaci
 <header><a class="brand" href="./" id="hb">pityplanet <span class="en">webtoon</span><span class="ko">웹툰</span></a><span class="sp"></span><a class="btn" href="../"><span class="en">site</span><span class="ko">사이트</span></a><button id="lg" type="button">한국어</button></header>
 <section id="home">
 <h1><span class="en">A black cat, a tiny planet.</span><span class="ko">검은 고양이와 작은 행성.</span></h1>
-<p><span class="en">Five short episodes to scroll down. Hardly any words. By @pityplanet.</span><span class="ko">내려서 보는 짧은 에피소드 다섯 편. 글은 거의 없어요. @pityplanet 그림.</span></p>
+<p><span class="en">Eight short episodes to scroll down. Hardly any words. By @pityplanet.</span><span class="ko">내려서 보는 짧은 에피소드 여덟 편. 글은 거의 없어요. @pityplanet 그림.</span></p>
 <div class="eps" id="eps"></div>
 </section>
 <section id="reader"><div id="strip"></div><div class="nav"><a class="btn" id="prev" href="#"></a><a class="btn" id="top" href="./"><span class="en">all episodes</span><span class="ko">목록</span></a><a class="btn" id="next" href="#"></a></div></section>
 <footer>© @pityplanet · <span class="en">Text set in Miraero Normal (MIT License, Damheo Lee).</span><span class="ko">글꼴: 미래로 Normal (MIT 라이선스, Damheo Lee).</span> <a href="../fonts/LICENSE-MiraeroNormal.txt">license</a></footer>
 <script>
-var EP=[{n:19,en:"Winding",ko:"태엽 감기"},{n:19,en:"Static",ko:"지직 비"},{n:20,en:"Late",ko:"늦잠"},{n:15,en:"Sock Hill",ko:"양말 언덕"},{n:16,en:"Night Side",ko:"밤의 쪽"}];
+var EP=[{n:19,en:"Winding",ko:"태엽 감기"},{n:19,en:"Static",ko:"지직 비"},{n:20,en:"Late",ko:"늦잠"},{n:15,en:"Sock Hill",ko:"양말 언덕"},{n:16,en:"Night Side",ko:"밤의 쪽"},{n:15,en:"Vending Machine",ko:"자판기"},{n:14,en:"Bell Post",ko:"종 기둥"},{n:12,en:"Laundry Line",ko:"빨랫줄"}];
 var lang=(function(){try{var s=localStorage.getItem("pp_lang");if(s)return s}catch(e){}return(navigator.language||"").slice(0,2)=="ko"?"ko":"en"})();
 if(/[?&]lang=(en|ko)/.test(location.search))lang=RegExp.$1;
 function pad(i){return(i<10?"0":"")+i}
