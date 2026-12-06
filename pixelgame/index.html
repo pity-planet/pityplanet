@@ -16,7 +16,7 @@ canvas{image-rendering:pixelated;border:3px solid var(--c);background:#000}
 #ov.title{position:static;inset:auto;background:none;justify-content:flex-start;padding:14px 0 0}
 #ov h1{margin:0 0 6px;color:var(--r);font-size:26px}#ov p{margin:6px 0 12px;max-width:320px}
 button{font:inherit;color:var(--c);background:var(--k);border:2px solid var(--c);padding:10px 16px;cursor:pointer}
-#snd{padding:0 8px;border-width:1px;font-size:12px}
+#snd,#lang{padding:0 8px;border-width:1px;font-size:12px}
 button.go{border-color:var(--r);color:var(--r)}
 #pad{display:flex;gap:10px;padding-top:8px}
 #pad button{flex:1;height:68px;font-size:24px;touch-action:none}
@@ -25,9 +25,9 @@ button.go{border-color:var(--r);color:var(--r)}
 .hide{display:none!important}
 </style></head><body>
 <div id="app">
- <div id="hud"><span>tape <b id="n">0</b>/<span id="N">30</span></span><button id="snd">sfx on</button><span id="tm">0:00</span></div>
+ <div id="hud"><span><span id="lt">tape</span> <b id="n">0</b>/<span id="N">30</span></span><span><button id="snd">sfx on</button> <button id="lang">EN</button></span><span id="tm">0:00</span></div>
  <div id="wrap"><canvas id="cv" width="256" height="144"></canvas>
-  <div id="ov" class="title"><h1><img src="../art/t_pityplanet_red.svg" alt="pityplanet" style="height:56px"></h1><div style="color:var(--l);margin-top:-4px">tape run</div><p id="ovp">The sun is a red reel, and it has run out of tape. Run across the planet, pick up 30 loose pieces, and jump over the static.</p><button class="go" id="start">start</button></div></div>
+  <div id="ov" class="title"><h1><img src="../art/t_pityplanet_red.svg" alt="pityplanet" style="height:56px"></h1><div id="sub" style="color:var(--l);margin-top:-4px">tape run</div><p id="ovp"></p><button class="go" id="start">start</button></div></div>
  <div id="pad"><button id="bl">&#9664;</button><button id="br">&#9654;</button><button id="bj">JUMP</button></div>
 </div>
 <script>
@@ -112,11 +112,20 @@ function draw(){
  if(S.pop>0){const t=Math.floor(S.pop*20);cx.fillStyle=COL.c;cx.fillRect(Math.round(S.x-cam)-1,GY-70-t,3,1);cx.fillRect(Math.round(S.x-cam),GY-71-t,1,3)}
 }
 /* audio */
+const T={en:{tape:'tape',prem:'The sun is a red reel, and it has run out of tape. Run across the planet, pick up 30 loose pieces, and jump over the static.',start:'start',again:'again',sfx:['sfx on','sfx off'],jump:'JUMP',sw:'한국어',
+  winp:(t,h,b)=>'The reel is wound. The sun turns back on. '+t+' on the clock, '+h+' static hit'+(h==1?'':'s')+'. best '+b+'.'},
+ ko:{tape:'테이프',prem:'태양은 빨간 릴인데, 테이프가 다 떨어졌어요. 행성을 달리며 흐트러진 테이프 30조각을 주우고, 정적은 점프로 피하세요.',start:'시작',again:'다시',sfx:['효과음 켬','효과음 끔'],jump:'점프',sw:'EN',
+  winp:(t,h,b)=>'릴이 다 감겼어요. 태양이 다시 켜졌습니다. 기록 '+t+', 정적 '+h+'번 맞음. 최고 '+b+'.'}};
+let LANG='ko';try{LANG=localStorage.getItem('pp_lang')||'ko'}catch(e){}if(!T[LANG])LANG='ko';
+function applyLang(){const t=T[LANG];document.documentElement.lang=LANG;$('lt').textContent=t.tape;$('bj').textContent=t.jump;$('lang').textContent=t.sw;sndLabel();
+ if(S.state=='win'){$('ovp').textContent=t.winp(fmt(S.t),S.hits,fmt(+localStorage.getItem('pp_tape_best')||S.t));$('start').textContent=t.again}
+ else if(S.state=='title'){$('ovp').textContent=t.prem;$('start').textContent=t.start}}
+$('lang').onclick=()=>{LANG=LANG=='ko'?'en':'ko';try{localStorage.setItem('pp_lang',LANG)}catch(e){}applyLang()};
 let AC=null,sfxOn=localStorage.getItem('pp_tape_sfx')!='0';
 function beep(f,d,type='square',t0=0,f2){if(!sfxOn||!AC)return;const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+t0;o.type=type;o.frequency.setValueAtTime(f,t);if(f2)o.frequency.linearRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(.06,t);g.gain.linearRampToValueAtTime(0,t+d);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+d+.02)}
 const SFX={jump:()=>beep(300,.12,'square',0,620),tape:()=>{beep(660,.07);beep(990,.1,'square',.07)},hit:()=>beep(120,.25,'square',0,60),win:()=>[523,659,784,1047].forEach((f,i)=>beep(f,.14,'square',i*.12)),start:()=>beep(440,.08)};
 function audioInit(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state=='suspended')AC.resume()}
-function sndLabel(){$('snd').textContent='sfx '+(sfxOn?'on':'off')}
+function sndLabel(){$('snd').textContent=T[LANG].sfx[sfxOn?0:1]}
 $('snd').onclick=()=>{audioInit();sfxOn=!sfxOn;try{localStorage.setItem('pp_tape_sfx',sfxOn?'1':'0')}catch(e){}sndLabel();SFX.start()};sndLabel();
 addEventListener('pointerdown',audioInit);addEventListener('keydown',audioInit);
 const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
@@ -148,7 +157,7 @@ function jump(){if(S.state=='play'&&!S.air&&S.stun<=0){S.vy=JV;S.air=true;SFX.ju
 function win(){
  let best=+localStorage.getItem('pp_tape_best')||0;if(!best||S.t<best){best=S.t;try{localStorage.setItem('pp_tape_best',best)}catch(e){}}
  $('ov').classList.remove('hide','title');fit();$('ov').querySelector('h1').textContent='first light';
- $('ovp').textContent='The reel is wound. The sun turns back on. '+fmt(S.t)+' on the clock, '+S.hits+' static hit'+(S.hits==1?'':'s')+'. best '+fmt(best)+'.';$('start').textContent='again'}
+ applyLang()}
 function start(){reset();S.state='play';S.mood='neutral';$('ov').classList.add('hide');SFX.start();fit();$('n').textContent=0;$('N').textContent=NEED;$('tm').textContent='0:00'}
 $('start').onclick=start;
 function hold(id,key){const b=$(id);const on=e=>{e.preventDefault();inp[key]=1;b.classList.add('on')},off=e=>{e.preventDefault();inp[key]=0;b.classList.remove('on')};
@@ -160,7 +169,7 @@ addEventListener('keyup',e=>{const k=e.key;if(k=='ArrowLeft'||k=='a')inp.l=0;if(
 document.addEventListener('contextmenu',e=>e.preventDefault());
 function fit(){const w=$('wrap'),Wd=w.clientWidth,Hd=w.clientHeight-(S&&S.state=='title'?(innerWidth<600?240:150):0);let ww=Math.min(Wd,Hd*16/9);cv.style.width=ww+'px';cv.style.height=ww*9/16+'px'}
 addEventListener('resize',fit);
-reset();fit();let last=performance.now(),acc=0;
+reset();applyLang();fit();let last=performance.now(),acc=0;
 function loop(n){acc+=Math.min(.1,(n-last)/1000);last=n;while(acc>=1/60){update(1/60);acc-=1/60}draw();requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
 window.__S=()=>S;window.__inp=inp;window.__step=n=>{for(let i=0;i<n;i++)update(1/60)};window.__jump=jump;
