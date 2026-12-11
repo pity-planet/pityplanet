@@ -18,6 +18,9 @@ IG = 'https://www.instagram.com/pityplanet/'
 KO_HD = set('.webwobble')
 
 
+WM = '<b>.web</b>wobble'
+
+
 def esc(s): return html.escape(s, quote=True)
 def bi(en, ko): return f'<span class="en">{en}</span><span class="ko">{ko}</span>'
 def hd(en, ko):
@@ -178,7 +181,7 @@ def pixelsort(path, seed=11):
 
 
 def masthead(B, deck_en, deck_ko, tags, seed, foot_l, foot_r):
-    return f"""<section class="wmast"><div class="in"><h1 class="mx">.webwobble</h1><div class="mrule"></div>
+    return f"""<section class="wmast"><div class="in"><h1 class="mx wm" aria-label=".webwobble">{WM}</h1><div class="mrule"></div>
 <p class="mdeck">{bi(esc(deck_en), esc(deck_ko))}</p>{tags_html(tags)}{asc_html(seed)}
 <p class="mfoot"><span>{foot_l}</span><span>{foot_r}</span></p></div></section>"""
 
@@ -193,18 +196,18 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
 
 
 def nav(B):
     return f'''<header class="top"><div class="in">
-<a class="brand hdf" href="{B}" aria-label=".webwobble">.webwobble</a>
+<a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
 <nav><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></nav>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
 def foot(B):
-    return f'''<footer class="ft"><div class="in"><div class="fw hdf" aria-hidden="true">.webwobble</div>
+    return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
@@ -242,7 +245,7 @@ def cover_card(B, issue, href):
     KO_HD.update(tk)
     lines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(art_title(a, "en")), esc(art_title(a, "ko")))}</li>' for i, a in enumerate(issue['arts'][:6], 1))
     img = f'<img class="ic-art" src="{B}issues/{issue["num"]}/files/{fm["cover_image"]}" alt="">' if fm.get('cover_image') else ''
-    return f'''<a class="icover" href="{href}" aria-label="Issue {int(issue['num']):02d}" style="background:{color};color:{ink}"><div class="ic-top"><span class="ic-mast">.webwobble</span><span class="ic-no">No.{int(issue['num']):02d}<br>{esc(fm.get('date', ''))}</span></div>
+    return f'''<a class="icover" href="{href}" aria-label="Issue {int(issue['num']):02d}" style="background:{color};color:{ink}"><div class="ic-top"><span class="ic-mast wm">{WM}</span><span class="ic-no">No.{int(issue['num']):02d}<br>{esc(fm.get('date', ''))}</span></div>
 <div class="ic-theme hdf">{bi(esc(te), esc(tk))}</div>{img}<ul class="ic-lines">{lines}</ul><div class="ic-foot"><span>.webwobble</span><span>{bi('Issue', '호')} {int(issue['num']):02d}</span></div></a>'''
 
 
@@ -260,7 +263,7 @@ def page_home(issues, B=''):
     h = head(B, '.webwobble', '.webwobble', '.webwobble is a magazine.', '.webwobble은 매거진이다.')
     if not issues:
         body = f'''{nav(B)}<main>{masthead(B, 'An independent magazine. One theme per issue, every page in English and Korean.', '한 호에 주제가 하나인 독립 매거진. 모든 페이지를 영어와 한국어로 읽을 수 있다.', '', 3, 'No.01', bi('In preparation', '준비 중'))}<section class="cover2"><div class="in">
-<div class="icover empty-c" style="background:#EB4A2D;color:#F7F3EA"><div class="ic-top"><span class="ic-mast">.webwobble</span><span class="ic-no">No.01</span></div>
+<div class="icover empty-c" style="background:#EB4A2D;color:#F7F3EA"><div class="ic-top"><span class="ic-mast wm">{WM}</span><span class="ic-no">No.01</span></div>
 <div class="ic-foot"><span>{bi('The first issue is in preparation.', '첫 호를 준비하고 있다.')}</span><span>.webwobble</span></div></div>
 <div class="cvr-text"><div class="kick">{bi('Magazine', '매거진')}</div><h1 class="hdf">.webwobble</h1>
 <p class="lede">{bi('.webwobble is a magazine. Each issue has one theme, and every page can be read in English and in Korean. The first issue has not been published yet.', '.webwobble은 매거진이다. 한 호에 주제가 하나 있고, 모든 페이지를 영어와 한국어로 읽을 수 있다. 첫 호는 아직 나오지 않았다.')}</p>
@@ -449,6 +452,7 @@ def main():
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
     import webgen; webgen.strip(os.path.join(ROOT, 'mag', 'img', 'wg-strip.png'))
+    write('mag/logo.css', open(os.path.join(HERE, 'logo.css'), encoding='utf-8').read())
     write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())
     txt = ''.join(re.sub(r'<[^>]+>', ' ', v) for v in pages.values())
     fonts(html.unescape(txt))
