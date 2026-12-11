@@ -209,6 +209,33 @@ def pixelsort(path, seed=11):
     Image.fromarray(img.astype('uint8')).resize((w * 2, h * 2), Image.NEAREST).save(path, optimize=True)
 
 
+def og_image(path, title, line):
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = 1200, 630
+    bg = Image.open(os.path.join(ROOT, 'mag', 'img', 'ps.png')).convert('RGB')
+    bg = bg.resize((W, int(bg.height * W / bg.width)), Image.NEAREST)
+    top = max(0, (bg.height - H) // 2)
+    im = bg.crop((0, top, W, top + H))
+    d = ImageDraw.Draw(im)
+    f = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 55)
+    fs = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 22)
+    d.rectangle((60, 56, 60 + int(d.textlength('.webwobble', font=f)) + 40, 56 + 76), fill=(11, 11, 11))
+    d.text((80, 60), '.webwobble', font=f, fill=(247, 243, 234))
+    words, lines, cur = title.split(' '), [], ''
+    for w in words:
+        t = (cur + ' ' + w).strip()
+        if d.textlength(t, font=f) > 1000 and cur: lines.append(cur); cur = w
+        else: cur = t
+    lines.append(cur)
+    lines = lines[:3]
+    bh = 40 + len(lines) * 72 + 56
+    y0 = H - 56 - bh
+    d.rectangle((60, y0, 1140, H - 56), fill=(11, 11, 11))
+    for i, ln in enumerate(lines): d.text((90, y0 + 28 + i * 72), ln, font=f, fill=(247, 243, 234))
+    d.text((90, H - 56 - 44), line, font=fs, fill=(255, 61, 0))
+    im.save(path, optimize=True)
+
+
 def masthead(B, deck_en, deck_ko, tags, seed, foot_l, foot_r):
     return f"""<section class="wmast"><div class="in"><h1 class="mx wm" aria-label=".webwobble">{WM}</h1><div class="mrule"></div>
 <p class="mdeck">{bi(esc(deck_en), esc(deck_ko))}</p>{tags_html(tags)}{asc_html(seed)}
@@ -219,19 +246,20 @@ def masthead(B, deck_en, deck_ko, tags, seed, foot_l, foot_r):
 def head(B, t_en, t_ko, d_en, d_ko, og=None):
     t = f'{t_en} | .webwobble' if t_en != '.webwobble' else '.webwobble'
     tk = f'{t_ko} | .webwobble' if t_en != '.webwobble' else '.webwobble'
-    ogm = f'<meta property="og:image" content="{SITE}{og}">' if og else ''
+    og = og or 'mag/img/og.png'
+    ogm = f'<meta property="og:image" content="{SITE}{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{og}"><meta name="twitter:title" content="{esc(t)}"><meta name="twitter:description" content="{esc(d_en)}">'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.className='js';(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
-<meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
+<meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top">'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''
 
 
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
+<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
@@ -297,7 +325,7 @@ def cover_card(B, issue, href):
 
 
 def fix(s, B):
-    return s.replace('@@B@@', B)
+    return s.replace('@@B@@', B).replace('<main>', '<main id="main">')
 
 
 # ---------------------------------------------------------------- pages
@@ -339,7 +367,7 @@ def page_archive(issues, B='../'):
         for i in issues:
             fm = i['fm']
             de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-            items += f'''<a class="iss" href="{B}issues/{i['num']}/"><div class="cvr" style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b class="hdf">{int(i['num']):02d}</b></div>
+            items += f'''<a class="iss" href="{B}issues/{i['num']}/"><div class="cvr" style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(g(fm, 'theme', 'en')), esc(g(fm, 'theme', 'ko')))}</em></div>
 <div class="tx"><div class="kick">{bi(esc(de), esc(dk))}</div><h2 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h2>
 <p>{bi(esc(g(fm, 'desc', 'en')), esc(g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
     else:
@@ -376,7 +404,7 @@ def page_article(issue, i, B='../../../'):
     a = issue['arts'][i]
     fm = a['fm']
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
-    h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else None))
+    h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
     cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt=""></figure>' if fm.get('image') else ''
     dt = esc(fm.get('date', '').replace('-', '.'))
     bl = [dt] if dt else []
@@ -390,7 +418,10 @@ def page_article(issue, i, B='../../../'):
         nxt = f'''<section class="next"><a href="{B}issues/{issue['num']}/{nx['slug']}/"><div class="kick">{bi('Next', '다음 글')}</div><div class="nt hdf">{hd(art_title(nx, 'en'), art_title(nx, 'ko'))} →</div></a>{back}</section>'''
     else:
         nxt = f'<section class="next">{back}</section>'
-    body = f'''{nav(B)}<main><article>
+    ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en, 'name': ko, 'datePublished': fm.get('date', ''), 'inLanguage': 'ko', 'publisher': {'@type': 'Organization', 'name': '.webwobble'}, 'mainEntityOfPage': '@@CANON@@'}
+    if fm.get('author'): ld['author'] = {'@type': 'Person', 'name': fm['author']}
+    ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
+    body = f'''{nav(B)}{ldj}<main><article>
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
 <div class="in art-body"><div class="art-text"><div class="en">{md(a['en'], issue['num'])}</div><div class="ko">{md(a['ko'], issue['num'])}</div></div></div>
@@ -452,8 +483,12 @@ def fonts(body_text=''):
     sub(os.path.join(src, 'Unb.ttf'), os.path.join(d, 'Unbounded.woff2'), unicodes=latin)
     sub(os.path.join(src, 'IT.ttf'), os.path.join(d, 'InterTight.woff2'), unicodes=latin)
     sub(os.path.join(src, 'NKR.ttf'), os.path.join(d, 'NotoSansKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
-    sub(os.path.join(src, 'SS.ttf'), os.path.join(d, 'SourceSerif4.woff2'), unicodes=latin)
-    sub(os.path.join(src, 'SSI.ttf'), os.path.join(d, 'SourceSerif4Italic.woff2'), unicodes=latin)
+    from fontTools.varLib import instancer as _ins
+    for _src, _out in (('SS.ttf', 'SourceSerif4.woff2'), ('SSI.ttf', 'SourceSerif4Italic.woff2')):
+        _f = _ins.instantiateVariableFont(TTFont(os.path.join(src, _src)), {'opsz': 14, 'wght': (300, 700)})
+        _t = os.path.join(d, '_ss.ttf'); _f.save(_t)
+        sub(_t, os.path.join(d, _out), unicodes=latin)
+        os.remove(_t)
     from fontTools.varLib import instancer
     for w, nm in ((400, 'NotoSerifKR.woff2'), (700, 'NotoSerifKRBold.woff2')):
         f = instancer.instantiateVariableFont(TTFont(os.path.join(src, 'NSK.ttf')), {'wght': w})
@@ -491,7 +526,7 @@ def main():
                 dst = os.path.join(ROOT, 'issues', iss['num'], 'files', rel)
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy(os.path.join(root, f), dst)
-    for p, s in pages.items(): write(p, s)
+    for p, s in pages.items(): write(p, s.replace('@@CANON@@', SITE + (p[:-10] if p.endswith('index.html') else p)))
     write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read())
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
@@ -501,11 +536,18 @@ def main():
     write('.nojekyll', '')
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
+    og_image(os.path.join(ROOT, 'mag', 'img', 'og.png'), '.webwobble', 'An independent magazine / 독립 매거진')
+    for iss in issues:
+        for a in iss['arts']:
+            og_image(os.path.join(ROOT, 'mag', 'img', f"og-{iss['num']}-{a['slug']}.png"), art_title(a, 'en'), f"No.{int(iss['num']):02d}  {a['fm'].get('date', '')}")
     import webgen; webgen.strip(os.path.join(ROOT, 'mag', 'img', 'wg-strip.png'))
     write('mag/ticker.css', open(os.path.join(HERE, 'ticker.css'), encoding='utf-8').read())
     write('mag/logo.css', open(os.path.join(HERE, 'logo.css'), encoding='utf-8').read())
     write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())
     txt = ''.join(re.sub(r'<[^>]+>', ' ', v) for v in pages.values())
+    for v in pages.values():
+        for m in re.finditer(r'<p class="(?:first|lede|dek|mdeck)">(.*?)</p>', v, re.S):
+            KO_HD.update(html.unescape(re.sub(r'<[^>]+>', '', m.group(1))))
     fonts(html.unescape(txt))
     print('issues', len(issues), 'articles', sum(len(i['arts']) for i in issues), 'pages', len(pages))
 
