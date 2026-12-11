@@ -48,11 +48,30 @@ def split_lang(body):
     return out
 
 
+# SHAFT-style title cards. The phrase must be a substring of the chapter heading.
+SHAFT = {('01', 1): '경험 구조의 변화다', ('01', 2): '감정과 대상', ('01', 3): '복제에서 생성으로',
+         ('01', 4): '무엇이 지속되는가', ('01', 5): '존재 조건'}
+SHAFT_COL = ['red', 'black', 'white']
+
+
+def shaft_card(num, n, total, heading):
+    ph = SHAFT.get((num, n))
+    if ph is None:
+        ph = heading.split(':')[-1].strip()
+    elif ph not in heading:
+        raise SystemExit(f'shaft phrase not in heading: {ph!r} / {heading!r}')
+    words = ''.join(f'<span class="w" style="--i:{i}">{esc(w)}</span>' for i, w in enumerate(ph.split()))
+    return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}" aria-hidden="true">'
+            f'<span class="sh-n">{n:02d}</span><span class="sh-t">{words}</span>'
+            f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
+
+
 def md(text, num):
     h = markdown.markdown(text, extensions=['sane_lists','tables'])
+    total = len(re.findall(r'<h2>[\u2160-\u216B]\.', h))
     def _ch(m):
         n = ord(m.group(1)) - 0x215F
-        return f'<h2 class="ch"><span class="num">{n:02d}</span><span class="cht">{m.group(2)}</span></h2>'
+        return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, re.sub("<[^>]+>", "", m.group(2)))}<span class="num">{n:02d}</span><span class="cht">{m.group(2)}</span></h2>'
     h = re.sub(r'<h2>([\u2160-\u216B])\.\s*(.*?)</h2>', _ch, h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
@@ -173,7 +192,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"></head><body>'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
 
 
 def nav(B):
@@ -189,7 +208,7 @@ def foot(B):
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
 <div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
-<script src="{B}mag/mag.js"></script></body></html>'''
+<script src="{B}mag/mag.js"></script><script src="{B}mag/shaft.js"></script></body></html>'''
 
 
 def band(items):
@@ -415,6 +434,8 @@ def main():
                 shutil.copy(os.path.join(root, f), dst)
     for p, s in pages.items(): write(p, s)
     write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read())
+    write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
+    write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
     write('mag/mag.js', open(os.path.join(HERE, 'script.js'), encoding='utf-8').read())
     old = sorted(n for n in os.listdir(PL) if os.path.isdir(os.path.join(PL, n)))
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))

@@ -1,0 +1,25 @@
+/* SHAFT-inspired title cards: flat color, huge type, hard cuts, no fades or flashing. */
+body{overflow-x:clip}
+.art-text h2.ch.has-shaft{border-top:0;padding-top:0;margin-top:0;margin-bottom:1.1em}
+.art-text h2.ch.has-shaft .num{display:none}
+.shaft{display:block;position:relative;overflow:hidden;box-sizing:border-box;width:100vw;margin:5em 0 2.4em calc(50% - 50vw);
+ min-height:100vh;min-height:100svh;padding:max(28px,6vw) max(22px,5vw);--bg:#FF3D00;--fg:#F7F6F3;--nc:#0B0B0B;background:var(--bg);color:var(--fg)}
+.art-text h2.ch.has-shaft:first-child .shaft{margin-top:2em}
+.shaft.black{--bg:#0B0B0B;--fg:#F7F6F3;--nc:#FF3D00}
+.shaft.white{--bg:#F7F6F3;--fg:#0B0B0B;--nc:#FF3D00;box-shadow:inset 0 0 0 1px #0B0B0B}
+.shaft .sh-n{position:absolute;bottom:-.1em;right:-.05em;font-family:'MagUnb',sans-serif;font-weight:700;font-size:min(82vw,62vh);line-height:.8;letter-spacing:-.07em;color:var(--nc);
+ transform:rotate(-7deg) scale(calc(1 + var(--st,0) * .14));transform-origin:80% 90%}
+.shaft.flip .sh-n{right:auto;left:-.07em;transform:rotate(6deg) scale(calc(1 + var(--st,0) * .14));transform-origin:20% 90%}
+.shaft .sh-t{position:relative;display:block;font-family:'MagKR','MagUnb',sans-serif;font-weight:800;font-size:clamp(52px,15.5vw,210px);line-height:.98;letter-spacing:-.07em;word-break:keep-all}
+.shaft .sh-t .w{display:block;width:fit-content;max-width:100%;font-style:normal}
+.shaft .sh-t .w:nth-child(2n){margin-left:14%}.shaft .sh-t .w:nth-child(3n){margin-left:5%}
+.shaft.flip .sh-t{text-align:right}.shaft.flip .sh-t .w{margin-left:auto}.shaft.flip .sh-t .w:nth-child(2n){margin-right:12%}
+.shaft .sh-f{position:absolute;left:max(22px,5vw);bottom:max(22px,4vw);font:700 12px/1 'MagUnb',sans-serif;letter-spacing:.14em}
+.shaft.flip .sh-f{left:auto;right:max(22px,5vw)}
+/* hard cuts: parts switch on in steps, never fade */
+.js .shaft:not(.on) .sh-n{visibility:hidden}
+.js .shaft:not(.on) .sh-t .w{visibility:hidden}
+.shaft.on .sh-t .w{transition:visibility 0s calc(.14s + var(--i) * .12s)}
+.shaft.on .sh-n{transition:visibility 0s 0s}
+@media(min-width:900px){.shaft{padding:max(40px,5vw)}.shaft .sh-n{font-size:min(46vw,88vh)}}
+@media(prefers-reduced-motion:reduce){.shaft .sh-n,.shaft.flip .sh-n{transform:rotate(-7deg)}.shaft.flip .sh-n{transform:rotate(6deg)}.shaft.on .sh-t .w{transition:none}}
