@@ -303,10 +303,12 @@ def page_article(issue, i, B='../../../'):
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else None))
     cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt=""></figure>' if fm.get('image') else ''
-    meta = ''
-    if fm.get('author'): meta += f'<div>{bi("By", "글")}<b>{esc(fm["author"])}</b></div>'
-    if fm.get('date'): meta += f'<div>{bi("Date", "날짜")}<b>{esc(fm["date"])}</b></div>'
-    meta += f'<div>{bi("Issue", "호")}<b>{int(issue["num"]):02d}</b></div>'
+    dt = esc(fm.get('date', '').replace('-', '.'))
+    bl = [dt] if dt else []
+    bl.append(bi(f"Issue {int(issue['num']):02d}", f"{int(issue['num']):02d}호"))
+    bl.append(bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko'))))
+    if fm.get('author'): bl.append(bi('By ' + esc(fm['author']), esc(fm['author']) + ' 글'))
+    byline = '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
     nx = issue['arts'][(i + 1) % len(issue['arts'])]
     back = f'<div class="in"><a class="back" href="{B}issues/{issue["num"]}/">← {bi("All of issue", "이번 호 전체")} {int(issue["num"]):02d}</a></div>'
     if len(issue['arts']) > 1:
@@ -314,9 +316,9 @@ def page_article(issue, i, B='../../../'):
     else:
         nxt = f'<section class="next">{back}</section>'
     body = f'''{nav(B)}<main><article>
-<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</div><h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
-<div class="in art-body"><aside class="art-meta">{meta}</aside><div class="art-text"><div class="en">{md(a['en'], issue['num'])}</div><div class="ko">{md(a['ko'], issue['num'])}</div></div></div>
+<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
+<div class="in art-body"><div class="art-text"><div class="en">{md(a['en'], issue['num'])}</div><div class="ko">{md(a['ko'], issue['num'])}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 

@@ -263,3 +263,11 @@ html[lang=ko] .art-text blockquote{line-height:1.6}
 @media(min-width:760px){.art-text h2.ch .cht{font-size:33px}}
 .art-text h2:last-of-type:not(.ch){font-family:'MagPx',sans-serif}
 @media(max-width:760px){.art-text blockquote{font-size:16.5px}}
+
+/* single-line byline under title */
+.byline{margin:18px 0 0;font-family:'MagPx','MagKR',sans-serif;font-size:11px;line-height:17px;color:var(--m);letter-spacing:0}
+.byline i{font-style:normal;margin:0 6px;color:var(--a)}
+.art-head h1{margin-bottom:26px}
+.art-head .dek{margin-bottom:0}
+.art-body .art-text{grid-column:2}
+@media(max-width:980px){.art-body .art-text{grid-column:1}}
