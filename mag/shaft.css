@@ -23,3 +23,18 @@ body{overflow-x:clip}
 .shaft.on .sh-n{transition:visibility 0s 0s}
 @media(min-width:900px){.shaft{padding:110px max(40px,5vw) max(40px,5vw)}.shaft .sh-n{font-size:min(46vw,88vh)}}
 @media(prefers-reduced-motion:reduce){.shaft .sh-n,.shaft.flip .sh-n{transform:rotate(-7deg)}.shaft.flip .sh-n{transform:rotate(6deg)}.shaft.on .sh-t .w{transition:none}}
+
+/* page change: stepped wipe, no fade (Chromium view transitions; ignored elsewhere) */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:none}
+::view-transition-new(root){animation:shaft-cut .28s steps(4,end) both}
+@keyframes shaft-cut{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){::view-transition-new(root){animation:none}}
+
+/* issue opener: flat issue color, oversized title, hard rule */
+.pagehd.shaft-open{background:var(--ic);color:#F7F6F3;min-height:72vh;min-height:72svh;display:flex;align-items:flex-end;padding:110px 0 36px;border-bottom:0}
+.pagehd.shaft-open.dk{color:#0B0B0B}
+.pagehd.shaft-open h1{font-size:clamp(54px,14.5vw,210px);line-height:.94;letter-spacing:-.065em;margin:.2em 0 .25em;word-break:keep-all;overflow-wrap:anywhere}
+.pagehd.shaft-open .kick{color:inherit;opacity:1;letter-spacing:.14em}
+.pagehd.shaft-open .lede{color:inherit;max-width:34em;border-top:2px solid currentColor;padding-top:14px}
+.pagehd.shaft-open .in{max-width:none;margin:0;padding-left:max(22px,5vw);padding-right:max(22px,5vw)}

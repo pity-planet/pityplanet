@@ -58,25 +58,49 @@ SHAFT = {('01', 1): '경험 구조의 변화다', ('01', 2): '감정과 대상',
 SHAFT_COL = ['red', 'black', 'white']
 
 
+def shaft_phrase(heading):
+    """Pick a phrase that already exists in the heading: text after a colon, else the tail words."""
+    t = re.split(r'[:：]', heading)[-1].strip()
+    w = t.split()
+    while len(w) > 1 and len(' '.join(w)) > 14: w = w[1:]
+    return ' '.join(w) if w else heading.strip()
+
+
 def shaft_card(num, n, total, heading):
     ph = SHAFT.get((num, n))
     if ph is None:
-        ph = heading.split(':')[-1].strip()
+        ph = shaft_phrase(heading)
     elif ph not in heading:
-        raise SystemExit(f'shaft phrase not in heading: {ph!r} / {heading!r}')
+        ph = shaft_phrase(heading)
     words = ''.join(f'<span class="w" style="--i:{i}">{esc(w)}</span>' for i, w in enumerate(ph.split()))
     return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}" aria-hidden="true">'
             f'<span class="sh-n">{n:02d}</span><span class="sh-t">{words}</span>'
             f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
 
 
+NOCARD = re.compile(r'^(참고\s*문헌|참고|주석|각주|notes?|references?|bibliography|sources?|출처)$', re.I)
+
+
 def md(text, num):
     h = markdown.markdown(text, extensions=['sane_lists','tables'])
-    total = len(re.findall(r'<h2>[\u2160-\u216B]\.', h))
+    # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
+    roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
+    cnt = [0]
+    heads = re.findall(r'<h2>(.*?)</h2>', h)
+    total = len(re.findall(r'<h2>[\u2160-\u216B]\.', h)) if roman else sum(1 for x in heads if not NOCARD.match(re.sub('<[^>]+>', '', x).strip()))
     def _ch(m):
-        n = ord(m.group(1)) - 0x215F
-        return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, re.sub("<[^>]+>", "", m.group(2)))}<span class="num">{n:02d}</span><span class="cht">{m.group(2)}</span></h2>'
-    h = re.sub(r'<h2>([\u2160-\u216B])\.\s*(.*?)</h2>', _ch, h)
+        t = m.group(1)
+        plain = re.sub('<[^>]+>', '', t).strip()
+        rm = re.match(r'([\u2160-\u216B])\.\s*(.*)', t, re.S)
+        if rm:
+            n, t = ord(rm.group(1)) - 0x215F, rm.group(2)
+            plain = re.sub('<[^>]+>', '', t).strip()
+        elif roman or NOCARD.match(plain):
+            return m.group(0)
+        else:
+            cnt[0] += 1; n = cnt[0]
+        return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, plain)}<span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
+    h = re.sub(r'<h2>(.*?)</h2>', _ch, h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
@@ -329,7 +353,7 @@ def page_issue(issue, B='../../'):
     fm = issue['fm']
     h = head(B, g(fm, 'title', 'en'), g(fm, 'title', 'ko'), g(fm, 'desc', 'en') or g(fm, 'lede', 'en'), g(fm, 'desc', 'ko') or g(fm, 'lede', 'ko'))
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
+    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p></div></section>
 <section class="sec"><div class="in">{rows(issue, '')}</div></section></main>{foot(B)}'''
     return fix(h + body, B)
