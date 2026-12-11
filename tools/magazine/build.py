@@ -81,6 +81,9 @@ def md(text, num):
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
 
+def is_draft(fm): return fm.get('draft', '').lower() in ('true', 'yes', '1')
+
+
 def load():
     issues = []
     if not os.path.isdir(CONTENT): return issues
@@ -90,18 +93,20 @@ def load():
         ip = os.path.join(d, 'issue.md')
         if not os.path.exists(ip): continue
         fm, body = front(open(ip, encoding='utf-8').read())
+        if is_draft(fm): continue
         iss = dict(num=num, fm=fm, arts=[], dir=d)
         for fn in sorted(os.listdir(d)):
             m = re.fullmatch(r'(\d+)-(.+)\.md', fn)
             if not m: continue
             afm, abody = front(open(os.path.join(d, fn), encoding='utf-8').read())
+            if is_draft(afm): continue  # draft: true keeps a post (or issue) off the site
             t = split_lang(abody)
             iss['arts'].append(dict(slug=m.group(2), fm=afm, en=t['en'], ko=t['ko'], order=m.group(1)))
             for ln in t['ko'].splitlines():
                 if ln.lstrip().startswith(('#', '>')): KO_HD.update(ln)
             for v in afm.values(): KO_HD.update(v)
         for v in fm.values(): KO_HD.update(v)
-        issues.append(iss)
+        if iss['arts']: issues.append(iss)  # an issue with no public article stays hidden
     return issues
 
 
