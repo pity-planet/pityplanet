@@ -64,11 +64,11 @@
     const f = fetchImpl || ((...a) => root.fetch(...a));
     async function gh(path, opt) {
       opt = opt || {};
-      const r = await f('https://api.github.com' + path, {
+      let r; for (let n = 0; ; n++) { try { r = await f('https://api.github.com' + path, {
         method: opt.method || 'GET', cache: 'no-store',
         headers: Object.assign({ Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }, opt.body ? { 'Content-Type': 'application/json' } : {}),
         body: opt.body ? JSON.stringify(opt.body) : undefined,
-      });
+      }); break; } catch (e) { if (n >= 2) throw new Error('네트워크 연결이 불안정하다. 다시 시도한다'); await new Promise((z) => setTimeout(z, 800 * (n + 1))); } }
       if (!r.ok) { let m = ''; try { m = (await r.json()).message; } catch (e) {} const e = new Error(`GitHub ${r.status} ${m}`); e.status = r.status; throw e; }
       return r.status === 204 ? null : r.json();
     }

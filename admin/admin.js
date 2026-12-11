@@ -86,9 +86,10 @@ ${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</bu
 
   // ---------- image helpers
   function fileToImage(file) {
-    return new Promise((res, rej) => { const u = URL.createObjectURL(file), im = new Image(); im.onload = () => { URL.revokeObjectURL(u); res(im); }; im.onerror = () => rej(new Error('이 사진을 읽지 못했다')); im.src = u; });
+    return new Promise((res, rej) => { const u = URL.createObjectURL(file), im = new Image(); im.onload = () => { URL.revokeObjectURL(u); res(im); }; im.onerror = () => rej(new Error('이 사진을 읽지 못했다. 아이폰이면 설정에서 카메라 형식을 "호환성 우선"으로 바꾸거나 JPEG로 저장해 올린다')); im.src = u; });
   }
   async function prepare(file) {
+    if (file.size > 30e6) throw new Error('사진이 너무 크다 (30MB 이하)');
     const stamp = new Date().toISOString().replace(/\D/g, '').slice(0, 14) + Math.random().toString(36).slice(2, 5);
     const ext = (file.name.match(/\.(\w+)$/) || [, ''])[1].toLowerCase();
     if (['gif', 'svg'].includes(ext) || (ext === 'png' && file.size < 900000)) {
