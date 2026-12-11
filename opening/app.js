@@ -230,7 +230,7 @@
     if (!anim && !needDraw) return;
     lastDraw = now;
     if (anim) tNow = (now - t0) / 1000 + tOffset; else if (!needDraw) return;
-    needDraw = false;
+    needDraw = false; updateCap();
     var env = { t: tNow, moving: live && anim, text: textFor(), curve: curve, curveVer: curveVer };
     var src = getSource(tNow), a = bufA, b = bufB, cur = src;
     a.set(src); cur = a;
@@ -248,6 +248,11 @@
       if (frames >= 20) lowCount = 0; fps = frames; frames = 0; fpsT = now; $('#status').textContent = W + '×' + H + '  ' + fps + ' fps' + (paused ? '  ' + L(TXT.pausedL) : ''); }
   }
 
+  function updateCap() {
+    var names = ORDER.filter(function (id) { return byId[id].on; }).map(function (id) { return L(byId[id].t); });
+    var inn = { sample: ['Sample', '샘플'], image: ['Image', '이미지'], video: ['Video', '영상'], webcam: ['Camera', '카메라'], csv: ['Table', '표'] }[input.kind];
+    $('#cap').innerHTML = '<b>' + (lang === 'ko' ? '그림 1' : 'Fig. 1') + '</b> ' + L(inn) + (names.length ? ' → ' + names.join(' → ') : '');
+  }
   function drawOverlay() {
     vctx.clearRect(0, 0, W, H);
     var show = tool === 'curve' || (byId.ripple.on && tool !== 'view');
