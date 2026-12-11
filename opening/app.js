@@ -85,11 +85,12 @@
   var W = 576, H = 720, out = $('#out'), ov = $('#ov'), octx = out.getContext('2d'), vctx = ov.getContext('2d');
   var srcCv = document.createElement('canvas'), sctx = srcCv.getContext('2d', { willReadFrequently: true });
   var bufA, bufB, imgData, srcPix, staticDirty = true;
+  var facing = 'user';
   var input = { kind: 'sample', media: null, csv: null, video: null, stream: null };
   var tool = 'view', paused = false, t0 = performance.now(), tNow = 0, tOffset = 0, lastDraw = 0, fps = 0, frames = 0, fpsT = performance.now();
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduced) paused = true;
-  var needDraw = true;
+  var needDraw = true, lowCount = 0, rec = null, recT0 = 0, recChunks = [];
 
   var SAMPLE_CSV = (function () {
     var s = 'n,sine,cosine,triangle,steps,wobble\n';
@@ -146,7 +147,7 @@
       var v = input.video;
       if (v && v.readyState >= 2 && v.videoWidth) {
         sctx.fillStyle = '#000'; sctx.fillRect(0, 0, W, H);
-        coverDraw(v, v.videoWidth, v.videoHeight, k === 'webcam');
+        coverDraw(v, v.videoWidth, v.videoHeight, k === 'webcam' && facing === 'user');
         srcPix.set(new Uint32Array(sctx.getImageData(0, 0, W, H).data.buffer));
       }
       return srcPix;
@@ -171,7 +172,7 @@
     $$('#inputs button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.in === kind); });
     input.kind = kind; staticDirty = true; needDraw = true;
     FX.forEach(function (f) { if (WW[f.fn].reset) WW[f.fn].reset(f.st); });
-    $('#csvbox').hidden = kind !== 'csv';
+    $('#csvbox').hidden = kind !== 'csv'; if (kind !== 'webcam') $('#flip').hidden = true;
   }
   function makeVideo() {
     var v = document.createElement('video');
@@ -195,11 +196,11 @@
   }
   function useCam() {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { note('noCam'); return; }
-    navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: { ideal: 960 }, height: { ideal: 720 } }, audio: false }).then(function (stream) {
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, width: { ideal: 960 }, height: { ideal: 720 } }, audio: false }).then(function (stream) {
       stopMedia();
       var v = makeVideo(); v.srcObject = stream; input.stream = stream; input.video = v;
       var p = v.play(); if (p && p.catch) p.catch(function () {});
-      setInput('webcam'); note('inCam');
+      setInput('webcam'); note('inCam'); $('#flip').hidden = false;
     }).catch(function () { note('noCam'); });
   }
   function useCSV(text) {
@@ -241,7 +242,10 @@
     if (cur !== bufB) bufB.set(cur);
     octx.putImageData(imgData, 0, 0);
     drawOverlay();
-    frames++; if (now - fpsT > 1000) { fps = frames; frames = 0; fpsT = now; $('#status').textContent = W + '×' + H + '  ' + fps + ' fps' + (paused ? '  ' + L(TXT.pausedL) : ''); }
+    if (rec && rec.state === 'recording' && now - recT0 > 60000) stopRec();
+    frames++; if (now - fpsT > 1000) {
+      if (frames < 16 && !paused && !rec && lowCount++ >= 2 && $('#detail').value !== '480') { var o = $('#detail'); o.selectedIndex = Math.max(0, o.selectedIndex - 1); setSize(); lowCount = 0; frames = 0; fpsT = now; return; }
+      if (frames >= 20) lowCount = 0; fps = frames; frames = 0; fpsT = now; $('#status').textContent = W + '×' + H + '  ' + fps + ' fps' + (paused ? '  ' + L(TXT.pausedL) : ''); }
   }
 
   function drawOverlay() {
@@ -402,12 +406,39 @@
     }, 'image/png');
   }
 
+  /* ---------- video record ---------- */
+  function pickMime() {
+    var c = ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'];
+    for (var i = 0; i < c.length; i++) if (window.MediaRecorder && MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(c[i])) return c[i];
+    return '';
+  }
+  function stopRec() { if (rec && rec.state === 'recording') rec.stop(); }
+  function toggleRec() {
+    if (rec && rec.state === 'recording') { stopRec(); return; }
+    if (!window.MediaRecorder || !out.captureStream) { $('#status').textContent = lang === 'ko' ? '이 브라우저는 녹화를 지원하지 않는다.' : 'This browser cannot record.'; return; }
+    if (paused) { paused = false; setPauseLabel(); }
+    var mime = pickMime(), stream = out.captureStream(30), chunks = [];
+    try { rec = new MediaRecorder(stream, mime ? { mimeType: mime, videoBitsPerSecond: 6e6 } : { videoBitsPerSecond: 6e6 }); } catch (e) { rec = new MediaRecorder(stream); }
+    rec.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
+    rec.onstop = function () {
+      var type = rec.mimeType || mime || 'video/webm', ext = /mp4/.test(type) ? 'mp4' : 'webm', blob = new Blob(chunks, { type: type });
+      $('#rec').setAttribute('aria-pressed', 'false'); setRecLabel(false); rec = null;
+      var name = 'webwobble-' + new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19) + '.' + ext, file = null;
+      try { file = new File([blob], name, { type: type }); } catch (e) {}
+      if (window.matchMedia && matchMedia('(pointer:coarse)').matches && file && navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file] }).catch(function () {}); return; }
+      var url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click();
+      setTimeout(function () { a.remove(); URL.revokeObjectURL(url); }, 6000);
+    };
+    rec.start(500); recT0 = performance.now(); $('#rec').setAttribute('aria-pressed', 'true'); setRecLabel(true);
+  }
+  function setRecLabel(on) { $('#rec').innerHTML = on ? '<span class="en">Stop (max 60 s)</span><span class="ko">정지 (최대 60초)</span>' : '<span class="en">Record</span><span class="ko">녹화</span>'; }
+
   /* ---------- language ---------- */
   function applyLang() {
     document.documentElement.lang = lang; document.title = lang === 'ko' ? '오프닝 | .webwobble' : 'Opening | .webwobble';
     $('#lg').textContent = lang === 'ko' ? 'EN' : '한';
     $('#lg').setAttribute('aria-label', lang === 'ko' ? 'English' : '한국어');
-    setPauseLabel();
+    setPauseLabel(); setRecLabel(!!(rec && rec.state === 'recording'));
     renderFX(); renderPresets(); setTool(tool); if (input.kind) note(({ sample: 'inSample', image: 'inImage', video: 'inVideo', webcam: 'inCam', csv: 'inCsv' })[input.kind]);
     if (reduced && paused) $('#hint').textContent = L(TXT.reduced);
   }
@@ -419,7 +450,8 @@
     $$('#tools button').forEach(function (b) { b.onclick = function () { setTool(b.dataset.tool); }; });
     $('#pause').onclick = function () { paused = !paused; if (!paused) tOffset = tNow - (performance.now() - t0) / 1000; setPauseLabel(); needDraw = true; if (!paused && reduced) $('#hint').textContent = ''; };
     $('#key').onclick = function () { WW.mosh.keyframe(byId.mosh.st); needDraw = true; };
-    $('#save').onclick = savePNG;
+    $('#save').onclick = savePNG; $('#rec').onclick = toggleRec;
+    $('#flip').onclick = function () { facing = facing === 'user' ? 'environment' : 'user'; useCam(); };
     $('#ratio').value = innerWidth < 700 ? '4:5' : '4:5'; $('#detail').value = innerWidth < 700 ? '640' : '800';
     $('#ratio').onchange = $('#detail').onchange = setSize;
     $$('#inputs button').forEach(function (b) {
