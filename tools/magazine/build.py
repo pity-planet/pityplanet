@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""wobble magazine builder (site root).
+""".webwobble magazine builder (site root).
 
 Content lives in content/issues/NN/ (see content/README.md). Run:
     python3 tools/magazine/build.py        (needs: pip install markdown fonttools brotli)
@@ -14,7 +14,7 @@ CONTENT = os.path.join(ROOT, 'content', 'issues')
 PL = os.path.join(ROOT, 'planet')
 SITE = 'https://pity-planet.github.io/pityplanet/'
 IG = 'https://www.instagram.com/pityplanet/'
-KO_HD = set('wobble')
+KO_HD = set('.webwobble')
 
 
 def esc(s): return html.escape(s, quote=True)
@@ -50,6 +50,11 @@ def split_lang(body):
 
 def md(text, num):
     h = markdown.markdown(text, extensions=['sane_lists','tables'])
+    def _ch(m):
+        n = ord(m.group(1)) - 0x215F
+        return f'<h2 class="ch"><span class="num">{n:02d}</span><span class="cht">{m.group(2)}</span></h2>'
+    h = re.sub(r'<h2>([\u2160-\u216B])\.\s*(.*?)</h2>', _ch, h)
+    h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
 
@@ -81,12 +86,89 @@ def g(fm, key, lang):
     return fm.get(f'{key}_{lang}') or fm.get(f'{key}_en') or fm.get(f'{key}_ko') or fm.get(key, '')
 
 
+# ---------------------------------------------------------------- bitmap / ascii / pixel-sort (static, generated)
+import math, random
+
+
+def ascii_block(cols, rows, seed):
+    """Static ASCII fill inside a wavy band, plus the two ink lines that bound it (cell 6x11 px)."""
+    rng = random.Random(seed)
+    cw, ch = 6, 11
+    ph = rng.uniform(0, 6.28)
+    def centre(x): return rows / 2 + rows * .16 * math.sin(x / cols * 6.28 * 1.15 + ph) + rows * .06 * math.sin(x / cols * 6.28 * 3.1)
+    def half(x): return rows * (.24 + .12 * math.sin(x / cols * 6.28 * 1.7 + ph * 1.3))
+    glyphs = '.,:;-=+*#%@&/\\|!?()[]{}<>~^01'
+    out = []
+    for y in range(rows):
+        row = ''
+        for x in range(cols):
+            d = abs(y + .5 - centre(x)); w = half(x)
+            if d < w and rng.random() < .93 - .45 * (d / w):
+                row += rng.choice(glyphs)
+            else:
+                row += ' '
+        out.append(row.rstrip())
+    top = ' '.join(f'{x * cw},{(centre(x) - half(x)) * ch:.1f}' for x in range(cols + 1))
+    bot = ' '.join(f'{x * cw},{(centre(x) + half(x)) * ch:.1f}' for x in range(cols + 1))
+    W, H = cols * cw, rows * ch
+    svg = f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" aria-hidden="true"><polyline points="{top}"/><polyline points="{bot}"/></svg>'
+    return f'<pre aria-hidden="true">{esc(chr(10).join(out))}</pre>{svg}'
+
+
+def asc_html(seed):
+    return f'<div class="ascw s">{ascii_block(56, 13, seed)}</div><div class="ascw l">{ascii_block(206, 17, seed + 1)}</div>'
+
+
+def tags_html(tags):
+    if not tags: return ''
+    items = [t.strip() for t in tags.split('/') if t.strip()]
+    return '<p class="tags" lang="und">' + ' <i>/</i> '.join(esc(t) for t in items) + '</p>'
+
+
+def pixelsort(path, seed=11):
+    import numpy as np
+    from PIL import Image
+    rng = np.random.default_rng(seed)
+    w, h = 240, 320
+    y, x = np.mgrid[0:h, 0:w].astype(float)
+    v = (np.sin(x / 23 + np.sin(y / 31) * 2.2) + np.sin((x + y) / 37) + np.sin(y / 19 + x / 83) * .8) / 3.6 + .5
+    v = np.clip(v + rng.normal(0, .06, v.shape), 0, 1)
+    pal = np.array([[11, 11, 11], [120, 20, 8], [255, 61, 0], [250, 170, 120], [247, 243, 234]], float)
+    idx = v * (len(pal) - 1); i0 = np.clip(idx.astype(int), 0, len(pal) - 2); f = (idx - i0)[..., None]
+    img = pal[i0] * (1 - f) + pal[i0 + 1] * f
+    lum = img.sum(2)
+    for c in range(w):
+        col = img[:, c].copy(); l = lum[:, c]
+        m = (l > 330) & (l < 700)
+        r = 0
+        while r < h:
+            if m[r]:
+                e = r
+                while e < h and m[e]: e += 1
+                if e - r > 3:
+                    o = np.argsort(l[r:e]); col[r:e] = col[r:e][o]
+                r = e
+            else:
+                r += 1
+        img[:, c] = col
+    for _ in range(14):
+        a = int(rng.integers(0, h - 20)); b = a + int(rng.integers(4, 22)); sh = int(rng.integers(-60, 60))
+        img[a:b] = np.roll(img[a:b], sh, axis=1)
+    Image.fromarray(img.astype('uint8')).resize((w * 2, h * 2), Image.NEAREST).save(path, optimize=True)
+
+
+def masthead(B, deck_en, deck_ko, tags, seed, foot_l, foot_r):
+    return f"""<section class="wmast"><div class="in"><h1 class="mx">.webwobble</h1><div class="mrule"></div>
+<p class="mdeck">{bi(esc(deck_en), esc(deck_ko))}</p>{tags_html(tags)}{asc_html(seed)}
+<p class="mfoot"><span>{foot_l}</span><span>{foot_r}</span></p></div></section>"""
+
+
 # ---------------------------------------------------------------- shell
 def head(B, t_en, t_ko, d_en, d_ko, og=None):
-    t = f'{t_en} | wobble' if t_en != 'wobble' else 'wobble'
-    tk = f'{t_ko} | wobble' if t_en != 'wobble' else 'wobble'
+    t = f'{t_en} | .webwobble' if t_en != '.webwobble' else '.webwobble'
+    tk = f'{t_ko} | .webwobble' if t_en != '.webwobble' else '.webwobble'
     ogm = f'<meta property="og:image" content="{SITE}{og}">' if og else ''
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>document.documentElement.className='js';(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
@@ -96,16 +178,16 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 
 def nav(B):
     return f'''<header class="top"><div class="in">
-<a class="brand hdf" href="{B}" aria-label="wobble">wobble</a>
+<a class="brand hdf" href="{B}" aria-label=".webwobble">.webwobble</a>
 <nav><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></nav>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
 def foot(B):
-    return f'''<footer class="ft"><div class="in"><div class="fw hdf" aria-hidden="true">wobble</div>
+    return f'''<footer class="ft"><div class="in"><div class="fw hdf" aria-hidden="true">.webwobble</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
-<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
+<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
 <div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script></body></html>'''
 
@@ -140,8 +222,8 @@ def cover_card(B, issue, href):
     KO_HD.update(tk)
     lines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(art_title(a, "en")), esc(art_title(a, "ko")))}</li>' for i, a in enumerate(issue['arts'][:6], 1))
     img = f'<img class="ic-art" src="{B}issues/{issue["num"]}/files/{fm["cover_image"]}" alt="">' if fm.get('cover_image') else ''
-    return f'''<a class="icover" href="{href}" aria-label="Issue {int(issue['num']):02d}" style="background:{color};color:{ink}"><div class="ic-top"><span class="ic-mast">wobble</span><span class="ic-no">No.{int(issue['num']):02d}<br>{esc(fm.get('date', ''))}</span></div>
-<div class="ic-theme hdf">{bi(esc(te), esc(tk))}</div>{img}<ul class="ic-lines">{lines}</ul><div class="ic-foot"><span>wobble</span><span>{bi('Issue', '호')} {int(issue['num']):02d}</span></div></a>'''
+    return f'''<a class="icover" href="{href}" aria-label="Issue {int(issue['num']):02d}" style="background:{color};color:{ink}"><div class="ic-top"><span class="ic-mast">.webwobble</span><span class="ic-no">No.{int(issue['num']):02d}<br>{esc(fm.get('date', ''))}</span></div>
+<div class="ic-theme hdf">{bi(esc(te), esc(tk))}</div>{img}<ul class="ic-lines">{lines}</ul><div class="ic-foot"><span>.webwobble</span><span>{bi('Issue', '호')} {int(issue['num']):02d}</span></div></a>'''
 
 
 def fix(s, B):
@@ -150,22 +232,23 @@ def fix(s, B):
 
 # ---------------------------------------------------------------- pages
 def page_home(issues, B=''):
-    h = head(B, 'wobble', 'wobble', 'wobble is a magazine.', 'wobble은 매거진이다.')
+    h = head(B, '.webwobble', '.webwobble', '.webwobble is a magazine.', '.webwobble은 매거진이다.')
     if not issues:
-        body = f'''{nav(B)}<main><section class="cover2"><div class="in">
-<div class="icover empty-c" style="background:#EB4A2D;color:#F7F3EA"><div class="ic-top"><span class="ic-mast">wobble</span><span class="ic-no">No.01</span></div>
-<div class="ic-foot"><span>{bi('The first issue is in preparation.', '첫 호를 준비하고 있다.')}</span><span>wobble</span></div></div>
-<div class="cvr-text"><div class="kick">{bi('Magazine', '매거진')}</div><h1 class="hdf">wobble</h1>
-<p class="lede">{bi('wobble is a magazine. Each issue has one theme, and every page can be read in English and in Korean. The first issue has not been published yet.', 'wobble은 매거진이다. 한 호에 주제가 하나 있고, 모든 페이지를 영어와 한국어로 읽을 수 있다. 첫 호는 아직 나오지 않았다.')}</p>
+        body = f'''{nav(B)}<main>{masthead(B, 'An independent magazine. One theme per issue, every page in English and Korean.', '한 호에 주제가 하나인 독립 매거진. 모든 페이지를 영어와 한국어로 읽을 수 있다.', '', 3, 'No.01', bi('In preparation', '준비 중'))}<section class="cover2"><div class="in">
+<div class="icover empty-c" style="background:#EB4A2D;color:#F7F3EA"><div class="ic-top"><span class="ic-mast">.webwobble</span><span class="ic-no">No.01</span></div>
+<div class="ic-foot"><span>{bi('The first issue is in preparation.', '첫 호를 준비하고 있다.')}</span><span>.webwobble</span></div></div>
+<div class="cvr-text"><div class="kick">{bi('Magazine', '매거진')}</div><h1 class="hdf">.webwobble</h1>
+<p class="lede">{bi('.webwobble is a magazine. Each issue has one theme, and every page can be read in English and in Korean. The first issue has not been published yet.', '.webwobble은 매거진이다. 한 호에 주제가 하나 있고, 모든 페이지를 영어와 한국어로 읽을 수 있다. 첫 호는 아직 나오지 않았다.')}</p>
 <a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></div></div></section>
 </main>{foot(B)}'''
         return fix(h + body, B)
     iss = issues[0]
     fm = iss['fm']
     base = f'{B}issues/{iss["num"]}/'
-    tick = [('wobble', 'wobble'), (g(fm, 'title', 'en'), g(fm, 'title', 'ko'))] + [(art_title(a, 'en'), art_title(a, 'ko')) for a in iss['arts']]
+    tick = [('.webwobble', '.webwobble'), (g(fm, 'title', 'en'), g(fm, 'title', 'ko'))] + [(art_title(a, 'en'), art_title(a, 'ko')) for a in iss['arts']]
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-    body = f'''{nav(B)}<main><section class="cover2"><div class="in">{cover_card(B, iss, base)}
+    alltags = fm.get('tags') or ' / '.join(a['fm'].get('tags', '') for a in iss['arts'] if a['fm'].get('tags'))
+    body = f'''{nav(B)}<main>{masthead(B, g(fm, 'lede', 'en'), g(fm, 'lede', 'ko'), alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}<section class="cover2"><div class="in">{cover_card(B, iss, base)}
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue', '호')} {int(iss['num']):02d}</span><span class="chip">{bi(esc(de), esc(dk))}</span></div>
 <h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
@@ -175,7 +258,7 @@ def page_home(issues, B=''):
 
 
 def page_archive(issues, B='../'):
-    h = head(B, 'Issues', '호 목록', 'All issues of wobble.', 'wobble의 모든 호.')
+    h = head(B, 'Issues', '호 목록', 'All issues of .webwobble.', '.webwobble의 모든 호.')
     if issues:
         items = ''
         for i in issues:
@@ -201,6 +284,19 @@ def page_issue(issue, B='../../'):
     return fix(h + body, B)
 
 
+def idx(a):
+    def one(t):
+        hs = re.findall(r'^## (.+)$', t, flags=re.M)
+        out = []
+        for x in hs:
+            m = re.match(r'([\u2160-\u216B])\.\s*(.*)', x)
+            out.append(f'<b>{ord(m.group(1)) - 0x215F:02d}</b> {esc(m.group(2))}' if m else esc(x))
+        return ' <i>/</i> '.join(out)
+    k, e = one(a['ko']), one(a['en'])
+    if not k: return ''
+    return f'<p class="idx">{bi(e, k)}</p>'
+
+
 def page_article(issue, i, B='../../../'):
     a = issue['arts'][i]
     fm = a['fm']
@@ -218,25 +314,26 @@ def page_article(issue, i, B='../../../'):
     else:
         nxt = f'<section class="next">{back}</section>'
     body = f'''{nav(B)}<main><article>
-<header class="art-head"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</div><h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p></div></header>{cover}
+<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</div><h1 class="hdf">{hd(en, ko)}</h1>
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
 <div class="in art-body"><aside class="art-meta">{meta}</aside><div class="art-text"><div class="en">{md(a['en'], issue['num'])}</div><div class="ko">{md(a['ko'], issue['num'])}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 
 
 def page_about(B='../'):
-    h = head(B, 'About', '소개', 'About wobble.', 'wobble 소개.')
-    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About wobble', 'wobble 소개')}</h1></div></section>
+    h = head(B, 'About', '소개', 'About .webwobble.', '.webwobble 소개.')
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About .webwobble', '.webwobble 소개')}</h1></div></section>
 <section class="sec"><div class="in prose">
-<p class="first">{bi('wobble is a magazine. Each issue has one theme.', 'wobble은 매거진이다. 한 호에 주제가 하나 있다.')}</p>
+<p class="first">{bi('.webwobble is a magazine. Each issue has one theme.', '.webwobble은 매거진이다. 한 호에 주제가 하나 있다.')}</p>
 <p>{bi('Every page has an English and a Korean version. The button at the top right switches between them.', '모든 페이지에 영어판과 한국어판이 있다. 오른쪽 위 버튼으로 바꾼다.')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
-<p>{bi('Headlines are set in Unbounded, Inter Tight and Noto Sans KR. English body text is set in Source Serif 4 and Korean body text in Chosunilbo Myeongjo, with Noto Serif KR as the fallback. All except Chosunilbo Myeongjo are under the SIL Open Font License 1.1.', '제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 영문 본문은 Source Serif 4로, 한글 본문은 조선일보명조로 짜고 빠진 글자는 Noto Serif KR로 채운다. 조선일보명조를 뺀 글꼴은 SIL Open Font License 1.1을 따른다.')}</p>
+<p>{bi('The masthead and labels are set in the bitmap font Galmuri. Headlines are set in Unbounded, Inter Tight and Noto Sans KR. English body text is set in Source Serif 4 and Korean body text in Chosunilbo Myeongjo, with Noto Serif KR as the fallback. All except Chosunilbo Myeongjo are under the SIL Open Font License 1.1.', '제호와 표지 글자는 비트맵 글꼴 갈무리로 짠다. 제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 영문 본문은 Source Serif 4로, 한글 본문은 조선일보명조로 짜고 빠진 글자는 Noto Serif KR로 채운다. 조선일보명조를 뺀 글꼴은 SIL Open Font License 1.1을 따른다.')}</p>
 <ul class="lic"><li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Inter Tight, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InterTight.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li>
+<li>Galmuri, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Galmuri.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Source Serif 4, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-SourceSerif4.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>{bi('Chosunilbo Myeongjo (ChosunilboNM), © The Chosun Ilbo. Provided free of charge to individuals and companies.', '조선일보명조(ChosunilboNM), © 조선일보. 개인과 기업에 무료로 제공된다.')} <a href="{B}mag/fonts/ChosunilboMyeongjo-LICENSE.txt">{bi('Terms', '이용 조건')}</a></li></ul>
@@ -244,14 +341,14 @@ def page_about(B='../'):
     return fix(h + body, B)
 
 
-NOT_FOUND = r'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>wobble</title>
+NOT_FOUND = r'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>.webwobble</title>
 <script>
 (function(){var base='/pityplanet/',p=location.pathname;if(p.indexOf(base)!==0)return;var rest=p.slice(base.length);var top=rest.split('/')[0];
 var old=__OLD__;
 if(old.indexOf(top)>-1&&top!==''){location.replace(base+'planet/'+rest+location.search+location.hash);return}
 document.addEventListener('DOMContentLoaded',function(){document.body.hidden=false})})();
 </script><style>body{font:18px/1.6 monospace;background:#F7F6F3;color:#101010;margin:0;padding:60px 24px;text-align:center}a{color:#101010}</style></head>
-<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/pityplanet/">wobble</a> · <a href="/pityplanet/planet/">pityplanet</a></p></body></html>'''
+<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/pityplanet/">.webwobble</a> · <a href="/pityplanet/planet/">pityplanet</a></p></body></html>'''
 
 
 def write(path, s):
@@ -288,6 +385,11 @@ def fonts(body_text=''):
         os.remove(tmp)
     sub(os.path.join(src, 'CNM.ttf'), os.path.join(d, 'ChosunilboMyeongjo.woff2'), text=''.join(sorted(set(body_text) | KO_HD)) + ' 0123456789.,:;-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
     shutil.copy(os.path.join(src, 'CNM-LICENSE.txt'), os.path.join(d, 'ChosunilboMyeongjo-LICENSE.txt'))
+    gtxt = ''.join(sorted(set(body_text) | KO_HD)) + ''.join(chr(c) for c in range(0x20, 0x7F)) + '·→←↗'
+    sub(os.path.join(src, 'Galmuri11.ttf'), os.path.join(d, 'Galmuri11.woff2'), text=gtxt)
+    sub(os.path.join(src, 'Galmuri11-Bold.ttf'), os.path.join(d, 'Galmuri11Bold.woff2'), text=gtxt)
+    sub(os.path.join(src, 'GalmuriMono11.ttf'), os.path.join(d, 'GalmuriMono11.woff2'), text=''.join(chr(c) for c in range(0x20, 0x7F)))
+    shutil.copy(os.path.join(src, 'Galmuri-OFL.txt'), os.path.join(d, 'OFL-Galmuri.txt'))
     for a, b in (('Unb-OFL.txt', 'OFL-Unbounded.txt'), ('IT-OFL.txt', 'OFL-InterTight.txt'), ('NKR-OFL.txt', 'OFL-NotoSansKR.txt'), ('SS-OFL.txt', 'OFL-SourceSerif4.txt'), ('NSK-OFL.txt', 'OFL-NotoSerifKR.txt')):
         shutil.copy(os.path.join(src, a), os.path.join(d, b))
 
@@ -315,6 +417,8 @@ def main():
     old = sorted(n for n in os.listdir(PL) if os.path.isdir(os.path.join(PL, n)))
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))
     write('.nojekyll', '')
+    os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
+    pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
     txt = ''.join(re.sub(r'<[^>]+>', ' ', v) for v in pages.values())
     fonts(html.unescape(txt))
     print('issues', len(issues), 'articles', sum(len(i['arts']) for i in issues), 'pages', len(pages))

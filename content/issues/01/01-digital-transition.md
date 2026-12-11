@@ -6,6 +6,7 @@ dek_ko: 대상의 불확실성, 예술적 경험의 변화, 고전의 새로운 
 tag_en: Essay
 tag_ko: 기고문
 author: 
+tags: 디지털 전환 / digital transition / デジタル転換 / transition numérique / 정서 / affect / 感情 / affect / 대상 / object / 対象 / objet / 알고리즘 / algorithm / アルゴリズム / algorithme / 플랫폼 / platform / プラットフォーム / plateforme / 아우라 / aura / オーラ / aura / 복제 / reproduction / 複製 / reproduction / 생성 / generation / 生成 / génération / 생성형 인공지능 / generative AI / 生成AI / IA générative / 진정성 / authenticity / 真正性 / authenticité / 고전 / classic / 古典 / classique / 보존 / preservation / 保存 / conservation / 디지털 유산 / digital heritage / デジタル遺産 / patrimoine numérique / 아카이브 / archive / アーカイブ / archive / 주의 / attention / 注意 / attention / 기억 / memory / 記憶 / mémoire / 벤야민 / Benjamin / ベンヤミン / Benjamin
 date: 2026-12-11
 ---
 === ko

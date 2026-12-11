@@ -17,3 +17,4 @@ r.addEventListener('mouseleave',function(){pv.classList.remove('on')});
 r.addEventListener('mousemove',function(e){var x=Math.min(e.clientX+28,innerWidth-290),y=Math.max(10,Math.min(e.clientY-120,innerHeight-360));pv.style.transform='translate('+x+'px,'+y+'px)'})})}
 }
 })();
+(function(){var t=document.querySelector('.art-text');if(!t)return;var b=document.createElement('div');b.className='prog';document.body.appendChild(b);function u(){var r=t.getBoundingClientRect(),h=r.height-innerHeight*.6,p=Math.min(1,Math.max(0,-r.top/Math.max(h,1)));b.style.transform='scaleX('+p+')'}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();
