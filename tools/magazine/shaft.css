@@ -38,3 +38,6 @@ body{overflow-x:clip}
 .pagehd.shaft-open .kick{color:inherit;opacity:1;letter-spacing:.14em}
 .pagehd.shaft-open .lede{color:inherit;max-width:34em;border-top:2px solid currentColor;padding-top:14px}
 .pagehd.shaft-open .in{max-width:none;margin:0;padding-left:max(22px,5vw);padding-right:max(22px,5vw)}
+
+.sh-hud{position:fixed;left:max(14px,2vw);bottom:46px;z-index:30;font:700 11px/1 'MagUnb',sans-serif;letter-spacing:.14em;background:#0B0B0B;color:#F7F6F3;padding:6px 8px;visibility:hidden;pointer-events:none}
+.sh-hud.show{visibility:visible}

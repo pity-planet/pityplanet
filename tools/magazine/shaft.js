@@ -32,4 +32,21 @@
   }
   addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
   upd();
+
+  /* chapter marker: small fixed label, switches by hard cut */
+  var hud = document.createElement('div'); hud.className = 'sh-hud'; hud.setAttribute('aria-hidden', 'true'); document.body.appendChild(hud);
+  function hudUpd() {
+    var vis = cards.filter(function (c) { return c.offsetParent; });
+    var vh = innerHeight, cur = -1, inCard = false;
+    vis.forEach(function (c, i) {
+      var r = c.getBoundingClientRect();
+      if (r.top < vh * .5) cur = i;
+      if (r.top < vh * .6 && r.bottom > vh * .4) inCard = true;
+    });
+    var txt = cur < 0 ? '' : (('0' + (cur + 1)).slice(-2) + ' / ' + ('0' + vis.length).slice(-2));
+    if (hud.textContent !== txt) hud.textContent = txt;
+    hud.className = 'sh-hud' + (txt && !inCard ? ' show' : '');
+  }
+  addEventListener('scroll', function () { requestAnimationFrame(hudUpd); }, { passive: true });
+  hudUpd();
 })();
