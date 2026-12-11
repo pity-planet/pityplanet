@@ -68,16 +68,16 @@ PER_SCENE = max(len(v) for v in SCENES.values())
 # ---------------------------------------------------------------- articles
 ARTICLES = [
     dict(slug='things-a-to-z', en='Things A to Z', ko='물건 A부터 Z까지', tag=('Index', '색인'), acc='yellow',
-         dek=(f'{len(THINGS)} kinds of things, {N_THINGS} drawings.', f'물건 {len(THINGS)}종, 그림 {N_THINGS}장이에요.'),
+         dek=(f'{len(THINGS)} kinds of things, {N_THINGS} drawings.', f'물건 {len(THINGS)}종, 그림 {N_THINGS}장.'),
          hero='sketches/svg/guitar_2.svg', stk=['sneaker_3', 'cloud_4']),
     dict(slug='gwangju', en='Gwangju', ko='광주', tag=('Drawings', '그림'), acc='blue',
-         dek=(f'{N_GJ} drawings of things from the city.', f'광주의 물건을 그린 그림 {N_GJ}장이에요.'),
+         dek=(f'{N_GJ} drawings of things from the city.', f'광주의 물건을 그린 그림 {N_GJ}장.'),
          hero='gwangju/svg/gj_tiger_baseball_1.svg', stk=['gj_otter_family_2', 'gj_ginkgo_tree_3'], stkp='gwangju/svg/'),
     dict(slug='scenes', en='Scenes', ko='장면', tag=('Drawings', '그림'), acc='pink',
-         dek=(f'{len(SCENES)} scenes, up to {PER_SCENE} versions each.', f'장면 {len(SCENES)}개이고, 장면마다 최대 {PER_SCENE}가지 버전이 있어요.'),
+         dek=(f'{len(SCENES)} scenes, up to {PER_SCENE} versions each.', f'장면 {len(SCENES)}개. 장면마다 최대 {PER_SCENE}가지 버전이 있다.'),
          hero='sketches/svg/cx_city_night_2.svg', stk=['street_lamp_3', 'stars_5']),
     dict(slug='pityplanet', en='Project: pityplanet', ko='프로젝트: pityplanet', tag=('Project', '프로젝트'), acc='ink',
-         dek=('A project with its own site. This is the way in.', '따로 사이트가 있는 프로젝트예요. 여기가 입구예요.'),
+         dek=('A project with its own site. This is the way in.', '따로 사이트가 있는 프로젝트. 이 글이 입구다.'),
          hero='posters/img/en/06.webp', hero_ko='posters/img/ko/06.webp', stk=['bus_3', 'umbrella_2']),
 ]
 ACC = {'yellow': ('#E4FF3C', '#101010'), 'blue': ('#2A35FF', '#F5F4EE'), 'pink': ('#FFB0E0', '#101010'), 'ink': ('#101010', '#E4FF3C')}
@@ -108,7 +108,7 @@ def foot(B):
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Current issue', '최신호')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Projects', '프로젝트')}</h4><a href="{B}issues/01/pityplanet/">pityplanet</a><a href="{IG}">Instagram @pityplanet</a></div>
 <div><h4>{bi('Credits', '크레딧')}</h4><p>{bi('Handwriting and drawings @pityplanet', '손글씨와 그림 @pityplanet')}</p>
-<p class="sm">Font: Miraero Normal © 2016 Damheo Lee, MIT License. Unbounded, Instrument Serif and Noto Serif KR, SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
+<p class="sm">Font: Miraero Normal © 2016 Damheo Lee, MIT License. Unbounded, Inter Tight and Noto Sans KR, SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
 <div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script></body></html>'''
 
@@ -142,7 +142,7 @@ COLLAGE = [('sketches/svg/sneaker_3.svg', 'c1'), ('sketches/svg/cx_cafe_2.svg', 
 
 
 def page_home(B='', base='issues/01/'):
-    h = head(B, 'wobble', 'wobble', 'wobble is a magazine of drawings. Issue 01 is called things.', 'wobble은 그림으로 만드는 매거진이에요. 1호의 주제는 물건이에요.')
+    h = head(B, 'wobble', 'wobble', 'wobble is a magazine of drawings. Issue 01 is called things.', 'wobble은 그림으로 만드는 매거진이다. 1호의 주제는 물건이다.')
     col = ''.join(f'<figure class="card {c}"><img src="{B}planet/{p}" alt="" loading="lazy"></figure>' for p, c in COLLAGE)
     cl = ''.join(f'<li><a href="{B}{base}{a["slug"]}/"><b>{i:02d}</b><span>{bi(esc(a["en"]), esc(a["ko"]))}</span></a></li>' for i, a in enumerate(ARTICLES, 1))
     covlines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(a["en"]), esc(a["ko"]))}</li>' for i, a in enumerate(ARTICLES, 1))
@@ -153,12 +153,12 @@ def page_home(B='', base='issues/01/'):
 <ul class="ic-lines">{covlines}</ul><div class="ic-foot"><span>{bi('A magazine of drawings', '그림으로 만드는 매거진')}</span><span>wobble</span></div></a>
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue 01', '1호')}</span><span class="chip">{bi('December 2026', '2026년 12월')}</span><span class="chip blue">{bi('Things', '물건')}</span></div>
 <h1 class="hdf">{hd('Issue 01: Things', '1호: 물건')}</h1>
-<p class="lede">{bi('A magazine of drawings. Issue 01 is about things: the ones in the sketchbook, the ones from Gwangju, and the scenes they end up in.', '그림으로 만드는 매거진이에요. 1호는 물건을 다뤄요. 스케치북에 있는 물건, 광주의 물건, 그 물건들이 놓인 장면이에요.')}</p>
+<p class="lede">{bi('A magazine of drawings. Issue 01 is about things: the ones in the sketchbook, the ones from Gwangju, and the scenes they end up in.', '그림으로 만드는 매거진. 1호는 물건을 다룬다. 스케치북에 있는 물건, 광주의 물건, 그 물건들이 놓인 장면을 싣는다.')}</p>
 <ol class="cl">{cl}</ol></div></div>{band(TICK)}</section>
 <section class="sec"><div class="in"><div class="kick">{bi('From the drawings', '그림에서')}</div><div class="strip">{col}</div></div></section>
 <section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(B, B + base)}</div></section>
 <section class="proj"><div class="in"><div class="pt"><div class="kick">{bi('Projects', '프로젝트')}</div><h2 class="hdf">{hd('pityplanet', 'pityplanet')}</h2>
-<p>{bi('A project with its own site: a map, games, drops, posters and a sketchbook. The magazine uses its drawings.', '자기 사이트가 따로 있는 프로젝트예요. 지도, 게임, 드롭, 포스터, 스케치북이 있어요. 매거진은 이 프로젝트의 그림을 써요.')}</p>
+<p>{bi('A project with its own site: a map, games, drops, posters and a sketchbook. The magazine uses its drawings.', '자기 사이트가 따로 있는 프로젝트다. 지도, 게임, 드롭, 포스터, 스케치북이 있다. 매거진은 이 프로젝트의 그림을 쓴다.')}</p>
 <a class="btn" href="{B}planet/">{bi('Go to the pityplanet site', 'pityplanet 사이트로 가기')} →</a><a class="btn alt" href="{B}{base}pityplanet/">{bi('Read the project page', '프로젝트 소개 읽기')}</a></div>
 <div class="pp"><img class="en" src="{B}planet/posters/img/en/t06.webp" alt=""><img class="ko" src="{B}planet/posters/img/ko/t06.webp" alt=""><img class="en" src="{B}planet/posters/img/en/t12.webp" alt=""><img class="ko" src="{B}planet/posters/img/ko/t12.webp" alt=""></div></div></section>
 </main>{foot(B)}'''
@@ -166,37 +166,37 @@ def page_home(B='', base='issues/01/'):
 
 
 def page_archive(B='../'):
-    h = head(B, 'Issues', '호 목록', 'All issues of wobble.', 'wobble의 모든 호예요.')
+    h = head(B, 'Issues', '호 목록', 'All issues of wobble.', 'wobble의 모든 호.')
     body = f'''{nav(B)}<main><section class="pagehd yellow"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('Issues', '호 목록')}</h1>
-<p class="lede">{bi('Every issue, newest first.', '지금까지 낸 호를 최신순으로 모았어요.')}</p>{stk(B, 'cx_planet_cat_4', 'hs')}</div></section>
+<p class="lede">{bi('Every issue, newest first.', '지금까지 낸 호를 최신순으로 모았다.')}</p>{stk(B, 'cx_planet_cat_4', 'hs')}</div></section>
 <section class="sec"><div class="in"><a class="iss" href="{B}issues/01/"><div class="cvr"><b class="hdf">01</b><img src="{B}planet/sketches/svg/guitar_2.svg" alt=""></div>
 <div class="tx"><div class="kick">{bi('December 2026', '2026년 12월')}</div><h2 class="hdf">{hd('Issue 01: Things', '1호: 물건')}</h2>
-<p>{bi('Things A to Z, Gwangju, Scenes and the project page for pityplanet.', '물건 A부터 Z까지, 광주, 장면, pityplanet 프로젝트 소개가 들어 있어요.')}</p><span class="btn">{bi('Read issue 01', '1호 읽기')} →</span></div></a></div></section></main>{foot(B)}'''
+<p>{bi('Things A to Z, Gwangju, Scenes and the project page for pityplanet.', '물건 A부터 Z까지, 광주, 장면, pityplanet 프로젝트 소개를 싣는다.')}</p><span class="btn">{bi('Read issue 01', '1호 읽기')} →</span></div></a></div></section></main>{foot(B)}'''
     return h + body
 
 
 def page_issue(B='../../'):
-    h = head(B, 'Issue 01: Things', '1호: 물건', 'Issue 01 of wobble. Four articles about things.', 'wobble 1호예요. 물건에 대한 글이 네 편 있어요.')
+    h = head(B, 'Issue 01: Things', '1호: 물건', 'Issue 01 of wobble. Four articles about things.', 'wobble 1호. 물건에 대한 글이 네 편 있다.')
     body = f'''{nav(B)}<main><section class="pagehd yellow"><div class="in"><div class="kick">{bi('December 2026', '2026년 12월')}</div><h1 class="hdf">{hd('Issue 01: Things', '1호: 물건')}</h1>
-<p class="lede">{bi('Four articles. Each one can be read on its own.', '글이 네 편 있어요. 어느 것부터 읽어도 돼요.')}</p>{stk(B, 'cx_cat_moon_3', 'hs')}</div></section>
+<p class="lede">{bi('Four articles. Each one can be read on its own.', '글이 네 편 있다. 어느 것부터 읽어도 된다.')}</p>{stk(B, 'cx_cat_moon_3', 'hs')}</div></section>
 <section class="sec"><div class="in">{rows(B, '')}</div></section></main>{foot(B)}'''
     return h + body
 
 
 def page_about(B='../'):
-    h = head(B, 'About', '소개', 'About wobble.', 'wobble 소개예요.')
+    h = head(B, 'About', '소개', 'About wobble.', 'wobble 소개.')
     body = f'''{nav(B)}<main><section class="pagehd blue"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About wobble', 'wobble 소개')}</h1>{stk(B, 'cx_cat_headphones_2', 'hs')}</div></section>
 <section class="sec"><div class="in prose">
-<p class="first">{bi('wobble is a magazine of drawings. Each issue has one subject and picks drawings and projects that already exist.', 'wobble은 그림으로 만드는 매거진이에요. 한 호에 주제가 하나 있고, 이미 만들어 둔 그림과 프로젝트에서 골라 담아요.')}</p>
-<p>{bi('The name comes from the lines. Lines that came out crooked are kept crooked.', '이름은 선에서 따왔어요. 삐뚤게 나온 선은 삐뚤게 둬요.')}</p>
-<p>{bi('Issue 01 is about things. Every page has an English and a Korean version. The button at the top right switches between them.', '1호의 주제는 물건이에요. 모든 페이지에 영어판과 한국어판이 있고, 오른쪽 위 버튼으로 바꿔요.')}</p>
+<p class="first">{bi('wobble is a magazine of drawings. Each issue has one subject and picks drawings and projects that already exist.', 'wobble은 그림으로 만드는 매거진이다. 한 호에 주제가 하나 있고, 이미 만들어 둔 그림과 프로젝트에서 골라 싣는다.')}</p>
+<p>{bi('The name comes from the lines. Lines that came out crooked are kept crooked.', '이름은 선에서 따왔다. 삐뚤게 나온 선은 삐뚤게 둔다.')}</p>
+<p>{bi('Issue 01 is about things. Every page has an English and a Korean version. The button at the top right switches between them.', '1호의 주제는 물건이다. 모든 페이지에 영어판과 한국어판이 있고, 오른쪽 위 버튼으로 바꾼다.')}</p>
 <p><a class="btn" href="{B}issues/01/">{bi('Read issue 01', '1호 읽기')} →</a><a class="btn alt" href="{IG}">Instagram @pityplanet</a></p>
 <h2 class="hdf" id="credits">{hd('Credits', '크레딧')}</h2><p>{bi('Handwriting and drawings @pityplanet', '손글씨와 그림 @pityplanet')}</p>
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
 <ul class="lic"><li>Miraero Normal © 2016 Damheo Lee, MIT License. <a href="{B}planet/fonts/LICENSE-MiraeroNormal.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Instrument Serif, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InstrumentSerif.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
+<li>Inter Tight, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InterTight.txt">{bi('License text', '라이선스 전문')}</a></li>
+<li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
 </div></section></main>{foot(B)}'''
     return h + body
 
@@ -211,7 +211,7 @@ def body_az(B):
     by = {}
     for k in sorted(THINGS, key=lambda k: nice(k)):
         by.setdefault(nice(k)[0].upper(), []).append(k)
-    out = f'<section class="sec"><div class="in prose"><p class="first">{bi(f"This is an index of everything in the sketchbook that is a single thing. There are {len(THINGS)} kinds. The number next to a name is how many drawings of it there are. Click a drawing to enlarge it.", f"스케치북에 있는 물건을 하나씩 모은 색인이에요. 모두 {len(THINGS)}종이에요. 이름 옆 숫자는 그 물건을 그린 그림 수예요. 그림을 누르면 크게 볼 수 있어요.")}</p></div></section>'
+    out = f'<section class="sec"><div class="in prose"><p class="first">{bi(f"This is an index of everything in the sketchbook that is a single thing. There are {len(THINGS)} kinds. The number next to a name is how many drawings of it there are. Click a drawing to enlarge it.", f"스케치북에 있는 물건을 하나씩 모은 색인이다. 모두 {len(THINGS)}종이다. 이름 옆 숫자는 그 물건을 그린 그림 수다. 그림을 누르면 크게 볼 수 있다.")}</p></div></section>'
     for L, ks in by.items():
         items = ''
         for k in ks:
@@ -227,7 +227,7 @@ def body_gj(B):
     for k in sorted(GJ, key=lambda k: nice(k)):
         v = GJ[k]
         cells += f'<figure class="gj card" data-big="{P}{v[0]}"><img src="{P}{v[0]}" alt="" loading="lazy"><figcaption>{bi(esc(nice(k)), esc(KO_GJ[k]))}<span class="ct">{len(v)}</span></figcaption></figure>'
-    return f'''<section class="sec"><div class="in prose"><p class="first">{bi(f'There are {N_GJ} drawings of things from Gwangju, in {len(GJ)} kinds. This page shows one of each. The number is how many drawings the kind has.', f'광주의 물건을 그린 그림이 {N_GJ}장 있고, {len(GJ)}종이에요. 이 페이지에는 종류마다 한 장씩 실었어요. 숫자는 그 종류의 그림 수예요.')}</p>
+    return f'''<section class="sec"><div class="in prose"><p class="first">{bi(f'There are {N_GJ} drawings of things from Gwangju, in {len(GJ)} kinds. This page shows one of each. The number is how many drawings the kind has.', f'광주의 물건을 그린 그림이 {N_GJ}장 있고, {len(GJ)}종이다. 이 페이지에는 종류마다 한 장씩 실었다. 숫자는 그 종류의 그림 수다.')}</p>
 <p><a class="btn" href="{B}planet/gwangju/">{bi('See all drawings', '그림 전부 보기')} →</a></p></div></section>
 <section class="sec tint"><div class="in"><div class="grid g4">{cells}</div></div></section>'''
 
@@ -238,7 +238,7 @@ def body_scenes(B):
     for i, k in enumerate(sorted(SCENES, key=lambda k: nice(k))):
         v = SCENES[k]
         cells += f'<article class="scene s{i % 3}"><div class="big">{cardimg(P + v[0])}</div><div class="sm">{cardimg(P + v[1])}{cardimg(P + v[2])}</div><h3>{bi(esc(nice(k)), esc(KO_SCENES[k]))}<span class="ct">{len(v)}</span></h3></article>'
-    return f'''<section class="sec"><div class="in prose"><p class="first">{bi(f'A scene is a drawing with several things in it. There are {len(SCENES)} scenes, and each has up to {PER_SCENE} versions. Cats appear in some of them. The number is how many versions there are.', f'장면은 물건 여러 개가 함께 들어간 그림이에요. 장면은 {len(SCENES)}개이고, 장면마다 버전이 최대 {PER_SCENE}가지 있어요. 고양이가 나오는 장면도 있어요. 숫자는 버전 수예요.')}</p></div></section>
+    return f'''<section class="sec"><div class="in prose"><p class="first">{bi(f'A scene is a drawing with several things in it. There are {len(SCENES)} scenes, and each has up to {PER_SCENE} versions. Cats appear in some of them. The number is how many versions there are.', f'장면은 물건 여러 개가 함께 들어간 그림이다. 장면은 {len(SCENES)}개이고, 장면마다 버전이 최대 {PER_SCENE}가지 있다. 고양이가 나오는 장면도 있다. 숫자는 버전 수다.')}</p></div></section>
 <section class="sec tint2"><div class="in"><div class="scenes">{cells}</div></div></section>'''
 
 
@@ -248,8 +248,8 @@ def body_proj(B):
     items = [('Map', '지도', 'map/'), ('Escape game', '방탈출 게임', 'escape/'), ('Stories', '이야기', 'twine/'), ('Instruments', '악기', 'instruments/'),
              ('Pixel walk', '픽셀 산책', 'pixelgame/'), ('Drops', '드롭', 'drop/'), ('Posters', '포스터', 'posters/'), ('Sketchbook', '스케치북', 'sketches/')]
     lk = ''.join(f'<a class="chipl" href="{P}{h}">{bi(a, b)} ↗</a>' for a, b, h in items)
-    return f'''<section class="sec"><div class="in prose"><p class="first">{bi('pityplanet is a project by @pityplanet. It has its own site, and the drawings in this issue come from it.', 'pityplanet은 @pityplanet의 프로젝트예요. 사이트가 따로 있고, 이번 호의 그림도 거기서 가져왔어요.')}</p>
-<p>{bi('The site has a map, games, stories, instruments, drops, posters and a sketchbook. Each link below opens one of them.', '사이트에는 지도, 게임, 이야기, 악기, 드롭, 포스터, 스케치북이 있어요. 아래 링크를 누르면 각각 열려요.')}</p>
+    return f'''<section class="sec"><div class="in prose"><p class="first">{bi('pityplanet is a project by @pityplanet. It has its own site, and the drawings in this issue come from it.', 'pityplanet은 @pityplanet의 프로젝트다. 사이트가 따로 있고, 이번 호의 그림도 거기서 가져왔다.')}</p>
+<p>{bi('The site has a map, games, stories, instruments, drops, posters and a sketchbook. Each link below opens one of them.', '사이트에는 지도, 게임, 이야기, 악기, 드롭, 포스터, 스케치북이 있다. 아래 링크를 누르면 각각 열린다.')}</p>
 <p><a class="btn" href="{P}">{bi('Go to the pityplanet site', 'pityplanet 사이트로 가기')} →</a><a class="btn alt" href="{IG}">Instagram @pityplanet</a></p></div></section>
 <section class="sec tint"><div class="in"><div class="chips">{lk}</div></div></section>
 <section class="sec"><div class="in"><div class="grid g4">{ps}</div></div></section>'''
@@ -283,17 +283,16 @@ def page_article(i, B='../../../'):
 # ---------------------------------------------------------------- assets
 CSS = r'''@font-face{font-family:'Miraero';src:url(../planet/fonts/MiraeroNormal.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'MagUnb';src:url(fonts/Unbounded.woff2) format('woff2');font-weight:200 900;font-display:swap}
-@font-face{font-family:'MagSerif';src:url(fonts/InstrumentSerif.woff2) format('woff2');font-style:normal;font-display:swap}
-@font-face{font-family:'MagSerif';src:url(fonts/InstrumentSerifItalic.woff2) format('woff2');font-style:italic;font-display:swap}
-@font-face{font-family:'MagKR';src:url(fonts/NotoSerifKR.woff2) format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:'MagSerif';src:url(fonts/InterTight.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'MagKR';src:url(fonts/NotoSansKR.woff2) format('woff2');font-weight:100 900;font-display:swap}
 :root{--k:#0B0B0B;--p:#F7F6F3;--g:#EDECE7;--m:#86857F;--l:rgba(11,11,11,.16);--a:#FF3D00;--w:1320px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--p);color:var(--k);font:16px/1.75 'Miraero',monospace;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}img{max-width:100%;height:auto}
 html[lang=ko] .en,html[lang=en] .ko{display:none!important}
 .in{max-width:var(--w);margin:0 auto;padding:0 40px;position:relative}
-.hdf{font-family:'MagSerif','Miraero',serif;font-weight:400;letter-spacing:-.02em}
-html[lang=ko] .hdf{font-family:'MagKR','MagSerif','Miraero',serif;font-weight:500;letter-spacing:-.04em}
+.hdf{font-family:'MagSerif','Miraero',sans-serif;font-weight:600;letter-spacing:-.05em}
+html[lang=ko] .hdf{font-family:'MagKR','MagSerif','Miraero',sans-serif;font-weight:700;letter-spacing:-.05em}
 .kick{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--m);margin:0 0 18px}
 .btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:15px;text-decoration:none;background:var(--k);color:var(--p);border:1px solid var(--k);padding:12px 22px;border-radius:999px;margin:0 12px 12px 0;transition:background .2s,color .2s}
 .btn:hover{background:var(--a);border-color:var(--a);color:var(--k)}.btn.alt{background:transparent;color:var(--k)}.btn.alt:hover{background:var(--k);color:var(--p);border-color:var(--k)}
@@ -369,16 +368,16 @@ figure{margin:0}[data-big]{cursor:zoom-in}
 @media(max-width:980px){.in{padding:0 22px}.in.prose{padding-right:22px}.row{grid-template-columns:40px 1fr 28px;gap:6px 12px}.row .d,.row .g{display:none}.row .t{grid-column:2}.row .ar{grid-column:3;grid-row:1}.cv,.ahead .in,.proj .in,.iss{grid-template-columns:1fr;gap:36px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.az .in{grid-template-columns:1fr}.letter{position:static;font-size:90px}.scenes{grid-template-columns:1fr}.ft .cols{grid-template-columns:1fr}.sec{padding:64px 0}.next>a{padding:0 22px}}
 @media(max-width:600px){body{font-size:15px}.top .in{gap:12px;height:56px}.top nav{gap:4px 14px;font-size:13px}.top nav a:first-child{display:none}.things{grid-template-columns:1fr}.collage{grid-template-columns:repeat(2,minmax(0,1fr))}.collage .c2{grid-row:auto}}
 
-.row .t{font-size:clamp(38px,5.6vw,88px);line-height:1}
-.ahead h1{font-size:clamp(60px,10.5vw,176px);line-height:.92;letter-spacing:-.03em}
-html[lang=ko] .ahead h1{font-size:clamp(48px,8.6vw,140px);line-height:1.02}
-.pagehd h1{font-size:clamp(60px,10.5vw,176px);line-height:.92}
-.proj h2{font-size:clamp(54px,7.6vw,124px)}
-.next .nt{font-size:clamp(42px,8.4vw,136px)}
-.iss h2{font-size:clamp(40px,6vw,84px)}
-.letter{font-family:'MagSerif',serif!important;font-weight:400!important;font-size:200px;color:var(--a)}
-.prose .first{font-family:'MagSerif','Miraero',serif;font-size:clamp(26px,3vw,40px);line-height:1.25;letter-spacing:-.01em}
-html[lang=ko] .prose .first{font-family:'MagKR','Miraero',serif;font-weight:400;font-size:clamp(21px,2.4vw,30px);line-height:1.6}
+.row .t{font-size:clamp(32px,4.6vw,72px);line-height:1.05}
+.ahead h1{font-size:clamp(48px,8.4vw,136px);line-height:.98;letter-spacing:-.055em}
+html[lang=ko] .ahead h1{font-size:clamp(42px,7.2vw,116px);line-height:1.08}
+.pagehd h1{font-size:clamp(48px,8.4vw,136px);line-height:.98}
+.proj h2{font-size:clamp(44px,6.4vw,104px)}
+.next .nt{font-size:clamp(36px,6.8vw,112px)}
+.iss h2{font-size:clamp(36px,5vw,72px)}
+.letter{font-family:'MagSerif',sans-serif!important;font-weight:600!important;font-size:180px;color:var(--a);letter-spacing:-.06em}
+.prose .first{font-family:'MagSerif','Miraero',sans-serif;font-weight:500;font-size:clamp(22px,2.6vw,34px);line-height:1.3;letter-spacing:-.035em}
+html[lang=ko] .prose .first{font-family:'MagKR','Miraero',sans-serif;font-weight:500;font-size:clamp(19px,2.1vw,27px);line-height:1.65;letter-spacing:-.04em}
 .kick{font-family:'Miraero',monospace}
 /* cover */
 .cover2>.in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:center;padding-top:56px;padding-bottom:72px}
@@ -387,14 +386,14 @@ html[lang=ko] .prose .first{font-family:'MagKR','Miraero',serif;font-weight:400;
 .ic-top{position:absolute;left:6cqw;right:6cqw;top:5cqw;display:flex;justify-content:space-between;align-items:flex-start}
 .ic-mast{font-family:'MagUnb',sans-serif;font-weight:700;font-size:16cqw;letter-spacing:-.06em;line-height:.9;margin-left:-.5cqw}
 .ic-no{font-size:2.8cqw;letter-spacing:.12em;text-align:right;line-height:1.5;padding-top:1.2cqw;font-family:'Miraero',monospace}
-.ic-theme{position:absolute;left:5cqw;top:24cqw;font-size:37cqw;line-height:.8;font-style:italic;letter-spacing:-.04em;z-index:2;mix-blend-mode:normal;white-space:nowrap}
-html[lang=ko] .ic-theme{font-style:normal;font-size:40cqw;font-weight:700;top:27cqw}
+.ic-theme{position:absolute;left:5cqw;top:25cqw;font-size:27cqw;line-height:.85;font-weight:700;letter-spacing:-.06em;z-index:2;mix-blend-mode:normal;white-space:nowrap}
+html[lang=ko] .ic-theme{font-size:36cqw;font-weight:800;top:26cqw}
 .ic-art{position:absolute;left:32%;top:38cqw;width:60%;mix-blend-mode:multiply;z-index:1}
 .ic-lines{position:absolute;left:6cqw;right:6cqw;bottom:11cqw;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw 5cqw;font-size:2.7cqw;line-height:1.4;z-index:3}
 .ic-lines li{border-top:1px solid rgba(247,243,234,.7);padding-top:1.2cqw}.ic-lines b{font-weight:400;opacity:.8;margin-right:1.4cqw;font-family:'Miraero',monospace}
 .ic-foot{position:absolute;left:6cqw;right:6cqw;bottom:4cqw;display:flex;justify-content:space-between;font-size:2.4cqw;letter-spacing:.14em;text-transform:uppercase;font-family:'Miraero',monospace}
-.cvr-text h1{font-size:clamp(54px,7vw,112px);line-height:.95;margin:18px 0 26px}
-html[lang=ko] .cvr-text h1{font-size:clamp(44px,5.8vw,92px);line-height:1.1}
+.cvr-text h1{font-size:clamp(46px,5.8vw,92px);line-height:1;margin:18px 0 26px}
+html[lang=ko] .cvr-text h1{font-size:clamp(40px,5vw,80px);line-height:1.12}
 .strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:18px;scrollbar-width:thin}.strip .card{flex:0 0 260px;aspect-ratio:1;display:grid;place-items:center;padding:16px}
 @media(max-width:980px){.cover2>.in{grid-template-columns:1fr;gap:40px;padding-top:30px}.icover{max-width:520px;margin:0 auto;width:100%}}
 @media(prefers-reduced-motion:reduce){.band div{animation:none}html{scroll-behavior:auto}*{transition:none!important}.js .rv{opacity:1;transform:none}}
@@ -428,7 +427,7 @@ var old=__OLD__;
 if(old.indexOf(top)>-1&&top!==''){location.replace(base+'planet/'+rest+location.search+location.hash);return}
 document.addEventListener('DOMContentLoaded',function(){document.body.hidden=false})})();
 </script><style>body{font:18px/1.6 monospace;background:#F5F4EE;color:#101010;margin:0;padding:60px 24px;text-align:center}a{color:#101010}</style></head>
-<body hidden><p>This page does not exist. 이 페이지는 없어요.</p><p><a href="/pityplanet/">wobble</a> · <a href="/pityplanet/planet/">pityplanet</a></p></body></html>'''
+<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/pityplanet/">wobble</a> · <a href="/pityplanet/planet/">pityplanet</a></p></body></html>'''
 
 
 def write(path, s):
@@ -455,13 +454,12 @@ def fonts():
     if os.path.exists(os.path.join(src, 'Unb.ttf')):
         sub(os.path.join(src, 'Unb.ttf'), os.path.join(d, 'Unbounded.woff2'), unicodes=latin + [0x2192, 0x2190, 0x2197, 0x273A])
         shutil.copy(os.path.join(src, 'Unb-OFL.txt'), os.path.join(d, 'OFL-Unbounded.txt'))
-    for fn, out, lic, licout in (('IS.ttf', 'InstrumentSerif.woff2', 'IS-OFL.txt', 'OFL-InstrumentSerif.txt'), ('ISI.ttf', 'InstrumentSerifItalic.woff2', None, None)):
-        if os.path.exists(os.path.join(src, fn)):
-            sub(os.path.join(src, fn), os.path.join(d, out), unicodes=latin + [0x2014, 0x2019])
-            if lic: shutil.copy(os.path.join(src, lic), os.path.join(d, licout))
-    if os.path.exists(os.path.join(src, 'NSK.ttf')):
-        sub(os.path.join(src, 'NSK.ttf'), os.path.join(d, 'NotoSerifKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
-        shutil.copy(os.path.join(src, 'NSK-OFL.txt'), os.path.join(d, 'OFL-NotoSerifKR.txt'))
+    if os.path.exists(os.path.join(src, 'IT.ttf')):
+        sub(os.path.join(src, 'IT.ttf'), os.path.join(d, 'InterTight.woff2'), unicodes=latin + [0x2014, 0x2019])
+        shutil.copy(os.path.join(src, 'IT-OFL.txt'), os.path.join(d, 'OFL-InterTight.txt'))
+    if os.path.exists(os.path.join(src, 'NKR.ttf')):
+        sub(os.path.join(src, 'NKR.ttf'), os.path.join(d, 'NotoSansKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
+        shutil.copy(os.path.join(src, 'NKR-OFL.txt'), os.path.join(d, 'OFL-NotoSansKR.txt'))
 
 
 def main():
@@ -477,7 +475,7 @@ def main():
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))
     write('.nojekyll', '')
     fonts()
-    for n in ('NotoSansKR.woff2', 'OFL-NotoSansKR.txt', 'BlackHanSans.woff2', 'OFL-BlackHanSans.txt', 'Anton.woff2', 'HakgyoansimGodeunjemokB.woff2', 'HakgyoansimGodeunjemokB_LICENSE.txt', 'OFL-Anton.txt'):
+    for n in ('NotoSerifKR.woff2', 'OFL-NotoSerifKR.txt', 'InstrumentSerif.woff2', 'InstrumentSerifItalic.woff2', 'OFL-InstrumentSerif.txt', 'BlackHanSans.woff2', 'OFL-BlackHanSans.txt', 'Anton.woff2', 'HakgyoansimGodeunjemokB.woff2', 'HakgyoansimGodeunjemokB_LICENSE.txt', 'OFL-Anton.txt'):
         p = os.path.join(ROOT, 'mag/fonts', n)
         if os.path.exists(p): os.remove(p)
     print('pages', len(pages), 'ko glyphs', len(KO_HD), 'things', N_THINGS, 'scenes', N_SCENES, 'gj', N_GJ)
