@@ -46,7 +46,7 @@
     await Promise.all(jobs);
     state.arts.sort((a, b) => b.issue.localeCompare(a.issue) || a.order.localeCompare(b.order));
   }
-  const issueName = (it) => { const m = (it.meta && it.meta.fm) || {}; return `${parseInt(it.num, 10)}호 ${m.title_ko || ''}`.trim(); };
+  const issueName = (it) => { const m = (it.meta && it.meta.fm) || {}; const n = parseInt(it.num, 10) + '호'; return m.title_ko && !m.title_ko.includes(n) ? `${n} ${m.title_ko}` : (m.title_ko || n); };
 
   // ---------- list (board)
   async function listView() {
