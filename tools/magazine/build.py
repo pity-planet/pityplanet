@@ -201,7 +201,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top">'''
 
 
 def nav(B):
@@ -212,6 +212,7 @@ def nav(B):
 
 
 TICK = ''
+COLO = '.webwobble'
 
 
 def ticker_html(issues):
@@ -232,7 +233,7 @@ def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
-<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
+<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
 {TICK}<div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script><script src="{B}mag/shaft.js"></script></body></html>'''
 
@@ -302,7 +303,7 @@ def page_home(issues, B=''):
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue', '호')} {int(iss['num']):02d}</span><span class="chip">{bi(esc(de), esc(dk))}</span></div>
 <h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
-<a class="btn" href="{base}">{bi('Read the issue', '이번 호 읽기')} →</a></div></div>{band(tick)}</section>
+<a class="btn" href="{base}">{bi('Read the issue', '이번 호 읽기')} →</a></div></div></section>
 <section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section></main>{foot(B)}'''
     return fix(h + body, B)
 
@@ -447,9 +448,10 @@ def fonts(body_text=''):
 
 
 def main():
-    global TICK
+    global TICK, COLO
     issues = load()
     TICK = ticker_html(issues)
+    if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
     for old in ('issues', 'about', 'projects'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues),

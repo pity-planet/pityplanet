@@ -4,5 +4,8 @@
 .tkr:hover .tk{animation-play-state:paused}
 .tk span{margin:0 18px}.tk b{color:var(--a);font-weight:700}.tk i{font-style:normal;color:var(--a)}
 @keyframes tkm{to{transform:translateX(-50%)}}
-body{padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+.ft{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
 @media(prefers-reduced-motion:reduce){.tk{animation:none}.tkr{overflow-x:auto}}
+/* footer colophon */
+.colo{display:flex;justify-content:space-between;gap:12px;margin-top:44px;padding-top:16px;border-top:1px solid #333;font-family:'MagPx','MagKR',sans-serif;font-size:11px;color:#8c8b85}
+.colo .up{display:inline;margin:0;color:var(--p)}
