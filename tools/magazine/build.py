@@ -49,7 +49,7 @@ def split_lang(body):
 
 
 def md(text, num):
-    h = markdown.markdown(text, extensions=['sane_lists'])
+    h = markdown.markdown(text, extensions=['sane_lists','tables'])
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
 
@@ -105,7 +105,7 @@ def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw hdf" aria-hidden="true">wobble</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
-<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR. SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
+<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
 <div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script></body></html>'''
 
@@ -233,12 +233,13 @@ def page_about(B='../'):
 <p>{bi('Every page has an English and a Korean version. The button at the top right switches between them.', '모든 페이지에 영어판과 한국어판이 있다. 오른쪽 위 버튼으로 바꾼다.')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
-<p>{bi('Headlines are set in Unbounded, Inter Tight and Noto Sans KR. Body text is set in Source Serif 4 and Noto Serif KR. All five are under the SIL Open Font License 1.1.', '제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 본문은 Source Serif 4와 Noto Serif KR로 짠다. 다섯 글꼴 모두 SIL Open Font License 1.1을 따른다.')}</p>
+<p>{bi('Headlines are set in Unbounded, Inter Tight and Noto Sans KR. English body text is set in Source Serif 4 and Korean body text in Chosunilbo Myeongjo, with Noto Serif KR as the fallback. All except Chosunilbo Myeongjo are under the SIL Open Font License 1.1.', '제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 영문 본문은 Source Serif 4로, 한글 본문은 조선일보명조로 짜고 빠진 글자는 Noto Serif KR로 채운다. 조선일보명조를 뺀 글꼴은 SIL Open Font License 1.1을 따른다.')}</p>
 <ul class="lic"><li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Inter Tight, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InterTight.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Source Serif 4, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-SourceSerif4.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
+<li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li>
+<li>{bi('Chosunilbo Myeongjo (ChosunilboNM), © The Chosun Ilbo. Provided free of charge to individuals and companies.', '조선일보명조(ChosunilboNM), © 조선일보. 개인과 기업에 무료로 제공된다.')} <a href="{B}mag/fonts/ChosunilboMyeongjo-LICENSE.txt">{bi('Terms', '이용 조건')}</a></li></ul>
 </div></section></main>{foot(B)}'''
     return fix(h + body, B)
 
@@ -267,7 +268,7 @@ def fonts(body_text=''):
     src = os.path.join(HERE, 'fonts-src')
 
     def sub(infile, out, text=None, unicodes=None):
-        opt = subset.Options(); opt.flavor = 'woff2'; opt.layout_features = ['*']
+        opt = subset.Options(); opt.flavor = 'woff2'; opt.layout_features = ['*']; opt.drop_tables += ['vhea', 'vmtx', 'VORG']
         f = TTFont(infile)
         s = subset.Subsetter(opt)
         if text is not None: s.populate(text=text)
@@ -285,6 +286,8 @@ def fonts(body_text=''):
         tmp = os.path.join(d, f'_nsk{w}.ttf'); f.save(tmp)
         sub(tmp, os.path.join(d, nm), text=''.join(sorted(set(body_text) | KO_HD)) + ' 0123456789.,:;-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
         os.remove(tmp)
+    sub(os.path.join(src, 'CNM.ttf'), os.path.join(d, 'ChosunilboMyeongjo.woff2'), text=''.join(sorted(set(body_text) | KO_HD)) + ' 0123456789.,:;-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
+    shutil.copy(os.path.join(src, 'CNM-LICENSE.txt'), os.path.join(d, 'ChosunilboMyeongjo-LICENSE.txt'))
     for a, b in (('Unb-OFL.txt', 'OFL-Unbounded.txt'), ('IT-OFL.txt', 'OFL-InterTight.txt'), ('NKR-OFL.txt', 'OFL-NotoSansKR.txt'), ('SS-OFL.txt', 'OFL-SourceSerif4.txt'), ('NSK-OFL.txt', 'OFL-NotoSerifKR.txt')):
         shutil.copy(os.path.join(src, a), os.path.join(d, b))
 
