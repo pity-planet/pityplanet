@@ -11,7 +11,8 @@ var T=[
 ['sketches/','sketchbook','스케치북',[]],
 ['drop/','drop','드롭',[['drop/#ins','01 instruments','01 악기'],['drop/#drop','02 first light','02 first light'],['drop/#imp','03 impossible','03 불가능한 것들']]],
 ['doodles/','doodles','낙서',[['doodles/','doodles','낙서'],['doodles/#paint','paint','칠하기'],['films/','films','영상']]],
-['play/','play','게임',[['escape/','escape','방탈출'],['twine/','stories','이야기'],['instruments/','instruments','악기'],['pixelgame/','pixel run','픽셀 게임']]]];
+['play/','play','게임',[['escape/','escape','방탈출'],['twine/','stories','이야기'],['instruments/','instruments','악기'],['pixelgame/','pixel run','픽셀 게임']]],
+['../','magazine','매거진',[]]];
 var L=T.map(function(t){return [t[0],t[1],t[2]]});
 var C='#F2EDE4',K='#0E0B14',R='#FF3B4E',LI='#B7AEE0';
 var css=document.createElement('style');
