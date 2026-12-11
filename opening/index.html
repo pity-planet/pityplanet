@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>document.documentElement.className='js';(function(){var l=null;try{l=localStorage.getItem('pp_lang')}catch(e){}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;document.title=l==='ko'?'오프닝 | .webwobble':'Opening | .webwobble'})()</script>
+<title>Opening | .webwobble</title>
+<meta name="description" content="Load an image, a video, the camera or a table and stack effects on it. Runs on your device.">
+<meta property="og:title" content="Opening | .webwobble">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="opening.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="brand wm" href="../" aria-label=".webwobble"><b>.web</b>wobble</a>
+  <div class="tr">
+    <button id="lg" type="button" aria-label="language"></button>
+    <a class="enter sm" href="../"><span class="en">Enter</span><span class="ko">들어가기</span> →</a>
+  </div>
+</div></header>
+
+<section class="mast"><div class="in">
+  <h1 class="mx wm" aria-label=".webwobble"><b>.web</b>wobble</h1>
+  <div class="mrule"></div>
+  <p class="deck"><span class="en">Load an image, a video, the camera or a table, then stack effects on it. Everything runs on this device and nothing is uploaded.</span><span class="ko">이미지, 영상, 카메라, 표 가운데 하나를 불러와 효과를 겹쳐 쌓는다. 모든 처리는 이 기기 안에서 끝나고 아무것도 올라가지 않는다.</span></p>
+  <p class="tags" lang="und">데이터모시 <i>/</i> datamosh <i>/</i> データモッシュ <i>/</i> datamoshing <i>/</i> 픽셀 정렬 <i>/</i> pixel sort <i>/</i> ピクセルソート <i>/</i> tri de pixels <i>/</i> 슬릿 스캔 <i>/</i> slit-scan <i>/</i> スリットスキャン <i>/</i> scan à fente <i>/</i> 타일 모자이크 <i>/</i> tile mosaic <i>/</i> モザイク <i>/</i> mosaïque <i>/</i> 아스키 <i>/</i> ascii <i>/</i> アスキー <i>/</i> ascii <i>/</i> 곡선 마스크 <i>/</i> curve mask <i>/</i> 曲線マスク <i>/</i> masque courbe <i>/</i> 일렁이는 글자 <i>/</i> rippling text <i>/</i> 揺れる文字 <i>/</i> texte ondulant <i>/</i> 웹캠 <i>/</i> webcam <i>/</i> ウェブカメラ <i>/</i> webcam <i>/</i> 영상 <i>/</i> video <i>/</i> 動画 <i>/</i> vidéo <i>/</i> 표 <i>/</i> table <i>/</i> 表 <i>/</i> tableau <i>/</i> 이미지 <i>/</i> image <i>/</i> 画像 <i>/</i> image</p>
+</div></section>
+
+<main class="app" id="app">
+  <section class="stagecol">
+    <div class="stage" id="stage">
+      <canvas id="out" width="576" height="720"></canvas>
+      <canvas id="ov" width="576" height="720"></canvas>
+      <div class="hint" id="hint" aria-live="polite"></div>
+    </div>
+    <div class="bar" role="toolbar">
+      <div class="seg" id="tools" role="radiogroup">
+        <button type="button" data-tool="view" aria-pressed="true"><span class="en">View</span><span class="ko">보기</span></button>
+        <button type="button" data-tool="curve" aria-pressed="false"><span class="en">Draw curve</span><span class="ko">곡선 그리기</span></button>
+        <button type="button" data-tool="drag" aria-pressed="false"><span class="en">Drag blocks</span><span class="ko">블록 끌기</span></button>
+      </div>
+      <div class="acts">
+        <button type="button" id="pause"><span class="en">Pause</span><span class="ko">멈춤</span></button>
+        <button type="button" id="key"><span class="en">Keyframe</span><span class="ko">키프레임</span></button>
+        <button type="button" id="save" class="solid"><span class="en">Save PNG</span><span class="ko">PNG 저장</span></button>
+      </div>
+    </div>
+    <p class="status sm" id="status"></p>
+  </section>
+
+  <section class="panel">
+    <div class="blk">
+      <h2><span class="n">1</span><span class="en">Input</span><span class="ko">입력</span></h2>
+      <div class="grid5" id="inputs">
+        <button type="button" data-in="sample" aria-pressed="true"><span class="en">Sample</span><span class="ko">샘플</span></button>
+        <button type="button" data-in="image"><span class="en">Image</span><span class="ko">이미지</span></button>
+        <button type="button" data-in="video"><span class="en">Video</span><span class="ko">영상</span></button>
+        <button type="button" data-in="webcam"><span class="en">Camera</span><span class="ko">카메라</span></button>
+        <button type="button" data-in="csv"><span class="en">CSV</span><span class="ko">CSV</span></button>
+      </div>
+      <input type="file" id="f-image" accept="image/*" hidden>
+      <input type="file" id="f-video" accept="video/*" hidden>
+      <input type="file" id="f-csv" accept=".csv,.tsv,.txt,text/csv,text/plain" hidden>
+      <div class="csvbox" id="csvbox" hidden>
+        <label for="csvta"><span class="en">Paste CSV text, or choose a file with the CSV button again.</span><span class="ko">CSV 글을 붙여 넣거나, CSV 버튼을 다시 눌러 파일을 고른다.</span></label>
+        <textarea id="csvta" rows="5" spellcheck="false"></textarea>
+        <button type="button" id="csvapply"><span class="en">Apply</span><span class="ko">적용</span></button>
+      </div>
+      <p class="note sm" id="inote"></p>
+    </div>
+
+    <div class="blk">
+      <h2><span class="n">2</span><span class="en">Frame</span><span class="ko">화면</span></h2>
+      <div class="row2">
+        <label><span class="en">Ratio</span><span class="ko">비율</span>
+          <select id="ratio"><option value="4:5">4:5</option><option value="1:1">1:1</option><option value="3:2">3:2</option><option value="16:9">16:9</option><option value="9:16">9:16</option></select></label>
+        <label><span class="en">Detail</span><span class="ko">해상도</span>
+          <select id="detail"><option value="480">480</option><option value="640">640</option><option value="800">800</option><option value="960">960</option></select></label>
+        <label><span class="en">Save size</span><span class="ko">저장 크기</span>
+          <select id="xs"><option value="1">1×</option><option value="2" selected>2×</option><option value="3">3×</option></select></label>
+      </div>
+    </div>
+
+    <div class="blk">
+      <h2><span class="n">3</span><span class="en">Effects</span><span class="ko">효과</span></h2>
+      <p class="note sm"><span class="en">Effects run from top to bottom. Switch them on, reorder them with the arrows.</span><span class="ko">효과는 위에서 아래 순서로 적용된다. 켜고 끄고, 화살표로 순서를 바꾼다.</span></p>
+      <div class="presets" id="presets"></div>
+      <div id="fx"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot"><div class="in">
+  <a class="bigenter" href="../"><span class="en">Enter the magazine</span><span class="ko">매거진으로 들어가기</span> →</a>
+  <p class="sm"><span class="en">Fonts: Galmuri, Unbounded, Inter Tight (SIL OFL 1.1).</span><span class="ko">글꼴: Galmuri, Unbounded, Inter Tight (SIL OFL 1.1).</span> <a href="../about/#fonts"><span class="en">Licenses</span><span class="ko">라이선스</span></a></p>
+</div></footer>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
