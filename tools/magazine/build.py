@@ -97,16 +97,15 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand hdf" href="{B}" aria-label="wobble">wobble</a>
-<nav><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}projects/">{bi('Projects', '프로젝트')}</a><a href="{B}about/">{bi('About', '소개')}</a></nav>
+<nav><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></nav>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
 def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw hdf" aria-hidden="true">wobble</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
-<div><h4>{bi('Projects', '프로젝트')}</h4><a href="{B}projects/">{bi('All projects', '전체 프로젝트')}</a><a href="{B}planet/">pityplanet</a><a href="{IG}">Instagram @pityplanet</a></div>
-<div><h4>{bi('Credits', '크레딧')}</h4><p>{bi('Handwriting and drawings @pityplanet', '손글씨와 그림 @pityplanet')}</p>
-<p class="sm">Font: Miraero Normal © 2016 Damheo Lee, MIT License. Unbounded, Inter Tight and Noto Sans KR, SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
+<div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
+<div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR. SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
 <div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script></body></html>'''
 
@@ -150,13 +149,6 @@ def fix(s, B):
 
 
 # ---------------------------------------------------------------- pages
-def projblock(B):
-    return f'''<section class="proj"><div class="in"><div class="pt"><div class="kick">{bi('Projects', '프로젝트')}</div><h2 class="hdf">pityplanet</h2>
-<p>{bi('A project with its own site: a map, games, drops, posters and a sketchbook.', '자기 사이트가 따로 있는 프로젝트다. 지도, 게임, 드롭, 포스터, 스케치북이 있다.')}</p>
-<a class="btn" href="{B}planet/">{bi('Go to the pityplanet site', 'pityplanet 사이트로 가기')} →</a><a class="btn alt" href="{B}projects/">{bi('All projects', '전체 프로젝트')}</a></div>
-<div class="pp"><img class="en" src="{B}planet/posters/img/en/t06.webp" alt=""><img class="ko" src="{B}planet/posters/img/ko/t06.webp" alt=""><img class="en" src="{B}planet/posters/img/en/t12.webp" alt=""><img class="ko" src="{B}planet/posters/img/ko/t12.webp" alt=""></div></div></section>'''
-
-
 def page_home(issues, B=''):
     h = head(B, 'wobble', 'wobble', 'wobble is a magazine.', 'wobble은 매거진이다.')
     if not issues:
@@ -165,8 +157,8 @@ def page_home(issues, B=''):
 <div class="ic-foot"><span>{bi('The first issue is in preparation.', '첫 호를 준비하고 있다.')}</span><span>wobble</span></div></div>
 <div class="cvr-text"><div class="kick">{bi('Magazine', '매거진')}</div><h1 class="hdf">wobble</h1>
 <p class="lede">{bi('wobble is a magazine. Each issue has one theme, and every page can be read in English and in Korean. The first issue has not been published yet.', 'wobble은 매거진이다. 한 호에 주제가 하나 있고, 모든 페이지를 영어와 한국어로 읽을 수 있다. 첫 호는 아직 나오지 않았다.')}</p>
-<a class="btn" href="{B}projects/">{bi('See the projects', '프로젝트 보기')} →</a></div></div></section>
-{projblock(B)}</main>{foot(B)}'''
+<a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></div></div></section>
+</main>{foot(B)}'''
         return fix(h + body, B)
     iss = issues[0]
     fm = iss['fm']
@@ -178,8 +170,7 @@ def page_home(issues, B=''):
 <h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
 <a class="btn" href="{base}">{bi('Read the issue', '이번 호 읽기')} →</a></div></div>{band(tick)}</section>
-<section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section>
-{projblock(B)}</main>{foot(B)}'''
+<section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section></main>{foot(B)}'''
     return fix(h + body, B)
 
 
@@ -234,25 +225,20 @@ def page_article(issue, i, B='../../../'):
     return fix(h + body, B)
 
 
-def page_projects(B='../'):
-    h = head(B, 'Projects', '프로젝트', 'Projects connected to wobble.', 'wobble과 이어진 프로젝트.')
-    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Projects', '프로젝트')}</div><h1 class="hdf">{hd('Projects', '프로젝트')}</h1></div></section>{projblock(B)}</main>{foot(B)}'''
-    return fix(h + body, B)
-
-
 def page_about(B='../'):
     h = head(B, 'About', '소개', 'About wobble.', 'wobble 소개.')
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About wobble', 'wobble 소개')}</h1></div></section>
 <section class="sec"><div class="in prose">
 <p class="first">{bi('wobble is a magazine. Each issue has one theme.', 'wobble은 매거진이다. 한 호에 주제가 하나 있다.')}</p>
 <p>{bi('Every page has an English and a Korean version. The button at the top right switches between them.', '모든 페이지에 영어판과 한국어판이 있다. 오른쪽 위 버튼으로 바꾼다.')}</p>
-<p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a><a class="btn alt" href="{IG}">Instagram @pityplanet</a></p>
-<h2 class="hdf" id="credits">{hd('Credits', '크레딧')}</h2><p>{bi('Handwriting and drawings @pityplanet', '손글씨와 그림 @pityplanet')}</p>
+<p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
-<ul class="lic"><li>Miraero Normal © 2016 Damheo Lee, MIT License. <a href="{B}planet/fonts/LICENSE-MiraeroNormal.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
+<p>{bi('Headlines are set in Unbounded, Inter Tight and Noto Sans KR. Body text is set in Source Serif 4 and Noto Serif KR. All five are under the SIL Open Font License 1.1.', '제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 본문은 Source Serif 4와 Noto Serif KR로 짠다. 다섯 글꼴 모두 SIL Open Font License 1.1을 따른다.')}</p>
+<ul class="lic"><li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Inter Tight, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InterTight.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
+<li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li>
+<li>Source Serif 4, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-SourceSerif4.txt">{bi('License text', '라이선스 전문')}</a></li>
+<li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
 </div></section></main>{foot(B)}'''
     return fix(h + body, B)
 
@@ -273,7 +259,7 @@ def write(path, s):
     with open(full, 'w', encoding='utf-8') as f: f.write(s)
 
 
-def fonts():
+def fonts(body_text=''):
     from fontTools import subset
     from fontTools.ttLib import TTFont
     d = os.path.join(ROOT, 'mag/fonts')
@@ -291,7 +277,15 @@ def fonts():
     sub(os.path.join(src, 'Unb.ttf'), os.path.join(d, 'Unbounded.woff2'), unicodes=latin)
     sub(os.path.join(src, 'IT.ttf'), os.path.join(d, 'InterTight.woff2'), unicodes=latin)
     sub(os.path.join(src, 'NKR.ttf'), os.path.join(d, 'NotoSansKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
-    for a, b in (('Unb-OFL.txt', 'OFL-Unbounded.txt'), ('IT-OFL.txt', 'OFL-InterTight.txt'), ('NKR-OFL.txt', 'OFL-NotoSansKR.txt')):
+    sub(os.path.join(src, 'SS.ttf'), os.path.join(d, 'SourceSerif4.woff2'), unicodes=latin)
+    sub(os.path.join(src, 'SSI.ttf'), os.path.join(d, 'SourceSerif4Italic.woff2'), unicodes=latin)
+    from fontTools.varLib import instancer
+    for w, nm in ((400, 'NotoSerifKR.woff2'), (700, 'NotoSerifKRBold.woff2')):
+        f = instancer.instantiateVariableFont(TTFont(os.path.join(src, 'NSK.ttf')), {'wght': w})
+        tmp = os.path.join(d, f'_nsk{w}.ttf'); f.save(tmp)
+        sub(tmp, os.path.join(d, nm), text=''.join(sorted(set(body_text) | KO_HD)) + ' 0123456789.,:;-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
+        os.remove(tmp)
+    for a, b in (('Unb-OFL.txt', 'OFL-Unbounded.txt'), ('IT-OFL.txt', 'OFL-InterTight.txt'), ('NKR-OFL.txt', 'OFL-NotoSansKR.txt'), ('SS-OFL.txt', 'OFL-SourceSerif4.txt'), ('NSK-OFL.txt', 'OFL-NotoSerifKR.txt')):
         shutil.copy(os.path.join(src, a), os.path.join(d, b))
 
 
@@ -300,7 +294,7 @@ def main():
     for old in ('issues', 'about', 'projects'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues),
-             'about/index.html': page_about(), 'projects/index.html': page_projects()}
+             'about/index.html': page_about()}
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)
         for i, a in enumerate(iss['arts']):
@@ -318,7 +312,8 @@ def main():
     old = sorted(n for n in os.listdir(PL) if os.path.isdir(os.path.join(PL, n)))
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))
     write('.nojekyll', '')
-    fonts()
+    txt = ''.join(re.sub(r'<[^>]+>', ' ', v) for v in pages.values())
+    fonts(html.unescape(txt))
     print('issues', len(issues), 'articles', sum(len(i['arts']) for i in issues), 'pages', len(pages))
 
 
