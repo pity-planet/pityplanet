@@ -6,6 +6,7 @@ Content lives in content/issues/NN/ (see content/README.md). Run:
 Output: index.html, issues/, projects/, about/, 404.html, mag/. The pityplanet site stays in planet/.
 """
 import html, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import markdown
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -192,7 +193,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
 
 
 def nav(B):
@@ -250,6 +251,11 @@ def fix(s, B):
 
 
 # ---------------------------------------------------------------- pages
+def wg_strip(B, iss):
+    return f'''<div class="wgs" aria-hidden="true"><img src="{B}mag/img/wg-strip.png" alt="" width="1920" height="360">
+<p class="wgs-c"><span>PIXEL SORT / SLIT-SCAN / TILE / ピクセルソート / 픽셀 정렬 / mosaïque</span></p></div>'''
+
+
 def page_home(issues, B=''):
     h = head(B, '.webwobble', '.webwobble', '.webwobble is a magazine.', '.webwobble은 매거진이다.')
     if not issues:
@@ -267,7 +273,7 @@ def page_home(issues, B=''):
     tick = [('.webwobble', '.webwobble'), (g(fm, 'title', 'en'), g(fm, 'title', 'ko'))] + [(art_title(a, 'en'), art_title(a, 'ko')) for a in iss['arts']]
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
     alltags = fm.get('tags') or ' / '.join(a['fm'].get('tags', '') for a in iss['arts'] if a['fm'].get('tags'))
-    body = f'''{nav(B)}<main>{masthead(B, g(fm, 'lede', 'en'), g(fm, 'lede', 'ko'), alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}<section class="cover2"><div class="in">{cover_card(B, iss, base)}
+    body = f'''{nav(B)}<main>{masthead(B, g(fm, 'lede', 'en'), g(fm, 'lede', 'ko'), alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}<section class="cover2"><div class="in">{cover_card(B, iss, base)}
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue', '호')} {int(iss['num']):02d}</span><span class="chip">{bi(esc(de), esc(dk))}</span></div>
 <h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
@@ -442,6 +448,8 @@ def main():
     write('.nojekyll', '')
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
+    import webgen; webgen.strip(os.path.join(ROOT, 'mag', 'img', 'wg-strip.png'))
+    write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())
     txt = ''.join(re.sub(r'<[^>]+>', ' ', v) for v in pages.values())
     fonts(html.unescape(txt))
     print('issues', len(issues), 'articles', sum(len(i['arts']) for i in issues), 'pages', len(pages))
