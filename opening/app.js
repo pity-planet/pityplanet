@@ -15,7 +15,7 @@
     noVid: ['This video could not be played.', '이 영상을 재생할 수 없다.'],
     noImg: ['This image could not be read.', '이 이미지를 읽을 수 없다.'],
     csvEmpty: ['The table is empty.', '표가 비어 있다.'],
-    paused: ['Paused', '멈춤'], play: ['Play', '재생'],
+    paused: ['Pause', '멈춤'], play: ['Play', '재생'],
     pausedL: ['Paused', '멈춰 있다'], reduced: ['Motion is paused because the device asks for less motion. Press Play to start.', '기기 설정이 움직임 줄이기라서 멈춰 있다. 재생을 누르면 시작한다.'],
     inSample: ['Sample picture.', '샘플 그림이다.'], inImage: ['Image loaded.', '이미지를 불러왔다.'], inVideo: ['Video loaded. It plays in a loop and stays on this device.', '영상을 불러왔다. 반복 재생되며 이 기기를 벗어나지 않는다.'],
     inCam: ['Camera on. Nothing is recorded or sent.', '카메라가 켜졌다. 녹화하거나 전송하지 않는다.'], inCsv: ['Table loaded. Rows scroll slowly; numbers become bars.', '표를 불러왔다. 행이 천천히 올라가고 숫자는 막대가 된다.'],
@@ -130,7 +130,7 @@
     c.fillStyle = '#F7F6F3'; for (var i = 0; i < 7; i++) c.fillRect(W * .06 + i * W * .045, H * .08, W * .02, H * (.18 + .05 * (i % 3)));
     c.fillStyle = '#0B0B0B'; c.beginPath(); c.arc(W * .28, H * .55, W * .11, 0, 7); c.fill();
     c.fillStyle = '#F7F6F3'; c.beginPath(); c.arc(W * .28, H * .55, W * .045, 0, 7); c.fill();
-    var fs = Math.round(W * .15); c.font = '700 ' + fs + 'px OpUnb, sans-serif'; c.textBaseline = 'alphabetic';
+    var fs = Math.round(W * .122); c.font = '700 ' + fs + 'px OpUnb, sans-serif'; c.textBaseline = 'alphabetic';
     var a = '.web', b = 'wobble', wa = c.measureText(a).width;
     c.save(); c.translate(W * .06, H * .95); c.fillStyle = '#FF3D00'; c.fillText(a, 0, 0); c.fillStyle = '#0B0B0B'; c.fillText(b, wa, 0); c.restore();
   }
