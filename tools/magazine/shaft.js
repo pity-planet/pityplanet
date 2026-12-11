@@ -1,6 +1,17 @@
 (function () {
   var cards = [].slice.call(document.querySelectorAll('.shaft'));
   if (!cards.length) return;
+  function fit() {
+    var w = document.documentElement.clientWidth;
+    cards.forEach(function (c) {
+      c.style.width = w + 'px'; c.style.marginLeft = '0';
+      if (!c.offsetParent) return;
+      c.style.marginLeft = -c.parentElement.getBoundingClientRect().left + 'px';
+    });
+  }
+  var lg = document.getElementById('lg'); if (lg) lg.addEventListener('click', function () { setTimeout(fit, 60); });
+  fit(); addEventListener('resize', fit); addEventListener('load', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!('IntersectionObserver' in window)) { cards.forEach(function (c) { c.classList.add('on'); }); return; }
   var io = new IntersectionObserver(function (es) {
