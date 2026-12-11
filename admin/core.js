@@ -95,6 +95,7 @@
           const entries = [];
           for (const c of changes) {
             if (c.del) { entries.push({ path: c.path, mode: '100644', type: 'blob', sha: null }); continue; }
+            if (c.sha) { entries.push({ path: c.path, mode: '100644', type: 'blob', sha: c.sha }); continue; }
             const bl = await gh(`/repos/${REPO}/git/blobs`, { method: 'POST', body: { content: c.b64 != null ? c.b64 : b64enc(c.text), encoding: 'base64' } });
             entries.push({ path: c.path, mode: '100644', type: 'blob', sha: bl.sha });
           }

@@ -1,3 +1,4 @@
+@font-face{font-family:WWH;src:url(../mag/fonts/Galmuri11Bold.woff2) format('woff2');font-display:swap}
 :root{--ink:#111;--mut:#777;--line:#ddd;--bg:#f6f5f1;--acc:#EB4A2D}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -47,3 +48,14 @@ textarea{min-height:260px;line-height:1.6;resize:vertical}
 .stick .sp{flex:1}
 details summary{cursor:pointer;color:var(--mut);padding:6px 0}
 ol{padding-left:20px}
+
+.mv{display:flex;gap:4px}.mv button{min-height:34px;padding:2px 10px}
+.post{grid-template-columns:34px 1fr auto auto}.post .m{grid-column:2/-1}
+
+h1,.logo{font-family:WWH,-apple-system,sans-serif;font-weight:400;letter-spacing:-.01em}
+h1{font-size:26px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+label{text-transform:uppercase;letter-spacing:.04em;font-size:12px}
+.card,input,select,textarea,button,.th,.prev{border-radius:0}
+.badge,.chip{border-radius:0}
+.post .t{font-family:WWH,-apple-system,sans-serif;font-weight:400;font-size:17px}
+button.pri{background:var(--acc);border-color:var(--acc)}

@@ -56,14 +56,24 @@
     $app.innerHTML = `<h1>글 목록</h1>
 <div class="bar"><button class="pri" id="new">＋ 새 글</button><button id="newi">새 호</button><span class="sp"></span><button id="lo">로그아웃</button></div>
 <div class="chips"><button class="chip ${f === 'all' ? 'on' : ''}" data-f="all">전체 ${state.arts.length}</button>${state.issues.map((it) => `<button class="chip ${f === it.num ? 'on' : ''}" data-f="${it.num}">${esc(issueName(it))}</button>`).join('')}</div>
-<div id="rows">${rows.map((a) => `<div class="post" data-p="${esc(a.path)}"><span class="n">${esc(a.order)}</span><span class="t">${esc(a.fm.title_ko || a.fm.title_en || a.slug)}</span><span class="badge ${a.draft ? 'draft' : 'live'}">${a.draft ? '비공개' : '공개'}</span><span class="m">${parseInt(a.issue, 10)}호 · ${esc(a.fm.tag_ko || '')} · ${esc(a.fm.date || '')}${a.fm.author ? ' · ' + esc(a.fm.author) : ''}</span></div>`).join('') || '<p class="hint">글이 없다.</p>'}</div>
+${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</button><span class="hint" style="align-self:center">▲▼로 순서를 바꾼다</span></div>` : ''}
+<div id="rows">${rows.map((a) => `<div class="post" data-p="${esc(a.path)}"><span class="n">${esc(a.order)}</span><span class="t">${esc(a.fm.title_ko || a.fm.title_en || a.slug)}</span><span class="badge ${a.draft ? 'draft' : 'live'}">${a.draft ? '비공개' : '공개'}</span>${f !== 'all' ? '<span class="mv"><button data-mv="-1">▲</button><button data-mv="1">▼</button></span>' : ''}<span class="m">${parseInt(a.issue, 10)}호 · ${esc(a.fm.tag_ko || '')} · ${esc(a.fm.date || '')}${a.fm.author ? ' · ' + esc(a.fm.author) : ''}</span></div>`).join('') || '<p class="hint">글이 없다.</p>'}</div>
 <p class="hint" id="build"></p>`;
     $('#new').onclick = () => editView(null);
     $('#newi').onclick = () => issueView(null);
     $('#lo').onclick = logout;
     document.querySelectorAll('.chip').forEach((b) => b.onclick = () => { state.filter = b.dataset.f; listView(); });
     document.querySelectorAll('.post').forEach((r) => r.onclick = () => editView(state.arts.find((a) => a.path === r.dataset.p)));
+    if (f !== 'all') $('#ei').onclick = () => issueView(state.issues.find((i) => i.num === f));
+    document.querySelectorAll('[data-mv]').forEach((b) => b.onclick = async (e) => { e.stopPropagation(); await move(b.closest('.post').dataset.p, +b.dataset.mv); });
     buildStatus($('#build'));
+  }
+  async function move(path, dir) {
+    const it = state.issues.find((i) => i.articles.some((x) => x.path === path)), L = it.articles, i = L.findIndex((x) => x.path === path), j = i + dir;
+    if (j < 0 || j >= L.length) return;
+    const A = L[i], B = L[j], np = (x, o) => `content/issues/${it.num}/${o}-${x.slug}.md`;
+    try { await api.commit(`순서 변경: ${A.slug}`, [{ path: A.path, del: true }, { path: B.path, del: true }, { path: np(A, B.order), sha: A.sha }, { path: np(B, A.order), sha: B.sha }]); toast('순서를 바꿨다'); listView(); }
+    catch (e) { toast('순서를 바꾸지 못했다: ' + e.message); }
   }
   async function buildStatus(el) {
     try {
@@ -138,7 +148,12 @@
     const sync = () => { if (lang !== 'pv') A[lang] = bd.value; };
     const showLang = (l) => { sync(); lang = l; document.querySelectorAll('.chips [data-l]').forEach((b) => b.classList.toggle('on', b.dataset.l === l));
       $('#pv').hidden = l !== 'pv'; bd.hidden = l === 'pv'; document.querySelector('.tools').hidden = l === 'pv';
-      if (l === 'pv') $('#pv').innerHTML = mdPrev(A.ko || A.en, $('#is').value, pend); else bd.value = A[l]; };
+      if (l === 'pv') preview(); else bd.value = A[l]; };
+    function preview() {
+      const pl = A.ko ? 'ko' : 'en', num = $('#is').value;
+      const doc = `<!doctype html><html lang="${pl}" class="js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${SITE}"><link rel="stylesheet" href="mag/mag.css"></head><body><main><article><header class="art-head"><div class="in"><h1 class="hdf">${esc($('#tk').value || $('#te').value)}</h1><p class="dek">${esc($('#dk').value)}</p><p class="byline">${esc($('#dt').value.replace(/-/g, '.'))} · ${esc($('#gk').value)}${$('#au').value ? ' · ' + esc($('#au').value) : ''}</p></div></header><div class="in art-body"><div class="art-text"><div class="${pl}">${mdPrev(A[pl], num, pend)}</div></div></div></article></main></body></html>`;
+      $('#pv').innerHTML = '<iframe style="width:100%;height:70vh;border:0;background:#fff"></iframe>'; $('#pv').firstChild.srcdoc = doc;
+    }
     document.querySelectorAll('.chips [data-l]').forEach((b) => b.onclick = () => showLang(b.dataset.l));
     bd.value = A.ko;
 
@@ -159,7 +174,14 @@
     document.querySelectorAll('.tools button').forEach((b) => b.onclick = () => { const m = b.dataset.m, s = bd.selectionStart, e2 = bd.selectionEnd, v = bd.value, sel = v.slice(s, e2);
       let ins; if (m === '**') ins = `**${sel || '강조'}**`; else if (m === '[') ins = `[${sel || '글자'}](https://)`; else ins = (s && v[s - 1] !== '\n' ? '\n' : '') + m + sel;
       bd.value = v.slice(0, s) + ins + v.slice(e2); bd.focus(); });
-    $('#bk').onclick = listView;
+    $('#bk').onclick = () => { if (dirty && !confirm('저장하지 않은 내용이 있다. 나가도 이 기기에는 임시로 남아 있다.')) return; listView(); };
+    // 이 기기에 자동 임시 저장 (저장 실패나 새로고침에 대비)
+    const DK = 'ww_draft_' + (a ? a.path : 'new'), IDS = ['tk', 'te', 'dk', 'de', 'gk', 'ge', 'au', 'dt', 'od', 'dr']; let dirty = false;
+    const snap = () => { sync(); const o = { ko: A.ko, en: A.en }; IDS.forEach((k) => o[k] = $('#' + k).value); try { localStorage.setItem(DK, JSON.stringify(o)); } catch (e) {} };
+    $app.oninput = () => { dirty = true; clearTimeout(snap.t); snap.t = setTimeout(snap, 800); };
+    try { const o = JSON.parse(localStorage.getItem(DK) || 'null');
+      if (o && confirm('저장하지 못한 임시 글이 있다. 불러온다?')) { IDS.forEach((k) => { if (o[k] != null) $('#' + k).value = o[k]; }); A.ko = o.ko; A.en = o.en; bd.value = A[lang]; dirty = true; }
+      else if (o) localStorage.removeItem(DK); } catch (e) {}
 
     $('#sv').onclick = async () => {
       sync(); const er = $('#er'); er.textContent = '';
@@ -178,12 +200,12 @@
       pend.forEach((p) => { if ((A.ko + A.en).includes(p.name) || fm.image === p.name) ch.push({ path: `content/issues/${num}/${p.name}`, b64: p.b64 }); });
       del.forEach((n) => ch.push({ path: `content/issues/${num}/${n}`, del: true }));
       $('#sv').disabled = true; $('#sv').textContent = '저장하는 중…';
-      try { await api.commit(`${isNew ? '글 추가' : '글 수정'}: ${title}`, ch); toast($('#dr').value === '0' ? '저장했다. 1~2분 뒤 사이트에 나타난다' : '임시 저장했다'); state.filter = num; listView(); }
+      try { await api.commit(`${isNew ? '글 추가' : '글 수정'}: ${title}`, ch); localStorage.removeItem(DK); dirty = false; toast($('#dr').value === '0' ? '저장했다. 1~2분 뒤 사이트에 나타난다' : '임시 저장했다'); state.filter = num; listView(); }
       catch (e) { er.textContent = '저장하지 못했다: ' + e.message; $('#sv').disabled = false; $('#sv').textContent = '저장'; if (e.status === 401) logout(); }
     };
     if (!isNew) $('#rm').onclick = async () => {
       if (!confirm(`"${A.fm.title_ko || a.slug}" 글을 삭제한다. 되돌리려면 GitHub 기록에서 복구해야 한다.`)) return;
-      try { await api.commit(`글 삭제: ${a.slug}`, [{ path: a.path, del: true }]); toast('삭제했다'); listView(); } catch (e) { $('#er').textContent = '삭제하지 못했다: ' + e.message; }
+      try { await api.commit(`글 삭제: ${a.slug}`, [{ path: a.path, del: true }]); localStorage.removeItem(DK); toast('삭제했다'); listView(); } catch (e) { $('#er').textContent = '삭제하지 못했다: ' + e.message; }
     };
   }
 
@@ -198,13 +220,15 @@
 <p class="hint">호에는 글이 하나 이상 공개되어야 사이트에 나타난다.</p>
 <div class="g2"><div>${f('title_ko', '호 제목', '2호')}</div><div>${f('title_en', '호 제목 (영어)', 'Issue 02')}</div>
 <div>${f('theme_ko', '주제')}</div><div>${f('theme_en', '주제 (영어)')}</div>
-<div>${f('date', '날짜 (표시용)', '2027.01')}</div><div>${f('color', '표지 색', '#EB4A2D')}</div>
+<div>${f('date', '날짜 (표시용)', '2027.01')}</div><div><label>표지 색</label><div style="display:flex;gap:8px"><input type="color" id="cp" value="${/^#[0-9a-f]{6}$/i.test(M.fm.color || '') ? M.fm.color : '#EB4A2D'}" style="width:56px;padding:2px"><input data-k="color" value="${esc(M.fm.color)}"></div></div>
 <div>${f('date_full_ko', '날짜 긴 표기', '2027년 1월')}</div><div>${f('date_full_en', '날짜 긴 표기 (영어)', 'January 2027')}</div>
 <div><label>표지 글자색</label><select data-k="cover_text"><option value="light" ${M.fm.cover_text !== 'dark' ? 'selected' : ''}>밝은 글자</option><option value="dark" ${M.fm.cover_text === 'dark' ? 'selected' : ''}>어두운 글자</option></select></div>
 <div>${f('cover_image', '표지 사진 파일 이름 (선택)')}</div></div>
 ${f('lede_ko', '소개 문장')}${f('lede_en', '소개 문장 (영어)')}${f('desc_ko', '목록용 짧은 설명')}${f('desc_en', '목록용 짧은 설명 (영어)')}
 <div class="err" id="er"></div><div class="stick"><button class="pri" id="sv">저장</button></div>`;
     $('#bk').onclick = listView;
+    $('#cp').oninput = () => { $('[data-k=color]').value = $('#cp').value; };
+    $('[data-k=color]').oninput = (e) => { if (/^#[0-9a-f]{6}$/i.test(e.target.value)) $('#cp').value = e.target.value; };
     $('#sv').onclick = async () => {
       document.querySelectorAll('[data-k]').forEach((e) => M.fm[e.dataset.k] = e.value);
       try { await api.commit(`${isNew ? '호 추가' : '호 수정'}: ${num}`, [{ path: `content/issues/${num}/issue.md`, text: W.serializeIssue({ fm: M.fm, draft: false }) }]); toast('저장했다'); listView(); }
