@@ -1,5 +1,7 @@
 (function(){
 var d=document,h=d.documentElement;
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'});
+d.querySelectorAll('.card,.row,.thing,.scene,.sec .prose,.proj .in>*,.chipl,.iss').forEach(function(el){el.classList.add('rv');io.observe(el)})}
 function lang(){return h.lang==='ko'?'ko':'en'}
 var b=d.getElementById('lg');
 function paint(){if(b)b.textContent=lang()==='ko'?'EN':'한국어';if(window.__T)d.title=__T[lang()==='ko'?1:0]}
@@ -12,6 +14,6 @@ var rows=d.querySelectorAll('.row[data-pv]');
 if(rows.length){var pv=d.createElement('div');pv.className='pv';pv.innerHTML='<img alt="">';d.body.appendChild(pv);var im=pv.firstChild;
 rows.forEach(function(r){r.addEventListener('mouseenter',function(){im.src=(lang()==='ko'&&r.getAttribute('data-pv-ko'))||r.getAttribute('data-pv');pv.classList.add('on')});
 r.addEventListener('mouseleave',function(){pv.classList.remove('on')});
-r.addEventListener('mousemove',function(e){var x=Math.min(e.clientX+28,innerWidth-290),y=Math.max(10,Math.min(e.clientY-120,innerHeight-360));pv.style.transform='translate('+x+'px,'+y+'px) rotate(-4deg)'})})}
+r.addEventListener('mousemove',function(e){var x=Math.min(e.clientX+28,innerWidth-290),y=Math.max(10,Math.min(e.clientY-120,innerHeight-360));pv.style.transform='translate('+x+'px,'+y+'px)'})})}
 }
 })();
