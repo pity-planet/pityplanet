@@ -9,7 +9,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 PL = os.path.join(ROOT, 'planet')
 SITE = 'https://pity-planet.github.io/pityplanet/'
 IG = 'https://www.instagram.com/pityplanet/'
-KO_HD = set('wobble')
+KO_HD = set('wobble물건')
 
 
 def esc(s): return html.escape(s, quote=True)
@@ -108,7 +108,7 @@ def foot(B):
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Current issue', '최신호')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Projects', '프로젝트')}</h4><a href="{B}issues/01/pityplanet/">pityplanet</a><a href="{IG}">Instagram @pityplanet</a></div>
 <div><h4>{bi('Credits', '크레딧')}</h4><p>{bi('Handwriting and drawings @pityplanet', '손글씨와 그림 @pityplanet')}</p>
-<p class="sm">Font: Miraero Normal © 2016 Damheo Lee, MIT License. Unbounded and Noto Sans KR, SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
+<p class="sm">Font: Miraero Normal © 2016 Damheo Lee, MIT License. Unbounded, Instrument Serif and Noto Serif KR, SIL OFL 1.1. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
 <div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script></body></html>'''
 
@@ -145,14 +145,17 @@ def page_home(B='', base='issues/01/'):
     h = head(B, 'wobble', 'wobble', 'wobble is a magazine of drawings. Issue 01 is called things.', 'wobble은 그림으로 만드는 매거진이에요. 1호의 주제는 물건이에요.')
     col = ''.join(f'<figure class="card {c}"><img src="{B}planet/{p}" alt="" loading="lazy"></figure>' for p, c in COLLAGE)
     cl = ''.join(f'<li><a href="{B}{base}{a["slug"]}/"><b>{i:02d}</b><span>{bi(esc(a["en"]), esc(a["ko"]))}</span></a></li>' for i, a in enumerate(ARTICLES, 1))
-    mast = ''.join(f'<span>{c}</span>' for c in 'wobble')
+    covlines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(a["en"]), esc(a["ko"]))}</li>' for i, a in enumerate(ARTICLES, 1))
     body = f'''{nav(B)}<main>
-<section class="cover"><div class="in">
-<div class="meta"><span class="chip">{bi('Issue 01', '1호')}</span><span class="chip">{bi('December 2026', '2026년 12월')}</span><span class="chip blue">{bi('Things', '물건')}</span></div>
-<h1 class="mast hdf" aria-label="wobble">{mast}</h1>
-<div class="cv"><div class="cvl"><p class="lede">{bi('A magazine of drawings. Issue 01 is about things: the ones in the sketchbook, the ones from Gwangju, and the scenes they end up in.', '그림으로 만드는 매거진이에요. 1호는 물건을 다뤄요. 스케치북에 있는 물건, 광주의 물건, 그 물건들이 놓인 장면이에요.')}</p>
-<ol class="cl">{cl}</ol></div><div class="collage">{col}</div></div>
-</div>{band(TICK)}</section>
+<section class="cover2"><div class="in">
+<a class="icover" href="{B}{base}" aria-label="Issue 01"><div class="ic-top"><span class="ic-mast">wobble</span><span class="ic-no">No.01<br>2026.12</span></div>
+<div class="ic-theme hdf">{bi('Things', '물건')}</div><img class="ic-art" src="{B}planet/sketches/svg/guitar_2.svg" alt="">
+<ul class="ic-lines">{covlines}</ul><div class="ic-foot"><span>{bi('A magazine of drawings', '그림으로 만드는 매거진')}</span><span>wobble</span></div></a>
+<div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue 01', '1호')}</span><span class="chip">{bi('December 2026', '2026년 12월')}</span><span class="chip blue">{bi('Things', '물건')}</span></div>
+<h1 class="hdf">{hd('Issue 01: Things', '1호: 물건')}</h1>
+<p class="lede">{bi('A magazine of drawings. Issue 01 is about things: the ones in the sketchbook, the ones from Gwangju, and the scenes they end up in.', '그림으로 만드는 매거진이에요. 1호는 물건을 다뤄요. 스케치북에 있는 물건, 광주의 물건, 그 물건들이 놓인 장면이에요.')}</p>
+<ol class="cl">{cl}</ol></div></div>{band(TICK)}</section>
+<section class="sec"><div class="in"><div class="kick">{bi('From the drawings', '그림에서')}</div><div class="strip">{col}</div></div></section>
 <section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(B, B + base)}</div></section>
 <section class="proj"><div class="in"><div class="pt"><div class="kick">{bi('Projects', '프로젝트')}</div><h2 class="hdf">{hd('pityplanet', 'pityplanet')}</h2>
 <p>{bi('A project with its own site: a map, games, drops, posters and a sketchbook. The magazine uses its drawings.', '자기 사이트가 따로 있는 프로젝트예요. 지도, 게임, 드롭, 포스터, 스케치북이 있어요. 매거진은 이 프로젝트의 그림을 써요.')}</p>
@@ -192,7 +195,8 @@ def page_about(B='../'):
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
 <ul class="lic"><li>Miraero Normal © 2016 Damheo Lee, MIT License. <a href="{B}planet/fonts/LICENSE-MiraeroNormal.txt">{bi('License text', '라이선스 전문')}</a></li>
 <li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
+<li>Instrument Serif, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InstrumentSerif.txt">{bi('License text', '라이선스 전문')}</a></li>
+<li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li></ul>
 </div></section></main>{foot(B)}'''
     return h + body
 
@@ -279,15 +283,17 @@ def page_article(i, B='../../../'):
 # ---------------------------------------------------------------- assets
 CSS = r'''@font-face{font-family:'Miraero';src:url(../planet/fonts/MiraeroNormal.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'MagUnb';src:url(fonts/Unbounded.woff2) format('woff2');font-weight:200 900;font-display:swap}
-@font-face{font-family:'MagKR';src:url(fonts/NotoSansKR.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'MagSerif';src:url(fonts/InstrumentSerif.woff2) format('woff2');font-style:normal;font-display:swap}
+@font-face{font-family:'MagSerif';src:url(fonts/InstrumentSerifItalic.woff2) format('woff2');font-style:italic;font-display:swap}
+@font-face{font-family:'MagKR';src:url(fonts/NotoSerifKR.woff2) format('woff2');font-weight:200 900;font-display:swap}
 :root{--k:#0B0B0B;--p:#F7F6F3;--g:#EDECE7;--m:#86857F;--l:rgba(11,11,11,.16);--a:#FF3D00;--w:1320px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--p);color:var(--k);font:16px/1.75 'Miraero',monospace;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}img{max-width:100%;height:auto}
 html[lang=ko] .en,html[lang=en] .ko{display:none!important}
 .in{max-width:var(--w);margin:0 auto;padding:0 40px;position:relative}
-.hdf{font-family:'MagUnb','Miraero',sans-serif;font-weight:300;letter-spacing:-.045em;text-transform:lowercase}
-html[lang=ko] .hdf{text-transform:none;font-family:'MagKR','MagUnb','Miraero',sans-serif;font-weight:300;letter-spacing:-.04em}
+.hdf{font-family:'MagSerif','Miraero',serif;font-weight:400;letter-spacing:-.02em}
+html[lang=ko] .hdf{font-family:'MagKR','MagSerif','Miraero',serif;font-weight:500;letter-spacing:-.04em}
 .kick{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--m);margin:0 0 18px}
 .btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:15px;text-decoration:none;background:var(--k);color:var(--p);border:1px solid var(--k);padding:12px 22px;border-radius:999px;margin:0 12px 12px 0;transition:background .2s,color .2s}
 .btn:hover{background:var(--a);border-color:var(--a);color:var(--k)}.btn.alt{background:transparent;color:var(--k)}.btn.alt:hover{background:var(--k);color:var(--p);border-color:var(--k)}
@@ -295,8 +301,8 @@ html[lang=ko] .hdf{text-transform:none;font-family:'MagKR','MagUnb','Miraero',sa
 /* top bar */
 .top{position:sticky;top:0;z-index:30;background:rgba(247,246,243,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--l)}
 .top .in{display:flex;align-items:center;gap:28px;height:64px}
-.brand{font-size:22px;font-weight:500;text-decoration:none;line-height:1;letter-spacing:-.04em}.brand:after{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--a);margin-left:4px}
-html[lang=ko] .brand,html[lang=ko] .ft .fw,html[lang=ko] .mast{font-family:'MagUnb',sans-serif}
+.brand{font-family:'MagUnb',sans-serif!important;font-size:21px;font-weight:700!important;text-decoration:none;line-height:1;letter-spacing:-.04em}.brand:after{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--a);margin-left:4px}
+
 .top nav{display:flex;gap:6px 28px;margin-left:auto;font-size:14px}.top nav a{text-decoration:none;color:var(--m);transition:color .2s}.top nav a:hover{color:var(--k)}
 #lg{font:inherit;font-size:13px;background:none;color:var(--k);border:1px solid var(--l);padding:5px 14px;border-radius:999px;cursor:pointer;transition:all .2s}#lg:hover{background:var(--k);color:var(--p)}
 /* ticker */
@@ -340,7 +346,7 @@ html[lang=ko] .brand,html[lang=ko] .ft .fw,html[lang=ko] .mast{font-family:'MagU
 .ahead h1{font-size:clamp(46px,8vw,128px);line-height:1;margin:0 0 28px;overflow-wrap:anywhere}
 .ahead .lede{font-size:clamp(17px,1.7vw,21px);color:#44443f}
 .ah{display:grid;place-items:center}.ah img{max-height:520px;width:auto;max-width:100%;display:block}
-.ah.hr-svg{background:#fff;border:1px solid var(--l);padding:30px;aspect-ratio:1}.ah.hr-svg img{mix-blend-mode:multiply;max-height:100%}
+.ah.hr-svg{background:#fff;border:1px solid var(--l);padding:30px;aspect-ratio:1}.ah.hr-svg img{mix-blend-mode:multiply;width:100%;height:100%;max-height:none;object-fit:contain}
 .ah.hr-photo img{border:1px solid var(--l)}
 .in.prose{padding-right:max(40px,calc(100% - 940px))}.prose p{margin:0 0 20px}.prose .first{font-size:clamp(20px,2.3vw,28px);line-height:1.55;font-weight:400;letter-spacing:-.01em}.prose h2{font-size:clamp(28px,4vw,48px);margin:56px 0 14px;line-height:1.05}
 .lic{padding-left:20px}.lic li{margin-bottom:8px}
@@ -362,6 +368,35 @@ figure{margin:0}[data-big]{cursor:zoom-in}
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.js .rv.vis{opacity:1;transform:none}
 @media(max-width:980px){.in{padding:0 22px}.in.prose{padding-right:22px}.row{grid-template-columns:40px 1fr 28px;gap:6px 12px}.row .d,.row .g{display:none}.row .t{grid-column:2}.row .ar{grid-column:3;grid-row:1}.cv,.ahead .in,.proj .in,.iss{grid-template-columns:1fr;gap:36px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.az .in{grid-template-columns:1fr}.letter{position:static;font-size:90px}.scenes{grid-template-columns:1fr}.ft .cols{grid-template-columns:1fr}.sec{padding:64px 0}.next>a{padding:0 22px}}
 @media(max-width:600px){body{font-size:15px}.top .in{gap:12px;height:56px}.top nav{gap:4px 14px;font-size:13px}.top nav a:first-child{display:none}.things{grid-template-columns:1fr}.collage{grid-template-columns:repeat(2,minmax(0,1fr))}.collage .c2{grid-row:auto}}
+
+.row .t{font-size:clamp(38px,5.6vw,88px);line-height:1}
+.ahead h1{font-size:clamp(60px,10.5vw,176px);line-height:.92;letter-spacing:-.03em}
+html[lang=ko] .ahead h1{font-size:clamp(48px,8.6vw,140px);line-height:1.02}
+.pagehd h1{font-size:clamp(60px,10.5vw,176px);line-height:.92}
+.proj h2{font-size:clamp(54px,7.6vw,124px)}
+.next .nt{font-size:clamp(42px,8.4vw,136px)}
+.iss h2{font-size:clamp(40px,6vw,84px)}
+.letter{font-family:'MagSerif',serif!important;font-weight:400!important;font-size:200px;color:var(--a)}
+.prose .first{font-family:'MagSerif','Miraero',serif;font-size:clamp(26px,3vw,40px);line-height:1.25;letter-spacing:-.01em}
+html[lang=ko] .prose .first{font-family:'MagKR','Miraero',serif;font-weight:400;font-size:clamp(21px,2.4vw,30px);line-height:1.6}
+.kick{font-family:'Miraero',monospace}
+/* cover */
+.cover2>.in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:center;padding-top:56px;padding-bottom:72px}
+.icover{display:block;text-decoration:none;color:#F7F3EA;background:#EB4A2D;aspect-ratio:3/4.15;position:relative;overflow:hidden;container-type:inline-size;box-shadow:0 30px 60px -30px rgba(11,11,11,.45);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.icover:hover{transform:translateY(-6px)}
+.ic-top{position:absolute;left:6cqw;right:6cqw;top:5cqw;display:flex;justify-content:space-between;align-items:flex-start}
+.ic-mast{font-family:'MagUnb',sans-serif;font-weight:700;font-size:16cqw;letter-spacing:-.06em;line-height:.9;margin-left:-.5cqw}
+.ic-no{font-size:2.8cqw;letter-spacing:.12em;text-align:right;line-height:1.5;padding-top:1.2cqw;font-family:'Miraero',monospace}
+.ic-theme{position:absolute;left:5cqw;top:24cqw;font-size:37cqw;line-height:.8;font-style:italic;letter-spacing:-.04em;z-index:2;mix-blend-mode:normal;white-space:nowrap}
+html[lang=ko] .ic-theme{font-style:normal;font-size:40cqw;font-weight:700;top:27cqw}
+.ic-art{position:absolute;left:32%;top:38cqw;width:60%;mix-blend-mode:multiply;z-index:1}
+.ic-lines{position:absolute;left:6cqw;right:6cqw;bottom:11cqw;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.6cqw 5cqw;font-size:2.7cqw;line-height:1.4;z-index:3}
+.ic-lines li{border-top:1px solid rgba(247,243,234,.7);padding-top:1.2cqw}.ic-lines b{font-weight:400;opacity:.8;margin-right:1.4cqw;font-family:'Miraero',monospace}
+.ic-foot{position:absolute;left:6cqw;right:6cqw;bottom:4cqw;display:flex;justify-content:space-between;font-size:2.4cqw;letter-spacing:.14em;text-transform:uppercase;font-family:'Miraero',monospace}
+.cvr-text h1{font-size:clamp(54px,7vw,112px);line-height:.95;margin:18px 0 26px}
+html[lang=ko] .cvr-text h1{font-size:clamp(44px,5.8vw,92px);line-height:1.1}
+.strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:18px;scrollbar-width:thin}.strip .card{flex:0 0 260px;aspect-ratio:1;display:grid;place-items:center;padding:16px}
+@media(max-width:980px){.cover2>.in{grid-template-columns:1fr;gap:40px;padding-top:30px}.icover{max-width:520px;margin:0 auto;width:100%}}
 @media(prefers-reduced-motion:reduce){.band div{animation:none}html{scroll-behavior:auto}*{transition:none!important}.js .rv{opacity:1;transform:none}}
 '''
 
@@ -420,9 +455,13 @@ def fonts():
     if os.path.exists(os.path.join(src, 'Unb.ttf')):
         sub(os.path.join(src, 'Unb.ttf'), os.path.join(d, 'Unbounded.woff2'), unicodes=latin + [0x2192, 0x2190, 0x2197, 0x273A])
         shutil.copy(os.path.join(src, 'Unb-OFL.txt'), os.path.join(d, 'OFL-Unbounded.txt'))
-    if os.path.exists(os.path.join(src, 'NKR.ttf')):
-        sub(os.path.join(src, 'NKR.ttf'), os.path.join(d, 'NotoSansKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
-        shutil.copy(os.path.join(src, 'NKR-OFL.txt'), os.path.join(d, 'OFL-NotoSansKR.txt'))
+    for fn, out, lic, licout in (('IS.ttf', 'InstrumentSerif.woff2', 'IS-OFL.txt', 'OFL-InstrumentSerif.txt'), ('ISI.ttf', 'InstrumentSerifItalic.woff2', None, None)):
+        if os.path.exists(os.path.join(src, fn)):
+            sub(os.path.join(src, fn), os.path.join(d, out), unicodes=latin + [0x2014, 0x2019])
+            if lic: shutil.copy(os.path.join(src, lic), os.path.join(d, licout))
+    if os.path.exists(os.path.join(src, 'NSK.ttf')):
+        sub(os.path.join(src, 'NSK.ttf'), os.path.join(d, 'NotoSerifKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
+        shutil.copy(os.path.join(src, 'NSK-OFL.txt'), os.path.join(d, 'OFL-NotoSerifKR.txt'))
 
 
 def main():
@@ -438,7 +477,7 @@ def main():
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))
     write('.nojekyll', '')
     fonts()
-    for n in ('BlackHanSans.woff2', 'OFL-BlackHanSans.txt', 'Anton.woff2', 'HakgyoansimGodeunjemokB.woff2', 'HakgyoansimGodeunjemokB_LICENSE.txt', 'OFL-Anton.txt'):
+    for n in ('NotoSansKR.woff2', 'OFL-NotoSansKR.txt', 'BlackHanSans.woff2', 'OFL-BlackHanSans.txt', 'Anton.woff2', 'HakgyoansimGodeunjemokB.woff2', 'HakgyoansimGodeunjemokB_LICENSE.txt', 'OFL-Anton.txt'):
         p = os.path.join(ROOT, 'mag/fonts', n)
         if os.path.exists(p): os.remove(p)
     print('pages', len(pages), 'ko glyphs', len(KO_HD), 'things', N_THINGS, 'scenes', N_SCENES, 'gj', N_GJ)
