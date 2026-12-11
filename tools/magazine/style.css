@@ -1,6 +1,5 @@
 @font-face{font-family:'MagBody';src:url(fonts/SourceSerif4.woff2) format('woff2');font-weight:200 900;font-style:normal;font-display:swap}
 @font-face{font-family:'MagBody';src:url(fonts/SourceSerif4Italic.woff2) format('woff2');font-weight:200 900;font-style:italic;font-display:swap}
-@font-face{font-family:'MagChosun';src:url(fonts/ChosunilboMyeongjo.woff2) format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'MagBodyKR';src:url(fonts/NotoSerifKR.woff2) format('woff2');font-weight:100 600;font-display:swap}
 @font-face{font-family:'MagBodyKR';src:url(fonts/NotoSerifKRBold.woff2) format('woff2');font-weight:700 900;font-display:swap}
 @font-face{font-family:'MagUnb';src:url(fonts/Unbounded.woff2) format('woff2');font-weight:200 900;font-display:swap}
@@ -147,11 +146,11 @@ html[lang=ko] .art-text blockquote{font-family:'MagKR','MagSerif',sans-serif;lin
 .icover.empty-c{pointer-events:none}
 @media(max-width:980px){.art-body{grid-template-columns:1fr;gap:30px;padding:48px 0 70px}.art-meta{position:static}}
 
-html[lang=ko] body{font-family:'MagChosun','MagBodyKR','MagBody',serif;word-break:keep-all;line-height:1.9}
+html[lang=ko] body{font-family:'MagBodyKR','MagBody',serif;word-break:keep-all;line-height:1.9}
 .kick,.meta,.chip,.ic-no,.ic-foot,.row .n,.row .g,.band,.art-meta,.ft h4,.btn,#lg,.top nav,.cl b,.ic-lines,.ct{font-family:'MagSerif',sans-serif}
 html[lang=ko] .kick,html[lang=ko] .meta,html[lang=ko] .btn,html[lang=ko] .top nav,html[lang=ko] #lg,html[lang=ko] .ic-lines,html[lang=ko] .ic-foot,html[lang=ko] .art-meta,html[lang=ko] .row .g,html[lang=ko] .ft h4,html[lang=ko] .chip{font-family:'MagKR','MagSerif',sans-serif}
 .art-text{font-family:'MagBody','MagBodyKR',serif;font-size:19px}
-html[lang=ko] .art-text{font-family:'MagChosun','MagBodyKR','MagBody',serif;font-size:18px}
+html[lang=ko] .art-text{font-family:'MagBodyKR','MagBody',serif;font-size:18px}
 .lede,.dek,.prose p,.row .d{font-family:inherit}
 .art-text h3{font-family:'MagSerif',sans-serif;font-weight:600;font-size:20px;letter-spacing:-.03em;margin:2.2em 0 .6em}
 html[lang=ko] .art-text h3{font-family:'MagKR','MagSerif',sans-serif;font-weight:700;font-size:19px;letter-spacing:-.04em}
