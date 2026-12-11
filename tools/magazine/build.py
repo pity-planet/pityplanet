@@ -201,7 +201,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body>'''
 
 
 def nav(B):
@@ -211,12 +211,29 @@ def nav(B):
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
+TICK = ''
+
+
+def ticker_html(issues):
+    if not issues: return ''
+    iss = issues[0]; fm = iss['fm']
+    items = [('<b>.web</b>wobble', '<b>.web</b>wobble'), (f"No.{int(iss['num']):02d} {fm.get('date', '')}", f"{int(iss['num']):02d}호 {fm.get('date', '')}")]
+    items += [(esc(g(fm, 'theme', 'en')), esc(g(fm, 'theme', 'ko')))] if g(fm, 'theme', 'en') else []
+    for a in iss['arts']:
+        items.append((esc(art_title(a, 'en')), esc(art_title(a, 'ko'))))
+    one = ''.join(f'<span>{bi(a, b)}</span><i>/</i>' for a, b in items)
+    tg = ''.join(a['fm'].get('tags', '') + ' / ' for a in iss['arts'])
+    tg = ' / '.join(t.strip() for t in tg.split('/') if t.strip())
+    if tg: one += f'<span lang="und">{esc(tg)}</span><i>/</i>'
+    return f'<div class="tkr" role="marquee" aria-label=".webwobble"><div class="tk">{one}{one}</div></div>'
+
+
 def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div></div></footer>
-<div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
+{TICK}<div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script><script src="{B}mag/shaft.js"></script></body></html>'''
 
 
@@ -430,7 +447,9 @@ def fonts(body_text=''):
 
 
 def main():
+    global TICK
     issues = load()
+    TICK = ticker_html(issues)
     for old in ('issues', 'about', 'projects'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues),
@@ -457,6 +476,7 @@ def main():
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
     import webgen; webgen.strip(os.path.join(ROOT, 'mag', 'img', 'wg-strip.png'))
+    write('mag/ticker.css', open(os.path.join(HERE, 'ticker.css'), encoding='utf-8').read())
     write('mag/logo.css', open(os.path.join(HERE, 'logo.css'), encoding='utf-8').read())
     write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())
     txt = ''.join(re.sub(r'<[^>]+>', ' ', v) for v in pages.values())
