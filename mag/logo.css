@@ -7,3 +7,8 @@
 .ic-mast.wm{font-size:10.4cqw}
 @media(min-width:760px){.mx.wm{font-size:calc((100vw - 110px) / 6.95)}.ft .fw.wm{font-size:min(calc((100vw - 110px) / 6.95),200px)!important}}
 @media(min-width:1100px){.mx.wm{font-size:min(calc((100vw - 110px) / 6.95),176px)}}
+/* header must not wrap at 390px */
+#lg{white-space:nowrap;flex:none;padding-left:12px;padding-right:12px}
+.top nav{white-space:nowrap}
+.brand.wm{flex:none}
+@media(max-width:430px){.brand.wm{font-size:18px}.top .in{gap:8px}.top nav{gap:4px 12px;font-size:12px}}
