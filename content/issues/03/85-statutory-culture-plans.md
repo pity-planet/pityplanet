@@ -672,9 +672,9 @@ date: 2026-12-12
 > [질문] 국가의 기본계획 아래에서 시·도가 세우게 되어 있는 시행계획을 광주와 전남은 얼마나 세웠고, 이행은 어떻게 관리했는가?
 
 <figure class="plate" id="ph1">
-<img src="img/85-month-of-culture.jpg" data-print="photo/issue01/print/85-month-of-culture_print_gray.jpg" alt="광주의 야외 행사장에 골판지 벽으로 만든 미로와 흰 천막이 늘어서 있다" loading="lazy">
-<figcaption><b>사진 1</b> 광주의 문화의 달 행사장. 2014년 10월 17일.</figcaption>
-<p class="src">사진: Republic of Korea(Korea.net 계정), 2014년 10월 17일. 출처: Flickr, 사진 번호 15368448828. CC BY-SA 2.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 2.0)으로 공개한다.</p>
+<img src="img/85-gwangju-museum.jpg" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="광주시립미술관 건물 외관" loading="lazy">
+<figcaption><b>사진 1</b> 광주시립미술관. 2016년 12월.</figcaption>
+<p class="src">사진: Trainholic, 2016년 12월 8일. 출처: Wikimedia Commons, ‘Gwangju Museum of Art.jpg’. CC BY-SA 3.0. 인쇄판은 흑백으로 처리했으며 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
 </figure>
 
 앞 장까지는 중앙정부가 낸 계획을 보았다. 법정계획은 중앙에서 끝나지 않고 시·도의 시행계획으로 내려가야 현장의 사업이 되므로, 이 장은 광주광역시와 전라남도의 사례로 그 연결을 따라간다. 2026년 7월 두 곳이 통합특별시로 합쳐졌지만, 이 글이 다루는 계획은 대부분 통합 이전에 두 곳이 따로 세운 것이다.
@@ -1916,9 +1916,9 @@ How visible a plan is depends on whether the law requires publication and which 
 > [Question] Under the national basic plans, how many of the implementation plans that provinces must draw up did Gwangju and Jeonnam make, and how did they manage delivery?
 
 <figure class="plate" id="ph1">
-<img src="img/85-month-of-culture.jpg" data-print="photo/issue01/print/85-month-of-culture_print_gray.jpg" alt="A cardboard maze and white tents at an outdoor cultural event in Gwangju" loading="lazy">
-<figcaption><b>Photo 1</b> The Month of Culture event site in Gwangju, 17 October 2014.</figcaption>
-<p class="src">Photo: Republic of Korea (Korea.net account), 17 October 2014. Source: Flickr photo 15368448828. CC BY-SA 2.0. The black-and-white version is shared under the same licence (CC BY-SA 2.0).</p>
+<img src="img/85-gwangju-museum.jpg" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="Exterior of the Gwangju Museum of Art" loading="lazy">
+<figcaption><b>Photo 1</b> The Gwangju Museum of Art, December 2016.</figcaption>
+<p class="src">Photo: Trainholic, 8 December 2016. Source: Wikimedia Commons, “Gwangju Museum of Art.jpg”. CC BY-SA 3.0. The print edition is converted to black and white and shared under the same licence.</p>
 </figure>
 
 The chapters so far followed plans issued by the central government. A statutory plan becomes work on the ground only when it passes down into provincial implementation plans, so this chapter follows that link in Gwangju Metropolitan City and South Jeolla Province. The two merged into one special city in July 2026, but most plans discussed here were made by each side separately before that.
