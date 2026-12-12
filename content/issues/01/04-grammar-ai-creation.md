@@ -8,8 +8,8 @@ cover_ko: 샤프트식 연출이 관습이 되기까지
 tag_en: Contribution
 tag_ko: 기고
 author: 에디터 @yhk
-summary_ko: 생성형 AI가 이미지와 음악, 문장과 영상을 만드는 비용을 크게 낮추면서 결과물의 겉모습만으로 창작자를 가려내기 어려워졌다. 이 글은 일본 애니메이션 제작사 샤프트에서 출발한다. 신보 아키유키 한 사람의 연출이 제작사의 문법이 되고, 반복되면서 다시 관습이 된 과정이다. 이어 프랑스어권에서 쓰는 열 가지 예술의 분류를 틀로 삼아 건축부터 비디오게임까지 각 영역에서 문법을 바꾼 창작자를 프랑스, 일본, 한국, 영미권에서 골라 견주고, 2025년과 2026년에 주목받은 신진 작가를 함께 다룬다. 스타일은 겉으로 보이는 특징, 기법은 개별 수단, 문법은 요소를 배열하는 규칙, 미학은 그 규칙을 쓰는 이유로 나누었다. 비교에서 읽히는 공통점은 네 가지다. 표현의 기본 단위를 바꾸고, 생략과 제약을 쓰고, 매체의 물성을 작품에 들이고, 관객의 역할을 바꾼다. 생성형 AI는 스타일과 문법도 학습해 재현할 수 있으므로 창작자의 고유성은 규칙을 고르고 갱신하는 판단에서 나온다. 새 창작자를 찾는 기준은 장르의 규칙을 어떻게 바꾸는지, 작품마다 판단의 기준이 반복되는지, 모방하기 어려운 관계를 만드는지, 매체의 가능성을 넓히는지다. 이 글은 연구 에세이이고, 작가별 1차 자료 확인과 신진 작가 선정 기준의 명시는 남은 과제다.
-summary_en: Generative AI has cut the cost of making images, music, text and film so far that a creator can hardly be told apart by the look of the result. This essay starts with the Japanese animation studio SHAFT, where one director's way of working, Akiyuki Shinbo's, became the studio's grammar and then, through repetition, a convention. It then takes the ten-arts classification used in the French-speaking world as a frame and sets side by side creators in France, Japan, Korea and the English-speaking world who changed the grammar of their art, from architecture to video games, along with newcomers noticed in 2025 and 2026. Style is the visible surface, technique an individual means, grammar the rule that arranges elements, and aesthetics the reason the rule is used. Four things recur across the comparison. These creators change the basic unit of expression, use omission and constraint, bring the materiality of the medium into the work, and change the audience's role. Because generative AI can learn and reproduce style and even grammar, a creator's distinctiveness comes from the judgement that chooses and renews rules. The criteria for finding new creators are how they change a genre's rules, whether a standard of judgement recurs from work to work, whether they make relations that are hard to imitate, and whether they widen the medium. This is a research essay, and checking primary sources for each artist and stating the criteria for choosing newcomers remain to be done.
+summary_ko: 생성형 AI가 이미지와 음악, 문장과 영상을 만드는 비용을 크게 낮추면서 결과물의 겉모습만으로 창작자를 가려내기 어려워졌다. 이 글은 일본 애니메이션 제작사 샤프트에서 출발한다. 신보 아키유키의 연출이 제작사의 문법이 되고, 성공한 뒤 관습이 된 과정이다. 이어 열 가지 예술의 분류를 틀로 건축부터 비디오게임까지 문법을 바꾼 창작자를 프랑스, 일본, 한국, 영미권에서 골라 견주고, 같은 경로를 건축의 국제주의 양식과 뒤샹의 레디메이드로 확인한다. 비교에서 읽히는 공통점은 다섯 가지다. 표현의 기본 단위를 바꾸고, 생략과 제약을 쓰고, 매체의 물성을 들이고, 관객의 역할을 바꾸며, 성공하면 관습이 된다. 생성형 AI는 스타일과 문법의 겉요소를 학습해 재현하고, 실험 연구는 도구를 함께 쓸수록 결과물이 서로 닮아 간다고 보고한다. 그러므로 창작자의 고유성은 규칙을 고르고 갱신하는 판단에서 나온다. 새 창작자를 찾는 기준은 장르의 규칙을 바꾸는 방식, 반복되는 판단의 기준, 모방하기 어려운 관계, 매체의 확장이다. 이 글은 연구 에세이이고, 작가별 1차 자료 확인은 남은 과제다.
+summary_en: Generative AI has cut the cost of making images, music, text and film so far that a creator can hardly be told apart by the look of the result. This essay starts with the Japanese animation studio SHAFT, where Akiyuki Shinbo's direction became the studio's grammar and, once it succeeded, a convention. It then uses the ten-arts classification as a frame, sets side by side creators in France, Japan, Korea and the English-speaking world who changed the grammar of their art from architecture to video games, and finds the same path in the International Style and Duchamp's readymade. Five things recur across the comparison. These creators change the basic unit of expression, use omission and constraint, bring the materiality of the medium into the work, and change the audience's role, and a grammar that succeeds becomes convention. Generative AI learns and reproduces style and the visible elements of grammar, and experiments report that outputs grow more alike as a tool is shared. A creator's distinctiveness therefore comes from the judgement that chooses and renews rules. The criteria for finding new creators are how they change a genre's rules, whether a standard of judgement recurs, whether they make relations hard to imitate, and whether they widen the medium. This is a research essay, and checking primary sources for each artist remains to be done.
 tags: 창작 문법 / creative grammar / 創作文法 / grammaire créative / 생성형 AI / generative AI / 生成AI / IA générative / 샤프트 / SHAFT / シャフト / SHAFT / 열 가지 예술 / ten arts / 十の芸術 / dix arts / 스타일 / style / スタイル / style / 기법 / technique / 技法 / technique / 미학 / aesthetics / 美学 / esthétique / 신진 창작자 / emerging creators / 新進クリエイター / créateurs émergents / 독창성 / originality / 独創性 / originalité / 관객 / audience / 観客 / public
 date: 2026-12-12
 ---
@@ -30,9 +30,9 @@ date: 2026-12-12
 
 이러한 연출은 《마법소녀 마도카☆마기카》에서 다른 방향으로 확장된다. 일상적인 학교와 도시의 공간은 비교적 익숙한 애니메이션 문법으로 그려지지만, 마녀의 결계 안으로 들어가면 콜라주와 입체적인 오브제, 종이 인형과 사진, 이질적인 질감이 뒤섞인 공간이 등장한다. 이때 중요한 것은 단순히 화면이 기괴해졌다는 사실이 아니다. 현실과 비현실을 구분하는 시각적 규칙 자체가 달라진다는 점이다. 작품의 세계관은 대사로만 설명되지 않고, 서로 다른 이미지 체계가 충돌하는 방식으로 드러난다.
 
-여기에는 신보 외에도 중요한 창작자들이 참여했다. 《바케모노가타리》의 연출적 개성을 형성하는 데에는 오이시 타츠야(尾石達也)의 역할이 컸고, 《마법소녀 마도카☆마기카》의 마녀 공간과 시각적 실험에는 극단 이누카레(劇団イヌカレー, Gekidan Inu Curry)의 독자적인 작업 방식이 기여했다. 미야모토 유키히로(宮本幸裕), 타케우치 노부유키(武内宣之), 오누마 신(大沼心) 등 샤프트와 함께 작업한 연출가들 역시 각자의 방식으로 이 문법을 발전시키거나 변형했다.
+여기에는 신보 외에도 중요한 창작자들이 참여했다. 《바케모노가타리》의 연출적 개성을 형성하는 데에는 오이시 타츠야(尾石達也)의 역할이 컸고, 《마법소녀 마도카☆마기카》의 마녀 공간과 시각적 실험에는 극단 이누카레(劇団イヌカレー, Gekidan Inu Curry)의 독자적인 작업 방식이 기여했다. 미야모토 유키히로(宮本幸裕), 타케우치 노부유키(武内宣之), 오누마 신(大沼心) 등 샤프트와 함께 작업한 연출가들 역시 각자의 방식으로 이 문법을 발전시키거나 변형했다.<sup>[36]</sup>
 
-신보 본인도 자신의 연출이 온전히 개인의 발명품이라고 생각하지 않았다. 그는 자신이 해온 실험뿐 아니라 함께 작업한 사람들의 기술과 아이디어가 자신의 연출을 구성한다고 설명했다. 샤프트라는 제작 환경이 실험을 허용했고, 제작진의 감각이 그 안에서 결합했다는 것이다. 신보가 자신을 모든 것을 통제하는 작가라기보다 다른 창작자들의 감각이 작동할 수 있는 틀에 가깝게 설명한 점은 주목할 만하다.
+신보 본인도 자신의 연출이 온전히 개인의 발명품이라고 생각하지 않았다. 그는 자신이 해온 실험뿐 아니라 함께 작업한 사람들의 기술과 아이디어가 자신의 연출을 구성한다고 설명했다. 샤프트라는 제작 환경이 실험을 허용했고, 제작진의 감각이 그 안에서 결합했다는 것이다. 신보가 자신을 모든 것을 통제하는 작가라기보다 다른 창작자들의 감각이 작동할 수 있는 틀에 가깝게 설명한 점은 주목할 만하다.<sup>[35]</sup>
 
 이러한 협업 방식은 샤프트의 독자적인 문법이 어떻게 형성되었는지를 설명하는 중요한 단서다. 특정 감독의 취향이 제작사의 반복 가능한 제작 체계와 만나면서 개인의 스타일이 집단의 언어로 확장된 것이다.
 
@@ -188,6 +188,10 @@ date: 2026-12-12
 
 건축에서 창작 문법의 핵심은 새로운 형태를 얼마나 독특하게 만들었는가에 있지 않다. 공간을 통해 사람과 환경의 관계를 어떤 방식으로 재구성했는가에 있다.
 
+#### AI와 만나는 자리
+
+건축에서 AI가 가장 쉽게 가져가는 부분은 배치와 형태의 변주다. 도면과 이미지 수준에서는 르 코르뷔지에식 기둥과 수평 창을 조합한 안을 얼마든지 내놓을 수 있다. 이 장에서 본 건축가들의 문법은 대지의 조건과 기존 건축물의 한계, 거기 사는 사람들의 생활을 어떻게 읽느냐에 있었다. 라카통과 바살이 기존 건축물을 허물지 않고 고쳐 쓰는 쪽을 택한 것도 그 읽기의 결과다. 이런 판단은 입력할 수 있는 조건보다 현장에서 쌓이는 정보에 기대므로, AI가 설계안을 늘릴수록 어느 안이 그 장소에 맞는지 가려내는 일이 더 무거워진다.
+
 ### 제2예술 조각
 
 *재료의 물성을 다루는 방식이 곧 작품의 언어가 될 때*
@@ -199,12 +203,6 @@ date: 2026-12-12
 마르셀 뒤샹(Marcel Duchamp)의 레디메이드는 조각의 문법을 근본적으로 흔들었다.
 
 그는 직접 형태를 깎거나 주조하는 대신, 이미 만들어진 사물을 예술의 맥락으로 옮겼다. 1917년 발표한 《샘(Fountain)》은 변기라는 산업제품을 전시장에 놓음으로써 예술작품의 조건이 무엇인지 질문했다.
-
-<figure class="chart pic" id="fig1">
-<figcaption><b>그림 1</b> 마르셀 뒤샹, 《샘》(1917). 알프레드 스티글리츠 촬영.</figcaption>
-<img src="img/duchamp-fountain-1917.jpg" alt="뒤샹의 《샘》을 찍은 1917년 흑백 사진" loading="lazy">
-<p class="src">출처: 위키미디어 커먼즈 「Marcel Duchamp, 1917, Fountain, photograph by Alfred Stieglitz」. 1917년 발표된 사진으로 퍼블릭 도메인이다.</p>
-</figure>
 
 뒤샹의 작업은 조각을 제작 기술이나 재료의 문제에서 선택과 맥락의 문제로 확장했다. 작품의 형태가 아니라 어떤 사물을 어떤 조건에서 예술로 제시하는가가 중요해졌다.
 
@@ -245,6 +243,10 @@ date: 2026-12-12
 조각에서 주목할 만한 변화는 작품의 중심이 물체에서 관계로 이동한다는 점이다. 물체와 관객, 재료와 환경, 소리와 움직임이 서로 영향을 주는 구조가 작품의 문법이 된다.
 
 
+#### AI와 만나는 자리
+
+조각의 문법은 재료의 무게와 표면, 관람자가 작품 주위를 도는 신체의 경험에 묶여 있다. 이미지 생성 도구는 조각의 모습을 그릴 수 있어도 재료가 놓인 공간에서 일어나는 일을 만들지는 못한다. 권오상이 사진의 표면성을 입체로 옮긴 방식을 화면 속 이미지로만 따라 하면 그 옮기는 과정이 빠진다. 형태를 탐색하는 단계에서는 AI가 쓸모 있을 수 있다. 그때 작가의 몫은 어느 형태를 실제 재료로 옮길지 정하는 쪽으로 이동한다.
+
 ## Ⅳ. 시각예술과 음악
 
 ### 제3예술 시각예술
@@ -259,8 +261,8 @@ date: 2026-12-12
 
 그의 정물화에서는 테이블의 모서리와 접시, 과일의 형태가 현실적인 원근법과 완전히 일치하지 않는다. 사물은 여러 시점에서 관찰된 듯한 형태로 화면에 배치된다. 이로 인해 회화는 현실을 그대로 옮기는 창이 아니라, 세계를 인식하고 구성하는 방식이 된다.
 
-<figure class="chart pic" id="fig2">
-<figcaption><b>그림 2</b> 폴 세잔, 《사과 바구니》(1893년경), 캔버스에 유채, 65×80cm, 시카고미술관 소장.</figcaption>
+<figure class="chart pic" id="fig1">
+<figcaption><b>그림 1</b> 폴 세잔, 《사과 바구니》(1893년경), 캔버스에 유채, 65×80cm, 시카고미술관 소장.</figcaption>
 <img src="img/cezanne-basket-of-apples.jpg" alt="세잔의 정물화 《사과 바구니》" loading="lazy">
 <p class="src">출처: 시카고미술관 오픈 액세스(소장번호 1926.252). 작가 사후 70년이 지난 작품으로 퍼블릭 도메인이며 CC0로 공개된 이미지다.</p>
 </figure>
@@ -304,6 +306,10 @@ date: 2026-12-12
 예컨대 런던과 서울을 오가는 작가들 가운데는 위성사진, 온라인 이미지, 디지털 화면의 시각적 질서를 회화와 설치로 전환하는 작업이 나타난다. 또 It’s Nice That의 2025년 ‘Ones to Watch’에는 시각디자인과 사진, 영상, 일러스트레이션을 오가며 이미지의 구성 방식을 실험하는 신진 창작자들이 소개됐다. 이 가운데 한국계 미국 디자이너 엘리언나 리(Elliana Lee)는 일상의 흐름을 기록하는 시각적 작업을, 박소희(Sohee Chae)는 시각적 시스템과 서사 경험을 결합하는 디자인을 선보인다.<sup>[15]</sup>
 
 시각예술에서 중요한 변화는 이미지를 잘 만드는 능력 자체가 차별성의 충분조건이 되기 어려워졌다는 점이다. 사진과 회화, 디지털 이미지의 생산이 쉬워질수록 어떤 이미지를 선택하고 어떤 시선을 제안하는가가 더 중요한 문제가 된다.
+
+#### AI와 만나는 자리
+
+시각예술에서 스타일은 AI가 가장 잘 학습하는 층이다. 세잔의 붓질과 색면은 이미지 데이터로 흉내 낼 수 있다. 세잔의 문법은 한 시점에서 대상을 재현한다는 전제를 흔든 데 있었다. 이것은 화면의 겉모습에 관한 결정이 아니고 무엇을 그림의 단위로 볼 것인가에 관한 결정이다. 화풍의 모방과 문법의 전환이 갈리는 지점이 이 예술에서 가장 선명하게 드러난다.
 
 ### 제4예술 음악
 
@@ -363,6 +369,10 @@ date: 2026-12-12
 
 음악에서 창작 문법은 장르를 선택하는 데서 끝나지 않는다. 어떤 소리를 음악으로 받아들이고, 소리 사이에 어떤 관계를 만들며, 청취자가 그 소리를 어떤 방식으로 경험하도록 할 것인지가 핵심이다.
 
+
+#### AI와 만나는 자리
+
+음악은 학습 자료가 풍부해 장르의 관습을 재현하기 쉬운 예술이다. 셰페르가 녹음된 소리를 음악의 재료로 받아들인 일은 새 음색을 더한 데서 멈추지 않고 음악의 단위를 바꾸었다. 학습된 모델은 이미 있는 단위 안에서 조합을 늘리는 데 강하고, 단위 자체를 바꾸는 결정은 그 바깥에서 시작되는 경우가 많다. 이케다 료지처럼 주파수와 음량의 물리적 강도를 작품의 요소로 삼는 작업은 재생 공간과 청취 조건까지 설계에 들어가므로 음원 파일만으로는 전달되지 않는다.
 
 ## Ⅴ. 문학과 공연예술
 
@@ -425,6 +435,10 @@ date: 2026-12-12
 2025년 워터스톤스 데뷔 소설상을 수상한 루시 스티즈(Lucy Steeds)의 《The Artist》도 주목할 만하다. 1920년대 프랑스 프로방스의 예술가 공동체를 배경으로 예술의 가치와 창작자의 욕망을 다룬 작품이다. 심사위원단은 작품의 감각적인 문장과 분위기 구성에 주목했다.<sup>[22]</sup>
 
 문학에서 창작 문법의 변화는 단순히 새로운 이야기를 발명하는 일이 아니다. 독자가 이야기를 읽고 이해하는 방식을 바꾸는 일이다.
+
+#### AI와 만나는 자리
+
+문학은 텍스트라는 단일한 매체여서 AI가 가장 직접 겨냥하는 영역이다. 카버식 문장의 짧고 건조한 결을 흉내 내는 일은 어렵지 않다. 카버의 문법은 어떤 사건을 쓰지 않을지 정하는 데 있었고, 생략의 효과는 쓰지 않은 부분이 읽는 이에게 어떻게 작용하는지를 계산하는 데서 나온다. 문장을 많이 만들어 내는 능력과는 다른 능력이 필요한 일이다.
 
 ### 제6예술 공연예술
 
@@ -493,8 +507,8 @@ date: 2026-12-12
 
 이 관점은 영화의 문법을 이해하는 데 중요한 출발점이 된다. 영화의 의미는 화면 안에 완성된 상태로 존재하지 않는다. 장면과 장면 사이의 관계, 관객이 그 사이에서 만들어내는 해석에 의해 발생한다.
 
-<figure class="chart pic" id="fig3">
-<figcaption><b>그림 3</b> 오데사의 계단(당시 이름 리슐리외 계단). 에이젠슈테인이 영화 《전함 포톰킨》(1925)의 장면으로 만든 곳이다.</figcaption>
+<figure class="chart pic" id="fig2">
+<figcaption><b>그림 2</b> 오데사의 계단(당시 이름 리슐리외 계단). 에이젠슈테인이 영화 《전함 포톰킨》(1925)의 장면으로 만든 곳이다.</figcaption>
 <img src="img/odessa-steps-photochrom.jpg" alt="19세기 말 오데사의 큰 계단을 찍은 포토크롬 엽서" loading="lazy">
 <p class="src">출처: 미국 의회도서관 소장 포토크롬 엽서(디트로이트 퍼블리싱 컴퍼니, 1905년 발행, 사진은 1890~1900년경). 영화의 한 장면이 아니라 영화 이전의 계단 사진이다. 1931년 이전에 발표된 사진으로 퍼블릭 도메인이다.</p>
 </figure>
@@ -544,6 +558,10 @@ date: 2026-12-12
 칠레의 디에고 세스페데스(Diego Céspedes)는 2025년 칸 영화제 주목할 만한 시선 부문에서 《불꽃의 신비로운 시선(The Mysterious Gaze of the Flamingo)》으로 수상했다. 그의 영화는 욕망과 정체성, 선택된 가족의 문제를 판타지와 일상의 결합으로 다룬다.<sup>[25]</sup>
 
 영화의 문법은 카메라와 편집, 연기, 공간, 소리의 관계를 어떻게 조직하는가에 있다. AI 영상 생성이 보편화될수록 이러한 요소들을 단순히 재현하는 능력보다, 왜 그 장면을 그 위치에 배치하는지에 관한 판단이 중요해질 것이다.
+
+#### AI와 만나는 자리
+
+영화의 문법은 컷과 컷의 관계, 곧 편집에서 만들어진다. AI가 장면 단위의 영상을 만들게 되면 촬영의 부담은 줄지만 어떤 장면을 이어 붙여 무엇을 말할지의 결정은 그대로 남는다. 신보가 컷 수를 늘린 일도 시간과 감정을 어떻게 다룰지에 대한 선택이었다. 컷이 쉽게 늘어날수록 그 선택의 기준이 더 필요해진다.
 
 ### 제8예술 미디어예술
 
@@ -602,6 +620,10 @@ date: 2026-12-12
 미디어예술에서 문법은 기술적 장치의 복잡성보다 그 장치가 관객의 행동과 인식에 어떤 영향을 미치는가에 의해 결정된다.
 
 
+#### AI와 만나는 자리
+
+미디어예술은 기술을 재료로 삼는 예술이라 AI도 하나의 재료로 들어온다. 김치앤칩스가 빛과 공간의 물리적 조건을 작품의 구조로 삼았듯, AI를 쓰는 미디어 작업에서도 질문은 모델을 작품 안 어디에 둘지에서 시작한다. 관객과 맺는 관계가 작품의 핵심인 예술이어서, 모델이 만든 결과보다 그것이 상영되는 조건이 작품의 성격을 정한다.
+
 ## Ⅶ. 만화와 비디오게임
 
 ### 제9예술 만화
@@ -614,8 +636,8 @@ date: 2026-12-12
 
 프랑스 문화부의 만화 역사 자료는 19세기 로돌프 퇴프퍼(Rodolphe Töpffer)의 연속 그림과 서사 실험에서 만화의 초기 역사를 찾는다. 1845년 퇴프퍼가 발표한 《생리학적 연구(Essai de physiognomonie)》는 그래픽 서사의 표현 방식을 다룬 초기 저작으로 소개된다.<sup>[3]</sup>
 
-<figure class="chart pic" id="fig4">
-<figcaption><b>그림 4</b> 로돌프 퇴프퍼, 『무슈 자보 이야기』(1833) 6쪽.</figcaption>
+<figure class="chart pic" id="fig3">
+<figcaption><b>그림 3</b> 로돌프 퇴프퍼, 『무슈 자보 이야기』(1833) 6쪽.</figcaption>
 <img src="img/topffer-jabot-1833.jpg" alt="퇴프퍼의 『무슈 자보 이야기』 6쪽, 세 칸" loading="lazy">
 <p class="src">출처: 인터넷 아카이브, 게티연구소 소장본 「Histoire de Mr. Jabot」. 1833년에 나온 책으로 퍼블릭 도메인이다.</p>
 </figure>
@@ -667,6 +689,10 @@ date: 2026-12-12
 그의 작품은 전통적인 장르 만화의 극적인 사건보다 인물의 감정과 관계의 변화를 중요하게 다룬다. 이미지와 문장은 서로를 보충하면서도 때로는 다른 방향으로 움직인다.
 
 만화의 문법은 이미지와 문장의 결합뿐 아니라 독자의 읽기 속도와 시선의 이동을 조직하는 방식에서 만들어진다.
+
+#### AI와 만나는 자리
+
+만화는 칸과 칸 사이의 공백을 독자가 채우는 예술이다. AI는 칸 안의 그림을 쉽게 채우지만, 아이스너가 말한 이미지 사이의 시간 관계, 곧 어느 칸을 비워 두고 어느 칸을 크게 줄지는 연재의 호흡과 독자의 반응을 아는 작가의 판단에 가깝다. 웹툰에서 세로 스크롤의 여백이 읽는 속도를 정한다는 점을 떠올리면, 그림을 대신 그려 주는 도구가 있어도 칸 배열의 설계는 작가에게 남는다.
 
 ### 제10예술 비디오게임과 멀티미디어
 
@@ -766,6 +792,16 @@ date: 2026-12-12
 관객의 참여는 다양한 방식으로 작품의 일부가 된다.
 
 
+### 5. 성공한 문법이 관습이 되는 과정
+
+새로운 문법은 처음에는 규칙을 어기는 행위로 나타나고, 받아들여진 뒤에는 규칙이 된다. 연구 질문의 나머지 절반이다. 샤프트의 사례만 보면 한 제작사의 운명처럼 보이지만 같은 경로는 다른 예술에서도 확인된다.
+
+건축에서는 르 코르뷔지에를 비롯한 유럽 근대 건축가들의 작업이 1932년 뉴욕 현대미술관 전시와 헨리러셀 히치콕, 필립 존슨의 책 『국제주의 양식』을 거치며 하나의 양식으로 묶였다.<sup>[40]</sup> 개인의 발명이 전시와 책에서 양식이라는 이름을 얻으면 뒤따르는 건축가들이 쓸 수 있는 목록이 된다. 미술에서는 뒤샹의 레디메이드가 비슷한 길을 걸었다. 페터 뷔르거는 『아방가르드의 이론』에서 아방가르드가 예술 제도를 겨냥했지만 그 도발이 다시 제도 안에서 작품으로 받아들여지는 역설을 짚는다.<sup>[39]</sup> 변기가 전시장에 놓인 사건은 제도가 흡수한 뒤 개념미술이 기댈 선례가 되었다.
+
+이 경로를 일반 이론으로 옮기면 두 가지 설명이 있다. 하워드 베커는 『예술 세계』에서 예술을 여러 사람이 협력해 만드는 활동으로 보고, 관습이 그 협력을 가능하게 하는 대신 혁신을 어렵게 만든다고 설명한다.<sup>[38]</sup> 비평가와 유통 담당자, 관객이 같은 약속을 공유해야 작품이 돌아가기 때문이다. 폴 디마지오와 월터 파월은 불확실한 환경에서 조직들이 성공한 조직을 따라 하며 서로 닮아 간다고 논했다.<sup>[41]</sup> 샤프트식 연출이 다른 제작사와 팬 영상으로 퍼진 과정은 이 설명과 맞아떨어진다.
+
+종합하면 성공한 문법은 이름이 붙고, 제도가 받아들이고, 모방의 비용이 내려가는 순서로 관습이 된다. 마지막 단계에서 문법은 겉으로 드러나는 요소의 목록으로 줄어들기 쉽다. 이 점이 다음 장의 문제와 이어진다. 생성형 AI는 목록으로 줄어든 문법을 가장 빠르게 학습한다.
+
 ## Ⅸ. 생성형 AI 시대의 창작 문법
 
 *누구나 만들 수 있게 된 시대에 무엇이 창작자를 구별하는가*
@@ -811,6 +847,10 @@ AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해�
 
 2025년 발표된 생성형 AI의 창작 맥락에 관한 체계적 문헌 검토는 AI가 창작의 생산성을 높일 수 있지만, 창작 과정이 자동화되고 표준화될수록 결과물의 새로움이 감소할 수 있다는 연구들을 정리한다. 또한 창작자들이 최종 결과물에 대한 편집권과 통제권을 중요하게 생각한다는 점을 소개한다.<sup>[31]</sup>
 
+실험 연구는 이 가능성을 구체적으로 보여 준다. Doshi와 Hauser의 온라인 실험에서는 작가 293명이 쓴 짧은 이야기를 평가자 600명이 읽었다. AI 아이디어를 하나 받은 조건에서 개인 단위의 새로움과 유용성 평가는 각각 5.4%, 3.7% 올랐지만 이야기들은 서로 더 닮아 갔다.<sup>[42]</sup> Padmakumar와 He는 에세이 쓰기에서 사람의 피드백으로 조정한 모델을 쓸 때 다양성이 줄고 조정하지 않은 모델에서는 줄지 않았다고 보고했다.<sup>[43]</sup> 개별 작품은 나아지는데 작품 전체의 폭은 좁아지는 구조다. Kobak 연구진은 2010년부터 2024년까지 생의학 초록 1,500만 건 이상에서 쓰임이 급증한 낱말을 찾아, 2024년 초록의 최소 13.5%가 언어 모델의 손을 거쳤다고 추정했다.<sup>[44]</sup> Liang 연구진도 논문과 프리프린트 1,121,912편을 분석해 분야에 따라 큰 비중을 추정했다.<sup>[45]</sup> 이 두 추정은 창작물이 아닌 학술 글의 낱말 빈도에 근거한 흔적이므로 예술에 그대로 옮길 수는 없다. 이 호의 「AI 시대의 원형과 시대정신」이 이 연구들을 자세히 다룬다.
+
+Ⅷ장에서 본 관습화와 같은 방향의 힘이지만 속도가 다르다. 샤프트식 연출이 관습이 되는 데에는 십수 년이 걸렸고 그동안 비평과 팬덤이 이름을 붙였다. 도구를 함께 쓰는 환경에서는 같은 기본값이 처음부터 모두에게 적용된다.
+
 이 문제는 단순히 AI 이미지가 서로 비슷해진다는 뜻이 아니다. 창작자가 어떤 결과물을 좋은 것으로 판단하는 기준 자체가 플랫폼과 모델의 기본값에 영향을 받을 수 있다는 의미다.
 
 따라서 AI 시대의 창작자는 결과물의 품질뿐 아니라 결과물이 만들어지는 조건을 검토할 필요가 있다.
@@ -831,7 +871,13 @@ AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해�
 
 이 사례에서 중요한 것은 특정한 표현이 아니라, 기존의 규칙을 그대로 따르지 않으려는 판단이다.
 
-### 5. 창작자의 역할: 줄어드는가, 바뀌는가
+### 5. 스타일 모방을 둘러싼 최근의 다툼
+
+스타일 모방은 산업과 법에서도 쟁점이 되었다. 2025년 3월 이미지 생성 도구가 스튜디오 지브리풍 그림을 쉽게 만들어 낸다는 점이 알려지며 같은 화풍의 이미지가 소셜미디어로 빠르게 퍼졌다. 당시 보도에서 법률 전문가들은 저작권이 작품을 보호해도 화풍 자체는 일반적으로 보호하지 않는다고 설명했고, 일부 작가는 이를 착취라고 비판했다.<sup>[47]</sup> 지브리는 논평을 거절했다. 같은 해 11월 4일 영국 고등법원은 Getty Images가 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 침해 복제물이 아니라는 이유였다.<sup>[46]</sup> 스타일 복제의 산업·창작자·법적 함의를 다룬 Kaye 외의 연구와 전문가들이 AI 이미지 생성을 마주한 서사를 분석한 Okabe 외의 연구도 같은 쟁점을 다룬다.<sup>[32][33]</sup>
+
+화풍이 법으로 보호받지 못한다는 사실은 이 글의 구분과 맞물린다. 화풍은 겉으로 드러난 요소로 분리되어 복제되지만, 샤프트의 사례에서 보았듯 문법은 요소가 쓰이는 이유에 있다. 법이 겨냥하는 대상과 창작자가 지키려는 대상은 같지 않을 수 있다. 이 글은 법적 결론을 내리지 않는다.
+
+### 6. 창작자의 역할: 줄어드는가, 바뀌는가
 
 AI가 창작의 일부 과정을 자동화하면 창작자의 역할은 줄어들 수 있다. 그러나 모든 창작 활동이 동일한 방식으로 자동화되는 것은 아니다.
 
@@ -972,6 +1018,16 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 - Akiyuki Shinbo, 2005년 Animage 인터뷰 재수록. 신보의 연출관과 작가주의에 관한 인터뷰.
 - Akiyuki Shinbo, 《마법소녀 마도카☆마기카》 극장판 관련 인터뷰 재수록. 신보의 장르 관습에 대한 태도와 이누카레의 협업.
 - 「A tumultuous 50-year history for SHAFT, and an uncharted future」, scrmbl, 2026. 샤프트의 50년 역사와 현재의 과제.
+- Howard S. Becker, 『Art Worlds』, Berkeley: University of California Press, 1982. 예술을 협력 활동으로 보고 관습의 역할을 설명한 사회학 저작.
+- Peter Bürger, 『Theorie der Avantgarde』, Frankfurt: Suhrkamp, 1974. 아방가르드와 예술 제도의 관계를 논한 이론서.
+- Henry-Russell Hitchcock and Philip Johnson, 『The International Style: Architecture Since 1922』, New York: W. W. Norton, 1932. 1932년 뉴욕 현대미술관 근대건축 전시를 기록한 책.
+- Paul J. DiMaggio and Walter W. Powell, 「The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields」, American Sociological Review 48(2), 1983, pp. 147–160. 조직 동형화 이론.
+- Anil R. Doshi and Oliver P. Hauser, 「Generative AI enhances individual creativity but reduces the collective diversity of novel content」, Science Advances 10(28), 2024, eadn5290. 이야기 쓰기 실험.
+- Vishakh Padmakumar and He He, 「Does Writing with Language Models Reduce Content Diversity?」, ICLR 2024, arXiv:2309.05196. 언어 모델과 글의 다양성 실험.
+- Dmitry Kobak et al., 「Delving into LLM-assisted writing in biomedical publications through excess vocabulary」, Science Advances, 2025, eadt3813. 생의학 초록의 어휘 변화 분석.
+- Weixin Liang et al., 「Quantifying large language model usage in scientific papers」, Nature Human Behaviour, 2025. 논문과 프리프린트 분석.
+- Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 영국 고등법원, 2025년 11월 4일 판결.
+- 「ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns」, 2025년 3월 28일자 보도(통신 기사 재게재). 지브리풍 이미지 유행과 저작권 논의. CBC Kids News 등도 같은 시기에 보도했다.
 
 === en
 ## I. Introduction
@@ -990,9 +1046,9 @@ Shinbo had directed many works since the 1990s and shown an interest in unusual 
 
 In *Puella Magi Madoka Magica* this direction extends another way. Ordinary school and city spaces are drawn in a fairly familiar animation grammar, but inside a witch's labyrinth the screen fills with collage, three-dimensional objects, paper dolls, photographs and clashing textures. What matters here is not simply that the picture turned grotesque. The visual rules that separate reality from unreality themselves change. The world of the work is conveyed not by dialogue alone but through the collision of different image systems.
 
-Other important creators took part beside Shinbo. Tatsuya Oishi (尾石達也) played a large part in forming the directorial character of *Bakemonogatari*, and the independent working method of the troupe Gekidan Inu Curry (劇団イヌカレー) contributed to the witch spaces and visual experiments of *Madoka Magica*. Directors who worked with SHAFT, such as Yukihiro Miyamoto (宮本幸裕), Nobuyuki Takeuchi (武内宣之) and Shin Onuma (大沼心), each developed or varied the grammar in their own way.
+Other important creators took part beside Shinbo. Tatsuya Oishi (尾石達也) played a large part in forming the directorial character of *Bakemonogatari*, and the independent working method of the troupe Gekidan Inu Curry (劇団イヌカレー) contributed to the witch spaces and visual experiments of *Madoka Magica*. Directors who worked with SHAFT, such as Yukihiro Miyamoto (宮本幸裕), Nobuyuki Takeuchi (武内宣之) and Shin Onuma (大沼心), each developed or varied the grammar in their own way.<sup>[36]</sup>
 
-Shinbo himself did not regard his direction as wholly a personal invention. He explained that his direction was made not only of his own experiments but of the skills and ideas of the people he worked with. The SHAFT working environment allowed experiment, and the staff's sensibilities combined inside it. It is worth noting that he described himself less as an author who controls everything than as something closer to a frame within which other creators' sensibilities could work.
+Shinbo himself did not regard his direction as wholly a personal invention. He explained that his direction was made not only of his own experiments but of the skills and ideas of the people he worked with. The SHAFT working environment allowed experiment, and the staff's sensibilities combined inside it. It is worth noting that he described himself less as an author who controls everything than as something closer to a frame within which other creators' sensibilities could work.<sup>[35]</sup>
 
 This way of collaborating is an important clue to how SHAFT's grammar took shape. A director's taste met the studio's repeatable production system, and a personal style grew into the language of a group.
 
@@ -1147,6 +1203,10 @@ At the ArchDaily Next Practices Awards 2025, practices showing new architectural
 
 In architecture, the core of creative grammar lies not in how unique a new form one has made. It lies in how one has reconfigured the relation between people and environment through space.
 
+#### Where this art meets AI
+
+The part of architecture that AI takes over most easily is variation in layout and form. At the level of drawings and images it can produce any number of schemes that combine pilotis and ribbon windows in the manner of Le Corbusier. The grammar of the architects in this chapter lay in how they read the conditions of a site, the limits of an existing building and the lives of the people who live there. Lacaton and Vassal's choice to reuse existing buildings instead of demolishing them is the result of such a reading. That judgement rests on information that builds up on site more than on conditions that can be typed in, so the more schemes AI produces, the heavier the task of deciding which one fits the place.
+
 ### The Second Art: Sculpture
 
 *When the way a material is handled becomes the language of the work*
@@ -1158,12 +1218,6 @@ Sculpture is the art of making form, but its form cannot be separated from its m
 Marcel Duchamp's readymades shook the grammar of sculpture at its root.
 
 Instead of carving or casting form himself, he moved an already made object into the context of art. *Fountain*, presented in 1917, put an industrial product, a urinal, in an exhibition space and asked what the conditions of an artwork are.
-
-<figure class="chart pic" id="fig1">
-<figcaption><b>Figure 1</b> Marcel Duchamp, <i>Fountain</i> (1917), photographed by Alfred Stieglitz.</figcaption>
-<img src="img/duchamp-fountain-1917.jpg" alt="Black-and-white 1917 photograph of Duchamp’s Fountain" loading="lazy">
-<p class="src">Source: Wikimedia Commons, “Marcel Duchamp, 1917, Fountain, photograph by Alfred Stieglitz.” Photograph published in 1917, public domain.</p>
-</figure>
 
 Duchamp's work widened sculpture from a matter of production technique and material to a matter of selection and context. What mattered became not the form of the work but which object is presented as art, and under what conditions.
 
@@ -1204,6 +1258,10 @@ Young In Hong, who works between Britain and Seoul, combines sound and sculpture
 The notable shift in sculpture is that the centre of the work moves from object to relation. A structure in which object and viewer, material and environment, sound and movement affect one another becomes the grammar of the work.
 
 
+#### Where this art meets AI
+
+The grammar of sculpture is tied to the weight and surface of materials and to the body of a viewer walking around the work. An image generator can draw how a sculpture looks, but it does not make what happens in the space where the material stands. If Kwon Oh-sang's way of carrying the surface quality of photography into three dimensions is copied only as an on-screen image, the carrying itself drops out. AI may be useful when forms are being explored. The artist's share then moves toward deciding which form is carried into real material.
+
 ## IV. Visual Art and Music
 
 ### The Third Art: Visual Art
@@ -1218,8 +1276,8 @@ Paul Cézanne questioned the way painting represents objects from a single fixed
 
 In his still lifes, the edge of the table, the plate and the shapes of the fruit do not fully agree with realistic perspective. Objects are placed on the canvas in forms that seem observed from several viewpoints. Painting thus becomes not a window that copies reality but a way of perceiving and composing the world.
 
-<figure class="chart pic" id="fig2">
-<figcaption><b>Figure 2</b> Paul Cézanne, <i>The Basket of Apples</i> (c. 1893), oil on canvas, 65 × 80 cm, Art Institute of Chicago.</figcaption>
+<figure class="chart pic" id="fig1">
+<figcaption><b>Figure 1</b> Paul Cézanne, <i>The Basket of Apples</i> (c. 1893), oil on canvas, 65 × 80 cm, Art Institute of Chicago.</figcaption>
 <img src="img/cezanne-basket-of-apples.jpg" alt="Cézanne’s still life The Basket of Apples" loading="lazy">
 <p class="src">Source: Art Institute of Chicago open access (accession 1926.252). The painter died in 1906; the work is in the public domain and the image is released under CC0.</p>
 </figure>
@@ -1263,6 +1321,10 @@ Looking at emerging artists of 2025 and 2026, one notices those interested less 
 Among artists who travel between London and Seoul, for example, some turn the visual order of satellite photographs, online images and digital screens into painting and installation. It's Nice That's "Ones to Watch" for 2025 also introduced emerging creators who move among visual design, photography, film and illustration and experiment with how images are put together. Among them, the Korean-American designer Elliana Lee shows visual work that records the flow of everyday life, and Sohee Chae shows design that joins visual systems with narrative experience.<sup>[15]</sup>
 
 The important change in visual art is that the ability to make good images has become hard to count as a sufficient condition for distinction. The easier the production of photographs, paintings and digital images becomes, the more important the question becomes of which image to choose and what way of looking to propose.
+
+#### Where this art meets AI
+
+In visual art, style is the layer that AI learns best. Cézanne's brushwork and planes of colour can be imitated from image data. His grammar lay in shaking the premise that an object is represented from a single viewpoint. That is a decision about what counts as the unit of a picture, and it says little about the look of the surface. The point where imitating a painterly manner parts from changing a grammar shows most clearly in this art.
 
 ### The Fourth Art: Music
 
@@ -1321,6 +1383,10 @@ Such work shows that the grammar of music is widening from a matter of instrumen
 In recent English-language experimental music, attention goes to creators who work around process and the texture of sound more than the borders of genre. Alpha Maid forms a vocabulary of its own by combining lo-fi production texture, dub, industrial sound and indistinct vocals. The 2025 release *Is This a Queue* was presented as a case in which rough sound meets a more independent way of composing.<sup>[20]</sup>
 
 In music, creative grammar does not end with choosing a genre. The core is what sounds are accepted as music, what relations are made among sounds, and how listeners are made to experience them.
+
+#### Where this art meets AI
+
+Music has abundant training material, which makes the conventions of a genre easy to reproduce. When Schaeffer accepted recorded sound as a material of music, the change did not stop at adding a new timbre. It changed the unit of music. A trained model is strong at multiplying combinations inside units that already exist, and a decision to change the unit itself often starts outside them. Work like Ryoji Ikeda's, which makes the physical intensity of frequency and volume an element of the piece, includes the playback space and listening conditions in its design, so a sound file alone does not carry it.
 
 ## V. Literature and Performing Arts
 
@@ -1383,6 +1449,10 @@ Gurnaik Johal's *Saraswati*, a novel that joins ecology, society and family, was
 *The Artist* by Lucy Steeds, which won the Waterstones Debut Fiction Prize in 2025, also deserves attention. It deals with the value of art and the desires of the maker, set in an artists' community in Provence, France, in the 1920s. The jury took note of the work's sensuous sentences and the building of atmosphere.<sup>[22]</sup>
 
 In literature, a change in creative grammar is not simply inventing a new story. It is changing how readers read and understand a story.
+
+#### Where this art meets AI
+
+Literature is a single medium, text, so it is the field AI aims at most directly. Imitating the short, dry grain of a Carver sentence is not hard. Carver's grammar lay in deciding which events not to write, and the effect of omission comes from calculating how the unwritten part acts on the reader. That takes a different ability from producing a great many sentences.
 
 ### The Sixth Art: Performing Arts
 
@@ -1451,8 +1521,8 @@ In his theory of montage, editing is not a mere technique for joining scenes. It
 
 This view is an important starting point for understanding the grammar of film. The meaning of a film does not exist finished within the frame. It arises from the relation between shot and shot, and from the interpretation the audience builds between them.
 
-<figure class="chart pic" id="fig3">
-<figcaption><b>Figure 3</b> The stairs in Odessa, then called the Richelieu Stairs. Eisenstein made them the setting of a scene in <i>Battleship Potemkin</i> (1925).</figcaption>
+<figure class="chart pic" id="fig2">
+<figcaption><b>Figure 2</b> The stairs in Odessa, then called the Richelieu Stairs. Eisenstein made them the setting of a scene in <i>Battleship Potemkin</i> (1925).</figcaption>
 <img src="img/odessa-steps-photochrom.jpg" alt="Photochrom postcard of the great staircase in Odessa in the late nineteenth century" loading="lazy">
 <p class="src">Source: photochrom postcard, Library of Congress (Detroit Publishing Company, issued 1905; photograph made c. 1890–1900). It shows the stairs before the film, not a frame from it. Published before 1931, public domain.</p>
 </figure>
@@ -1502,6 +1572,10 @@ Park Chan-wook composes generic tension and sensory pleasure through elaborate f
 Diego Céspedes of Chile won in the Un Certain Regard section of the 2025 Cannes Film Festival with *The Mysterious Gaze of the Flamingo*. His film deals with desire and identity and with chosen family, combining fantasy and everyday life.<sup>[25]</sup>
 
 The grammar of film lies in how the relations among camera, editing, acting, space and sound are organised. As AI video generation becomes common, judgement about why a scene is placed in a given position will likely matter more than the ability merely to reproduce these elements.
+
+#### Where this art meets AI
+
+The grammar of film is made in the relation between cuts, that is, in editing. If AI can make footage scene by scene, the burden of shooting shrinks, but the decision about which scenes to join and what to say with them remains. Shinbo's increase in the number of cuts was also a choice about how to handle time and emotion. The more easily cuts multiply, the more that choice needs a standard.
 
 ### The Eighth Art: Media Art
 
@@ -1559,6 +1633,10 @@ Her work deals with situations in which everyday relations and behaviour are rec
 
 In media art, grammar is decided less by the complexity of the technical apparatus than by what effect the apparatus has on the audience's behaviour and perception.
 
+#### Where this art meets AI
+
+Media art takes technology as its material, so AI comes in as one more material. As Kimchi and Chips made the physical conditions of light and space the structure of a work, in media work that uses AI the question begins with where in the piece the model is placed. Because this is an art whose core is the relation with the audience, the conditions in which a model's output is shown shape the work more than the output itself.
+
 ## VII. Comics and Video Games
 
 ### The Ninth Art: Comics
@@ -1571,8 +1649,8 @@ In the French-speaking world comics are called "the ninth art" (*neuvième art*)
 
 The French Ministry of Culture's material on the history of comics traces their early history to the sequences of drawings and narrative experiments of Rodolphe Töpffer in the nineteenth century. His *Essai de physiognomonie*, published in 1845, is presented as an early work on how graphic narrative expresses itself.<sup>[3]</sup>
 
-<figure class="chart pic" id="fig4">
-<figcaption><b>Figure 4</b> Rodolphe Töpffer, <i>Histoire de Mr. Jabot</i> (1833), page 6.</figcaption>
+<figure class="chart pic" id="fig3">
+<figcaption><b>Figure 3</b> Rodolphe Töpffer, <i>Histoire de Mr. Jabot</i> (1833), page 6.</figcaption>
 <img src="img/topffer-jabot-1833.jpg" alt="Page 6 of Töpffer’s Monsieur Jabot, three panels" loading="lazy">
 <p class="src">Source: Internet Archive, copy held by the Getty Research Institute, “Histoire de Mr. Jabot.” A book of 1833, public domain.</p>
 </figure>
@@ -1624,6 +1702,10 @@ The American cartoonist Tillie Walden deals with autobiographical experience, id
 Her work values the feelings of characters and changes in relationships over the dramatic events of genre comics. Image and text complement each other yet sometimes move in different directions.
 
 The grammar of comics is made not only by combining image and text but by how the reader's reading speed and eye movement are organised.
+
+#### Where this art meets AI
+
+Comics is an art in which the reader fills the gap between panels. AI fills the picture inside a panel easily, but what Eisner called the temporal relation between images, which panel to leave empty and which to shorten, is closer to the judgement of an author who knows the rhythm of a serial and the response of readers. Recall that in webtoons the blank in a vertical scroll sets the reading speed, and it follows that even with a tool that draws for you, the design of the panel sequence stays with the author.
 
 ### The Tenth Art: Video Games and Multimedia
 
@@ -1722,6 +1804,16 @@ But participation does not necessarily mean pressing a button or manipulating a 
 
 The audience's participation becomes part of the work in various ways.
 
+### 5. How a successful grammar becomes convention
+
+A new grammar first appears as a breach of rules and, once accepted, becomes a rule. This is the other half of the research question. The SHAFT case alone looks like the fate of one studio, but the same path can be found in other arts.
+
+In architecture, the work of Le Corbusier and other European modernists was bound into one style by the 1932 exhibition at the Museum of Modern Art and the book The International Style by Henry-Russell Hitchcock and Philip Johnson.<sup>[40]</sup> Once one person's invention gets the name of a style in an exhibition and a book, it becomes a list that later architects can use. In art, Duchamp's readymade took a similar road. In Theory of the Avant-Garde, Peter Bürger points to the paradox that the avant-garde aimed at the institution of art, yet its provocation was taken back into the institution as works.<sup>[39]</sup> Once the institution absorbed the urinal placed in a gallery, it became a precedent that conceptual art could lean on.
+
+Two general accounts help here. In Art Worlds, Howard Becker treats art as an activity made by many people in cooperation, and explains that conventions make the cooperation possible while making innovation harder.<sup>[38]</sup> A work circulates only when critics, distributors and audiences share the same understandings. Paul DiMaggio and Walter Powell argued that under uncertainty organizations copy successful ones and come to resemble each other.<sup>[41]</sup> The way SHAFT-style direction spread to other studios and to fan videos fits that account.
+
+Put together, a successful grammar becomes convention in a sequence: it is named, the institution accepts it, and the cost of imitation falls. At the last step a grammar tends to shrink to a list of visible elements. That connects to the problem of the next chapter, because generative AI learns a grammar fastest once it has shrunk to a list.
+
 ## IX. Creative Grammar in the Age of Generative AI
 
 *What sets creators apart when anyone can make things*
@@ -1767,6 +1859,10 @@ When generative AI is widely used, similar styles and compositions may repeat. A
 
 A systematic literature review on generative AI in creative contexts, published in 2025, collects studies finding that AI can raise creative productivity but that, as the creative process becomes automated and standardised, the novelty of results may decrease. It also reports that creators value editorial authority and control over the final output.<sup>[31]</sup>
 
+Experiments show this possibility concretely. In the online experiment of Doshi and Hauser, 600 evaluators read short stories written by 293 writers. With one AI idea, individual ratings of novelty and usefulness rose by 5.4% and 3.7%, but the stories grew more alike.<sup>[42]</sup> Padmakumar and He reported that in essay writing, diversity fell with a model tuned on human feedback and did not fall with an untuned one.<sup>[43]</sup> Each piece improves while the range of all pieces narrows. Kobak and colleagues searched more than 15 million biomedical abstracts from 2010 to 2024 for words whose use jumped, and estimated that at least 13.5% of 2024 abstracts had passed through a language model.<sup>[44]</sup> Liang and colleagues also analyzed 1,121,912 papers and preprints and estimated large shares in some fields.<sup>[45]</sup> Both estimates are traces drawn from word frequencies in scholarly writing, not creative work, so they cannot be carried over to art as they are. Issue 01's “Archetypes and the Zeitgeist in the Age of Generative AI” treats these studies in detail.
+
+The force points the same way as the conventionalization seen in Chapter VIII, but the speed differs. SHAFT-style direction took more than a decade to become convention, and critics and fans named it along the way. Where a tool is shared, the same defaults apply to everyone from the start.
+
 This does not simply mean that AI images become alike. It means that the very standard by which a creator judges a result to be good may be influenced by the defaults of platforms and models.
 
 A creator in the age of AI therefore needs to examine not only the quality of results but the conditions under which they are made.
@@ -1787,7 +1883,13 @@ This attitude can be seen in Akiyuki Shinbo's work as well. He did not insist on
 
 What matters in this case is not a particular expression but the judgement not to follow existing rules as they are.
 
-### 5. The creator's role: Does it shrink, or change?
+### 5. Recent disputes over imitating style
+
+Imitating style has also become an issue for industry and law. In March 2025 it became known that an image generator could easily produce Studio Ghibli-style pictures, and images in that manner spread quickly on social media. In the coverage at the time, legal experts explained that copyright protects works but generally not a visual style itself, and some artists criticized the trend as exploitation.<sup>[47]</sup> Ghibli declined to comment. On November 4 of the same year, the UK High Court ruled largely for Stability AI in the case brought by Getty Images, reasoning that a model does not store copyright works and so is not an infringing copy.<sup>[46]</sup> The study by Kaye and colleagues on the industry, creator and legal implications of copying style, and the study by Okabe and colleagues on the narratives of experts facing image-generation AI, address the same issue.<sup>[32][33]</sup>
+
+That a visual style lacks legal protection fits the distinction made in this essay. A style is separable into visible elements and can be copied, while a grammar, as the SHAFT case showed, lies in the reasons the elements are used. What the law targets and what creators want to protect may differ. This essay draws no legal conclusion.
+
+### 6. The creator's role: Does it shrink, or change?
 
 If AI automates part of the creative process, the creator's role may shrink. But not all creative activity is automated in the same way.
 
@@ -1928,3 +2030,13 @@ The most important conclusion of this essay is as follows.
 - Akiyuki Shinbo, Animage interview, 2005, reprinted. An interview on Shinbo's view of direction and authorship.
 - Akiyuki Shinbo, interview on the Puella Magi Madoka Magica films, reprinted. Shinbo's attitude to genre convention and his collaboration with Inu Curry.
 - “A tumultuous 50-year history for SHAFT, and an uncharted future”, scrmbl, 2026. SHAFT's fifty-year history and its present tasks.
+- Howard S. Becker, Art Worlds, Berkeley: University of California Press, 1982. A sociological work that treats art as cooperative activity and explains the role of convention.
+- Peter Bürger, Theorie der Avantgarde, Frankfurt: Suhrkamp, 1974. A theory of the avant-garde and the institution of art.
+- Henry-Russell Hitchcock and Philip Johnson, The International Style: Architecture Since 1922, New York: W. W. Norton, 1932. A book recording the 1932 modern architecture exhibition at the Museum of Modern Art.
+- Paul J. DiMaggio and Walter W. Powell, “The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields”, American Sociological Review 48(2), 1983, pp. 147–160. The theory of organizational isomorphism.
+- Anil R. Doshi and Oliver P. Hauser, “Generative AI enhances individual creativity but reduces the collective diversity of novel content”, Science Advances 10(28), 2024, eadn5290. A story-writing experiment.
+- Vishakh Padmakumar and He He, “Does Writing with Language Models Reduce Content Diversity?”, ICLR 2024, arXiv:2309.05196. An experiment on language models and diversity of writing.
+- Dmitry Kobak et al., “Delving into LLM-assisted writing in biomedical publications through excess vocabulary”, Science Advances, 2025, eadt3813. An analysis of vocabulary shifts in biomedical abstracts.
+- Weixin Liang et al., “Quantifying large language model usage in scientific papers”, Nature Human Behaviour, 2025. An analysis of papers and preprints.
+- Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), High Court of England and Wales, judgment of Nov. 4, 2025.
+- “ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns”, news report of March 28, 2025 (wire article, republished). On the Ghibli-style image trend and the copyright debate. CBC Kids News and others reported it at the same time.
