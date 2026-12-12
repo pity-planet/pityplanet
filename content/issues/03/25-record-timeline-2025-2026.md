@@ -27,6 +27,12 @@ date: 2026-12-12
 
 2025년 1월부터 2026년 12월 12일까지, 문화예술과 음악 유통에 닿는 정책과 규칙의 변화를 날짜순으로 적었다. 항목마다 법령, 정부 보도자료, 기업과 기관의 공식 발표를 근거로 삼았다.
 
+<figure class="plate" id="ph1">
+<img src="img/25-stage-hall.jpg" data-print="photo/issue01/print/25-stage-hall_print_gray.jpg" alt="어두운 무대 뒤 벽에 공연장 이름이 적혀 있고 조명 빛줄기가 비친다" loading="lazy">
+<figcaption><b>사진 1</b> 공연장 무대. 2025년 2월.</figcaption>
+<p class="src">사진: @yhk, 2025년 2월 16일.</p>
+</figure>
+
 날짜는 공문서나 공식 발표가 나온 날이고, 사건이 일어난 날과 다를 수 있다. 법은 시행일을 항목 안에 따로 적었다. 항목 끝의 번호는 글 끝 참고문헌의 번호와 같다. 같은 날짜에 둘 이상이 있으면 분야 칸으로 구분했다.
 
 ## 2025년
@@ -119,6 +125,12 @@ date: 2026-12-12
 ## How to read this timeline
 
 The timeline runs from January 2025 to 12 December 2026 and lists, in date order, the changes in policy and rules that touch the arts and music distribution. Each item rests on a statute, a government press release, or an official announcement by a company or institution.
+
+<figure class="plate" id="ph1">
+<img src="img/25-stage-hall.jpg" data-print="photo/issue01/print/25-stage-hall_print_gray.jpg" alt="A dark stage with the venue name on the back wall and beams of light" loading="lazy">
+<figcaption><b>Photo 1</b> A live-venue stage, February 2025.</figcaption>
+<p class="src">Photo: @yhk, 16 February 2025.</p>
+</figure>
 
 A date is the day a public document or official announcement appeared, which can differ from the day the thing happened. For laws, the day they took effect is given inside the item. The number at the end of an item is the number of the reference at the end of the piece. When two items share a date, the column headed Field tells them apart.
 

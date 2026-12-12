@@ -25,6 +25,12 @@ date: 2026-12-12
 
 이 기록은 「온스테이지 이후의 인디 공연 유통」에 딸린 기사다. 그 글이 다룬 온스테이지의 운영 방식과 종료 사유는 되풀이하지 않고, 회차 수와 연표를 공개 자료로 다시 세어 보탠다.
 
+<figure class="plate" id="ph1">
+<img src="img/35-stage.jpg" data-print="photo/issue01/print/35-stage_print_gray.jpg" alt="조명이 쏟아지는 소규모 공연장 무대에서 마이크 앞에 선 가수" loading="lazy">
+<figcaption><b>사진 1</b> 소규모 공연장의 무대. 2025년 2월.</figcaption>
+<p class="src">사진: @yhk, 2025년 2월 16일.</p>
+</figure>
+
 > [질문] 이 기록은 무엇을 어떤 기준으로 세었는가?
 
 온스테이지의 마지막 영상은 2023년 11월 16일에 올라간 페퍼톤스 편이다.[^1] 같은 날 서비스가 끝났고, 네이버문화재단(이하 재단)은 13년 동안 650여 팀을 소개했으며 영상은 2,700여 편이라고 밝혔다.[^2] 이 두 숫자는 보도마다 되풀이되지만 해마다 몇 회가 올라갔는지, 어느 해에 무엇이 새로 생겼는지를 한 장에 모은 표는 없었다. 이 기록은 공개된 자료로 그 표를 만들고자 한다.
@@ -249,6 +255,12 @@ date: 2026-12-12
 ## I. What Was Counted
 
 This record accompanies “Indie Live Distribution After Onstage.” It does not repeat how Onstage worked or why it ended, and adds a recount of episodes and a timeline from public material.
+
+<figure class="plate" id="ph1">
+<img src="img/35-stage.jpg" data-print="photo/issue01/print/35-stage_print_gray.jpg" alt="A singer at a microphone on the stage of a small venue under beams of stage light" loading="lazy">
+<figcaption><b>Photo 1</b> The stage of a small live venue, February 2025.</figcaption>
+<p class="src">Photo: @yhk, 16 February 2025.</p>
+</figure>
 
 > [Question] What does this record count, and by what standard?
 
