@@ -8,8 +8,8 @@ cover_ko: 샤프트식 연출이 관습이 되기까지
 tag_en: Contribution
 tag_ko: 기고
 author: 에디터 @yhk
-summary_ko: 생성형 AI가 이미지와 음악, 문장과 영상을 만드는 비용을 크게 낮추면서 결과물의 겉모습만으로 창작자를 가려내기 어려워졌다. 이 글은 일본 애니메이션 제작사 샤프트에서 출발한다. 신보 아키유키의 연출이 제작사의 문법이 되고, 성공한 뒤 관습이 된 과정이다. 이어 열 가지 예술의 분류를 틀로 건축부터 비디오게임까지 문법을 바꾼 창작자를 프랑스, 일본, 한국, 영미권에서 골라 견주고, 같은 경로를 건축의 국제주의 양식과 뒤샹의 레디메이드로 확인한다. 비교에서 읽히는 공통점은 다섯 가지다. 표현의 기본 단위를 바꾸고, 생략과 제약을 쓰고, 매체의 물성을 들이고, 관객의 역할을 바꾸며, 성공하면 관습이 된다. 생성형 AI는 스타일과 문법의 겉요소를 학습해 재현하고, 실험 연구는 도구를 함께 쓸수록 결과물이 서로 닮아 간다고 보고한다. 그러므로 창작자의 고유성은 규칙을 고르고 갱신하는 판단에서 나온다. 새 창작자를 찾는 기준은 장르의 규칙을 바꾸는 방식, 반복되는 판단의 기준, 모방하기 어려운 관계, 매체의 확장이다. 이 글은 연구 에세이이고, 작가별 1차 자료 확인은 남은 과제다.
-summary_en: Generative AI has cut the cost of making images, music, text and film so far that a creator can hardly be told apart by the look of the result. This essay starts with the Japanese animation studio SHAFT, where Akiyuki Shinbo's direction became the studio's grammar and, once it succeeded, a convention. It then uses the ten-arts classification as a frame, sets side by side creators in France, Japan, Korea and the English-speaking world who changed the grammar of their art from architecture to video games, and finds the same path in the International Style and Duchamp's readymade. Five things recur across the comparison. These creators change the basic unit of expression, use omission and constraint, bring the materiality of the medium into the work, and change the audience's role, and a grammar that succeeds becomes convention. Generative AI learns and reproduces style and the visible elements of grammar, and experiments report that outputs grow more alike as a tool is shared. A creator's distinctiveness therefore comes from the judgement that chooses and renews rules. The criteria for finding new creators are how they change a genre's rules, whether a standard of judgement recurs, whether they make relations hard to imitate, and whether they widen the medium. This is a research essay, and checking primary sources for each artist remains to be done.
+summary_ko: 생성형 AI가 이미지와 음악, 문장과 영상을 만드는 비용을 크게 낮추면서 결과물의 겉모습만으로 창작자를 가려내기 어려워졌다. 이 글은 일본 애니메이션 제작사 샤프트에서 출발한다. 신보 아키유키의 연출이 제작사의 문법이 되고, 성공한 뒤 관습이 된 과정이다. 이어 열 가지 예술의 분류를 틀로 건축부터 비디오게임까지 문법을 바꾼 창작자를 프랑스, 일본, 한국, 영미권에서 골라 견주고, 같은 경로를 건축의 국제주의 양식과 뒤샹의 레디메이드로 확인한다. 비교에서 읽히는 공통점은 다섯 가지다. 표현의 기본 단위를 바꾸고, 생략과 제약을 쓰고, 매체의 물성을 들이고, 관객의 역할을 바꾸며, 성공하면 관습이 된다. 생성형 AI는 스타일과 문법의 겉요소를 학습해 재현하고, 실험 연구는 도구를 함께 쓸수록 결과물이 서로 닮아 간다고 보고한다. 그러므로 창작자의 고유성은 규칙을 고르고 갱신하는 판단에서 나온다. 새 창작자를 찾는 기준은 장르의 규칙을 바꾸는 방식, 반복되는 판단의 기준, 모방하기 어려운 관계, 매체의 확장이다. 이 글은 연구 에세이이며, 작가별로 어디까지 1차 자료로 확인했는지는 한계 절에 적었다.
+summary_en: Generative AI has cut the cost of making images, music, text and film so far that a creator can hardly be told apart by the look of the result. This essay starts with the Japanese animation studio SHAFT, where Akiyuki Shinbo's direction became the studio's grammar and, once it succeeded, a convention. It then uses the ten-arts classification as a frame, sets side by side creators in France, Japan, Korea and the English-speaking world who changed the grammar of their art from architecture to video games, and finds the same path in the International Style and Duchamp's readymade. Five things recur across the comparison. These creators change the basic unit of expression, use omission and constraint, bring the materiality of the medium into the work, and change the audience's role, and a grammar that succeeds becomes convention. Generative AI learns and reproduces style and the visible elements of grammar, and experiments report that outputs grow more alike as a tool is shared. A creator's distinctiveness therefore comes from the judgement that chooses and renews rules. The criteria for finding new creators are how they change a genre's rules, whether a standard of judgement recurs, whether they make relations hard to imitate, and whether they widen the medium. This is a research essay, and the limits section states how far each artist's account was checked against primary sources.
 tags: 창작 문법 / creative grammar / 創作文法 / grammaire créative / 생성형 AI / generative AI / 生成AI / IA générative / 샤프트 / SHAFT / シャフト / SHAFT / 열 가지 예술 / ten arts / 十の芸術 / dix arts / 스타일 / style / スタイル / style / 기법 / technique / 技法 / technique / 미학 / aesthetics / 美学 / esthétique / 신진 창작자 / emerging creators / 新進クリエイター / créateurs émergents / 독창성 / originality / 独創性 / originalité / 관객 / audience / 観客 / public
 date: 2026-12-12
 ---
@@ -154,7 +154,7 @@ date: 2026-12-12
 
 이들은 기존 건축물을 철거하고 새롭게 짓는 방식에 의문을 제기했다. 이미 존재하는 건물과 거주자의 생활을 유지하면서 공간의 성능과 가능성을 확장하는 방향을 택했다.
 
-대표적인 사례는 프랑스 보르도의 주거단지 리모델링 프로젝트다. 기존 주거동을 철거하지 않고 발코니와 겨울정원을 추가해 거주 공간을 넓혔다. 이는 단순히 외관을 개선하는 공사가 아니었다. 기존 주민을 내보내지 않으면서 주거 환경을 개선할 수 있다는 건축적 대안을 제시했다.
+대표적인 사례는 프랑스 보르도의 주거단지 리모델링 프로젝트다. 프레데리크 드뤼오, 크리스토프 위탱과 함께한 그랑 파르 단지의 530세대 개조 사업에서 건축가들은 철거를 배제하고 폴리카보네이트로 감싼 겨울정원과 발코니를 기존 건물 바깥에 덧붙였다. 건축가들은 공사 중에도 모든 가구가 집에 머물렀고 이후 임대료도 오르지 않았다고 밝힌다.<sup>[54]</sup> 이는 단순히 외관을 개선하는 공사가 아니었다. 기존 주민을 내보내지 않으면서 주거 환경을 개선할 수 있다는 건축적 대안을 제시했다.
 
 이들의 문법은 ‘새로운 것을 만드는 것’보다 ‘이미 존재하는 것을 어떻게 다르게 사용할 것인가’에 가깝다. 건축의 가치를 완성된 형태보다 사용과 시간의 변화에서 찾는 것이다.
 
@@ -208,13 +208,13 @@ date: 2026-12-12
 
 루이즈 부르주아(Louise Bourgeois)는 조각을 개인의 기억과 감정이 물질적 형태로 드러나는 공간으로 만들었다.
 
-그녀의 작품에서 신체와 집, 거미와 감옥은 단순한 형상이 아니다. 가족관계와 상처, 불안과 기억을 구성하는 상징적 장치다. 특히 거대한 거미 조각 《마망(Maman)》은 보호와 위협이라는 상반된 감정을 동시에 불러일으킨다.
+그녀의 작품에서 신체와 집, 거미와 감옥은 단순한 형상이 아니다. 가족관계와 상처, 불안과 기억을 구성하는 상징적 장치다. 특히 거대한 거미 조각 《마망(Maman)》은 보호와 위협이라는 상반된 감정을 동시에 불러일으킨다. 제목은 프랑스어로 엄마를 뜻하며, 부르주아는 태피스트리를 복원하던 가업의 직조공이었던 어머니를 거미에 빗댄 헌사라고 설명했다.<sup>[49]</sup>
 
 부르주아의 문법은 재료와 형태를 심리적 경험에 연결하는 방식에서 만들어진다. 추상적인 감정을 설명하는 대신 관객이 그 감정을 신체적으로 경험하게 하는 것이다.
 
 #### 3. 일본의 유코 모리
 
-일본의 현대미술가 유코 모리(Yuko Mohri)는 일상적인 사물과 전자 부품, 자석, 모터, 소리 등을 활용해 움직이는 설치작품을 만든다.
+일본의 현대미술가 유코 모리(Yuko Mohri)는 일상적인 사물과 전기 장치, 과일, 물과 펌프 등을 활용해 움직이는 설치작품을 만든다. 2024년 베네치아 비엔날레 일본관 《Compose》에서는 도쿄 지하철역에서 물이 새는 곳을 임시방편으로 막은 모습에서 출발한 《Moré Moré (Leaky)》와, 과일에 꽂은 전극이 썩어 가며 달라지는 습기를 소리와 빛으로 바꾸는 《Decomposition》을 선보였다.<sup>[48]</sup>
 
 그녀의 작업은 하나의 완성된 조각을 전시하는 방식과 다르다. 사물들이 서로 영향을 주고받으며 변화하는 시스템을 구성한다. 중력과 전기, 공기와 소리 같은 물리적 조건이 작품의 일부가 된다.
 
@@ -224,7 +224,7 @@ date: 2026-12-12
 
 한국 조각가 권오상은 사진과 조각의 관계를 새롭게 구성한 작가다.
 
-그의 초기 대표작인 ‘데오도란트 타입(Deodorant Type)’은 인물이나 사물의 여러 사진을 이어 붙여 입체적인 형태를 만든다. 전통적인 조각이 재료를 깎거나 쌓아 부피를 만드는 방식이라면, 권오상은 사진이라는 평면 이미지를 결합해 입체를 구성한다.
+그의 초기 대표작인 ‘데오도란트 타입(Deodorant Type)’은 인물이나 사물의 여러 사진을 이어 붙여 입체적인 형태를 만든다. 화랑 자료는 발포 스티로폼 형태 위에 수백 장의 사진을 덮는 방식으로 설명하고, 작가는 사진 조각을 하나의 풍경으로 먼저 보게 한 뒤 사진 컷 사이의 시간과 공간을 느끼게 하고 싶다고 말한다.<sup>[51]</sup> 전통적인 조각이 재료를 깎거나 쌓아 부피를 만드는 방식이라면, 권오상은 사진이라는 평면 이미지를 결합해 입체를 구성한다.
 
 이 과정에서 조각의 무게와 물질성은 사진 이미지의 표면성과 충돌한다. 관객은 입체적인 대상을 보고 있지만, 그 표면은 사진으로 구성되어 있다. 조각이 실재하는 물질인가, 이미지의 집합인가라는 질문이 발생한다.
 
@@ -327,7 +327,7 @@ date: 2026-12-12
 
 그는 음악이 반드시 청자의 주의를 집중시키고 감정의 흐름을 이끌어야 한다는 전통적인 관념에서 벗어났다. 음악이 공간의 일부가 되어도 좋고, 청자가 집중해서 듣지 않아도 성립할 수 있다고 보았다.
 
-《Music for Airports》(1978)는 이러한 접근을 보여주는 대표적인 작품이다. 짧은 음형과 반복되는 소리, 서로 다른 길이의 패턴이 결합하면서 음악은 일정한 시작과 끝을 가진 서사보다 환경에 가까운 상태를 만든다.
+《Music for Airports》(1978)는 이러한 접근을 보여주는 대표적인 작품이다. 이노는 음반 해설문에서 앰비언트 음악이 흥미로운 만큼 무시할 수도 있어야 한다고 썼다.<sup>[50]</sup> 짧은 음형과 반복되는 소리, 서로 다른 길이의 패턴이 결합하면서 음악은 일정한 시작과 끝을 가진 서사보다 환경에 가까운 상태를 만든다.
 
 이노의 문법은 음악을 선형적인 시간의 흐름에서 해방시킨 데 있다. 음악은 반드시 앞에서 뒤로 진행하는 것이 아니라, 청자가 어느 순간에 들어와도 경험할 수 있는 환경이 된다.
 
@@ -351,7 +351,7 @@ date: 2026-12-12
 
 영국의 작곡가 미카 레비(Mica Levi)는 영화음악과 실험음악을 넘나들며 소리의 질감을 독특하게 구성한다. 영화 《언더 더 스킨(Under the Skin)》의 음악은 현악기의 불안정한 음색과 반복적인 패턴을 활용해 인물의 정체성과 낯선 세계의 감각을 표현했다.
 
-홀리 허든(Holly Herndon)은 인공지능과 음성 합성, 전자음악을 결합해 인간의 목소리와 기술의 관계를 탐구한다. 그녀의 작업은 AI를 단순한 음악 제작 도구로 사용하는 데서 나아가, 목소리와 저작권, 집단적 창작의 조건을 질문한다.
+홀리 허든(Holly Herndon)은 인공지능과 음성 합성, 전자음악을 결합해 인간의 목소리와 기술의 관계를 탐구한다. 그녀의 작업은 AI를 단순한 음악 제작 도구로 사용하는 데서 나아가, 목소리와 저작권, 집단적 창작의 조건을 질문한다. 2021년에 내놓은 Holly+는 자신의 목소리 모델을 공동체가 관리하는 협동조합 방식의 실험으로, 허든은 목소리가 본래 모방과 언어로 배우는 공동의 것이라고 주장했다.<sup>[52]</sup>
 
 이러한 작업은 음악의 문법이 악기나 음계의 문제가 아니라 소리의 생산과 소유, 청취 방식의 문제로 확장되고 있음을 보여준다.
 
@@ -402,7 +402,7 @@ date: 2026-12-12
 
 일본의 작가 구단 리에(九段理江)는 2024년 아쿠타가와상을 수상한 작가다. 수상작 《도쿄도 동정탑(東京都同情塔)》은 AI가 일상에 들어온 사회를 배경으로 인간의 언어와 건축, 윤리의 문제를 다룬다.
 
-작품이 주목받은 이유 가운데 하나는 작가가 집필 과정에서 생성형 AI를 일부 활용했다고 밝힌 사실이다. 이 사건은 문학에서 AI가 어느 정도까지 창작 과정에 참여할 수 있는지, 작가의 저작권과 창작의 주체성을 어떻게 이해해야 하는지에 대한 논쟁을 불러일으켰다.
+작품이 주목받은 이유 가운데 하나는 작가가 수상 직후 기자회견에서 ChatGPT를 집필에 활용했고 AI가 만든 문장을 그대로 인용한 부분이 전체의 약 5%라고 밝힌 사실이다.<sup>[53]</sup> 심사위원 히라노 게이이치로는 이 사용 방식이 이 작품에서는 문제가 되지 않는다고 말했다. 이 사건은 문학에서 AI가 어느 정도까지 창작 과정에 참여할 수 있는지, 작가의 저작권과 창작의 주체성을 어떻게 이해해야 하는지에 대한 논쟁을 불러일으켰다.
 
 이 사례는 AI 시대의 문학적 창작을 이해하는 데 중요하다. AI를 사용했다는 사실만으로 작품의 창작성이 사라지는 것은 아니다. 오히려 작품의 내용과 창작 과정, 언어의 선택을 함께 검토해야 한다.
 
@@ -585,7 +585,7 @@ date: 2026-12-12
 
 대표작 《Light Barrier》는 빛과 거울, 안개 등의 물리적 조건을 이용해 공중에 빛의 형태를 구성하는 작업이다. 작품은 디지털 이미지가 화면 안에 존재한다는 관념을 넘어, 빛과 공간의 물리적 상호작용으로 이미지를 구현한다.
 
-이 작업은 2016년 광주 국립아시아문화전당의 의뢰로 제작된 버전이 있다. 작품 제작에는 미미 손과 엘리엇 우즈 외에도 한국의 엔지니어와 사운드 디자이너가 참여했다.<sup>[19]</sup>
+이 작업은 2016년 광주 국립아시아문화전당에서 선보인 세 번째 판이 있다. 작품 제작에는 미미 손과 엘리엇 우즈 외에도 한국의 엔지니어와 사운드 디자이너가 참여했다.<sup>[19]</sup>
 
 이 사례는 미디어예술에서 독자적인 문법이 개인의 스타일만으로 만들어지지 않는다는 사실을 보여준다. 예술가와 엔지니어, 공간과 기술이 함께 작품의 표현 체계를 구성한다.
 
@@ -712,13 +712,13 @@ date: 2026-12-12
 
 소미의 작업은 게임의 서사적 의미가 텍스트만으로 구성되지 않는다는 점을 보여준다. 플레이어가 정보를 배열하고 추론하는 행위 자체가 서사의 일부다.
 
-#### 4. 한국의 독립 게임
+#### 4. 대만의 레드캔들게임즈
 
-한국의 독립 게임 개발사 레드캔들게임즈(RedCandleGames)는 《나인 솔즈(Nine Sols)》에서 동양적 신화와 사이버펑크적 세계관, 정교한 액션 시스템을 결합했다.
+대만의 독립 게임 개발사 레드캔들게임즈(Red Candle Games)는 《나인 솔즈(Nine Sols)》에서 도교와 사이버펑크를 합친 세계관, 곧 개발사가 ‘타오펑크(taopunk)’라 부르는 설정에 정교한 액션 시스템을 결합했다.<sup>[55]</sup>
 
 게임의 시각적 스타일은 동양화와 전통적 문양의 요소를 활용하지만, 그것을 단순한 장식으로 사용하지 않는다. 전투 시스템과 공간, 서사적 설정이 함께 작동하면서 작품의 세계관을 구성한다.
 
-이러한 사례는 한국 게임의 고유한 문법이 특정한 국가적 스타일을 반복하는 데서 만들어지는 것이 아니라, 기존 장르의 규칙과 문화적 참조를 새롭게 결합하는 과정에서 형성될 수 있음을 보여준다.
+이러한 사례는 독자적인 게임 문법이 특정한 국가적 스타일을 반복하는 데서 만들어지는 것이 아니라, 기존 장르의 규칙과 문화적 참조를 새롭게 결합하는 과정에서 형성될 수 있음을 보여준다.
 
 #### 5. 영미권의 인디게임
 
@@ -937,17 +937,17 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 
 모두가 만들 수 있는 시대가 왔다. 그렇다고 모두가 같은 것을 만들 필요는 없다. 새로운 예술은 새로운 도구만으로 탄생하지 않는다. 도구를 사용하는 방식과 세계를 바라보는 관점이 달라질 때, 새로운 문법이 만들어진다.
 
-### 2. 한계와 남은 과제
+### 2. 한계
 
-이 글은 열 가지 예술 영역을 비교하는 전체 구조를 갖추고, 각 영역에서 문법을 변화시킨 작가와 최근 주목할 만한 창작자를 연결한 연구 에세이다. 다만 엄밀한 학술 연구로 완성하려면 다음 세 가지를 추가로 보강해야 한다.
+이 글은 열 가지 예술 영역을 비교하는 연구 에세이이고, 작가와 작품 설명은 다음 범위에서 확인했다. 베네치아 비엔날레 일본관과 일본국제교류기금 자료(모리 유코), 프리츠커상과 아이치 트리엔날레 공식 작가 소개(야마모토 리켄, 류자쿤, 권병준), 테이트 자료(부르주아), 이노의 음반 해설문, 인디펜던트 게임 페스티벌 시상 발표(소미, 제니 샤), 칸 영화제 공식 소개(허가영, 세스페데스, 박찬욱), 프랑스 문화부와 국립도서관 자료(셰페르, 쇠페르, 퇴프퍼), 신보 아키유키의 인터뷰 재수록분이다. 작가 인터뷰는 권오상과 홀리 허든, 구단 리에도 확인해 본문에 반영했다. 확인 과정에서 레드캔들게임즈가 한국이 아닌 대만의 개발사라는 점을 바로잡았고 모리 유코의 작업 설명을 고쳤다.
 
-- 프랑스의 예술 분류 자체에 대한 사료 검토: 열 가지 예술의 번호가 시대와 자료에 따라 달라지므로, 이를 단일한 공식 분류로 오인하지 않도록 원전과 프랑스 문화기관 자료를 더 대조할 필요가 있다.
-- 작가별 1차 자료 확보: 작가 인터뷰, 작품 설명, 전시 도록, 제작 노트, 작가의 발언을 추가해 작품의 의도와 실제 표현 방식이 일치하는지 확인해야 한다.
-- 신진 작가의 선정 기준 명시: 최근 수상·전시 이력만으로 신예를 판단하지 않고, 기존 표현 규칙을 어떻게 바꾸었는지 작품 단위로 분석해야 한다.
+다음 사례는 1차 자료를 직접 대조하지 못했다. 에이젠슈테인, 고다르, 사토시 곤, 홍상수, 피나 바우슈, 지젤 비엔, 오카다 도시키, 정금형, 자하 쿠, 웨인 맥그리거, 마나베 다이토, 로런 리 매카시, 윌 아이스너, 크리스 웨어, 마쓰모토 타이요, 우바포, 틸리 월든, 프롬소프트웨어, 코지마 히데오, 토비 폭스와 문학·회화 부분의 작가들(호크니, 니시무라 유, 정유진, 이시 우드, 파두주티미, 우엘벡, 에두아르 루이, 김보영, 배수아, 황정은)은 널리 알려진 작품에 대한 설명에 기대고 있고, 기관 자료나 보도 하나 정도를 근거로 삼은 곳도 있다. 정유진은 작가 본인의 소개글이 유일한 근거다. 이 작가들의 서술은 작품 해석이므로, 인용문과 연도 같은 사실관계가 필요한 독자는 참고문헌의 원자료로 확인하기 바란다. 열 가지 예술의 번호는 시대와 자료에 따라 다르며, 이 글은 프랑스 문화부와 도서관 자료에 나오는 분류를 따랐다.
 
-특히 신보 아키유키와 샤프트 부분은 이 글의 도입부이자 전체 논지를 관통하는 핵심 사례이므로, 후속 연구에서는 신보의 1990년대 연출작, 《The SoulTaker》, 《코제트의 초상》, 《바케모노가타리》, 《마법소녀 마도카☆마기카》를 작품별로 비교하는 것이 좋다. 이때 오이시 타츠야, 이누카레, 미야모토 유키히로 등 협업자의 역할을 분리해 살펴봐야 ‘신보 개인의 문법’과 ‘샤프트 집단의 문법’을 혼동하지 않을 수 있다.
+신진 작가는 2025년과 2026년에 비엔날레, 영화제, 문학상, 독립게임 시상 등 기관의 소개 자료에 오른 작가로 골랐다. 이들의 문법 변화는 소개 자료의 설명에 기대고 있어서 작품 단위의 분석은 아니다.
 
-참고문헌에는 본문에서 직접 활용한 자료와 후속 심화연구를 위해 우선 확인할 만한 1차·기관 자료가 함께 들어 있다. 온라인 자료는 열람 시점에 따라 내용이 갱신될 수 있다.
+신보 아키유키와 샤프트 부분은 인터뷰 재수록분에 근거하며, 오이시 타츠야와 이누카레의 역할은 인터뷰에 나온 범위까지만 적었다. 신보 개인의 문법과 샤프트 집단의 문법을 나누는 일은 작품별 분석이 필요해서 이 글에서 다루지 않았다.
+
+참고문헌에는 본문에서 직접 활용한 자료가 들어 있다. 온라인 자료는 열람 시점에 따라 내용이 갱신될 수 있다.
 
 이 글의 가장 중요한 결론은 다음과 같다.
 
@@ -1002,6 +1002,14 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 - Weixin Liang et al., 「Quantifying large language model usage in scientific papers」, Nature Human Behaviour, 2025. 논문과 프리프린트 분석.
 - Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 영국 고등법원, 2025년 11월 4일 판결.
 - 「ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns」, 2025년 3월 28일자 보도(통신 기사 재게재). 지브리풍 이미지 유행과 저작권 논의. CBC Kids News 등도 같은 시기에 보도했다.
+- Japan Foundation, 「Yuko Mohri: Compose」, 제60회 베네치아 비엔날레 일본관, 2024. 모리 유코의 《Moré Moré (Leaky)》와 《Decomposition》 설명.
+- Tate, 「Louise Bourgeois」 전시 안내와 《Maman》(1999) 소장 보도자료. 작품의 제목과 작가의 설명.
+- Brian Eno, 『Ambient 1: Music for Airports』 음반 해설문, E.G. Records. 앰비언트 음악의 정의.
+- Frieze, 「Osang Gwon」 인터뷰, 그리고 Arario Gallery의 작가 인터뷰. 권오상의 ‘데오도란트 타입’ 제작 방식과 의도.
+- Holly Herndon and Mat Dryhurst, 「Holly+」, 2021. 목소리 모델의 공동 관리에 관한 작가 설명.
+- The Japan Times, 「Akutagawa Prize winner Rie Kudan says about 5% of her novel quotes ChatGPT」, 2024년 1월 19일 보도. 구단 리에의 수상 기자회견 발언.
+- Anne Lacaton, Jean-Philippe Vassal, Frédéric Druot, Christophe Hutin, 「Transformation of 530 dwellings, Grand Parc Bordeaux」 프로젝트 설명(ArchDaily 게재). 개조 사업의 규모와 거주자 조건.
+- Red Candle Games, 《Nine Sols》 보도자료(Game Developer 게재). 개발사의 ‘타오펑크’ 설명.
 
 === en
 ## I. Introduction
@@ -1143,7 +1151,7 @@ The French architects Anne Lacaton and Jean-Philippe Vassal did not look for ori
 
 They questioned the practice of demolishing existing buildings and building anew. They chose to expand the performance and possibilities of space while keeping the existing building and its residents' lives.
 
-A representative case is the renovation of housing estates in Bordeaux, France. Existing blocks were not demolished; balconies and winter gardens were added to enlarge the living space. This was not simply a job of improving the exterior. It offered an architectural alternative in which the living environment could be improved without moving existing residents out.
+A representative case is the renovation of housing estates in Bordeaux, France. In the transformation of 530 dwellings at the Grand Parc estate, done with Frédéric Druot and Christophe Hutin, the architects ruled out demolition and attached winter gardens and balconies, clad in polycarbonate, to the outside of the existing blocks. The architects state that every household stayed at home during the works and that rents did not rise afterward.<sup>[54]</sup> This was not simply a job of improving the exterior. It offered an architectural alternative in which the living environment could be improved without moving existing residents out.
 
 Their grammar is closer to "how to use what already exists differently" than to "making something new." It finds the value of architecture in use and change over time rather than in completed form.
 
@@ -1197,13 +1205,13 @@ Conceptual art and installation art later took up this question in various ways.
 
 Louise Bourgeois made sculpture a space where personal memory and emotion take material form.
 
-In her work, the body and the house, the spider and the prison are not mere figures. They are symbolic devices that make up family relations, wounds, anxiety and memory. The giant spider sculpture *Maman* in particular evokes the opposing feelings of protection and threat at once.
+In her work, the body and the house, the spider and the prison are not mere figures. They are symbolic devices that make up family relations, wounds, anxiety and memory. The giant spider sculpture *Maman* in particular evokes the opposing feelings of protection and threat at once. Its title is French for mother, and Bourgeois described it as an ode to her mother, a weaver in the family's tapestry-restoration business, likened to a spider.<sup>[49]</sup>
 
 Bourgeois's grammar comes from linking material and form to psychological experience. Instead of explaining an abstract feeling, she lets the viewer experience that feeling bodily.
 
 #### 3. Yuko Mohri in Japan
 
-The Japanese contemporary artist Yuko Mohri makes moving installations using everyday objects, electronic parts, magnets, motors and sound.
+The Japanese contemporary artist Yuko Mohri makes moving installations using everyday objects, electrical devices, fruit, and water with pumps. At the Japan Pavilion of the 2024 Venice Biennale, *Compose*, she showed *Moré Moré (Leaky)*, which starts from improvised repairs of water leaks seen in Tokyo subway stations, and *Decomposition*, in which electrodes inserted into fruit turn the changing moisture of decay into sound and light.<sup>[48]</sup>
 
 Her work differs from displaying a single finished sculpture. It builds systems in which objects affect one another and change. Physical conditions such as gravity and electricity, air and sound become part of the work.
 
@@ -1213,7 +1221,7 @@ In such work, sculpture is not a fixed form but an event that changes over time.
 
 The Korean sculptor Kwon Osang is an artist who newly composed the relation between photography and sculpture.
 
-His early representative series, *Deodorant Type*, makes three-dimensional forms by joining many photographs of a person or object. Where traditional sculpture builds volume by carving or piling material, Kwon builds a solid by combining flat photographic images.
+His early representative series, *Deodorant Type*, makes three-dimensional forms by joining many photographs of a person or object. Gallery material describes hundreds of photographs laid over a hardened-foam form, and the artist says he wants viewers to see a single landscape first and then feel the time and space between the photographic cuts.<sup>[51]</sup> Where traditional sculpture builds volume by carving or piling material, Kwon builds a solid by combining flat photographic images.
 
 In the process the weight and materiality of sculpture collide with the surface quality of the photographic image. The viewer sees a three-dimensional object, but its surface is made of photographs. The question arises: is the sculpture a real material or a collection of images?
 
@@ -1316,7 +1324,7 @@ The British musician Brian Eno changed the function of music and the way of list
 
 He moved away from the traditional idea that music must focus the listener's attention and lead the flow of emotion. He held that music may become part of a space, and may hold even if the listener does not listen attentively.
 
-*Music for Airports* (1978) is the representative work showing this approach. As short figures, repeating sounds and patterns of different lengths combine, the music creates a state closer to an environment than to a narrative with a fixed beginning and end.
+*Music for Airports* (1978) is the representative work showing this approach. In its liner notes Eno wrote that ambient music must be as ignorable as it is interesting.<sup>[50]</sup> As short figures, repeating sounds and patterns of different lengths combine, the music creates a state closer to an environment than to a narrative with a fixed beginning and end.
 
 Eno's grammar lies in freeing music from linear time. Music does not necessarily proceed from front to back; it becomes an environment that a listener can enter at any moment.
 
@@ -1340,7 +1348,7 @@ In this work music no longer stays with sound played on a stage. The movement of
 
 The British composer Mica Levi moves between film music and experimental music and composes the texture of sound in a distinctive way. The music for the film *Under the Skin* used the unstable timbre of strings and repeating patterns to express a character's identity and the sensation of a strange world.
 
-Holly Herndon combines artificial intelligence, voice synthesis and electronic music to explore the relation between the human voice and technology. Her work goes beyond using AI as a plain tool of music production and asks about voice, copyright and the conditions of collective creation.
+Holly Herndon combines artificial intelligence, voice synthesis and electronic music to explore the relation between the human voice and technology. Her work goes beyond using AI as a plain tool of music production and asks about voice, copyright and the conditions of collective creation. Holly+, launched in 2021, is a model of her voice stewarded by a community cooperative, and Herndon argued that a voice is inherently communal, learned through mimesis and language.<sup>[52]</sup>
 
 Such work shows that the grammar of music is widening from a matter of instruments and scales to a matter of how sound is produced, owned and heard.
 
@@ -1390,7 +1398,7 @@ The two writers widen the borders of literature in different ways. Where Houelle
 
 The Japanese writer Rie Kudan (九段理江) won the Akutagawa Prize in 2024. Her winning work, *Tokyo-to Dojo-to* (東京都同情塔), deals with human language, architecture and ethics in a society where AI has entered daily life.
 
-One reason the work drew attention was that the author said she used generative AI in part during writing. The episode set off debate about how far AI may take part in the creative process in literature, and how the author's copyright and the subjecthood of creation should be understood.
+One reason the work drew attention was that at the press conference right after the prize the author said she used ChatGPT while writing and that about 5% of the book quotes AI-generated sentences verbatim.<sup>[53]</sup> Committee member Keiichiro Hirano said that this kind of use was not a problem for this work. The episode set off debate about how far AI may take part in the creative process in literature, and how the author's copyright and the subjecthood of creation should be understood.
 
 This case matters for understanding literary creation in the age of AI. The fact of having used AI does not by itself erase a work's creativity. Rather, the content of the work, the process of creation and the choice of language have to be examined together.
 
@@ -1699,13 +1707,13 @@ Materials from the 2025 Independent Games Festival (IGF) introduced the work as 
 
 Somi's work shows that the narrative meaning of a game is not made of text alone. The very act of arranging information and inferring is part of the narrative.
 
-#### 4. Korean independent games
+#### 4. Red Candle Games of Taiwan
 
-The Korean independent studio RedCandleGames combined Eastern myth, a cyberpunk worldview and a refined action system in *Nine Sols*.
+The Taiwanese independent studio Red Candle Games combined a world that merges Taoism and cyberpunk, which the studio calls “taopunk”, with a refined action system in *Nine Sols*.<sup>[55]</sup>
 
 The game's visual style draws on elements of East Asian painting and traditional patterns, but does not use them as mere decoration. The combat system, space and narrative setting work together to make up the worldview of the work.
 
-Such cases show that a distinctive grammar of Korean games may be formed not by repeating a particular national style but through newly combining the rules of existing genres with cultural references.
+Such cases show that a distinctive grammar of games may be formed not by repeating a particular national style but through newly combining the rules of existing genres with cultural references.
 
 #### 5. Indie games in the English-speaking world
 
@@ -1923,17 +1931,17 @@ In an age when AI makes production of results universal, what matters may not be
 
 The age when everyone can make things has come. That does not mean everyone needs to make the same thing. A new art is not born from a new tool alone. A new grammar is made when the way of using the tool and the way of looking at the world change.
 
-### 2. Limits and remaining work
+### 2. Limits
 
-This essay has the overall structure of comparing the ten arts and connects, in each, the artists who changed grammar with notable recent creators. To complete it as strict scholarly research, three further points need reinforcing.
+This essay is a comparison of the ten arts, and descriptions of artists and works were checked within the following range. Material of the Venice Biennale Japan Pavilion and the Japan Foundation (Yuko Mohri), the Pritzker Prize and the official Aichi Triennale artist pages (Riken Yamamoto, Liu Jiakun, Kwon Byungjun), Tate material (Bourgeois), Eno's liner notes, the announcements of the Independent Games Festival (Somi, Jenny Jiao Hsia), the official presentations of the Cannes festival (Heo Gayoung, Céspedes, Park Chan-wook), material of the French Ministry of Culture and the national library (Schaeffer, Schöffer, Töpffer), and reprinted interviews with Akiyuki Shinbo. Artist interviews were also checked for Gwon Osang, Holly Herndon and Rie Kudan and reflected in the text. The check corrected that Red Candle Games is a Taiwanese, not Korean, developer, and revised the description of Mohri's work.
 
-- Review of sources on the French classification of the arts: because the numbering of the ten arts differs by period and source, original texts and French cultural institutions' materials need to be compared more, so that it is not mistaken for a single official classification.
-- Securing primary sources for each artist: artist interviews, descriptions of works, exhibition catalogues, production notes and the artist's own statements should be added to check whether the intention of the work matches its actual manner of expression.
-- Stating the criteria for choosing new artists: newcomers should not be judged by recent prizes and exhibitions alone, and what rules they changed should be analysed work by work.
+The following cases could not be compared directly with primary sources. Eisenstein, Godard, Satoshi Kon, Hong Sang-soo, Pina Bausch, Gisèle Vienne, Toshiki Okada, Jung Geumhyung, Jaha Koo, Wayne McGregor, Daito Manabe, Lauren Lee McCarthy, Will Eisner, Chris Ware, Taiyo Matsumoto, OuBaPo, Tillie Walden, FromSoftware, Hideo Kojima and Toby Fox, and the artists in the literature and painting parts (Hockney, Yu Nishimura, Yujin Jung, Issy Wood, Fadojutimi, Houellebecq, Édouard Louis, Kim Bo-young, Bae Suah, Hwang Jung-eun), rest on descriptions of well-known works, and in some places on a single institutional or press source. The only source for Yujin Jung is the artist's own profile. These accounts are interpretations of works, so a reader who needs facts such as quotations and dates should check the original sources in the reference list. The numbering of the ten arts differs by period and source, and this essay follows the classification found in French Ministry of Culture and library material.
 
-The Shinbo and SHAFT part in particular is the opening of this essay and a key case running through its whole argument. In follow-up research it would be good to compare, work by work, Shinbo's directorial work of the 1990s, *The SoulTaker*, *Le Portrait de Petite Cossette*, *Bakemonogatari* and *Puella Magi Madoka Magica*. Separating the roles of collaborators such as Tatsuya Oishi, Inu Curry and Yukihiro Miyamoto would then keep "Shinbo's personal grammar" and "the SHAFT group's grammar" from being confused.
+The newcomers were chosen as artists who appeared in institutional presentations of 2025 and 2026 biennials, film festivals, literary prizes and independent-game awards. Their changes of grammar rest on the descriptions in those presentations, so this is not an analysis work by work.
 
-The reference list mixes sources used directly in the text with primary and institutional sources worth checking first in follow-up research. Online material may be updated after the date it was read.
+The Shinbo and SHAFT part rests on reprinted interviews, and the roles of Tatsuya Oishi and Inu Curry are given only as far as the interviews state them. Separating Shinbo's personal grammar from the SHAFT group's grammar needs a work-by-work analysis that this essay does not attempt.
+
+The reference list holds the sources used directly in the text. Online material may be updated after the date it was read.
 
 The most important conclusion of this essay is as follows.
 
@@ -1988,3 +1996,11 @@ The most important conclusion of this essay is as follows.
 - Weixin Liang et al., “Quantifying large language model usage in scientific papers”, Nature Human Behaviour, 2025. An analysis of papers and preprints.
 - Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), High Court of England and Wales, judgment of Nov. 4, 2025.
 - “ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns”, news report of March 28, 2025 (wire article, republished). On the Ghibli-style image trend and the copyright debate. CBC Kids News and others reported it at the same time.
+- Japan Foundation, “Yuko Mohri: Compose”, Japan Pavilion, 60th Venice Biennale, 2024. On Mohri's *Moré Moré (Leaky)* and *Decomposition*.
+- Tate, “Louise Bourgeois” display page and press release on *Maman* (1999). The work's title and the artist's account.
+- Brian Eno, liner notes to *Ambient 1: Music for Airports*, E.G. Records. The definition of ambient music.
+- Frieze, “Osang Gwon” interview, and Arario Gallery's artist interview. On how Deodorant Type is made and what the artist intends.
+- Holly Herndon and Mat Dryhurst, “Holly+”, 2021. The artists' statement on communal stewardship of a voice model.
+- The Japan Times, “Akutagawa Prize winner Rie Kudan says about 5% of her novel quotes ChatGPT”, Jan. 19, 2024. Kudan's remarks at the prize press conference.
+- Anne Lacaton, Jean-Philippe Vassal, Frédéric Druot and Christophe Hutin, “Transformation of 530 dwellings, Grand Parc Bordeaux”, project description (published on ArchDaily). Scale of the project and conditions for residents.
+- Red Candle Games, press release for *Nine Sols* (published on Game Developer). The studio's description of “taopunk”.
