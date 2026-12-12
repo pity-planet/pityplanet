@@ -83,7 +83,10 @@ date: 2026-12-12
 
 둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA(Artificial Intelligence Virtual Artist)로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 
 
-차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱 .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 표시가 곡에 전달 의도가 없다는 추론을 불러일으킨 것으로 보았고, 실제 AI 곡에서 효과가 명목상 더 컸다는 점에서 소리의 단서도 작용했을 가능성을 적었다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았다.
+차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱* .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준**에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 표시가 곡에 전달 의도가 없다는 추론을 불러일으킨 것으로 보았고, 실제 AI 곡에서 효과가 명목상 더 컸다는 점에서 소리의 단서도 작용했을 가능성을 적었다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았다.
+
+[*] 편상관 제곱: 표시 하나가 점수의 흔들림 가운데 얼마를 설명하는지 보여 주는 값이다. .01은 1% 안팎이어서 영향이 아주 작다.
+[**] 유의 수준: 차이가 우연히 나왔다고 보기 어려운지를 가르는 통계 기준이다.
 
 두 연구를 합치면, 구별이 어려운 환경에서 표시는 청취자의 거의 유일한 단서가 되고 그 단서는 곡의 값을 깎는 쪽으로 작용하기 쉽다. 표시가 맞으면 정보가 전달되지만, 오탐이거나 판정 범위를 모른 채 읽히면 곡이 까닭 없이 깎인다.
 
@@ -188,11 +191,16 @@ Listeners say loudly that they want labels. In a survey that Deezer commissioned
 
 But a label changes how one listens the moment it is read. Altay and Gilardi ran two experiments with 4,976 people in the United States and the United Kingdom. When the same headline carried an AI-generated label, people rated it as less accurate and were less willing to share it, whether it was true or false and whether a person or an AI wrote it. The drop was 2.66 percentage points, much smaller than the 9.33 points for a "false" label. The authors explained that readers take the label to mean that AI chose the topic and wrote everything, and when a definition said AI had only lightly edited, the label stopped producing distrust.[^17] That study dealt with news headlines. Still, its finding that readers fill in for themselves what a label contains is worth holding up against music labels.
 
-Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford and Kevin Holmes of Reed College reported two preregistered experiments with 399 US adults. In the first (99 analyzed), people heard unlabeled MIDI performances of human-composed pieces, and the more strongly they believed a piece was computer-made, the fewer stories they imagined and the less engaging those stories were.
+Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford and Kevin Holmes of Reed College reported two preregistered* experiments with 399 US adults. In the first (99 analyzed), people heard unlabeled MIDI performances of human-composed pieces, and the more strongly they believed a piece was computer-made, the fewer stories they imagined and the less engaging those stories were.
+
+[*] Preregistered: the plan and the method of analysis are published before the experiment is run, which prevents the analysis from being changed after the results are seen.
 
 In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18] 
 
-The differences are small. The effect size for engagement was a partial eta squared of .01, and the interaction between label and actual composer fell short of significance. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there.
+The differences are small. The effect size for engagement was a partial eta squared* of .01, and the interaction between label and actual composer fell short of significance**. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there.
+
+[*] Partial eta squared: the share of the variation in scores that one factor accounts for. A value of .01 is about 1%, a very small effect.
+[**] Significance: the statistical standard for judging whether a difference is unlikely to have arisen by chance.
 
 Taken together, the two studies say that where tracks are hard to tell apart, the label becomes nearly the only cue for the listener, and that cue tends to work by lowering the value of the track. When the label is right it carries information; when it is a false positive, or is read without knowing what it covers, the track is marked down for no reason.
 

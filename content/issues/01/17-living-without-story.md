@@ -72,9 +72,9 @@ date: 2026-12-12
 
 스포티파이 랩트의 2025년판은 이용자를 분류하고 비교하는 화면을 늘렸다. 많이 들은 곡의 발매 연도를 같은 연령대의 취향과 견주는 '청취 나이'와, 청취 방식에 따라 이용자를 여섯 갈래로 나누는 '클럽'이 새로 들어갔고, 좋아하는 가수의 청취자 가운데 자기 순위를 알려 주는 '팬 순위'도 일부 이용자에게 제공되었다.[^1] 한 해의 청취가 순위와 유형 분류로 바뀌어 돌아온다.
 
-이를 이용자가 어떻게 받아들이는지는 두 편의 질적 연구에서 확인할 수 있다.
+이를 이용자가 어떻게 받아들이는지는 두 편의 질적 연구*에서 확인할 수 있다.
 
-<aside class="term"><b>질적 연구</b> 면담이나 관찰, 토론으로 사람들의 경험과 생각을 글로 깊이 읽는 연구. 몇 명이 어떻게 답했는지를 세는 설문 조사와 달리, 한 사람의 말이 어떤 맥락에서 나왔는지를 살핀다.</aside>
+[*] 질적 연구: 면담이나 관찰, 토론으로 사람들의 경험과 생각을 글로 깊이 읽는 연구. 몇 명이 어떻게 답했는지를 세는 설문 조사와 달리, 한 사람의 말이 어떤 맥락에서 나왔는지를 살핀다.
 
 테일러 애나벨(Taylor Annabell)과 니나 빈둠 라스무센(Nina Vindum Rasmussen)은 대학생을 대상으로 창작 워크숍을 다섯 번 열어 랩트를 '알고리즘이 만든 연례 사건'으로 분석했다. 참가자들은 맞춤형 요약에 공감하는 동시에 데이터를 수집하는 방식을 비판했고, 요약이 말해 주는 '랩트의 나'에는 한계가 있다고 보았다.[^6] 브라질 이용자 38명을 면담하고 소셜미디어 게시물을 분석한 발리아티(Vanessa Valiati) 등의 연구는 한 걸음 더 나아간다. 이용자들은 랩트에 담길 만한 결과를 얻으려고 청취를 능숙하게 조정하는 한편, 알고리즘이 '랩트에 넣을 만한' 청취만 가려내 주기를 바랐다.[^7]
 
@@ -88,9 +88,9 @@ date: 2026-12-12
 
 ### 3. 갓생
 
-한국에서 이야기를 요구하는 가장 눈에 띄는 형태는 갓생이다.
+한국에서 이야기를 요구하는 가장 눈에 띄는 형태는 갓생*이다.
 
-<aside class="term"><b>갓생</b> '갓(God)'과 '생(生)'을 합친 신조어. 계획을 세워 부지런하고 생산적으로 사는 삶을 가리키며, 하루의 실천을 기록해 올리는 일이 흔히 따라붙는다.</aside>
+[*] 갓생: '갓(God)'과 '생(生)'을 합친 신조어. 계획을 세워 부지런하고 생산적으로 사는 삶을 가리키며, 하루의 실천을 기록해 올리는 일이 흔히 따라붙는다.
 
 종교학자 심형준은 2023년 논문에서 '갓생'이 본래 10대 아이돌 팬이 덕질 바깥의 자기 삶을 돌본다는 뜻이었다가, 팬데믹 기간에 생산적이고 성공적인 삶을 산다는 일반적인 뜻으로 퍼졌다고 정리했다. 이 밈은 '리추얼 라이프'라는 개념과 이어졌고, 심형준은 갓생살기를 의례화된 행동으로 읽을 수 있다고 보았다.[^4]
 
@@ -132,9 +132,9 @@ date: 2026-12-12
 
 영국 철학자 갤런 스트로슨(Galen Strawson)은 2004년 논문 「서사성에 반대하며(Against Narrativity)」에서 서사적 자아론이 두 가지 주장으로 이루어져 있다고 정리했다. 하나는 사람이 보통 자기 삶을 이야기로 경험한다는 심리적 서사성 테제이고, 다른 하나는 사람이 삶을 이야기로 이해하며 살아야 한다는 윤리적 서사성 테제다. 후자의 대표로 그는 캐나다 철학자 찰스 테일러(Charles Taylor)와 샤흐트먼의 문장을 인용한다.[^17] 스트로슨은 두 주장을 모두 거부했다.
 
-그의 반론은 자기 자신을 관찰한 데서 출발한다. 스트로슨은 자기를 과거와 미래에 걸쳐 이어지는 존재로 느끼지 않고, 지금 경험하는 자기로 사는 사람이 있다고 보았고, 그런 사람을 '에피소딕(episodic)'이라 불렀다. 자기를 시간에 걸친 존재로 느끼는 쪽은 '통시적(diachronic)'이라고 한다. 스트로슨은 에피소딕한 사람이 도덕적으로 모자라다고 볼 근거가 없으며, 오히려 이야기를 짜려는 경향이 자기 이해를 왜곡할 수 있다고 주장했다.[^17]
+그의 반론은 자기 자신을 관찰한 데서 출발한다. 스트로슨은 자기를 과거와 미래에 걸쳐 이어지는 존재로 느끼지 않고, 지금 경험하는 자기로 사는 사람이 있다고 보았고, 그런 사람을 '에피소딕(episodic)*'이라 불렀다. 자기를 시간에 걸친 존재로 느끼는 쪽은 '통시적(diachronic)'이라고 한다. 스트로슨은 에피소딕한 사람이 도덕적으로 모자라다고 볼 근거가 없으며, 오히려 이야기를 짜려는 경향이 자기 이해를 왜곡할 수 있다고 주장했다.[^17]
 
-<aside class="term"><b>에피소딕(episodic)과 통시적(diachronic)</b> 스트로슨이 사람의 자기 경험을 나눈 두 유형. 통시적인 사람은 자기가 과거에도 있었고 앞으로도 있을 하나의 존재라고 느낀다. 에피소딕한 사람은 지금 경험하는 자기를 중심으로 지내며, 과거의 자기를 남처럼 느끼기도 한다. 어느 쪽이 병이라는 뜻은 아니다.</aside>
+[*] 에피소딕(episodic)과 통시적(diachronic): 스트로슨이 사람의 자기 경험을 나눈 두 유형. 통시적인 사람은 자기가 과거에도 있었고 앞으로도 있을 하나의 존재라고 느낀다. 에피소딕한 사람은 지금 경험하는 자기를 중심으로 지내며, 과거의 자기를 남처럼 느끼기도 한다. 어느 쪽이 병이라는 뜻은 아니다.
 
 이 반론은 약점도 있다. 스트로슨의 근거는 상당 부분 그와 그가 아는 사람들의 자기 보고여서, 모든 사람에게 일반화하기는 어렵다. 아르카는 스트로슨의 비판을 다섯 논증으로 나누어 리쾨르의 해석학적 현상학 관점에서 하나씩 반박했고, 두 사람이 자기에게 어떻게 접근할 수 있는지를 서로 다르게 본다는 데에 논쟁의 뿌리가 있다고 정리했다.[^18] 자기 서사와 체험이 서로 어떻게 영향을 주는지는 지금도 합의가 없으며, 파브리는 '자기 서사'라는 개념이 무엇을 포함하는지부터 정해야 논쟁이 풀린다고 보았다.[^19] 서사적 자아론이 틀렸다고 입증된 것도, 스트로슨의 에피소딕한 삶이 보편적이라고 입증된 것도 아니다.
 
@@ -142,9 +142,9 @@ date: 2026-12-12
 
 서사적 자아론과 스트로슨의 반론이 각각 다루는 자기는 심리학 실험에서도 구분된다. 노벨 경제학상을 받은 심리학자 대니얼 카너먼(Daniel Kahneman) 등은 1993년 실험에서 참가자에게 찬물에 손을 담그는 고통을 두 번 겪게 했다. 한 번은 60초 동안 14도의 물에 담그는 것이었고, 다른 한 번은 같은 60초 뒤에 30초를 더 담그되 마지막 30초에 물이 조금 덜 차갑게 데워지는 것이었다. 다음에 한 번을 다시 고르게 하자 참가자 다수는 더 긴 쪽을 골랐다.[^20] 고통의 총량은 늘었는데도 끝이 덜 아팠다는 기억이 선택을 이끌었다. 카너먼과 리스는 2005년 글에서 삶을 겪는 자기와 삶을 기억하며 평가하는 자기를 서로 다른 관점으로 구분했다.[^21]
 
-신경과학 연구에도 비슷한 구분이 있다. 파브(Norman Farb) 등은 주의를 두 방식으로 쓰게 하고 뇌 영상을 비교했다. 하나는 자기의 오래 이어지는 특성을 따지는 '서사적 초점'이고, 다른 하나는 지금 이 순간의 경험을 따르는 '경험적 초점'이다. 참가자는 초심자와 8주 마음챙김 과정을 마친 사람으로 나뉘었는데, 두 방식은 서로 다른 신경 활동 양상을 보였고 과정을 마친 사람에게서는 그 차이가 더 뚜렷했다.[^22]
+신경과학 연구에도 비슷한 구분이 있다. 파브(Norman Farb) 등은 주의를 두 방식으로 쓰게 하고 뇌 영상을 비교했다. 하나는 자기의 오래 이어지는 특성을 따지는 '서사적 초점'이고, 다른 하나는 지금 이 순간의 경험을 따르는 '경험적 초점'이다. 참가자는 초심자와 8주 마음챙김* 과정을 마친 사람으로 나뉘었는데, 두 방식은 서로 다른 신경 활동 양상을 보였고 과정을 마친 사람에게서는 그 차이가 더 뚜렷했다.[^22]
 
-<aside class="term"><b>마음챙김(mindfulness)</b> 지금 일어나는 몸의 감각과 생각을 판단하지 않고 알아차리는 연습. 불교 수행에서 나왔고, 병원과 학교에서 8주 과정으로 가르치기도 한다.</aside>
+[*] 마음챙김(mindfulness): 지금 일어나는 몸의 감각과 생각을 판단하지 않고 알아차리는 연습. 불교 수행에서 나왔고, 병원과 학교에서 8주 과정으로 가르치기도 한다.
 
 이 구분을 Ⅱ장의 장치에 대어 보면 연말 결산과 타임라인은 기억하는 자기가 하는 일, 곧 지난 시간을 모아 평가하고 의미를 붙이는 일을 대신해 주는 도구로 읽힌다. 스트로슨이 말한 에피소딕한 삶은 겪는 자기 쪽에 더 가깝다. 이 대응은 필자의 해석이며, 두 개념이 정확히 겹친다고 말한 연구는 이 글이 읽은 문헌에 없다.
 
@@ -170,9 +170,9 @@ date: 2026-12-12
 
 ### 2. 행복의 약속
 
-페미니즘 이론가 사라 아메드(Sara Ahmed)의 『행복의 약속』은 같은 문제를 문화 비평으로 다룬다. 아메드는 행복이 어떤 대상에 가까이 가면 얻는다는 약속의 형태로 사회에 퍼진다고 보았다. 가족이나 결혼 같은 대상이 '행복한 대상'으로 자리 잡으면, 그 대상 앞에서 행복해하는 일이 의무가 된다.[^26] 책의 장 제목에 쓰인 '페미니스트 킬조이'는 그 의무를 어기는 사람의 이름이다.
+페미니즘 이론가 사라 아메드(Sara Ahmed)의 『행복의 약속』은 같은 문제를 문화 비평으로 다룬다. 아메드는 행복이 어떤 대상에 가까이 가면 얻는다는 약속의 형태로 사회에 퍼진다고 보았다. 가족이나 결혼 같은 대상이 '행복한 대상'으로 자리 잡으면, 그 대상 앞에서 행복해하는 일이 의무가 된다.[^26] 책의 장 제목에 쓰인 '페미니스트 킬조이*'는 그 의무를 어기는 사람의 이름이다.
 
-<aside class="term"><b>킬조이(killjoy)</b> 즐거운 분위기를 깨는 사람. 아메드는 모두가 행복하다고 여기는 자리에서 불평등이나 불편함을 말해 분위기를 깨뜨린다고 비난받는 사람을 '페미니스트 킬조이'라 불렀다.</aside>
+[*] 킬조이(killjoy): 즐거운 분위기를 깨는 사람. 아메드는 모두가 행복하다고 여기는 자리에서 불평등이나 불편함을 말해 분위기를 깨뜨린다고 비난받는 사람을 '페미니스트 킬조이'라 불렀다.
 
 이 논의는 Ⅱ장의 갓생과 이어진다. 갓생이 약속하는 것은 부지런히 살면 삶이 나아진다는 것이고, 그 약속을 지키지 못하는 하루는 개인의 게으름으로 읽힌다. Song 등이 보고한 자기 감시와 수행의 압박은 약속이 의무로 바뀌는 지점으로 읽을 수 있다.[^8]
 
@@ -196,9 +196,9 @@ date: 2026-12-12
 
 ### 1. 운동과 활동
 
-고대 그리스 철학자 아리스토텔레스는 『형이상학』 Θ권 6장에서 행위를 두 종류로 나누었다. 하나는 살을 빼거나 집을 짓는 것처럼 목적에 이르러야 끝나는 행위로, 그는 이를 운동(키네시스)이라 부르고 불완전하다고 보았다. 걷는 도중에는 아직 도착하지 않았고, 짓는 도중에는 아직 완성하지 않았기 때문이다. 다른 하나는 하는 순간 이미 완결된 행위다. 보는 일이나 생각하는 일은 하고 있는 동안 이미 한 일이 된다. 아리스토텔레스는 잘 살고 있는 일과 행복한 일도 이쪽에 넣었다. 그는 이쪽을 활동(에네르게이아)이라 불렀다.[^30]
+고대 그리스 철학자 아리스토텔레스는 『형이상학』 Θ권 6장에서 행위를 두 종류로 나누었다. 하나는 살을 빼거나 집을 짓는 것처럼 목적에 이르러야 끝나는 행위로, 그는 이를 운동(키네시스)이라 부르고 불완전하다고 보았다. 걷는 도중에는 아직 도착하지 않았고, 짓는 도중에는 아직 완성하지 않았기 때문이다. 다른 하나는 하는 순간 이미 완결된 행위다. 보는 일이나 생각하는 일은 하고 있는 동안 이미 한 일이 된다. 아리스토텔레스는 잘 살고 있는 일과 행복한 일도 이쪽에 넣었다. 그는 이쪽을 활동(에네르게이아)*이라 불렀다.[^30]
 
-<aside class="term"><b>운동(kinesis)과 활동(energeia)</b> 아리스토텔레스가 행위를 나눈 두 말. 운동은 도착해야 끝나는 과정으로, 도착하기 전까지는 미완성이다. 활동은 하는 동안 이미 완성되어 있는 행위다. 집을 짓는 일은 운동이고 집을 보는 일은 활동이다.</aside>
+[*] 운동(kinesis)과 활동(energeia): 아리스토텔레스가 행위를 나눈 두 말. 운동은 도착해야 끝나는 과정으로, 도착하기 전까지는 미완성이다. 활동은 하는 동안 이미 완성되어 있는 행위다. 집을 짓는 일은 운동이고 집을 보는 일은 활동이다.
 
 이 구분으로 Ⅳ장의 문제를 다시 읽을 수 있다. 아리스토텔레스가 행복을 활동의 자리에 놓았다는 점이 눈에 띈다. 그에게 행복은 끝에서 얻는 상품이기보다 사는 동안 이미 이루어지고 있는 일이다. 그렇다면 행복을 쫓는다는 것은 활동을 운동의 구조로 바꾸는 일이 된다. 연말 결산은 듣는 일이라는 활동을 분과 순위라는 도착 지표로 환산하고, 갓생은 하루의 활동을 목표 달성이라는 운동으로 다시 짠다. 이 대응은 필자의 해석이며, 아리스토텔레스가 이런 장치를 예견했다는 뜻은 아니다.
 
@@ -208,19 +208,19 @@ date: 2026-12-12
 
 <aside class="term"><b>몰입(flow)</b> 하는 일에 완전히 빠져 시간 가는 줄 모르는 상태를 칙센트미하이가 붙인 이름.</aside>
 
-<aside class="term"><b>경험표집법</b> 참가자에게 무작위 시각에 알림을 보내 그때 무엇을 하고 있고 기분이 어떤지 묻는 방법. 나중에 떠올려 답하는 설문과 달리 기억의 왜곡이 적다고 본다.</aside>
-
 헝가리 출신 미국 심리학자 미하이 칙센트미하이(Mihaly Csikszentmihalyi)는 1990년 『몰입』에서 사람들이 가장 좋은 경험을 한다고 보고하는 때가 목표가 분명하고, 하는 일의 결과가 곧바로 눈에 보이고, 과제의 어려움과 자기 실력이 균형을 이룰 때이며, 이때 자기를 의식하는 마음이 줄어든다고 설명했다.[^31] 앞 장의 말로 하면, 이야기를 짓고 평가하는 자기가 잠잠해지는 상태다.
 
-칙센트미하이와 르페브르가 1989년에 낸 연구에는 흥미로운 어긋남이 있다. 연구진은 성인 노동자 78명을 일주일 동안 경험표집법으로 추적하며 지금 하는 일과 기분을 답하게 했다. 경험의 질은 일하는 중인지 쉬는 중인지보다 몰입 여부에 더 크게 좌우되었고, 몰입은 쉴 때보다 일할 때 훨씬 자주 보고되었다. 그런데도 참가자들은 일할 때보다 쉴 때 더 의욕이 난다고 답했다.[^32] 이 결과는 사람들이 행위가 주는 충족을 겪으면서도, 어떤 때가 좋은 때인지는 따로 가지고 있는 믿음에 따라 말한다는 뜻으로 읽을 수 있다. 겪는 자기와 기억하며 평가하는 자기의 어긋남이 여기서도 나타난다. 이는 필자의 해석이며 저자들의 설명은 아니다.
+칙센트미하이와 르페브르가 1989년에 낸 연구에는 흥미로운 어긋남이 있다. 연구진은 성인 노동자 78명을 일주일 동안 경험표집법*으로 추적하며 지금 하는 일과 기분을 답하게 했다. 경험의 질은 일하는 중인지 쉬는 중인지보다 몰입 여부에 더 크게 좌우되었고, 몰입은 쉴 때보다 일할 때 훨씬 자주 보고되었다. 그런데도 참가자들은 일할 때보다 쉴 때 더 의욕이 난다고 답했다.[^32] 이 결과는 사람들이 행위가 주는 충족을 겪으면서도, 어떤 때가 좋은 때인지는 따로 가지고 있는 믿음에 따라 말한다는 뜻으로 읽을 수 있다. 겪는 자기와 기억하며 평가하는 자기의 어긋남이 여기서도 나타난다. 이는 필자의 해석이며 저자들의 설명은 아니다.
+
+[*] 경험표집법: 참가자에게 무작위 시각에 알림을 보내 그때 무엇을 하고 있고 기분이 어떤지 묻는 방법. 나중에 떠올려 답하는 설문과 달리 기억의 왜곡이 적다고 본다.
 
 하버드 대학의 심리학자 맷 킬링스워스(Matthew Killingsworth)와 대니얼 길버트(Daniel Gilbert)는 2010년 스마트폰 앱으로 성인 2,250명에게 무작위 시각에 지금 무엇을 하는지, 무슨 생각을 하는지, 얼마나 행복한지를 답하게 했다. 표집된 순간의 46.9%에서 사람들의 생각은 지금 하는 일을 떠나 있었고, 그럴 때 대체로 덜 행복했다.[^33] 언론이 전한 연구진의 설명에 따르면 지금 무슨 활동을 하는지가 행복 차이를 설명하는 몫은 5% 안팎이고, 생각이 지금 하는 일에 머무는지가 설명하는 몫은 10%를 넘었다.[^34] 이 연구는 인과를 확정하지 못하며, 생각이 지금에 머무는 것이 행복을 만든다고 단정할 수 없다. 다만 지금 하는 행위에 주의가 머무는 정도가 행복과 함께 움직인다는 관찰은 이 글의 논지와 방향이 같다.
 
 ### 3. 무위와 포정
 
-동아시아에서는 행위에 몸을 맡기는 일을 무위(無爲)라는 말로 다루었다.
+동아시아에서는 행위에 몸을 맡기는 일을 무위(無爲)*라는 말로 다루었다.
 
-<aside class="term"><b>무위(無爲)</b> 글자 그대로는 '함이 없음'. 노자와 장자로 대표되는 도가 사상에서 억지로 꾸미지 않고 일의 결을 따라 하는 것을 가리키며, 아무것도 하지 않는다는 뜻은 아니다.</aside>
+[*] 무위(無爲): 글자 그대로는 '함이 없음'. 노자와 장자로 대표되는 도가 사상에서 억지로 꾸미지 않고 일의 결을 따라 하는 것을 가리키며, 아무것도 하지 않는다는 뜻은 아니다.
 
 중국 사상 연구자 에드워드 슬링거랜드(Edward Slingerland)는 이 말이 초기 중국 사상에서 애쓰지 않고 막힘 없이 하는 행위, 자의식 없는 편안한 상태를 가리킨다고 설명했다.[^35]
 
@@ -228,9 +228,9 @@ date: 2026-12-12
 
 ### 4. 스토아와 선
 
-고대 로마의 스토아 철학자 에픽테토스(Epictetus)는 『엥케이리디온』 첫머리에서 우리가 어쩔 수 있는 것과 없는 것을 가른다. 어쩔 수 있는 것은 의견과 충동, 욕구와 혐오처럼 우리 자신의 행위이고, 어쩔 수 없는 것은 몸과 재산, 평판과 지위다.[^37] 17절에서 그는 삶을 극에 빗댄다. 극이 짧든 길든, 맡은 역이 가난한 사람이든 총독이든, 우리가 할 일은 주어진 배역을 잘 연기하는 것이고 배역을 고르는 것은 다른 이의 일이라고 말한다.[^37] 여기에도 이야기의 이미지는 있다. 그러나 줄거리를 쓰는 일은 내 몫에서 빠져 있다. 서사적 자아론이 자기를 자기 삶의 저자로 세우는 것과 대조되는 지점이다.
+고대 로마의 스토아 철학자* 에픽테토스(Epictetus)는 『엥케이리디온』 첫머리에서 우리가 어쩔 수 있는 것과 없는 것을 가른다. 어쩔 수 있는 것은 의견과 충동, 욕구와 혐오처럼 우리 자신의 행위이고, 어쩔 수 없는 것은 몸과 재산, 평판과 지위다.[^37] 17절에서 그는 삶을 극에 빗댄다. 극이 짧든 길든, 맡은 역이 가난한 사람이든 총독이든, 우리가 할 일은 주어진 배역을 잘 연기하는 것이고 배역을 고르는 것은 다른 이의 일이라고 말한다.[^37] 여기에도 이야기의 이미지는 있다. 그러나 줄거리를 쓰는 일은 내 몫에서 빠져 있다. 서사적 자아론이 자기를 자기 삶의 저자로 세우는 것과 대조되는 지점이다.
 
-<aside class="term"><b>스토아 철학</b> 기원전 3세기 무렵 그리스에서 시작되어 로마 시대에 널리 퍼진 철학 학파. 우리가 바꿀 수 있는 것과 바꿀 수 없는 것을 구분하고, 바꿀 수 없는 것에 마음이 흔들리지 않도록 스스로 훈련하라고 가르쳤다. 에픽테토스와 마르쿠스 아우렐리우스가 대표적인 인물이다.</aside>
+[*] 스토아 철학: 기원전 3세기 무렵 그리스에서 시작되어 로마 시대에 널리 퍼진 철학 학파. 우리가 바꿀 수 있는 것과 바꿀 수 없는 것을 구분하고, 바꿀 수 없는 것에 마음이 흔들리지 않도록 스스로 훈련하라고 가르쳤다. 에픽테토스와 마르쿠스 아우렐리우스가 대표적인 인물이다.
 
 로마 황제 마르쿠스 아우렐리우스(Marcus Aurelius)는 『명상록』 2권 14절에서 이렇게 쓴다. 삼천 년을 산다 해도 사람은 지금 사는 삶 말고 다른 삶을 잃지 않고, 지금 잃는 삶 말고 다른 삶을 살지 않으며, 과거도 미래도 잃을 수 없다. 갖고 있지 않은 것은 빼앗길 수 없기 때문이다.[^38] 이 글의 말로 하면, 쌓아 가는 이야기의 어느 장면에도 속하지 않는 지금이 삶의 전부라는 생각이다.
 
@@ -252,21 +252,21 @@ date: 2026-12-12
 
 선거에서 지고도 결과를 받아들이는 승복과 닮은 점이 있다. 승복하는 쪽은 결과를 인정하면서도 정치 활동을 그만두지 않는다. 다른 점은 시점이다. 선거의 승복은 이미 난 결과를 향하고, 행위적 승복은 진행 중인 행위를 향한다.
 
-비슷한 구조는 임상심리학에도 있다. 미국 심리학자 스티븐 헤이스(Steven Hayes) 등이 만든 수용전념치료는 괴로운 생각과 감정을 없애려 싸우지 않고 받아들이면서, 자기가 중요하게 여기는 방향으로 행동을 이어 가도록 돕는다. 이 치료는 자기를 하나의 줄거리로 굳히는 것을 줄이고, 생각을 관찰하는 자리에 서는 연습을 포함한다.[^40]
+비슷한 구조는 임상심리학에도 있다. 미국 심리학자 스티븐 헤이스(Steven Hayes) 등이 만든 수용전념치료*는 괴로운 생각과 감정을 없애려 싸우지 않고 받아들이면서, 자기가 중요하게 여기는 방향으로 행동을 이어 가도록 돕는다. 이 치료는 자기를 하나의 줄거리로 굳히는 것을 줄이고, 생각을 관찰하는 자리에 서는 연습을 포함한다.[^40]
 
-<aside class="term"><b>수용전념치료</b> 괴로운 생각과 감정을 없애려 애쓰는 대신 받아들이고, 자신이 중요하게 여기는 방향으로 행동을 이어 가도록 돕는 심리 치료. 영어 이름의 머리글자로 ACT라고도 한다.</aside>
+[*] 수용전념치료: 괴로운 생각과 감정을 없애려 애쓰는 대신 받아들이고, 자신이 중요하게 여기는 방향으로 행동을 이어 가도록 돕는 심리 치료. 영어 이름의 머리글자로 ACT라고도 한다.
 
-39개 무작위 대조 시험을 합친 메타분석에서 이 치료는 대조 조건보다 나았고 효과 크기는 0.57이었다.[^41] 이 증거는 임상 환자를 대상으로 한 것이어서, 건강한 사람의 일상에 같은 효과가 있다고 말할 수는 없다. 이 글이 이 연구를 인용하는 것은 승복과 닮은 구조의 훈련이 임상에서 이미 연구되고 있음을 보이기 위해서다.
+39개 무작위 대조 시험을 합친 메타분석*에서 이 치료는 대조 조건보다 나았고 효과 크기는 0.57이었다.[^41] 이 증거는 임상 환자를 대상으로 한 것이어서, 건강한 사람의 일상에 같은 효과가 있다고 말할 수는 없다. 이 글이 이 연구를 인용하는 것은 승복과 닮은 구조의 훈련이 임상에서 이미 연구되고 있음을 보이기 위해서다.
 
-<aside class="term"><b>메타분석과 효과 크기</b> 같은 주제를 다룬 여러 연구의 결과를 모아 하나의 수치로 합치는 방법. 효과 크기는 처치가 만든 차이의 크기이며, 0.2는 작고 0.5는 중간, 0.8은 크다고 흔히 본다. 무작위 대조 시험은 참가자를 무작위로 나누어 처치를 받은 쪽과 받지 않은 쪽을 비교하는 실험이다.</aside>
+[*] 메타분석과 효과 크기: 같은 주제를 다룬 여러 연구의 결과를 모아 하나의 수치로 합치는 방법. 효과 크기는 처치가 만든 차이의 크기이며, 0.2는 작고 0.5는 중간, 0.8은 크다고 흔히 본다. 무작위 대조 시험은 참가자를 무작위로 나누어 처치를 받은 쪽과 받지 않은 쪽을 비교하는 실험이다.
 
 
 
 ### 2. 체념과 순응의 구분
 
-체념은 행위를 그만두는 쪽으로 가고, 승복은 행위를 이어 가는 쪽으로 간다. 이 차이는 우울증 치료에서 비슷한 형태로 확인된다. 행동 활성화라는 치료가 그 예다.
+체념은 행위를 그만두는 쪽으로 가고, 승복은 행위를 이어 가는 쪽으로 간다. 이 차이는 우울증 치료에서 비슷한 형태로 확인된다. 행동 활성화*라는 치료가 그 예다.
 
-<aside class="term"><b>행동 활성화(behavioral activation)</b> 기분이 나아지기를 기다리지 않고 사람과 환경에 닿는 활동을 먼저 늘리게 하는 심리 치료. 우울증 치료에 쓰인다.</aside>
+[*] 행동 활성화(behavioral activation): 기분이 나아지기를 기다리지 않고 사람과 환경에 닿는 활동을 먼저 늘리게 하는 심리 치료. 우울증 치료에 쓰인다.
 
 네덜란드의 임상심리학자 파임 카위퍼르스(Pim Cuijpers) 등이 2023년 개인 치료 시험 22건, 환자 819명을 합쳐 보았더니 효과 크기는 0.85였고, 편향 위험이 낮은 연구만 보면 0.56이었으며, 연구 사이 차이는 컸다.[^42] 기분이 나아져야 행위할 수 있다는 순서를 뒤집어도 효과가 나왔다고 읽을 수 있다.
 
@@ -320,9 +320,11 @@ date: 2026-12-12
 
 ### 6. 이 연습이 놓이는 조건
 
-이 다섯 조건에는 전제가 있다. 하루의 시간 일부를 스스로 정할 수 있어야 한다. 돌봄과 노동으로 하루가 채워진 사람에게는 정해진 시간에 정해진 행위를 하는 일부터 쉽지 않다. 이 점에서 이 글의 연습은 시간과 주의를 어느 정도 스스로 쓸 수 있는 사람의 이야기로 읽힐 수 있으며, 그런 한계를 안은 제안임을 밝혀 둔다. 다만 돌봄과 노동 자체가 승복의 대상이 될 수 있다는 점은 열려 있다. 설거지와 빨래가 이미 몰입의 조건을 갖춘 행위이기 때문이다. 이 가능성은 이 글이 읽은 문헌에서 직접 확인되지 않았다.
+이 다섯 조건에는 전제가 있다. 하루의 시간 일부를 스스로 정할 수 있어야 한다. 돌봄과 노동으로 하루가 채워진 사람에게는 정해진 시간에 정해진 행위를 하는 일부터 쉽지 않다. 이 점에서 이 글의 연습은 시간과 주의를 어느 정도 스스로 쓸 수 있는 사람의 이야기로 읽힐 수 있으며, 그런 한계를 안은 제안임을 밝혀 둔다. 다만 돌봄과 노동 자체가 승복의 대상이 될 수 있다는 점은 열려 있다. 설거지와 빨래가 이미 몰입의 조건을 갖춘 행위이기 때문이다. 이 가능성은 돌봄과 노동의 현장을 다룬 연구가 뒷받침해야 하는 가설로 남는다. 다음 장은 지금까지의 논의를 처음의 질문에 비추어 정리한다.
 
 ## Ⅷ. 결론
+
+> [질문] 이야기를 요구하는 일상에서, 이야기성 없는 하루는 가능하며 어떻게 연습할 수 있는가?
 
 이 글은 이야기를 요구하는 일상에서 이야기성 없는 하루가 가능한지를 세 질문으로 읽었다.
 
@@ -432,9 +434,9 @@ The three scenes in Chapter I share one premise: elapsed time must be summarized
 
 The 2025 edition of Spotify Wrapped added screens that classify and compare users. "Listening Age" sets the release years of a user's most-played tracks against the tastes of the same age group, and "Clubs" sorts users into six groups by how they listen. A "Fan Leaderboard" that tells users where they rank among a favorite artist's listeners was also offered to some.[^1] A year of listening returns as a ranking and a type.
 
-Two qualitative studies show how users take this in.
+Two qualitative* studies show how users take this in.
 
-<aside class="term"><b>Qualitative research</b> Research that reads people's experiences and thoughts deeply through interviews, observation and discussion. Unlike a survey that counts how many people gave which answer, it examines the context in which one person's words arose.</aside>
+[*] Qualitative research: Research that reads people's experiences and thoughts deeply through interviews, observation and discussion. Unlike a survey that counts how many people gave which answer, it examines the context in which one person's words arose.
 
 Taylor Annabell and Nina Vindum Rasmussen held five creative workshops with university students and analyzed Wrapped as an "algorithmic event." Participants resonated with the personalized summary while criticizing the way data is collected, and they saw limits to the "Wrapped self" that the summary describes.[^6] A study by Vanessa Valiati and colleagues, which interviewed 38 Brazilian users and analyzed social media posts, goes a step further. Users skillfully adjusted their listening to get results worth including in Wrapped, and they hoped the algorithm would pick out only the listening that was "Wrapped-worthy."[^7]
 
@@ -448,9 +450,9 @@ Apple's Journal app moves that editing earlier. Workouts, music or podcast liste
 
 ### 3. God-saeng
 
-The most conspicuous Korean form of the demand for a story is god-saeng.
+The most conspicuous Korean form of the demand for a story is god-saeng*.
 
-<aside class="term"><b>God-saeng (갓생)</b> A coinage joining "god" and "saeng" (life). It refers to living diligently and productively by plan, and recording and posting each day's practice often goes with it.</aside>
+[*] God-saeng (갓생): A coinage joining "god" and "saeng" (life). It refers to living diligently and productively by plan, and recording and posting each day's practice often goes with it.
 
 Shim Hyoung-june, a scholar of religion, wrote in a 2023 paper that "god-saeng" originally meant that teenage idol fans looked after their own lives outside fandom, and that during the pandemic it spread in the general sense of living a productive and successful life. The meme became linked with the idea of a "ritual life," and Shim argued that god-saeng living can be read as a ritualized behavior.[^4]
 
@@ -492,9 +494,9 @@ In reading this evidence one should check what has actually been established. Th
 
 In his 2004 paper "Against Narrativity," the British philosopher Galen Strawson laid out the narrative-self view as two claims. One is the psychological Narrativity thesis, that people ordinarily experience their lives as stories. The other is the ethical Narrativity thesis, that people ought to understand and live their lives as stories. For the latter he quotes the Canadian philosopher Charles Taylor and Schechtman.[^17] Strawson rejected both claims.
 
-His objection starts from observing himself. Strawson held that some people live as the self that experiences now, without feeling themselves to be a being that stretches across past and future, and he called such people "episodic." Those who feel themselves to be beings extended through time he called "diachronic." Strawson argued that there is no ground for thinking episodic people morally deficient, and that the tendency to compose a story may even distort self-understanding.[^17]
+His objection starts from observing himself. Strawson held that some people live as the self that experiences now, without feeling themselves to be a being that stretches across past and future, and he called such people "episodic*." Those who feel themselves to be beings extended through time he called "diachronic." Strawson argued that there is no ground for thinking episodic people morally deficient, and that the tendency to compose a story may even distort self-understanding.[^17]
 
-<aside class="term"><b>Episodic and diachronic</b> Two types of self-experience distinguished by Strawson. A diachronic person feels they are one being that existed in the past and will exist in the future. An episodic person lives centered on the self that is experiencing now, and may feel the past self to be like another person. Neither type is meant as an illness.</aside>
+[*] Episodic and diachronic: Two types of self-experience distinguished by Strawson. A diachronic person feels they are one being that existed in the past and will exist in the future. An episodic person lives centered on the self that is experiencing now, and may feel the past self to be like another person. Neither type is meant as an illness.
 
 The objection has weaknesses. Strawson's evidence is largely the self-reports of himself and people he knows, which are hard to generalize to everyone. Kristofer Arca divided Strawson's critique into five arguments and answered each from Ricœur's hermeneutic phenomenology, concluding that the dispute is rooted in the two thinkers' different views of how one can have access to oneself.[^18] How self-narratives and lived experience affect each other remains unsettled, and Regina Fabry argued that the debate cannot be resolved until it is settled what the concept of "self-narrative" includes.[^19] Neither has the narrative-self view been shown wrong, nor has the episodic life been shown universal.
 
@@ -502,9 +504,9 @@ The objection has weaknesses. Strawson's evidence is largely the self-reports of
 
 The selves that the narrative-self view and Strawson's objection each address are also distinguished in psychology experiments. Daniel Kahneman, a psychologist who won the Nobel Prize in economics, and colleagues had participants endure cold-water pain twice in a 1993 experiment. In one trial participants held a hand in 14-degree water for 60 seconds. In the other they held the other hand in the water for the same 60 seconds and then 30 seconds more, while the water was warmed slightly during the last 30. When asked which trial to repeat, a majority chose the longer one.[^20] Though the total pain was greater, the memory that the end hurt less guided the choice. In a 2005 chapter, Kahneman and Jason Riis distinguished the self that lives through life from the self that remembers and evaluates it as two different perspectives.[^21]
 
-Neuroscience has a similar distinction. Norman Farb and colleagues had participants use attention in two ways and compared brain imaging. One is a "narrative focus," which considers the enduring traits of the self, and the other is an "experiential focus," which follows experience in the present moment. Participants were divided into novices and people who had finished an eight-week mindfulness course. The two modes showed different patterns of neural activity, and the difference was clearer in those who had completed the course.[^22]
+Neuroscience has a similar distinction. Norman Farb and colleagues had participants use attention in two ways and compared brain imaging. One is a "narrative focus," which considers the enduring traits of the self, and the other is an "experiential focus," which follows experience in the present moment. Participants were divided into novices and people who had finished an eight-week mindfulness* course. The two modes showed different patterns of neural activity, and the difference was clearer in those who had completed the course.[^22]
 
-<aside class="term"><b>Mindfulness</b> The practice of noticing, without judging, the bodily sensations and thoughts that are arising now. It comes from Buddhist practice and is also taught in hospitals and schools as an eight-week course.</aside>
+[*] Mindfulness: The practice of noticing, without judging, the bodily sensations and thoughts that are arising now. It comes from Buddhist practice and is also taught in hospitals and schools as an eight-week course.
 
 Set against the devices of Chapter II, year-end recaps and timelines look like tools that take over what the remembering self does: gathering past time, evaluating it and attaching meaning. The episodic life Strawson describes is closer to the experiencing self. This correspondence is the author's interpretation, and none of the literature read here says that the two concepts coincide exactly.
 
@@ -530,9 +532,9 @@ Read together, these studies suggest that the harm comes less from happiness its
 
 ### 2. The Promise of Happiness
 
-The feminist theorist Sara Ahmed's The Promise of Happiness treats the same problem as cultural criticism. Ahmed held that happiness circulates in society in the form of a promise: that it comes to those who get close to certain objects. When objects such as family or marriage settle into place as "happy objects," being happy before them becomes a duty.[^26] The "feminist killjoy" in the book's chapter titles is the name for someone who breaks that duty.
+The feminist theorist Sara Ahmed's The Promise of Happiness treats the same problem as cultural criticism. Ahmed held that happiness circulates in society in the form of a promise: that it comes to those who get close to certain objects. When objects such as family or marriage settle into place as "happy objects," being happy before them becomes a duty.[^26] The "feminist killjoy*" in the book's chapter titles is the name for someone who breaks that duty.
 
-<aside class="term"><b>Killjoy</b> A person who spoils a cheerful mood. Ahmed called "feminist killjoys" those who are blamed for ruining the atmosphere by speaking of inequality or discomfort in a setting where everyone is assumed to be happy.</aside>
+[*] Killjoy: A person who spoils a cheerful mood. Ahmed called "feminist killjoys" those who are blamed for ruining the atmosphere by speaking of inequality or discomfort in a setting where everyone is assumed to be happy.
 
 This discussion connects with the god-saeng of Chapter II. What god-saeng promises is that living diligently will make life better, and a day that fails to keep the promise is read as a person's laziness. The pressure of self-monitoring and performance reported by Song and colleagues can be read as the point at which a promise turns into a duty.[^8]
 
@@ -556,9 +558,9 @@ Chapter IV located the trouble with happiness less in the state itself than in a
 
 ### 1. Movement and Activity
 
-In Book Θ, chapter 6 of the Metaphysics, the ancient Greek philosopher Aristotle divided actions into two kinds. One kind, like losing weight or building a house, is complete only when it reaches its end. He called this movement (kinesis) and judged it incomplete, since while one is walking one has not yet arrived and while one is building one has not yet finished. The other kind is complete the moment it is done. Seeing and thinking are things one has already done while one is doing them. Aristotle placed living well and being happy on this side too, and he called it activity (energeia).[^30]
+In Book Θ, chapter 6 of the Metaphysics, the ancient Greek philosopher Aristotle divided actions into two kinds. One kind, like losing weight or building a house, is complete only when it reaches its end. He called this movement (kinesis) and judged it incomplete, since while one is walking one has not yet arrived and while one is building one has not yet finished. The other kind is complete the moment it is done. Seeing and thinking are things one has already done while one is doing them. Aristotle placed living well and being happy on this side too, and he called it activity* (energeia).[^30]
 
-<aside class="term"><b>Movement (kinesis) and activity (energeia)</b> Two terms with which Aristotle divided actions. Movement is a process that ends on arrival, and is unfinished until it arrives. Activity is an action that is already complete while it is being done. Building a house is movement, and looking at a house is activity.</aside>
+[*] Movement (kinesis) and activity (energeia): Two terms with which Aristotle divided actions. Movement is a process that ends on arrival, and is unfinished until it arrives. Activity is an action that is already complete while it is being done. Building a house is movement, and looking at a house is activity.
 
 This distinction lets the problem of Chapter IV be read again. It is notable that Aristotle put happiness on the side of activity. For him happiness is something already being accomplished while one lives, more than a prize gained at the end. Chasing happiness then means converting activity into the structure of movement. A year-end recap converts the activity of listening into arrival indicators such as minutes and rankings, and god-saeng recasts the activity of a day as movement toward goal achievement. This correspondence is the author's interpretation, and it does not mean that Aristotle foresaw such devices.
 
@@ -568,19 +570,19 @@ The idea that action itself gives fulfillment led, in modern psychology, to rese
 
 <aside class="term"><b>Flow</b> The name Csikszentmihalyi gave to the state of being so absorbed in what one is doing that one loses track of time.</aside>
 
-<aside class="term"><b>Experience sampling</b> A method of sending participants an alert at random times to ask what they are doing and how they feel at that moment. Unlike a survey answered by recalling afterward, it is thought to have less distortion from memory.</aside>
-
 The Hungarian-born American psychologist Mihaly Csikszentmihalyi explained in Flow (1990) that people report their best experiences when goals are clear, feedback on what they are doing comes at once, and the difficulty of the task is balanced with their skill, and that self-consciousness diminishes at such times.[^31] In terms of the previous chapter, the self that composes and evaluates the story falls quiet.
 
-A 1989 study by Csikszentmihalyi and LeFevre contains an interesting mismatch. The researchers followed 78 adult workers for a week with experience sampling, asking what they were doing and how they felt. The quality of experience depended more on whether a person was in flow than on whether they were working or at leisure, and flow was reported far more often at work than at leisure. Yet participants said they were more motivated at leisure than at work.[^32] The result can be read to mean that people experience the fulfillment action gives, while saying which times are good according to beliefs they hold separately. The mismatch between the experiencing self and the remembering, evaluating self appears here too. This is the author's interpretation and not the authors' own explanation.
+A 1989 study by Csikszentmihalyi and LeFevre contains an interesting mismatch. The researchers followed 78 adult workers for a week with experience sampling*, asking what they were doing and how they felt. The quality of experience depended more on whether a person was in flow than on whether they were working or at leisure, and flow was reported far more often at work than at leisure. Yet participants said they were more motivated at leisure than at work.[^32] The result can be read to mean that people experience the fulfillment action gives, while saying which times are good according to beliefs they hold separately. The mismatch between the experiencing self and the remembering, evaluating self appears here too. This is the author's interpretation and not the authors' own explanation.
+
+[*] Experience sampling: A method of sending participants an alert at random times to ask what they are doing and how they feel at that moment. Unlike a survey answered by recalling afterward, it is thought to have less distortion from memory.
 
 Matthew Killingsworth and Daniel Gilbert, psychologists at Harvard, used a smartphone app in 2010 to ask 2,250 adults at random times what they were doing, what they were thinking and how happy they were. In 46.9 percent of the sampled moments people's thoughts had left what they were doing, and they were generally less happy at those times.[^33] According to the researchers' account as reported in the press, what activity people were doing explained about 5 percent of differences in happiness, while whether the mind stayed on the task explained more than 10 percent.[^34] The study cannot establish causation, and one cannot conclude that staying in the present produces happiness. Still, the observation that the degree to which attention stays on the present action moves together with happiness points in the same direction as this essay's argument.
 
 ### 3. Wu-wei and Cook Ding
 
-In East Asia, giving oneself to action was treated under the word wu-wei (無爲).
+In East Asia, giving oneself to action was treated under the word wu-wei* (無爲).
 
-<aside class="term"><b>Wu-wei (無爲)</b> Literally "no doing." In Daoist thought, represented by Laozi and Zhuangzi, it refers to acting without artifice, following the grain of things. It does not mean doing nothing.</aside>
+[*] Wu-wei (無爲): Literally "no doing." In Daoist thought, represented by Laozi and Zhuangzi, it refers to acting without artifice, following the grain of things. It does not mean doing nothing.
 
 Edward Slingerland, a scholar of Chinese thought, explained that in early Chinese thought the word refers to action done without effort and without obstruction, a state of ease free of self-consciousness.[^35]
 
@@ -588,9 +590,9 @@ The story of Cook Ding in the "Yangshengzhu" chapter of the Zhuangzi is the repr
 
 ### 4. The Stoics and Zen
 
-The Stoic philosopher Epictetus, of ancient Rome, opens the Enchiridion by separating what is in our power from what is not. In our power are opinion and impulse, desire and aversion, our own actions. Not in our power are the body and property, reputation and office.[^37] In section 17 he compares life to a play. Whether the play is short or long, whether the part is a poor man or a governor, our task is to act the assigned character well, and choosing the part belongs to another.[^37] Here too there is an image of a story, but writing the plot has been removed from our share. This contrasts with the narrative-self view, which makes a person the author of their own life.
+The Stoic* philosopher Epictetus, of ancient Rome, opens the Enchiridion by separating what is in our power from what is not. In our power are opinion and impulse, desire and aversion, our own actions. Not in our power are the body and property, reputation and office.[^37] In section 17 he compares life to a play. Whether the play is short or long, whether the part is a poor man or a governor, our task is to act the assigned character well, and choosing the part belongs to another.[^37] Here too there is an image of a story, but writing the plot has been removed from our share. This contrasts with the narrative-self view, which makes a person the author of their own life.
 
-<aside class="term"><b>Stoicism</b> A school of philosophy that began in Greece around the third century BCE and spread widely in Roman times. It taught people to distinguish what they can change from what they cannot, and to train themselves not to be shaken by what they cannot change. Epictetus and Marcus Aurelius are its best-known figures.</aside>
+[*] Stoicism: A school of philosophy that began in Greece around the third century BCE and spread widely in Roman times. It taught people to distinguish what they can change from what they cannot, and to train themselves not to be shaken by what they cannot change. Epictetus and Marcus Aurelius are its best-known figures.
 
 The Roman emperor Marcus Aurelius writes in Meditations 2.14 that even if one were to live three thousand years, no one loses any life other than the one they now live, nor lives any other than the one they now lose, and that a person can lose neither past nor future, since no one can be deprived of what they do not have.[^38] In this essay's terms, the thought is that the present, which belongs to no scene of an accumulating story, is the whole of life.
 
@@ -612,19 +614,19 @@ The essay calls the overlap found in Chapter V "acquiescence in action," and def
 
 There is a resemblance to the acquiescence of one who loses an election and accepts the result. The side that acquiesces acknowledges the outcome without ending its political activity. The difference is timing. Acquiescence in an election looks toward a result already reached, while acquiescence in action looks toward an action in progress.
 
-A similar structure exists in clinical psychology. Acceptance and commitment therapy, developed by the American psychologist Steven Hayes and colleagues, helps people accept painful thoughts and feelings without fighting to remove them, and continue acting in the direction they value. The therapy reduces the hardening of the self into one plot and includes practice in taking a position from which thoughts are observed.[^40]
+A similar structure exists in clinical psychology. Acceptance and commitment* therapy, developed by the American psychologist Steven Hayes and colleagues, helps people accept painful thoughts and feelings without fighting to remove them, and continue acting in the direction they value. The therapy reduces the hardening of the self into one plot and includes practice in taking a position from which thoughts are observed.[^40]
 
-<aside class="term"><b>Acceptance and commitment therapy (ACT)</b> A psychological therapy that helps people accept painful thoughts and feelings instead of struggling to get rid of them, and continue acting in a direction they care about.</aside>
+[*] Acceptance and commitment therapy (ACT): A psychological therapy that helps people accept painful thoughts and feelings instead of struggling to get rid of them, and continue acting in a direction they care about.
 
-In a meta-analysis combining 39 randomized controlled trials, the therapy did better than control conditions, with an effect size of 0.57.[^41] This evidence comes from clinical patients, so it cannot be said that the same effect holds in the everyday lives of healthy people. The essay cites the study to show that training with a structure resembling acquiescence is already being studied in clinical settings.
+In a meta-analysis* combining 39 randomized controlled trials, the therapy did better than control conditions, with an effect size of 0.57.[^41] This evidence comes from clinical patients, so it cannot be said that the same effect holds in the everyday lives of healthy people. The essay cites the study to show that training with a structure resembling acquiescence is already being studied in clinical settings.
 
-<aside class="term"><b>Meta-analysis and effect size</b> A method of combining the results of many studies on the same topic into a single figure. Effect size is the magnitude of the difference a treatment makes, and 0.2 is commonly taken as small, 0.5 as medium and 0.8 as large. A randomized controlled trial divides participants at random into those who receive a treatment and those who do not, and compares them.</aside>
+[*] Meta-analysis and effect size: A method of combining the results of many studies on the same topic into a single figure. Effect size is the magnitude of the difference a treatment makes, and 0.2 is commonly taken as small, 0.5 as medium and 0.8 as large. A randomized controlled trial divides participants at random into those who receive a treatment and those who do not, and compares them.
 
 ### 2. Distinguishing It from Resignation and Conformity
 
-Resignation tends toward stopping the action, and acquiescence tends toward continuing it. A similar difference is seen in the treatment of depression. Behavioral activation is an example.
+Resignation tends toward stopping the action, and acquiescence tends toward continuing it. A similar difference is seen in the treatment of depression. Behavioral activation* is an example.
 
-<aside class="term"><b>Behavioral activation</b> A psychological therapy that, without waiting for mood to improve, first increases activities that put a person in touch with people and surroundings. It is used in treating depression.</aside>
+[*] Behavioral activation: A psychological therapy that, without waiting for mood to improve, first increases activities that put a person in touch with people and surroundings. It is used in treating depression.
 
 Pim Cuijpers, a Dutch clinical psychologist, and colleagues combined 22 trials of individual therapy involving 819 patients in 2023 and found an effect size of 0.85, or 0.56 when only studies at low risk of bias were counted, with large differences among studies.[^42] It can be read as showing that the effect appears even when the order "mood must improve before one can act" is reversed.
 
@@ -678,9 +680,11 @@ This essay does not forbid telling stories. A person who has been through hardsh
 
 ### 6. The Conditions This Practice Assumes
 
-These five conditions have a premise: that one can decide part of one's day for oneself. For someone whose day is filled with care and labor, doing a set action at a set time is hard to begin with. In this respect the practice in this essay can be read as addressed to people who have some time and attention of their own to spend, and it is offered with that limit acknowledged. It remains open, however, that care and labor themselves may become objects of acquiescence, since washing dishes and doing laundry are already actions that meet the conditions for flow. This possibility has not been directly confirmed in the literature read here.
+These five conditions have a premise: that one can decide part of one's day for oneself. For someone whose day is filled with care and labor, doing a set action at a set time is hard to begin with. In this respect the practice in this essay can be read as addressed to people who have some time and attention of their own to spend, and it is offered with that limit acknowledged. It remains open, however, that care and labor themselves may become objects of acquiescence, since washing dishes and doing laundry are already actions that meet the conditions for flow. This possibility remains a hypothesis that research on care and labor settings would have to support. The next chapter gathers the argument and returns to the opening question.
 
 ## VIII. Conclusion
+
+> [Question] In an everyday life that demands stories, is a day without narrativity possible, and how can it be practiced?
 
 The essay read the question of whether a day without narrativity is possible, in an everyday life that demands stories, through three questions.
 
