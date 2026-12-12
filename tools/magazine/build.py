@@ -24,13 +24,28 @@ WM_SYMBOL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wm_sy
 
 def esc(s): return html.escape(s, quote=True)
 def bi(en, ko): return f'<span class="en">{en}</span><span class="ko">{ko}</span>'
+def issue_parts(fm, lang):
+    n = re.sub(r'\D', '', str(fm.get('title_en', '') or '')) or '0'
+    t = g(fm, 'name', lang) or g(fm, 'theme', lang) or ''
+    main, _, sub = t.partition(';')
+    return int(n), main.strip(), sub.strip()
+
 def issue_name(fm, lang):
-    n = re.sub(r'\D', '', str(fm.get('title_en', '') or '')) or ''
-    n = int(n) if n else 0
-    t = g(fm, 'name', lang) or g(fm, 'theme', lang)
+    """짧은 표기(바이라인·티커·head): 앞부분만"""
+    n, m, _ = issue_parts(fm, lang)
     if lang == 'ko':
-        return f'{n}호 〈{t}〉' if t else f'{n}호'
-    return f'Issue {n:02d} “{t}”' if t else f'Issue {n:02d}'
+        return f'{n}호 〈{m}〉' if m else f'{n}호'
+    return f'Issue {n:02d} “{m}”' if m else f'Issue {n:02d}'
+
+def issue_html(fm, lang):
+    n, m, sub = issue_parts(fm, lang)
+    h = esc(issue_name(fm, lang))
+    if sub: h += f'<small class="isub">{esc(sub)}</small>'
+    return h
+
+def ihd(fm):
+    KO_HD.update(' '.join(issue_parts(fm, 'ko')[1:]) + issue_name(fm, 'ko'))
+    return bi(issue_html(fm, 'en'), issue_html(fm, 'ko'))
 
 def hd(en, ko):
     KO_HD.update(ko)
@@ -426,7 +441,7 @@ def ticker_html(issues):
     if not issues: return ''
     iss = issues[0]; fm = iss['fm']
     items = [('<b>.web</b>wobble', '<b>.web</b>wobble'), (f"No.{int(iss['num']):02d} {fm.get('date', '')}", f"{int(iss['num']):02d}호 {fm.get('date', '')}")]
-    items += [(esc(g(fm, 'theme', 'en')), esc(g(fm, 'theme', 'ko')))] if g(fm, 'theme', 'en') else []
+    items += [(esc(issue_name(fm, 'en')), esc(issue_name(fm, 'ko')))]
     for a in iss['arts']:
         items.append((esc(art_cover(a, 'en')), esc(art_cover(a, 'ko'))))
     one = ''.join(f'<span>{bi(a, b)}</span><i>/</i>' for a, b in items)
@@ -503,12 +518,10 @@ def cover_card(B, issue, href):
     fm = issue['fm']
     color = fm.get('color', '#EB4A2D')
     ink = '#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'
-    te, tk = g(fm, 'theme', 'en') or g(fm, 'title', 'en'), g(fm, 'theme', 'ko') or g(fm, 'title', 'ko')
-    KO_HD.update(tk)
     lines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(art_cover(a, "en")), esc(art_cover(a, "ko")))}</li>' for i, a in enumerate(issue['arts'][:6], 1))
     img = f'<img class="ic-art" src="{B}issues/{issue["num"]}/files/{fm["cover_image"]}" alt="">' if fm.get('cover_image') else ''
     return f'''<a class="icover" href="{href}" aria-label="Issue {int(issue['num']):02d}" style="background:{color};color:{ink}"><div class="ic-top"><span class="ic-mast wm">{WM}</span><span class="ic-no">No.{int(issue['num']):02d}<br>{esc(fm.get('date', ''))}</span></div>
-<div class="ic-theme hdf">{bi(esc(te), esc(tk))}</div>{img}<ul class="ic-lines">{lines}</ul><div class="ic-foot"><span>.webwobble</span><span>{bi('Issue', '호')} {int(issue['num']):02d}</span></div></a>'''
+<div class="ic-theme hdf">{ihd(fm)}</div>{img}<ul class="ic-lines">{lines}</ul><div class="ic-foot"><span>.webwobble</span><span>{bi('Issue', '호')} {int(issue['num']):02d}</span></div></a>'''
 
 
 def fix(s, B):
@@ -526,7 +539,7 @@ def past_issues(old, B):
     if not old: return ''
     lines = ''.join(
         f'<a class="row" href="{B}issues/{i["num"]}/"><span class="n">{int(i["num"]):02d}</span>'
-        f'<span class="t hdf">{hd(issue_name(i["fm"], "en"), issue_name(i["fm"], "ko"))}</span>'
+        f'<span class="t hdf">{ihd(i["fm"])}</span>'
         f'<span class="d">{bi(esc(g(i["fm"], "lede", "en")), esc(g(i["fm"], "lede", "ko")))}</span>'
         f'<span class="g">{esc(i["fm"].get("date", ""))}</span><span class="ar">→</span></a>' for i in old)
     return f'<section class="sec"><div class="in"><div class="kick">{bi("Back issues", "지난 호")}</div><div class="ix">{lines}</div></div></section>'
@@ -551,7 +564,7 @@ def page_home(issues, B=''):
     alltags = fm.get('tags') or ' / '.join(a['fm'].get('tags', '') for a in iss['arts'] if a['fm'].get('tags'))
     body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}<section class="cover2"><div class="in">{cover_card(B, iss, base)}
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue', '호')} {int(iss['num']):02d}</span><span class="chip">{bi(esc(de), esc(dk))}</span></div>
-<h1 class="hdf">{hd(issue_name(fm, 'en'), issue_name(fm, 'ko'))}</h1>
+<h1 class="hdf">{ihd(fm)}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
 <a class="btn" href="{base}">{bi('Read the issue', '이번 호 읽기')} →</a></div></div></section>
 <section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section>{past_issues(issues[1:], B)}</main>{foot(B)}'''
@@ -566,8 +579,8 @@ def page_archive(issues, B='../'):
             fm = i['fm']
             de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
             items += f'''<a class="iss" href="{B}issues/{i['num']}/"><div class="cvr" style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(g(fm, 'theme', 'en')), esc(g(fm, 'theme', 'ko')))}</em></div>
-<div class="tx"><div class="kick">{bi(esc(de), esc(dk))}</div><h2 class="hdf">{hd(issue_name(fm, 'en'), issue_name(fm, 'ko'))}</h2>
-<p>{bi(esc(g(fm, 'desc', 'en')), esc(g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
+<div class="tx"><div class="kick">{bi(esc(de), esc(dk))}</div><h2 class="hdf">{ihd(fm)}</h2>
+<p>{bi(esc(g(fm, 'lede', 'en') or g(fm, 'desc', 'en')), esc(g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
     else:
         items = f'<div class="empty"><p class="first">{bi("No issue has been published yet.", "아직 나온 호가 없다.")}</p></div>'
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('Issues', '호 목록')}</h1></div></section>
@@ -585,9 +598,9 @@ def printlink(issue, B):
 
 def page_issue(issue, B='../../'):
     fm = issue['fm']
-    h = head(B, issue_name(fm, 'en'), issue_name(fm, 'ko'), g(fm, 'desc', 'en') or g(fm, 'lede', 'en'), g(fm, 'desc', 'ko') or g(fm, 'lede', 'ko'))
+    h = head(B, issue_name(fm, 'en'), issue_name(fm, 'ko'), g(fm, 'lede', 'en') or g(fm, 'desc', 'en'), g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko'))
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{hd(issue_name(fm, 'en'), issue_name(fm, 'ko'))}</h1>
+    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{ihd(fm)}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>{printlink(issue, B)}</div></section>
 <section class="sec"><div class="in">{rows(issue, '')}</div></section></main>{foot(B)}'''
     return fix(h + body, B)

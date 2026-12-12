@@ -61,3 +61,7 @@ CSS = '''
 .plate-in svg{overflow:visible}
 .art-plate figcaption{font:.78rem/1.6 Galmuri11,monospace;margin-top:.6rem}
 '''
+
+CSS += """
+.isub{display:block;font-size:.5em;line-height:1.35;font-weight:400;letter-spacing:0;margin-top:.45em;opacity:.85}
+"""
