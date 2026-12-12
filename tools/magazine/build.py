@@ -293,6 +293,7 @@ def ticker_html(issues):
 def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
+<div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
 {TICK}<div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
@@ -461,6 +462,7 @@ def page_about(B='../'):
 <section class="sec"><div class="in prose">
 <p class="first">{bi('.webwobble is a magazine. Each issue has one theme.', '.webwobble은 매거진이다. 한 호에 주제가 하나 있다.')}</p>
 <p>{bi('Every page has an English and a Korean version. The button at the top right switches between them.', '모든 페이지에 영어판과 한국어판이 있다. 오른쪽 위 버튼으로 바꾼다.')}</p>
+<p>{bi('Editor: @yhk', '에디터: @yhk')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
 <p>{bi('The masthead and labels are set in the bitmap font Galmuri. Headlines are set in Unbounded, Inter Tight and Noto Sans KR. English body text is set in Source Serif 4 and Korean body text in Chosunilbo Myeongjo, with Noto Serif KR as the fallback. All except Chosunilbo Myeongjo are under the SIL Open Font License 1.1.', '제호와 표지 글자는 비트맵 글꼴 갈무리로 짠다. 제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 영문 본문은 Source Serif 4로, 한글 본문은 조선일보명조로 짜고 빠진 글자는 Noto Serif KR로 채운다. 조선일보명조를 뺀 글꼴은 SIL Open Font License 1.1을 따른다.')}</p>
