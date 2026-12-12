@@ -325,3 +325,14 @@ CSS += '.op .oi{margin:0 0 4mm}\n.toc.R li.ta1{padding:3mm 0 2.6mm}\n.toc.R .toc
 # colour grounds keep text well inside (adviser: columns and text too tight on tinted pages)
 CSS += '.bhead .osum{grid-template-columns:18mm 1fr;gap:0 6mm}\n.bhead .odek,.bhead .osum p{max-width:none}\n'
 CSS += '.c-list{width:64mm;font:7.4pt/1.45 Px;padding:4mm 5mm}\n.c-list li{margin:0 0 .9mm}\n'
+
+
+def quote_visual(quote, i, title):
+    """Left page of an opener spread that has no drawing: the article's own cover line (or its research question), set large.
+    No fixed height; it sits at the optical centre of the page so the spread keeps a visual on both sides."""
+    q = re.sub(r'\s+', ' ', quote or '').strip()
+    if not q: return ''
+    size = 24 if len(q) < 60 else 17
+    return (f'<div style="left:22mm;right:34mm;top:96mm;border-top:2.4pt solid {O}"></div>'
+            f'<div style="left:22mm;right:34mm;top:104mm;font:400 {size}pt/1.65 Mj;word-break:keep-all">{esc(q)}</div>'
+            f'<div class="ds-cap" style="left:22mm;bottom:15mm"><b style="color:{O}">{i:02d}</b> {esc(title)}</div>')

@@ -38,7 +38,9 @@ def article_chapters(a):
     """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
     h = B.notes(B.rq(glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables']))), 'ko')
     # numbers are atomic: justification may not open gaps between their digits
-    h = re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', h)
+    # (not inside <svg>: an HTML <span> there ends the svg for the parser and every shape after it is lost)
+    _nb = lambda t: re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', t)
+    h = ''.join(seg if seg.startswith('<svg') else _nb(seg) for seg in re.split(r'(<svg\b.*?</svg>)', h, flags=re.S))
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = B.space_cards(h)
     h = B.charts.reform(h, a['slug'])
@@ -194,7 +196,7 @@ def build_html(iss, pages):
         if q_r:
             mid += f'<div class="osum" style="margin-top:6mm"><span class="slab">요약</span><p>{esc(summ)}</p></div>'
         dob = f"""
-<section class="full L dob" data-fill="{i - 1}">{P.spread_visual(a['slug'], a, i, 'L', ctx)}</section>
+<section class="full L dob" data-fill="{i - 1}">{P.spread_visual(a['slug'], a, i, 'L', ctx) or P.quote_visual(quote, i, title)}</section>
 <section class="full opener-r">{vis_r}<div class="dr"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>{mid}</div></section>"""
         endp = ''
         if i in FILL:  # article would end on an even page: its drawing, whole, closes it on the odd page
@@ -924,7 +926,7 @@ def make_frontis(work):
 
 
 BRK = set()  # chapters (article, k) whose head would sit low on a page: start them on a new page instead
-LOW_HEAD_MM = 125  # a chapter label lower than this (from the page bottom, incl. bleed) leaves too little room under the head
+LOW_HEAD_MM = 88  # a chapter label lower than this (from the page bottom, incl. bleed) leaves too little room under the head
 
 
 def low_heads(pdf, iss, found):
@@ -1055,6 +1057,8 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
     w.add_metadata({'/Title': title, '/Author': '.webwobble', '/Creator': 'tools/magazine/print.py', '/Producer': '.webwobble',
                     '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
     for pg in w.pages: pg.compress_content_streams()
+    from pypdf.generic import NameObject as _N
+    w._root_object[_N('/PageLayout')] = _N('/TwoPageRight')  # viewers open as spreads: page 1 (cover) alone, 2-3, 4-5 ...
     with open(pdf_out, 'wb') as f: w.write(f)
     marks_out = pdf_out.replace('.pdf', '-marks.pdf')
     from pypdf import PageObject, Transformation
@@ -1086,6 +1090,7 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
         pg.mediabox = pg.trimbox; pg.cropbox = pg.trimbox
         s.add_page(pg)
     s.add_metadata({'/Title': title + ' (screen)', '/Author': '.webwobble', '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
+    s._root_object[_N('/PageLayout')] = _N('/TwoPageRight')
     with open(screen_out, 'wb') as f: s.write(f)
 
 

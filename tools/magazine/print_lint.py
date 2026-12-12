@@ -52,8 +52,9 @@ def check(pdf):
                     pass
                 for i in range(len(L) - 1):
                     l, nx = L[i], L[i + 1]
+                    # a line that is only punctuation is a period or comma glyph split off by a font change, not a line of its own
                     toks = [t for t in l['text'].replace('.', ' ').replace(',', ' ').split() if t.strip('[]()0123456789')]
-                    if (nx['top'] - l['top']) > pitch * 1.2 and not bold(l) and (l['x1'] - l['x0']) < width * .16 and len(toks) <= 1 and i > 0 and l['size'] >= 9:
+                    if (nx['top'] - l['top']) > pitch * 1.2 and not bold(l) and (l['x1'] - l['x0']) < width * .16 and len(toks) == 1 and i > 0 and l['size'] >= 9:
                         bad.append((pi, ci + 1, '문단 끝 줄이 한두 단어(런트)', l['text'][:30]))
     return bad, n
 
