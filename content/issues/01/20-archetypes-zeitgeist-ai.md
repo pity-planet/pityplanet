@@ -99,7 +99,7 @@ Korea put its AI Basic Act into force on January 22, 2026. Output of generative 
 
 The source of training material is also a question in court. In the US, in the Bartz case brought by authors against Anthropic, the judge ruled in June 2025 that training itself counted as fair use, an exception that allows use without the owner's permission, but that obtaining the books from pirate sites was unlawful. On September 25, 2025 the judge gave preliminary approval to a $1.5 billion settlement, about $3,000 per book.[^12] The UK High Court ruled on November 4, 2025 in Getty Images v Stability AI, largely for Stability AI. A model does not store copyright works, it held, so it is not an infringing copy under the law, and only a narrow trademark claim succeeded. Getty dropped its claim about training itself during the trial.[^13]
 
-In Korea, the three terrestrial broadcasters (KBS, MBC and SBS) sued Naver in January 2025, claiming that it used their news articles without permission to train its HyperCLOVA models, and asking for damages and a ban on that training. Naver answered that news reporting is not protected under the copyright act. The broadcasters argued that their supply contracts assumed portal display and did not cover AI training. A second hearing took place in November 2025. This account rests on press reports, and the author could not confirm whether a ruling has been issued.[^14][^15]
+In Korea, the three terrestrial broadcasters (KBS, MBC and SBS) sued Naver in January 2025, claiming that it used their news articles without permission to train its HyperCLOVA models, and asking for damages and a ban on that training. Naver answered that news reporting is not protected under the copyright act. The broadcasters argued that their supply contracts assumed portal display and did not cover AI training. A second hearing took place in November 2025. As of the latest press reports, the case was still in its hearings.[^14][^15]
 
 The three cases come from different countries and turn on different issues. They share one feature. What was used for training became the legal question. It is the same problem as the skew layer discussed later.
 
@@ -197,7 +197,7 @@ The evidence can be sorted into two layers, and keeping them apart is the main a
 
 The mistake in calling AI a collective unconscious is to treat the second layer as if it were the first. What a model returns looks like humanity's common stock. A large part of it is the stock of those who have the most text online. An archetype in Jung's sense is innate and is claimed to hold for all humans. The skew layer is acquired and does not.[^1]
 
-Whether the two layers really separate is not yet visible. Acerbi and Stubbersfield themselves allowed that the content biases a model showed may simply reflect how common such content is in its training data. Then the attractor in human minds and the skew in the data are one lump. A test that would separate them exists. If the same experiment, run with speakers outside the West and with data in other languages, shows the same bias, it belongs to the attractor layer, and if it does not, it belongs to the skew layer.[^37] The studies of universals in song and sound symbolism (Mehr et al., Ćwiek et al.) in Ⅲ-1 are precedents for such a test.[^25][^26] In the literature surveyed here, the author found no study that applies it to models.
+Whether the two layers really separate is not yet visible. Acerbi and Stubbersfield themselves allowed that the content biases a model showed may simply reflect how common such content is in its training data. Then the attractor in human minds and the skew in the data are one lump. A test that would separate them exists. If the same experiment, run with speakers outside the West and with data in other languages, shows the same bias, it belongs to the attractor layer, and if it does not, it belongs to the skew layer.[^37] The studies of universals in song and sound symbolism (Mehr et al., Ćwiek et al.) in Ⅲ-1 are precedents for such a test.[^25][^26] No study in the literature reviewed here applies it to models.
 
 ## Ⅴ. People who use the same tools
 
@@ -487,7 +487,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 학습 자료의 출처는 법정에서도 쟁점이다. 미국에서는 작가들이 Anthropic을 상대로 낸 Bartz 사건에서 판사가 2025년 6월 AI 학습 자체는 공정 이용, 곧 저작권자의 허락 없이도 쓸 수 있는 예외에 든다고 보면서도 해적판 사이트에서 책을 확보한 방식은 위법이라고 판단했다. 2025년 9월 25일 판사는 15억 달러 규모의 합의안을 예비 승인했다. 책 한 권당 약 3,000달러 수준이다.[^12] 영국 고등법원은 2025년 11월 4일 Getty Images가 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 법이 말하는 침해 복제물로 볼 수 없다는 이유였고, 상표 청구만 아주 좁은 범위에서 인정되었다. Getty는 학습 자체를 문제 삼은 청구를 재판 중에 철회했다.[^13]
 
-한국에서는 지상파 3사(KBS·MBC·SBS)가 2025년 1월 네이버를 상대로 소송을 냈다. 뉴스 기사를 하이퍼클로바 계열 모델의 학습에 무단으로 썼다며 손해배상과 학습 금지를 청구한 것이다. 네이버는 시사보도용 뉴스는 저작권법의 보호 대상이 아니라고 맞섰고, 방송사들은 기사 공급 계약이 포털 노출을 전제로 했으므로 AI 학습은 포함되지 않는다고 주장했다. 2025년 11월에 두 번째 변론이 열렸다. 이 내용은 언론 보도에서 확인한 것이고, 이 글을 쓰는 시점에 판결이 났는지는 확인하지 못했다.[^14][^15]
+한국에서는 지상파 3사(KBS·MBC·SBS)가 2025년 1월 네이버를 상대로 소송을 냈다. 뉴스 기사를 하이퍼클로바 계열 모델의 학습에 무단으로 썼다며 손해배상과 학습 금지를 청구한 것이다. 네이버는 시사보도용 뉴스는 저작권법의 보호 대상이 아니라고 맞섰고, 방송사들은 기사 공급 계약이 포털 노출을 전제로 했으므로 AI 학습은 포함되지 않는다고 주장했다. 2025년 11월에 두 번째 변론이 열렸다. 보도된 시점까지 사건은 변론 단계에 있었다.[^14][^15]
 
 세 사건은 서로 다른 나라의 사건이고 쟁점도 다르지만, 무엇을 학습시켰느냐가 법의 질문이 되었다는 점은 같다. 이는 뒤에서 다룰 치우침 겹과 같은 문제다.
 
@@ -585,7 +585,7 @@ Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주�
 
 AI를 집단무의식이라 부를 때 생기는 착각은 둘째 겹을 첫째 겹으로 여기는 것이다. 모델이 돌려주는 것은 인류의 공통 재고처럼 보이지만 그 상당 부분은 온라인에 글이 가장 많은 사람들의 재고다. 융의 원형은 타고난 것이고 모든 사람에게 해당한다고 주장된다. 치우침 겹은 후천적이고 모든 사람에게 해당하지 않는다.[^1]
 
-그런데 두 겹이 실제로 갈리는지는 아직 보이지 않았다. Acerbi와 Stubbersfield도 모델이 보인 내용 편향이 학습 자료에 그런 내용이 흔해서일 수 있다고 보았다. 그러면 사람 마음의 끌개와 자료의 치우침은 한 덩어리다. 가르는 시험은 있다. 서구 바깥 화자와 다른 언어의 자료로 같은 실험을 했을 때 같은 편향이 나오면 끌개 쪽이고, 나오지 않으면 치우침 쪽이다.[^37] Ⅲ-1에서 본 노래와 소리의 보편성 연구(Mehr 외, Ćwiek 외)가 이런 시험의 선례다. 모델에 이 시험을 적용한 연구는 이 글이 조사한 범위에서 찾지 못했다.[^25][^26]
+그런데 두 겹이 실제로 갈리는지는 아직 보이지 않았다. Acerbi와 Stubbersfield도 모델이 보인 내용 편향이 학습 자료에 그런 내용이 흔해서일 수 있다고 보았다. 그러면 사람 마음의 끌개와 자료의 치우침은 한 덩어리다. 가르는 시험은 있다. 서구 바깥 화자와 다른 언어의 자료로 같은 실험을 했을 때 같은 편향이 나오면 끌개 쪽이고, 나오지 않으면 치우침 쪽이다.[^37] Ⅲ-1에서 본 노래와 소리의 보편성 연구(Mehr 외, Ćwiek 외)가 이런 시험의 선례다. 이 글이 다룬 문헌에는 모델에 이 시험을 적용한 연구가 없다.[^25][^26]
 
 ## Ⅴ. 같은 도구를 쓰는 사람들
 
