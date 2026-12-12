@@ -60,6 +60,22 @@ def ascii_print(cols, rows, seed, motif='', fill=''):
     return f'<div class="asc" style="font-size:{fs:.3f}mm;height:{rows * .917 * fs:.2f}mm">{blk}</div>'
 
 
+ART_ROWS = 24
+
+
+def ascii_slice(a, n, total, i):
+    """Chapter head strip: chapter n of total shows the n-th horizontal slice of the article's opener drawing,
+    so the chapter heads, read in order, reassemble that drawing."""
+    if not B.asciiart.has(a['slug']) or total < 1: return ''
+    html_ = B.asciiart.art(a['slug'], 104, ART_ROWS, B.asciiart.words(a['fm'].get('tags', '')), 40 + i)
+    lines = html.unescape(re.search(r'<pre[^>]*>(.*?)</pre>', html_, re.S).group(1)).split('\n')
+    lines += [''] * (ART_ROWS - len(lines))
+    step = -(-ART_ROWS // total)
+    part = lines[(n - 1) * step:n * step] or ['']
+    fs = TXT_W / (104 * .5)
+    return f'<span class="cha" style="font-size:{fs:.3f}mm"><pre>{esc(chr(10).join(part))}</pre></span>'
+
+
 def date_dots(s): return s.replace('-', '.')
 
 
@@ -100,16 +116,19 @@ def build_html(iss, pages):
 @page a{i}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
 '''
         sect = ''
+        nrom = sum(1 for c in chs if c['roman'])
         for k, c in enumerate(chs, 1):
             num_html = f'<span class="num">{c["roman"]}</span>' if c['roman'] else ''
-            sect += f'''<h2 class="ch{'' if c['roman'] else ' plain'}"><span class="cl">{c["label"]}</span>{num_html}<span class="cht">{esc(c["name"])}</span></h2>{c["html"]}'''
+            lab = f'{c["label"]} / {nrom:02d}' if c['roman'] else c['label']
+            strip = ascii_slice(a, c['n'], nrom, i) if c['roman'] else ''
+            sect += f'''<h2 class="ch{'' if c['roman'] else ' plain'}"><span class="cl">{lab}</span>{num_html}<span class="cht">{esc(c["name"])}</span>{strip}</h2>{c["html"]}'''
         sect = f'<section class="abody" style="page:a{i}">{sect}</section>'
         exc = f.get('excerpt_ko', '')
         pull = f'<blockquote class="opull">{esc(exc)}</blockquote>' + (f'<p class="ocap">{esc(f.get("caption_ko", ""))}</p>' if f.get('caption_ko') else '') if exc else ''
         body.append(f'''
 <section class="opener">
   <div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>
-  {ascii_print(104, 22, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}
+  {ascii_print(104, ART_ROWS, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}
   <p class="acap">{esc(B.asciiart.CAPTIONS.get(a['slug'], ('', ''))[1])}</p>
   <div class="omid">
     <h1>{esc(title)}</h1>
@@ -257,6 +276,13 @@ i{font-style:normal}
 .ch .num{flex:none;width:32mm;text-align:center;font:700 48pt/1 Px;padding:7mm 0 2.5mm;border-right:1.4pt solid #F7F3EA}
 .ch .cht{font:700 24pt/1.25 Px;padding:6mm 6mm 3mm 0;text-wrap:balance}
 .ch.plain .cht{padding-left:6mm}
+.abody h2.ch{flex-wrap:wrap;background:none;color:#000;border-top:2.4pt solid #000;min-height:0}
+.ch .cl{position:static;order:0;flex:0 0 100%;padding:1.6mm 0 0;font:700 7.5pt/1 Px;letter-spacing:.06em;color:#000}
+.ch .num{order:1;width:30mm;height:26mm;display:flex;align-items:center;justify-content:center;padding:0;margin:2mm 0 0;background:#000;color:#fff;border:0;font:700 44pt/1 Px}
+.ch .cht{order:2;flex:1;padding:3mm 0 0;font:700 22pt/1.22 Px;color:#000}
+.ch.plain .cht{padding-left:0}
+.ch .cha{order:3;flex:0 0 100%;display:block;margin:2.4mm 0 0;padding:1.2mm 0 1.6mm;border-top:.5pt solid #000;border-bottom:.5pt solid #000;overflow:hidden}
+.ch .cha pre{margin:0;font-family:PxM;font-size:1em;line-height:.917;white-space:pre;color:#000}
 .abody h3{font:700 10.4pt/1.45 Px;margin:1.5em 0 .55em;padding-top:1.8mm;border-top:.7pt solid #000;break-after:avoid;break-inside:avoid;page-break-after:avoid}
 .abody h3:first-of-type{margin-top:.2em}
 .opull{margin:0;border:0;padding:3mm 0 3mm 0;font:700 15pt/1.5 Px;text-wrap:balance}
