@@ -1,0 +1,427 @@
+#!/usr/bin/env python3
+"""Print edition builder for .webwobble.
+
+Reads the same manuscripts as build.py (content/issues/NN/*.md, Korean text) and writes
+  print/webwobble-NN.pdf         print file: 216x281 mm with 3 mm bleed (trim 210x275 mm, TrimBox set)
+  print/webwobble-NN-screen.pdf  same pages cut to the trim size, for reading on screen
+Usage: python3 tools/magazine/print.py [issue-number]
+Needs: markdown fonttools brotli numpy pillow pypdf playwright (with chromium).
+"""
+import html, os, re, shutil, sys, tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import build as B  # noqa: E402
+import markdown  # noqa: E402
+
+ROOT = B.ROOT
+SRC = os.path.join(HERE, 'fonts-src')
+OUT = os.path.join(ROOT, 'print')
+MM = 72 / 25.4
+BLEED = 3
+TXT_W = 168  # mm, text block width
+esc = B.esc
+
+
+# ------------------------------------------------------------------ text
+def article_html(a, n):
+    """Korean markdown -> print html. Chapters become numbered bands, tables and captions stay together."""
+    text = a['ko']
+    h = markdown.markdown(text, extensions=['sane_lists', 'tables'])
+
+    def chapter(m):
+        t = m.group(1)
+        rm = re.match(r'([Ⅰ-Ⅻ])\.\s*(.*)', t, re.S)
+        if rm:
+            return f'<h2 class="ch"><span class="num">{ord(rm.group(1)) - 0x215F:02d}</span><span class="cht">{rm.group(2)}</span></h2>'
+        return f'<h2 class="ch plain"><span class="cht">{t}</span></h2>'
+    h = re.sub(r'<h2>(.*?)</h2>', chapter, h)
+    h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
+    # caption + table travel as one block
+    h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
+    # reference list in smaller type
+    parts = re.split(r'(<h2 class="ch plain">.*?</h2>)', h, maxsplit=1, flags=re.S)
+    if len(parts) == 3 and re.search(r'참고문헌', parts[1]):
+        h = parts[0] + parts[1] + '<div class="refs">' + parts[2] + '</div>'
+    # local images -> absolute files
+    d = os.path.join(CONTENT_DIR[0], 'files')
+    h = re.sub(r'(<img [^>]*src=")(?!https?:|/|data:|file:)([^"]+)"', lambda m: f'{m.group(1)}file://{os.path.join(d, m.group(2))}"', h)
+    return h
+
+
+CONTENT_DIR = ['']
+
+
+def ascii_print(cols, rows, seed):
+    """B.ascii_block scaled to the text width (mono font advance is 0.5 em)."""
+    fs = TXT_W / (cols * .5)  # mm per em
+    blk = B.ascii_block(cols, rows, seed)
+    return f'<div class="asc" style="font-size:{fs:.3f}mm;height:{rows * .917 * fs:.2f}mm">{blk}</div>'
+
+
+def date_dots(s): return s.replace('-', '.')
+
+
+def tags_p(tags):
+    items = [t.strip() for t in (tags or '').split('/') if t.strip()]
+    return '<p class="tg">' + ' <i>/</i> '.join(esc(t) for t in items) + '</p>' if items else ''
+
+
+# ------------------------------------------------------------------ pages
+def build_html(iss, pages):
+    fm = iss['fm']; num = iss['num']
+    theme = fm.get('theme_ko', ''); theme_en = fm.get('theme_en', '')
+    date = fm.get('date', '')
+    arts = iss['arts']
+    alltags = ' / '.join(a['fm'].get('tags', '') for a in arts if a['fm'].get('tags'))
+    seen, tl = set(), []
+    for t in alltags.split('/'):
+        t = t.strip()
+        if t and t not in seen: seen.add(t); tl.append(t)
+    cover_tags = tags_p(' / '.join(tl[:48]))
+
+    css_pages = ''
+    body = []
+    toc = []
+    for i, a in enumerate(arts, 1):
+        f = a['fm']
+        title = B.g(f, 'title', 'ko'); dek = B.g(f, 'dek', 'ko'); tag = B.g(f, 'tag', 'ko')
+        author = f.get('author', '').strip() or '에디터 @yhk'
+        summ = f.get('summary_ko', '')
+        pg = pages.get(i, '')
+        toc.append(f'<li><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></li>')
+        short = esc(title).replace('"', '')
+        css_pages += f'''
+@page a{i}:left{{margin:24mm 27mm 26mm 21mm;@top-left{{content:".webwobble · {num}호";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+@page a{i}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+'''
+        body.append(f'''
+<section class="opener">
+  <div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>
+  {ascii_print(104, 14, 40 + i)}
+  <div class="omid">
+    <h1>{esc(title)}</h1>
+    <p class="odek">{esc(dek)}</p>
+    <p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>
+  </div>
+  <div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div>
+  {tags_p(f.get("tags", ""))}
+</section>
+<section class="abody" style="page:a{i}">
+{article_html(a, i)}
+</section>''')
+
+    items = ''.join(f'<li>{esc(B.g(a["fm"], "title", "ko"))}</li>' for a in arts)
+    cover_list = ''.join(f'<li><b>{i:02d}</b>{esc(B.g(a["fm"], "title", "ko"))}</li>' for i, a in enumerate(arts, 1))
+    css = CSS.replace('/*ARTPAGES*/', css_pages)
+    font_names = ['Galmuri11 갈무리11', '조선일보명조', 'Unbounded', 'Source Serif 4']
+    return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>.webwobble {num}호</title><style>{css}</style></head><body>
+<section class="cover">
+  <div class="c-issue"><b>ISSUE {num}</b><span>{esc(date)}</span></div>
+  <div class="c-logo"><span class="o">.web</span>wobble</div>
+  <div class="c-theme"><b>{esc(theme)}</b><span>{esc(theme_en).upper()}</span></div>
+  <div class="c-tags">{cover_tags}</div>
+  <ul class="c-list">{cover_list}</ul>
+</section>
+<section class="toc">
+  <div class="tochd"><span>CONTENTS</span><b>목차</b></div>
+  <p class="tocth">{num}호 · {esc(theme)}</p>
+  <ol>{"".join(toc)}</ol>
+  {ascii_print(104, 12, 7)}
+</section>
+{"".join(body)}
+<section class="colo">
+  <h2>판권</h2>
+  <dl>
+    <dt>제호</dt><dd>.webwobble (닷웹워블)</dd>
+    <dt>호수</dt><dd>{num}호 · {esc(theme)} · {esc(fm.get("date_full_ko", date))}</dd>
+    <dt>에디터</dt><dd>@yhk</dd>
+    <dt>판형</dt><dd>210 × 275 mm, 재단선 밖 3 mm 도련 포함 216 × 281 mm</dd>
+    <dt>수록</dt><dd><ul>{items}</ul></dd>
+    <dt>누리집</dt><dd>https://pity-planet.github.io/pityplanet/</dd>
+    <dt>글꼴</dt><dd>제호와 표제는 갈무리11(SIL OFL 1.1)과 Unbounded(SIL OFL 1.1), 본문은 조선일보명조(© 조선일보, 개인과 기업에 무료 제공)와 Source Serif 4(SIL OFL 1.1)로 짠다.</dd>
+    <dt>저작권</dt><dd>각 글의 저작권은 필자에게 있다. 이 인쇄판은 같은 호의 누리집 판과 같은 원고로 만든다.</dd>
+  </dl>
+</section>
+<section class="back">
+  <div class="b-logo"><span class="o">.web</span>wobble</div>
+  <div class="b-url">pity-planet.github.io/pityplanet</div>
+  {ascii_print(104, 14, 99)}
+</section>
+</body></html>'''
+
+
+CSS = r'''
+@font-face{font-family:Px;src:url(fonts/Galmuri11.woff2);font-weight:400}
+@font-face{font-family:Px;src:url(fonts/Galmuri11Bold.woff2);font-weight:700}
+@font-face{font-family:PxM;src:url(fonts/GalmuriMono11.woff2)}
+@font-face{font-family:Mj;src:url(fonts/ChosunilboMyeongjo.woff2)}
+@font-face{font-family:Ser;src:url(fonts/SourceSerif4.woff2);font-weight:300 700}
+@font-face{font-family:Ser;src:url(fonts/SourceSerif4Italic.woff2);font-weight:300 700;font-style:italic}
+@font-face{font-family:Unb;src:url(fonts/Unbounded.woff2);font-weight:200 900}
+@page{size:216mm 281mm;margin:0}
+@page cover{margin:0}
+@page back{margin:0}
+@page toc:left{margin:24mm 27mm 26mm 21mm;@bottom-left{content:counter(page);font:700 8.25pt Px}}
+@page toc:right{margin:24mm 21mm 26mm 27mm;@bottom-right{content:counter(page);font:700 8.25pt Px}}
+@page opener:left{margin:24mm 27mm 26mm 21mm}
+@page opener:right{margin:24mm 21mm 26mm 27mm}
+@page colo:left{margin:24mm 27mm 26mm 21mm;@bottom-left{content:counter(page);font:700 8.25pt Px}}
+@page colo:right{margin:24mm 21mm 26mm 27mm;@bottom-right{content:counter(page);font:700 8.25pt Px}}
+/*ARTPAGES*/
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;color:#000;font:9.4pt/1.75 Ser,Mj,serif}
+section{display:block}
+i{font-style:normal}
+.o{color:#FF3D00}
+
+/* ---- cover */
+.cover{page:cover;position:relative;width:216mm;height:281mm;background:#0b0b0b url(cover.png) center/cover no-repeat;overflow:hidden;break-after:page}
+.cover>*{position:absolute}
+.c-issue{left:15mm;top:15mm;background:#000;color:#F7F3EA;padding:3.2mm 4mm 3.4mm;font:700 15pt/1.3 Px;display:flex;gap:6mm;align-items:baseline}
+.c-issue span{font:400 11pt Px}
+.c-logo{left:15mm;right:15mm;top:42mm;background:#000;color:#F7F3EA;font:800 53pt/1 Unb;padding:7mm 6mm 8mm;letter-spacing:-.02em;white-space:nowrap}
+.c-theme{left:15mm;bottom:78mm;background:#F7F3EA;color:#000;padding:5mm 7mm 6mm}
+.c-theme b{display:block;font:700 46pt/1.1 Px}
+.c-theme span{display:block;font:700 11pt/1.2 Px;margin-top:3mm;letter-spacing:.04em}
+.c-tags{left:15mm;width:104mm;bottom:15mm;background:#000;color:#F7F3EA;padding:4mm 4.5mm}
+.c-tags .tg{margin:0;font:6.6pt/1.6 Px;color:#F7F3EA;word-break:break-all}
+.c-tags .tg i{color:#FF3D00}
+.c-list{right:15mm;bottom:15mm;width:70mm;margin:0;padding:3.5mm 4mm;list-style:none;background:#F7F3EA;color:#000;font:8.25pt/1.55 Px}
+.c-list li{display:flex;gap:3mm;margin:0 0 1.4mm}
+.c-list b{flex:none;color:#000}
+
+/* ---- toc */
+.toc{page:toc;break-before:page;break-after:page;height:229mm;display:flex;flex-direction:column}
+.tochd{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid #000;padding-bottom:3mm}
+.tochd span{font:8.25pt Px}
+.tochd b{font:700 42pt/1 Px}
+.tocth{font:700 11pt Px;margin:4mm 0 8mm}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{display:grid;grid-template-columns:16mm 1fr 14mm;gap:0 3mm;padding:5mm 0;border-top:.6pt solid #000}
+.toc li:last-child{border-bottom:.6pt solid #000}
+.tn{font:700 22pt/1 Px}
+.tt b{display:block;font:700 15pt/1.35 Px}
+.tt em{display:block;font:10pt/1.6 Mj;margin:2mm 0 2mm}
+.ta{font:8.25pt Px}
+.tp{font:700 22pt/1 Px;text-align:right}
+.toc .asc{margin-top:auto}
+
+/* ascii */
+.asc{position:relative;width:168mm;overflow:hidden}
+.asc pre{margin:0;font-family:PxM;line-height:.917;white-space:pre;color:#000}
+.asc svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.asc polyline{fill:none;stroke:#000;stroke-width:1.2;vector-effect:non-scaling-stroke}
+
+/* ---- opener */
+.opener{page:opener;break-before:page;break-after:page;height:229mm;display:flex;flex-direction:column;justify-content:space-between}
+.otop{display:flex;justify-content:space-between;border-bottom:2pt solid #000;padding-bottom:2.5mm;font:700 11pt Px}
+.otag{background:#000;color:#F7F3EA;padding:.8mm 3mm}
+.omid h1{font:700 33pt/1.2 Px;margin:0 0 6mm;letter-spacing:-.01em;word-break:keep-all;text-wrap:balance}
+.odek{font:12.5pt/1.65 Mj;margin:0 0 5mm}
+.oby{font:8.25pt Px;margin:0}
+.osum{border-top:2pt solid #000;border-bottom:.6pt solid #000;padding:4mm 0 4.5mm;display:grid;grid-template-columns:20mm 1fr;gap:0 5mm}
+.slab{font:700 11pt Px}
+.osum p{margin:0;font:10pt/1.8 Mj;text-align:justify}
+.opener .tg,.tg{margin:0;font:6.6pt/1.65 Px;word-break:break-all}
+.tg i{color:#000;font-weight:700}
+
+/* ---- body */
+.abody{break-before:page;columns:2;column-gap:9mm;column-fill:auto;orphans:2;widows:2}
+.abody p{margin:0 0 .55em;text-align:justify;text-align-last:left;hyphens:manual}
+.abody p.kw{column-span:all;font:8.25pt/1.7 Px;margin:0 0 5mm;border-bottom:.6pt solid #000;padding-bottom:3mm}
+.abody p.kw span{font-weight:700;margin-right:3mm}
+.abody h2.ch{column-span:all;display:flex;align-items:stretch;margin:8mm 0 4.5mm;border-top:1.4pt solid #000;break-after:avoid;break-inside:avoid;page-break-after:avoid}
+.abody h2.ch:first-child{margin-top:0}
+.ch .num{background:#000;color:#F7F3EA;font:700 20pt/1 Px;padding:3.2mm 3.4mm 3.2mm;flex:none}
+.ch .cht{font:700 18pt/1.25 Px;padding:3.1mm 0 0 4.5mm}
+.ch.plain .cht{padding-left:0}
+.abody h3{font:700 9.4pt/1.5 Px;margin:1.3em 0 .5em;break-after:avoid;break-inside:avoid;page-break-after:avoid}
+.abody h4{font:700 9.4pt/1.5 Mj;margin:1em 0 .4em;break-after:avoid}
+.abody strong,.abody b{font-weight:700}
+.abody em{font-style:italic}
+.abody ul,.abody ol{margin:0 0 .6em;padding-left:1.4em}
+.abody li{margin:0 0 .25em;text-align:justify}
+.abody blockquote{margin:1em 0;padding:.2em 0 .2em 3.5mm;border-left:2.4pt solid #000;font:10.2pt/1.75 Mj;break-inside:avoid}
+.abody blockquote p{margin:0;text-align:left}
+.abody a{color:#000;text-decoration:none}
+.abody img{max-width:100%;break-inside:avoid}
+.abody hr{border:0;border-top:.5pt solid #000;margin:1em 0}
+.refs{font-size:7.6pt;line-height:1.55;overflow-wrap:anywhere}
+.refs p,.refs li{text-align:left;padding-left:1.2em;text-indent:-1.2em;margin-bottom:.35em}
+.refs ol,.refs ul{list-style:none;padding:0}
+
+/* tables */
+.tfig{column-span:all;break-inside:avoid;page-break-inside:avoid;margin:3mm 0 5mm}
+.tcap{font:700 8.25pt/1.5 Px;margin:0 0 2mm;text-align:left!important;break-after:avoid}
+.tcap b{margin-right:2mm}
+.tw{width:100%}
+.tw table{width:100%;border-collapse:collapse;font:7.7pt/1.5 Mj}
+.tw th{font:700 7.7pt/1.4 Px;text-align:left;vertical-align:bottom;padding:1.4mm 2mm 1.4mm 0;border-top:1.4pt solid #000;border-bottom:.7pt solid #000}
+.tw td{padding:1.3mm 2mm 1.3mm 0;vertical-align:top;border-bottom:.3pt solid #000;text-align:left}
+.tw thead{display:table-header-group}
+.tw tr{break-inside:avoid}
+.tw tr:last-child td{border-bottom:1pt solid #000}
+
+/* figures: black-and-white safe (patterns, not colours) */
+figure.chart{margin:1.2em 0;padding:2.4mm 0 2.4mm;border-top:1.4pt solid #000;border-bottom:.6pt solid #000;break-inside:avoid;page-break-inside:avoid}
+figure.chart figcaption{font:700 8.25pt/1.5 Px;margin:0 0 3mm;text-align:left}
+figure.chart figcaption b{margin-right:2mm}
+figure.chart .src{font:6.9pt/1.55 Mj;margin:3mm 0 0;text-align:left}
+.hatch,.c2,.c3,.c4,.bt i{-webkit-print-color-adjust:exact}
+.stk{display:flex;height:6mm;gap:.5mm;border:.5pt solid #000}
+.stk span{display:block;min-width:.6mm;height:100%}
+.c1{background:#000}
+.c2{background:repeating-linear-gradient(45deg,#000 0 .3mm,#fff .3mm .9mm)}
+.c3{background:#888}
+.c4{background:#fff;box-shadow:inset 0 0 0 .4pt #000}
+.lg{list-style:none;margin:2.6mm 0 0;padding:0;font:7.7pt/1.4 Px;display:grid;gap:1.2mm}
+.lg li{display:flex;align-items:center;gap:2mm;margin:0;padding:0;text-align:left}
+.lg i{width:3.2mm;height:3.2mm;flex:none;border:.5pt solid #000}
+.lg b{margin-left:auto}
+.bars{display:grid;gap:1.6mm}
+.br{display:grid;grid-template-columns:23mm 1fr 8mm;gap:2mm;align-items:center;font:7.7pt/1.3 Px}
+.br .bl{overflow-wrap:anywhere}
+.br .bt{height:3.6mm;border-left:.5pt solid #000;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - .3pt),#000 calc(25% - .3pt) 25%) ;background-size:100% 100%;position:relative}
+.br .bt{background:none;border-bottom:.3pt solid #000}
+.br .bt i{display:block;height:100%;background:repeating-linear-gradient(45deg,#000 0 .3mm,#fff .3mm .85mm);outline:.5pt solid #000;outline-offset:-.25pt}
+.br.hi .bt i{background:#000}
+.br b{text-align:right;font-weight:700}
+
+/* ---- colophon */
+.colo{page:colo;break-before:page;height:229mm;display:flex;flex-direction:column;justify-content:flex-end}
+.colo h2{font:700 24pt/1 Px;margin:0 0 6mm;border-bottom:2pt solid #000;padding-bottom:3mm}
+.colo dl{display:grid;grid-template-columns:22mm 1fr;gap:3.2mm 5mm;margin:0;font:9pt/1.7 Mj}
+.colo dt{font:700 8.25pt/1.9 Px}
+.colo dd{margin:0}
+.colo ul{margin:0;padding:0;list-style:none}
+
+/* ---- back cover */
+.back{page:back;break-before:page;position:relative;width:216mm;height:281mm;background:#000;color:#F7F3EA;overflow:hidden}
+.back>*{position:absolute}
+.b-logo{left:27mm;top:100mm;font:800 40pt/1 Unb;letter-spacing:-.02em}
+.b-url{left:27mm;top:128mm;font:9.9pt Px}
+.back .asc{left:24mm;bottom:30mm;width:168mm}
+.back .asc pre{color:#F7F3EA}
+.back .asc polyline{stroke:#FF3D00}
+'''
+
+
+# ------------------------------------------------------------------ fonts + render
+def make_fonts(work, html_text):
+    from fontTools import subset
+    from fontTools.ttLib import TTFont
+    fd = os.path.join(work, 'fonts'); os.makedirs(fd, exist_ok=True)
+    plain = re.sub(r'<style>.*?</style>', '', html_text, flags=re.S)
+    plain = html.unescape(re.sub(r'<[^>]+>', '', plain))
+    chars = set(plain) | {chr(c) for c in range(0x20, 0x7F)} | set('·→←“”‘’—–…')
+    chars = ''.join(sorted(c for c in chars if c not in '\n\r\t'))
+
+    def sub(infile, out, text):
+        opt = subset.Options(); opt.flavor = 'woff2'; opt.layout_features = ['*']; opt.drop_tables += ['vhea', 'vmtx', 'VORG']
+        f = TTFont(infile); s = subset.Subsetter(opt); s.populate(text=text); s.subset(f); f.flavor = 'woff2'; f.save(out)
+    sub(os.path.join(SRC, 'Galmuri11.ttf'), os.path.join(fd, 'Galmuri11.woff2'), chars)
+    sub(os.path.join(SRC, 'Galmuri11-Bold.ttf'), os.path.join(fd, 'Galmuri11Bold.woff2'), chars)
+    sub(os.path.join(SRC, 'GalmuriMono11.ttf'), os.path.join(fd, 'GalmuriMono11.woff2'), chars)
+    sub(os.path.join(SRC, 'CNM.ttf'), os.path.join(fd, 'ChosunilboMyeongjo.woff2'), chars)
+    for n in ('SourceSerif4.woff2', 'SourceSerif4Italic.woff2', 'Unbounded.woff2'):
+        p = os.path.join(ROOT, 'mag', 'fonts', n)
+        if not os.path.exists(p): raise SystemExit(f'{p} missing: run build.py first')
+        shutil.copy(p, os.path.join(fd, n))
+
+
+def make_cover(work):
+    import numpy as np
+    from PIL import Image
+    p = os.path.join(work, '_ps.png')
+    B.pixelsort(p)
+    im = Image.open(p).convert('RGB')  # 480x640, already 2x nearest
+    w, h = im.size
+    th = round(w * 281 / 216)  # crop to page aspect
+    im = im.crop((0, (h - th) // 2, w, (h - th) // 2 + th))
+    im.resize((im.width * 5, im.height * 5), Image.NEAREST).save(os.path.join(work, 'cover.png'), optimize=True)
+
+
+def render(work, html_text, pdf):
+    from playwright.sync_api import sync_playwright
+    hp = os.path.join(work, 'print.html')
+    open(hp, 'w', encoding='utf-8').write(html_text)
+    with sync_playwright() as p:
+        b = p.chromium.launch(args=['--no-sandbox'], **({'executable_path': os.environ['WW_CHROME']} if os.environ.get('WW_CHROME') else {}))
+        pg = b.new_page()
+        pg.goto('file://' + hp)
+        pg.evaluate('document.fonts.ready')
+        pg.wait_for_timeout(400)
+        pg.pdf(path=pdf, prefer_css_page_size=True, print_background=True)
+        b.close()
+
+
+def find_pages(pdf, n):
+    from pypdf import PdfReader
+    r = PdfReader(pdf)
+    found = {}
+    for pi, pg in enumerate(r.pages, 1):
+        t = re.sub(r'\s+', '', pg.extract_text() or '')
+        for i in range(1, n + 1):
+            if i not in found and f'ARTICLE{i:02d}' in t and '요약' in t: found[i] = pi
+    return found, len(r.pages)
+
+
+def finish(pdf_in, pdf_out, screen_out, title):
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import RectangleObject
+    r = PdfReader(pdf_in); w = PdfWriter()
+    for pg in r.pages: w.add_page(pg)
+    if len(w.pages) % 2:  # back cover must fall on an even page: blank leaf before it
+        w.insert_blank_page(width=w.pages[0].mediabox.width, height=w.pages[0].mediabox.height, index=len(w.pages) - 1)
+    d = BLEED * MM
+    for pg in w.pages:
+        mb = pg.mediabox
+        x0, y0, x1, y1 = float(mb.left), float(mb.bottom), float(mb.right), float(mb.top)
+        pg.bleedbox = RectangleObject([x0, y0, x1, y1])
+        pg.trimbox = RectangleObject([x0 + d, y0 + d, x1 - d, y1 - d])
+    w.add_metadata({'/Title': title, '/Author': '.webwobble', '/Creator': 'tools/magazine/print.py', '/Producer': '.webwobble',
+                    '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
+    with open(pdf_out, 'wb') as f: w.write(f)
+    s = PdfWriter()
+    r2 = PdfReader(pdf_out)
+    for pg in r2.pages:
+        pg.mediabox = pg.trimbox; pg.cropbox = pg.trimbox
+        s.add_page(pg)
+    s.add_metadata({'/Title': title + ' (screen)', '/Author': '.webwobble', '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
+    with open(screen_out, 'wb') as f: s.write(f)
+
+
+def main():
+    want = sys.argv[1] if len(sys.argv) > 1 else None
+    issues = B.load()
+    if want: issues = [i for i in issues if i['num'] == want.zfill(2)]
+    else: issues = issues[:1]
+    if not issues: raise SystemExit('no issue')
+    iss = issues[0]
+    CONTENT_DIR[0] = iss['dir']
+    os.makedirs(OUT, exist_ok=True)
+    work = tempfile.mkdtemp(prefix='wwprint_')
+    try:
+        make_cover(work)
+        pages = {}
+        for npass in (1, 2):
+            h = build_html(iss, pages)
+            make_fonts(work, h)
+            tmp = os.path.join(work, f'p{npass}.pdf')
+            render(work, h, tmp)
+            found, total = find_pages(tmp, len(iss['arts']))
+            print(f'pass {npass}: {total} pages, article pages {found}')
+            if found == pages: break
+            pages = found
+        num = iss['num']
+        finish(tmp, os.path.join(OUT, f'webwobble-{num}.pdf'), os.path.join(OUT, f'webwobble-{num}-screen.pdf'), f'.webwobble {num}호')
+        print('wrote', os.path.join(OUT, f'webwobble-{num}.pdf'))
+    finally:
+        if not os.environ.get('WW_KEEP'): shutil.rmtree(work, ignore_errors=True)
+        else: print('work dir', work)
+
+
+if __name__ == '__main__':
+    main()

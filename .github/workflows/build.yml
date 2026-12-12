@@ -26,11 +26,17 @@ jobs:
           python-version: '3.12'
       - run: pip install markdown fonttools brotli numpy pillow
       - run: python3 tools/magazine/build.py
+      - name: Build print edition (PDF)
+        continue-on-error: true
+        run: |
+          pip install pypdf playwright
+          playwright install --with-deps chromium
+          python3 tools/magazine/print.py
       - name: Commit generated site
         run: |
           git config user.name "webwobble-build"
           git config user.email "actions@users.noreply.github.com"
-          git add -A index.html issues about 404.html mag .nojekyll
+          git add -A index.html issues about 404.html mag .nojekyll print
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "build: regenerate site from content"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 3; done
