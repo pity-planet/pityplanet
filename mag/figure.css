@@ -73,3 +73,11 @@
 .akw .pcm .hi{color:#FF3D00}
 .akw figcaption{font-size:12px;margin-top:10px;opacity:.75;max-width:640px}
 @media (max-width:600px){.akw .ak{font-size:9.5px}}
+
+/* embedded video: 16:9 frame on the web, caption with URL (print replaces the frame by the caption) */
+.art-text .video{margin:2.4em 0;padding:14px 0 12px;border-top:2px solid var(--k);border-bottom:1px solid var(--k)}
+.art-text .video .vbox{position:relative;aspect-ratio:16/9;background:#0B0B0B;margin:0 0 12px}
+.art-text .video .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.art-text .video figcaption{font-family:'MagPx','MagKR',sans-serif;font-size:12px;line-height:1.6;color:var(--k);overflow-wrap:anywhere}
+.art-text .video figcaption b{color:var(--a);font-weight:700;margin-right:8px}
+.art-text .video .vurl{color:var(--m)}
