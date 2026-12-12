@@ -25,6 +25,12 @@ date: 2026-12-12
 
 > [질문] 디저의 표시 하나를 왜 길게 읽는가?
 
+<figure class="plate" id="ph1">
+<img src="img/50-deezer-app.jpg" data-print="photo/issue01/print/50-deezer-app_print_gray.jpg" alt="한 손에 든 스마트폰 화면에 디저 앱의 로그인 화면이 떠 있다" loading="lazy">
+<figcaption><b>사진 1</b> 스마트폰의 디저 앱 시작 화면. 2016년 1월.</figcaption>
+<p class="src">사진: freestocks.org, 2016년 1월 13일. 출처: Flickr, 사진 번호 24309664121. CC0. 인쇄판은 흑백으로 처리했다. 원본이 683×1024라 인쇄 때는 작게 싣는다.</p>
+</figure>
+
 2026년 10월 13일 디저(Deezer)는 완전히 AI가 만든 곡과 앨범, 그런 곡을 낸 아티스트를 검색 결과에서 숨기는 기능을 연말까지 전 세계에 내놓겠다고 발표했다. 이용자가 켜고 끌 수 있고, 사람이 만든 음악에 AI가 일부 쓰인 곡은 대상이 아니다.[^1] 같은 발표문에 따르면 디저가 2025년 1월부터 2026년 8월까지 탐지해 추천에서 뺀 AI 곡은 4,200만 곡이 넘고, 표시를 붙인 앨범은 1,400만 장이 넘는다. 하루에 들어오는 완전 AI 곡은 9만 곡에 가깝고 많은 날에는 전체 유입의 절반을 넘는다. (참고로 하루치 9만 곡을 곡당 3분씩 쉬지 않고 들으면 반년이 넘게 걸린다. 사람이 하는 심사는 이틀 치부터 밀린다.) 그러나 이 곡들이 전체 재생에서 차지하는 몫은 1~3%다.[^1] 모두 디저가 직접 세어 발표한 수치라서 독립된 검증은 거치지 않았다.
 
 디저의 표시 하나를 길게 읽는 데는 까닭이 있다. 2025년 가을부터 2026년 가을 사이에 스포티파이, 유튜브 뮤직, 애플뮤직, 밴드캠프가 제각기 AI 곡을 어떻게 다룰지 방침을 내놓았고, 국내 서비스는 아직 표시를 도입하지 않았다.[^2] 다들 'AI 표시'라고 부르지만 붙이는 대상과 판정하는 주체, 표시가 없을 때의 뜻이 서비스마다 다르다. 이 글은 디저가 공개한 자료를 기준으로 다른 서비스의 방침을 견주어, 그 표시가 청취자와 음악가에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 보고자 한다. 자료는 회사 발표문과 도움말, 논문, 보도다.
@@ -152,6 +158,12 @@ date: 2026-12-12
 ## Why read it now
 
 > [Question] Why read a single Deezer label at length?
+
+<figure class="plate" id="ph1">
+<img src="img/50-deezer-app.jpg" data-print="photo/issue01/print/50-deezer-app_print_gray.jpg" alt="A hand holding a smartphone that shows the Deezer app log-in screen" loading="lazy">
+<figcaption><b>Photo 1</b> The start screen of the Deezer app on a smartphone, January 2016.</figcaption>
+<p class="src">Photo: freestocks.org, 13 January 2016. Source: Flickr photo 24309664121. CC0. The print edition is converted to black and white; the source is 683×1024, so it should run small in print.</p>
+</figure>
 
 On October 13, 2026, Deezer announced a switch, due worldwide before the end of the year, that hides fully AI-generated tracks, albums and the artists behind them from search results. Listeners can turn it on and off, and tracks made by people with some help from AI fall outside it.[^1] According to the same release, Deezer detected and removed more than 42 million AI tracks from recommendations between January 2025 and August 2026, and tagged more than 14 million albums. It receives close to 90,000 fully AI-generated tracks a day, more than half of all deliveries on peak days. Those tracks make up only 1 to 3% of total streams.[^1] All of these figures were counted and published by Deezer itself, and none has been independently checked.
 
