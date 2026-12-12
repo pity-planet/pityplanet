@@ -19,7 +19,6 @@ summary_en: This piece reads Knats' second album, A Great Day in Newcastle, rele
 tags: 냇츠 / Knats / ナッツ / Knats / 게오르디 재즈 / Geordie jazz / ジョーディ・ジャズ / jazz geordie / 낭독 시 / spoken word / 詩の朗読 / poésie parlée / 메시앙 선법 / Messiaen's modes / メシアンの旋法 / modes de Messiaen / 머큐리 프라이즈 / Mercury Prize / マーキュリー賞 / Mercury Prize / 뉴캐슬 / Newcastle / ニューカッスル / Newcastle / 탄광 / coal mining / 炭鉱 / mine de charbon
 video_urls: https://www.youtube.com/watch?v=HZfD2EjD04k, https://www.youtube.com/watch?v=49ksAtJFVdg
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 냇츠, 게오르디 재즈, 낭독 시, 메시앙 선법, 머큐리 프라이즈, 뉴캐슬</p>

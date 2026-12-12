@@ -19,7 +19,6 @@ summary_en: This piece reads Hyukoh's 33, released on 25 November 2026. The albu
 tags: 혁오 / Hyukoh / ヒョゴ / Hyukoh / 33 / 33 / 33 / 33 / 숫자 제목 / number titles / 数字のタイトル / titres numériques / 선셋 롤러코스터 / Sunset Rollercoaster / サンセット・ローラーコースター / Sunset Rollercoaster / 포스트 록 / post-rock / ポストロック / post-rock / 김민기 / Kim Min-ki / キム・ミンギ / Kim Min-ki / 사투리 / dialect / 方言 / dialecte
 video_urls: https://www.youtube.com/watch?v=-sZ6_IwtAsk, https://www.youtube.com/watch?v=iDecSyVqeCA
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 혁오, 33, 숫자 제목, 정크야드, 김민기, 새벽길, 포스트 록, 사투리</p>

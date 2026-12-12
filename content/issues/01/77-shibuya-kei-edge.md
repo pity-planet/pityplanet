@@ -19,7 +19,6 @@ summary_ko: 시부야계는 1990년대 초 도쿄의 매장과 잡지에서 이�
 summary_en: Shibuya-kei took its name from shops and magazines in early-1990s Tokyo, and Fishmans and Polaris are often mentioned near it. Setting Japanese-language classifications, the two bands' careers, their lineage from earlier music and their reception in Seoul side by side, this piece shows that they stand on a different branch from Happy End and that whether they are inside or outside depends on the standard used.
 tags: 시부야계 / Shibuya-kei / 渋谷系 / Shibuya-kei / 피쉬만즈 / Fishmans / フィッシュマンズ / Fishmans / 폴라리스 / Polaris / ポラリス / Polaris / 덥 팝 / dub pop / ダブポップ / dub pop / 공중캠프 / Kuchu-Camp
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 시부야계, 피쉬만즈, 폴라리스, 덥 팝, 공중캠프, 장르 분류, 수용</p>
@@ -84,7 +83,7 @@ draft: true
 
 폴라리스는 2000년 오야 유스케(オオヤユウスケ)와 가시와바라 유즈루가 결성했다.[^7] 가시와바라는 앞서 본 대로 1988년부터 피쉬만즈의 베이시스트였다. 오야는 대학을 마치고 1997년 밴드 랩 라이프(LaB LIFe)로 데뷔한 사람이다.[^8] 폴라리스는 이듬해인 2001년 미니 음반 『Polaris』로 데뷔했고, 공식 소개문에 따르면 이후 정규 음반을 다섯 장 내고 후지 록 페스티벌을 비롯한 야외 페스티벌에 여러 번 출연했다.[^9] 2007년 여름 무렵 활동을 멈췄다가 2012년 싱글 「光る音」으로 6년 만에 돌아왔다.[^7] 2018년 여섯 번째 정규 음반 『天体』, 2019년 12월 3일 EP 『光』을 냈다.[^9] 가시와바라는 2025년 여름부터 요양에 들어갔고, 피쉬만즈 공식 사이트는 2026년 9월 29일자 공지에서 그가 2027년 봄 복귀한다고 알렸다.[^10]
 
-폴라리스의 소리를 공식 소개문은 오야의 떠다니는 보컬과 포스트록, 레게와 덥의 요소, 단단한 리듬 파트가 만드는 그루브로 설명한다.[^9] 한국의 음악 매체는 이 소리를 '덥 팝'이라 부른다. 지니 매거진에 실린 뮤직카로마의 글은 폴라리스를 덥의 기법을 팝에 합친 '덥 팝'을 연 팀으로 소개하고, 피쉬만즈의 엔지니어로 알려진 잭이 참여해 화제가 되었다고 전한다.[^11] 폴라리스가 피쉬만즈의 소리를 잇게 된 데에는 멤버 한 사람과 녹음 기술자 한 사람이 그대로 이어졌다는 사실이 크게 작용했을 것이다.
+폴라리스의 소리를 공식 소개문은 오야의 떠다니는 보컬과 포스트록, 레게와 덥의 요소, 단단한 리듬 파트가 만드는 그루브로 설명한다.[^9] 한국의 음악 매체는 이 소리를 '덥 팝'이라 부른다. 지니 매거진에 실린 뮤직카로마의 글은 폴라리스를 덥의 기법을 팝에 합친 '덥 팝'을 연 팀으로 소개하고, 피쉬만즈의 엔지니어로 알려진 잭이 참여해 화제가 되었다고 전한다.[^11] 폴라리스가 피쉬만즈의 소리를 잇는 바탕에는 멤버 한 사람과 녹음 기술자 한 사람이 그대로 이어졌다는 사실이 있다.
 
 시부야계와의 시간 차도 분명하다. 마르크스가 플리퍼스 기타의 끝으로 적은 1991년과 폴라리스의 데뷔 2001년 사이에는 10년이 놓여 있다. 폴라리스는 원조 시부야계의 시기에 데뷔하지 않았으므로, 이 팀을 그 이름으로 부른다면 뒤에 오는 계보로 부르는 셈이다. 공식 소개문이 그 이름 대신 포스트록과 레게, 덥을 꼽는다는 점도 눈에 띈다.[^9]
 

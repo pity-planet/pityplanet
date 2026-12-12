@@ -19,7 +19,6 @@ summary_ko: 한국 포스트록에는 공식 분류가 없어서 계보를 한 �
 summary_en: Korean post-rock has no official category, so its lineage cannot be drawn in one stroke. Matching a webzine series, the Korean Music Awards and the histories of venues and labels, this piece follows it from Yellow Kitchen in 1996 to Jambinai and shoegaze-side newcomers in the 2020s, and tabulates the overseas music the series places beside Korean acts. The lineage split into electronic, guitar and mixed branches, and the Hongdae live clubs that supported it faced a legal-status dispute in November 2026.
 tags: 포스트록 / post-rock / ポストロック / post-rock / 한국 인디 / Korean indie / 韓国インディー / indie coréen / 잠비나이 / Jambinai / ジャンビナイ / Jambinai / 불싸조 / Bulssajo / ブルサジョ / Bulssajo / 옐로우키친 / Yellow Kitchen / 클럽 빵 / Club Bbang
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 포스트록, 한국 인디, 옐로우키친, 불싸조, 클럽 빵, 레퍼런스, 한국대중음악상, 잠비나이, 계보</p>

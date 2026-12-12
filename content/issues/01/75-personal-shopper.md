@@ -19,7 +19,6 @@ summary_ko: 올리비에 아사야스의 「퍼스널 쇼퍼」(2016)는 칸 영
 summary_en: Olivier Assayas's Personal Shopper (2016) drew applause and boos together at its first Cannes competition screening and shared the Best Director prize with Cristian Mungiu's Graduation. Maureen (Kristen Stewart), who buys clothes in Paris for a supermodel, is also a medium waiting for a sign from her twin brother, who died first. This piece follows, in the order of the scenes, how a ghost story, a murder thriller and a drama of mourning lie on top of each other without lining up. At the center is the sequence on the Eurostar in which Maureen trades texts with an unidentified party. The director reshot the typing speed and the beat of the typing indicator many times and linked the read receipt to the idea of a ghost. The piece reads the texts as sharing a structure with the knocks of a séance, sets out the divided reception, including three stars in CineVue, and notes the sense of presence that a typing indicator creates without forcing the film onto today's web discourse.
 tags: 퍼스널 쇼퍼 / Personal Shopper / パーソナル・ショッパー / Personal Shopper / 올리비에 아사야스 / Olivier Assayas / オリヴィエ・アサイヤス / Olivier Assayas / 심령술 / spiritism / 心霊主義 / spiritisme / 문자 메시지 / text message / テキストメッセージ / message texte
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 올리비에 아사야스, 퍼스널 쇼퍼, 심령술, 문자 메시지, 애도, 칸 영화제, 크리스틴 스튜어트</p>

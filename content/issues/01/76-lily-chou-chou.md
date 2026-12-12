@@ -19,7 +19,6 @@ summary_ko: 이와이 슌지의 「릴리 슈슈의 모든 것」(2001)은 2000�
 summary_en: Shunji Iwai's All About Lily Chou-Chou (2001) is based on an internet novel that began on a bulletin board in April 2000. This piece reads the film as a process in which the set pieces of the youth film, friendship, a summer trip and a choir contest, lose their function one by one, and notes how the revenge pattern of school-cruelty fiction goes out of joint at the ending. Three themes carry the reading: the closeness an anonymous board community gives and the life it hides, the limit of the belief in being saved by music, and Japan's digital culture around 2000. It also sets out how Yuichi's closest contact on his fan board, Blue Cat, turns out at a Tokyo concert to be Shusuke, the boy who bullies him, the shooting on the Sony HDW-F900 and the divided reception by Andrew O'Hehir, Travis Mackenzie Hoover and others.
 tags: 릴리 슈슈의 모든 것 / All About Lily Chou-Chou / リリイ・シュシュのすべて / Tout sur Lily Chou-Chou / 이와이 슌지 / Shunji Iwai / 岩井俊二 / Shunji Iwai / 인터넷 소설 / internet novel / インターネット小説 / roman sur internet / 게시판 / bulletin board / 電子掲示板 / forum
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 이와이 슌지, 릴리 슈슈의 모든 것, 청춘영화, 학원 잔혹극, 인터넷 소설, 게시판, 에테르, 2000년 전후 일본</p>
