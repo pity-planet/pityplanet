@@ -74,7 +74,7 @@ date: 2026-12-12
 > [질문] 문체부 예산의 규모는 정부마다 얼마나 달랐고, 2023년 감액은 무엇이었는가?
 
 <figure class="plate" id="ph1">
-<img src="img/42-mcst.jpg" data-print="photo/issue01/print/42-mcst_print_gray.jpg" alt="정부세종청사 15동 문화체육관광부 청사 전경" loading="lazy">
+<img src="img/fx/42-mcst-halftone.png" data-print="photo/issue01/print/42-mcst_print_gray.jpg" alt="정부세종청사 15동 문화체육관광부 청사 전경" loading="lazy">
 <figcaption><b>사진 1</b> 문화체육관광부가 입주한 정부세종청사 15동. 2014년 12월.</figcaption>
 <p class="src">사진: Minseong Kim, 2014년 12월 5일. 출처: Wikimedia Commons, ‘Ministry of Culture, Sports and Tourism(South Korea).jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
 </figure>
@@ -642,7 +642,7 @@ Of the four layers, scale comes first: how much the MCST budget differed by gove
 > [Question] How much did the MCST budget differ by government, and what was the 2023 cut?
 
 <figure class="plate" id="ph1">
-<img src="img/42-mcst.jpg" data-print="photo/issue01/print/42-mcst_print_gray.jpg" alt="The Ministry of Culture, Sports and Tourism building, Government Complex Sejong" loading="lazy">
+<img src="img/fx/42-mcst-halftone.png" data-print="photo/issue01/print/42-mcst_print_gray.jpg" alt="The Ministry of Culture, Sports and Tourism building, Government Complex Sejong" loading="lazy">
 <figcaption><b>Photo 1</b> Building 15 of the Government Complex Sejong, home of the Ministry of Culture, Sports and Tourism, December 2014.</figcaption>
 <p class="src">Photo: Minseong Kim, 5 December 2014. Source: Wikimedia Commons, “Ministry of Culture, Sports and Tourism(South Korea).jpg”. CC BY-SA 4.0. The black-and-white version is shared under the same licence (CC BY-SA 4.0).</p>
 </figure>

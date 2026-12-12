@@ -50,7 +50,7 @@ date: 2026-12-12
 > [질문] 사라지기 전의 모습은 누가 쥐고 있는가?
 
 <figure class="plate" id="ph1">
-<img src="img/60-internet-archive.jpg" data-print="photo/issue01/print/60-internet-archive_print_gray.jpg" alt="샌프란시스코 인터넷 아카이브 본부 건물의 외관" loading="lazy">
+<img src="img/fx/60-internet-archive-halftone.png" data-print="photo/issue01/print/60-internet-archive_print_gray.jpg" alt="샌프란시스코 인터넷 아카이브 본부 건물의 외관" loading="lazy">
 <figcaption><b>사진 1</b> 샌프란시스코의 인터넷 아카이브 본부 건물. 2015년 4월.</figcaption>
 <p class="src">사진: netpreserve.org, 2015년 4월 29일. 출처: Flickr, 사진 번호 20302995792, 위키미디어 커먼즈 ‘Internet Archive headquarters - 20302995792.jpg’. CC0.</p>
 </figure>
@@ -179,7 +179,7 @@ Scholars measured this much earlier. In 2003 Diomidis Spinellis checked 4,224 ad
 > [Question] Who holds the copies of pages from before they vanished?
 
 <figure class="plate" id="ph1">
-<img src="img/60-internet-archive.jpg" data-print="photo/issue01/print/60-internet-archive_print_gray.jpg" alt="Exterior of the Internet Archive headquarters building in San Francisco" loading="lazy">
+<img src="img/fx/60-internet-archive-halftone.png" data-print="photo/issue01/print/60-internet-archive_print_gray.jpg" alt="Exterior of the Internet Archive headquarters building in San Francisco" loading="lazy">
 <figcaption><b>Photo 1</b> The Internet Archive headquarters building in San Francisco, April 2015.</figcaption>
 <p class="src">Photo: netpreserve.org, 29 April 2015. Source: Flickr photo 20302995792, Wikimedia Commons “Internet Archive headquarters - 20302995792.jpg”. CC0.</p>
 </figure>

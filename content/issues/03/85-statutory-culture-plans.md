@@ -672,7 +672,7 @@ date: 2026-12-12
 > [질문] 국가의 기본계획 아래에서 시·도가 세우게 되어 있는 시행계획을 광주와 전남은 얼마나 세웠고, 이행은 어떻게 관리했는가?
 
 <figure class="plate" id="ph1">
-<img src="img/85-gwangju-museum.jpg" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="광주시립미술관 건물 외관" loading="lazy">
+<img src="img/fx/85-gwangju-museum-halftone.png" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="광주시립미술관 건물 외관" loading="lazy">
 <figcaption><b>사진 1</b> 광주시립미술관. 2016년 12월.</figcaption>
 <p class="src">사진: Trainholic, 2016년 12월 8일. 출처: Wikimedia Commons, ‘Gwangju Museum of Art.jpg’. CC BY-SA 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
 </figure>
@@ -724,7 +724,7 @@ date: 2026-12-12
 > [질문] 2026~2028년에 끝나는 30개 계획의 후속은 어떤 순서로, 어떤 쟁점 위에서 나올 것인가?
 
 <figure class="plate" id="ph2">
-<img src="img/85-hangul-sculpture.jpg" data-print="photo/issue01/print/85-hangul-sculpture_print_gray.jpg" alt="한글 자모를 쌓아 올린 타일 조형물이 가로수와 건물 사이에 서 있다" loading="lazy">
+<img src="img/fx/85-hangul-sculpture-halftone.png" data-print="photo/issue01/print/85-hangul-sculpture_print_gray.jpg" alt="한글 자모를 쌓아 올린 타일 조형물이 가로수와 건물 사이에 서 있다" loading="lazy">
 <figcaption><b>사진 2</b> 글자를 쌓아 올린 조형물. 2025년 7월.</figcaption>
 <p class="src">사진: @yhk, 2025년 7월 28일.</p>
 </figure>
@@ -1922,7 +1922,7 @@ How visible a plan is depends on whether the law requires publication and which 
 > [Question] Under the national basic plans, how many of the implementation plans that provinces must draw up did Gwangju and Jeonnam make, and how did they manage delivery?
 
 <figure class="plate" id="ph1">
-<img src="img/85-gwangju-museum.jpg" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="Exterior of the Gwangju Museum of Art" loading="lazy">
+<img src="img/fx/85-gwangju-museum-halftone.png" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="Exterior of the Gwangju Museum of Art" loading="lazy">
 <figcaption><b>Photo 1</b> The Gwangju Museum of Art, December 2016.</figcaption>
 <p class="src">Photo: Trainholic, 8 December 2016. Source: Wikimedia Commons, “Gwangju Museum of Art.jpg”. CC BY-SA 3.0. The black-and-white version is shared under the same licence (CC BY-SA 3.0).</p>
 </figure>
@@ -1966,7 +1966,7 @@ Gathering the cases, delivery management in Gwangju and Jeonnam falls in three l
 > [Question] In what order, and on what issues, will successors to the thirty plans ending in 2026–2028 appear?
 
 <figure class="plate" id="ph2">
-<img src="img/85-hangul-sculpture.jpg" data-print="photo/issue01/print/85-hangul-sculpture_print_gray.jpg" alt="A tiled sculpture of stacked Hangul letters standing between trees and buildings" loading="lazy">
+<img src="img/fx/85-hangul-sculpture-halftone.png" data-print="photo/issue01/print/85-hangul-sculpture_print_gray.jpg" alt="A tiled sculpture of stacked Hangul letters standing between trees and buildings" loading="lazy">
 <figcaption><b>Photo 2</b> A sculpture of stacked letters, July 2025.</figcaption>
 <p class="src">Photo: @yhk, 28 July 2025.</p>
 </figure>
