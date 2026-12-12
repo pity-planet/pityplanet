@@ -14,7 +14,7 @@ category_ko: 소개
 category_en: Reviews
 category: play
 author: 에디터 @yhk
-order: 12
+order: 4
 summary_ko: 한국 포스트록에는 공식 분류가 없어서 계보를 한 번에 그을 수 없다. 이 글은 웹진 연재와 한국대중음악상, 공연장과 레이블의 이력을 맞춰 1996년 옐로우키친에서 샘플링으로 계보를 가른 불싸조를 거쳐 2020년대 잠비나이와 슈게이징 쪽 신진까지를 따라가고, 연재가 한국 팀 곁에 놓은 해외 음악을 표로 모은다. 계보는 전자음, 기타, 혼합의 세 줄기로 갈라졌고, 이를 받친 홍대 라이브클럽은 2026년 11월 법적 지위 문제에 놓여 있다.
 summary_en: Korean post-rock has no official category, so its lineage cannot be drawn in one stroke. Matching a webzine series, the Korean Music Awards and the histories of venues and labels, this piece follows it from Yellow Kitchen in 1996 to Jambinai and shoegaze-side newcomers in the 2020s, and tabulates the overseas music the series places beside Korean acts. The lineage split into electronic, guitar and mixed branches, and the Hongdae live clubs that supported it faced a legal-status dispute in November 2026.
 tags: 포스트록 / post-rock / ポストロック / post-rock / 한국 인디 / Korean indie / 韓国インディー / indie coréen / 잠비나이 / Jambinai / ジャンビナイ / Jambinai / 불싸조 / Bulssajo / ブルサジョ / Bulssajo / 옐로우키친 / Yellow Kitchen / 클럽 빵 / Club Bbang

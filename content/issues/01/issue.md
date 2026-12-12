@@ -1,17 +1,17 @@
 ---
 title_en: Issue 01
 title_ko: 1호
-theme_en: After the Flow Changed
-theme_ko: 흐름이 바뀐 뒤
-date: 2026.12
-date_full_en: December 2026
-date_full_ko: 2026년 12월
+theme_en: Once the Way of Making Changed
+theme_ko: 만드는 방식이 바뀐 뒤
+date: 2026.11
+date_full_en: November 2026
+date_full_ko: 2026년 11월
 color: #EB4A2D
 cover_text: light
-lede_en: Among offline concertgoers, the share who saw indie shows fell from 27.5% in 2022 to 15.4% in 2024 (Korea Creative Content Agency survey, as reported). Stories written with the same AI ideas grow more alike.
-lede_ko: 오프라인 공연 가운데 인디 공연을 본 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔다(한국콘텐츠진흥원 조사, 보도 인용). 같은 AI 아이디어를 받은 이야기는 서로 닮아간다.
-desc_en: Issue 01, After the Flow Changed. Digital transition, archetypes in the age of AI, indie live music after Onstage.
-desc_ko: 1호 「흐름이 바뀐 뒤」. 디지털 전환, AI 시대의 원형, 온스테이지 이후의 인디 공연.
+lede_en: With devices that summarize our days and tools that generate on demand now the default, this issue reads what changed in affect, creative grammar, music labels and personal sites, through philosophy, culture, film and music reviews, and internet culture.
+lede_ko: 하루와 한 해를 요약해 주는 장치와 생성 도구가 기본값이 된 때에, 감정과 창작 문법, 곡의 표시와 개인 사이트가 어떻게 달라졌는지를 철학, 문화, 영상·음악 평론, 인터넷 문화로 읽는다.
+desc_en: Issue 01, Once the Way of Making Changed. Philosophy, creative grammar, film and music reviews, internet culture.
+desc_ko: 1호 「만드는 방식이 바뀐 뒤」. 철학, 창작 문법, 영상·음악 평론, 인터넷 문화.
 line_철학: 감정, 원형 같은 오래된 개념을 오늘의 자료로 읽은 글.
 line_문화: 공연, 음악, 창작이 만들어지고 유통되는 방식을 다룬 글.
 line_인터넷문화: 웹에서 퍼지고 사라지는 것들을 다룬 글.
