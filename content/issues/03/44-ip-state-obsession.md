@@ -60,6 +60,12 @@ date: 2027-01-16
 
 > [질문] 법은 IP를 어떻게 정의하고, 산업은 같은 낱말에 무엇을 더하는가?
 
+<figure class="plate" id="ph1">
+<img src="img/44-pororo.jpg" data-print="photo/issue01/print/44-pororo_print_gray.jpg" alt="쇼핑몰 무대 앞에 관객이 가득 모여 캐릭터 공연을 보고 있다" loading="lazy">
+<figcaption><b>사진 1</b> 쇼핑몰 무대에서 열린 캐릭터 「뽀로로」 공연. 2013년 12월, 싱가포르.</figcaption>
+<p class="src">사진: ProjectManhattan, 2013년 12월 15일. 출처: Wikimedia Commons, ‘Pororo the Little Penguin performance, Nex, Singapore - 20131215.jpg’. CC BY-SA 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
+</figure>
+
 ### 1. 법이 정의하는 지식재산
 
 IP는 지식재산(Intellectual Property)의 약어다. 법에 있는 말은 '지식재산'과 '지식재산권'이고 'IP'라는 약어는 없다. 지식재산기본법 제3조는 지식재산을 "인간의 창조적 활동 또는 경험 등에 의하여 창출되거나 발견된 지식ㆍ정보ㆍ기술, 사상이나 감정의 표현, 영업이나 물건의 표시, 생물의 품종이나 유전자원, 그 밖에 무형적인 것으로서 재산적 가치가 실현될 수 있는 것"으로 정의하고, 지식재산권을 "법령 또는 조약 등에 따라 인정되거나 보호되는 지식재산에 관한 권리"로 정의한다.[^8] 이 정의는 범위가 넓다. 발명과 상표와 유전자원과 영화가 한 문장에 들어간다. 정의를 보면 지식재산은 대상이고 지식재산권은 그 대상에 붙는 권리이므로, 대상은 재산적 가치가 실현될 수 있는 것이면 되고 권리는 법령이 인정해야 생긴다.
@@ -502,6 +508,12 @@ The next chapter reads the distinction on which the whole study rests, the legal
 ## II. The two layers of IP
 
 > [Question] How does the law define IP, and what does industry add to the same word?
+
+<figure class="plate" id="ph1">
+<img src="img/44-pororo.jpg" data-print="photo/issue01/print/44-pororo_print_gray.jpg" alt="A crowd gathered in front of a shopping-mall stage for a character show" loading="lazy">
+<figcaption><b>Photo 1</b> A show of the character Pororo on a shopping-mall stage in Singapore, December 2013.</figcaption>
+<p class="src">Photo: ProjectManhattan, 15 December 2013. Source: Wikimedia Commons, “Pororo the Little Penguin performance, Nex, Singapore - 20131215.jpg”. CC BY-SA 3.0. The black-and-white version is shared under the same licence (CC BY-SA 3.0).</p>
+</figure>
 
 ### 1. What the law defines
 

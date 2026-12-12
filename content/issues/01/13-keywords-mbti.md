@@ -53,6 +53,12 @@ date: 2026-12-12
 
 > [질문] 네 글자의 유형은 누가 어떤 목적으로 만들었고, 한국에는 언제 어떤 경로로 들어왔는가?
 
+<figure class="plate" id="ph1">
+<img src="img/13-briggs-myers.jpg" data-print="photo/issue01/print/13-briggs-myers_print_gray.jpg" alt="캐서린 브릭스와 딸 이저벨 브릭스 마이어스의 사진" loading="lazy">
+<figcaption><b>사진 1</b> 캐서린 브릭스와 딸 이저벨 브릭스 마이어스.</figcaption>
+<p class="src">출처: Wikimedia Commons, ‘Katharine Briggs and Isabel Briggs-Myers.jpg’. 퍼블릭 도메인(미상, Katharine Myers 제공).</p>
+</figure>
+
 ### 1. 융의 『심리학적 유형』
 
 MBTI의 이론적 뿌리는 카를 융(Carl Gustav Jung)이 1921년에 낸 『심리학적 유형(Psychologische Typen)』이다.[^7] 융은 마음이 바깥 세계로 향하는지(외향) 안쪽으로 향하는지(내향)를 나누고, 이 태도에 사고, 감정, 감각, 직관이라는 네 가지 심리 기능을 곱해 여덟 가지 유형을 제시했다.[^8] 서울대병원 정신건강의학과 권준수 교수는 사람을 몇 개의 유형으로 나누려는 시도가 히포크라테스의 네 체액설이나 이제마의 사상의학에서 보듯 오래되었다고 짚었다.[^8] 유형론은 사람의 다양함을 다루기 쉬운 수로 줄여 주는 대신, 줄어든 만큼의 정보를 잃는다.
@@ -585,6 +591,12 @@ Terms are fixed first. "MBTI" means the official test whose rights are held by t
 ## II. Genealogy: From Jung's Typology to Myers's Indicator
 
 > [Question] Who made the four-letter types and for what purpose, and when and by what route did they reach Korea?
+
+<figure class="plate" id="ph1">
+<img src="img/13-briggs-myers.jpg" data-print="photo/issue01/print/13-briggs-myers_print_gray.jpg" alt="A photograph of Katharine Briggs and her daughter Isabel Briggs Myers" loading="lazy">
+<figcaption><b>Photo 1</b> Katharine Briggs and her daughter Isabel Briggs Myers.</figcaption>
+<p class="src">Source: Wikimedia Commons, “Katharine Briggs and Isabel Briggs-Myers.jpg”. Public domain (author unknown, courtesy of Katharine Myers).</p>
+</figure>
 
 ### 1. Jung's *Psychological Types*
 
