@@ -43,7 +43,7 @@ draft: true
 
 [*] 이와이 슌지(岩井俊二)는 일본의 영화감독이다. 「러브레터」(1995), 「스왈로우테일」(1996), 「4월 이야기」(1998) 등을 만들었다. 게시판(BBS, bulletin board system)은 이용자가 글을 올리고 서로 답하는 웹 공간으로, 2000년 무렵 팬 모임과 익명 대화가 모이던 대표적인 형식이었다.
 
-DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었다고 〈익스클레임!〉이 전한다.[^4] 이와이는 영화를 한 가지 형태로 두지 않으려는 사람이다. 뉴욕의 한 상영회 뒤 인터뷰에서 그는 새로운 가능성을 시도하는 것을 좋아해서 자기 영화가 여러 형태를 띠게 된다고 답했고, 영화만 붙들고 있으면 학교 숙제를 하는 아이처럼 느껴질 것이라고 말했다.[^7] 같은 인터뷰에서 두 소년이 중심이고 여성 주인공이 화면에 나오지 않는 영화는 처음이었지만 어렵지는 않았다고도 했다.[^7] 게시판에서 시작된 이야기라는 점을 생각하면, 릴리가 화면에 거의 나오지 않는 설계는 우연으로 보이지 않는다. 게시판의 글쓴이는 글자로만 존재하는데, 영화가 릴리를 같은 방식으로 다루기 때문이다.
+DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었다고 〈익스클레임!〉이 전한다.[^4] 이와이는 영화를 한 가지 형태로 두지 않으려는 사람이다. 뉴욕의 한 상영회 뒤 인터뷰에서 그는 새로운 가능성을 시도하는 것을 좋아해서 자기 영화가 여러 형태를 띠게 된다고 답했고, 영화만 붙들고 있으면 학교 숙제를 하는 아이처럼 느껴질 것이라고 말했다.[^6] 같은 인터뷰에서 두 소년이 중심이고 여성 주인공이 화면에 나오지 않는 영화는 처음이었지만 어렵지는 않았다고도 했다.[^6] 게시판에서 시작된 이야기라는 점을 생각하면, 릴리가 화면에 거의 나오지 않는 설계는 우연으로 보이지 않는다. 게시판의 글쓴이는 글자로만 존재하는데, 영화가 릴리를 같은 방식으로 다루기 때문이다.
 
 ## 청춘영화의 장면들이 기능을 잃는 방식
 
@@ -57,7 +57,7 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 [*] 원조교제(援助交際, 엔조 코사이)는 1990년대 일본에서 미성년 여성이 성인 남성에게 금품을 받고 만남을 갖는 행위를 가리키던 말이다. 영화에서는 슈스케가 시오리를 협박해 이 일을 시키는 것으로 나온다.
 
-이 일련의 사건에 어른은 거의 끼어들지 못한다. 오헤어는 〈살롱〉에서 영화가 그린 학교를 폭력과 매춘이 있는 혼란스러운 곳이라고 썼고, 일본 청소년 비행이 서양보다 순하리라 여겼던 자신의 짐작이 흔들렸다고 적었다.[^3] 〈익스클레임!〉의 트래비스 매켄지 후버(Travis Mackenzie Hoover)는 영화가 청춘 비극을 상투적으로 소비하지 않는다고 보았다. 따돌림과 집단 괴롭힘, 매춘, 강간이 얽힌 이야기이지만 선정적으로 흐르지 않는다는 평이다.[^4] 이와이도 2021년 인터뷰에서 이 영화를 보는 관객의 반응이 갈린다고 말했다. 어떤 사람은 자기 삶으로 보고, 어떤 사람은 그런 경험이 없다는 것이다.[^8] 학원 잔혹극이라는 장르의 관습은 가해자와 피해자의 구도를 선명하게 세우는데, 이 영화는 가해자 슈스케의 변화도, 피해자 유이치가 가해에 가담하는 과정도 모두 선명하게 정리하지 않는다.
+이 일련의 사건에 어른은 거의 끼어들지 못한다. 오헤어는 〈살롱〉에서 영화가 그린 학교를 폭력과 매춘이 있는 혼란스러운 곳이라고 썼고, 일본 청소년 비행이 서양보다 순하리라 여겼던 자신의 짐작이 흔들렸다고 적었다.[^3] 〈익스클레임!〉의 트래비스 매켄지 후버(Travis Mackenzie Hoover)는 영화가 청춘 비극을 상투적으로 소비하지 않는다고 보았다. 따돌림과 집단 괴롭힘, 매춘, 강간이 얽힌 이야기이지만 선정적으로 흐르지 않는다는 평이다.[^4] 이와이도 2021년 인터뷰에서 이 영화를 보는 관객의 반응이 갈린다고 말했다. 어떤 사람은 자기 삶으로 보고, 어떤 사람은 그런 경험이 없다는 것이다.[^7] 학원 잔혹극이라는 장르의 관습은 가해자와 피해자의 구도를 선명하게 세우는데, 이 영화는 가해자 슈스케의 변화도, 피해자 유이치가 가해에 가담하는 과정도 모두 선명하게 정리하지 않는다.
 
 ## 게시판이 화면으로 올라올 때
 
@@ -91,9 +91,9 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 ## 평단의 반응
 
-반응은 크게 갈렸다. 오헤어는 〈살롱〉에서 이 영화를 방대하고 모험적이지만 때로 어리둥절하다고 평하면서도 좋아한다고 적었다. 그는 일본 신물결을 영화광의 울타리에서 끌어낼 수 있다고 보았고, 장면이 시간 순서대로 이어지지 않고 중요한 사건이 관객의 추론에 맡겨진다는 점을 짚었다.[^3] 토탈 필름은 영화가 꿈결 같은 아름다움에도 불구하고 답답할 만큼 산만하고 가볍다고 평했다.[^9] 〈아이 포 필름〉은 이와이가 일부러 모호하게 만드는 것이 아니며 허세 부리는 예술영화가 아니라고 옹호했다.[^10]
+반응은 크게 갈렸다. 오헤어는 〈살롱〉에서 이 영화를 방대하고 모험적이지만 때로 어리둥절하다고 평하면서도 좋아한다고 적었다. 그는 일본 신물결을 영화광의 울타리에서 끌어낼 수 있다고 보았고, 장면이 시간 순서대로 이어지지 않고 중요한 사건이 관객의 추론에 맡겨진다는 점을 짚었다.[^3]
 
-오헤어는 이 영화가 서로를 이어 준다고 자처하는 현대 문화가 실제로는 사람들을 떼어 놓는다는 오래된 불만을 이와이가 제기한다고 읽었다. 그는 글의 맺음에서 울타리 양쪽에 서서 서로 보지도 말을 걸지도 못하는 유이치와 시오리의 모습을 영화의 요약으로 꼽았다.[^3] 후버는 2005년 DVD 평에서 이 영화가 소외의 원인을 인터넷에 돌리는 비평가들을 반박한다고 썼다. 그는 인터넷을 소외가 낳은 증상으로 읽고, 이 영화가 오타쿠 국가의 일그러진 동기를 더 공부한 감독들보다 잘 이해한다고 평했다.[^4] 〈재팬 타임스〉는 2001년 개봉 평에서 십대 문화가 온라인 채팅방과 게시판으로 옮겨 가는 모습을 영화의 틀로 삼았다.[^6]
+오헤어는 이 영화가 서로를 이어 준다고 자처하는 현대 문화가 실제로는 사람들을 떼어 놓는다는 오래된 불만을 이와이가 제기한다고 읽었다. 그는 글의 맺음에서 울타리 양쪽에 서서 서로 보지도 말을 걸지도 못하는 유이치와 시오리의 모습을 영화의 요약으로 꼽았다.[^3] 후버는 2005년 DVD 평에서 이 영화가 소외의 원인을 인터넷에 돌리는 비평가들을 반박한다고 썼다. 그는 인터넷을 소외가 낳은 증상으로 읽고, 이 영화가 오타쿠 국가의 일그러진 동기를 더 공부한 감독들보다 잘 이해한다고 평했다.[^4]
 
 ## 2000년 전후의 디지털 문화로 읽기
 
@@ -105,7 +105,7 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 ## 만든 이들과 영화의 위치
 
-시네마투데이의 작품 정보에 따르면 영화는 2001년 10월 6일 일본에서 개봉했고 상영 시간은 146분이다. 감독과 각본은 이와이 슌지, 음악은 고바야시 다케시, 촬영은 시노다 노보루, 배급은 록웰 아이즈다.[^2] 주연은 이치하라 하야토(유이치), 오시나리 슈고(슈스케), 이토 아유미(요코), 아오이 유(시오리)다. 릴리 슈슈의 노래는 가수 살류가 불렀다.[^2][^7]
+시네마투데이의 작품 정보에 따르면 영화는 2001년 10월 6일 일본에서 개봉했고 상영 시간은 146분이다. 감독과 각본은 이와이 슌지, 음악은 고바야시 다케시, 촬영은 시노다 노보루, 배급은 록웰 아이즈다.[^2] 주연은 이치하라 하야토(유이치), 오시나리 슈고(슈스케), 이토 아유미(요코), 아오이 유(시오리)다. 릴리 슈슈의 노래는 가수 살류가 불렀다.[^2][^6]
 
 ## 참고문헌
 
@@ -114,11 +114,8 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 3. O'Hehir, Andrew. "All About Lily Chou-Chou." *Salon*, 2002년 7월 24일. https://salon.com/2002/07/24/lily
 4. Hoover, Travis Mackenzie. 「All About Lily Chou-Chou」 DVD 평. *Exclaim!*, 2005년 4월 1일. https://exclaim.ca/film/article/all_about_lily_chou-chou-shunji_iwai
 5. 「岩井俊二監督が語る―フィルムルック探求の変遷、そしていま8K映像に感じること」. *Video SALON*, 2019년 9월 12일. https://videosalon.jp/news/astrodesign_8k_seminar/
-6. 「All About Lily Chou Chou」. *The Japan Times*, 2001년 11월 7일. https://www.japantimes.co.jp/culture/2001/11/07/films/film-reviews/disturbing-signals-from-distant-planet-y
-7. 「Shunji Iwai Interview」. Subway Cinema. 링컨 센터 상영 뒤 진행된 인터뷰. https://www.subwaycinema.com/shunji-iwai-interview
-8. Osmond, Andrew. 「Interview: Shunji Iwai」. All the Anime 블로그, 2021년 1월 29일. https://blog.alltheanime.com/interview-shunji-iwai/
-9. 「All About Lily Chou-Chou」 평. *Total Film*(GamesRadar 재수록), 2002년 8월. https://www.gamesradar.com/all-about-lily-chou-chou-review
-10. 「All About Lily Chou-Chou」 평. *Eye for Film*, 2002년 10월. https://www.eyeforfilm.co.uk/
+6. 「Shunji Iwai Interview」. Subway Cinema. 링컨 센터 상영 뒤 진행된 인터뷰. https://www.subwaycinema.com/shunji-iwai-interview
+7. Osmond, Andrew. 「Interview: Shunji Iwai」. All the Anime 블로그, 2021년 1월 29일. https://blog.alltheanime.com/interview-shunji-iwai/
 
 === en
 <p class="kw"><span>Keywords</span> Shunji Iwai, All About Lily Chou-Chou, youth film, school cruelty, internet novel, bulletin board, ether, Japan around 2000</p>
@@ -142,7 +139,7 @@ The film started on the web before it reached a cinema. Shunji Iwai* opened the 
 
 [*] Shunji Iwai is a Japanese film director who made Love Letter (1995), Swallowtail (1996) and April Story (1998), among others. A bulletin board (BBS, bulletin board system) is a web space where users post and answer one another; around 2000 it was a main form for fan communities and anonymous talk.
 
-Exclaim! reports that the DVD carried a making-of feature on the film's origins as an internet novel.[^4] Iwai is not a director who keeps a film in one form. In an interview after a screening in New York he said he likes to try new possibilities, so his films take different forms, and that if he focused only on the film he would feel like a child writing a school report. In the same interview he said that a film with two boys at the center and a female lead who never appears on screen was a first for him but not hard.[^7] Given that the story began on a bulletin board, it is hard to think it chance that Lily is built to barely appear. A poster on a board exists only as text, and the film treats Lily the same way.
+Exclaim! reports that the DVD carried a making-of feature on the film's origins as an internet novel.[^4] Iwai is not a director who keeps a film in one form. In an interview after a screening in New York he said he likes to try new possibilities, so his films take different forms, and that if he focused only on the film he would feel like a child writing a school report. In the same interview he said that a film with two boys at the center and a female lead who never appears on screen was a first for him but not hard.[^6] Given that the story began on a bulletin board, it is hard to think it chance that Lily is built to barely appear. A poster on a board exists only as text, and the film treats Lily the same way.
 
 ## How the youth film's scenes lose their function
 
@@ -156,7 +153,7 @@ Shusuke blackmails a classmate, Shiori (Yu Aoi), into enjo kosai* and draws Yuic
 
 [*] Enjo kosai ("compensated dating") was the term in 1990s Japan for minors meeting adults for money or goods. In the film Shusuke blackmails Shiori into it.
 
-Adults can hardly reach any of this. O'Hehir wrote in Salon that the school the film shows is a chaotic place of violence and prostitution, and that it shook his assumption that Japanese youth delinquency would be milder than in the West.[^3] Travis Mackenzie Hoover wrote in Exclaim! that the film does not consume youth tragedy as a cliché: a story tangled with bullying, hazing, prostitution and rape that does not turn sensational.[^4] In a 2021 interview Iwai said viewers react differently: some see it as their own life and some have had no such experience.[^8] The convention of school-cruelty fiction sets up a clear line between perpetrator and victim. This film clears up neither the change in the perpetrator Shusuke nor the way the victim Yuichi comes to take part in the harm.
+Adults can hardly reach any of this. O'Hehir wrote in Salon that the school the film shows is a chaotic place of violence and prostitution, and that it shook his assumption that Japanese youth delinquency would be milder than in the West.[^3] Travis Mackenzie Hoover wrote in Exclaim! that the film does not consume youth tragedy as a cliché: a story tangled with bullying, hazing, prostitution and rape that does not turn sensational.[^4] In a 2021 interview Iwai said viewers react differently: some see it as their own life and some have had no such experience.[^7] The convention of school-cruelty fiction sets up a clear line between perpetrator and victim. This film clears up neither the change in the perpetrator Shusuke nor the way the victim Yuichi comes to take part in the harm.
 
 ## When the board rises onto the screen
 
@@ -190,9 +187,9 @@ The way the film handles time connects to that sense of condition. The story doe
 
 ## How it was received
 
-Opinion split. O'Hehir wrote in Salon that the film is sprawling and adventurous and at times baffling, and that he loved it anyway. He thought it could lift the new Japanese cinema out of the film-geek ghetto, and noted that scenes do not run in chronological order and key events are left for viewers to infer.[^3] Total Film found it frustratingly diffuse and airy despite its dreamy beauty.[^9] Eye for Film defended it, saying Iwai is not intentionally oblique and this is not a pretentious arthouse tranquilliser.[^10]
+Opinion split. O'Hehir wrote in Salon that the film is sprawling and adventurous and at times baffling, and that he loved it anyway. He thought it could lift the new Japanese cinema out of the film-geek ghetto, and noted that scenes do not run in chronological order and key events are left for viewers to infer.[^3]
 
-O'Hehir read the film as Iwai making the old complaint that modern culture, as it purports to bring people together, actually keeps them separate. He closed the review with the image of Yuichi and Shiori on opposite sides of a hedge, unable to see or speak to each other, as a summary of the film.[^3] Hoover wrote in a 2005 DVD review that the film refutes critics who blame alienation on the internet. He reads the internet as a symptom of alienation, and judged that the film understands the motivations behind the otaku nation better than many more studied directors.[^4] The Japan Times framed its 2001 review around teen culture moving into online chat rooms and message boards.[^6]
+O'Hehir read the film as Iwai making the old complaint that modern culture, as it purports to bring people together, actually keeps them separate. He closed the review with the image of Yuichi and Shiori on opposite sides of a hedge, unable to see or speak to each other, as a summary of the film.[^3] Hoover wrote in a 2005 DVD review that the film refutes critics who blame alienation on the internet. He reads the internet as a symptom of alienation, and judged that the film understands the motivations behind the otaku nation better than many more studied directors.[^4]
 
 ## Reading it as Japan's digital culture around 2000
 
@@ -204,7 +201,7 @@ Third, the question of whether digital media reduces or increases loneliness. If
 
 ## The makers and the film's place
 
-According to Cinema Today's film data, the film opened in Japan on 6 October 2001 and runs 146 minutes. Shunji Iwai wrote and directed, Takeshi Kobayashi composed the music, Noboru Shinoda was the cinematographer and Rockwell Eyes distributed.[^2] The leads are Hayato Ichihara (Yuichi), Shugo Oshinari (Shusuke), Ayumi Ito (Yoko) and Yu Aoi (Shiori). Lily Chou-Chou's songs were sung by the singer Salyu.[^2][^7]
+According to Cinema Today's film data, the film opened in Japan on 6 October 2001 and runs 146 minutes. Shunji Iwai wrote and directed, Takeshi Kobayashi composed the music, Noboru Shinoda was the cinematographer and Rockwell Eyes distributed.[^2] The leads are Hayato Ichihara (Yuichi), Shugo Oshinari (Shusuke), Ayumi Ito (Yoko) and Yu Aoi (Shiori). Lily Chou-Chou's songs were sung by the singer Salyu.[^2][^6]
 
 ## References
 
@@ -213,8 +210,5 @@ According to Cinema Today's film data, the film opened in Japan on 6 October 200
 3. O'Hehir, Andrew. "All About Lily Chou-Chou." *Salon*, 24 July 2002. https://salon.com/2002/07/24/lily
 4. Hoover, Travis Mackenzie. DVD review of All About Lily Chou-Chou. *Exclaim!*, 1 April 2005. https://exclaim.ca/film/article/all_about_lily_chou-chou-shunji_iwai
 5. "岩井俊二監督が語る―フィルムルック探求の変遷、そしていま8K映像に感じること." *Video SALON*, 12 September 2019. https://videosalon.jp/news/astrodesign_8k_seminar/
-6. "All About Lily Chou Chou." *The Japan Times*, 7 November 2001. https://www.japantimes.co.jp/culture/2001/11/07/films/film-reviews/disturbing-signals-from-distant-planet-y
-7. "Shunji Iwai Interview." Subway Cinema, conducted after a screening at the Film Society of Lincoln Center. https://www.subwaycinema.com/shunji-iwai-interview
-8. Osmond, Andrew. "Interview: Shunji Iwai." All the Anime blog, 29 January 2021. https://blog.alltheanime.com/interview-shunji-iwai/
-9. Review of All About Lily Chou-Chou. *Total Film* (reprinted at GamesRadar), August 2002. https://www.gamesradar.com/all-about-lily-chou-chou-review
-10. Review of All About Lily Chou-Chou. *Eye for Film*, October 2002. https://www.eyeforfilm.co.uk/
+6. "Shunji Iwai Interview." Subway Cinema, conducted after a screening at the Film Society of Lincoln Center. https://www.subwaycinema.com/shunji-iwai-interview
+7. Osmond, Andrew. "Interview: Shunji Iwai." All the Anime blog, 29 January 2021. https://blog.alltheanime.com/interview-shunji-iwai/

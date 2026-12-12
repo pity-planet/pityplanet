@@ -26,7 +26,7 @@ draft: true
 
 ## 야유와 감독상
 
-「퍼스널 쇼퍼」는 2016년 5월 칸 영화제 경쟁 부문에 올랐다.[^2] 첫 상영에서는 일부 관객이 야유를 보냈고, 〈SBS〉의 피오나 윌리엄스(Fiona Williams)는 이를 관습적인 결말을 기대한 관객의 반응으로 읽었다.[^12] 올리비에 아사야스*의 영화는 그런데도 감독상을 받았다. 칸 영화제 공식 페이지에는 공동 수상(ex aequo)으로 올라 있고, 수상 소식은 5월 22일자로 실려 있다.[^2] 공동 수상작은 크리스티안 문주의 「졸업」이다.
+「퍼스널 쇼퍼」는 2016년 5월 칸 영화제 경쟁 부문에 올랐다.[^2] 첫 상영에서는 일부 관객이 야유를 보냈고, 〈SBS〉의 피오나 윌리엄스(Fiona Williams)는 이를 관습적인 결말을 기대한 관객의 반응으로 읽었다.[^11] 올리비에 아사야스*의 영화는 그런데도 감독상을 받았다. 칸 영화제 공식 페이지에는 공동 수상(ex aequo)으로 올라 있고, 수상 소식은 5월 22일자로 실려 있다.[^2] 공동 수상작은 크리스티안 문주의 「졸업」이다.
 
 [*] 올리비에 아사야스(Olivier Assayas)는 프랑스의 영화감독이다. 「클라우즈 오브 실스 마리아」(2014)로 크리스틴 스튜어트와 처음 작업했고, 이 영화의 각본도 직접 썼다. 크리스티안 문주(Cristian Mungiu)는 루마니아의 영화감독이다.
 
@@ -109,9 +109,9 @@ draft: true
 
 ## 평단의 읽기
 
-비평은 호의와 유보로 갈렸다. 피터 브래드쇼(Peter Bradshaw)는 〈가디언〉에서 이 영화를 아사야스의 오랜만에 나온 최고작이자 스튜어트의 지금까지 최고 연기로 꼽았고, 장르물처럼 보이지 않는다는 점이 무서움의 열쇠라고 썼다.[^10] 스테퍼니 재커렉(Stephanie Zacharek)은 〈타임〉에서 이 영화를 이상하고 아름답게 만든 작품이며 배우와 감독이 모두 두 가지 임무에 힘을 얻었다고 평했다.[^11] 존 블리즈데일은 〈시네뷰〉에서 별 다섯 중 셋을 주면서 예측 가능한 반전이 흥미를 깎는다고 아쉬워했다.[^6] 피오나 윌리엄스는 〈SBS〉에서 영화가 쉬운 답을 하나도 주지 않으며 야유는 관습적인 결말을 기대한 관객에게서 나왔다고 보았다.[^12] 〈아이리시 타임스〉는 칸 현장 평에서 무섭지 않은 유령 이야기에 지적 깊이가 부족한 심리극을 입혔다고 혹평했다.[^13]
+비평은 호의와 유보로 갈렸다. 스테퍼니 재커렉(Stephanie Zacharek)은 〈타임〉에서 이 영화를 이상하고 아름답게 만든 작품이며 배우와 감독이 모두 두 가지 임무에 힘을 얻었다고 평했다.[^10] 존 블리즈데일은 〈시네뷰〉에서 별 다섯 중 셋을 주면서 예측 가능한 반전이 흥미를 깎는다고 아쉬워했다.[^6] 피오나 윌리엄스는 〈SBS〉에서 영화가 쉬운 답을 하나도 주지 않으며 야유는 관습적인 결말을 기대한 관객에게서 나왔다고 보았다.[^11] 
 
-배우에 대한 평가는 거의 일치한다. 재커렉은 스튜어트가 느긋하면서도 타오른다고 썼고, 카스먼은 스튜어트의 연기가 영화를 하나로 묶는다고 했으며, 롬니는 극도로 절제된 연기라고 적었다.[^11][^9][^3] 스튜어트는 아사야스와 함께한 앞선 영화 「클라우즈 오브 실스 마리아」로 세자르상을 받았다.[^11]
+배우에 대한 평가는 거의 일치한다. 재커렉은 스튜어트가 느긋하면서도 타오른다고 썼고, 카스먼은 스튜어트의 연기가 영화를 하나로 묶는다고 했으며, 롬니는 극도로 절제된 연기라고 적었다.[^10][^9][^3] 스튜어트는 아사야스와 함께한 앞선 영화 「클라우즈 오브 실스 마리아」로 세자르상을 받았다.[^10]
 
 카스먼은 영화가 무엇을 하려는지 아직 가늠하는 중이라고 쓰면서 글을 맺었다.[^9] 이 유보가 「퍼스널 쇼퍼」 비평의 정직한 모습이다. 이 영화는 읽는 사람이 어느 층을 따라가느냐에 따라 다른 영화가 된다.
 
@@ -140,17 +140,15 @@ draft: true
 7. Kim, Kristen Yoonsoo. "'Personal Shopper' Director Olivier Assayas Talks About Texting with Ghosts." *VICE*, 2017년 3월 14일. https://www.vice.com/en_us/article/pgwz57/personal-shopper-director-olivier-assayas-talks-about-texting-with-ghosts
 8. Kasman, Daniel. "The Process of Dreaming: Oliver Assayas Discusses 'Personal Shopper' on Notebook." *MUBI Notebook*, 2016년 10월 6일. https://mubi.com/en/notebook/posts/the-process-of-dreaming-oliver-assayas-discusses-personal-shopper
 9. Kasman, Daniel. "Cannes 2016. Olivier Assayas' 'Personal Shopper'." *MUBI Notebook*, 2016년 5월 19일. https://mubi.com/notebook/posts/cannes-2016-olivier-assayas-personal-shopper
-10. Bradshaw, Peter. "Personal Shopper review: Kristen Stewart's psychic spooker is a must-have." *The Guardian*, 2016년 5월 16일. https://www.theguardian.com/film/2016/may/16/personal-shopper-review-kristen-stewarts-psychic-spooker-is-a-must-have
-11. Zacharek, Stephanie. 「Personal Shopper」 영화평. *TIME*, 2017년 3월 9일. https://time.com/4696431/kristen-stewart-personal-shopper-review
-12. Williams, Fiona. 「Personal Shopper」 영화평. *SBS*, 2016년 5월 18일(2019년 11월 6일 갱신). https://www.sbs.com.au/whats-on/article/personal-shopper-review-kristen-stewart-is-a-rare-medium-in-unfairly-panned-ghost-drama-cannes/sh70y32p6
-13. Irish Times. "Personal Shopper Cannes review: Kristen Stewart film gets booed at festival." 2016년 5월. https://www.irishtimes.com/culture/film/personal-shopper-cannes-review-kristen-stewart-film-gets-booed-at-festival-1.2650657
+10. Zacharek, Stephanie. 「Personal Shopper」 영화평. *TIME*, 2017년 3월 9일. https://time.com/4696431/kristen-stewart-personal-shopper-review
+11. Williams, Fiona. 「Personal Shopper」 영화평. *SBS*, 2016년 5월 18일(2019년 11월 6일 갱신). https://www.sbs.com.au/whats-on/article/personal-shopper-review-kristen-stewart-is-a-rare-medium-in-unfairly-panned-ghost-drama-cannes/sh70y32p6
 
 === en
 <p class="kw"><span>Keywords</span> Olivier Assayas, Personal Shopper, spiritism, text messages, mourning, Cannes, Kristen Stewart</p>
 
 ## Boos and a directing prize
 
-Personal Shopper was in the Cannes competition in May 2016.[^2] Some viewers booed at its first screening, and Fiona Williams of SBS read this as the reaction of an audience expecting a conventional ending.[^12] The film by Olivier Assayas* nevertheless won the directing prize. The festival's official page lists it as a shared award (ex aequo), with the news dated 22 May.[^2] The other winner was Cristian Mungiu's Graduation.
+Personal Shopper was in the Cannes competition in May 2016.[^2] Some viewers booed at its first screening, and Fiona Williams of SBS read this as the reaction of an audience expecting a conventional ending.[^11] The film by Olivier Assayas* nevertheless won the directing prize. The festival's official page lists it as a shared award (ex aequo), with the news dated 22 May.[^2] The other winner was Cristian Mungiu's Graduation.
 
 [*] Olivier Assayas is a French film director. He first worked with Kristen Stewart on Clouds of Sils Maria (2014) and wrote Personal Shopper himself. Cristian Mungiu is a Romanian director.
 
@@ -233,9 +231,9 @@ The moment the last question turns into "is it just me" gains meaning in this fr
 
 ## How critics read it
 
-The critics split between warmth and reserve. Peter Bradshaw wrote in The Guardian that it was Assayas's best film for a long time and Stewart's best performance to date, and that the fact it does not look like a genre piece is the key to how frightening it is.[^10] Stephanie Zacharek wrote in Time that it is a strange and beautifully made film and that star and director are energized by a dual mission.[^11] John Bleasdale gave three stars out of five in CineVue and regretted the predictable twists.[^6] Fiona Williams wrote for SBS that the film gives no easy answers and that the boos came from viewers expecting a conventional ending.[^12] The Irish Times, in its Cannes review, was harsh: a ghost story with no scares wrapped around a psychological drama with no intellectual purchase.[^13]
+The critics split between warmth and reserve. Stephanie Zacharek wrote in Time that it is a strange and beautifully made film and that star and director are energized by a dual mission.[^10] John Bleasdale gave three stars out of five in CineVue and regretted the predictable twists.[^6] Fiona Williams wrote for SBS that the film gives no easy answers and that the boos came from viewers expecting a conventional ending.[^11] 
 
-Opinions about the performance are nearly uniform. Zacharek found Stewart both laid back and ablaze, Kasman said her acting holds the film together, and Romney called it extremely restrained.[^11][^9][^3] Stewart had won a César for Clouds of Sils Maria, her earlier film with Assayas.[^11]
+Opinions about the performance are nearly uniform. Zacharek found Stewart both laid back and ablaze, Kasman said her acting holds the film together, and Romney called it extremely restrained.[^10][^9][^3] Stewart had won a César for Clouds of Sils Maria, her earlier film with Assayas.[^10]
 
 Kasman ended by saying he was still working out what the film is attempting.[^9] That reserve is an honest picture of the criticism. The film becomes a different film depending on which layer one follows.
 
@@ -264,7 +262,5 @@ Assayas said in an interview that he was recovering from a shock while making th
 7. Kim, Kristen Yoonsoo. "'Personal Shopper' Director Olivier Assayas Talks About Texting with Ghosts." *VICE*, 14 March 2017. https://www.vice.com/en_us/article/pgwz57/personal-shopper-director-olivier-assayas-talks-about-texting-with-ghosts
 8. Kasman, Daniel. "The Process of Dreaming: Oliver Assayas Discusses 'Personal Shopper' on Notebook." *MUBI Notebook*, 6 October 2016. https://mubi.com/en/notebook/posts/the-process-of-dreaming-oliver-assayas-discusses-personal-shopper
 9. Kasman, Daniel. "Cannes 2016. Olivier Assayas' 'Personal Shopper'." *MUBI Notebook*, 19 May 2016. https://mubi.com/notebook/posts/cannes-2016-olivier-assayas-personal-shopper
-10. Bradshaw, Peter. "Personal Shopper review: Kristen Stewart's psychic spooker is a must-have." *The Guardian*, 16 May 2016. https://www.theguardian.com/film/2016/may/16/personal-shopper-review-kristen-stewarts-psychic-spooker-is-a-must-have
-11. Zacharek, Stephanie. Review of Personal Shopper. *TIME*, 9 March 2017. https://time.com/4696431/kristen-stewart-personal-shopper-review
-12. Williams, Fiona. Review of Personal Shopper. *SBS*, 18 May 2016 (updated 6 November 2019). https://www.sbs.com.au/whats-on/article/personal-shopper-review-kristen-stewart-is-a-rare-medium-in-unfairly-panned-ghost-drama-cannes/sh70y32p6
-13. Irish Times. "Personal Shopper Cannes review: Kristen Stewart film gets booed at festival." May 2016. https://www.irishtimes.com/culture/film/personal-shopper-cannes-review-kristen-stewart-film-gets-booed-at-festival-1.2650657
+10. Zacharek, Stephanie. Review of Personal Shopper. *TIME*, 9 March 2017. https://time.com/4696431/kristen-stewart-personal-shopper-review
+11. Williams, Fiona. Review of Personal Shopper. *SBS*, 18 May 2016 (updated 6 November 2019). https://www.sbs.com.au/whats-on/article/personal-shopper-review-kristen-stewart-is-a-rare-medium-in-unfairly-panned-ghost-drama-cannes/sh70y32p6
