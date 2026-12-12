@@ -167,7 +167,7 @@ def spread_visual(slug, a, i, side, ctx):
         return (f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>'
                 f'<div class="orng" style="left:8mm;top:18mm;width:200mm">{ctx["ascii"](a, a["slug"], 60, 42, 3)}</div>'
                 f'<div class="ds-cap" style="left:15mm;bottom:15mm;color:{PAPER}">{esc(ctx["cap"](a["slug"]))}</div>')
-    if slug == 'grammar-ai-creation':
+    if slug in ('grammar-ai-creation', 'grammar-ai-creation-2'):
         names = [re.sub('<[^>]+>', '', c['name']) for c in ctx['chs'](a) if c['roman']]
         cols = ''.join(f'<div class="vert" style="right:{18 + k * 17}mm;top:22mm;{"color:" + PAPER if k % 2 else ""}">{esc(n)}</div>' for k, n in enumerate(names[:10]))
         return f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>{cols}'
