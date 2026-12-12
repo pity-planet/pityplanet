@@ -79,3 +79,7 @@ CSS += """
 .summary .sb .sp{display:block;margin:0 0 .8em}
 .summary .sb .sp:last-child{margin-bottom:0}
 """
+
+CSS += """
+#rnd{font-family:'MagPx','MagKR',sans-serif}
+"""

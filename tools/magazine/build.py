@@ -536,7 +536,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
+<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a></nav><script src="{B}mag/random.js" defer></script>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
@@ -1030,6 +1030,7 @@ def main():
     write('mag/figure.css', open(os.path.join(HERE, 'figure.css'), encoding='utf-8').read())
     write('mag/grid.css', open(os.path.join(HERE, 'grid.css'), encoding='utf-8').read())
     write('mag/responsive.css', open(os.path.join(HERE, 'responsive.css'), encoding='utf-8').read())
+    write('mag/random.js', 'var A=' + json.dumps([f"issues/{i['num']}/{a['slug']}/" for i in issues for a in i['arts']]) + ';document.addEventListener("DOMContentLoaded",function(){var r=document.getElementById("rnd");if(!r)return;var b=r.getAttribute("href").replace(/issues\\/all\\/$/,"");r.addEventListener("click",function(e){e.preventDefault();var c=location.pathname,p,t=0;do{p=A[Math.floor(Math.random()*A.length)];t++}while(t<5&&c.indexOf(p)>=0);location.href=b+p})});')
     write('mag/ticker.css', open(os.path.join(HERE, 'ticker.css'), encoding='utf-8').read())
     write('mag/logo.css', open(os.path.join(HERE, 'logo.css'), encoding='utf-8').read())
     write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())
