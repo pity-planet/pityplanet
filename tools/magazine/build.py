@@ -578,7 +578,7 @@ def page_archive(issues, B='../'):
         for i in issues:
             fm = i['fm']
             de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-            items += f'''<a class="iss" href="{B}issues/{i['num']}/"><div class="cvr" style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(g(fm, 'theme', 'en')), esc(g(fm, 'theme', 'ko')))}</em></div>
+            items += f'''<a class="iss" href="{B}issues/{i['num']}/"><div class="cvr" style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(issue_parts(fm, 'en')[1]), esc(issue_parts(fm, 'ko')[1]))}</em></div>
 <div class="tx"><div class="kick">{bi(esc(de), esc(dk))}</div><h2 class="hdf">{ihd(fm)}</h2>
 <p>{bi(esc(g(fm, 'lede', 'en') or g(fm, 'desc', 'en')), esc(g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
     else:
