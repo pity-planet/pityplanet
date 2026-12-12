@@ -29,9 +29,9 @@ draft: true
 
 2026년 12월 3일 문화체육관광부(이하 문체부)는 2027년 예산이 9조 6,307억 원으로 확정되었다고 밝혔다. 2026년 본예산 7조 8,555억 원보다 22.6% 많고, 문화예산이 처음 1%를 넘은 2000년 이후 20%대로 늘어난 것은 처음이라는 설명이 붙었다.[^1] 정부 총지출 증가율이 정부안 기준 12.8%이니 그 두 배 가까운 속도다.[^2] 문화계가 오래 기다린 숫자처럼 보인다.
 
-그런데 3년 앞의 숫자는 반대쪽을 가리킨다. 문체부 예산은 2022년 7조 3,968억 원에서 2025년 7조 672억 원으로 4.5% 줄었고, 같은 기간 정부 총지출은 607.7조 원에서 673.3조 원으로 10.8% 늘었다.[^3][^4][^2] 정부 지출에서 문체부가 차지하는 몫은 1.22%에서 1.05%로 내려갔다. 그 몫이 다시 1.17%까지 올라온 것이 2027년 예산이다. 한 번의 큰 증액이 몇 해의 후퇴를 메우는지, 그 증액이 어떤 사업에 실려 있는지가 이 글이 던지는 첫 질문이다.
+그런데 3년 앞의 숫자는 반대로 움직였다. 문체부 예산은 2022년 7조 3,968억 원에서 2025년 7조 672억 원으로 4.5% 줄었고, 같은 기간 정부 총지출은 607.7조 원에서 673.3조 원으로 10.8% 늘었다.[^3][^4][^2] 정부 지출에서 문체부가 차지하는 몫은 1.22%에서 1.05%로 내려갔다. 그 몫이 다시 1.17%까지 올라온 것이 2027년 예산이다. 한 번의 큰 증액이 몇 해의 후퇴를 메우는지, 그 증액이 어떤 사업에 실려 있는지가 이 글이 던지는 첫 질문이다.
 
-지금 이 글을 쓰는 이유는 판단 자료가 한꺼번에 나왔기 때문이다. 국회예산정책처는 2026년 7월에 2025회계연도 결산 분석을, 10월에 2027년도 예산안 분석을 냈다.[^5][^6] 9월 3일에는 문체부 산하 공공기관 17곳을 7곳으로 줄이는 기능개혁안이 나왔고, 12일 뒤에는 제3차 지역문화진흥기본계획이 나왔다.[^7][^8] 10월 28일에는 문화예술진흥법 전면개정안을 두고 토론회가 열렸다.[^9] 정권이 바뀐 지 1년 반이 지나 계획과 예산, 기관 개편이 처음으로 한 줄에 놓였다.
+지금 이 글을 쓰는 이유는 판단 자료가 한꺼번에 나왔기 때문이다. 국회예산정책처는 2026년 7월에 2025회계연도 결산 분석을, 10월에 2027년도 예산안 분석을 냈다.[^5][^6] 9월 3일에는 문체부 산하 공공기관 17곳을 7곳으로 줄이는 기능개혁안이 나왔고, 12일 뒤에는 제3차 지역문화진흥기본계획이 나왔다.[^7][^8] 10월 28일에는 문화예술진흥법 전면개정안을 두고 토론회가 열렸다.[^9]
 
 ### 2. 입장과 연구 질문
 
@@ -123,9 +123,9 @@ draft: true
 
 박근혜 정부는 규모만 보면 가장 큰 정부다. 2012년 3조 7,194억 원이던 예산은 2016년 5조 4,948억 원으로 47.7%, 연평균 10.2% 늘었고 비중은 1.14%에서 1.42%가 되었다. 2017년 예산은 정부안이 5조 9,104억 원으로 7.6% 늘어난 안이었으나 국회에서 5조 6,971억 원으로 줄어 확정되었다.[^14] 이 숫자는 이후 어느 정부도 넘지 못한 비중 1.42%의 정점이다.
 
-문재인 정부는 첫 예산인 2018년에 7.7% 줄였다. 평창동계올림픽 시설비가 빠진 체육 부문이 21.1% 줄어든 탓이 컸고, 문화예술은 1조 6,000억 원에서 1조 6,387억 원으로 2.4% 늘었을 뿐이다.[^15] 이후 2019년과 2020년에 12.7%, 9.4% 늘렸고 2022년에는 7조 3,968억 원으로 문체부 예산이 처음 7조 원대에 들어섰다.[^3] 그러나 비중은 1.22~1.26%에 머물러 박근혜 정부 말기의 1.42%를 회복하지 못했다. 문재인 정부는 블랙리스트를 사과하고 자율을 되살렸지만, 규모에서는 앞선 정부의 정점 아래에서 5년을 보냈다.
+문재인 정부는 첫 예산인 2018년에 7.7% 줄였다. 평창동계올림픽 시설비가 빠진 체육 부문이 21.1% 줄어든 탓이 컸고, 문화예술은 1조 6,000억 원에서 1조 6,387억 원으로 2.4% 늘었을 뿐이다.[^15] 이후 2019년과 2020년에 12.7%, 9.4% 늘렸고 2022년에는 7조 3,968억 원으로 문체부 예산이 처음 7조 원대에 들어섰다.[^3] 그러나 비중은 1.22~1.26%에 머물러 박근혜 정부 말기의 1.42%를 회복하지 못했다. 문재인 정부는 블랙리스트를 사과하고 자율을 되살렸으나, 비중은 5년 내내 박근혜 정부의 정점 아래였다.
 
-윤석열 정부의 첫 예산인 2023년은 8.9% 줄었다. 비중은 1.06%로 내려가 2025년까지 1.05~1.06%에 있었다. 2022년 대비 2025년 문체부 예산은 4.5% 줄었는데 정부 총지출은 10.8% 늘었다. 보수 정부 비판의 가장 단단한 근거가 여기 있다. 다만 이 감액을 예술 지원 삭감이라고 읽는 것은 절반만 맞다. 그 이유가 다음 항이다.
+윤석열 정부의 첫 예산인 2023년은 8.9% 줄었다. 비중은 1.06%로 내려가 2025년까지 1.05~1.06%에 있었다. 2022년 대비 2025년 문체부 예산은 4.5% 줄었는데 정부 총지출은 10.8% 늘었다. 보수 정부를 비판할 때 가장 먼저 드는 근거가 이 수치지만, 이 감액을 예술 지원 삭감이라고 읽는 것은 절반만 맞다. 이유는 다음 항에서 본다.
 
 이재명 정부의 2026년은 11.2%, 2027년은 22.6% 늘렸다. 2027년 비중 1.17%는 윤석열 정부 3년에 비하면 0.11~0.12%포인트 높지만 문재인 정부 5년 평균(1.24%)보다 낮고, 박근혜 정부 마지막 두 해(1.42%)와는 0.25%포인트 떨어져 있다. 2027년 정부안은 국세수입이 584.4조 원으로 194.2조 원, 49.8% 늘어난다고 보고 짠 것이다.[^20] 증액의 일부는 문화정책의 선택이고 일부는 세수 전망이 만든 것이다.
 
@@ -153,7 +153,7 @@ draft: true
 
 <p class="src">자료: 문체부 연도별 예산 보도자료의 부문 표.[^3][^16][^17][^4][^18][^1]</p>
 
-2022년과 2025년을 견주면 부문마다 다르다. 문화예술은 4.6%, 관광은 7.0%, 체육은 13.3% 줄었고 콘텐츠만 11.2% 늘었다. 문체부 안에서 돈이 콘텐츠 쪽으로 기운 것이다. 김설아는 윤석열 정부 문화정책이 K-콘텐츠와 문화도시 두 축으로 움직였고 문화예술 정책은 관심에서 밀려났다고 정리했는데, 부문 표는 그 평가와 같은 방향을 가리킨다.[^22] 문체부는 2024년 콘텐츠 정책금융을 1조 7,400억 원으로 역대 최고 수준이라고 밝혔다.[^17]
+2022년과 2025년을 견주면 부문마다 다르다. 문화예술은 4.6%, 관광은 7.0%, 체육은 13.3% 줄었고 콘텐츠만 11.2% 늘었다. 문체부 안에서 돈이 콘텐츠 쪽으로 기운 것이다. 김설아는 윤석열 정부 문화정책이 K-콘텐츠와 문화도시 두 축으로 움직였고 문화예술 정책은 관심에서 밀려났다고 정리했는데, 부문 표도 그 평가와 같은 방향이다.[^22] 문체부는 2024년 콘텐츠 정책금융을 1조 7,400억 원으로 역대 최고 수준이라고 밝혔다.[^17]
 
 다만 2023년 이후로만 잘라 보면 모습이 조금 다르다. 2023년부터 2025년까지 문화예술은 3.0%, 콘텐츠는 8.5%, 관광은 9.2%, 체육은 2.1% 늘었다. 윤석열 정부 안에서 예술이 가장 적게 늘었다고는 할 수 있어도, 2023년 이후 줄었다고는 할 수 없다. 2022년 대비 감소는 대부분 2023년 한 해에 일어났고 그 한 해는 앞 항에서 본 대로 회계상 이동이 컸다.
 
@@ -325,7 +325,7 @@ draft: true
 
 12일 뒤인 9월 15일 문체부는 제3차 지역문화진흥기본계획(2026~2030)을 냈다. 4대 전략 16개 과제를 두고 기초지자체가 문화기본권 보장 계획을 세워 다년 정책협약을 맺게 하며, 임의 규정인 지역문화진흥기금을 강행 규정으로 바꾸는 방안을 검토하고 지역문화진흥원의 역할을 강화한다고 했다.[^8] 보도자료에는 예산 숫자가 없고 지역문화진흥원이 개편안에서 다른 기관과 합쳐진다는 언급도 없다. 역할 강화와 통합이 어떻게 양립하는지는 두 문서 어디에도 적혀 있지 않다.
 
-문화예술진흥법 전면개정안은 2026년 7월 조계원 의원이 발의했고 10월 28일 토론회가 열렸다. "예술산업"이라는 개념을 법에 넣고 예술경영지원센터를 한국예술산업진흥원으로 바꾸는 내용인데, 보도에는 한예위와 예술인복지재단의 지위에 관한 언급이 없다.[^9] 개편안과 개정안이 함께 가리키는 방향은 예술 지원 기관을 산업이라는 이름 아래 묶는 것이다. 앞 장에서 본 배분의 이동, 곧 예술에서 콘텐츠로의 이동과 같은 방향이다.
+문화예술진흥법 전면개정안은 2026년 7월 조계원 의원이 발의했고 10월 28일 토론회가 열렸다. "예술산업"이라는 개념을 법에 넣고 예술경영지원센터를 한국예술산업진흥원으로 바꾸는 내용인데, 보도에는 한예위와 예술인복지재단의 지위에 관한 언급이 없다.[^9] 개편안과 개정안은 예술 지원 기관을 산업이라는 이름 아래 묶는 방향으로 함께 움직인다. 앞 장에서 본 배분의 이동, 곧 예술에서 콘텐츠로의 이동과 같은 방향이다.
 
 ### 4. 국립아시아문화전당과 광주
 
@@ -395,7 +395,7 @@ draft: true
 
 ### 4. 지역 사업의 번복
 
-이재명 정부가 처음 짠 2026년 예산의 정부안에서 한예위의 지역예술진흥 중앙-지역 연계 사업은 48억 원에서 10억 원으로 80% 줄었다. 기획재정부는 사업비 절반을 지방비로 분담해야 한다는 이유를 댔다. 국정감사에서 국민의힘 진종오 의원이 이를 지적했고 정병국 한예위 위원장은 지방비 매칭을 전제하면 재정이 약한 지역은 사업을 하지 못한다고 답했다.[^59] 2027년 예산에는 지방비를 연계하는 지역예술활성화 사업 215억 원이 신규로 들어갔다.[^1] 규모는 커졌어도 지방비 매칭이라는 조건은 같다. 재정이 약한 지방이 매칭을 맞출 수 있는지는 2027년 집행에서 드러난다.
+이재명 정부가 처음 짠 2026년 예산의 정부안에서 한예위의 지역예술진흥 중앙-지역 연계 사업은 48억 원에서 10억 원으로 80% 줄었다. 기획재정부는 사업비 절반을 지방비로 분담해야 한다는 이유를 댔다. 국정감사에서 국민의힘 진종오 의원이 이를 지적했고 정병국 한예위 위원장은 지방비 매칭을 전제하면 재정이 약한 지역은 사업을 하지 못한다고 답했다.[^59] 2027년 예산에는 지방비를 연계하는 지역예술활성화 사업 215억 원이 신규로 들어갔다.[^1] 규모는 커졌어도 지방비 매칭이라는 조건은 같다. 재정이 약한 지방이 매칭을 맞출 수 있는지는 2027년 집행에서 확인된다.
 
 ## Ⅸ. 파급력과 시사점
 
@@ -513,9 +513,9 @@ draft: true
 
 On 3 December 2026 the Ministry of Culture, Sports and Tourism (MCST) announced that its 2027 budget had been settled at 9.6307 trillion won. That is 22.6% above the 2026 budget of 7.8555 trillion, and the ministry noted it is the first rise in the twenties since culture spending passed 1% in 2000.[^1] Total government spending was proposed to grow by 12.8%, so culture is growing nearly twice as fast.[^2] It looks like the figure the cultural sector has waited for.
 
-Three years earlier the numbers pointed the other way. The MCST budget fell from 7.3968 trillion won in 2022 to 7.0672 trillion in 2025, down 4.5%, while total government spending rose from 607.7 trillion to 673.3 trillion, up 10.8%.[^3][^4][^2] The ministry's share of spending dropped from 1.22% to 1.05%. The 2027 budget lifts it back to 1.17%. This essay starts from two questions: how much of that earlier decline one large increase repays, and which programmes the increase is loaded onto.
+Three years earlier the numbers had moved the other way. The MCST budget fell from 7.3968 trillion won in 2022 to 7.0672 trillion in 2025, down 4.5%, while total government spending rose from 607.7 trillion to 673.3 trillion, up 10.8%.[^3][^4][^2] The ministry's share of spending dropped from 1.22% to 1.05%. The 2027 budget lifts it back to 1.17%. This essay starts from two questions: how much of that earlier decline one large increase repays, and which programmes the increase is loaded onto.
 
-The timing is practical. The National Assembly Budget Office (NABO) published its settlement analysis for fiscal 2025 in July and its 2027 budget analysis in October.[^5][^6] On 3 September the government announced a reform that would cut 17 public bodies under the MCST to seven, and twelve days later the ministry issued the Third Regional Culture Promotion Plan.[^7][^8] On 28 October a symposium discussed a full rewrite of the Culture and Arts Promotion Act.[^9] Eighteen months into the new government, plans, budgets and institutional reform can for the first time be read on one line.
+The timing is practical. The National Assembly Budget Office (NABO) published its settlement analysis for fiscal 2025 in July and its 2027 budget analysis in October.[^5][^6] On 3 September the government announced a reform that would cut 17 public bodies under the MCST to seven, and twelve days later the ministry issued the Third Regional Culture Promotion Plan.[^7][^8] On 28 October a symposium discussed a full rewrite of the Culture and Arts Promotion Act.[^9]
 
 ### 2. Position and questions
 
@@ -607,9 +607,9 @@ Read by government, the table says this. The 2009 budget of the Lee Myung-bak go
 
 The Park government is the largest by scale. The budget rose from 3.7194 trillion won in 2012 to 5.4948 trillion in 2016, up 47.7% or about 10.2% a year, and the share went from 1.14% to 1.42%. The 2017 proposal was 5.9104 trillion won, up 7.6%, and the Assembly settled it at 5.6971 trillion.[^14] No later government has matched that share.
 
-The Moon government cut 7.7% in its first budget, 2018. Sport, shorn of Pyeongchang Olympic construction costs, fell 21.1%, while culture and the arts rose only 2.4%, from 1.6000 trillion to 1.6387 trillion won.[^15] Rises of 12.7% in 2019 and 9.4% in 2020 followed, and in 2022 the budget passed 7 trillion won for the first time at 7.3968 trillion.[^3] Yet the share stayed between 1.22% and 1.26% and never recovered the 1.42% of the Park government's last years. Moon apologised for the blacklist and restored autonomy, but on scale it spent five years below its predecessor's peak.
+The Moon government cut 7.7% in its first budget, 2018. Sport, shorn of Pyeongchang Olympic construction costs, fell 21.1%, while culture and the arts rose only 2.4%, from 1.6000 trillion to 1.6387 trillion won.[^15] Rises of 12.7% in 2019 and 9.4% in 2020 followed, and in 2022 the budget passed 7 trillion won for the first time at 7.3968 trillion.[^3] Yet the share stayed between 1.22% and 1.26% and never recovered the 1.42% of the Park government's last years. Moon apologised for the blacklist and restored autonomy, but the share stayed below its predecessor's peak for all five years.
 
-The Yoon government's first budget, 2023, fell 8.9%. The share dropped to 1.06% and stayed at 1.05–1.06% through 2025. From 2022 to 2025 the MCST budget fell 4.5% while government spending rose 10.8%. That is the firmest ground for criticising the conservative government. Reading the cut as a cut in arts support is only half right, as the next section shows.
+The Yoon government's first budget, 2023, fell 8.9%. The share dropped to 1.06% and stayed at 1.05–1.06% through 2025. From 2022 to 2025 the MCST budget fell 4.5% while government spending rose 10.8%. This is the figure most often used against the conservative government, but reading the cut as a cut in arts support is only half right, as the next section shows.
 
 The Lee Jae-myung government raised the budget 11.2% in 2026 and 22.6% in 2027. The 2027 share of 1.17% is 0.11 to 0.12 points above the Yoon years but below the Moon average of 1.24%, and 0.25 points short of the Park government's last two years at 1.42%. The 2027 proposal assumed that national tax revenue would rise by 194.2 trillion won, or 49.8%, to 584.4 trillion.[^20] Part of the increase is a cultural policy choice and part is a revenue forecast.
 
@@ -637,7 +637,7 @@ The ministry reports its budget under arts, content, tourism, sport and other. S
 
 <p class="src">Source: sector tables in MCST annual budget releases.[^3][^16][^17][^4][^18][^1]</p>
 
-From 2022 to 2025 the sectors diverge. Arts fell 4.6%, tourism 7.0% and sport 13.3%, and only content rose, by 11.2%. Money inside the ministry tilted toward content. Kim Seol-a summarised the Yoon government's cultural policy as running on two axes, K-content and cultural cities, with arts policy pushed aside, and the sector table points the same way.[^22] The ministry also called its 2024 content policy finance of 1.74 trillion won the highest ever.[^17]
+From 2022 to 2025 the sectors diverge. Arts fell 4.6%, tourism 7.0% and sport 13.3%, and only content rose, by 11.2%. Money inside the ministry tilted toward content. Kim Seol-a summarised the Yoon government's cultural policy as running on two axes, K-content and cultural cities, with arts policy pushed aside, and the sector table goes the same way.[^22] The ministry also called its 2024 content policy finance of 1.74 trillion won the highest ever.[^17]
 
 Cutting the series at 2023 gives a slightly different picture. From 2023 to 2025, arts rose 3.0%, content 8.5%, tourism 9.2% and sport 2.1%. Within the Yoon government the arts grew least, but they did not shrink after 2023. Most of the fall from 2022 happened in the single year 2023, and as shown above that year was dominated by accounting transfers.
 
@@ -809,7 +809,7 @@ On 3 September 2026 the government announced a public-sector reform that would c
 
 Twelve days later, on 15 September, the ministry issued the Third Regional Culture Promotion Plan (2026–2030). It sets 16 tasks under four strategies, asks each basic local government to write a plan for cultural rights and sign multi-year policy agreements, considers turning the optional regional culture fund into a mandatory one, and strengthens the role of the regional culture agency.[^8] The release gives no budget figure and does not say that the agency is to be merged. How a strengthened role and a merger fit together is not stated in either document.
 
-A full rewrite of the Culture and Arts Promotion Act was introduced in July 2026 by Rep. Jo Gye-won, and a symposium met on 28 October. It writes the concept of "arts industry" into the law and renames the Korea Arts Management Service the Korea Arts Industry Promotion Agency, and reports of it do not mention the status of ARKO or the Artists Welfare Foundation.[^9] The reform plan and the bill point the same way: grouping arts support bodies under the name of industry. That matches the shift in allocation seen earlier, from the arts toward content.
+A full rewrite of the Culture and Arts Promotion Act was introduced in July 2026 by Rep. Jo Gye-won, and a symposium met on 28 October. It writes the concept of "arts industry" into the law and renames the Korea Arts Management Service the Korea Arts Industry Promotion Agency, and reports of it do not mention the status of ARKO or the Artists Welfare Foundation.[^9] The reform plan and the bill move together toward grouping arts support bodies under the name of industry. That matches the shift in allocation seen earlier, from the arts toward content.
 
 ### 4. The Asia Culture Center and Gwangju
 
@@ -879,7 +879,7 @@ On the content side the lever is the fund. Contributions to the K-content fund w
 
 ### 4. A reversal on regional programmes
 
-In the proposal for the 2026 budget, the first the Lee Jae-myung government drafted, ARKO's central-regional link programme for regional arts went from 4.8 billion won to 1.0 billion, an 80% cut. The finance ministry's reason was that half the project cost should be borne by local governments. At the audit, Rep. Jin Jong-oh of the People Power Party raised it, and ARKO chair Chung Byung-gook replied that requiring local matching means regions with weak finances cannot run the programme.[^59] The 2027 budget adds a new regional arts activation programme of 21.5 billion won tied to local funds.[^1] The scale is larger and the matching condition is the same. Whether weak local treasuries can supply the match will show in 2027 execution.
+In the proposal for the 2026 budget, the first the Lee Jae-myung government drafted, ARKO's central-regional link programme for regional arts went from 4.8 billion won to 1.0 billion, an 80% cut. The finance ministry's reason was that half the project cost should be borne by local governments. At the audit, Rep. Jin Jong-oh of the People Power Party raised it, and ARKO chair Chung Byung-gook replied that requiring local matching means regions with weak finances cannot run the programme.[^59] The 2027 budget adds a new regional arts activation programme of 21.5 billion won tied to local funds.[^1] The scale is larger and the matching condition is the same. Whether weak local treasuries can supply the match will be confirmed in 2027 execution.
 
 ## IX. Impact and implications
 
