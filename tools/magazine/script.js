@@ -18,3 +18,5 @@ r.addEventListener('mousemove',function(e){var x=Math.min(e.clientX+28,innerWidt
 }
 })();
 (function(){var t=document.querySelector('.art-text');if(!t)return;var b=document.createElement('div');b.className='prog';document.body.appendChild(b);function u(){var r=t.getBoundingClientRect(),h=r.height-innerHeight*.6,p=Math.min(1,Math.max(0,-r.top/Math.max(h,1)));b.style.transform='scaleX('+p+')'}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();
+
+(function(){try{if(!localStorage.getItem('ww_admin_token'))return}catch(e){return}var a=document.querySelector('article[data-edit]'),b=document.querySelector('.byline');if(!a||!b)return;var l=document.createElement('a');l.className='editlink';l.href=a.getAttribute('data-admin')+'#edit='+a.getAttribute('data-edit');l.textContent=document.documentElement.lang==='en'?'Edit':'수정';b.appendChild(document.createTextNode(' '));var i=document.createElement('i');i.textContent='\u00b7';b.appendChild(i);b.appendChild(l)})();

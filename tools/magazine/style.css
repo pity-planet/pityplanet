@@ -319,3 +319,23 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF3D00;outline-offset:3p
 .row .d{color:#4a4944;line-height:1.55}
 @media(max-width:980px){.row .d{display:block;grid-column:2;font-size:15px}.row{align-items:start}}
 .iss .cvr{background-image:url(img/ps.png)!important;background-size:cover!important}
+
+.idx a{text-decoration:none;color:inherit}.idx a:hover{color:var(--a);text-decoration:underline}
+.art-text h2[id]{scroll-margin-top:84px}
+.langnote{font-family:'MagPx',sans-serif;font-size:12px;line-height:1.6;background:var(--k);color:var(--p);display:inline-block;padding:6px 10px;margin:0 0 1.6em}
+@media print{
+ .top,.tkr,.prog,.skip,.ft,.shaft,.ascw,.tags,.idx,#lg,.next{display:none!important}
+ body{background:#fff;padding:0!important;color:#000}
+ .art-head::before,.art-head::after{display:none}
+ .art-text{max-width:none;font-size:11pt;line-height:1.7;-webkit-text-stroke:0}
+ .art-text p,.art-text li,.art-text td{-webkit-text-stroke:0}
+ .art-text h2.ch{break-after:avoid;border-top:1px solid #000}
+ .art-text blockquote,.art-text table{break-inside:avoid}
+ a{color:#000;text-decoration:underline}
+}
+
+.editlink{color:var(--m);text-decoration:none;font-size:11px;opacity:.7}.editlink:hover{color:var(--a);opacity:1}
+/* justified body */
+.art-text p{text-align:justify;text-justify:inter-character;text-align-last:left;hyphens:none}
+html[lang=ko] .art-text p{word-break:break-all;line-break:strict;overflow-wrap:anywhere}
+.art-text blockquote p,.art-text td p{text-align:left}

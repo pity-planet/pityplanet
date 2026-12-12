@@ -387,15 +387,24 @@ def page_issue(issue, B='../../'):
     return fix(h + body, B)
 
 
+def anchor(h, lang):
+    k = [0]
+    def f(m):
+        k[0] += 1
+        return f'<h2 id="s{k[0]}-{lang}"{m.group(1)}>'
+    return re.sub(r'<h2([^>]*)>', f, h)
+
+
 def idx(a):
-    def one(t):
+    def one(t, lang):
         hs = re.findall(r'^## (.+)$', t, flags=re.M)
         out = []
-        for x in hs:
+        for j, x in enumerate(hs, 1):
             m = re.match(r'([\u2160-\u216B])\.\s*(.*)', x)
-            out.append(f'<b>{ord(m.group(1)) - 0x215F:02d}</b> {esc(m.group(2))}' if m else esc(x))
+            lab = f'<b>{ord(m.group(1)) - 0x215F:02d}</b> {esc(m.group(2))}' if m else esc(x)
+            out.append(f'<a href="#s{j}-{lang}">{lab}</a>')
         return ' <i>/</i> '.join(out)
-    k, e = one(a['ko']), one(a['en'])
+    k, e = one(a['ko'], 'ko'), one(a['en'], 'en')
     if not k: return ''
     return f'<p class="idx">{bi(e, k)}</p>'
 
@@ -411,7 +420,13 @@ def page_article(issue, i, B='../../../'):
     bl.append(bi(f"Issue {int(issue['num']):02d}", f"{int(issue['num']):02d}호"))
     bl.append(bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko'))))
     if fm.get('author'): bl.append(bi('By ' + esc(fm['author']), esc(fm['author']) + ' 글'))
+    def _mins(t, lang):
+        plain = re.sub(r'<[^>]+>', ' ', markdown.markdown(t))
+        return max(1, round((len(re.findall(r'\S', plain)) / 500) if lang == 'ko' else (len(plain.split()) / 220)))
+    me, mk = _mins(a['en'], 'ko' if a['en'] == a['ko'] else 'en'), _mins(a['ko'], 'ko')
+    bl.append(bi(f'{me} min read', f'읽는 시간 약 {mk}분'))
     byline = '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
+    note = '<p class="langnote">This article is available in Korean only.</p>' if a['en'] == a['ko'] else ''
     nx = issue['arts'][(i + 1) % len(issue['arts'])]
     back = f'<div class="in"><a class="back" href="{B}issues/{issue["num"]}/">← {bi("All of issue", "이번 호 전체")} {int(issue["num"]):02d}</a></div>'
     if len(issue['arts']) > 1:
@@ -421,10 +436,10 @@ def page_article(issue, i, B='../../../'):
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en, 'name': ko, 'datePublished': fm.get('date', ''), 'inLanguage': 'ko', 'publisher': {'@type': 'Organization', 'name': '.webwobble'}, 'mainEntityOfPage': '@@CANON@@'}
     if fm.get('author'): ld['author'] = {'@type': 'Person', 'name': fm['author']}
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
-    body = f'''{nav(B)}{ldj}<main><article>
+    body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
-<div class="in art-body"><div class="art-text"><div class="en">{md(a['en'], issue['num'])}</div><div class="ko">{md(a['ko'], issue['num'])}</div></div></div>
+<div class="in art-body"><div class="art-text"><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 

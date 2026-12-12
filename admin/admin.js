@@ -238,12 +238,18 @@ ${f('lede_ko', '소개 문장')}${f('lede_en', '소개 문장 (영어)')}${f('de
   }
 
   // ---------- start
+  function openFromHash() {
+    const m = location.hash.match(/^#edit=(\d+)\/(.+)$/);
+    if (!m) return;
+    const a = state.arts.find((x) => x.issue === m[1] && x.slug === decodeURIComponent(m[2]));
+    if (a) editView(a);
+  }
   async function start() {
     if (window.WW_API_FACTORY) { api = window.WW_API_FACTORY(); $('#who').textContent = 'demo'; return listView(); }
     const tk = localStorage.getItem(LS);
     if (!tk) return loginView();
     api = W.Api(tk);
-    try { const u = await api.verify(); $('#who').textContent = u.login; listView(); } catch (e) { loginView(e.status === 401 ? '저장된 토큰이 만료되었다. 새로 붙여 넣는다' : '확인하지 못했다: ' + e.message); }
+    try { const u = await api.verify(); $('#who').textContent = u.login; await listView(); openFromHash(); } catch (e) { loginView(e.status === 401 ? '저장된 토큰이 만료되었다. 새로 붙여 넣는다' : '확인하지 못했다: ' + e.message); }
   }
   start();
 })();
