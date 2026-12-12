@@ -440,7 +440,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav aria-label="Main"><a href="{B}issues/">{bi('By issue', '호별')}</a><a href="{B}issues/category/">{bi('By category', '분류별')}</a><a href="{B}issues/all/">{bi('All', '전체')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
+<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
