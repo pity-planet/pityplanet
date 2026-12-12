@@ -190,13 +190,13 @@ date: 2026-12-12
 
 ### 1. 기록에서 읽히는 흐름
 
-규칙성은 후원자 한 곳에서 나왔다. 정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개가 올라갔고, 2.0은 한 행에 영상 2.9개를 붙여 냈다.[^1][^3] 이 속도는 재단이 13년 동안 비용을 댄 결과이고, 재단이 2023년 11월 16일에 사업을 끝내자 정규 회차도 멈췄다.[^5][^2] 채널 영상 탭에서 가장 최근에 올라온 영상은 11월 23일의 After ONSTAGE다.[^3]
+정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개씩 올라갔고 2.0은 한 행에 영상 2.9개를 붙여 냈는데, 이 규칙성은 재단이 13년 동안 비용을 댄 결과이며 재단이 2023년 11월 16일에 사업을 끝내자 정규 회차도 멈췄다.[^1][^3][^5][^2] 채널 영상 탭에서 가장 최근에 올라온 영상은 11월 23일의 After ONSTAGE다.[^3]
 
-정규 밖의 시도는 짧게 끝났다. 라이브와 기획 같은 정규 밖 행은 2017년과 2018년에 30개와 42개로 몰렸다가 2019년에 10개로 줄었다.[^1] 로컬 라이브 보드는 2022년 8월부터 2023년 1월까지 광주, 대구, 인천, 부산의 7팀을 올리고 본 시리즈와 함께 끝났다.[^3][^1][^5]
+라이브와 기획 같은 정규 밖 행은 2017년과 2018년에 30개와 42개로 몰렸다가 2019년에 10개로 줄었고, 로컬 라이브 보드는 2022년 8월부터 2023년 1월까지 광주, 대구, 인천, 부산의 7팀을 올리고 본 시리즈와 함께 끝났으니 정규 밖의 시도는 오래 이어지지 않았다.[^1][^3][^5]
 
-기록은 흩어져 있다. 재단이 밝힌 팀 수는 목록과 맞지 않고, 본편 번호 열두 개는 채널에도 목록에도 없으며, 장르와 지역은 영상 설명란에 항목이 없다.[^4][^2][^3] 그 사이 채널의 누적 조회수는 4억 1,663만 회에 이르렀다.[^3]
+재단이 밝힌 팀 수는 목록과 맞지 않고 본편 번호 열두 개는 채널에도 목록에도 없으며 장르와 지역은 영상 설명란에 항목이 없어서 기록이 여러 곳에 흩어져 있는데, 그 사이 채널의 누적 조회수는 2026년 12월 12일 기준 4억 1,663만 회에 이르렀다.[^4][^2][^3]
 
-이 흐름으로 보아 필자는 한 후원자가 13년 동안 매주 한 팀을 대는 방식이 다시 생기기는 어렵다고 본다. 이어질 만한 규모는 로컬 라이브 보드처럼 지역과 기간을 정한 시즌제다. 영상은 이미 쌓여 있으니 앞으로의 일은 새로 만드는 것보다 쌓인 영상을 찾을 수 있게 남기는 데 더 많이 걸려 있다.
+위의 흐름으로 보아 필자는 한 후원자가 13년 동안 매주 한 팀을 대는 방식이 다시 생기기는 어렵다고 본다. 시리즈의 존속이 재단 한 곳의 결정에 달려 있어 그 결정이 바뀌면 곧바로 끝나는 후원 구조이기 때문이다. 이어질 만한 규모는 로컬 라이브 보드처럼 지역과 기간을 정한 시즌제다. 영상은 이미 쌓여 있으니 앞으로의 일은 새로 만드는 것보다 쌓인 영상을 찾을 수 있게 남기는 데 더 많이 걸려 있다.
 
 ### 2. 제작사에게
 
@@ -206,9 +206,9 @@ date: 2026-12-12
 
 ### 3. 지원기관에게
 
-후원 기간을 시즌 단위로 정하고 종료 때의 보존 비용을 처음 예산에 넣는다. 재단의 종료 결정으로 13년짜리 시리즈가 끝났다.[^5]
+후원 기간을 시즌 단위로 정하고 종료 때의 보존 비용을 처음 예산에 넣는다. 재단의 종료 결정 하나로 13년짜리 시리즈가 끝났기 때문이다.[^5]
 
-집계 기준을 공개하게 한다. 540여 팀과 650여 팀은 목록의 어느 기준과도 두 시점에 함께 맞지 않았다.[^4][^2][^1] 지원 결과를 팀 수, 영상 수, 지역, 장르로 보고받으면 다음 사업자가 같은 표를 이어 쓸 수 있다.
+집계 기준을 공개하게 한다. 재단은 2020년 9월에 540여 팀, 2023년 11월에 650여 팀이라고 밝혔는데,[^4][^2] 같은 날짜까지 목록에서 정규 회차의 이름을 세면 488개와 636개이고 플러스까지 더하면 531개와 678개여서 두 시점에 함께 맞는 기준이 없다.[^1] 지원 결과를 팀 수, 영상 수, 지역, 장르로 보고받으면 다음 사업자가 같은 표를 이어 쓸 수 있다.
 
 지역 사업은 로컬 라이브 보드의 규모(도시 4곳, 7팀, 2022년 8월부터 2023년 1월까지)를 출발점으로 삼아 도시별 회차를 늘리고 지역 표기를 제목에 넣게 한다. 2022년 8월 라이브 두 행에는 지역 표기가 없다.[^3][^1] 영상이 공연장으로 이어졌는지는 지금 자료로 가를 수 없으므로 설명란에 예매 링크를 넣도록 조건을 달아 두면 이 호의 인디 공연 유통 글이 짚은 빈칸을 채울 수 있다.
 
@@ -397,13 +397,13 @@ Genre and region show only in part. Video descriptions are performer biographies
 
 ### 1. What the Record Shows
 
-The steady pace came from one sponsor. Regular episodes ran at 47 to 57 a year in the eleven years other than 2018 and 2023, and 2.0 attached 2.9 videos to each row.[^1][^3] That pace was paid for by the foundation for thirteen years, and when it ended the programme on 16 November 2023 the regular episodes stopped too.[^5][^2] The newest video on the channel's Videos tab is After ONSTAGE, posted on 23 November.[^3]
+Regular episodes ran at 47 to 57 a year in the eleven years other than 2018 and 2023, and 2.0 attached 2.9 videos to each row, but this steadiness was the result of the foundation paying for thirteen years, and when it ended the programme on 16 November 2023 the regular episodes stopped too.[^1][^3][^5][^2] The newest video on the channel's Videos tab is After ONSTAGE, posted on 23 November.[^3]
 
-Attempts outside the regular series were short. Rows outside it peaked at 30 and 42 in 2017 and 2018 and fell to 10 in 2019.[^1] The Local Live Board ran from August 2022 to January 2023 with seven acts from Gwangju, Daegu, Incheon and Busan, and ended with the main programme.[^3][^1][^5]
+Rows outside the regular series peaked at 30 and 42 in 2017 and 2018 and fell to 10 in 2019, and the Local Live Board ran from August 2022 to January 2023 with seven acts from Gwangju, Daegu, Incheon and Busan before ending with the main programme, so attempts outside the regular series did not last long.[^1][^3][^5]
 
-The record is scattered. The foundation's act counts do not match the list, twelve main-series numbers appear on neither channel nor list, and video descriptions have no genre or region field.[^4][^2][^3] Meanwhile the channel's cumulative views reached 416.63 million.[^3]
+The foundation's act counts do not match the list, twelve main-series numbers appear on neither channel nor list, and video descriptions have no genre or region field, so the record is scattered, while the channel's cumulative views reached 416.63 million as of 12 December 2026.[^4][^2][^3]
 
-On this evidence the author thinks a weekly series paid for by one sponsor over thirteen years is unlikely to return. A size that can last is a season with a set place and period, like the Local Live Board. The videos are already piled up, so the work ahead depends more on keeping them findable than on making new ones.
+On this evidence the author thinks a weekly series paid for by one sponsor over thirteen years is unlikely to return. A series like that lives on one foundation's decision and ends as soon as the decision changes. A size that can last is a season with a set place and period, like the Local Live Board. The videos are already piled up, so the work ahead depends more on keeping them findable than on making new ones.
 
 ### 2. For Producers
 
@@ -413,9 +413,9 @@ Fix the preservation plan when a series starts. The foundation said it would kee
 
 ### 3. For Funders
 
-Set the support period by season and put preservation costs into the first budget. The foundation's decision ended a thirteen-year series.[^5]
+Set the support period by season and put preservation costs into the first budget, because one decision by the foundation ended a thirteen-year series.[^5]
 
-Require the counting rule to be published. The 540-plus and 650-plus figures matched no list rule at both dates.[^4][^2][^1] If results are reported as acts, videos, regions and genres, the next operator can extend the same table.
+Require the counting rule to be published. The foundation reported 540-plus acts in September 2020 and 650-plus in November 2023,[^4][^2] but counting names in the list to the same dates gives 488 and 636, or 531 and 678 with Plus added, so no one rule fits both.[^1] If results are reported as acts, videos, regions and genres, the next operator can extend the same table.
 
 For regional programmes, take the Local Live Board (four cities, seven acts, August 2022 to January 2023) as the starting size, add episodes by city and put the city in the title. Two Live rows of August 2022 carry no city.[^3][^1] Whether videos led audiences to venues cannot be told from the present data, so a ticketing link in the description would fill the gap this issue's piece on indie live distribution points to.
 
