@@ -18,7 +18,8 @@ IG = 'https://www.instagram.com/pityplanet/'
 KO_HD = set('.webwobble')
 
 
-WM = '<b>.web</b>wobble'
+WM = '<svg class="wmk" viewBox="70 51 7428 1042" role="img" aria-label=".webwobble"><use href="#wm"/></svg>'
+WM_SYMBOL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wm_symbol.svg'), encoding='utf-8').read()
 
 
 def esc(s): return html.escape(s, quote=True)
@@ -241,8 +242,10 @@ def og_image(path, title, line):
     d = ImageDraw.Draw(im)
     f = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 55)
     fs = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 22)
-    d.rectangle((60, 56, 60 + int(d.textlength('.webwobble', font=f)) + 40, 56 + 76), fill=(11, 11, 11))
-    d.text((80, 60), '.webwobble', font=f, fill=(247, 243, 234))
+    lg = Image.open(os.path.join(HERE, 'logo', 'webwobble_wordmark_color.png')).convert('RGBA')
+    lg = lg.resize((560, int(lg.height * 560 / lg.width)), Image.LANCZOS)
+    d.rectangle((60, 56, 60 + 560 + 48, 56 + lg.height + 40), fill=(247, 246, 243))
+    im.paste(lg, (84, 76), lg)
     words, lines, cur = title.split(' '), [], ''
     for w in words:
         t = (cur + ' ' + w).strip()
@@ -274,8 +277,8 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <script>document.documentElement.className='js';try{{var _f=localStorage.getItem('ww_fs');if(_f==='s'||_f==='l')document.documentElement.setAttribute('data-fs',_f)}}catch(e){{}};(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''
+<link rel="icon" type="image/svg+xml" href="{B}mag/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="{B}mag/img/favicon_32.png"><link rel="apple-touch-icon" href="{B}mag/img/favicon_192.png">
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
 
 
 def nav(B):
@@ -592,6 +595,8 @@ def main():
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy(os.path.join(root, f), dst)
     for p, s in pages.items(): write(p, s.replace('@@CANON@@', SITE + (p[:-10] if p.endswith('index.html') else p)))
+    os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
+    for f in ('favicon.svg', 'favicon_32.png', 'favicon_192.png'): shutil.copy(os.path.join(HERE, 'logo', f), os.path.join(ROOT, 'mag', 'img', f))
     write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read())
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
@@ -601,7 +606,7 @@ def main():
     write('.nojekyll', '')
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
-    og_image(os.path.join(ROOT, 'mag', 'img', 'og.png'), '.webwobble', 'An independent magazine / 독립 매거진')
+    og_image(os.path.join(ROOT, 'mag', 'img', 'og.png'), 'Things that wobble on the web', '웹에서 흔들리는 것들 / .webwobble')
     for iss in issues:
         for a in iss['arts']:
             og_image(os.path.join(ROOT, 'mag', 'img', f"og-{iss['num']}-{a['slug']}.png"), art_title(a, 'en'), f"No.{int(iss['num']):02d}  {a['fm'].get('date', '')}")
