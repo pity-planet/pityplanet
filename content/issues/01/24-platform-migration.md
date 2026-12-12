@@ -46,7 +46,7 @@ date: 2026-12-12
 
 한국의 숫자는 또 다르다. 아이지에이웍스(IGAWorks)의 모바일인덱스로 2025년 1월과 11월을 견주면 스레드의 월간 이용자는 480만 명에서 587만 명으로 22.3% 늘었고, 엑스도 667만 명에서 719만 명으로 7.8% 늘었다.[^4] 세계 추정치와 한국 앱 통계는 기간이 달라서 곧바로 견줄 수 없다. 그래도 한국에서 엑스가 줄었다는 근거는 이 자료에 없다. 이 글이 한국의 이동을 따로 보려는 첫째 이유다.
 
-이동은 소셜미디어 앱에만 일어나지 않는다. 카카오는 2025년 9월 23일 카카오톡의 친구 탭을 피드 형태로 바꾸었다가 이용자의 반발을 맞았고, 9월 29일 친구 목록을 첫 화면으로 되살리겠다고 밝힌 뒤 12월 16일 25.11.0 버전에서 목록을 기본으로 돌려놓았다.[^5][^6] 디스코드(Discord)는 2026년 2월 모든 계정을 성인 인증 전까지 청소년용 환경으로 두겠다고 했다가 2월 24일 시행을 2026년 하반기로 미루었다.[^7] 팬덤 쪽에서는 하이브의 위버스(Weverse)가 2026년 1분기에 월간 이용자 1,340만 명에 이르렀고,[^8] 카카오엔터테인먼트가 2025년 3월 25일 문을 연 베리즈(Berriz)는 1주년에 202개국 가입, 해외 가입자 비중 80%를 내세웠다.[^9] 2026년 1월 다시 문을 연 디그*(Digg)는 두 달 만인 3월에 인력을 줄여 소규모 핵심 팀만 남겼다.[^10][^11]
+이동은 소셜미디어 앱에만 일어나지 않는다. 카카오는 2025년 9월 23일 카카오톡의 친구 탭을 피드 형태로 바꾸었다가 이용자의 반발을 맞았고, 9월 29일 친구 목록을 첫 화면으로 되살리겠다고 밝힌 뒤 12월 16일 25.11.0 버전에서 목록을 기본으로 돌려놓았다.[^5][^6] 디스코드(Discord)는 2026년 2월 모든 계정을 성인 인증 전까지 청소년용 환경으로 두겠다고 했다가 2월 24일 시행을 2026년 하반기로 미루었고 9월 22일 시행을 시작했다.[^7] 팬덤 쪽에서는 하이브의 위버스(Weverse)가 2026년 1분기에 월간 이용자 1,340만 명에 이르렀고,[^8] 카카오엔터테인먼트가 2025년 3월 25일 문을 연 베리즈(Berriz)는 1주년에 202개국 가입, 해외 가입자 비중 80%를 내세웠다.[^9] 2026년 1월 다시 문을 연 디그*(Digg)는 두 달 만인 3월에 인력을 줄여 소규모 핵심 팀만 남겼다.[^10][^11]
 
 [*] 이용자 투표로 인기 링크를 올리는 소셜 뉴스 사이트로, 2000년대에 널리 쓰였다.
 
@@ -54,11 +54,11 @@ date: 2026-12-12
 
 글에서 쓰는 말을 먼저 정해 둔다. 플랫폼은 이용자가 모이는 공간을 한 운영 주체가 소유하고, 그 공간의 규칙과 화면과 수익 방식을 정하는 서비스를 가리킨다. 커뮤니티는 같은 관심사로 모여 반복해서 교류하며 자기들의 규범을 쌓은 이용자 집단이다. 팬덤은 특정한 인물이나 작품을 중심으로 한 커뮤니티를 뜻한다. 이동은 활동의 중심을 한 플랫폼에서 다른 플랫폼으로 옮기는 일이고, 계정을 지우고 완전히 떠나는 경우와 두 곳을 함께 쓰는 병행 이용을 모두 포함한다.
 
+그런데 숫자만으로는 사람들이 왜 움직이거나 머무는지 알 수 없다. 다음 장은 더 나은 서비스가 나와도 사람들이 한꺼번에 옮겨 가지 않는 까닭에서 시작한다.
+
 ## Ⅱ. 이동을 읽는 틀
 
 > [질문] 더 나은 서비스가 나와도 사람들은 왜 한꺼번에 옮겨 가지 않는가?
-
-Ⅰ의 숫자는 얼마나 움직였는지는 보여 주어도 사람들이 왜 움직이거나 머무는지는 말해 주지 않는다. 그 이유를 읽을 틀부터 세운다.
 
 ### 1. 왜 쉽게 옮기지 못하는가
 
@@ -104,11 +104,11 @@ date: 2026-12-12
 
 [*] 미국의 사회학자다.
 
+틀이 세워졌으니, 이동을 실제로 추적한 연구가 사람들이 왜 그리고 어떻게 옮긴다고 말하는지 볼 차례다.
+
 ## Ⅲ. 이동 연구가 밝혀 둔 것
 
 > [질문] 이동을 직접 추적한 연구는 사람들이 왜, 어떻게 옮긴다고 말하는가?
-
-앞의 틀이 현실에 맞는지는 이동을 실제로 추적한 연구가 가려 준다.
 
 이동을 직접 추적한 연구는 2015년 이후 빠르게 늘었다. 표 1은 이 글이 쓰는 연구를 한자리에 모은 것이다.
 
@@ -156,6 +156,8 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 이동한 뒤의 정착도 이 연구의 대상이었다. 이동한 첫날 옛 이웃과 다시 이어진 비율이 10%포인트 높을수록 활동한 날이 12.6%, 머문 기간이 16.0%, 게시물이 9.6%, 좋아요가 14.4%, 팔로가 25.3% 더 많았다. 누가 옮겼는지는 학문적 명성보다 트위터 안에서의 활동성(영향력 지표인 페이지랭크, 팔로어 수, 게시 빈도)이 더 잘 가렸고, 정치적 표현도 이동을 예측하는 변수였다. 저자들은 블루스카이의 이용자층이 중도좌파 쪽으로 기운다고 적었다.[^20] 한계도 분명하다. 대상이 학자뿐이고, 사이트 바깥에서의 관계는 관찰할 수 없으며, 거버넌스에 큰 충격이 있던 시기의 이동이라는 점이 일반화를 막는다는 것이 저자들의 설명이다.[^20]
 
+연구가 가리킨 힘이 현실에서 무엇으로 터져 나오는지, 규칙과 주인과 수익과 화면 가운데 무엇이 이동을 일으키고 무엇은 항의에서 멈추는지를 사례로 따라간다.
+
 ## Ⅳ. 이동을 일으키는 네 가지 계기
 
 > [질문] 규칙, 주인, 수익, 화면 가운데 무엇이 이동을 일으키고, 무엇은 항의에서 멈추는가?
@@ -194,11 +196,13 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 디스코드의 연령 확인은 설계 변경이 항의로 번진 또 다른 경우다. 디스코드는 2026년 2월 모든 계정을 성인임을 인증하기 전까지 청소년용 환경으로 둔다고 발표했고 반발을 샀다. 2월 24일에는 시행을 2026년 하반기로 미루면서 이용자의 약 90%는 인증할 필요가 없다고 설명했다. 최고기술책임자 스타니슬라프 비슈네프스키(Stanislav Vishnevskiy)는 이번 시행이 논란이 되리라 알고 있었다고 밝히고, 계획을 더 자세히 설명했어야 한다고 썼다.[^7] 앞서 2025년 10월 디스코드는 연령 관련 이의 신청을 처리하던 외부 업체가 해킹당해 약 7만 명의 신분증 사진 등이 노출됐을 수 있다고 밝혔다.[^7] 연령 확인은 신분증 사진 같은 민감한 자료를 다루는데, 같은 기능을 맡았던 외부 업체에서 이미 유출이 있었으므로 이용자가 불안해했을 것이다. 이것도 필자의 해석이다.
 
+이렇게 일어난 이동이 2026년 12월 현재 얼마나 남았고 어디서 멈추었는지는 다음 장에서 모은다.
+
 ## Ⅴ. 2026년 말 플랫폼 이용 규모와 이동 현황
 
 > [질문] 2026년 12월 현재, 이동은 얼마나 일어났고 어디서 멈추었는가?
 
-네 계기로 일어난 이동이 지금 어떤 크기로 남았는지부터 모아 둔다. 서비스마다 집계 기관과 기준이 달라서 표 2는 숫자를 한 줄로 세우지 않고 서비스별로 가장 최근 값을 적었다.
+서비스마다 집계 기관과 기준이 달라서 표 2는 숫자를 한 줄로 세우지 않고 서비스별로 가장 최근 값을 적었다.
 
 **표 2** 2026년 말 기준 주요 서비스의 규모와 이동의 상태
 
@@ -337,11 +341,11 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 디어유는 2026년 3월 화장품, 식품, 잡화, 캐릭터 개발 등 17개 사업 목적을 정관에 추가했고 12월 주주총회에서는 건강기능식품과 의료기기 제조업을 더하려 한다.[^42] 팬 플랫폼이 구독 서비스에서 상품과 오프라인 공간으로 넓어지는 흐름이고, 미국에 짓는 오프라인 공간 '버블 하우스'도 같은 방향이다.[^42]
 
+회사가 날짜를 정하는 이 구조가 2025~2026년의 새 사건에서도 통하는지를 이어서 본다.
+
 ## Ⅷ. 2025~2026년의 쟁점
 
 > [질문] 2025~2026년에 불거진 쟁점은 앞에서 본 이동의 규칙을 흔드는가?
-
-지금까지의 틀로 가장 최근의 사건을 읽어 본다.
 
 쟁점을 보기 전에 앞에서 다룬 사건을 표 5에 시간순으로 모았다.
 
@@ -399,6 +403,8 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 ### 4. 메신저 첫 화면의 경쟁
 
 카카오톡 개편은 인공지능 서비스 카나나와 챗지피티(ChatGPT)를 앱에 들이고 숏폼을 담는 새 탭을 붙이는 일과 함께 이루어졌다.[^5] 항의 끝에 카카오는 12월 16일 친구 목록을 기본 화면으로 돌리고 피드형 소식 탭은 선택 사항으로 남겼다.[^6] 2025년 1월부터 11월까지 카카오톡의 월간 이용자는 줄지 않았다.[^4] 앞으로 메신저 첫 화면에 무엇을 둘지를 놓고 운영 주체가 이용자의 반응을 계속 살피게 될 것이다.
+
+이 쟁점들이 앞의 규칙을 흔드는지는 연구와 사례를 한데 놓고 되풀이되는 모양을 추려 보면 가려진다.
 
 ## Ⅸ. 이동에서 되풀이된 여섯 가지 양상
 
@@ -557,17 +563,17 @@ Bluesky, a social service that began as a project inside Twitter and became a mu
 
 Korean numbers differ again. IGAWorks' Mobile Index, comparing January and November 2025, shows Threads' monthly users rising 22.3% from 4.80 million to 5.87 million, and X rising 7.8% from 6.67 million to 7.19 million.[^4] The global estimates and the Korean app statistics cover different periods and cannot be set side by side. Still, nothing in this data shows X shrinking in Korea. That is the first reason this study looks at Korea separately.
 
-Migration is not limited to social apps. On September 23, 2025, Kakao turned the friends tab of KakaoTalk into a feed, met with a backlash, said on September 29 that it would restore the friend list as the first screen, and made the list the default again in version 25.11.0 on December 16.[^5][^6] In February 2026 Discord announced that every account would be treated as a teen account until its owner verified their age as an adult, then on February 24 pushed the rollout to the second half of 2026.[^7] Among fandoms, HYBE's Weverse reached 13.4 million monthly users in the first quarter of 2026,[^8] and Kakao Entertainment's Berriz, which opened on March 25, 2025, advertised sign-ups from 202 countries and an 80% overseas share at its first anniversary.[^9] Digg, which reopened in January 2026, cut its staff to a small core team two months later, in March.[^10][^11]
+Migration is not limited to social apps. On September 23, 2025, Kakao turned the friends tab of KakaoTalk into a feed, met with a backlash, said on September 29 that it would restore the friend list as the first screen, and made the list the default again in version 25.11.0 on December 16.[^5][^6] In February 2026 Discord announced that every account would be treated as a teen account until its owner verified their age as an adult, then on February 24 pushed the rollout to the second half of 2026 and began it on September 22.[^7] Among fandoms, HYBE's Weverse reached 13.4 million monthly users in the first quarter of 2026,[^8] and Kakao Entertainment's Berriz, which opened on March 25, 2025, advertised sign-ups from 202 countries and an 80% overseas share at its first anniversary.[^9] Digg, which reopened in January 2026, cut its staff to a small core team two months later, in March.[^10][^11]
 
 This study follows what pushes and pulls people to move, what a community loses and gains by moving, and how the same events looked in Korean portal cafes, anonymous boards, messengers and fan platforms. It first sets out what international research has found about migration (II and III). It then sorts cases by four triggers, which are how rules are enforced, a change of owner, a change in how the service earns money, and a redesign of screens and algorithms (IV). Next it gathers how large the resulting migration remained at the end of 2026 (V), and turns to the Korean community landscape (VI) and fan platforms (VII). Recent issues of 2025 and 2026 are gathered in VIII, regularities are drawn out in IX, and X looks ahead. The circulation of short-form video is covered by another piece in this issue, and disappearing web pages by issue piece 60, "Vanishing Web Pages and Those Who Keep Them." This study stays with the question of where people gather and why that place changes.
 
 A few terms first. A platform is a service in which one operator owns the space where users gather and sets its rules, screens and revenue model. A community is a group of users who gather around a shared interest, interact repeatedly and build their own norms. A fandom is a community centered on a particular person or work. Migration means shifting the center of one's activity from one platform to another, and it covers both deleting an account and leaving altogether and the habit of using two places at once, which this study calls multi-homing.
 
+The numbers alone, though, do not say why people move or stay. The next chapter starts from why people do not move all at once even when a better service appears.
+
 ## II. A Frame for Reading Migration
 
 > [Question] Why do people not move all at once even when a better service appears?
-
-The numbers in Chapter I show how much moved but not why people move or stay. A frame for reading those reasons comes first.
 
 ### 1. Why Moving Is Hard
 
@@ -601,11 +607,11 @@ Dorian Quelle and colleagues at the University of Zurich linked 276,431 academic
 
 How far one person's move reaches a neighbor also depends on who the neighbors are. In a 1978 paper Mark Granovetter explained collective behavior with threshold models, in which each person needs a different number of others to act first before acting too,[^21] and Johan Ugander and colleagues reported from Facebook sign-up data that the chance of joining tracked the number of distinct social groups among a person's friends already on the site more closely than the number of those friends.[^22] Ten people from the same circle moving may therefore be a weaker signal than one person each moving from three groups that do not know each other. This gives one way to think about why a whole board's devoted users can move together while users elsewhere stay put, but that is the author's hypothesis.
 
+With the frame in place, it is time to see what studies that tracked migration directly say about why and how people move.
+
 ## III. What Migration Research Has Found
 
 > [Question] What do studies that track migration directly say about why and how people move?
-
-Whether the frame fits reality is settled by studies that have followed migration directly.
 
 Studies that follow migration directly have multiplied since 2015. Table 1 gathers the studies this piece draws on.
 
@@ -651,6 +657,8 @@ The study by Quelle and colleagues is an attempt to read migration causally. Whe
 
 Settling in after a move was also examined. For each 10 percentage points by which the share of old neighbors reconnected on the first day was higher, there were 12.6% more active days, 16.0% longer stays, 9.6% more posts, 14.4% more likes and 25.3% more follows. Who moved was predicted better by activity within Twitter (PageRank, an influence measure, follower count and posting frequency) than by scholarly reputation, and political expression was also a predictor. The authors note that Bluesky's user base leans center-left.[^20] The limits are plain as well. The sample is academics only, relations outside the site cannot be observed, and the move took place at a time of major governance shock, which the authors say limits generalization.[^20]
 
+The next chapter follows cases to see what the forces the research points to actually break out as, and which of rules, owners, revenue and screens sets off a move and which stops at protest.
+
 ## IV. Four Triggers of Migration
 
 > [Question] Among rules, owners, revenue and screens, which sets off a move, and which stops at protest?
@@ -689,11 +697,13 @@ Threads is a case in the other direction. One report gave the low barrier of log
 
 Discord's age verification is another case of a design change that grew into protest. In February 2026 Discord announced that it would treat every account as a teen account until it was verified as an adult, and drew a backlash. On February 24 it postponed the rollout to the second half of 2026, saying that about 90% of users would not need to verify. Chief technology officer Stanislav Vishnevskiy said he had known the rollout would be controversial and wrote that the plan should have been explained in more detail.[^7] Earlier, in October 2025, Discord had disclosed that an outside vendor handling age-related appeals had been hacked and that photos of about 70,000 people's ID documents might have been exposed.[^7] Age checks involve sensitive material such as ID photos, and because a vendor in the same function had already suffered a leak, users seem to have been uneasy. This too is the author's interpretation.
 
+How much of the migration set off this way remains as of December 2026, and where it has stopped, is gathered in the next chapter.
+
 ## V. Platform Use and Migration at the End of 2026
 
 > [Question] As of December 2026, how much migration has happened, and where has it stopped?
 
-The first step is to gather how large the migration set off by the four triggers has remained. Services are counted by different bodies on different bases, so Table 2 does not rank the numbers on one line and gives each service's most recent figure.
+Services are counted by different bodies on different bases, so Table 2 does not rank the numbers on one line and gives each service's most recent figure.
 
 **Table 2** Size of major services and state of migration, end of 2026
 
@@ -832,11 +842,11 @@ The competition to bring artists in is booked in Dear U's results as a cost. See
 
 In March 2026 Dear U added 17 business purposes to its articles of incorporation, including cosmetics, food, sundries and character development, and at a shareholders' meeting in December it seeks to add health supplements and medical-device manufacturing.[^42] It is part of a drift of fan platforms from subscription services into goods and offline space, and so is the offline venue "Bubble House" being built in the United States.[^42]
 
+Whether this structure, in which the company sets the date, holds in the new events of 2025 and 2026 is taken up next.
+
 ## VIII. The Issues of 2025–2026
 
 > [Question] Do the issues that arose in 2025 and 2026 shake the rules of migration seen so far?
-
-The frame so far is now applied to the most recent events.
 
 Before the issues, Table 5 gathers the events discussed so far in time order.
 
@@ -894,6 +904,8 @@ Fan platforms are widening from singers to shows and actors. In its first-annive
 ### 4. The Contest for the Messenger's First Screen
 
 The KakaoTalk redesign came together with bringing the AI service Kanana and ChatGPT into the app and adding a new tab for short-form video.[^5] After the protest, on December 16 Kakao returned the friend list to the default screen and left the feed-style News tab as an option.[^6] From January through November 2025, KakaoTalk's monthly users did not fall.[^4] From here on, operators will keep watching how users react to what is put on a messenger's first screen.
+
+Whether these issues shake the earlier rules is settled by setting studies and cases side by side and picking out the shapes that recur.
 
 ## IX. Moves That Follow Neighbors and Cling to Records
 
