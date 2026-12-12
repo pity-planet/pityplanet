@@ -221,38 +221,37 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 | 시점 | 사건 | 성격 |
 |---|---|---|
 | 2024. 12. 2. | 옥스퍼드, 올해의 단어로 '브레인 롯' 선정(사용 빈도 230% 증가)[^5] | 어휘 |
-| 2025. 초 | 이탈리아식 브레인 롯, AI 이미지와 합성 내레이션으로 틱톡에서 확산[^36] | 밈 |
-| 2025. 3. 25. 무렵 | 챗GPT 이미지 생성기로 사진을 지브리풍으로 바꾸는 유행, 곧이어 OpenAI가 생존 작가 화풍 요청을 거절하도록 했다고 보도[^37] | 밈, 정책 |
+| 2025. 3. 25. 무렵 | 챗GPT 이미지 생성기로 사진을 지브리풍으로 바꾸는 유행, 곧이어 OpenAI가 생존 작가 화풍 요청을 거절하도록 했다고 보도[^36] | 밈, 정책 |
 | 2025. 6. | 유튜브 쇼츠 하루 평균 2,000억 회 재생[^24] | 규모 |
-| 2025. 9. 말 | AI 영상 앱 소라 출시, 닷새 안에 100만 내려받기[^38] | 서비스 |
-| 2025. 10. 28. | Dictionary.com, 올해의 단어로 '67' 선정[^39] | 밈, 어휘 |
-| 2025. 11. 19. | 틱톡, AI 생성 콘텐츠 노출 조절 기능 예고와 보이지 않는 워터마크 시험 발표[^40] | 정책 |
-| 2025. 12. 10. | 호주, 16세 미만 소셜미디어 계정 보유 금지 시행[^41] | 규제 |
+| 2025. 9. 말 | AI 영상 앱 소라 출시, 닷새 안에 100만 내려받기[^37] | 서비스 |
+| 2025. 10. 28. | Dictionary.com, 올해의 단어로 '67' 선정[^38] | 밈, 어휘 |
+| 2025. 11. 19. | 틱톡, AI 생성 콘텐츠 노출 조절 기능 예고와 보이지 않는 워터마크 시험 발표[^39] | 정책 |
+| 2025. 12. 10. | 호주, 16세 미만 소셜미디어 계정 보유 금지 시행[^40] | 규제 |
 | 2025. 12. 중순 | 메리엄웹스터, 올해의 단어로 '슬롭' 선정[^6] | 어휘 |
-| 2026. 1. 23. | 틱톡 미국 합작법인 출범 발표, 추천 알고리즘을 미국 자료로 재학습[^42] | 소유 |
-| 2026. 2. 6. | 집행위, 틱톡의 중독 설계가 디지털서비스법 위반이라는 예비 판단[^43] | 규제 |
-| 2026. 3. 24. | OpenAI, 소라 종료 발표[^38] | 서비스 |
+| 2026. 1. 23. | 틱톡 미국 합작법인 출범 발표, 추천 알고리즘을 미국 자료로 재학습[^41] | 소유 |
+| 2026. 2. 6. | 집행위, 틱톡의 중독 설계가 디지털서비스법 위반이라는 예비 판단[^42] | 규제 |
+| 2026. 3. 24. | OpenAI, 소라 종료 발표[^37] | 서비스 |
 | 2026. 7~12. | 한국, 청소년 소셜미디어 규제 논의(표 3 참조) | 규제 |
 
 <p class="src">자료: 각 행 끝 각주의 공식 문서와 보도.</p>
 
-이탈리아식 브레인 롯은 AI로 만든 기괴한 캐릭터 이미지에 뜻 없는 이탈리아어 합성 내레이션을 얹은 형식으로, 2025년 초 틱톡과 인스타그램에서 퍼지며 게임과 장난감으로까지 번졌다고 정리된다.[^36] 지브리풍 사진은 2025년 3월 25일 무렵 챗GPT에 이미지 생성기가 들어가면서 순식간에 피드를 채웠고, OpenAI가 곧 생존 작가의 화풍을 요청하면 거절하도록 시스템 설명서에 적었다고 보도되었다.[^37] '67'은 스크릴라(Skrilla)의 노래 「Doot Doot (6 7)」에서 나왔다고 알려졌고, 농구 선수와 '67 키드' 영상이 퍼뜨렸으며, 사전 사이트는 이 말의 검색이 6월 이후 여섯 배 넘게 늘었다고 밝혔다.[^39] 이 말은 뜻이 분명하지 않고, 아무 질문에나 답으로 쓰이기도 한다.
+지브리풍 사진은 2025년 3월 25일 무렵 챗GPT에 이미지 생성기가 들어가면서 순식간에 피드를 채웠고, OpenAI가 곧 생존 작가의 화풍을 요청하면 거절하도록 시스템 설명서에 적었다고 보도되었다.[^36] '67'은 스크릴라(Skrilla)의 노래 「Doot Doot (6 7)」에서 나왔다고 알려졌고, 농구 선수와 '67 키드' 영상이 퍼뜨렸으며, 사전 사이트는 이 말의 검색이 6월 이후 여섯 배 넘게 늘었다고 밝혔다.[^38] 이 말은 뜻이 분명하지 않고, 아무 질문에나 답으로 쓰이기도 한다.
 
 ### 3. 수명을 읽는 법
 
 세 사례에는 공통점이 하나 있다. 만들기 쉽고 따라 하기 쉬운 형식이라는 점이다. 지브리풍 변환은 사진 한 장과 한 줄 요청이면 끝났고, '67'은 손동작 하나로 따라 할 수 있었다. 이용자가 힘들이지 않고 낼 수 있는 변주가 많을수록 밈은 빨리 번지고, 그만큼 피드에서 빨리 같아 보인다. 웽의 모형과 포드의 결과에 비추면 쉽게 퍼지는 만큼 쉽게 포화된다는 것이 필자의 해석이다. 개별 밈의 수명을 쟀다는 뜻이 아니고, 공개된 자료에서 사례들이 같은 쪽을 가리킨다는 정도의 읽기다.
 
-변주가 이어지면 수명은 다르게 흐른다. 사전 사이트는 '67'에서 갈라져 나온 말로 '식스센디(six-sendy)'와 '41'을 들었다.[^39] 같은 틀을 이용자가 계속 바꿔 쓰면 한 번의 큰 유행이 여러 번의 작은 유행으로 쪼개져 이어진다. Shifman의 틀로 보면 내용과 형식은 두고 태도만 바꾸는 변주가 그 역할을 한다. 이 역시 필자의 해석이며, 이 쪼개짐이 수명을 실제로 늘리는지는 시계열 자료가 있어야 확인된다.
+변주가 이어지면 수명은 다르게 흐른다. 사전 사이트는 '67'에서 갈라져 나온 말로 '식스센디(six-sendy)'와 '41'을 들었다.[^38] 같은 틀을 이용자가 계속 바꿔 쓰면 한 번의 큰 유행이 여러 번의 작은 유행으로 쪼개져 이어진다. Shifman의 틀로 보면 내용과 형식은 두고 태도만 바꾸는 변주가 그 역할을 한다. 이 역시 필자의 해석이며, 이 쪼개짐이 수명을 실제로 늘리는지는 시계열 자료가 있어야 확인된다.
 
 ## Ⅵ. 음원으로 번지는 경로
 
-### 1. 연구가 보여 주는 것
+### 1. 상위 10% 곡이 틱톡 창작의 96%를 쓴다
 
 숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다. 소리가 곧 밈의 틀이 되는 곳이다.[^9]
 
-Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아 두 플랫폼의 인기곡이 어떻게 다른지, 서로에게 어떤 영향을 주는지 분석했다. 메이저 음반사의 비중과 장르, 콘텐츠 특성이 두 플랫폼의 인기곡에서 뚜렷이 달랐고, 스포티파이의 인기가 틱톡보다 앞설 수 있다는 증거도 일부 있었다.[^44] 틱톡에서 뜬 곡이 스포티파이로 간다는 통념과 순서가 거꾸로인 경우가 있다는 뜻이다.
+Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아 두 플랫폼의 인기곡이 어떻게 다른지, 서로에게 어떤 영향을 주는지 분석했다. 메이저 음반사의 비중과 장르, 콘텐츠 특성이 두 플랫폼의 인기곡에서 뚜렷이 달랐고, 스포티파이의 인기가 틱톡보다 앞설 수 있다는 증거도 일부 있었다.[^43] 틱톡에서 뜬 곡이 스포티파이로 간다는 통념과 순서가 거꾸로인 경우가 있다는 뜻이다.
 
-가장 강한 증거는 계약 분쟁에서 나왔다. 유니버설뮤직그룹(이하 UMG)이 틱톡에서 자사 음원을 모두 뺐던 일을 자연 실험으로 삼은 연구들이 틱톡이 스트리밍 수요를 늘리는지 잠식하는지를 두고 엇갈린 결론을 냈다. Winkler 등은 2026년 논문에서 그 차이가 분석 방식에서 나온다는 것을 보이고, 틱톡 접근을 막으면 스포티파이에서 UMG 곡의 수요가 전체적으로 줄고 그 손실이 바이럴 곡에 몰리며 긴 꼬리의 곡에서는 의미 있는 변화가 없다고 보았다. 2025년 미국의 틱톡 접속 장애도 같은 방향을 가리켰고, 틱톡 노출을 잃으면 플레이리스트 편입이 줄어 수요 감소가 길어졌다. 연구진의 자료에서 상위 10% 곡이 틱톡 영상 제작의 96%와 스포티파이 재생의 76%를 차지했다.[^45]
+가장 강한 증거는 계약 분쟁에서 나왔다. 유니버설뮤직그룹(이하 UMG)이 틱톡에서 자사 음원을 모두 뺐던 일을 자연 실험으로 삼은 연구들이 틱톡이 스트리밍 수요를 늘리는지 잠식하는지를 두고 엇갈린 결론을 냈다. Winkler 등은 2026년 논문에서 그 차이가 분석 방식에서 나온다는 것을 보이고, 틱톡 접근을 막으면 스포티파이에서 UMG 곡의 수요가 전체적으로 줄고 그 손실이 바이럴 곡에 몰리며 긴 꼬리의 곡에서는 의미 있는 변화가 없다고 보았다. 2025년 미국의 틱톡 접속 장애도 같은 방향을 가리켰고, 틱톡 노출을 잃으면 플레이리스트 편입이 줄어 수요 감소가 길어졌다. 연구진의 자료에서 상위 10% 곡이 틱톡 영상 제작의 96%와 스포티파이 재생의 76%를 차지했다.[^44]
 
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 상위 10% 곡이 차지하는 몫 (%)</figcaption>
@@ -260,14 +259,14 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 <div class="br hi"><span class="bl">틱톡 영상 제작</span><span class="bt"><i style="width:96%" title="96%"></i></span><b>96</b></div>
 <div class="br"><span class="bl">스포티파이 재생</span><span class="bt"><i style="width:76%" title="76%"></i></span><b>76</b></div>
 </div>
-<p class="src">자료: Winkler 등의 분석 자료(UMG 음원 철수 연구). 막대 길이는 100%를 끝으로 한다.[^45]</p>
+<p class="src">자료: Winkler 등의 분석 자료(UMG 음원 철수 연구). 막대 길이는 100%를 끝으로 한다.[^44]</p>
 </figure>
 
 숏폼이 음원 시장에 주는 힘은 소수의 곡에 쏠려 있다. Winkler 등의 자료에서 상위 10%가 영상 제작의 96%를 차지했으므로, 틱톡에서 영상이 만들어지는 곡은 극소수다.
 
 ### 2. 한국의 경우
 
-한국에서는 틱톡과 음악 앱을 직접 잇는 장치가 있다. 2024년 11월 보도에 따르면 틱톡은 매주 인기 음원 30곡을 멜론DJ 서비스의 틱톡 계정으로 '틱톡 주간차트' 플레이리스트에 올리고, 멜론과 제휴해 틱톡에서 찾은 노래를 멜론 앱에 저장하는 기능을 도입했다. 그해 10월 넷째 주 주간차트 1위는 블랙핑크 로제의 「APT.」였고, 마리탱의 「가장 예쁜 별을 너에게」는 숏폼 200만 개 이상에, 오데타리(Odetari)의 「KEEP UP」은 140만 개 이상에 쓰였다.[^46] 「APT.」는 틱톡의 '2025 올해의 음악'에서 국내 1위, 글로벌 6위에 올랐다고 소속사가 밝혔다.[^47]
+한국에서는 틱톡과 음악 앱을 직접 잇는 장치가 있다. 2024년 11월 보도에 따르면 틱톡은 매주 인기 음원 30곡을 멜론DJ 서비스의 틱톡 계정으로 '틱톡 주간차트' 플레이리스트에 올리고, 멜론과 제휴해 틱톡에서 찾은 노래를 멜론 앱에 저장하는 기능을 도입했다. 그해 10월 넷째 주 주간차트 1위는 블랙핑크 로제의 「APT.」였고, 마리탱의 「가장 예쁜 별을 너에게」는 숏폼 200만 개 이상에, 오데타리(Odetari)의 「KEEP UP」은 140만 개 이상에 쓰였다.[^45] 「APT.」는 틱톡의 '2025 올해의 음악'에서 국내 1위, 글로벌 6위에 올랐다고 소속사가 밝혔다.[^46]
 
 이런 사례는 한국에서 숏폼의 유행과 음원 소비가 닿는 경로가 제도처럼 갖춰졌음을 보여 준다. 콘진원의 11.3%는 영상 콘텐츠의 숏폼을 본 사람 가운데 원작 시청으로 이어진 비율이어서 음원에 그대로 대입할 수 없다. 음원에서는 Winkler 등의 결과처럼 틱톡 노출이 스트리밍 수요를 지탱한다는 증거가 있고, 그 효과는 바이럴 곡에 몰려 있다.
 
@@ -277,13 +276,13 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 
 ## Ⅶ. AI가 만든 밈
 
-### 1. 어휘가 먼저 바뀌었다
+### 1. 올해의 단어가 브레인 롯에서 슬롭으로 옮겨 갔다
 
 옥스퍼드가 2024년 '브레인 롯'을 고르고 이듬해 메리엄웹스터가 '슬롭'을 골랐다는 사실은 위에서 보았다. 메리엄웹스터는 슬롭을 AI로 대량 생산하는 저품질 디지털 콘텐츠로 정의하고, 한 해 동안 쏟아진 터무니없는 영상과 쓸모없는 AI 글을 이유로 들었다. 두려움보다 조롱의 어조로 AI를 대하는 말이라고도 설명했다.[^6] 어휘의 변화는 이용자의 감각이 달라졌다는 뜻이고, 이 감각은 수치로도 나타났다.
 
 ### 2. 규모
 
-영상 편집 서비스 업체 카피잉(Kapwing)은 2025년 10월 자료로 유튜브 쇼츠를 조사했다. 새 계정을 만들어 맨 처음 받은 쇼츠 500개를 살폈더니 104개, 약 21%가 AI가 만든 영상이었고 33%는 뜻 없이 반복해 보게 만드는 '브레인 롯'으로 분류되었다. 나라별 인기 채널 상위 100개씩 약 1만 5,000개를 훑은 결과 278개가 AI 슬롭 채널이었고, 이들의 조회수는 합쳐 630억 회, 구독자는 2억 2,100만 명, 연 추정 수익은 약 1억 1,700만 달러였다. 나라별로는 스페인이 구독자 수에서, 한국이 조회수(84억 5,000만 회)에서 앞선 국가에 들었다.[^48]
+영상 편집 서비스 업체 카피잉(Kapwing)은 2025년 10월 자료로 유튜브 쇼츠를 조사했다. 새 계정을 만들어 맨 처음 받은 쇼츠 500개를 살폈더니 104개, 약 21%가 AI가 만든 영상이었고 33%는 뜻 없이 반복해 보게 만드는 '브레인 롯'으로 분류되었다. 나라별 인기 채널 상위 100개씩 약 1만 5,000개를 훑은 결과 278개가 AI 슬롭 채널이었고, 이들의 조회수는 합쳐 630억 회, 구독자는 2억 2,100만 명, 연 추정 수익은 약 1억 1,700만 달러였다. 나라별로는 스페인이 구독자 수에서, 한국이 조회수(84억 5,000만 회)에서 앞선 국가에 들었다.[^47]
 
 <figure class="chart" id="fig6">
 <figcaption><b>그림 6</b> 새 계정이 처음 받은 쇼츠 500개의 구성 (%)</figcaption>
@@ -291,28 +290,28 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 <div class="br hi"><span class="bl">AI 생성 영상</span><span class="bt"><i style="width:20.8%" title="104개, 약 21%"></i></span><b>≈21</b></div>
 <div class="br"><span class="bl">브레인 롯</span><span class="bt"><i style="width:33%" title="33%"></i></span><b>33</b></div>
 </div>
-<p class="src">자료: 카피잉 분석(2025. 10. 자료), 데일리 닷 보도. 두 범주가 겹치는지는 보도에 나와 있지 않다. 막대 길이는 100%를 끝으로 한다.[^48]</p>
+<p class="src">자료: 카피잉 분석(2025. 10. 자료), 데일리 닷 보도. 두 범주가 겹치는지는 보도에 나와 있지 않다. 막대 길이는 100%를 끝으로 한다.[^47]</p>
 </figure>
 
 500개 표본은 새 계정 하나가 받은 추천이어서 이용자 전체의 노출 비율로 읽을 수 없다. 채널 조사는 인기 채널 목록 안에서 AI 슬롭으로 분류된 채널의 규모를 보여 준다. 한국 채널의 조회수가 큰 나라로 꼽혔다는 점은 한국 이용자에게 같은 채널이 얼마나 노출되는지 따로 살펴야 할 이유가 된다.
 
 ### 3. 정치와 밈
 
-AI 밈은 웃음에만 쓰이지 않는다. Gross와 Colson은 2025년 논문에서 2024~2025년 루마니아 선거를 사례로, 후보들이 AI가 만든 밈과 조잡한 이미지를 일부러 써서 진정성을 연출하고 민족주의 서사를 퍼뜨리며 전통 매체의 검증을 피했다고 분석했다. 연구진은 AI 슬롭이 지식의 기반을 흔들고 정치 소통을 바꾸며 오락과 허위 정보와 선전의 경계를 흐린다고 주장했다.[^49] 밈은 값싸고 빨리 퍼지는 전달 수단이며, 이 수단을 선거 소통에 쓴 사례가 연구로 보고되기 시작했다.
+AI 밈은 웃음에만 쓰이지 않는다. Gross와 Colson은 2025년 논문에서 2024~2025년 루마니아 선거를 사례로, 후보들이 AI가 만든 밈과 조잡한 이미지를 일부러 써서 진정성을 연출하고 민족주의 서사를 퍼뜨리며 전통 매체의 검증을 피했다고 분석했다. 연구진은 AI 슬롭이 지식의 기반을 흔들고 정치 소통을 바꾸며 오락과 허위 정보와 선전의 경계를 흐린다고 주장했다.[^48] 밈은 값싸고 빨리 퍼지는 전달 수단이며, 이 수단을 선거 소통에 쓴 사례가 연구로 보고되기 시작했다.
 
 ### 4. 소라 앱의 반년
 
-AI가 만든 영상만으로 채운 피드를 목표로 한 시도가 소라였다. OpenAI는 2025년 9월 말 소라 앱을 내놓았고, 앱은 닷새가 안 되어 내려받기 100만 건을 넘겼다. 2026년 3월 24일 OpenAI는 X에 "소라와 작별한다"는 글을 올렸다. 글에는 이유가 적혀 있지 않았고, CNBC는 상장 가능성을 앞두고 비용을 줄이려는 결정으로 풀이했다. 디즈니가 앞서 발표했던 10억 달러 투자는 성사되지 않았다.[^38] 이용 열기가 가라앉았다고 보도되었을 뿐 이용자 수 변화를 담은 공식 자료는 없다.
+AI가 만든 영상만으로 채운 피드를 목표로 한 시도가 소라였다. OpenAI는 2025년 9월 말 소라 앱을 내놓았고, 앱은 닷새가 안 되어 내려받기 100만 건을 넘겼다. 2026년 3월 24일 OpenAI는 X에 "소라와 작별한다"는 글을 올렸다. 글에는 이유가 적혀 있지 않았고, CNBC는 상장 가능성을 앞두고 비용을 줄이려는 결정으로 풀이했다. 디즈니가 앞서 발표했던 10억 달러 투자는 성사되지 않았다.[^37] 이용 열기가 가라앉았다고 보도되었을 뿐 이용자 수 변화를 담은 공식 자료는 없다.
 
 소라는 AI 영상만으로 새 피드를 세우려 했고 반 년 만에 접혔다. 같은 시기 틱톡과 쇼츠에서는 AI 영상이 기존 피드의 한 갈래로 퍼지고 있었다. 필자는 이를 밈의 유통에서 영상을 만드는 도구보다 이미 사람이 모여 있는 피드가 더 큰 힘을 가진다는 신호로 읽는다. 사례 하나에 기댄 해석이다.
 
 ### 5. 플랫폼의 대응
 
-틱톡은 2025년 11월 19일 '토픽 관리' 안에 AI 생성 콘텐츠를 늘리거나 줄이는 조절 기능을 넣겠다고 발표했다. 끌 수는 없고 줄이거나 늘릴 수만 있다. 함께 보이지 않는 워터마크를 시험한다고 했는데, 틱톡의 AI 제작 도구로 만든 영상과 콘텐츠 자격 증명을 붙여 올린 영상에 적용되며 다른 곳에 다시 올려도 AI 표시가 지워지지 않게 하려는 장치다.[^40] 틱톡이 고른 방식은 AI 생성물을 줄이는 선택지를 이용자에게 쥐여 주는 것이다.
+틱톡은 2025년 11월 19일 '토픽 관리' 안에 AI 생성 콘텐츠를 늘리거나 줄이는 조절 기능을 넣겠다고 발표했다. 끌 수는 없고 줄이거나 늘릴 수만 있다. 함께 보이지 않는 워터마크를 시험한다고 했는데, 틱톡의 AI 제작 도구로 만든 영상과 콘텐츠 자격 증명을 붙여 올린 영상에 적용되며 다른 곳에 다시 올려도 AI 표시가 지워지지 않게 하려는 장치다.[^39] 틱톡이 고른 방식은 AI 생성물을 줄이는 선택지를 이용자에게 쥐여 주는 것이다.
 
-OpenAI가 지브리풍 유행 직후 생존 작가의 화풍을 요청하면 거절하도록 정한 것도 대응이다.[^37] 밈의 재료가 되는 화풍을 누가 쓸 수 있는지가 쟁점으로 떠올랐다.
+OpenAI가 지브리풍 유행 직후 생존 작가의 화풍을 요청하면 거절하도록 정한 것도 대응이다.[^36] 밈의 재료가 되는 화풍을 누가 쓸 수 있는지가 쟁점으로 떠올랐다.
 
-### 6. 만드는 쪽과 찾는 쪽이 함께 바뀐다
+### 6. 챗봇으로 뉴스를 보는 사람이 10%, 한국은 14%가 되었다
 
 AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱톡 이용자 인터뷰에서 AI가 콘텐츠 제작과 네트워킹을 돕는다고 보았다.[^32] 여기에 만드는 사람이 사라지면 모방의 대상은 사람의 몸짓에서 모델이 내놓는 장면으로 옮겨 간다. 같은 틀을 따라 찍는 일이 같은 요청문을 따라 입력하는 일로 바뀌는 것이다. 지브리풍 변환이 그랬다.
 
@@ -328,38 +327,38 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 | 지역 | 시점 | 내용 | 상태 |
 |---|---|---|---|
-| 호주 | 2025. 12. 10. 시행 | 16세 미만 소셜미디어 계정 보유 금지, 유튜브, 틱톡, 스냅챗, X 등 적용 | 시행 한 달 만에 약 470만 계정 제거 보고[^41] |
-| 유럽연합 | 2026. 2. 6. | 틱톡의 무한 스크롤·자동 재생·알림·추천 시스템이 디지털서비스법 위반이라는 예비 판단 | 예비 판단, 조사 계속[^43] |
-| 미국 | 2026. 1. 23. | 틱톡 미국 합작법인 출범, 바이트댄스 지분 19.9%, 추천 알고리즘 미국 자료로 재학습 | 출범[^42] |
-| 한국 | 2026. 7~12. | 가입 연령 제한, 연령 확인, 추천 알고리즘·무한 스크롤 제한 검토 | 국회에 법안 9건 계류, 처리된 것 없음[^50][^51] |
+| 호주 | 2025. 12. 10. 시행 | 16세 미만 소셜미디어 계정 보유 금지, 유튜브, 틱톡, 스냅챗, X 등 적용 | 시행 한 달 만에 약 470만 계정 제거 보고[^40] |
+| 유럽연합 | 2026. 2. 6. | 틱톡의 무한 스크롤·자동 재생·알림·추천 시스템이 디지털서비스법 위반이라는 예비 판단 | 예비 판단, 조사 계속[^42] |
+| 미국 | 2026. 1. 23. | 틱톡 미국 합작법인 출범, 바이트댄스 지분 19.9%, 추천 알고리즘 미국 자료로 재학습 | 출범[^41] |
+| 한국 | 2026. 7~12. | 가입 연령 제한, 연령 확인, 추천 알고리즘·무한 스크롤 제한 검토 | 국회에 법안 9건 계류, 처리된 것 없음[^49][^50] |
 
 <p class="src">자료: 각 칸의 각주.</p>
 
-집행위는 2026년 2월 6일 틱톡의 무한 스크롤과 자동 재생, 푸시 알림과 개인화 추천 시스템이 이용자의 건강, 특히 미성년자와 취약한 성인의 건강에 미치는 영향을 충분히 평가하지 않았다고 예비 판단했다. 야간 이용과 앱을 여는 횟수 같은 강박적 사용의 징후도 무시했고, 화면 시간 관리와 부모 통제 도구는 쉽게 끌 수 있어 효과가 제한적이라고 보았다. 집행위는 "틱톡은 서비스의 기본 설계를 바꿔야 한다"고 밝혔다. 이는 디지털서비스법(Digital Services Act)에 따른 예비 판단이며 최종 결정은 아니다.[^43] 쟁점이 된 기능 목록에 개인화 추천 시스템이 들어 있다.
+집행위는 2026년 2월 6일 틱톡의 무한 스크롤과 자동 재생, 푸시 알림과 개인화 추천 시스템이 이용자의 건강, 특히 미성년자와 취약한 성인의 건강에 미치는 영향을 충분히 평가하지 않았다고 예비 판단했다. 야간 이용과 앱을 여는 횟수 같은 강박적 사용의 징후도 무시했고, 화면 시간 관리와 부모 통제 도구는 쉽게 끌 수 있어 효과가 제한적이라고 보았다. 집행위는 "틱톡은 서비스의 기본 설계를 바꿔야 한다"고 밝혔다. 이는 디지털서비스법(Digital Services Act)에 따른 예비 판단이며 최종 결정은 아니다.[^42] 쟁점이 된 기능 목록에 개인화 추천 시스템이 들어 있다.
 
-호주는 2025년 12월 10일부터 16세 미만의 소셜미디어 계정 보유를 금지했다. 호주 인터넷 규제기관 이세이프티(eSafety)는 시행 약 한 달 뒤 플랫폼들이 16세 미만 계정 약 470만 개를 없앴다고 밝혔고, 완전한 준수를 선언하기에는 이르다고 했다.[^41]
+호주는 2025년 12월 10일부터 16세 미만의 소셜미디어 계정 보유를 금지했다. 호주 인터넷 규제기관 이세이프티(eSafety)는 시행 약 한 달 뒤 플랫폼들이 16세 미만 계정 약 470만 개를 없앴다고 밝혔고, 완전한 준수를 선언하기에는 이르다고 했다.[^40]
 
 ### 2. 알고리즘을 누가 쥐는가
 
-2026년 1월 23일 틱톡이 발표한 미국 합작법인은 미국과 해외 투자자들이 지분 80.1%를, 바이트댄스가 19.9%를 갖는다. 추천 알고리즘은 미국 이용자 자료로만 다시 학습시키고 오라클의 클라우드 안에서 운영한다.[^42] 재학습 이후 미국 앱의 추천은 다른 자료에 기대게 된다. 이 변화가 밈이 퍼지는 모양에 미칠 영향은 아직 측정되지 않았다. 추천의 입력이 노출의 차이로 이어진다는 감사 연구의 결과를 감안하면, 재학습 이후의 추천을 같은 방법으로 감사하는 일이 연구 과제로 남는다.
+2026년 1월 23일 틱톡이 발표한 미국 합작법인은 미국과 해외 투자자들이 지분 80.1%를, 바이트댄스가 19.9%를 갖는다. 추천 알고리즘은 미국 이용자 자료로만 다시 학습시키고 오라클의 클라우드 안에서 운영한다.[^41] 재학습 이후 미국 앱의 추천은 다른 자료에 기대게 된다. 이 변화가 밈이 퍼지는 모양에 미칠 영향은 아직 측정되지 않았다. 추천의 입력이 노출의 차이로 이어진다는 감사 연구의 결과를 감안하면, 재학습 이후의 추천을 같은 방법으로 감사하는 일이 연구 과제로 남는다.
 
 ### 3. 한국의 청소년 소셜미디어 규제 논의
 
-한국의 논의는 2026년 7월에 본격화했다. 방송미디어통신위원회(이하 방미통위)는 7월 15일 대통령 업무보고 사전 브리핑에서 사업자의 본인·연령 인증 의무 강화, 부모 통제 기능 의무 탑재, 무한 스크롤과 자동 재생을 보호자 동의 없이는 작동하지 않게 하는 방안을 검토 중이라고 밝혔다.[^52] 8월 3일 보도에서는 만 14세 미만 가입 제한과 만 19세 미만에게 무한 스크롤과 추천 알고리즘 같은 중독 유발 기능을 제한하는 안이 거론되었고, 정부는 연말까지 최종 개정안을 마련할 계획이라고 했다.[^53]
+한국의 논의는 2026년 7월에 본격화했다. 방송미디어통신위원회(이하 방미통위)는 7월 15일 대통령 업무보고 사전 브리핑에서 사업자의 본인·연령 인증 의무 강화, 부모 통제 기능 의무 탑재, 무한 스크롤과 자동 재생을 보호자 동의 없이는 작동하지 않게 하는 방안을 검토 중이라고 밝혔다.[^51] 8월 3일 보도에서는 만 14세 미만 가입 제한과 만 19세 미만에게 무한 스크롤과 추천 알고리즘 같은 중독 유발 기능을 제한하는 안이 거론되었고, 정부는 연말까지 최종 개정안을 마련할 계획이라고 했다.[^52]
 
-11월 8일 방미통위는 만 14세 미만 가입 제한과 연령 확인 의무화를 검토하며 부모 동의가 있으면 예외로 두는 방식을 생각하고 있다고 밝혔다. 맞춤형 추천과 무한 스크롤을 청소년 계정에 기본으로 제공하지 않는 방안도 포함되었으나 어떤 기능을 어디까지 제한할지는 정해지지 않았고, 대응 방안은 내년 상반기까지 마련한다고 했다. 8월에 '연내'라 했던 일정이 11월에는 '내년 상반기'가 되었다. 이때 국회에는 청소년 소셜미디어 이용 제한과 관련한 정보통신망법 개정안 9건이 계류 중이었다.[^50]
+11월 8일 방미통위는 만 14세 미만 가입 제한과 연령 확인 의무화를 검토하며 부모 동의가 있으면 예외로 두는 방식을 생각하고 있다고 밝혔다. 맞춤형 추천과 무한 스크롤을 청소년 계정에 기본으로 제공하지 않는 방안도 포함되었으나 어떤 기능을 어디까지 제한할지는 정해지지 않았고, 대응 방안은 내년 상반기까지 마련한다고 했다. 8월에 '연내'라 했던 일정이 11월에는 '내년 상반기'가 되었다. 이때 국회에는 청소년 소셜미디어 이용 제한과 관련한 정보통신망법 개정안 9건이 계류 중이었다.[^49]
 
-12월 2일에는 더불어민주당 김남국, 김태선, 백승아, 윤건영, 이연희 의원이 국회 소통관에서 기자회견을 열고 연령 확인 의무화, 맞춤형 추천 알고리즘과 심야 알림 제한, 국내외 대형 소셜미디어 기업에 대한 보호 의무 부과와 제재를 담은 입법을 촉구했다. 기사는 쇼츠를 보는 아이들의 절반 이상이 유해 콘텐츠를 접했고 그 경로의 80%가 추천 알고리즘이라는 수치와, 전국지표조사(NBS)에서 만 14세 미만 가입 제한에 찬성한다는 응답이 57%, 반대가 35%였다는 수치를 소개했다. 한국에서는 2024년 7월 첫 법안이 발의된 뒤 약 9건이 제출됐으나 처리된 법안은 없다고 전했다.[^51] 이 수치들은 기사가 옮긴 것이다. 같은 기사는 호주가 지난해 12월 16세 미만의 계정 보유를 금지했고 영국이 내년 시행을 앞두고 있으며 프랑스는 위헌 결정 뒤 새 법안을 준비하고 있다고 전하면서, 청소년 소셜미디어 규제법을 처리한 나라가 20개를 넘는다고 소개했다.[^51]
+12월 2일에는 더불어민주당 김남국, 김태선, 백승아, 윤건영, 이연희 의원이 국회 소통관에서 기자회견을 열고 연령 확인 의무화, 맞춤형 추천 알고리즘과 심야 알림 제한, 국내외 대형 소셜미디어 기업에 대한 보호 의무 부과와 제재를 담은 입법을 촉구했다. 기사는 쇼츠를 보는 아이들의 절반 이상이 유해 콘텐츠를 접했고 그 경로의 80%가 추천 알고리즘이라는 수치와, 전국지표조사(NBS)에서 만 14세 미만 가입 제한에 찬성한다는 응답이 57%, 반대가 35%였다는 수치를 소개했다. 한국에서는 2024년 7월 첫 법안이 발의된 뒤 약 9건이 제출됐으나 처리된 법안은 없다고 전했다.[^50] 이 수치들은 기사가 옮긴 것이다. 같은 기사는 호주가 지난해 12월 16세 미만의 계정 보유를 금지했고 영국이 내년 시행을 앞두고 있으며 프랑스는 위헌 결정 뒤 새 법안을 준비하고 있다고 전하면서, 청소년 소셜미디어 규제법을 처리한 나라가 20개를 넘는다고 소개했다.[^50]
 
-논점은 두 가지로 모인다. 첫째, 적용 대상의 범위다. 8월 보도에서 방미통위 관계자는 유튜브, 인스타그램, 틱톡, 스레드, 페이스북처럼 계정이나 채널로 불특정 다수와 상호작용하는 서비스를 기준으로 삼겠다고 했다. 반면 국회에 발의된 법안 가운데에는 소셜미디어 정의가 넓어 이메일과 메신저까지 포함될 수 있는 것이 있고, 정의를 좁히면 유튜브 쇼츠가 빠질 수 있다는 지적도 있다.[^53] 한국 숏폼의 중심이 쇼츠인 만큼 정의가 어디에 선을 긋느냐가 규제의 범위를 좌우한다. 둘째, 사업자의 반발과 통상 문제다. 무한 스크롤과 자동 재생, 맞춤 추천은 체류 시간과 광고 수익에 직결되어 반발이 예상되고, 해외 사업자가 대부분이라 통상 갈등 가능성도 제기되었다. 방미통위는 국내외 사업자에게 똑같이 적용되고 미국과 유럽도 비슷한 입법을 하고 있다고 설명했다.[^53]
+논점은 두 가지로 모인다. 첫째, 적용 대상의 범위다. 8월 보도에서 방미통위 관계자는 유튜브, 인스타그램, 틱톡, 스레드, 페이스북처럼 계정이나 채널로 불특정 다수와 상호작용하는 서비스를 기준으로 삼겠다고 했다. 반면 국회에 발의된 법안 가운데에는 소셜미디어 정의가 넓어 이메일과 메신저까지 포함될 수 있는 것이 있고, 정의를 좁히면 유튜브 쇼츠가 빠질 수 있다는 지적도 있다.[^52] 한국 숏폼의 중심이 쇼츠인 만큼 정의가 어디에 선을 긋느냐가 규제의 범위를 좌우한다. 둘째, 사업자의 반발과 통상 문제다. 무한 스크롤과 자동 재생, 맞춤 추천은 체류 시간과 광고 수익에 직결되어 반발이 예상되고, 해외 사업자가 대부분이라 통상 갈등 가능성도 제기되었다. 방미통위는 국내외 사업자에게 똑같이 적용되고 미국과 유럽도 비슷한 입법을 하고 있다고 설명했다.[^52]
 
 ### 4. 감사 연구가 규제의 근거가 되는 과정
 
-규제는 알고리즘의 동작을 확인할 수단을 요구한다. Solarova 등은 2026년 논문에서 미성년자와 성인으로 꾸민 가짜 계정을 틱톡에 풀어 광고와 추천을 비교했다. 디지털서비스법은 미성년자에게 이용자 정보를 바탕으로 한 맞춤 광고를 금지하지만, 광고의 정의가 좁아 인플루언서 협찬이나 브랜드 홍보 콘텐츠는 빠진다는 점을 실증 자료로 처음 보인 연구다.[^54] Bekavac 등은 같은 해 논문에서 초대형 온라인 플랫폼이 제공하는 자료가 특정 이용자층이나 집계 통계, 선별된 자료로 제한되어 있어 이용자 수준의 감사 방법이 새로 필요하다고 짚었다.[^55] 감사 연구가 늘수록 규제의 문장은 구체적인 기능을 겨냥하게 되고, 플랫폼은 자료를 열어야 한다는 압력을 받는다.
+규제는 알고리즘의 동작을 확인할 수단을 요구한다. Solarova 등은 2026년 논문에서 미성년자와 성인으로 꾸민 가짜 계정을 틱톡에 풀어 광고와 추천을 비교했다. 디지털서비스법은 미성년자에게 이용자 정보를 바탕으로 한 맞춤 광고를 금지하지만, 광고의 정의가 좁아 인플루언서 협찬이나 브랜드 홍보 콘텐츠는 빠진다는 점을 실증 자료로 처음 보인 연구다.[^53] Bekavac 등은 같은 해 논문에서 초대형 온라인 플랫폼이 제공하는 자료가 특정 이용자층이나 집계 통계, 선별된 자료로 제한되어 있어 이용자 수준의 감사 방법이 새로 필요하다고 짚었다.[^54] 감사 연구가 늘수록 규제의 문장은 구체적인 기능을 겨냥하게 되고, 플랫폼은 자료를 열어야 한다는 압력을 받는다.
 
 ### 5. 저작권과 재가공
 
-재가공 숏폼은 원본의 권리자와 부딪친다. Lee와 Kim의 연구는 재가공 영상이 원본을 무단으로 쓰면서 저작권 침해 같은 법적 문제를 낳기도 한다는 점을 출발점으로 삼았다.[^33] 한국에서 예능·오락 편집본이 숏폼 종류 가운데 가장 많이 시청된다는 점은 앞서 보았다. 챌린지의 소리와 편집본의 장면은 대개 누군가의 저작물이다. 밈의 재료가 되는 소리와 장면의 권리를 둘러싼 협상이 계속된다는 것을, UMG가 틱톡에서 음원을 뺀 일이 보여 주었다.[^45] Chung은 한국 숏폼 산업의 지속 가능성을 가로막는 문제로 수익의 불안정, 콘텐츠 품질 관리, 저작권과 윤리의 위험을 들고, 이를 풀 길로 여러 이해관계자가 함께하는 거버넌스와 투명한 알고리즘, 공정한 수익 배분 틀, 규제의 틀을 제시했다.[^17]
+재가공 숏폼은 원본의 권리자와 부딪친다. Lee와 Kim의 연구는 재가공 영상이 원본을 무단으로 쓰면서 저작권 침해 같은 법적 문제를 낳기도 한다는 점을 출발점으로 삼았다.[^33] 한국에서 예능·오락 편집본이 숏폼 종류 가운데 가장 많이 시청된다는 점은 앞서 보았다. 챌린지의 소리와 편집본의 장면은 대개 누군가의 저작물이다. 밈의 재료가 되는 소리와 장면의 권리를 둘러싼 협상이 계속된다는 것을, UMG가 틱톡에서 음원을 뺀 일이 보여 주었다.[^44] Chung은 한국 숏폼 산업의 지속 가능성을 가로막는 문제로 수익의 불안정, 콘텐츠 품질 관리, 저작권과 윤리의 위험을 들고, 이를 풀 길로 여러 이해관계자가 함께하는 거버넌스와 투명한 알고리즘, 공정한 수익 배분 틀, 규제의 틀을 제시했다.[^17]
 
 ## Ⅸ. 전망
 
@@ -369,7 +368,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 둘째, 한국의 추천 기본값이 바뀔 수 있다. 청소년 계정에 맞춤형 추천과 무한 스크롤을 기본으로 제공하지 않는 안이 입법되면, 이 연령대에서 밈이 퍼지는 길이 추천에서 검색과 지인 공유로 옮겨 갈 수 있다. 밈은 같은 형식을 많은 사람이 동시에 보아야 크게 퍼지는데, 개인화가 줄면 같은 영상을 한꺼번에 보는 일이 늘 수도 줄 수도 있다. 이 방향은 정해진 것이 없고, 입법 결과가 나와야 판단할 수 있다. 국회가 계류 중인 9건을 병합 심사한 결과와 방미통위가 내년 상반기까지 내놓을 대응 방안이 첫 확인 지점이다.
 
-셋째, 음원으로의 전이는 소수의 곡에 계속 몰릴 가능성이 크다. 상위 10% 곡이 영상 제작의 96%를 차지하는 쏠림이 있고,[^45] 이 쏠림이 플랫폼 설계에서 나온 것이라면 설계가 바뀌지 않는 한 유지된다. 한국 곡을 대상으로 같은 분석을 해 보는 일이 남아 있다.
+셋째, 음원으로의 전이는 소수의 곡에 계속 몰릴 가능성이 크다. 상위 10% 곡이 영상 제작의 96%를 차지하는 쏠림이 있고,[^44] 이 쏠림이 플랫폼 설계에서 나온 것이라면 설계가 바뀌지 않는 한 유지된다. 한국 곡을 대상으로 같은 분석을 해 보는 일이 남아 있다.
 
 넷째, 표시와 선택권이 쟁점이 된다. 틱톡이 AI 노출을 줄이는 조절 기능을 넣고 유럽 규제기관이 설계를 겨냥하는 흐름은 이용자에게 무엇이 어떤 이유로 보이는지를 알려 주는 쪽으로 이어진다. 이용자가 자기 피드를 조정할 수 있게 되면 밈의 확산 모양도 이용자 설정에 따라 갈라질 것이다. 집행위의 최종 결정과 틱톡 미국 합작법인의 재학습 이후 추천에 대한 감사가 이 방향을 확인할 자료가 된다.
 
@@ -416,26 +415,25 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 33. Lee, Kangwoo, and Hun Kim. "The Influence of Perception of Re-edited Short-form Video Content on Resistance Intention Toward Original Content: Focusing on Motivation, Substitution and Complementarity, Innovation, and Norms." 『한국방송학보』 39(1), 2025, pp. 97–139. doi:10.22876/kab.2025.39.1.003
 34. Baek, Ji-hye, and Hun Kim. "Does the Use of Re-edited Short-form Drama Content Promote Viewing of Full-length Dramas?" 『방송통신연구』 133호, 2026, pp. 89–124. doi:10.22876/kjbtr.2025..133.003
 35. Coscia, Michele. "Competition and Success in the Meme Pool: A Case Study on Quickmeme.com." *Proceedings of the International AAAI Conference on Web and Social Media* 7(1), 2013, pp. 100–109. doi:10.1609/icwsm.v7i1.14385
-36. "Italian brainrot." *Wikipedia*. en.wikipedia.org/wiki/Italian_brainrot
-37. Jackson, Fiona. 지브리풍 이미지 유행과 OpenAI의 생존 작가 화풍 거절 추가 보도. eWeek, 2025. 3. 27. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
-38. CNBC. 「OpenAI shutters short-form video app Sora as company reels in costs」. 2026. 3. 24. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
-39. Dictionary.com. 「Word of the Year 2025: 67」. 2025. 10. 28. dictionary.com/e/word-of-the-year-2025/
-40. Clover, Juli. 「TikTok Adds Toggle to Limit AI Content in For You Feed」. MacRumors, 2025. 11. 19. macrumors.com/2025/11/19/tiktok-ai-content-limits/
-41. KSL.com. 「Australia social media ban hits 4.7 million teen accounts in first month」(호주 인터넷 규제기관 발표 보도). 2026. 1. 15. ksl.com/article/51433618
-42. MacRumors. 「TikTok Avoids US Ban as Joint Venture Deal Officially Closes」. 2026. 1. 23. macrumors.com/2026/01/23/tiktok-avoids-us-ban-deal-officially-closes/
-43. European Commission. 「Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act」. 2026. 2. 6. digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
-44. Ta, Na, Fang Jiao, Cong Lin, and Cuihua Shen. "A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify." *Information, Communication & Society* 29(3), pp. 1041–1059. doi:10.1080/1369118X.2025.2539297
-45. Winkler, Daniel, Christian Hotz-Behofsits, Nils Wlömert, Dominik Papies, and Jūra Liaukonytė. "Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes." *Quantitative Marketing and Economics* 24(1), 2026, article 10. doi:10.1007/s11129-026-09312-2
-46. 손봉석. 「틱톡에서 발견하는 음악, 듣고 즐기고 공유하며 독자적 차트 형성」. 스포츠경향, 2024. 11. 12. sports.khan.co.kr/article/202411122305003
-47. 헤럴드경제(미주). 「로제, 틱톡 '2025 올해의 음악' 국내 1위·글로벌 6위」. 2025. 12. 25. heraldk.com/article/2025122502073960696
-48. Daily Dot. 카피잉(Kapwing) 유튜브 AI 슬롭 조사 보도. 2026. 1. 7. dailydot.com/news/youtube-ai-slop-study/
-49. Gross, Eduard Claudiu, and Alicia J.M. Colson. "AI-Slop and Political Propaganda: The Role of AI-Generated Content in Memes and Influence Campaigns." *EON* 6(3), 2025, pp. 289–298. doi:10.56177/eon.6.3.2025.art.1
-50. 매일신문. 「14세 미만 SNS 못 쓴다?…무한스크롤·추천도 막는다」. 2026. 11. 8. imaeil.com/page/view/2026110807355756594
-51. 아시아경제. 「"SNS에 방치된 아이들, 이대로 둘 수 없어"…與의원 5인, 청소년 SNS 보호법 팔 걷었다」. 2026. 12. 2. view.asiae.co.kr/article/2026120216170554799
-52. 데일리안. 「"광고 등 유료방송 규제 푼다"…청소년 SNS·플랫폼 규제도 속도 [방미통위 업무보고]」. 2026. 7. 16. dailian.co.kr/news/view/1667400/
-53. YTN. 「14세 미만 SNS 가입 제한? 한국도 시작한 '10대 SNS 중독 규제'」. 2026. 8. 3. ytn.co.kr/_ln/0545_202608031530012454
-54. Solarova, Sara, et al. "The DSA's Blind Spot: Algorithmic Audit of Advertising and Minor Profiling on TikTok." *ACM Conference on Fairness, Accountability, and Transparency (FAccT 2026)*, 2026, pp. 4811–4835. doi:10.1145/3805689.3812355
-55. Bekavac, Luka Jure Lars, et al. "Scrutinizing Systemic Risks in Personalized Recommender Systems Through Sock-Puppet Auditing of VLOPs." *ACM Transactions on Recommender Systems* 5(1), 2026, pp. 1–47. doi:10.1145/3795516
+36. Jackson, Fiona. 지브리풍 이미지 유행과 OpenAI의 생존 작가 화풍 거절 추가 보도. eWeek, 2025. 3. 27. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
+37. CNBC. 「OpenAI shutters short-form video app Sora as company reels in costs」. 2026. 3. 24. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
+38. Dictionary.com. 「Word of the Year 2025: 67」. 2025. 10. 28. dictionary.com/e/word-of-the-year-2025/
+39. Clover, Juli. 「TikTok Adds Toggle to Limit AI Content in For You Feed」. MacRumors, 2025. 11. 19. macrumors.com/2025/11/19/tiktok-ai-content-limits/
+40. KSL.com. 「Australia social media ban hits 4.7 million teen accounts in first month」(호주 인터넷 규제기관 발표 보도). 2026. 1. 15. ksl.com/article/51433618
+41. MacRumors. 「TikTok Avoids US Ban as Joint Venture Deal Officially Closes」. 2026. 1. 23. macrumors.com/2026/01/23/tiktok-avoids-us-ban-deal-officially-closes/
+42. European Commission. 「Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act」. 2026. 2. 6. digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
+43. Ta, Na, Fang Jiao, Cong Lin, and Cuihua Shen. "A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify." *Information, Communication & Society* 29(3), pp. 1041–1059. doi:10.1080/1369118X.2025.2539297
+44. Winkler, Daniel, Christian Hotz-Behofsits, Nils Wlömert, Dominik Papies, and Jūra Liaukonytė. "Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes." *Quantitative Marketing and Economics* 24(1), 2026, article 10. doi:10.1007/s11129-026-09312-2
+45. 손봉석. 「틱톡에서 발견하는 음악, 듣고 즐기고 공유하며 독자적 차트 형성」. 스포츠경향, 2024. 11. 12. sports.khan.co.kr/article/202411122305003
+46. 헤럴드경제(미주). 「로제, 틱톡 '2025 올해의 음악' 국내 1위·글로벌 6위」. 2025. 12. 25. heraldk.com/article/2025122502073960696
+47. Daily Dot. 카피잉(Kapwing) 유튜브 AI 슬롭 조사 보도. 2026. 1. 7. dailydot.com/news/youtube-ai-slop-study/
+48. Gross, Eduard Claudiu, and Alicia J.M. Colson. "AI-Slop and Political Propaganda: The Role of AI-Generated Content in Memes and Influence Campaigns." *EON* 6(3), 2025, pp. 289–298. doi:10.56177/eon.6.3.2025.art.1
+49. 매일신문. 「14세 미만 SNS 못 쓴다?…무한스크롤·추천도 막는다」. 2026. 11. 8. imaeil.com/page/view/2026110807355756594
+50. 아시아경제. 「"SNS에 방치된 아이들, 이대로 둘 수 없어"…與의원 5인, 청소년 SNS 보호법 팔 걷었다」. 2026. 12. 2. view.asiae.co.kr/article/2026120216170554799
+51. 데일리안. 「"광고 등 유료방송 규제 푼다"…청소년 SNS·플랫폼 규제도 속도 [방미통위 업무보고]」. 2026. 7. 16. dailian.co.kr/news/view/1667400/
+52. YTN. 「14세 미만 SNS 가입 제한? 한국도 시작한 '10대 SNS 중독 규제'」. 2026. 8. 3. ytn.co.kr/_ln/0545_202608031530012454
+53. Solarova, Sara, et al. "The DSA's Blind Spot: Algorithmic Audit of Advertising and Minor Profiling on TikTok." *ACM Conference on Fairness, Accountability, and Transparency (FAccT 2026)*, 2026, pp. 4811–4835. doi:10.1145/3805689.3812355
+54. Bekavac, Luka Jure Lars, et al. "Scrutinizing Systemic Risks in Personalized Recommender Systems Through Sock-Puppet Auditing of VLOPs." *ACM Transactions on Recommender Systems* 5(1), 2026, pp. 1–47. doi:10.1145/3795516
 
 === en
 <p class="kw"><span>Keywords</span> short-form video, memes, challenges, recommendation feed, algorithm audit, remix, spillover to music, meme lifespan, AI-generated video, youth protection rules</p>
@@ -643,38 +641,37 @@ Setting the memes of the last two years on a timeline gives a feel for lifespan.
 | When | Event | Kind |
 |---|---|---|
 | 2 Dec 2024 | Oxford names "brain rot" word of the year (use up 230%)[^5] | Vocabulary |
-| Early 2025 | Italian brainrot spreads on TikTok with AI images and synthetic narration[^36] | Meme |
-| Around 25 Mar 2025 | ChatGPT image generator sets off Ghibli-style photos; OpenAI reportedly adds a refusal for living artists' styles[^37] | Meme, policy |
+| Around 25 Mar 2025 | ChatGPT image generator sets off Ghibli-style photos; OpenAI reportedly adds a refusal for living artists' styles[^36] | Meme, policy |
 | Jun 2025 | YouTube Shorts averages 200 billion views a day[^24] | Scale |
-| Late Sep 2025 | AI video app Sora launches, 1 million downloads in under five days[^38] | Service |
-| 28 Oct 2025 | Dictionary.com names "67" word of the year[^39] | Meme, vocabulary |
-| 19 Nov 2025 | TikTok announces a control to see less AI content and tests an invisible watermark[^40] | Policy |
-| 10 Dec 2025 | Australia's under-16 social media ban takes effect[^41] | Regulation |
+| Late Sep 2025 | AI video app Sora launches, 1 million downloads in under five days[^37] | Service |
+| 28 Oct 2025 | Dictionary.com names "67" word of the year[^38] | Meme, vocabulary |
+| 19 Nov 2025 | TikTok announces a control to see less AI content and tests an invisible watermark[^39] | Policy |
+| 10 Dec 2025 | Australia's under-16 social media ban takes effect[^40] | Regulation |
 | Mid-Dec 2025 | Merriam-Webster names "slop" word of the year[^6] | Vocabulary |
-| 23 Jan 2026 | TikTok US joint venture announced, recommender to be retrained on US data[^42] | Ownership |
-| 6 Feb 2026 | Commission preliminarily finds TikTok's addictive design breaches the Digital Services Act[^43] | Regulation |
-| 24 Mar 2026 | OpenAI announces Sora's shutdown[^38] | Service |
+| 23 Jan 2026 | TikTok US joint venture announced, recommender to be retrained on US data[^41] | Ownership |
+| 6 Feb 2026 | Commission preliminarily finds TikTok's addictive design breaches the Digital Services Act[^42] | Regulation |
+| 24 Mar 2026 | OpenAI announces Sora's shutdown[^37] | Service |
 | Jul to Dec 2026 | Korea debates youth social media rules (see Table 3) | Regulation |
 
 <p class="src">Source: official documents and reports in the note at the end of each row.</p>
 
-Italian brainrot is described as a format that pairs strange AI-made characters with nonsense synthetic Italian narration, spreading on TikTok and Instagram in early 2025 and reaching games and toys.[^36] Ghibli-style photos filled feeds soon after the ChatGPT image generator arrived around 25 March 2025, and OpenAI was reported to have set its system card to refuse requests in the style of living artists.[^37] "67" is said to come from Skrilla's song "Doot Doot (6 7)," was spread by basketball players and the "67 Kid," and searches for it rose more than sixfold after June, according to the dictionary site.[^39] Its meaning is unclear, and it is used as an answer to almost any question.
+Ghibli-style photos filled feeds soon after the ChatGPT image generator arrived around 25 March 2025, and OpenAI was reported to have set its system card to refuse requests in the style of living artists.[^36] "67" is said to come from Skrilla's song "Doot Doot (6 7)," was spread by basketball players and the "67 Kid," and searches for it rose more than sixfold after June, according to the dictionary site.[^38] Its meaning is unclear, and it is used as an answer to almost any question.
 
 ### 3. Reading lifespan
 
 The three cases share a trait: the format is easy to make and easy to copy. A Ghibli-style conversion took one photo and one line of request, and "67" could be copied with one hand gesture. The more variations a user can make without effort, the faster a meme spreads and the sooner the feed makes everything look alike. In the light of Weng's model and Ford's results, my reading is that what spreads easily also saturates easily. It does not mean that the lifespan of any individual meme was measured. It means that the cases in public data point the same way.
 
-Variation changes how a life runs. The dictionary site listed "six-sendy" and "41" as spinoffs of "67."[^39] When users keep altering the same template, one large fad breaks into several small ones that carry on. In Shifman's frame, the variation keeps content and form and changes only the stance. This too is my reading, and whether the splitting actually lengthens life can be checked only with time-series data.
+Variation changes how a life runs. The dictionary site listed "six-sendy" and "41" as spinoffs of "67."[^38] When users keep altering the same template, one large fad breaks into several small ones that carry on. In Shifman's frame, the variation keeps content and form and changes only the stance. This too is my reading, and whether the splitting actually lengthens life can be checked only with time-series data.
 
 ## VI. The route into music and goods
 
-### 1. What research shows
+### 1. The top 10% of songs take 96% of TikTok creations
 
 Music is where short video's popularity most clearly moves into another market. As Harper notes, TikTok is a platform with music at the centre of its corporate promotion and its screen. When videos using the same sound pile up, the play of unnamed users lifts a song's recognition. She finds that among such collective creations, odd novelty pieces often gain great emotional resonance. The sound becomes the template of the meme.[^9]
 
-Na Ta and colleagues collected two years of daily hit-song charts from TikTok and Spotify and analysed how the hits differ and how each platform influences the other. Major-label share, genre and content features differed clearly between the hits of the two platforms, and there was some evidence that popularity on Spotify can precede popularity on TikTok.[^44] In some cases the order runs opposite to the common belief that a song rises on TikTok and then moves to Spotify.
+Na Ta and colleagues collected two years of daily hit-song charts from TikTok and Spotify and analysed how the hits differ and how each platform influences the other. Major-label share, genre and content features differed clearly between the hits of the two platforms, and there was some evidence that popularity on Spotify can precede popularity on TikTok.[^43] In some cases the order runs opposite to the common belief that a song rises on TikTok and then moves to Spotify.
 
-The strongest evidence came from a contract dispute. Studies that used Universal Music Group's (hereafter UMG) withdrawal of its catalogue from TikTok as a natural experiment reached different conclusions on whether TikTok promotes or cannibalises streaming. Daniel Winkler and colleagues showed in 2026 that the difference arises from how the effect is specified. They found that removing TikTok access lowers aggregate Spotify demand for UMG titles, that the loss falls on viral songs, and that the long tail shows little meaningful change. The 2025 US TikTok outage pointed the same way, and lost TikTok exposure cut playlist inclusion, stretching the fall in demand. In the authors' data the top 10% of songs accounted for 96% of TikTok creations and 76% of Spotify streams.[^45]
+The strongest evidence came from a contract dispute. Studies that used Universal Music Group's (hereafter UMG) withdrawal of its catalogue from TikTok as a natural experiment reached different conclusions on whether TikTok promotes or cannibalises streaming. Daniel Winkler and colleagues showed in 2026 that the difference arises from how the effect is specified. They found that removing TikTok access lowers aggregate Spotify demand for UMG titles, that the loss falls on viral songs, and that the long tail shows little meaningful change. The 2025 US TikTok outage pointed the same way, and lost TikTok exposure cut playlist inclusion, stretching the fall in demand. In the authors' data the top 10% of songs accounted for 96% of TikTok creations and 76% of Spotify streams.[^44]
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Share held by the top 10% of songs (%)</figcaption>
@@ -682,14 +679,14 @@ The strongest evidence came from a contract dispute. Studies that used Universal
 <div class="br hi"><span class="bl">TikTok creations</span><span class="bt"><i style="width:96%" title="96%"></i></span><b>96</b></div>
 <div class="br"><span class="bl">Spotify streams</span><span class="bt"><i style="width:76%" title="76%"></i></span><b>76</b></div>
 </div>
-<p class="src">Source: data analysed by Winkler et al. (study of UMG's withdrawal). Bars end at 100%.[^45]</p>
+<p class="src">Source: data analysed by Winkler et al. (study of UMG's withdrawal). Bars end at 100%.[^44]</p>
 </figure>
 
 The force short video exerts on the music market is concentrated in a few songs. In Winkler's data the top 10% made 96% of the videos, so very few songs are the ones videos get made about.
 
 ### 2. The Korean case
 
-Korea has devices that link TikTok to music apps directly. According to a November 2024 report, TikTok posts a weekly list of 30 popular tracks as a "TikTok weekly chart" playlist through the TikTok account on Melon's DJ service, and with Melon it introduced a function to save a song found on TikTok into the Melon app. The weekly chart's No. 1 in the fourth week of October was Rosé's "APT.," while Maritang's "The Prettiest Star to You" had been used in more than 2 million short videos and Odetari's "KEEP UP" in more than 1.4 million.[^46] Rosé's agency said "APT." ranked first in Korea and sixth globally in TikTok's "2025 Year in Music."[^47]
+Korea has devices that link TikTok to music apps directly. According to a November 2024 report, TikTok posts a weekly list of 30 popular tracks as a "TikTok weekly chart" playlist through the TikTok account on Melon's DJ service, and with Melon it introduced a function to save a song found on TikTok into the Melon app. The weekly chart's No. 1 in the fourth week of October was Rosé's "APT.," while Maritang's "The Prettiest Star to You" had been used in more than 2 million short videos and Odetari's "KEEP UP" in more than 1.4 million.[^45] Rosé's agency said "APT." ranked first in Korea and sixth globally in TikTok's "2025 Year in Music."[^46]
 
 Such cases show that the route by which a short-video fad reaches music consumption in Korea has taken firm shape. KOCCA's 11.3% is the share of short-form viewers of video content who went on to the original, and cannot be applied to music directly. For music, Winkler's result is evidence that TikTok exposure supports streaming demand, and the effect is concentrated in viral songs.
 
@@ -699,13 +696,13 @@ What moves out of short video is not only songs. In the KOCCA survey above, 33.3
 
 ## VII. Memes made by AI
 
-### 1. The vocabulary changed first
+### 1. The word of the year moved from brain rot to slop
 
 Oxford picked "brain rot" in 2024 and Merriam-Webster picked "slop" the next year. Merriam-Webster defined slop as low-quality digital content produced in quantity with AI, citing the absurd videos and junk AI writing of the year, and said the word takes a mocking tone toward AI more than a fearful one.[^6] The shift in vocabulary shows that the public's sense of things has changed, and that sense appears in numbers too.
 
 ### 2. Scale
 
-Kapwing, an online video editing service, studied YouTube Shorts with data from October 2025. A new account's first 500 Shorts held 104 AI-made videos, about 21%, and 33% were classed as "brainrot," compulsive repetition with little meaning. Reviewing the top 100 channels in each country, about 15,000 in all, Kapwing counted 278 AI slop channels with 63 billion views and 221 million subscribers between them, and estimated annual revenue at about 117 million dollars. Spain led in subscribers and South Korea in views (8.45 billion) among the countries named.[^48]
+Kapwing, an online video editing service, studied YouTube Shorts with data from October 2025. A new account's first 500 Shorts held 104 AI-made videos, about 21%, and 33% were classed as "brainrot," compulsive repetition with little meaning. Reviewing the top 100 channels in each country, about 15,000 in all, Kapwing counted 278 AI slop channels with 63 billion views and 221 million subscribers between them, and estimated annual revenue at about 117 million dollars. Spain led in subscribers and South Korea in views (8.45 billion) among the countries named.[^47]
 
 <figure class="chart" id="fig6">
 <figcaption><b>Figure 6</b> Makeup of the first 500 Shorts served to a new account (%)</figcaption>
@@ -713,28 +710,28 @@ Kapwing, an online video editing service, studied YouTube Shorts with data from 
 <div class="br hi"><span class="bl">AI-generated video</span><span class="bt"><i style="width:20.8%" title="104 videos, about 21%"></i></span><b>≈21</b></div>
 <div class="br"><span class="bl">Brainrot</span><span class="bt"><i style="width:33%" title="33%"></i></span><b>33</b></div>
 </div>
-<p class="src">Source: Kapwing analysis (October 2025 data), as reported by the Daily Dot. The report does not say whether the two categories overlap. Bars end at 100%.[^48]</p>
+<p class="src">Source: Kapwing analysis (October 2025 data), as reported by the Daily Dot. The report does not say whether the two categories overlap. Bars end at 100%.[^47]</p>
 </figure>
 
 The 500-video sample is what a single new account was served, so it cannot be read as the exposure rate of all users. The channel survey shows the scale of channels classed as AI slop within lists of popular channels. That Korean channels rank high on views is a reason to examine how much of this reaches Korean viewers.
 
 ### 3. Politics and memes
 
-AI memes are not used for laughs alone. In a 2025 paper on the Romanian elections of 2024 and 2025, Eduard Claudiu Gross and Alicia J.M. Colson analysed how candidates used AI-made memes and crude images on purpose to stage authenticity, push nationalist narratives and slip past the scrutiny of traditional media. They argued that AI slop erodes knowledge infrastructure, changes political communication, and blurs entertainment, misinformation and propaganda.[^49] Memes are a cheap and fast carrier, and uses of that carrier in election communication have begun to appear in the literature.
+AI memes are not used for laughs alone. In a 2025 paper on the Romanian elections of 2024 and 2025, Eduard Claudiu Gross and Alicia J.M. Colson analysed how candidates used AI-made memes and crude images on purpose to stage authenticity, push nationalist narratives and slip past the scrutiny of traditional media. They argued that AI slop erodes knowledge infrastructure, changes political communication, and blurs entertainment, misinformation and propaganda.[^48] Memes are a cheap and fast carrier, and uses of that carrier in election communication have begun to appear in the literature.
 
 ### 4. Sora's six months
 
-Sora tried to build a feed made entirely of AI video. OpenAI released the app in late September 2025, and it passed 1 million downloads in under five days. On 24 March 2026 OpenAI posted on X that it was saying goodbye to Sora. The post gave no reason, and CNBC read the move as cost-cutting ahead of a possible listing. Disney's earlier announced investment of 1 billion dollars did not close.[^38] Reports said the early enthusiasm had faded, and no official user figures were published.
+Sora tried to build a feed made entirely of AI video. OpenAI released the app in late September 2025, and it passed 1 million downloads in under five days. On 24 March 2026 OpenAI posted on X that it was saying goodbye to Sora. The post gave no reason, and CNBC read the move as cost-cutting ahead of a possible listing. Disney's earlier announced investment of 1 billion dollars did not close.[^37] Reports said the early enthusiasm had faded, and no official user figures were published.
 
 Sora tried to set up a new feed from AI video alone and closed within half a year. In the same period AI video was spreading on TikTok and Shorts as one strand of existing feeds. I read this as a sign that in meme circulation a feed where people already gather holds more power than the tool that makes the video. It rests on one case.
 
 ### 5. Platform responses
 
-On 19 November 2025 TikTok announced a control within "Manage topics" to see more or less AI-generated content. It cannot be switched off, only turned down or up. TikTok also said it was testing an invisible watermark, applied to videos made with its AI tools and those uploaded with Content Credentials, meant to keep an AI label from being stripped when a video is re-uploaded elsewhere.[^40] TikTok's choice is to give users an option to reduce AI content.
+On 19 November 2025 TikTok announced a control within "Manage topics" to see more or less AI-generated content. It cannot be switched off, only turned down or up. TikTok also said it was testing an invisible watermark, applied to videos made with its AI tools and those uploaded with Content Credentials, meant to keep an AI label from being stripped when a video is re-uploaded elsewhere.[^39] TikTok's choice is to give users an option to reduce AI content.
 
-OpenAI's refusal of living artists' styles right after the Ghibli fad is a response of the same kind.[^37] Who may use a style that serves as a meme's raw material has become an open question.
+OpenAI's refusal of living artists' styles right after the Ghibli fad is a response of the same kind.[^36] Who may use a style that serves as a meme's raw material has become an open question.
 
-### 6. Makers and seekers change together
+### 6. Chatbots reach 10% for news, and 14% in Korea
 
 AI changes more than the cost of making memes. In interviews with TikTok users, Kang and Lou found that AI helps with creating content and networking.[^32] When the person who makes the video disappears, what gets imitated is a scene a model produced and not a person's gesture. Filming the same template becomes typing the same prompt. The Ghibli-style conversion was like that.
 
@@ -750,38 +747,38 @@ Regulation now reaches the way video arrives.
 
 | Place | When | Content | Status |
 |---|---|---|---|
-| Australia | In force 10 Dec 2025 | Ban on accounts for under-16s, applied to YouTube, TikTok, Snapchat, X and others | About 4.7 million accounts removed within about a month[^41] |
-| European Union | 6 Feb 2026 | Preliminary finding that TikTok's infinite scroll, autoplay, push notifications and recommender breach the Digital Services Act | Preliminary, investigation continues[^43] |
-| United States | 23 Jan 2026 | TikTok US joint venture, ByteDance stake 19.9%, recommender retrained on US data | Announced as closed[^42] |
-| Korea | Jul to Dec 2026 | Minimum sign-up age, age checks, limits on recommendation and infinite scroll under review | Nine bills pending in the National Assembly, none passed[^50][^51] |
+| Australia | In force 10 Dec 2025 | Ban on accounts for under-16s, applied to YouTube, TikTok, Snapchat, X and others | About 4.7 million accounts removed within about a month[^40] |
+| European Union | 6 Feb 2026 | Preliminary finding that TikTok's infinite scroll, autoplay, push notifications and recommender breach the Digital Services Act | Preliminary, investigation continues[^42] |
+| United States | 23 Jan 2026 | TikTok US joint venture, ByteDance stake 19.9%, recommender retrained on US data | Announced as closed[^41] |
+| Korea | Jul to Dec 2026 | Minimum sign-up age, age checks, limits on recommendation and infinite scroll under review | Nine bills pending in the National Assembly, none passed[^49][^50] |
 
 <p class="src">Source: notes in each cell.</p>
 
-On 6 February 2026 the Commission preliminarily found that TikTok had not adequately assessed how infinite scroll, autoplay, push notifications and its personalised recommender system affect users' wellbeing, minors and vulnerable adults in particular. It also found that TikTok disregarded signs of compulsive use such as night-time use by minors and how often the app is opened, and that screen-time and parental-control tools are easy to dismiss and add little friction. The Commission said TikTok needs to change the basic design of its service. This is a preliminary finding under the Digital Services Act and not a final decision.[^43] The personalised recommender system is on the list of features at issue.
+On 6 February 2026 the Commission preliminarily found that TikTok had not adequately assessed how infinite scroll, autoplay, push notifications and its personalised recommender system affect users' wellbeing, minors and vulnerable adults in particular. It also found that TikTok disregarded signs of compulsive use such as night-time use by minors and how often the app is opened, and that screen-time and parental-control tools are easy to dismiss and add little friction. The Commission said TikTok needs to change the basic design of its service. This is a preliminary finding under the Digital Services Act and not a final decision.[^42] The personalised recommender system is on the list of features at issue.
 
-Australia banned accounts for under-16s from 10 December 2025. About a month after it took effect, the eSafety Commissioner said platforms had removed about 4.7 million accounts held by under-16s and that it was too early to declare full compliance.[^41]
+Australia banned accounts for under-16s from 10 December 2025. About a month after it took effect, the eSafety Commissioner said platforms had removed about 4.7 million accounts held by under-16s and that it was too early to declare full compliance.[^40]
 
 ### 2. Who holds the algorithm
 
-In the TikTok US joint venture announced on 23 January 2026, US and global investors hold 80.1% and ByteDance 19.9%. The recommendation algorithm is to be retrained on US user data only and run inside Oracle's cloud.[^42] After retraining, the American app's recommendations will rest on different data. The effect on how memes spread has not been measured. Given audit findings that differences in recommender inputs become differences in exposure, auditing recommendation after retraining with the same methods remains a research task.
+In the TikTok US joint venture announced on 23 January 2026, US and global investors hold 80.1% and ByteDance 19.9%. The recommendation algorithm is to be retrained on US user data only and run inside Oracle's cloud.[^41] After retraining, the American app's recommendations will rest on different data. The effect on how memes spread has not been measured. Given audit findings that differences in recommender inputs become differences in exposure, auditing recommendation after retraining with the same methods remains a research task.
 
 ### 3. Korea's debate on youth social media rules
 
-The Korean debate took off in July 2026. At a briefing on 15 July ahead of the presidential work report, the Broadcasting, Media and Communications Commission (hereafter the Media Commission) said it was considering stronger identity and age verification by operators, a mandatory parental-control function, and keeping infinite scroll and autoplay from running without a guardian's consent.[^52] Coverage on 3 August said the ideas included a ban on sign-up under 14 and limits on addictive features such as infinite scroll and recommendation for those under 19, with the government planning a final amendment by year end.[^53]
+The Korean debate took off in July 2026. At a briefing on 15 July ahead of the presidential work report, the Broadcasting, Media and Communications Commission (hereafter the Media Commission) said it was considering stronger identity and age verification by operators, a mandatory parental-control function, and keeping infinite scroll and autoplay from running without a guardian's consent.[^51] Coverage on 3 August said the ideas included a ban on sign-up under 14 and limits on addictive features such as infinite scroll and recommendation for those under 19, with the government planning a final amendment by year end.[^52]
 
-On 8 November the Media Commission said it was reviewing a bar on sign-up under 14 and mandatory age checks, with an exception where a parent consents. Not providing personalised recommendation and infinite scroll by default on teen accounts was also on the list, but which functions to limit and how far were undecided, and a response was promised by the first half of next year. A schedule that said "within the year" in August became "the first half of next year" in November. Nine bills amending the Information and Communications Network Act were pending in the National Assembly.[^50]
+On 8 November the Media Commission said it was reviewing a bar on sign-up under 14 and mandatory age checks, with an exception where a parent consents. Not providing personalised recommendation and infinite scroll by default on teen accounts was also on the list, but which functions to limit and how far were undecided, and a response was promised by the first half of next year. A schedule that said "within the year" in August became "the first half of next year" in November. Nine bills amending the Information and Communications Network Act were pending in the National Assembly.[^49]
 
-On 2 December five Democratic Party lawmakers, Kim Nam-kuk, Kim Tae-sun, Baek Seung-a, Yoon Gun-young and Lee Yeon-hee, held a press conference at the National Assembly and called for legislation on mandatory age verification, limits on personalised recommendation and late-night notifications, and protective duties and sanctions for large domestic and foreign platforms. The report carried figures that more than half of children who watch Shorts had met harmful content and that 80% of the routes were recommendation, and that in the National Barometer Survey 57% backed an under-14 sign-up limit and 35% opposed. About nine bills had been filed since the first in July 2024 and none had passed. These figures are as the report gave them. The same report said Australia had banned accounts for under-16s, the UK was about to enforce its rule, France was preparing a new bill after a constitutional ruling, and more than 20 countries had passed youth social media laws.[^51]
+On 2 December five Democratic Party lawmakers, Kim Nam-kuk, Kim Tae-sun, Baek Seung-a, Yoon Gun-young and Lee Yeon-hee, held a press conference at the National Assembly and called for legislation on mandatory age verification, limits on personalised recommendation and late-night notifications, and protective duties and sanctions for large domestic and foreign platforms. The report carried figures that more than half of children who watch Shorts had met harmful content and that 80% of the routes were recommendation, and that in the National Barometer Survey 57% backed an under-14 sign-up limit and 35% opposed. About nine bills had been filed since the first in July 2024 and none had passed. These figures are as the report gave them. The same report said Australia had banned accounts for under-16s, the UK was about to enforce its rule, France was preparing a new bill after a constitutional ruling, and more than 20 countries had passed youth social media laws.[^50]
 
-The debate gathers around two points. The first is scope. In August a Media Commission official said the standard would be services such as YouTube, Instagram, TikTok, Threads and Facebook where accounts or channels interact with an unspecified public. But among the bills in the Assembly is one whose definition of social media is wide enough to include email and messaging, and there is a warning that narrowing the definition could leave YouTube Shorts out.[^53] With Shorts at the centre of Korean short-form use, where the definition draws the line decides the reach of the rule. The second is operators' resistance and trade friction. Infinite scroll, autoplay and personalised recommendation bear directly on time spent and ad revenue, so resistance is expected, and because most platforms are foreign, trade conflict has been raised. The Media Commission explained that the rules apply equally to domestic and foreign operators and that the US and Europe are legislating similarly.[^53]
+The debate gathers around two points. The first is scope. In August a Media Commission official said the standard would be services such as YouTube, Instagram, TikTok, Threads and Facebook where accounts or channels interact with an unspecified public. But among the bills in the Assembly is one whose definition of social media is wide enough to include email and messaging, and there is a warning that narrowing the definition could leave YouTube Shorts out.[^52] With Shorts at the centre of Korean short-form use, where the definition draws the line decides the reach of the rule. The second is operators' resistance and trade friction. Infinite scroll, autoplay and personalised recommendation bear directly on time spent and ad revenue, so resistance is expected, and because most platforms are foreign, trade conflict has been raised. The Media Commission explained that the rules apply equally to domestic and foreign operators and that the US and Europe are legislating similarly.[^52]
 
 ### 4. Audits as the basis for rules
 
-Regulation needs a way to check how algorithms behave. In a 2026 paper Sara Solarova and colleagues placed accounts posing as minors and adults on TikTok and compared the advertising and recommendations each received. The Digital Services Act bans advertising to minors based on profiling, but its narrow definition of an advertisement leaves out influencer partnerships and brand promotion content, and the paper offers the first empirical evidence of that gap.[^54] In the same year Luka Jure Lars Bekavac and colleagues pointed out that the data very large online platforms provide is limited to certain user groups, aggregate statistics or curated sets, so new methods of auditing at user level are needed.[^55] As audit studies multiply, the wording of rules aims at more specific functions, and platforms come under pressure to open their data.
+Regulation needs a way to check how algorithms behave. In a 2026 paper Sara Solarova and colleagues placed accounts posing as minors and adults on TikTok and compared the advertising and recommendations each received. The Digital Services Act bans advertising to minors based on profiling, but its narrow definition of an advertisement leaves out influencer partnerships and brand promotion content, and the paper offers the first empirical evidence of that gap.[^53] In the same year Luka Jure Lars Bekavac and colleagues pointed out that the data very large online platforms provide is limited to certain user groups, aggregate statistics or curated sets, so new methods of auditing at user level are needed.[^54] As audit studies multiply, the wording of rules aims at more specific functions, and platforms come under pressure to open their data.
 
 ### 5. Copyright and re-editing
 
-Re-edited short-form video collides with the rights of the original's owner. Lee and Kim begin from the point that re-edits use originals without authorisation and can raise legal problems such as copyright infringement.[^33] Variety-show cuts are, as noted, the most watched kind of short-form video in Korea. The sounds of a challenge and the scenes of an edit usually belong to someone. UMG's removal of its music from TikTok showed that negotiation over rights to the sounds and scenes that serve as raw material for memes goes on.[^45] Chung names unstable revenue, quality control, and copyright and ethical risks as obstacles to the sustainability of Korean short-form content, and proposes governance among many stakeholders, transparent algorithms, a fair revenue-sharing framework and regulatory frameworks.[^17]
+Re-edited short-form video collides with the rights of the original's owner. Lee and Kim begin from the point that re-edits use originals without authorisation and can raise legal problems such as copyright infringement.[^33] Variety-show cuts are, as noted, the most watched kind of short-form video in Korea. The sounds of a challenge and the scenes of an edit usually belong to someone. UMG's removal of its music from TikTok showed that negotiation over rights to the sounds and scenes that serve as raw material for memes goes on.[^44] Chung names unstable revenue, quality control, and copyright and ethical risks as obstacles to the sustainability of Korean short-form content, and proposes governance among many stakeholders, transparent algorithms, a fair revenue-sharing framework and regulatory frameworks.[^17]
 
 ## IX. Outlook
 
@@ -791,7 +788,7 @@ First, meme lifespans are likely to keep moving toward shorter spans. Studies fi
 
 Second, the default for recommendation in Korea may change. If the proposal not to provide personalised recommendation and infinite scroll by default on teen accounts becomes law, the route by which memes reach that age group may shift from recommendation to search and sharing among acquaintances. A meme grows when many people see the same format at the same time, and with less personalisation, seeing the same video together may become more or less common. The direction is not settled and depends on how the legislation ends. The first checkpoints are the merged review of the nine pending bills and the response the Media Commission will present by the first half of next year.
 
-Third, the move into music is likely to stay concentrated in a few songs. The top 10% of songs made 96% of video creations,[^45] and if that concentration comes from platform design, it holds as long as the design does. The same analysis on Korean songs remains to be done.
+Third, the move into music is likely to stay concentrated in a few songs. The top 10% of songs made 96% of video creations,[^44] and if that concentration comes from platform design, it holds as long as the design does. The same analysis on Korean songs remains to be done.
 
 Fourth, labelling and user choice will be at issue. TikTok's control for reducing AI content, and European regulators aiming at design, lead toward telling users what they see and why. Once users can adjust their own feeds, the shape of meme spread may divide by user setting. The Commission's final decision and audits of recommendation after the US joint venture's retraining will be the data to check this direction.
 
@@ -838,23 +835,22 @@ In 2025 and 2026 two things coincided. AI removed the cost of making memes and "
 33. Lee, Kangwoo, and Hun Kim. "The Influence of Perception of Re-edited Short-form Video Content on Resistance Intention Toward Original Content: Focusing on Motivation, Substitution and Complementarity, Innovation, and Norms." *Korean Journal of Broadcasting and Telecommunication Studies* 39(1), 2025, pp. 97–139. doi:10.22876/kab.2025.39.1.003
 34. Baek, Ji-hye, and Hun Kim. "Does the Use of Re-edited Short-form Drama Content Promote Viewing of Full-length Dramas?" *Journal of Broadcasting and Telecommunications Research* 133, 2026, pp. 89–124. doi:10.22876/kjbtr.2025..133.003
 35. Coscia, Michele. "Competition and Success in the Meme Pool: A Case Study on Quickmeme.com." *Proceedings of the International AAAI Conference on Web and Social Media* 7(1), 2013, pp. 100–109. doi:10.1609/icwsm.v7i1.14385
-36. "Italian brainrot." *Wikipedia*. en.wikipedia.org/wiki/Italian_brainrot
-37. Jackson, Fiona. Report on the Ghibli-style image trend and OpenAI's added refusal for living artists' styles. eWeek, 27 March 2025. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
-38. CNBC. "OpenAI shutters short-form video app Sora as company reels in costs." 24 March 2026. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
-39. Dictionary.com. "Word of the Year 2025: 67." 28 October 2025. dictionary.com/e/word-of-the-year-2025/
-40. Clover, Juli. "TikTok Adds Toggle to Limit AI Content in For You Feed." MacRumors, 19 November 2025. macrumors.com/2025/11/19/tiktok-ai-content-limits/
-41. KSL.com. "Australia social media ban hits 4.7 million teen accounts in first month" (reporting the eSafety Commissioner's statement). 15 January 2026. ksl.com/article/51433618
-42. MacRumors. "TikTok Avoids US Ban as Joint Venture Deal Officially Closes." 23 January 2026. macrumors.com/2026/01/23/tiktok-avoids-us-ban-deal-officially-closes/
-43. European Commission. "Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act." 6 February 2026. digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
-44. Ta, Na, Fang Jiao, Cong Lin, and Cuihua Shen. "A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify." *Information, Communication & Society* 29(3), pp. 1041–1059. doi:10.1080/1369118X.2025.2539297
-45. Winkler, Daniel, Christian Hotz-Behofsits, Nils Wlömert, Dominik Papies, and Jūra Liaukonytė. "Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes." *Quantitative Marketing and Economics* 24(1), 2026, article 10. doi:10.1007/s11129-026-09312-2
-46. Son Bong-seok. "Music discovered on TikTok: heard, enjoyed, shared, forming a chart of its own" (in Korean). Sports Kyunghyang, 12 November 2024. sports.khan.co.kr/article/202411122305003
-47. Herald Economy (LA). "Rosé, TikTok '2025 Year in Music': No. 1 in Korea, No. 6 globally" (in Korean). 25 December 2025. heraldk.com/article/2025122502073960696
-48. Daily Dot. Report on Kapwing's study of AI slop on YouTube. 7 January 2026. dailydot.com/news/youtube-ai-slop-study/
-49. Gross, Eduard Claudiu, and Alicia J.M. Colson. "AI-Slop and Political Propaganda: The Role of AI-Generated Content in Memes and Influence Campaigns." *EON* 6(3), 2025, pp. 289–298. doi:10.56177/eon.6.3.2025.art.1
-50. Maeil Shinmun. "Under 14 barred from social media? Infinite scroll and recommendations to be curbed too" (in Korean). 8 November 2026. imaeil.com/page/view/2026110807355756594
-51. Asia Economy. "'We cannot leave children alone on social media': five ruling-party lawmakers push a youth social media protection law" (in Korean). 2 December 2026. view.asiae.co.kr/article/2026120216170554799
-52. Dailian. "Pay-TV rules to be eased, youth social media and platform rules speed up [Broadcasting, Media and Communications Commission work report]" (in Korean). 16 July 2026. dailian.co.kr/news/view/1667400/
-53. YTN. "Ban on social media sign-up under 14? Korea starts regulating teen social media addiction" (in Korean). 3 August 2026. ytn.co.kr/_ln/0545_202608031530012454
-54. Solarova, Sara, et al. "The DSA's Blind Spot: Algorithmic Audit of Advertising and Minor Profiling on TikTok." *ACM Conference on Fairness, Accountability, and Transparency (FAccT 2026)*, 2026, pp. 4811–4835. doi:10.1145/3805689.3812355
-55. Bekavac, Luka Jure Lars, et al. "Scrutinizing Systemic Risks in Personalized Recommender Systems Through Sock-Puppet Auditing of VLOPs." *ACM Transactions on Recommender Systems* 5(1), 2026, pp. 1–47. doi:10.1145/3795516
+36. Jackson, Fiona. Report on the Ghibli-style image trend and OpenAI's added refusal for living artists' styles. eWeek, 27 March 2025. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
+37. CNBC. "OpenAI shutters short-form video app Sora as company reels in costs." 24 March 2026. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
+38. Dictionary.com. "Word of the Year 2025: 67." 28 October 2025. dictionary.com/e/word-of-the-year-2025/
+39. Clover, Juli. "TikTok Adds Toggle to Limit AI Content in For You Feed." MacRumors, 19 November 2025. macrumors.com/2025/11/19/tiktok-ai-content-limits/
+40. KSL.com. "Australia social media ban hits 4.7 million teen accounts in first month" (reporting the eSafety Commissioner's statement). 15 January 2026. ksl.com/article/51433618
+41. MacRumors. "TikTok Avoids US Ban as Joint Venture Deal Officially Closes." 23 January 2026. macrumors.com/2026/01/23/tiktok-avoids-us-ban-deal-officially-closes/
+42. European Commission. "Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act." 6 February 2026. digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
+43. Ta, Na, Fang Jiao, Cong Lin, and Cuihua Shen. "A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify." *Information, Communication & Society* 29(3), pp. 1041–1059. doi:10.1080/1369118X.2025.2539297
+44. Winkler, Daniel, Christian Hotz-Behofsits, Nils Wlömert, Dominik Papies, and Jūra Liaukonytė. "Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes." *Quantitative Marketing and Economics* 24(1), 2026, article 10. doi:10.1007/s11129-026-09312-2
+45. Son Bong-seok. "Music discovered on TikTok: heard, enjoyed, shared, forming a chart of its own" (in Korean). Sports Kyunghyang, 12 November 2024. sports.khan.co.kr/article/202411122305003
+46. Herald Economy (LA). "Rosé, TikTok '2025 Year in Music': No. 1 in Korea, No. 6 globally" (in Korean). 25 December 2025. heraldk.com/article/2025122502073960696
+47. Daily Dot. Report on Kapwing's study of AI slop on YouTube. 7 January 2026. dailydot.com/news/youtube-ai-slop-study/
+48. Gross, Eduard Claudiu, and Alicia J.M. Colson. "AI-Slop and Political Propaganda: The Role of AI-Generated Content in Memes and Influence Campaigns." *EON* 6(3), 2025, pp. 289–298. doi:10.56177/eon.6.3.2025.art.1
+49. Maeil Shinmun. "Under 14 barred from social media? Infinite scroll and recommendations to be curbed too" (in Korean). 8 November 2026. imaeil.com/page/view/2026110807355756594
+50. Asia Economy. "'We cannot leave children alone on social media': five ruling-party lawmakers push a youth social media protection law" (in Korean). 2 December 2026. view.asiae.co.kr/article/2026120216170554799
+51. Dailian. "Pay-TV rules to be eased, youth social media and platform rules speed up [Broadcasting, Media and Communications Commission work report]" (in Korean). 16 July 2026. dailian.co.kr/news/view/1667400/
+52. YTN. "Ban on social media sign-up under 14? Korea starts regulating teen social media addiction" (in Korean). 3 August 2026. ytn.co.kr/_ln/0545_202608031530012454
+53. Solarova, Sara, et al. "The DSA's Blind Spot: Algorithmic Audit of Advertising and Minor Profiling on TikTok." *ACM Conference on Fairness, Accountability, and Transparency (FAccT 2026)*, 2026, pp. 4811–4835. doi:10.1145/3805689.3812355
+54. Bekavac, Luka Jure Lars, et al. "Scrutinizing Systemic Risks in Personalized Recommender Systems Through Sock-Puppet Auditing of VLOPs." *ACM Transactions on Recommender Systems* 5(1), 2026, pp. 1–47. doi:10.1145/3795516
