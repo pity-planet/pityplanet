@@ -1118,10 +1118,10 @@ This study has limits. Different surveys were read side by side, so causation ca
 29. Korea JoongAng Daily. "Small concert venues implore the government for help as they reach the end of the line". 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
 30. Korea Herald. "Hongdae live music venue Club On-Air to enter hiatus from July". 2026.6.12. https://www.koreaherald.com/article/10770804
 31. 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
-32. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3. (보도 인용)
+32. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3.
 33. Hesmondhalgh, David, Richard Osborne, Hyojung Sun, and Kenny Barr. *Music Creators' Earnings in the Digital Era*. UK Intellectual Property Office, 2021.
 34. S저널. 「한국콘텐츠진흥원, 2024 콘텐츠 장르별 이용자 조사 보고서 5종 발간」. https://www.s-journal.co.kr/news/articleView.html?idxno=25874
-35. 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
+35. 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11.
 36. 이투데이. 「대중음악 예산 802억원 편성…인디·지역 공연 지원 확대」. 2026.9.16. https://www.etoday.co.kr/news/view/2626359
 37. MTN. 「대중음악 예산 802억원, 인디·중소기획사 다 살린다」. 2026.9.16. https://news.mtn.co.kr/news-detail/2026091616580838978
 38. 데일리안. 「카카오창작재단 후원 나서니…홍대 인디 뮤지션 공연 관객 두 배 됐다」. 2026.12.1. https://www.dailian.co.kr/news/view/1721733
