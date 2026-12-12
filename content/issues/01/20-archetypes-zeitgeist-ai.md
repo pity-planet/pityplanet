@@ -34,7 +34,7 @@ Societies with no contact produce similar myths and symbols. People in distant p
 
 The spread of generative AI has made the questions practical again. Ask a chatbot the same thing and many people get similar answers. Type "cat" into an image generator and similar cats come out. Several companies release similar models in the same months. People say that AI brings out the collective unconscious. People also say that AI makes everyone think alike. Both claims need checking against evidence.
 
-There is a reason to ask now. Generative AI became a mainstream tool within a few years (Ⅱ-1), the mix of published content has already shifted (Ⅱ-2), Korea and the EU have begun to enforce marking rules (Ⅱ-3), and disputes over training data, model collapse and mass-produced low-quality output are under way (Ⅱ-4 to Ⅱ-6). The questions that the theories posed can now be checked against real data.
+There is a reason to ask now. Generative AI became a mainstream tool within a few years (Ⅱ-1), the mix of published content has already shifted (Ⅱ-2), Korea and the EU have begun to enforce marking rules (Ⅱ-3), and disputes over training data, model collapse and mass-produced low-quality output are under way (Ⅱ-4 to Ⅱ-6).
 
 ### 2. Questions of this report
 
@@ -252,7 +252,7 @@ Yakura and colleagues looked at speech to avoid the objection that scientists on
 
 ### 3. When a model feeds a model
 
-Studies of recommendation systems show how such a loop closes. Chaney, Stewart and Engelhardt simulated systems trained on data from users already shaped by their own recommendations. User behavior became more uniform and the systems did not become more useful.[^51] Anderson and colleagues studied Spotify listening. Listening driven by recommendations went with lower diversity, and users who grew more diverse did so by moving to self-directed listening.[^52] Bommasani and colleagues found that sharing training data reliably increased outcome homogenization on fairness benchmarks. For foundation models, the large general-purpose models trained for many uses, the result was mixed, and the way the model was adapted mattered more than sharing alone.[^53] Sourati and colleagues argued in an opinion piece that models reflect and reinforce dominant styles, and that convergence grows as everyone relies on the same models.[^54]
+Studies of recommendation systems also document how such a loop closes. Chaney, Stewart and Engelhardt simulated systems trained on data from users already shaped by their own recommendations. User behavior became more uniform and the systems did not become more useful.[^51] Anderson and colleagues studied Spotify listening. Listening driven by recommendations went with lower diversity, and users who grew more diverse did so by moving to self-directed listening.[^52] Bommasani and colleagues found that sharing training data reliably increased outcome homogenization on fairness benchmarks. For foundation models, the large general-purpose models trained for many uses, the result was mixed, and the way the model was adapted mattered more than sharing alone.[^53] Sourati and colleagues argued in an opinion piece that models reflect and reinforce dominant styles, and that convergence grows as everyone relies on the same models.[^54]
 
 The extreme case of the loop is the model collapse seen in Ⅱ-5. How fast it runs in practice depends on how much human-written material stays in the mix.
 
@@ -287,7 +287,7 @@ The cluster fits Merton's frame, but the independence his cases presuppose is we
 
 ### 3. Can we call now a new Axial Age?
 
-The Axial Age dispute carries a lesson. Naming an age first and collecting fitting evidence later weakens when a systematic database is used. Calling the present a new axial age risks the same. This report passes no judgment on such naming. It asks only that the same question about dating and evidence be put to it.
+There is also a lesson in the Axial Age dispute. Naming an age first and collecting fitting evidence later weakens when a systematic database is used. Calling the present a new axial age risks the same. This report passes no judgment on such naming. It asks only that the same question about dating and evidence be put to it.
 
 ## Ⅶ. Outlook
 
@@ -295,11 +295,11 @@ The forecasts below are conditional. Each lists its evidence and its weak link.
 
 ### 1. A pull toward the average
 
-Several results point one way. In the experiments of Kirk and colleagues and of Padmakumar and He, models tuned on human feedback narrowed their output, and Doshi and Hauser and Jiang and colleagues saw groups that share tools grow alike.[^43][^47][^44][^46] The retelling chains of Perez and colleagues drifted toward attractors, and the recommendation loops that Chaney and colleagues and Anderson and colleagues examined reduced diversity. If these hold as use grows, the average becomes deeper and the edges thinner.[^38][^51][^52]
+Several results point one way. In the experiments of Kirk and colleagues and of Padmakumar and He, models tuned on human feedback narrowed their output, and Doshi and Hauser and Jiang and colleagues saw groups that share tools grow alike.[^43][^47][^44][^46] The retelling chains of Perez and colleagues drifted toward attractors, and the recommendation loops that Chaney and colleagues and Anderson and colleagues examined reduced diversity. If these hold as use grows, the pull toward the average grows and the edges thin.[^38][^51][^52]
 
 ### 2. Faster loops
 
-The share of text touched by models is growing, and the 2024 estimates of Kobak and Liang already show large shares in some fields. The more machine-touched text returns to the web, the more it becomes data.[^48][^49] Shumailov and colleagues show the end of that road under the extreme assumption. Real pipelines mix in human material, so the question is how much is mixed in and how it is kept.[^16]
+The share of text touched by models is growing, and the 2024 estimates of Kobak and Liang already show large shares in some fields. The more machine-touched text returns to the web, the more it becomes data.[^48][^49] Shumailov and colleagues showed the end of that road under an extreme assumption. Real pipelines mix in human material, so the question is how much is mixed in and how it is kept.[^16]
 
 ### 3. Who sets the defaults
 
@@ -326,17 +326,17 @@ Three points follow from the evidence. They are judgments and not findings.
 
 First, the archetype is better treated as an attractor than as an inherited box. An attractor can be moved by changing the path along which things are passed. Generative AI adds a fast and wide path, and so the number of rounds needed to settle into an attractor may fall. This carries the convergence seen in the repeated-transmission experiments of Perez et al. over to transmission among people. It is an extrapolation, and no one has measured it yet.[^38]
 
-Second, the sense of the times comes to depend on who designs the defaults. Under the Zeitgeist model an age speaks through its people, and under the loop model a handful of default settings speak through everyone. A change to a tuning method, a data mix or a recommendation rule can move many people at once.
+Second, the sense of the times comes to depend on who designs the defaults. The Zeitgeist model holds that an age speaks through its people, and the loop model holds that a handful of default settings change how many people write. A change to a tuning method, a data mix or a recommendation rule can move many people at once.
 
 Third, the value of work moves. Output near the average becomes cheap and abundant. What stays scarce is what the average does not contain, such as personal experience or local detail. This is a prediction and not a measurement.
 
-A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded, and the wording of public writing can be tracked as Kobak and Yakura did. Without such numbers the loop would go unseen.[^48][^50]
+A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded, and the wording of public writing can be tracked as Kobak and Yakura did.[^48][^50]
 
 ## Ⅷ. Conclusion
 
 This report asked how archetypes and the Zeitgeist work in the age of generative AI and where they are heading. The results fall into five points.
 
-First, the current data show that the issue is already at everyday scale. In Korea 44.5% have used generative AI, AI-made tracks passed half of Deezer's daily uploads, and marking rules have taken effect in Korea and the EU.
+First, the current data put the issue already at everyday scale. In Korea 44.5% have used generative AI, AI-made tracks passed half of Deezer's daily uploads, and marking rules have taken effect in Korea and the EU.
 
 Second, archetype-like patterns do appear in generative AI. They can be divided conceptually into two layers. One comes from attractors in human minds that models reproduce, and the other comes from data skew and design choices and passes as universal. With the present evidence the layers overlap, and the test that would separate them has not yet been applied to models.
 
@@ -422,7 +422,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 생성형 AI가 퍼지면서 이 질문이 다시 눈앞의 문제가 되었다. 챗봇에 같은 걸 물으면 여러 사람이 비슷한 답을 받고, 이미지 생성기에 '고양이'라고 치면 비슷한 고양이가 나온다. 여러 회사가 같은 해에 비슷한 모델을 내놓기도 한다. 이를 두고 AI가 인류의 집단무의식을 꺼내 보여 준다는 말이 있고, 반대로 AI 때문에 모두가 같은 생각을 하게 된다는 말도 있다. 두 말 모두 근거를 따져 봐야 한다.
 
-지금 이 질문을 다루는 이유가 있다. 생성형 AI는 짧은 기간에 주류 도구가 되었고(Ⅱ-1), 공급되는 콘텐츠의 구성이 이미 달라졌으며(Ⅱ-2), 한국과 유럽연합이 표시 의무를 시행하기 시작했고(Ⅱ-3), 학습 자료와 모델 붕괴, 저품질의 대량 생산을 둘러싼 논쟁이 한창이다(Ⅱ-4~6). 이론이 던진 질문을 실제 자료로 따져 볼 수 있는 때가 되었다.
+지금 이 질문을 다루는 이유가 있다. 생성형 AI는 짧은 기간에 주류 도구가 되었고(Ⅱ-1), 공급되는 콘텐츠의 구성이 이미 달라졌으며(Ⅱ-2), 한국과 유럽연합이 표시 의무를 시행하기 시작했고(Ⅱ-3), 학습 자료와 모델 붕괴, 저품질의 대량 생산을 둘러싼 논쟁이 한창이다(Ⅱ-4~6).
 
 ### 2. 연구 질문
 
@@ -640,7 +640,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 3. 모델이 모델을 먹일 때
 
-추천 시스템 연구가 이런 고리가 닫히는 방식을 보여 준다. Chaney, Stewart, Engelhardt의 모의실험에서는 시스템이 자기 추천의 영향을 받은 사용자의 자료로 학습하자 사용자의 행동이 더 획일적으로 변했고 시스템의 쓸모는 늘지 않았다.[^51] Anderson 연구진이 분석한 Spotify 청취에서도 추천을 따라 듣는 쪽은 다양성이 낮았고, 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다.[^52] Bommasani 연구진은 공정성 벤치마크에서 학습 데이터를 공유하면 결과가 같아지는 정도가 꾸준히 커진다고 보고했다. 파운데이션 모델, 곧 여러 용도에 쓰려고 크게 학습한 범용 모델에서는 결과가 엇갈렸고, 공유 자체보다 모델을 어떻게 맞췄느냐가 더 크게 작용했다.[^53] Sourati 연구진은 의견 논문에서 모델이 지배적인 문체를 반영하고 강화하며, 모두가 같은 모델에 기댈수록 수렴이 커진다고 논증했다.[^54]
+추천 시스템 연구에서도 이런 고리가 닫히는 방식이 확인된다. Chaney, Stewart, Engelhardt의 모의실험에서는 시스템이 자기 추천의 영향을 받은 사용자의 자료로 학습하자 사용자의 행동이 더 획일적으로 변했고 시스템의 쓸모는 늘지 않았다.[^51] Anderson 연구진이 분석한 Spotify 청취에서도 추천을 따라 듣는 쪽은 다양성이 낮았고, 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다.[^52] Bommasani 연구진은 공정성 벤치마크에서 학습 데이터를 공유하면 결과가 같아지는 정도가 꾸준히 커진다고 보고했다. 파운데이션 모델, 곧 여러 용도에 쓰려고 크게 학습한 범용 모델에서는 결과가 엇갈렸고, 공유 자체보다 모델을 어떻게 맞췄느냐가 더 크게 작용했다.[^53] Sourati 연구진은 의견 논문에서 모델이 지배적인 문체를 반영하고 강화하며, 모두가 같은 모델에 기댈수록 수렴이 커진다고 논증했다.[^54]
 
 고리의 극단은 Ⅱ-5에서 본 모델 붕괴다. 실제 속도는 사람이 쓴 자료가 얼마나 섞이는지에 달려 있다.
 
@@ -675,7 +675,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 3. 지금을 새 축의 시대라 불러도 되나
 
-축의 시대 논쟁도 교훈을 준다. 이름을 먼저 붙이고 맞는 증거를 나중에 모은 주장은, 체계적인 데이터베이스로 다시 검증하자 잘 들어맞지 않았다. 지금을 새로운 축의 시대라 부르는 일에도 같은 위험이 있다. 이 보고서는 그 이름이 옳은지 따지지 않고, 시기와 증거를 묻는 같은 질문이 필요하다는 점만 짚는다.
+축의 시대 논쟁에서 얻을 교훈도 있다. 이름을 먼저 붙이고 맞는 증거를 나중에 모은 주장은, 체계적인 데이터베이스로 다시 검증하자 잘 들어맞지 않았다. 지금을 새로운 축의 시대라 부르는 일에도 같은 위험이 있다. 이 보고서는 그 이름이 옳은지 따지지 않고, 시기와 증거를 묻는 같은 질문이 필요하다는 점만 짚는다.
 
 ## Ⅶ. 앞으로의 전망
 
@@ -683,11 +683,11 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 1. 평균으로 쏠리는 경향
 
-여러 결과가 같은 쪽을 가리킨다. Kirk 연구진과 Padmakumar·He의 실험에서 사람의 피드백으로 조정한 모델은 출력이 좁아졌고, Doshi·Hauser와 Jiang 연구진은 도구를 같이 쓴 집단이 서로 닮아 감을 보았다.[^43][^44][^45][^47] Perez 연구진의 다시 말하기 사슬은 끌개로 흘렀으며, Chaney 연구진과 Anderson 연구진이 본 추천 고리는 다양성을 줄였다. 이 결과들이 사용이 늘어도 유지된다면 평균은 더 깊어지고 가장자리는 더 얇아진다.[^38][^51][^52]
+여러 결과가 같은 쪽을 가리킨다. Kirk 연구진과 Padmakumar·He의 실험에서 사람의 피드백으로 조정한 모델은 출력이 좁아졌고, Doshi·Hauser와 Jiang 연구진은 도구를 같이 쓴 집단이 서로 닮아 감을 보았다.[^43][^44][^45][^47] Perez 연구진의 다시 말하기 사슬은 끌개로 흘렀으며, Chaney 연구진과 Anderson 연구진이 본 추천 고리는 다양성을 줄였다. 이 결과들이 사용이 늘어도 유지된다면 평균 쪽으로 쏠림이 커지고 가장자리는 얇아진다.[^38][^51][^52]
 
 ### 2. 빨라지는 고리
 
-언어 모델의 손을 탄 글의 비중은 늘고 있고, Kobak과 Liang의 2024년 추정치는 이미 일부 분야에서 큰 비중을 보인다. 기계의 손을 탄 글이 웹으로 돌아올수록 그 글이 자료가 된다.[^48][^49] Shumailov 연구진은 극단적 가정에서 그 길의 끝을 보여 준다. 실제 학습은 사람이 쓴 자료를 섞으므로, 얼마나 섞고 어떻게 지키느냐가 문제다.[^16]
+언어 모델의 손을 탄 글의 비중은 늘고 있고, Kobak과 Liang의 2024년 추정치는 이미 일부 분야에서 큰 비중을 보인다. 기계의 손을 탄 글이 웹으로 돌아올수록 그 글이 자료가 된다.[^48][^49] Shumailov 연구진은 극단적 가정에서 그 길의 끝을 보였다. 실제 학습은 사람이 쓴 자료를 섞으므로, 얼마나 섞고 어떻게 지키느냐가 문제다.[^16]
 
 ### 3. 기본값을 누가 정하는가
 
@@ -714,17 +714,17 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 첫째, 원형은 물려받은 상자보다 끌개로 보는 편이 낫다. 끌개는 전달 경로를 바꾸면 움직이는데, 생성형 AI는 빠르고 넓은 경로를 더했다. 그러면 끌개로 수렴하는 데 걸리는 반복 횟수가 줄 수 있다. 이는 Perez 외의 반복 전달 실험이 보여 준 수렴을 사람 사이의 전달에 옮겨 놓은 추정이고, 아직 재 본 사람은 없다.[^38]
 
-둘째, 시대의 감각은 기본값을 누가 설계하느냐에 달리게 된다. 시대정신 모델에서는 시대가 사람들의 입을 빌려 말하고 되먹임 모델에서는 소수의 기본 설정이 모든 사람의 입을 빌려 말한다. 조정 방식이나 자료 구성, 추천 규칙 중 하나만 바뀌어도 많은 사람이 한꺼번에 움직일 수 있다.
+둘째, 시대의 감각은 기본값을 누가 설계하느냐에 달리게 된다. 시대정신 모델은 시대가 사람들의 입을 빌려 말한다고 보고, 되먹임 모델은 소수의 기본 설정이 많은 사람의 말투를 바꾼다고 본다. 조정 방식이나 자료 구성, 추천 규칙 중 하나만 바뀌어도 많은 사람이 한꺼번에 움직일 수 있다.
 
 셋째, 작업의 값이 이동한다. 평균 가까이에 있는 결과물은 싸고 흔해진다. 평균에 담기지 않은 것, 이를테면 개인의 경험이나 지역의 세부는 귀하게 남는다. 이 말은 측정값이 없는 예측이다.
 
-실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록하고, 공개된 글의 말투를 Kobak과 Yakura처럼 추적하면 된다. 이런 숫자가 없으면 고리는 눈에 띄지 않은 채 돈다.[^48][^50]
+실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록하고, 공개된 글의 말투를 Kobak과 Yakura처럼 추적하면 된다.[^48][^50]
 
 ## Ⅷ. 결론
 
 이 보고서는 원형과 시대정신이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 검토했다. 결과는 다섯 가지로 정리된다.
 
-첫째, 현황 자료는 이 문제가 이미 일상의 규모에 이르렀음을 보여 준다. 한국에서 44.5%가 생성형 AI를 써 보았고, Deezer 하루 업로드의 절반 넘게가 AI 곡이며, 한국과 유럽연합에서 표시 규칙이 시행되었다.
+첫째, 현황 자료로 보면 이 문제는 이미 일상의 규모에 이르렀다. 한국에서 44.5%가 생성형 AI를 써 보았고, Deezer 하루 업로드의 절반 넘게가 AI 곡이며, 한국과 유럽연합에서 표시 규칙이 시행되었다.
 
 둘째, 원형처럼 보이는 패턴은 생성형 AI 안에서 실제로 나타난다. 개념상 두 겹으로 나눌 수 있다. 한 겹은 사람 마음의 끌개를 모델이 되풀이한 것이고, 다른 한 겹은 자료의 치우침과 설계 선택에서 온 것이어서 보편적인 척한다. 현재 증거로는 두 겹이 겹쳐 있고, 이를 가를 시험은 아직 모델에 적용되지 않았다.
 
@@ -732,7 +732,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 넷째, 생성형 AI의 등장은 동시 발견으로 읽을 수 있으나 발견자들이 논문과 자료와 사람을 공유했다. 이 틀은 사후에 설명하고 예측하지 못한다.
 
-다섯째, 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 자료에서 비중이 작은 언어와 문화가 가장 먼저 영향을 받는다. 선택, 지켜진 사람의 자료, 설계가 반대로 밀 수 있다. 방향은 조건부이고 힘마다의 근거는 표 5에 정리했다.
+다섯째, 바뀌는 것이 없으면 평균 쪽으로 쏠림이 커지고 가장자리는 얇아질 가능성이 크며, 자료에서 비중이 작은 언어와 문화가 가장 먼저 영향을 받는다. 선택, 지켜진 사람의 자료, 설계가 반대로 밀 수 있다. 방향은 조건부이고 힘마다의 근거는 표 5에 정리했다.
 
 이 보고서에는 한계가 있다. 문헌 연구이고 실험을 하지 않았다. 동질화의 근거는 대부분 특정 모델로 짧은 글쓰기를 시킨 과제에서 나왔다. 이미지와 다른 언어, 이후의 모델에서는 결과가 다를 수 있다. 일부 자료는 사전 공개본이고, Sourati 연구진의 글은 측정 없이 논증하는 의견 논문이다. Kobak과 Liang의 추정은 낱말 빈도에 기대므로 누가 썼는지는 모르고 흔적만 잰다. Ⅶ의 전망은 조건부이고 Ⅶ-5는 필자의 견해다. 후속 연구에서는 같은 과제의 출력 다양성을 언어별로 비교하고, 웹의 시계열 자료로 고리를 따라가고, 비슷한 모델을 내놓은 연구소들 사이의 인용과 인력 이동을 추적할 수 있다.
 
