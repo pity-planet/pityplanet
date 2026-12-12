@@ -12,9 +12,9 @@ kind: article
 topic: 철학
 category_ko: 철학
 category_en: Philosophy
-category: think
 order: 3
 author: 에디터 @yhk
+draft: true
 summary_ko: 2024년 12월의 비상계엄, 2025년 1월의 서울서부지법 난입, 같은 해 대통령선거를 거치며 청년, 특히 청년 남성이 극우화되고 있는지를 두고 2026년에 결론이 서로 다른 연구가 나왔다. 이 글은 세 연구와 선행 문헌을 대조해 MZ세대 극우화의 실태와 경로, 조건을 분석한다. 방법은 문헌 연구이고, 현황, 철학적 분석, 온라인 행태, 정치적 실패와 동원 구조, 쟁점, 전망을 차례로 본다. 결론은 세 가지다. 첫째, 이념 자기 규정과 투표에서는 청년 남녀의 차이가 작지만 약자 배제와 폭력 수용성으로 재면 청년 남성의 25.9%가 극우로 분류되고, 보수 집단 안의 극우 비율은 청년과 장년이 거의 같으며, 스스로 극우라고 답한 청년 남성은 10%뿐이다. 둘째, 이념을 내세우지 않는 상태(비-이데올로기)에서 구조적 불안과 대표되지 않는 경험, 정치를 소음으로 보는 유보, 공정성의 선택적 읽기, 유머와 생중계를 거쳐 극우적 태도가 커지는 경로를 가설로 세운다. 셋째, 극우가 보수 정당 안에서 자랐다는 분석을 함께 보면 청년은 이미 조직된 흐름이 닿는 대상일 수 있고, 그 경로는 약자 포용의 저변과 정치를 이야기할 관계가 있는 곳에서 닫힌다.
 summary_en: Studies published in 2026 reached different conclusions on whether young Koreans, young men in particular, are turning far-right after the martial law of December 2024, the break-in at the Seoul Western District Court in January 2025 and that year's presidential election. This article sets three studies against earlier literature to analyze the state, routes and conditions of far-right turn among the MZ generation. The method is a literature study that moves through the present situation, philosophical analysis, online behavior, political failure and mobilization, current disputes and outlook. It reaches three conclusions. First, young men and women differ little in ideological self-labelling and voting, but measured by exclusion of the vulnerable and acceptance of violence 25.9% of young men are classified as far-right, the far-right share within the conservative group is nearly the same for young and middle-aged men, and only 10% of young men call themselves far-right. Second, the article sets out as a hypothesis a route, in a state where no ideology is declared (non-ideology), from structural insecurity, the experience of not being represented, postponement that treats politics as noise, selective readings of fairness, humor and live streaming to growing far-right attitudes. Third, read with the analysis that the far right grew inside a conservative party, young people may be the object that an already organized current reaches, and the route closes where the base of inclusion for the vulnerable and relationships in which to talk about politics exist.
 tags: 극우화 / far-right turn / 極右化 / radicalisation d'extrême droite / MZ세대 / MZ generation / MZ世代 / génération MZ / 비-이데올로기 / non-ideology / 非イデオロギー / non-idéologie / 정치혐오 / political disaffection / 政治嫌悪 / désaffection politique / 냉소 / cynicism / 冷笑 / cynisme / 밈 / meme / ミーム / mème / 알고리즘 / algorithm / アルゴリズム / algorithme / 라이브 스트리밍 / live streaming / ライブ配信 / diffusion en direct / 능력주의 / meritocracy / 能力主義 / méritocratie / 관계적 밀도 / relational density / 関係的密度 / densité relationnelle / 청년 남성 / young men / 若い男性 / jeunes hommes
@@ -29,7 +29,9 @@ date: 2026-12-12
 
 ### 1. 문제 제기
 
-2025년 1월 19일 새벽 서울서부지방법원에 윤석열 전 대통령의 지지자들이 난입해 유리창과 집기를 부수고 법원 건물 안으로 들어갔다. 이틀 뒤 보도에서 경찰이 서부지법과 헌법재판소 안팎에서 이틀간 현행범으로 체포한 90명 가운데 20대와 30대가 46명으로 절반을 넘는 것으로 나타났다.[^1] 이들 가운데 일부는 극우 성향 유튜브 채널의 생중계 화면 속에서 움직였다.[^2] 그 직전인 2024년 12월 3일에는 대통령이 비상계엄을 선포했고, 다섯 달 뒤인 2025년 6월 3일 대통령선거의 지상파 3사 출구조사에서 20대 남성은 이준석 37.2%, 김문수 36.9%, 이재명 24.0%로 답했다. 같은 조사에서 20대 여성은 58.1%가 이재명 후보를 택했다.[^3]
+2025년 1월 19일 새벽 서울서부지방법원에 윤석열 전 대통령의 지지자들이 난입해 유리창과 집기를 부수고 법원 건물 안으로 들어갔다. 이틀 뒤 보도에서 경찰이 현행범으로 체포한 90명 가운데 20대와 30대가 46명으로 절반을 넘는 것으로 나타났다.[^1] 이들 가운데 일부는 극우 성향 유튜브 채널의 생중계 화면 속에서 움직였다.[^2] 그 직전인 2024년 12월 3일에는 대통령이 비상계엄을 선포했고, 다섯 달 뒤인 2025년 6월 3일 대통령선거의 지상파 3사 출구조사\*에서 20대 남성은 이준석 37.2%, 김문수 36.9%, 이재명 24.0%로 답했다. 같은 조사에서 20대 여성은 58.1%가 이재명 후보를 택했다.[^3]
+
+[\*] 출구조사: 투표를 마치고 나오는 유권자에게 누구를 찍었는지 묻는 표본조사다. 방송사가 개표 전에 결과를 내놓으려고 하며, 실제 개표 결과와 차이가 날 수 있다.
 
 이 장면들을 놓고 한쪽에서는 청년, 특히 청년 남성이 극우화되고 있다고 말하고, 다른 쪽에서는 몇몇 눈에 띄는 사건을 세대 전체의 모습으로 키운 과장이라고 말한다. 2026년의 연구들은 두 주장에 모두 근거를 댔다. 김창환과 최성수의 연구는 2026년 8월 『한국사회학』에서 청년 남성의 극우 성향이 다른 성·연령 집단보다 강하다고 보고했다.[^4] 국회미래연구원(이하 미래연)이 2026년 12월 2일 발표한 청년종합조사 분석은 청년 남녀의 이념 차이가 작다고 했다.[^5] 부산·울산·경남 청년 36명을 면담한 장민욱과 양승훈의 연구는 청년 다수가 보수와 진보 어느 쪽으로도 자신을 정하지 않은 '미지근한 상태'에 있다고 썼다.[^6] 같은 해 같은 대상을 다룬 세 연구가 서로 다른 그림을 내놓았다.
 
@@ -41,7 +43,7 @@ date: 2026-12-12
 
 ### 2. 연구 질문
 
-이 글은 'MZ세대의 극우화'를 분석하고자 한다. 이 말에는 세 개의 질문이 들어 있다. 첫째, 청년층에서 극우적 태도는 누구에게, 어느 정도, 어떤 차원에서 나타나는가. 둘째, 극우적 태도가 이념을 내세우지 않는 상태에서 커지는 경로는 무엇이고, 온라인 행태는 그 경로에서 어디에 놓이는가. 셋째, 그 경로는 어떤 조건에서 열리고 어떤 조건에서 닫히는가. 첫째 질문은 Ⅱ장, 둘째는 Ⅲ장과 Ⅳ장, 셋째는 Ⅴ장과 Ⅵ장에서 다룬다.
+이 글은 'MZ세대의 극우화'를 분석한다. 이 말에는 세 개의 질문이 들어 있다. 첫째, 청년층에서 극우적 태도는 누구에게, 어느 정도, 어떤 차원에서 나타나는가. 둘째, 극우적 태도가 이념을 내세우지 않는 상태에서 커지는 경로는 무엇이고, 온라인 행태는 그 경로에서 어디에 놓이는가. 셋째, 그 경로는 어떤 조건에서 열리고 어떤 조건에서 닫히는가. 첫째 질문은 Ⅱ장, 둘째는 Ⅲ장과 Ⅳ장, 셋째는 Ⅴ장과 Ⅵ장에서 다룬다.
 
 ### 3. 개념과 범위
 
@@ -64,7 +66,7 @@ date: 2026-12-12
 
 ### 4. 방법과 연구 설계의 한계
 
-방법은 공개된 학술 연구, 정부·연구기관의 조사, 선거 출구조사, 법원 사건 보도를 읽고 지표마다 정의와 조사 대상을 적는 문헌 연구다. 철학 이론은 청년 극우화를 설명하는 틀로 쓰되 한국 자료에 곧바로 적용할 수 있다고 가정하지 않는다. 온라인 행태는 이 글이 직접 수집한 자료가 아니라 한국과 해외의 선행 연구에 기댄다.
+방법은 공개된 학술 연구, 정부·연구기관의 조사, 선거 출구조사, 법원 사건 보도를 읽고 지표마다 정의와 조사 대상을 적는 문헌 연구다. 철학 이론은 청년 극우화를 설명하는 틀로 쓰되 한국 자료에 곧바로 적용할 수 있다고 가정하지 않는다. 온라인 행태는 한국과 해외의 선행 연구에 기대며, 이 글이 직접 수집한 자료는 없다.
 
 설계에서 오는 한계가 있다. 첫째, 세 연구의 표본과 측정이 달라서 수치를 직접 비교하지 못한다. 둘째, 극우 성향을 정책 선호와 폭력 수용성 같은 설문 문항으로 재는 방식은 응답자가 자기 입장을 이념으로 인식하지 않는 경우를 읽는 데는 알맞지만 온라인에서 벌어지는 행동까지 재지는 못한다. 셋째, 온라인 행태 연구는 해외 극우 채널이나 한국 커뮤니티 일부를 대상으로 해서 한국 청년 전체로 일반화할 수 없다. 넷째, 이 글의 분석 모형과 유형 분류는 기존 이론을 종합해 세운 가설이며 아직 검증된 인과관계가 아니다.
 
@@ -95,7 +97,9 @@ date: 2026-12-12
 
 ### 3. 김창환·최성수의 극우 성향 측정
 
-청년 남성의 극우 성향을 정면으로 잰 연구는 김창환(캔자스대)과 최성수(연세대)의 「한국 청년 남성 극우 성향의 구조와 분포」다. 이 연구는 2025년 6월 4~5일 한국리서치가 『시사IN』 의뢰로 전국 성인 2,000명을 조사한 자료와 한국종합사회조사(KGSS)를 분석했고, 청년을 18~34세로 잡았다. 극우를 경제·외교 정책 선호로 나눈 보수 응답자 가운데 약자 포용 정책에 반대하고, 페미니즘에 반대하며, 민주주의를 존중하지 않거나 폭력을 용인하는 사람으로 분류했다. 극우 성향을 여러 차원을 겹쳐 정의했다.[^4][^12]
+청년 남성의 극우 성향을 정면으로 잰 연구는 김창환(캔자스대)과 최성수(연세대)의 「한국 청년 남성 극우 성향의 구조와 분포」다. 이 연구는 2025년 6월 4~5일 한국리서치가 『시사IN』 의뢰로 전국 성인 2,000명을 조사한 자료와 한국종합사회조사(KGSS)\*를 분석했고, 청년을 18~34세로 잡았다. 극우를 경제·외교 정책 선호로 나눈 보수 응답자 가운데 약자 포용 정책에 반대하고, 페미니즘에 반대하며, 민주주의를 존중하지 않거나 폭력을 용인하는 사람으로 분류했다. 극우 성향을 여러 차원을 겹쳐 정의한 셈이다.[^4][^12]
+
+[\*] 한국종합사회조사: 같은 질문을 여러 해에 걸쳐 되풀이해 묻는 전국 조사다. 시간에 따라 사람들의 의식이 어떻게 달라졌는지 비교할 때 쓴다.
 
 청년 남성의 50.1%가 보수 정책을 선호하고 18.1%가 진보 정책을 선호했으며, 25.9%가 극우로 분류됐다. 청년 여성은 보수 선호가 22.9%, 극우가 4.2%였다. 극우 비율이 청년 남성 다음으로 높은 집단은 장년 남성의 13.4%였다(그림 1, 그림 2).[^12]
 
@@ -132,9 +136,9 @@ date: 2026-12-12
 
 이 연구가 밝힌 점이 셋 더 있다. 첫째, 극우를 구성하는 요소 가운데 청년 남성이 가장 뚜렷하게 앞선 것은 사회적 약자 포용 정책 반대와 폭력 수용성이었다. 둘째, 절차적 민주주의를 받아들이는 정도에서는 청년 남성과 장년층 사이에 차이가 없었다. 셋째, 같은 연령대의 보수 청년과 진보 청년을 견주면 폭력 수용성은 크게 다르지 않았고 약자 포용 정책을 반대하는 데서만 뚜렷이 갈렸다.[^4] 폭력을 용인하는 태도에서 보수 청년과 진보 청년이 갈리지 않았다면, 둘을 가르는 선은 약자를 대하는 태도에 놓인다. 연구진은 서구의 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 바탕에 있을 가능성이 높다고 분석한다.[^12]
 
-KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점이나 사건 뒤의 급변이 아니라 21세기에 걸친 점진적인 변화였다. 연구진은 청년 남성의 극우적 성향을 일시적 현상으로 읽는 시각에 의문을 제기하고 구조적이고 장기적인 접근이 필요하다고 쓴다.[^4] 2005년에는 청년 남성의 보수 정당 지지율과 보수 이념성이 청년 여성보다 낮았으나 2010년 전후로 역전됐고 최근에는 장년층보다 더 보수적이다.[^12]
+KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 조금씩 진행된 변화로 나타나며, 특정 시점이나 사건 뒤에 갑자기 일어난 것으로는 읽히지 않는다. 연구진은 청년 남성의 극우적 성향을 일시적 현상으로 읽는 시각에 의문을 제기하고 구조적이고 장기적인 접근이 필요하다고 쓴다.[^4] 2005년에는 청년 남성의 보수 정당 지지율과 보수 이념성이 청년 여성보다 낮았으나 2010년 전후로 역전됐고 최근에는 장년층보다 더 보수적이다.[^12]
 
-한 가지 수치가 이 글의 질문과 곧바로 이어진다. "나는 극우파다"라는 진술에 동의한 청년 남성은 10%였다. 극우로 분류된 25.9%의 절반에도 못 미친다. 연구진은 청년 남성이 극우적 태도를 극단적이라기보다 보편적인 것으로 여기고 있을 가능성을 후속 연구 과제로 든다.[^12] 극우적 태도를 가졌으나 자신을 극우라고 부르지 않는 이 간극이 비-이데올로기가 실제로 관찰되는 한 지점이다.
+한 가지 수치가 이 글의 질문과 곧바로 이어진다. "나는 극우파다"라는 진술에 동의한 청년 남성은 10%였다. 극우로 분류된 25.9%의 절반에도 못 미친다. 연구진은 청년 남성이 극우적 태도를 흔한 것으로 여기고 있을 가능성을 후속 연구 과제로 든다.[^12] 극우적 태도를 가졌으나 자신을 극우라고 부르지 않는 이 간극이 비-이데올로기가 실제로 관찰되는 한 지점이다.
 
 ### 4. 미래연의 청년종합조사
 
@@ -162,32 +166,34 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 ### 6. 미지근한 다수
 
-장민욱과 양승훈은 부산·울산·경남에 살거나 그곳 출신인 만 18~29세 청년 36명을 두 차례 면담했다. 2023년에 31명, 12·3 비상계엄 뒤인 2025~2026년에 6명을 만났고 1명은 두 번 모두 참여했다. 학력은 대학 재학에서 전문대학원 졸업까지다.[^6] 연구진은 '청년 보수화'라는 말이 서로 다른 두 주장을 하나로 묶는다고 지적한다. 강한 테제는 청년이 이념적으로 우경화했고 일부는 극우화했다는 주장이고, 약한 테제는 청년의 보수 정당 투표가 늘었다는 관찰이다. 서베이는 약한 테제를 뒷받침하지만 강한 테제의 증거는 충분하지 않다는 것이 이들의 판단이다. 논문이 인용한 『시사IN』 조사에서 스스로 극우라고 답한 20대 남성은 8%로 전체 평균을 밑돌았고, 가장 높은 집단은 70대 이상이었다.[^6] 김창환·최성수가 든 청년 남성 10%와 수치가 다른 것은 대상 연령의 범위와 극우를 가르는 기준이 다르기 때문일 수 있다.
+장민욱과 양승훈은 부산·울산·경남에 살거나 그곳 출신인 만 18~29세 청년 36명을 두 차례 면담했다. 2023년에 31명, 12·3 비상계엄 뒤인 2025~2026년에 6명을 만났고 1명은 두 번 모두 참여했다. 학력은 대학 재학에서 전문대학원 졸업까지다.[^6] 연구진은 '청년 보수화'라는 말이 서로 다른 두 주장을 하나로 묶는다고 지적한다. 강한 테제는 청년이 이념적으로 우경화했고 일부는 극우화했다는 주장이고, 약한 테제는 청년의 보수 정당 투표가 늘었다는 관찰이다. 서베이는 약한 테제를 뒷받침하지만 강한 테제의 증거는 충분하지 않다는 것이 이들의 판단이다. 논문이 인용한 『시사IN』 조사에서 스스로 극우라고 답한 20대 남성은 8%로 전체 평균을 밑돌았고, 가장 높은 집단은 70대 이상이었다.[^6] 김창환·최성수가 든 청년 남성 10%와 수치가 다른 것은 대상 연령의 범위가 다르기 때문일 수 있다.
 
-면담에서 드러난 상태를 연구진은 '미지근한 상태(lukewarm state)'라고 부른다. 참가자들은 정치를 일상의 안정을 위협하는 '비일상의 침범'으로 겪고, 공적 세계를 소음으로 처리해 차단하는 '노이즈 캔슬링'으로 대응한다. 페미니스트, 극우, 반페미니스트, 중국인 유학생은 이념이 서로 달라도 모두 '시끄럽다'는 하나의 말로 거부된다. 연구진은 이 유예를 무관심이 아니라 정치적 좌표를 정하기를 미루는 능동적 태도로 읽는다. 한 참가자는 온라인 게시판에서 글 하나가 30초 만에 반복되어 더 많아 보인다고 설명했고, 연구진은 이것을 가시적 소수가 다수로 오인되는 장치로 읽는다.[^6] 12·3 비상계엄은 이 가설을 시험한 사건이었다. 뉴스를 안 보던 사람이 뉴스를 보고 분노했지만 각성은 오래 가지 않았고, 대부분은 일상으로 돌아갔다. 동남권 청년에게 계엄은 화면으로 시청하는 사건이었고, 소규모 집회는 서울의 물리적 밀도에 비할 수 없었다.[^6]
+면담에서 드러난 상태를 연구진은 '미지근한 상태(lukewarm state)'라고 부른다. 참가자들은 정치를 일상의 안정을 위협하는 '비일상의 침범'으로 겪고, 공적 세계를 소음으로 처리해 차단하는 '노이즈 캔슬링'으로 대응한다. 페미니스트, 극우, 반페미니스트, 중국인 유학생은 이념이 서로 달라도 모두 '시끄럽다'는 하나의 말로 거부된다. 연구진은 이 유예를 정치적 좌표를 정하기를 미루는 능동적 태도로 읽고, 관심이 없어서 생기는 무관심과 구분한다. 한 참가자는 온라인 게시판에서 글 하나가 30초 만에 반복되어 더 많아 보인다고 설명했고, 연구진은 이것을 가시적 소수가 다수로 오인되는 장치로 읽는다.[^6] 12·3 비상계엄은 이 가설을 시험한 사건이었다. 뉴스를 안 보던 사람이 뉴스를 보고 분노했지만 각성은 오래 가지 않았고, 대부분은 일상으로 돌아갔다. 동남권 청년에게 계엄은 화면으로 시청하는 사건이었고, 소규모 집회는 서울의 물리적 밀도에 비할 수 없었다.[^6]
 
 연구진은 이 상태를 설명하는 가설을 셋 세우고 '밀도 가설'을 택한다. 정치적 주체화에는 관계적 밀도가 필요하며, 밀도는 관계를 유지할 자원(시간·돈·정서적 여력), 그것을 집합 행동으로 엮을 조직, 정치적 발화를 정당하게 여기는 규범으로 이루어진다. 참여가 무익하다는 계산(합리적 선택 가설)이나 자기 계발의 문법(통치성 가설)보다 이 설명이 계엄 뒤의 일시적 각성과 회귀에 맞는다고 본다.[^6] 같은 논문은 반대 방향의 경고도 단다. 청년 극우화가 지금까지 '여기까지'인 것은 우파의 일상화된 조직도 온라인 커뮤니티와 유튜브 밖에서는 약했기 때문이며, 느슨한 연결감의 회로는 이미 보수적이고 음모론적인 담론에 선택적으로 호응한다. 좌표를 떠받칠 밀도의 공백을 조직된 우파가 먼저 채우면 보수 투표는 극우화로 바뀔 수 있다.[^6]
 
-이 연구의 범위는 분명하다. 대상은 동남권 청년 36명이고, 수도권이나 다른 비수도권과의 체계적 비교는 논문의 범위 밖에 있다. 연구진은 일반화가 표본에서 모집단으로가 아니라 사례에서 기제로 향한다고 밝힌다. '미지근한 다수'는 이 사례에서 확인된 기제이지 청년 전체의 분포가 아니며, 이 점에서 이 연구의 전망도 하나의 가설로 읽어야 한다.
+이 연구의 범위는 분명하다. 대상은 동남권 청년 36명이고, 수도권이나 다른 비수도권과의 체계적 비교는 논문의 범위 밖에 있다. 연구진은 이 연구의 일반화가 사례에서 기제로 향하며 표본을 모집단으로 넓히는 방식은 쓰지 않는다고 밝힌다. '미지근한 다수'는 이 사례에서 확인된 기제를 가리킬 뿐 청년 전체의 분포까지 말해 주지는 않는다. 이 점에서 이 연구의 전망도 하나의 가설로 읽어야 한다.
 
 ### 7. 세 겹으로 읽기
 
 지금까지의 자료를 종합하면 청년층의 정치적 위치는 세 겹으로 나뉜다. 첫 겹은 행동으로 눈에 띄는 소수다. 법원에 난입한 사람들과 극우 유튜브 채널의 생중계에 모인 사람들이 여기에 든다. 둘째 겹은 설문에서 약자 배제와 폭력 용인 같은 극우적 태도를 보이는 집단이다. 김창환·최성수의 연구에서 청년 남성의 25.9%가 이 겹에 있고, 이들 가운데 스스로 극우라고 부르는 사람은 10%뿐이다. 셋째 겹은 가장 넓은 미지근한 다수다. 이념을 정하지 않고 정치를 소음으로 여기며 정치에 관심이 없다고 답하는 사람들이 여기에 있다.
 
-세 겹은 서로 다른 연구가 서로 다른 방법으로 본 것이어서 한 사람이 어느 겹에 속하는지를 이 자료들로는 가릴 수 없다. 눈에 띄는 소수가 청년 전체를 대표하지는 않는다. 그렇다고 셋째 겹의 사람들이 둘째 겹으로 옮겨 가는 일이 없다고 말할 근거도 없다. 두 겹 사이의 거리가 얼마나 먼지는 같은 사람에게서 태도와 온라인 행태를 함께 재는 조사가 있어야 알 수 있다.
+세 겹은 서로 다른 연구가 서로 다른 방법으로 본 것이어서 한 사람이 어느 겹에 속하는지를 이 자료들로는 가릴 수 없다. 눈에 띄는 소수가 청년 전체를 대표하지는 않지만, 셋째 겹의 사람들이 둘째 겹으로 옮겨 가는 일이 없다고 말할 근거도 없으며, 두 겹 사이의 거리는 같은 사람에게서 태도와 온라인 행태를 함께 재는 조사가 있어야 알 수 있다. 그렇다면 이념을 믿지 않는다고 말하는 사람은 정치적으로 중립인가 하는 물음이 남고, 다음 장은 이 물음을 이론에서 따진다.
 
 
 ## Ⅲ. 이념을 거부하는 시대의 이념
 
 > [질문] 이념을 믿지 않는다고 말하는 사람은 정치적으로 중립인가?
 
-Ⅱ장의 자료는 정치 성향을 이념 이름표로 읽는 방법과 태도 문항으로 읽는 방법이 서로 다른 결과를 낸다는 점을 보였다. 이 장은 그 어긋남이 어떻게 생기는지를 정치철학과 사회이론으로 살펴보고자 한다. 여기서 이론은 한국 청년을 설명하는 열쇠로 쓰지 않고, 자료에서 본 어긋남을 읽는 데 쓸 개념을 하나씩 빌리는 용도로 쓴다.
+Ⅱ장의 자료는 정치 성향을 이념 이름표로 읽는 방법과 태도 문항으로 읽는 방법이 서로 다른 결과를 낸다는 점을 보였다. 이 장은 그 어긋남이 어떻게 생기는지를 정치철학과 사회이론으로 따져 본다. 여기서 이론은 한국 청년을 설명하는 열쇠로 쓰지 않고, 자료에서 본 어긋남을 읽는 데 쓸 개념을 하나씩 빌리는 용도로 쓴다.
 
 ### 1. 이념이 끝났다는 말과 남은 인정 욕구
 
 프랜시스 후쿠야마(Francis Fukuyama)는 『역사의 종말과 최후의 인간』(1992)에서 냉전이 끝난 뒤 자유민주주의가 인간이 고안한 정치체제의 마지막 형태가 되었다고 주장했다. 같은 책에서 그는 이 승리가 새로운 문제를 남긴다고 썼다. 사람에게는 경제적 이익만으로 채워지지 않는 욕구, 곧 타인에게 가치를 인정받으려는 욕구(그리스어 티모스thymos)가 있는데, 평화롭고 풍요로운 사회는 이 욕구를 쏟을 곳을 주지 않는다는 것이다. 그가 '최후의 인간'이라 부른 사람은 안락하지만 인정받지 못하는 사람이다.[^13]
 
-후쿠야마는 2018년의 『정체성』에서 이 문제를 오늘의 정치에 이었다. 존엄을 인정받지 못했다고 느끼는 사람들의 분노가 정체성 정치의 바탕이 되고, 그 분노는 좌우 어느 쪽으로도 갈 수 있다고 그는 썼다.[^14] 이 논의는 청년층 연구에 이렇게 쓸 수 있다. 이념 경쟁이 약해졌다고 해서 정치적 불만이 사라지는 것은 아니며, 불만은 인정받지 못했다는 감정의 모양으로 남아 정치적 동력이 된다. 미래연 FGI에서 청년 남성이 병역과 여성 지원 제도를 역차별의 근거로 든 것은 이 감정이 구체적인 제도에 붙은 모습으로 읽을 수 있다.[^5] 다만 이 해석은 FGI 16명의 발언에서 나온 것이므로 청년 남성 전체의 감정 구조로 옮길 수 없다.
+후쿠야마는 2018년의 『정체성』에서 이 문제를 오늘의 정치에 이었다. 존엄을 인정받지 못했다고 느끼는 사람들의 분노가 정체성 정치\*의 바탕이 되고, 그 분노는 좌우 어느 쪽으로도 갈 수 있다고 그는 썼다.[^14] 이 논의는 청년층 연구에 이렇게 쓸 수 있다. 이념 경쟁이 약해졌다고 해서 정치적 불만이 사라지는 것은 아니며, 불만은 인정받지 못했다는 감정의 모양으로 남아 정치적 동력이 된다. 미래연 FGI에서 청년 남성이 병역과 여성 지원 제도를 역차별의 근거로 든 것은 이 감정이 구체적인 제도에 붙은 모습으로 읽을 수 있다.[^5] 다만 이 해석은 FGI 16명의 발언에서 나온 것이므로 청년 남성 전체의 감정 구조로 옮길 수 없다.
+
+[\*] 정체성 정치: 성별, 인종, 지역 같은 집단의 정체성을 바탕으로 인정과 권리를 요구하는 정치를 가리킨다.
 
 ### 2. 알면서도 하는 이데올로기
 
@@ -195,7 +201,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 지젝의 이 논의는 페터 슬로터다이크(Peter Sloterdijk)의 『냉소적 이성 비판』(1983)을 이어받는다. 슬로터다이크가 말한 냉소적 이성은 계몽된 허위의식, 곧 이미 속임수를 알고 있으면서도 그 속임수에 맞추어 사는 의식이다.[^16] 정치가 부패했고 정치인이 자기를 이용한다는 사실을 알고, 사회가 공정하지 않다는 사실도 알지만, 그 앎이 집단행동으로 이어지지 않는다. 마크 피셔(Mark Fisher)는 이 상태를 '반성적 무력감(reflexive impotence)'이라 불렀다. 상황이 나쁘다는 것을 알고, 그것을 바꿀 수 없다는 것도 알며, 그 앎이 다시 무력감을 키운다는 뜻이다.[^17] 장민욱과 양승훈이 면담에서 읽은 '정치를 소음으로 차단하는 태도'는 이 개념과 겹친다. 소음으로 차단한 정치가 사라지는 것은 아니다. 정치는 투표장에서, 온라인 피드에서 다시 찾아온다.
 
-<aside class="term"><b>냉소적 이성</b> 독일 철학자 슬로터다이크가 1983년 책에서 쓴 말이다. 사회의 모순을 알면서도 바꾸려 하지 않고 그 안에서 편하게 사는 태도를 가리킨다. 속는 사람이 아니라 속는 줄 알면서 그대로 있는 사람의 의식이어서 '계몽된 허위의식'이라고도 부른다. "어차피 안 바뀐다", "다 똑같다"는 말이 한 예다.</aside>
+<aside class="term"><b>냉소적 이성</b> 독일 철학자 슬로터다이크가 1983년 책에서 쓴 말이다. 사회의 모순을 알면서도 바꾸려 하지 않고 그 안에서 편하게 사는 태도를 가리킨다. 속는 줄 알면서 그대로 있는 사람의 의식이어서 '계몽된 허위의식'이라고도 부른다. "어차피 안 바뀐다", "다 똑같다"는 말이 한 예다.</aside>
 
 정치학에서 같은 현상을 다룬 연구도 있다. 존 히빙(John R. Hibbing)과 엘리자베스 타이스모스(Elizabeth Theiss-Morse)는 『은밀한 민주주의(Stealth Democracy)』(2002)에서 미국 시민 다수가 정치의 갈등과 협상 과정을 싫어하고, 정치인이 아닌 전문가나 이해관계에서 자유로운 사람이 알아서 결정해 주기를 바란다고 분석했다.[^18] 정치를 싫어하는 마음이 곧바로 정치의 포기로 이어지지 않고 정치 과정을 건너뛰어 결과만 받으려는 요구로 모양을 바꾼다는 발견에서, 정치혐오가 협상과 토론을 건너뛰고 결과를 내놓겠다는 세력에 기대는 조건이 될 수 있다는 가설을 세울 수 있다.
 
@@ -203,13 +209,15 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 카를 슈미트(Carl Schmitt)는 『정치적인 것의 개념』(1932)에서 정치의 고유한 구분을 친구와 적의 구분에서 찾았다. 정당과 정책의 영역을 넘어, 어떤 대립이든 충분히 강해지면 정치적인 것이 된다는 주장이다.[^19] 이 개념을 청년 정치혐오에 대면시키면, 정당 정치를 향한 관심이 사라진 곳에서도 '우리와 그들'의 구분은 사라지지 않을 수 있다. 정책 논쟁은 피로하다고 말하면서 특정 집단을 향한 적대감은 선명할 수 있다. 김창환·최성수의 자료에서 극우의 핵심 요소가 약자 포용 정책 반대였다는 점은, 한국에서 이 구분이 이민자보다 사회 내부의 약자를 향해 그어진다는 가설을 세우게 한다.[^4]
 
-슈미트의 정치철학을 민주주의의 규범으로 삼을 수는 없다. 그의 개념은 정치적 대립의 구조를 설명하는 데에만 쓸 수 있다. 샹탈 무페(Chantal Mouffe)는 슈미트의 통찰을 받아들이되 결론을 달리했다. 민주주의에서 대립을 없앨 수는 없으므로 적(enemy)과의 싸움이 아니라 상대(adversary)와의 경합, 곧 '아고니즘(agonism)'으로 대립을 옮겨야 한다고 그는 주장했다.[^20] 청년 정치혐오는 이 옮김이 이루어지지 않은 상태, 곧 대립이 경합의 제도를 만나지 못하고 적대로 남은 상태로 읽을 수 있다.
+슈미트의 정치철학을 민주주의의 규범으로 삼을 수는 없다. 그의 개념은 정치적 대립의 구조를 설명하는 데에만 쓸 수 있다. 샹탈 무페(Chantal Mouffe)는 슈미트의 통찰을 받아들이되 결론을 달리했다. 민주주의에서 대립을 없앨 수는 없으므로 대립을 상대(adversary)와의 경합, 곧 '아고니즘(agonism)'으로 옮겨서 적(enemy)과의 싸움으로 번지지 않게 해야 한다고 그는 주장했다.[^20] 청년 정치혐오는 이 옮김이 이루어지지 않은 상태, 곧 대립이 경합의 제도를 만나지 못하고 적대로 남은 상태로 읽을 수 있다.
 
 ### 4. 능력주의와 경쟁하는 개인
 
 웬디 브라운(Wendy Brown)은 『민주주의의 해체(Undoing the Demos)』(2015)에서 신자유주의가 시장 논리를 경제 영역 밖으로 넓혀 시민을 자기 가치를 높이기 위해 투자하고 경쟁하는 경제적 주체로 다시 빚는다고 분석했다. 이렇게 되면 사회 문제가 구조의 문제로 읽히지 않고 개인의 선택과 능력의 결과로 읽힌다.[^21] 2019년의 『신자유주의의 폐허에서』에서 브라운은 한 걸음 더 나가, 신자유주의가 사회적인 것과 평등을 공격하면서 오히려 민족주의와 백인 남성의 분노 같은 반민주적 정치를 풀어놓았다고 주장했다.[^22]
 
-마이클 샌델(Michael Sandel)은 『공정하다는 착각』(The Tyranny of Merit, 2020)에서 능력주의가 승자에게 오만을, 패자에게 굴욕을 준다고 썼고, 이 굴욕이 포퓰리즘의 분노를 키운다고 분석했다.[^23] 리처드 세넷(Richard Sennett)은 『인격의 부식(The Corrosion of Character)』(1998)에서 유연한 새 자본주의가 장기 약속, 신뢰, 충성 같은 사람 사이의 관계를 닳게 한다고 썼다.[^24] 세 사람의 논의를 이 글의 주제에 모으면 이렇다. 개인이 자기 몫을 증명해야 하는 환경에서는, 타인의 권리 확대가 내 몫을 줄이는 일로 읽힐 수 있고, 약자를 돕는 정책이 '부당한 특혜'로 읽힐 수 있으며, 그 읽기를 받쳐 줄 관계의 안전망은 얇다.
+마이클 샌델(Michael Sandel)은 『공정하다는 착각』(The Tyranny of Merit, 2020)에서 능력주의\*가 승자에게 오만을, 패자에게 굴욕을 준다고 썼고, 이 굴욕이 포퓰리즘의 분노를 키운다고 분석했다.[^23] 리처드 세넷(Richard Sennett)은 『인격의 부식(The Corrosion of Character)』(1998)에서 유연한 새 자본주의가 장기 약속, 신뢰, 충성 같은 사람 사이의 관계를 닳게 한다고 썼다.[^24] 세 사람의 논의를 이 글의 주제에 모으면 이렇다. 개인이 자기 몫을 증명해야 하는 환경에서는, 타인의 권리 확대가 내 몫을 줄이는 일로 읽힐 수 있고, 약자를 돕는 정책이 '부당한 특혜'로 읽힐 수 있으며, 그 읽기를 받쳐 줄 관계의 안전망은 얇다.
+
+[\*] 능력주의: 사람의 지위와 보상이 능력과 노력에 따라 정해져야 한다는 생각이다.
 
 한국의 실증 연구가 이 연결을 부분적으로 지지한다. 노기우와 이현우는 청년 남성의 능력주의 성향이 높을수록 이성에게 배타적인 태도가 강해지고, 청년 여성은 운 평등주의 성향이 높을수록 이성에게 배타적인 태도가 강해진다고 보고했다. 이 연구는 사회경제적 요인으로는 계층적 시각보다 경제적 이해관계가 더 효과적인 변수라고 보고했다.[^25] 능력주의 자체가 극우적인 것은 아니다. 능력주의가 배타적 집단 정체성과 결합하는 조건이 문제이고, 그 조건은 공정성이 무엇을 기준으로 판단되는지에 달려 있다(표 4).
 
@@ -233,13 +241,13 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 ### 6. 이념 없는 자리의 기능
 
-Ⅲ장의 이론을 한 줄로 묶으면 다음과 같다. 정치적 불만은 구조적 조건에서 나오고, 그 불만이 정당 정치로 흡수되지 못하면 냉소와 무력감으로 남으며, 그 상태에서 자신을 이념에 두지 않는 태도는 불만을 어느 쪽으로든 보낼 수 있는 열린 자리가 된다. 이념을 거부하는 태도는 저절로 극우적이지 않다. 이념이 비어 있는 자리를 누가 어떤 언어와 조직으로 채우는지에 따라 달라진다. 이 가설은 Ⅳ장에서 온라인 행태로 시험된다.
+Ⅲ장의 이론을 한 줄로 묶으면 다음과 같다. 정치적 불만은 구조적 조건에서 나오고, 그 불만이 정당 정치로 흡수되지 못하면 냉소와 무력감으로 남으며, 그 상태에서 자신을 이념에 두지 않는 태도는 불만을 어느 쪽으로든 보낼 수 있는 열린 자리가 된다. 이념을 거부하는 태도는 저절로 극우적이지 않고, 이념이 비어 있는 자리를 누가 어떤 언어와 조직으로 채우는지에 따라 방향이 달라진다. 그렇다면 신념을 말하지 않는 사람은 온라인에서도 정치적이지 않은가 하는 물음으로 이어지며, Ⅳ장은 이 가설을 온라인 행태로 시험한다.
 
 ## Ⅳ. 디지털 문화와 온라인 행태
 
 > [질문] 정치적 신념을 말하지 않는 사람은 온라인에서도 정치적이지 않은가?
 
-비-이데올로기를 관찰할 수 있는 가장 가까운 장소는 온라인이다. 오프라인에서 자신을 진보나 보수로 부르지 않는 사람이 온라인에서는 특정 콘텐츠를 반복해서 보고, 공유하고, 특정 집단을 조롱하고, 정치적 사건에 반응할 수 있다. 이때 정치는 신념의 선언이 아니라 소비, 유머, 댓글, 소속의 형태로 나타난다. 이 장은 여섯 층위를 차례로 본다.
+비-이데올로기를 관찰할 수 있는 가장 가까운 장소는 온라인이다. 오프라인에서 자신을 진보나 보수로 부르지 않는 사람이 온라인에서는 특정 콘텐츠를 반복해서 보고, 공유하고, 특정 집단을 조롱하고, 정치적 사건에 반응할 수 있다. 이때 정치는 소비, 유머, 댓글, 소속의 형태로 나타나며 신념을 선언하는 일은 드물다. 이 장은 여섯 층위를 차례로 본다.
 
 ### 1. 알고리즘과 선택적 노출
 
@@ -251,7 +259,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 ### 2. 밈과 유머
 
-밈과 유머는 비-이데올로기의 핵심 형식이다. (밈을 설명하는 순간 밈이 죽는다는 말이 있다. 이 절은 그 위험을 알고 쓴다.) 밈은 논증 대신 이미지와 짧은 문구, 패러디로 말하므로 그 말을 믿는다고 밝히지 않고도 퍼뜨릴 수 있다. 우르줄라 슈미트(Ursula Kristin Schmid), 하이디 슐체(Heidi Schulze), 안토니아 드렉슬(Antonia Drexel)은 2020~2021년 독일어권 극우 텔레그램 채널에서 밈 1,200개를 손으로 분류해 도달 범위를 분석했다. 극단적인 극우 서사만 담은 밈과 유머만 담은 밈은 조회 수가 상대적으로 낮았고, 극우 서사와 유머가 함께 든 밈의 도달 범위는 유의미하게 컸다. 저자들은 유머가 극단적 내용을 가려 대중에게 덜 거부감을 주며 유통하는 통로가 될 수 있다고 해석한다.[^31]
+밈과 유머는 비-이데올로기의 핵심 형식이다. 밈은 논증 대신 이미지와 짧은 문구, 패러디로 말하므로 그 말을 믿는다고 밝히지 않고도 퍼뜨릴 수 있다. 우르줄라 슈미트(Ursula Kristin Schmid), 하이디 슐체(Heidi Schulze), 안토니아 드렉슬(Antonia Drexel)은 2020~2021년 독일어권 극우 텔레그램 채널에서 밈 1,200개를 손으로 분류해 도달 범위를 분석했다. 극단적인 극우 서사만 담은 밈과 유머만 담은 밈은 조회 수가 상대적으로 낮았고, 극우 서사와 유머가 함께 든 밈의 도달 범위는 유의미하게 컸다. 저자들은 유머가 극단적 내용을 가려 대중에게 덜 거부감을 주며 유통하는 통로가 될 수 있다고 해석한다.[^31]
 
 이 결과를 한국 청년에게 곧바로 적용하지는 못한다. 독일어권 텔레그램의 극우 채널이라는 특수한 자료다. 그러나 발언의 책임이 모호해지는 구조는 읽어 둘 만하다. 린다 허천(Linda Hutcheon)은 『아이러니의 가장자리』(1994)에서 아이러니가 말한 것과 뜻한 것 사이의 틈에서 작동하며, 그 틈이 비판과 풍자의 가능성을 열 수도, 말한 사람의 책임을 피하는 통로가 될 수도 있다고 썼다.[^32] 휘트니 필립스(Whitney Phillips)와 라이언 밀너(Ryan Milner)는 『양가적 인터넷』(2017)에서 온라인에서 아이러니와 장난이 진지한 주장과 뒤섞여 진지함과 장난의 경계가 모호해지는 과정을 분석했다.[^33] "그냥 농담인데 왜 진지하게 받아들이느냐"는 반응은 이런 모호함 위에서 성립한다.
 
@@ -261,13 +269,13 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 온라인 커뮤니티는 정치가 신념이기 전에 소속으로 먼저 만들어지는 곳이다. 구정우 등은 한국의 여러 온라인 커뮤니티에서 혐오 표현을 모아 분석했다. 대부분의 커뮤니티에서 정치 성향과 연령 차이에 따른 양극화가 혐오 표현을 이끌고, 다른 커뮤니티에서는 사회적 소수 집단을 주변으로 모는 표현이 두드러졌으며, 시간이 지나며 혐오의 중심이 성별에서 연령으로 옮겨 갔다고 보고했다.[^34]
 
-이 연구에서 청년 극우화와 이어지는 지점은 혐오의 대상이 고정되어 있지 않다는 점이다. 성별 갈등이 연령 갈등으로 옮겨 간 것은 적대의 대상이 이념에 따라 정해지는 것이 아니라 사회적 조건에 따라 바뀐다는 뜻으로 읽힌다. 이는 슈미트가 말한 적과 동지의 구분이 내용 없이 작동한다는 설명과 맞는다. 이념보다 적대가 먼저 움직인다면, 공동체가 이념보다 먼저 만들어지고 그 안에서 이념이 익혀진다는 가설이 가능하다.
+이 연구에서 청년 극우화와 이어지는 지점은 혐오의 대상이 고정되어 있지 않다는 점이다. 성별 갈등이 연령 갈등으로 옮겨 간 것은 적대의 대상이 이념에 따라 정해지기보다 사회적 조건에 따라 바뀐다는 뜻으로 읽힌다. 이는 슈미트가 말한 적과 동지의 구분이 내용 없이 작동한다는 설명과 맞는다. 이념보다 적대가 먼저 움직인다면, 공동체가 이념보다 먼저 만들어지고 그 안에서 이념이 익혀진다는 가설이 가능하다.
 
 ### 4. 라이브 스트리밍
 
 생중계 방송은 다른 매체와 다르게 시청과 감정 공유가 동시에 일어난다. 진행자의 발언에 실시간으로 반응하고, 채팅에서 구호와 유행어를 주고받으며, 후원으로 지지를 표시한다. 2025년 1월 19일 서울서부지법 난입은 이 구조가 오프라인 행동으로 이어진 사례로 논의된다. Euisol Jeong은 이 사건에서 청년 남성들이 폭력 장면을 극우 유튜브 채널에 생중계했다는 점에서 출발해, 온라인 포럼의 디지털 민족지학으로 '응석받이 남성성(pampered masculinity)'이라는 개념을 정리했다. 여성주의 이용자들이 밈과 풍자로 이론화한 이 개념은, 사회가 남성을 감싸 주고 기대한 특권이 채워지지 않으면 억울함을 느끼게 만들며 그 억울함을 정당화한다는 진단이다. 저자는 이 억울함이 정치가 게임처럼 되는 과정에서 수행적 상호작용으로 퍼지고, 포퓰리즘 정치에 동원되며 오프라인 행동으로 이어진다고 분석한다.[^2]
 
-사건 직후 보도에서 서부지법과 헌법재판소 안팎의 체포자 90명 가운데 20~30대는 46명이었다.[^1] 구정우 성균관대 교수는 극단적인 유튜버들이 고립되고 목소리가 반영되지 않는다고 느끼는 일부 청년을 자극해 불쏘시개 노릇을 했다고 지적했다. 같은 보도는 극우화된 일부 청년의 모습을 20~30대 전반의 현상으로 확대해석해서는 안 된다는 지적도 함께 전했다.[^1] 정치에 관심이 없다고 답하는 청년이 다수인 사회에서도 생중계로 연결된 소수는 서로를 동원할 수 있었다. 사건의 규모는 작았지만 소수의 동원 능력은 확인되었다.
+사건 직후 보도에서 체포자 90명 가운데 20~30대는 46명이었다.[^1] 구정우 성균관대 교수는 극단적인 유튜버들이 고립되고 목소리가 반영되지 않는다고 느끼는 일부 청년을 자극해 불쏘시개 노릇을 했다고 지적했다. 같은 보도는 극우화된 일부 청년의 모습을 20~30대 전반의 현상으로 확대해석해서는 안 된다는 지적도 함께 전했다.[^1] 정치에 관심이 없다고 답하는 청년이 다수인 사회에서도 생중계로 연결된 소수는 서로를 동원할 수 있었다. 사건의 규모는 작았지만 소수의 동원 능력은 확인되었다.
 
 ### 5. 익명성과 다중 정체성
 
@@ -275,7 +283,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 조디 딘(Jodi Dean)은 '소통 자본주의(communicative capitalism)'라는 개념으로, 글을 쓰고 반응하고 공유하는 활동이 끝없이 이어져도 그것이 정치적 변화로 이어지지 못하고 유통 자체가 목적이 되는 상황을 설명했다.[^36] 정치 콘텐츠를 많이 소비하고 공유하는 것이 곧 정치 참여는 아니라는 점을 이 개념이 짚는다. 반대로 온라인의 소비와 공유가 쌓여 오프라인 행동으로 건너가는 경로가 서부지법 사건에서 확인되었으므로, 소비와 행동 사이의 문턱이 언제 낮아지는지가 연구 과제다.
 
-### 6. 이념을 앞세우지 않는 온라인 행태 다섯 가지
+### 6. 온라인 비-이데올로기의 다섯 유형
 
 위의 층위를 종합해, 온라인에서 이념을 말하지 않는 사람의 행태를 다섯 유형으로 나누어 본다(표 5). 이 분류는 기존 연구를 바탕으로 이 글이 제안하는 분석 틀이며 검증된 분류가 아니다. 한 사람이 여러 유형에 걸칠 수 있고, 시간에 따라 옮겨 갈 수 있다.
 
@@ -289,14 +297,14 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 | 적대적 공동체형 | 특정 집단을 향한 적대로 소속감을 만든다 | 적대는 어떻게 집단 정체성이 되는가 |
 | 알고리즘 수용형 | 추천된 콘텐츠를 수동적으로 소비한다 | 자신의 관점이 어떻게 만들어지는지 아는가 |
 
-세 가지 가설이 이 분류에서 나온다. 첫째, 정치에 관심이 낮은 이용자도 정치 콘텐츠를 반복해서 접할 수 있다. 둘째, 콘텐츠의 유머화는 메시지를 대하는 경계심을 낮춘다. 셋째, 온라인 소속감은 정치적 정체성보다 먼저 만들어질 수 있다. 이 가설들은 이 글의 자료로 검증되지 않았으며, 이 글의 핵심 질문이던 '이념이 공동체를 만드는가, 공동체가 이념을 만드는가'는 Ⅴ장 이후에서 조건의 문제로 다시 다룬다.
+세 가지 가설이 이 분류에서 나온다. 첫째, 정치에 관심이 낮은 이용자도 정치 콘텐츠를 반복해서 접할 수 있다. 둘째, 콘텐츠의 유머화는 메시지를 대하는 경계심을 낮춘다. 셋째, 온라인 소속감은 정치적 정체성보다 먼저 만들어질 수 있다. 이 가설들은 이 글의 자료로 검증되지 않았으며, 이 글의 핵심 질문이던 '이념이 공동체를 만드는가, 공동체가 이념을 만드는가'는 Ⅴ장에서 유보 상태를 누가 어떤 언어와 조직으로 채우는가 하는 조건의 물음으로 다시 다룬다.
 
 
 ## Ⅴ. 정치적 실패와 동원 구조
 
 > [질문] 청년의 정치적 유보를 누가, 어떤 언어와 조직으로 채우는가?
 
-앞의 두 장은 청년층 안쪽의 태도와 행태를 다루었다. 이 장은 시선을 바깥으로 돌려, 그 태도를 받아 안은 정당과 시민사회, 동원 네트워크가 어떤 모습이었는지 살펴보고자 한다. 특정 정당을 평가하려는 것이 아니고, 연구에서 확인된 범위에서 정치의 작동 방식과 청년의 정치 경험이 어긋난 지점을 짚는다.
+앞의 두 장은 청년층 안쪽의 태도와 행태를 다루었다. 이 장은 시선을 바깥으로 돌려, 그 태도를 받아 안은 정당과 시민사회, 동원 네트워크가 어떤 모습이었는지 본다. 특정 정당은 평가하지 않고 연구에서 확인된 범위에서 정치의 작동 방식과 청년의 정치 경험이 어긋난 지점을 짚는다.
 
 ### 1. 대표되지 않는다는 경험
 
@@ -308,7 +316,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 ### 2. 정당 안에서 자란 극우
 
-극우화의 동력이 청년에게서 나왔다고 보는 시각은 한 가지를 놓친다. 한네스 모슬러(Hannes B. Mosler)는 2026년 논문에서 2000년대 초 뉴라이트 운동부터 2024년 12월 비상계엄과 그 뒤까지를 추적하고, 한국의 극우가 별도의 도전 정당으로 성장하지 않고 국민의힘 안에서 당을 장악하는 방식으로 자랐다고 분석했다. 서구 극우의 핵심인 토착주의는 한국에서 반공주의가 대신했고, 권위주의의 유산이 재급진화의 문턱을 낮췄으며, 싱크탱크와 수정주의 역사학자, 개신교 네트워크, 극우 유튜버, 일본과 미국의 초국적 연결이 시민사회에서 함께 만들어 낸(co-production) 결과라고 한다. 모슬러는 2024년의 계엄이 이 흐름의 단절이 아니라 정점이었다고 본다.[^38]
+극우화의 동력이 청년에게서 나왔다고 보는 시각은 한 가지를 놓친다. 한네스 모슬러(Hannes B. Mosler)는 2026년 논문에서 2000년대 초 뉴라이트 운동부터 2024년 12월 비상계엄과 그 뒤까지를 추적하고, 한국의 극우가 별도의 도전 정당으로 성장하지 않고 국민의힘 안에서 당을 장악하는 방식으로 자랐다고 분석했다. 서구 극우의 핵심인 토착주의는 한국에서 반공주의가 대신했고, 권위주의의 유산이 재급진화의 문턱을 낮췄으며, 싱크탱크와 수정주의 역사학자, 개신교 네트워크, 극우 유튜버, 일본과 미국의 초국적 연결이 시민사회에서 함께 만들어 낸(co-production) 결과라고 한다. 모슬러는 2024년의 계엄이 이 흐름이 이어진 끝의 정점이었다고 본다.[^38]
 
 이 분석은 청년 극우화를 읽는 방향을 바꾼다. 청년은 이미 조직되어 있던 정치 세력과 미디어 생태계가 닿는 대상일 수 있다. 장민욱과 양승훈이 말한 '조직된 우파가 먼저 채운다'는 전망, 구정우 교수가 지적한 극단적 유튜버의 불쏘시개 역할, 서부지법 사건이 극우 유튜브 채널의 생중계와 이어졌다는 Euisol Jeong의 분석이 같은 그림으로 모인다.[^6][^1][^2] 청년은 동원되는 쪽이고, 동원을 설계하고 규모를 갖춘 쪽은 따로 있다는 가설이다. 다만 이 가설도 청년이 자발적으로 이 흐름에 참여하는 정도를 가리지 못한다. 동원의 주체와 대상을 나누는 일은 앞으로 더 많은 경험 자료가 필요하다.
 
@@ -318,7 +326,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 진보 정치의 언어는 불평등, 차별, 연대, 약자 보호를 중심으로 짜여 있다. 이 가치가 구체적인 정책으로 이어지지 못하거나, 논쟁이 개인의 도덕성과 정체성을 심판하는 형태로 나타나면 반발이 생길 수 있다는 점은 미래연 FGI에서 청년 남성이 정당에 대변되지 못했다고 느꼈다는 대목에서 엿보인다.[^5] 다만 이 자료만으로 진보 정치가 청년 남성의 불만을 어떻게 다루었는지를 평가할 수는 없다. 점검할 쟁점은 구조적 불평등과 일상의 경험을 함께 설명했는지, 공정성 문제 제기를 이기주의로 처리하지 않았는지, 연대와 포용을 제도로 제시했는지다.
 
-보수 정치의 언어는 자유, 책임, 경쟁, 법과 질서를 앞세운다. 문제는 이 가치가 특정 집단의 불만을 동원하거나 배제를 정당화하는 데 쓰일 때 생긴다. 점검할 쟁점은 자유를 말하면서 타인의 권리를 어떻게 다루는지, 공정을 말하면서 구조적 불평등을 어떻게 설명하는지, 반권위주의가 특정 권력에만 선택적으로 작동하는지다. 모슬러의 분석에서 극우가 보수 정당 내부에서 자랐다는 대목은 이 점검을 정당 바깥의 사회 현상이 아니라 정당 내부의 문제로 옮겨 놓는다.[^38]
+보수 정치의 언어는 자유, 책임, 경쟁, 법과 질서를 앞세운다. 문제는 이 가치가 특정 집단의 불만을 동원하거나 배제를 정당화하는 데 쓰일 때 생긴다. 점검할 쟁점은 자유를 말하면서 타인의 권리를 어떻게 다루는지, 공정을 말하면서 구조적 불평등을 어떻게 설명하는지, 반권위주의가 특정 권력에만 선택적으로 작동하는지다. 모슬러의 분석에서 극우가 보수 정당 내부에서 자랐다는 대목은 이 점검을 정당 내부의 문제로 옮겨 놓는다.[^38]
 
 ### 4. 세대론의 분석 한계
 
@@ -338,7 +346,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 | ④ 해석의 유입 | 공정성의 선택적 읽기, 약자를 향한 적대, 반젠더 담론 | 노기우·이현우, Chung 등 | 공정성 기준 논의의 공론화 |
 | ⑤ 재조직화 | 온라인 공동체, 생중계, 인플루언서, 정당 내 극우 | 모슬러, Jeong, 구정우 등 | 다양한 관점과의 접촉 |
 
-이 경로에서 가장 중요한 이행은 ③에서 ④로 넘어가는 대목이다. 정치적 판단을 미루는 사람이 모두 극우로 가지는 않는다. 같은 유보 상태에서 진보적 가치로 가는 사람도, 유보를 이어 가는 사람도 있다. 연구의 핵심은 공백 자체보다 그 공백을 누가, 어떤 언어와 조직으로 채우는가에 있다.
+이 경로에서 가장 중요한 이행은 ③에서 ④로 넘어가는 대목이다. 정치적 판단을 미루는 사람이 모두 극우로 가는 것은 아니고, 같은 유보 상태에서 진보적 가치로 가는 사람도 유보를 이어 가는 사람도 있으므로, 연구의 핵심은 공백 자체보다 그 공백을 누가, 어떤 언어와 조직으로 채우는가에 있다. 이 경로를 같은 해에 나온 연구들이 서로 다르게 읽었다면 그 갈림이 어디서 생기는지 따져 볼 차례이고, Ⅵ장이 이를 다룬다.
 
 ## Ⅵ. 2026년 12월의 쟁점
 
@@ -352,7 +360,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 셋째, 온라인은 원인인가 통로인가다. 알고리즘 노출만으로 단기간에 태도가 양극화되지는 않았다는 실험 결과가 있고, 반대로 유머가 극우 서사의 도달 범위를 넓힌다는 분석과 극우 채널의 생중계가 오프라인 행동으로 이어졌다는 사례도 있다.[^30][^31][^2] 온라인이 신념을 만드는 곳이라기보다 이미 있는 불만을 모으고 소속을 주는 곳이라면, 단기 노출 실험의 결과와 생중계 사례는 모순되지 않는다.
 
-넷째, 세대로 읽을 것인가다. 김창환·최성수는 청년 남성의 보수화가 20여 년 이어진 현상이라고 했고, 장민욱·양승훈은 보수 정당 투표가 늘어도 이념의 우경화·극우화로 단정할 근거는 부족하다고 했다.[^4][^6] 투표의 이동과 이념의 이동은 다른 층위이며, 이 글이 비-이데올로기라고 부른 상태는 두 층위가 어긋나는 자리다.
+넷째, 세대로 읽을 것인가다. 김창환·최성수는 청년 남성의 보수화가 20여 년 이어진 현상이라고 했고, 장민욱·양승훈은 보수 정당 투표가 늘어도 이념의 우경화·극우화로 단정할 근거는 부족하다고 했다.[^4][^6] 투표의 이동과 이념의 이동은 다른 층위이며, 이 글이 비-이데올로기라고 부른 상태는 두 층위가 어긋나는 자리이고, 이 어긋남이 앞으로 어느 쪽으로 풀릴지가 Ⅶ장의 물음이다.
 
 ## Ⅶ. 세 가지 시나리오
 
@@ -377,7 +385,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 | 공정성 담론 | 배타적 경쟁과 특권 의식 | 구조적 불평등의 공론화 |
 | 정치교육 | 이념 낙인과 진영 논리 | 비판적 판단과 토론 |
 
-김창환·최성수는 서구 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 근저에 있을 가능성이 높다고 보고, 극우를 가르는 기준이 절차적 민주주의 수용성이 아니라 약자를 대하는 태도라면 극우의 확산을 막는 과제는 약자 포용의 저변을 넓히는 문제로 모인다고 썼다.[^12] 장민욱·양승훈의 분석을 합치면 대응의 방향은 두 가지다. 약자를 대하는 태도를 건드리는 제도와 담론의 일관성, 그리고 정치를 이야기할 수 있는 관계를 만드는 일이다. 기존 정치의 언어를 유보 상태의 사람들에게 다시 주입하는 것은 길이 아니다. 사람들이 공동의 문제를 발견하고 다른 사람과 관계를 맺으며 자신의 경험을 공적인 언어로 말할 환경이 먼저다.
+김창환·최성수는 서구 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 근저에 있을 가능성이 높다고 보고, 극우를 가르는 기준이 약자를 대하는 태도라면 극우의 확산을 막는 과제는 약자 포용의 저변을 넓히는 문제로 모인다고 썼다.[^12] 장민욱·양승훈의 분석을 합치면 대응의 방향은 두 가지다. 약자를 대하는 태도를 건드리는 제도와 담론의 일관성, 그리고 정치를 이야기할 수 있는 관계를 만드는 일이다. 기존 정치의 언어를 유보 상태의 사람들에게 다시 주입하는 것은 길이 되지 못하고, 사람들이 공동의 문제를 발견하고 다른 사람과 관계를 맺으며 자신의 경험을 공적인 언어로 말할 환경이 먼저이며, 이 점을 모아 결론에서 이 글의 질문에 답한다.
 
 ## Ⅷ. 지금 말할 수 있는 것
 
@@ -441,7 +449,9 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 ### 1. The Problem
 
-In the early hours of 19 January 2025, supporters of the former president Yoon Suk-yeol broke into the Seoul Western District Court, smashing windows and furniture on their way into the building. Two days later a report put the number of people the police had arrested in and around the Western District Court and the Constitutional Court over two days at 90, of whom 46 were in their twenties or thirties.[^1] Some of the young men involved were moving in front of the cameras of far-right YouTube channels that were streaming the event live.[^2] On 3 December 2024, shortly before, the president had declared martial law. In the terrestrial broadcasters' exit poll for the presidential election of 3 June 2025, men in their twenties gave 37.2% of their votes to Lee Jun-seok, 36.9% to Kim Moon-soo and 24.0% to Lee Jae-myung, while 58.1% of women in their twenties chose Lee Jae-myung.[^3]
+In the early hours of 19 January 2025, supporters of the former president Yoon Suk-yeol broke into the Seoul Western District Court, smashing windows and furniture on their way into the building. Two days later a report put the number of people the police had arrested at the scene at 90, of whom 46 were in their twenties or thirties.[^1] Some of the young men involved were moving in front of the cameras of far-right YouTube channels that were streaming the event live.[^2] On 3 December 2024, shortly before, the president had declared martial law. In the terrestrial broadcasters' exit poll\* for the presidential election of 3 June 2025, men in their twenties gave 37.2% of their votes to Lee Jun-seok, 36.9% to Kim Moon-soo and 24.0% to Lee Jae-myung, while 58.1% of women in their twenties chose Lee Jae-myung.[^3]
+
+[\*] Exit poll: A sample survey that asks voters leaving the polling station whom they voted for. Broadcasters use it to announce a result before the count, and it can differ from the actual count.
 
 Some read these scenes as proof that young people, young men above all, are turning far-right. Others read them as exaggeration, a few conspicuous events inflated into a portrait of a whole generation. Studies published in 2026 supplied evidence for both. ChangHwan Kim and Seongsoo Choi reported in the Korean Journal of Sociology in August that far-right orientation is stronger among young men than in other sex-age groups.[^4] An analysis of the Youth Comprehensive Survey released on 2 December by the National Assembly Futures Institute (hereafter the Futures Institute) found little difference in ideology between young men and young women.[^5] Jang Min-wook and Yang Seung-hoon, who interviewed 36 young people in the southeast region, wrote that most of them were in a "lukewarm state," unwilling to place themselves on either side of the conservative-progressive line.[^6] Three studies of the same year and the same age group drew three different pictures.
 
@@ -476,7 +486,7 @@ The definition of the far right follows Cas Mudde. Mudde divides the far right i
 
 ### 4. Method and Limits of the Design
 
-The method is a literature study that reads published academic work, government and institute surveys, election exit polls and court-incident reporting, and records the definition and the population of each indicator. Philosophical theory is used as a frame for explaining youth far-right turn, without assuming that it applies directly to Korean data. Online behavior rests on earlier Korean and foreign studies rather than on data collected for this article.
+The method is a literature study that reads published academic work, government and institute surveys, election exit polls and court-incident reporting, and records the definition and the population of each indicator. Philosophical theory is used as a frame for explaining youth far-right turn, without assuming that it applies directly to Korean data. Online behavior rests on earlier Korean and foreign studies, and this article collected no data of its own.
 
 The design has limits. First, the three studies differ in sample and measure, so their figures cannot be compared directly. Second, measuring far-right orientation by survey items on policy preference and acceptance of violence suits readers who do not recognize their stance as ideology, but it cannot measure what people do online. Third, studies of online behavior cover German-language far-right channels or parts of Korean communities and cannot be generalized to Korean youth as a whole. Fourth, the analytic model and typology here are hypotheses assembled from existing theory, not tested causal relations.
 
@@ -507,7 +517,9 @@ Reading far-right turn off this table calls for caution. There is no ground for 
 
 ### 3. Kim and Choi's Measure of Far-Right Orientation
 
-The study that measured far-right orientation among young men head on is ChangHwan Kim (University of Kansas) and Seongsoo Choi's (Yonsei University) "The Structure and Distribution of Far-Right Orientation among Young Korean Men." It analyzes a survey of 2,000 adults that Hankook Research ran for Sisa IN on 4–5 June 2025, together with the Korean General Social Survey (KGSS), and defines youth as ages 18 to 34. It classifies as far-right those conservative respondents, conservatism being determined by economic and foreign-policy preferences, who oppose policies for including the vulnerable, oppose feminism, and either do not respect democracy or show a violent disposition. Far-right orientation is thus defined by several dimensions at once.[^4][^12]
+The study that measured far-right orientation among young men head on is ChangHwan Kim (University of Kansas) and Seongsoo Choi's (Yonsei University) "The Structure and Distribution of Far-Right Orientation among Young Korean Men." It analyzes a survey of 2,000 adults that Hankook Research ran for Sisa IN on 4–5 June 2025, together with the Korean General Social Survey (KGSS)\*, and defines youth as ages 18 to 34. It classifies as far-right those conservative respondents, conservatism being determined by economic and foreign-policy preferences, who oppose policies for including the vulnerable, oppose feminism, and either do not respect democracy or show a violent disposition. Far-right orientation is thus defined by several dimensions at once.[^4][^12]
+
+[\*] Korean General Social Survey: A national survey that asks the same questions again over many years. It is used to compare how people's attitudes change over time.
 
 50.1% of young men prefer conservative policy and 18.1% progressive policy, and 25.9% are classified as far-right. Among young women the figures are 22.9% conservative and 4.2% far-right. The group with the next-highest far-right share after young men is men of middle age, at 13.4% (Figures 1 and 2).[^12]
 
@@ -531,7 +543,7 @@ The study that measured far-right orientation among young men head on is ChangHw
 <p class="src">Source: Kim and Choi (2026). Far-right: conservative respondents who oppose inclusion policies, oppose feminism, and do not respect democracy or tolerate violence. Bars end at 100%.[^12]</p>
 </figure>
 
-These figures do not license reading young men as unusually extreme. Among conservative young men, 51.7% are classified as far-right, and among conservative middle-aged men 48.9%, nearly the same (Figure 3).[^12] The authors locate the reason for the higher far-right share among young men in the larger weight of conservatives rather than in extremity. The authors likewise say the relatively strong far-right orientation of young men is the overlap of a pronounced conservative shift, high acceptance of violence among conservatives overall and among young men overall, and exclusion of the socially vulnerable that the whole Korean conservative camp shares but that is especially strong among conservative young men.[^4]
+These figures do not license reading young men as unusually extreme. Among conservative young men, 51.7% are classified as far-right, and among conservative middle-aged men 48.9%, nearly the same (Figure 3).[^12] The authors locate the reason for the higher far-right share among young men in the larger weight of conservatives among them, not in a greater extremity. The authors likewise say the relatively strong far-right orientation of young men is the overlap of a pronounced conservative shift, high acceptance of violence among conservatives overall and among young men overall, and exclusion of the socially vulnerable that the whole Korean conservative camp shares but that is especially strong among conservative young men.[^4]
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Share classified as far-right within the conservative group (%)</figcaption>
@@ -544,9 +556,9 @@ These figures do not license reading young men as unusually extreme. Among conse
 
 The study makes three further points. First, the components of far-right orientation on which young men stood out most clearly were opposition to policies including the socially vulnerable and acceptance of violence. Second, on acceptance of procedural democracy there was no difference between young men and older adults. Third, comparing conservative and progressive youth of the same age, acceptance of violence did not differ significantly, and the two split clearly only on opposition to inclusion policies.[^4] If conservative and progressive youth do not part on tolerating violence, the line between them lies in the attitude toward the vulnerable. The authors judge that, where Western far-right orientation formed around anti-immigration, in Korea hostility toward the vulnerable is likely to be the base.[^12]
 
-In the additional analysis of KGSS data, the conservative shift of young men was a gradual change across the twenty-first century, not a sudden shift after some date or event. The authors question the view that reads young men's far-right orientation as transient, and call for a structural, long-term approach.[^4] In 2005 young men's support for conservative parties and conservative ideology scored lower than young women's, the order reversed around 2010, and recently young men are more conservative than middle-aged adults.[^12]
+In the additional analysis of KGSS data, the conservative shift of young men moved gradually across the twenty-first century, and it does not read as a sudden shift after some date or event. The authors question the view that reads young men's far-right orientation as transient, and call for a structural, long-term approach.[^4] In 2005 young men's support for conservative parties and conservative ideology scored lower than young women's, the order reversed around 2010, and recently young men are more conservative than middle-aged adults.[^12]
 
-One figure bears directly on this article's question. Only 10% of young men agreed with the statement "I am far-right," less than half of the 25.9% classified as far-right. The authors list as a task for later research the possibility that young men regard far-right attitudes as common rather than extreme.[^12] This gap between holding far-right attitudes and not calling oneself far-right is one place where non-ideology can actually be observed.
+One figure bears directly on this article's question. Only 10% of young men agreed with the statement "I am far-right," less than half of the 25.9% classified as far-right. The authors list as a task for later research the possibility that young men regard far-right attitudes as common.[^12] This gap between holding far-right attitudes and not calling oneself far-right is one place where non-ideology can actually be observed.
 
 ### 4. The Futures Institute's Youth Survey
 
@@ -574,13 +586,13 @@ This article therefore does not read the two studies as rebutting each other. Th
 
 ### 6. The Lukewarm Majority
 
-Jang and Yang interviewed 36 young people aged 18 to 29 who live in or come from Busan, Ulsan and South Gyeongsang, in two rounds: 31 people in 2023 and 6 in 2025–2026 after the 3 December martial law, with one person taking part in both. Their education ranged from university enrollment to professional graduate school.[^6] The authors point out that "youth conservatization" bundles two different claims. The strong thesis says young people moved ideologically to the right and some turned far-right, and the weak thesis says that votes for conservative parties among the young rose. Surveys support the weak thesis, they judge, but the evidence for the strong one is insufficient. In the Sisa IN survey the paper cites, 8% of men in their twenties called themselves far-right, below the overall average, and the highest group was people in their seventies and over.[^6] The difference from the 10% of young men in Kim and Choi may come from a different age range and a different way of classifying the far right.
+Jang and Yang interviewed 36 young people aged 18 to 29 who live in or come from Busan, Ulsan and South Gyeongsang, in two rounds: 31 people in 2023 and 6 in 2025–2026 after the 3 December martial law, with one person taking part in both. Their education ranged from university enrollment to professional graduate school.[^6] The authors point out that "youth conservatization" bundles two different claims. The strong thesis says young people moved ideologically to the right and some turned far-right, and the weak thesis says that votes for conservative parties among the young rose. Surveys support the weak thesis, they judge, but the evidence for the strong one is insufficient. In the Sisa IN survey the paper cites, 8% of men in their twenties called themselves far-right, below the overall average, and the highest group was people in their seventies and over.[^6] The difference from the 10% of young men in Kim and Choi may come from a different age range.
 
-The authors call the state revealed in the interviews a "lukewarm state." Participants experience politics as an "intrusion of the non-everyday" that threatens daily stability, and respond with "noise canceling," treating the public world as noise and shutting it out. Feminists, the far right, anti-feminists and Chinese international students are all rejected with one word, "noisy," whatever their ideology. The authors read this postponement as an active attitude of putting off the placing of oneself on a political map, not as indifference. One participant explained that on online boards a post repeats within thirty seconds and so looks more numerous, and the authors read this as a device by which a visible minority is mistaken for a majority.[^6] The 3 December martial law tested this account. People who had not followed the news followed it and were angry, but the awakening did not last and most returned to daily life. For young people in the southeast the martial law was an event watched on a screen, and small rallies could not compare with the physical density of Seoul.[^6]
+The authors call the state revealed in the interviews a "lukewarm state." Participants experience politics as an "intrusion of the non-everyday" that threatens daily stability, and respond with "noise canceling," treating the public world as noise and shutting it out. Feminists, the far right, anti-feminists and Chinese international students are all rejected with one word, "noisy," whatever their ideology. The authors read this postponement as an active attitude of putting off the placing of oneself on a political map, and they distinguish it from indifference caused by lack of interest. One participant explained that on online boards a post repeats within thirty seconds and so looks more numerous, and the authors read this as a device by which a visible minority is mistaken for a majority.[^6] The 3 December martial law tested this account. People who had not followed the news followed it and were angry, but the awakening did not last and most returned to daily life. For young people in the southeast the martial law was an event watched on a screen, and small rallies could not compare with the physical density of Seoul.[^6]
 
 The authors set up three hypotheses for this state and choose the "density hypothesis." Political subjectification needs relational density, which consists of resources to sustain relationships (time, money, emotional capacity), an organization that weaves them into collective action, and a norm that treats political speech as legitimate. They judge this account to fit the brief awakening and return after the martial law better than the calculation that participation is futile (rational choice) or the grammar of self-development (governmentality).[^6] The same paper adds a warning in the other direction. That youth far-right turn has gone only "this far" is because the everyday organization of the right was also weak outside online communities and YouTube, and circuits of loose connection already respond selectively to conservative and conspiratorial discourse. If an organized right fills the gap in density that would support political positioning first, conservative voting can turn into far-right turn.[^6]
 
-The scope of the study is clear. Its subjects are 36 young people in the southeast, and systematic comparison with the capital region or other non-capital regions lies outside the paper. The authors state that the generalization runs from case to mechanism, not from sample to population. The "lukewarm majority" is a mechanism confirmed in this case and not a distribution of all young people, and the study's projection too has to be read as a hypothesis.
+The scope of the study is clear. Its subjects are 36 young people in the southeast, and systematic comparison with the capital region or other non-capital regions lies outside the paper. The authors state that their generalization runs from case to mechanism and does not widen a sample to a population. The "lukewarm majority" is a mechanism confirmed in this case and says nothing about the distribution of all young people. The study's projection too has to be read as a hypothesis.
 
 ### 7. Reading in Three Layers
 
@@ -588,7 +600,7 @@ Taken together, the data divide the political position of youth into three layer
 
 The first layer is the conspicuous minority who show themselves through action. People who broke into the court and people who gathered around the live streams of far-right YouTube channels belong here. The second layer is the group that shows far-right attitudes such as exclusion of the vulnerable and tolerance of violence in surveys. In Kim and Choi, 25.9% of young men are in this layer, and only 10% of young men call themselves far-right. The third layer, the widest, is the lukewarm majority: people who do not decide on an ideology, treat politics as noise and say they take no interest in politics.
 
-The three layers were seen by different studies by different methods, so which layer a given person belongs to cannot be determined from these data. The conspicuous minority does not represent youth as a whole. Nor is there ground to say that people in the third layer never move to the second. How far apart the layers are can be known only from surveys that measure attitude and online behavior in the same people.
+The three layers were seen by different studies by different methods, so which layer a given person belongs to cannot be determined from these data. The conspicuous minority does not represent youth as a whole, but there is no ground to say that people in the third layer never move to the second either, and how far apart the layers are can be known only from surveys that measure attitude and online behavior in the same people. That leaves the question whether a person who says they do not believe in ideology is politically neutral, and the next chapter takes it up in theory.
 
 
 ## III. An Ideology of Rejecting Ideology
@@ -601,7 +613,9 @@ The data of Chapter II showed that reading political orientation from ideologica
 
 In The End of History and the Last Man (1992), Francis Fukuyama argued that after the Cold War liberal democracy had become the final form of political regime that humans devised. In the same book he wrote that this victory leaves a problem. People have a need that economic interest does not satisfy, the desire to have their worth recognized by others (the Greek thymos), and a peaceful, prosperous society gives it nowhere to go. The "last man" he describes is comfortable and unrecognized.[^13]
 
-In Identity (2018) Fukuyama carried the problem into present politics. Anger among people who feel their dignity is not recognized underlies identity politics, he wrote, and that anger can go to either left or right.[^14] For research on youth the point can be used this way. Weakening competition among ideologies does not make political grievance disappear. It remains in the form of a feeling of not being recognized and becomes a political force. That young men in the Futures Institute focus group named military service and support for women as grounds for reverse discrimination can be read as this feeling attached to concrete institutions.[^5] The reading rests on remarks by 16 people and cannot be extended to the emotional structure of young men as a whole.
+In Identity (2018) Fukuyama carried the problem into present politics. Anger among people who feel their dignity is not recognized underlies identity politics\*, he wrote, and that anger can go to either left or right.[^14] For research on youth the point can be used this way. Weakening competition among ideologies does not make political grievance disappear. It remains in the form of a feeling of not being recognized and becomes a political force. That young men in the Futures Institute focus group named military service and support for women as grounds for reverse discrimination can be read as this feeling attached to concrete institutions.[^5] The reading rests on remarks by 16 people and cannot be extended to the emotional structure of young men as a whole.
+
+[\*] Identity politics: Politics that demands recognition and rights on the basis of a group identity such as gender, race or region.
 
 ### 2. Ideology That Operates Knowingly
 
@@ -623,7 +637,9 @@ Schmitt's political philosophy cannot serve as a norm for democracy. His concept
 
 In Undoing the Demos (2015) Wendy Brown analyzed how neoliberalism extends market logic beyond the economy and remakes citizens as economic subjects who invest in themselves and compete to raise their own value. Social problems then read as outcomes of individual choice and ability, not as problems of structure.[^21] In In the Ruins of Neoliberalism (2019), Brown went a step further and argued that neoliberalism's attack on the social and on equality has unleashed antidemocratic politics such as nationalism and the resentment of white men.[^22]
 
-In The Tyranny of Merit (2020) Michael Sandel wrote that meritocracy gives winners hubris and losers humiliation, and analyzed this humiliation as feeding populist anger.[^23] In The Corrosion of Character (1998) Richard Sennett wrote that the flexible new capitalism wears away relationships between people, such as long-term commitment, trust and loyalty.[^24] Gathered around this article's subject, the argument runs as follows. In an environment where individuals must prove their own share, the expansion of others' rights can read as a cut to my share, a policy that helps the vulnerable can read as an "unfair privilege," and the net of relationships that might hold that reading in check is thin.
+In The Tyranny of Merit (2020) Michael Sandel wrote that meritocracy\* gives winners hubris and losers humiliation, and analyzed this humiliation as feeding populist anger.[^23] In The Corrosion of Character (1998) Richard Sennett wrote that the flexible new capitalism wears away relationships between people, such as long-term commitment, trust and loyalty.[^24] Gathered around this article's subject, the argument runs as follows. In an environment where individuals must prove their own share, the expansion of others' rights can read as a cut to my share, a policy that helps the vulnerable can read as an "unfair privilege," and the net of relationships that might hold that reading in check is thin.
+
+[\*] Meritocracy: The idea that a person's position and rewards should be set by ability and effort.
 
 Korean empirical work partly supports the link. Roh and Lee reported that the stronger young men's meritocratic orientation, the more exclusive toward the opposite sex, and the stronger young women's luck-egalitarian orientation, the more exclusive toward the opposite sex. They also reported that among socioeconomic factors economic interest is a more effective variable than a hierarchical perspective.[^25] Meritocracy is not itself far-right. The condition under which it joins an exclusive group identity is the problem, and that condition depends on what standard is used to judge fairness (Table 4).
 
@@ -647,13 +663,13 @@ In The Human Condition (1958) Hannah Arendt defined politics as the activity in 
 
 ### 6. What the Empty Place of Ideology Does
 
-The theory of Chapter III can be tied together in one line. Political grievance comes from structural conditions. If it is not absorbed into party politics it remains as cynicism and impotence, and in that state not placing oneself under an ideology makes an open slot into which the grievance can be sent in any direction. Refusing ideology is not by itself far-right. It depends on who fills the empty place, and with what language and organization. Chapter IV tests this hypothesis on online behavior.
+The theory of Chapter III can be tied together in one line. Political grievance comes from structural conditions. If it is not absorbed into party politics it remains as cynicism and impotence, and in that state not placing oneself under an ideology makes an open slot into which the grievance can be sent in any direction. Refusing ideology is not by itself far-right, and its direction depends on who fills the empty place and with what language and organization. That raises the question whether a person who states no belief is also apolitical online, and Chapter IV tests the hypothesis on online behavior.
 
 ## IV. Digital Culture and Online Behavior
 
 > [Question] Is a person who states no political belief also non-political online?
 
-The nearest place to observe non-ideology is online. A person who does not call herself progressive or conservative offline may online watch particular content again and again, share it, ridicule a particular group and react to political events. Politics then appears not as a declaration of belief but as consumption, humor, comment and belonging. This chapter looks at six layers in turn.
+The nearest place to observe non-ideology is online. A person who does not call herself progressive or conservative offline may online watch particular content again and again, share it, ridicule a particular group and react to political events. Politics then appears as consumption, humor, comment and belonging, and declarations of belief are rare. This chapter looks at six layers in turn.
 
 ### 1. Algorithms and Selective Exposure
 
@@ -681,7 +697,7 @@ The point of the study that links to youth far-right turn is that the target of 
 
 Live broadcast differs from other media in that watching and sharing feeling happen at once. Viewers react to the host's words in real time, trade slogans and catchwords in chat, and show support by donation. The break-in at the Seoul Western District Court on 19 January 2025 is discussed as a case where this structure led to offline action. Euisol Jeong starts from the fact that young men live-streamed their violence to far-right YouTube channels, and, through a digital ethnography of Korean online forums, sets out the concept of "pampered masculinity." The concept, theorized by feminist users through memes and satire, diagnoses a society that coddles men, leaves them aggrieved when their expected privileges go unmet, and legitimizes that grievance. The author analyzes how the grievance spreads as performative interaction through the gamification of politics, is mobilized in populist politics and extends into offline action.[^2]
 
-In the report just after the incident, 46 of the 90 people arrested in and around the two courts were in their twenties or thirties.[^1] Koo Jeong-woo, a sociology professor at Sungkyunkwan University, pointed out that extreme YouTubers acted as kindling for some young people who feel isolated and unheard. The same report relayed the caution that one should not stretch the image of some radicalized young people into a phenomenon of the twenties and thirties as a whole.[^1] Even in a society where most young people say they take no interest in politics, a minority connected by live streams could mobilize one another. The incident was small, but the minority's capacity to mobilize was demonstrated.
+In the report just after the incident, 46 of the 90 people arrested were in their twenties or thirties.[^1] Koo Jeong-woo, a sociology professor at Sungkyunkwan University, pointed out that extreme YouTubers acted as kindling for some young people who feel isolated and unheard. The same report relayed the caution that one should not stretch the image of some radicalized young people into a phenomenon of the twenties and thirties as a whole.[^1] Even in a society where most young people say they take no interest in politics, a minority connected by live streams could mobilize one another. The incident was small, but the minority's capacity to mobilize was demonstrated.
 
 ### 5. Anonymity and Multiple Identities
 
@@ -703,7 +719,7 @@ Combining the layers above, the behavior of people who state no ideology online 
 | Hostile community member | Builds belonging through hostility to a particular group | How does hostility become group identity? |
 | Algorithm acceptor | Consumes recommended content passively | Does the person know how her views are formed? |
 
-Three hypotheses come out of this classification. First, users with low interest in politics can still meet political content repeatedly. Second, turning content into humor lowers guard against its message. Third, belonging in an online community can form before political identity. None of these has been tested with this article's data, and the question that began this article, whether ideology makes community or community makes ideology, returns in Chapter V and after as a matter of conditions.
+Three hypotheses come out of this classification. First, users with low interest in politics can still meet political content repeatedly. Second, turning content into humor lowers guard against its message. Third, belonging in an online community can form before political identity. None of these has been tested with this article's data, and the question that began this article, whether ideology makes community or community makes ideology, returns in Chapter V as the question of who fills the postponed state, and with what language and organization.
 
 
 ## V. Political Failure and the Structure of Mobilization
@@ -752,7 +768,7 @@ Putting the above together, this article arranges in five steps the route by whi
 | ④ Inflow of interpretation | Selective reading of fairness, hostility to the vulnerable, anti-gender discourse | Roh and Lee; Chung and colleagues | Public debate on the standard of fairness |
 | ⑤ Reorganization | Online communities, live streams, influencers, far right inside parties | Mosler; Jeong; Koo and colleagues | Contact with varied views |
 
-The most important transition on this route is the one from ③ to ④. Not everyone who postpones political judgement goes to the far right. From the same state of postponement some move to progressive values and some continue to postpone. The core of the research is less the gap itself than who fills it, and with what language and organization.
+The most important transition on this route is the one from ③ to ④. Not everyone who postpones political judgement goes to the far right, and from the same state some move to progressive values and some continue to postpone, so the core of the research is less the gap itself than who fills it, and with what language and organization. If studies from the same year read this route differently, the next step is to see where the readings part, and Chapter VI takes that up.
 
 ## VI. The Issues of December 2026
 
@@ -766,7 +782,7 @@ Second, whether the effect is specific to young men or to the conservative camp 
 
 Third, whether the online world is a cause or a channel. There are experimental results that algorithmic exposure alone does not polarize attitudes in the short run, and, on the other side, an analysis that humor widens the reach of far-right narratives and a case in which live streams of far-right channels led to offline action.[^30][^31][^2] If the online world is less a place that makes belief than a place that gathers existing grievance and gives belonging, the short-run exposure experiment and the live-stream case do not contradict each other.
 
-Fourth, whether to read by generation. Kim and Choi say young men's conservative shift has continued for some twenty years, and Jang and Yang say that even if votes for conservative parties rise, grounds are insufficient to conclude that ideology has shifted right or far right.[^4][^6] A shift in votes and a shift in ideology are different layers, and the state this article calls non-ideology is where the two layers come apart.
+Fourth, whether to read by generation. Kim and Choi say young men's conservative shift has continued for some twenty years, and Jang and Yang say that even if votes for conservative parties rise, grounds are insufficient to conclude that ideology has shifted right or far right.[^4][^6] A shift in votes and a shift in ideology are different layers, and the state this article calls non-ideology is where the two layers come apart, and which way they resolve is the question of Chapter VII.
 
 ## VII. Three scenarios
 
@@ -791,7 +807,7 @@ Scenario C is the formation of new political subjects. Political cynicism does n
 | Fairness discourse | Exclusive competition and sense of privilege | Public debate on structural inequality |
 | Political education | Ideological stigma and camp logic | Critical judgement and debate |
 
-Kim and Choi judge that, where Western far-right orientation formed around anti-immigration, in Korea hostility toward the vulnerable is likely the base, and that if the line dividing the far right is attitude toward the vulnerable rather than acceptance of procedural democracy, the task of stopping the spread of far-right orientation comes down to widening the base of inclusion for the vulnerable.[^12] Combined with Jang and Yang's analysis, the direction of response is twofold: consistency of the institutions and discourse that touch attitudes toward the vulnerable, and making relationships in which politics can be talked about. Feeding the language of existing politics back to people in postponement is not the way. An environment where people find common problems, form relationships with others and put their experience into public language comes first.
+Kim and Choi judge that, where Western far-right orientation formed around anti-immigration, in Korea hostility toward the vulnerable is likely the base, and that if the line dividing the far right is attitude toward the vulnerable rather than acceptance of procedural democracy, the task of stopping the spread of far-right orientation comes down to widening the base of inclusion for the vulnerable.[^12] Combined with Jang and Yang's analysis, the direction of response is twofold: consistency of the institutions and discourse that touch attitudes toward the vulnerable, and making relationships in which politics can be talked about. Feeding the language of existing politics back to people in postponement does not open a way, and an environment where people find common problems, form relationships with others and put their experience into public language comes first, which the conclusion gathers into an answer to this article's question.
 
 ## VIII. What can be said now
 
