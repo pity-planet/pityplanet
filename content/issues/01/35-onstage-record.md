@@ -1,7 +1,7 @@
 ---
 title_en: Onstage, Thirteen Years on Record
 title_ko: 온스테이지 13년 기록
-dek_en: Episodes per year, the series that grew beside them, and the gaps, counted from public lists
+dek_en: Episodes per year, the series that grew beside them, and the gaps, counted from public lists.
 dek_ko: 연도별 회차 수와 곁가지 시리즈, 비어 있는 구간을 공개 목록으로 다시 세어 적었다.
 cover_en: 644 regular episodes on the public list
 cover_ko: 목록에 오른 정규 회차는 644개다
