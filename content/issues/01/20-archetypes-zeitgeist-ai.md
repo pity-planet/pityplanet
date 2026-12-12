@@ -260,7 +260,7 @@ Put together, the feedback loop runs as follows. When people use the same few to
 
 ### 4. Reading it as a Zeitgeist
 
-If a Zeitgeist means a mood shared across an age, the loop is a way of making one. Hegel's version needs a spirit outside individuals. The studies above point to narrower causes that can be checked: tool defaults, tuning choices, skewed data and recommendation design.[^2] The Padmakumar and He drop appeared with one tuned model and not with its untuned predecessor. That is a comparison of one pair of models, so it only points toward a design choice.[^47] The author's view is that the Zeitgeist of the AI age can be described without any outside spirit, as the accumulated effect of shared defaults.
+If a Zeitgeist means a mood shared across an age, the loop is a way of making one. Hegel's version needs a spirit outside individuals. The causes the studies above confirm are narrower: tool defaults, tuning choices, skewed data and recommendation design.[^2] The Padmakumar and He drop appeared with one tuned model and not with its untuned predecessor. That is a comparison of one pair of models, so it only points toward a design choice.[^47] The author's view is that the Zeitgeist of the AI age can be described without any outside spirit, as the accumulated effect of shared defaults.
 
 ## Ⅵ. Four diffusion models, 245 days
 
@@ -295,7 +295,7 @@ The forecasts below are conditional. Each lists its evidence and its weak link.
 
 ### 1. A pull toward the average
 
-Several results point one way. In the experiments of Kirk and colleagues and of Padmakumar and He, models tuned on human feedback narrowed their output, and Doshi and Hauser and Jiang and colleagues saw groups that share tools grow alike.[^43][^47][^44][^46] The retelling chains of Perez and colleagues drifted toward attractors, and the recommendation loops that Chaney and colleagues and Anderson and colleagues examined reduced diversity. If these hold as use grows, the pull toward the average grows and the edges thin.[^38][^51][^52]
+Several results run the same way. In the experiments of Kirk and colleagues and of Padmakumar and He, models tuned on human feedback narrowed their output, and Doshi and Hauser and Jiang and colleagues saw groups that share tools grow alike.[^43][^47][^44][^46] The retelling chains of Perez and colleagues drifted toward attractors, and the recommendation loops that Chaney and colleagues and Anderson and colleagues examined reduced diversity. If these hold as use grows, the pull toward the average grows and the edges thin.[^38][^51][^52]
 
 ### 2. Faster loops
 
@@ -328,7 +328,7 @@ First, the archetype is better treated as an attractor than as an inherited box.
 
 Second, the sense of the times comes to depend on who designs the defaults. The Zeitgeist model holds that an age speaks through its people, and the loop model holds that a handful of default settings change how many people write. A change to a tuning method, a data mix or a recommendation rule can move many people at once.
 
-Third, the value of work moves. Output near the average becomes cheap and abundant. What stays scarce is what the average does not contain, such as personal experience or local detail. This is a prediction and not a measurement.
+Third, the value of work moves. Output near the average becomes cheap and abundant, while what the average does not contain, such as personal experience or local detail, stays scarce. This is a prediction without a measurement behind it.
 
 A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded, and the wording of public writing can be tracked as Kobak and Yakura did.[^48][^50]
 
@@ -340,7 +340,7 @@ First, the current data put the issue already at everyday scale. In Korea 44.5% 
 
 Second, archetype-like patterns do appear in generative AI. They can be divided conceptually into two layers. One comes from attractors in human minds that models reproduce, and the other comes from data skew and design choices and passes as universal. With the present evidence the layers overlap, and the test that would separate them has not yet been applied to models.
 
-Third, a feedback loop spreads the two layers. People use the same few tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech.
+Third, a feedback loop spreads the two layers. When people use the same few tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech.
 
 Fourth, the appearance of generative AI can be read as multiple discovery, but the discoverers shared papers, data and people. The frame explains afterward and cannot predict.
 
@@ -548,7 +548,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사람이 만든 인공 언어를 배워 다음 사람에게 넘기는 실험이다. 아무도 설계하지 않았는데 세대를 거치며 언어에 구조가 생겼으니, 전하는 사람들의 습관이 전해지는 언어를 빚은 셈이다.[^32]
 
-이 보고서는 끌개를 원형의 작업용 대체물로 쓴다. 비슷한 모양이 되풀이된다는 관찰은 남기고, 틀을 물려받는다는 주장은 뺀다. 이유가 있다. 생성형 AI가 하는 일이 바로 대규모로 전달하고 다시 쓰는 일이기 때문이다.
+이 보고서는 끌개를 원형의 작업용 대체물로 쓴다. 비슷한 모양이 되풀이된다는 관찰은 남기고, 틀을 물려받는다는 주장은 뺀다. 생성형 AI가 하는 일이 바로 대규모로 전달하고 다시 쓰는 일이기 때문이다.
 
 ### 4. 형태 공명
 
@@ -610,7 +610,7 @@ Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기
 <p class="src">자료: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). 막대 길이는 10을 끝으로 한다. 평가자 600명이 이야기 293편을 평가했다.[^43]</p>
 </figure>
 
-표 4에 모은 다른 연구들도 같은 방향을 가리키지만 시험한 것은 서로 다르다. 사람 피드백으로 모델을 조정하면 출력이 좁아졌고(Padmakumar와 He, Kirk 외), 글쓰기 제안은 인도 참가자를 서구식 문체로 끌었으며(Agarwal 외), 서로 다른 모델이 열린 질문에 놀랄 만큼 비슷한 답을 내놓았다.[^44][^45][^46] Jiang 연구진은 이를 Artificial Hivemind라 불렀다. 주의할 점이 둘 있다.[^47] 과제 대부분이 짧은 글쓰기이고, Padmakumar와 He의 비교는 모델 한 쌍에 기댄다.[^44]
+표 4에 모은 다른 연구들도 같은 방향이지만 시험한 것은 서로 다르다. 사람 피드백으로 모델을 조정하면 출력이 좁아졌고(Padmakumar와 He, Kirk 외), 글쓰기 제안은 인도 참가자를 서구식 문체로 끌었으며(Agarwal 외), 서로 다른 모델이 열린 질문에 놀랄 만큼 비슷한 답을 내놓았다.[^44][^45][^46] Jiang 연구진은 이를 Artificial Hivemind라 불렀다. 주의할 점이 둘 있다.[^47] 과제 대부분이 짧은 글쓰기이고, Padmakumar와 He의 비교는 모델 한 쌍에 기댄다.[^44]
 
 <p class="tcap" id="tab4"><b>표 4</b> 동질화를 다룬 연구</p>
 
@@ -636,7 +636,7 @@ Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기
 <p class="src">자료: Liang 외, Nature Human Behaviour (2025), 최대 22%와 최대 9%, 2020~2024년. Kobak 외, Science Advances (2025), 2024년 PubMed 초록의 최소 13.5%. 방법과 자료가 다르다. 막대 길이는 25를 끝으로 한다.[^48][^49]</p>
 </figure>
 
-Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐는 반론을 피하려고 말을 살폈다. 개정판 기준으로 유튜브 학술 강연 약 36만 건과 팟캐스트 약 77만 회분에서, ChatGPT가 즐겨 쓰는 delve, comprehend, boast, swift, meticulous 같은 낱말이 출시 뒤 갑자기 늘었다. 모델과 글을 주고받는 사람들이 그 말투를 흡수하고 있다고 읽을 수 있다.[^50]
+Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐는 반론을 피하려고 말을 살폈다. 개정판 기준으로 유튜브 학술 강연 약 36만 건과 팟캐스트 약 77만 회분에서, ChatGPT가 즐겨 쓰는 delve, comprehend, boast, swift, meticulous 같은 낱말이 출시 뒤 갑자기 늘었다. 모델과 글을 주고받는 사람들이 그 말투를 흡수하고 있는 듯하다.[^50]
 
 ### 3. 모델이 모델을 먹일 때
 
@@ -648,7 +648,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 4. 시대정신으로 읽기
 
-시대정신이 한 시대가 공유하는 분위기를 뜻한다면 이 고리는 그것을 만드는 한 방식이다. 헤겔의 판본은 개인 밖의 정신을 요구한다. 위 연구들은 확인할 수 있는 더 좁은 원인을 가리킨다. 도구의 기본값, 조정 방식, 치우친 자료, 추천 설계다.[^2] Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았다. 모델 한 쌍의 비교이므로 원인이 설계 선택 쪽에 있다고 짐작할 수 있을 뿐이다.[^44] 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
+시대정신이 한 시대가 공유하는 분위기를 뜻한다면 이 고리는 그것을 만드는 한 방식이다. 헤겔의 판본은 개인 밖의 정신을 요구한다. 위 연구에서 확인되는 원인은 더 좁다. 도구의 기본값과 조정 방식, 치우친 자료, 추천 설계다.[^2] Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았다. 모델 한 쌍의 비교이므로 원인이 설계 선택 쪽에 있다고 짐작할 수 있을 뿐이다.[^44] 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
 
 ## Ⅵ. 확산 모델 네 곳, 245일
 
@@ -683,7 +683,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 1. 평균으로 쏠리는 경향
 
-여러 결과가 같은 쪽을 가리킨다. Kirk 연구진과 Padmakumar·He의 실험에서 사람의 피드백으로 조정한 모델은 출력이 좁아졌고, Doshi·Hauser와 Jiang 연구진은 도구를 같이 쓴 집단이 서로 닮아 감을 보았다.[^43][^44][^45][^47] Perez 연구진의 다시 말하기 사슬은 끌개로 흘렀으며, Chaney 연구진과 Anderson 연구진이 본 추천 고리는 다양성을 줄였다. 이 결과들이 사용이 늘어도 유지된다면 평균 쪽으로 쏠림이 커지고 가장자리는 얇아진다.[^38][^51][^52]
+여러 결과가 같은 방향이다. Kirk 연구진과 Padmakumar·He의 실험에서 사람의 피드백으로 조정한 모델은 출력이 좁아졌고, Doshi·Hauser와 Jiang 연구진은 도구를 같이 쓴 집단이 서로 닮아 감을 보았다.[^43][^44][^45][^47] Perez 연구진의 다시 말하기 사슬은 끌개로 흘렀으며, Chaney 연구진과 Anderson 연구진이 본 추천 고리는 다양성을 줄였다. 이 결과들이 사용이 늘어도 유지된다면 평균 쪽으로 쏠림이 커지고 가장자리는 얇아진다.[^38][^51][^52]
 
 ### 2. 빨라지는 고리
 
@@ -695,7 +695,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 4. 반대 방향의 힘
 
-반대 방향의 힘이 셋 있다. 첫째는 선택이다. Anderson 연구진에서 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다. 글과 이미지 도구에서도 같을 수 있다. 둘째는 사람이 만든 자료의 값이다.[^52] Shumailov 연구진은 모델에 원래 분포가 필요함을 보였으니, 평균 바깥의 사람 손으로 만든 글과 그림을 지킬 이유가 생긴다. 셋째는 설계다.[^16] Kirk 연구진은 일반화와 다양성 사이의 균형을 아직 풀리지 않은 문제로 두었고, Bommasani 연구진은 맞추는 방법이 결과에 중요하다고 보았다.[^45][^53]
+반대 방향의 힘이 셋 있다. 첫째는 선택이다. Anderson 연구진에서 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다. 글과 이미지 도구에서도 같을 수 있다.[^52] 둘째는 사람이 만든 자료의 값이다. Shumailov 연구진은 모델에 원래 분포가 필요함을 보였으니, 평균 바깥의 사람 손으로 만든 글과 그림을 지킬 이유가 생긴다.[^16] 셋째는 설계다. Kirk 연구진은 일반화와 다양성 사이의 균형을 아직 풀리지 않은 문제로 두었고, Bommasani 연구진은 맞추는 방법이 결과에 중요하다고 보았다.[^45][^53]
 
 <p class="tcap" id="tab5"><b>표 5</b> 힘의 방향과 약한 고리</p>
 
@@ -716,7 +716,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 둘째, 시대의 감각은 기본값을 누가 설계하느냐에 달리게 된다. 시대정신 모델은 시대가 사람들의 입을 빌려 말한다고 보고, 되먹임 모델은 소수의 기본 설정이 많은 사람의 말투를 바꾼다고 본다. 조정 방식이나 자료 구성, 추천 규칙 중 하나만 바뀌어도 많은 사람이 한꺼번에 움직일 수 있다.
 
-셋째, 작업의 값이 이동한다. 평균 가까이에 있는 결과물은 싸고 흔해진다. 평균에 담기지 않은 것, 이를테면 개인의 경험이나 지역의 세부는 귀하게 남는다. 이 말은 측정값이 없는 예측이다.
+셋째, 작업의 값이 이동한다. 평균 가까이에 있는 결과물은 싸고 흔해지고, 개인의 경험이나 지역의 세부처럼 평균에 담기지 않는 것은 귀하게 남는다. 이는 측정값이 없는 예측이다.
 
 실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록하고, 공개된 글의 말투를 Kobak과 Yakura처럼 추적하면 된다.[^48][^50]
 
@@ -728,7 +728,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 둘째, 원형처럼 보이는 패턴은 생성형 AI 안에서 실제로 나타난다. 개념상 두 겹으로 나눌 수 있다. 한 겹은 사람 마음의 끌개를 모델이 되풀이한 것이고, 다른 한 겹은 자료의 치우침과 설계 선택에서 온 것이어서 보편적인 척한다. 현재 증거로는 두 겹이 겹쳐 있고, 이를 가를 시험은 아직 모델에 적용되지 않았다.
 
-셋째, 되먹임 고리가 두 겹을 퍼뜨린다. 사람들이 같은 몇 개의 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다.
+셋째, 되먹임 고리가 두 겹을 퍼뜨린다. 사람들이 같은 몇 개의 도구를 쓰면 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다.
 
 넷째, 생성형 AI의 등장은 동시 발견으로 읽을 수 있으나 발견자들이 논문과 자료와 사람을 공유했다. 이 틀은 사후에 설명하고 예측하지 못한다.
 
