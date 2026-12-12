@@ -418,7 +418,7 @@ draft: true
 
 ### 2. 파급력
 
-예산 층의 변화가 현장에 닿은 크기는 몇 개의 숫자로 잡힌다. 학교예술강사의 수업시수는 152.9만 시간에서 67.9만 시간으로 55.6% 줄었다.[^6] 예술활동증명 승인 건수는 2022년 4만 2,754건에서 2024년 1만 5,926건으로 62.8% 줄었다.[^5] 광주의 문화·예술·체육·관광 국고보조금은 3년간 59% 줄었다.[^56] 공연예술 중장기 창작 지원은 선정 단체의 76.7%가 수도권이었다.[^5] 이 사업들은 모두 규모가 작다. 학교예술강사 국고 130.2억 원은 2025년 문체부 예산의 0.2%인데, 줄어든 수업시수는 85.0만 시간이다. 총액에서 작은 사업이 현장에서는 큰 폭으로 줄어든 것이다.
+예산 층의 변화가 현장에 닿은 크기는 몇 개의 숫자로 잡힌다. 학교예술강사의 수업시수는 152.9만 시간에서 67.9만 시간으로 55.6% 줄었다.[^6] 예술활동증명 승인 건수는 2022년 4만 2,754건에서 2024년 1만 5,926건으로 62.8% 줄었다.[^5] 광주의 문화·예술·체육·관광 국고보조금은 3년간 59% 줄었다.[^56] 공연예술 중장기 창작 지원은 선정 단체의 76.7%가 수도권이었다.[^5] 이 사업들은 모두 규모가 작다. 학교예술강사 국고 130.2억 원은 2025년 문체부 예산의 0.2%인데, 줄어든 수업시수는 85.0만 시간이다.
 
 ### 3. 시사점
 
@@ -426,13 +426,13 @@ draft: true
 
 둘째, 집행이 따라오지 않는 큰 사업은 규모의 성과를 깎는다. 집행률이 40%를 넘은 적이 없는 사업의 예산을 6,855억 원으로 키웠고 대상은 643만 명으로 넓었다. 본인 확인, 장르별 가중, 지역별 한도 같은 설계를 먼저 정하지 않으면 증액은 뮤지컬과 콘서트, 영화 쪽으로 흘러간다.
 
-셋째, 예술활동증명의 승인률 31%는 복지 사업의 문턱을 정부와 상관없이 높게 만들었다. 승인 기준이 바뀐 것인지, 신청의 질이 달라진 것인지, 심의 방식이 바뀐 것인지 공개되지 않아 정책 평가가 되지 않는다. 2026년 5월 장관이 TF를 말한 만큼 사유별 통계를 공개하는 것이 최소한의 출발점이다.
+셋째, 예술활동증명 승인률이 31%여서 복지 사업의 문턱은 정부와 상관없이 높아졌다. 승인 기준이 바뀐 것인지, 신청의 질이 달라진 것인지, 심의 방식이 바뀐 것인지 공개되지 않아 정책 평가가 되지 않는다. 2026년 5월 장관이 TF를 말한 만큼 사유별 통계를 공개하는 것이 최소한의 출발점이다.
 
-넷째, 팔길이 원칙의 재정 기반이다. 한예위 수입의 75.1%를 정부 내부 수입이 차지하는 한, 인사와 별개로 돈의 문이 정부 쪽에 있다. 한예위의 자율은 재원과 상명하복의 관계 두 군데에서 정부와 이어져 있다. 이재명 정부의 개편안과 이를 뒷받침하는 개정안 보도에는 이 지점이 나오지 않는다.
+넷째, 팔길이 원칙은 재정 기반이 받쳐 줘야 선다. 한예위 수입의 75.1%를 정부 내부 수입이 차지하는 한, 인사와 별개로 돈의 문이 정부 쪽에 있다. 한예위의 자율은 재원과 상명하복의 관계 두 군데에서 정부와 이어져 있다. 이재명 정부의 개편안과 이를 뒷받침하는 개정안 보도에는 이 지점이 나오지 않는다.
 
-다섯째, 계획의 주기와 점검이다. 문화진흥 기본계획이 3년, 콘텐츠산업 진흥 기본계획이 7년 비었는데도 주기를 지키게 하는 장치는 보이지 않는다. 계획마다 과제 이행을 숫자로 공표하는 도서관발전종합계획의 방식을 다른 법정계획으로 넓히면 계획이 서 있는지와 실행되었는지를 함께 물을 수 있다.
+다섯째, 계획은 주기와 점검이 함께 가야 한다. 문화진흥 기본계획이 3년, 콘텐츠산업 진흥 기본계획이 7년 비었는데도 주기를 지키게 하는 장치는 보이지 않는다. 계획마다 과제 이행을 숫자로 공표하는 도서관발전종합계획의 방식을 다른 법정계획으로 넓히면 계획이 서 있는지와 실행되었는지를 함께 물을 수 있다.
 
-여섯째, 지역이다. 광주의 국고보조금이 3년간 59% 줄었고 중장기 창작 지원이 수도권에 76.7% 몰린 상태에서, 지방비 매칭을 조건으로 건 사업을 되살리면 재정이 약한 곳이 먼저 탈락한다. 아시아문화중심도시 사업의 집행률이 32%인 곳이 광주다. 보조율을 높이는 요구와 집행률을 높이는 요구가 함께 가야 한다.
+여섯째, 지역은 지방비 매칭의 문턱에서 먼저 걸린다. 광주의 국고보조금이 3년간 59% 줄었고 중장기 창작 지원이 수도권에 76.7% 몰린 상태에서, 지방비 매칭을 조건으로 건 사업을 되살리면 재정이 약한 곳이 먼저 탈락한다. 아시아문화중심도시 사업의 집행률이 32%인 곳이 광주다. 보조율을 높이는 요구와 집행률을 높이는 요구가 함께 가야 한다.
 
 ## Ⅹ. 결론과 한계
 
@@ -902,7 +902,7 @@ Scale and autonomy did not move together. The Park government was largest in sca
 
 ### 2. Impact
 
-Several figures show how far changes in the budget layer reached the field. School arts instruction hours fell 55.6%, from 1.529 million to 679,000.[^6] Approvals of arts activity certification fell 62.8%, from 42,754 in 2022 to 15,926 in 2024.[^5] National subsidies to Gwangju fell 59% in three years.[^56] And 76.7% of the groups chosen for medium- and long-term performing arts creation grants were in the capital area.[^5] These programmes are all small. The 13.02 billion won for school arts instructors in 2025 was 0.2% of the MCST budget, yet 850,000 teaching hours disappeared. A line that is small in the total fell steeply on the ground.
+Several figures show how far changes in the budget layer reached the field. School arts instruction hours fell 55.6%, from 1.529 million to 679,000.[^6] Approvals of arts activity certification fell 62.8%, from 42,754 in 2022 to 15,926 in 2024.[^5] National subsidies to Gwangju fell 59% in three years.[^56] And 76.7% of the groups chosen for medium- and long-term performing arts creation grants were in the capital area.[^5] These programmes are all small. The 13.02 billion won for school arts instructors in 2025 was 0.2% of the MCST budget, yet 850,000 teaching hours disappeared.
 
 ### 3. Implications
 
@@ -910,13 +910,13 @@ First, the durability of the 2027 increase depends on tax forecasts. When 36.6% 
 
 Second, large programmes that execution cannot absorb erode the gains in scale. The Pass has never passed 40% execution, yet its budget grew to 685.5 billion won and its target to 6.43 million people. Without rules on identity checks, genre weighting and regional caps, the increase will flow to musicals, concerts and film.
 
-Third, an approval rate of 31% in arts activity certification has raised the threshold for welfare programmes under any government. Whether the criteria, the quality of applications or the review method changed is not public, so the policy cannot be assessed. With the minister having mentioned a task force in May 2026, publishing statistics by reason for rejection is the minimum starting point.
+Third, because the approval rate in arts activity certification is 31%, the threshold for welfare programmes has risen under any government. Whether the criteria, the quality of applications or the review method changed is not public, so the policy cannot be assessed. With the minister having mentioned a task force in May 2026, publishing statistics by reason for rejection is the minimum starting point.
 
-Fourth, the financial base of the arm's-length principle. While 75.1% of ARKO's income is from other government accounts, the money's door is on the government side whatever happens with appointments. ARKO's autonomy is tied to government in two places, its funding and its chain of command. The reform plan and the bill reported in support of it do not address this.
+Fourth, the arm's-length principle stands only if a financial base supports it. While 75.1% of ARKO's income is from other government accounts, the money's door is on the government side whatever happens with appointments. ARKO's autonomy is tied to government in two places, its funding and its chain of command. The reform plan and the bill reported in support of it do not address this.
 
-Fifth, the cycle and review of plans. The culture promotion plan lapsed for three years and the content industry plan for seven, yet nothing visible enforces the cycle. Extending the Library Development Plan's practice of publishing task-by-task implementation in numbers to other statutory plans would let one ask both whether a plan stands and whether it was carried out.
+Fifth, a plan needs its cycle and its review to go together. The culture promotion plan lapsed for three years and the content industry plan for seven, yet nothing visible enforces the cycle. Extending the Library Development Plan's practice of publishing task-by-task implementation in numbers to other statutory plans would let one ask both whether a plan stands and whether it was carried out.
 
-Sixth, the regions. Gwangju's national subsidies fell 59% in three years and 76.7% of the grants went to the capital area. Reviving programmes under a local-matching condition means that places with weak finances drop out first. Gwangju is also where the Asia culture city projects run at 32% execution. Requests to raise the subsidy rate and requests to raise execution have to go together.
+Sixth, the regions are the first to be caught at the threshold of local matching. Gwangju's national subsidies fell 59% in three years and 76.7% of the grants went to the capital area. Reviving programmes under a local-matching condition means that places with weak finances drop out first. Gwangju is also where the Asia culture city projects run at 32% execution. Requests to raise the subsidy rate and requests to raise execution have to go together.
 
 ## X. Conclusion and limits
 
