@@ -15,6 +15,10 @@ W = 600
 
 # slug -> forms of its bar figures, in order of appearance (same order in ko and en)
 FORMS = {
+    # 12/12 new pieces (keep = leave the writer's bars as they are)
+    'taste-part1': ['dot', 'line', 'keep'],
+    'taste-part3': ['columns', 'dot'],
+    'ip-state-obsession': ['treemap', 'stack', 'dot', 'columns', 'keep'],
     'digital-transition': ['slope', 'line', 'slope', 'waffle', 'dot'],
     'archetypes-zeitgeist-ai': ['dumbbell', 'line', 'matrix', 'dot', 'timeline'],
     'indie-distribution': ['squares', 'ring', 'dot', 'slope', 'columns', 'slope', 'columns'],
@@ -254,8 +258,13 @@ def f_treemap(rows, uid):
     split(items, 0, 0, W, H)
     fills = [O, K, '#fff', f'url(#hx{uid})']
     out = []; small = []
+    anyhi = any(r['hi'] for r, *_ in rects); j = 0
     for i, (r, x, y, w, h) in enumerate(rects):
-        f = fills[min(i, 3)]
+        if anyhi:  # the article's highlighted value takes the spot colour, the rest go black, white, hatched
+            if r['hi']: f = O
+            else: f = fills[1 + min(j, 2)]; j += 1
+        else:
+            f = fills[min(i, 3)]
         out.append(f'<rect x="{x + 1:.1f}" y="{y + 1:.1f}" width="{max(w - 2, 0):.1f}" height="{max(h - 2, 0):.1f}" fill="{f}" stroke="{K}" stroke-width="1"/>')
         c = '#fff' if f in (K, O) else K
         if w > 92 and h > 36:
