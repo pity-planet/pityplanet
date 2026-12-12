@@ -364,3 +364,8 @@ html[data-fs=l][lang=en] .art-text{font-size:22px}
 .summary .sh{font-family:'MagPx','MagKR',sans-serif;font-size:12px;line-height:1;margin:0 0 12px;display:inline-block;background:var(--k);color:var(--p);padding:4px 8px;-webkit-text-stroke:0}
 .summary .sb{margin:0 0 1.2em;font-size:1.02em;line-height:1.85;text-align:left;font-weight:500}
 @media print{.summary{break-inside:avoid}}
+
+/* editor's pull quote */
+.art-text figure.pull{margin:0 0 2.2em;padding:18px 0 14px;border-top:2px solid var(--k);border-bottom:1px solid var(--k)}
+.art-text figure.pull blockquote{margin:0;padding:0;border:0;font-family:'MagPx','MagKR',sans-serif;font-size:20px;line-height:1.55;font-weight:700}
+.art-text figure.pull figcaption{margin-top:10px;font-family:'MagPx','MagKR',sans-serif;font-size:12px;color:var(--m)}
