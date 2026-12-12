@@ -397,7 +397,7 @@ date: 2026-12-12
 
 숏폼은 발견의 힘이 크다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다.[^49] 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
 
-한계도 있다. 차트 상위의 이름은 활동 기간이 긴 팀으로 보인다. 신인이 처음 발견되는 경로는 따로 봐야 하며 이는 확인하지 않은 추정이다. 숏폼에는 곡이 짧아지고 서사가 줄어든다는 비판이 따라붙는다. 모리스의 논의를 따르면 추천 체계는 취향을 읽는 중개자이며, 팀을 고르는 기준이 사람의 안목에서 데이터로 옮겨 간다.[^15] 이 경우 온스테이지가 하던 공개적인 선택과 달리 선택의 기준이 외부에 보이지 않는다.
+한계도 있다. 차트 상위의 이름은 활동 기간이 긴 팀으로 보인다. 신인이 처음 발견되는 경로는 따로 봐야 하며 이는 확인하지 않은 추정이다. 숏폼에는 곡이 짧아지고 서사가 줄어든다는 비판이 따라붙는다. 모리스의 논의를 따르면 추천 체계는 취향을 읽는 중개자이며, 팀을 고르는 기준이 사람의 안목에서 데이터로 옮겨 간다.[^15] 이 경우 온스테이지가 하던 공개적인 선택과 달리 선택의 기준이 외부에 보이지 않는다. 플랫폼이 사람 편집자와 알고리즘을 섞어 운영한다는 보니니와 간디니의 분석을 따르면, 온스테이지처럼 이름을 걸고 고르는 선택은 플랫폼 안에서 사람의 몫과 데이터의 몫이 가려지지 않는 선택으로 바뀔 수 있다고 추정한다.
 
 ### 5. 인공지능 음악
 
@@ -942,7 +942,7 @@ This issue connects to the income structure of indie musicians. In the UK study,
 
 Short video has great power of discovery. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth.[^49] Such cases show that indie music can meet overseas audiences.
 
-There are limits. The names at the top of the chart seem to be acts with long careers. How a newcomer is first discovered must be looked at separately, and this is an estimate. Short video draws the criticism that songs get shorter and narrative thins out. Following Morris, a recommendation system is an intermediary that reads taste, and the criterion for picking acts moves from human judgment to data.[^15] Unlike the public choosing Onstage did, the criterion of choice is then not visible from outside.
+There are limits. The names at the top of the chart seem to be acts with long careers. How a newcomer is first discovered must be looked at separately, and this is an estimate. Short video draws the criticism that songs get shorter and narrative thins out. Following Morris, a recommendation system is an intermediary that reads taste, and the criterion for picking acts moves from human judgment to data.[^15] Unlike the public choosing Onstage did, the criterion of choice is then not visible from outside. If, as Bonini and Gandini analyze, platforms run on a mix of human editors and algorithms, a choice made under a name, as at Onstage, may become a choice in which the human share and the data share cannot be told apart; this is an estimate.
 
 ### 5. AI music
 
