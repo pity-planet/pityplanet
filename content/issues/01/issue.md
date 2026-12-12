@@ -10,10 +10,10 @@ date_full_en: November 2026
 date_full_ko: 2026년 11월
 color: #EB4A2D
 cover_text: light
-lede_en: With devices that summarize our days and tools that generate on demand now the default, this issue reads what changed in affect, creative grammar, music labels and personal sites, through philosophy, culture, film and music reviews, and internet culture.
-lede_ko: 하루와 한 해를 요약해 주는 장치와 생성 도구가 기본값이 된 때에, 감정과 창작 문법, 곡의 표시와 개인 사이트가 어떻게 달라졌는지를 철학, 문화, 영상·음악 평론, 인터넷 문화로 읽는다.
-desc_en: Issue 01, Once the Way of Making Changed. Philosophy, creative grammar, film and music reviews, internet culture.
-desc_ko: 1호 「만드는 방식이 바뀐 뒤」. 철학, 창작 문법, 영상·음악 평론, 인터넷 문화.
+lede_en: Now that summarizing, recommending and generating have become the algorithm's defaults, this issue reads what changed in affect, creative grammar, taste and personality types, music labels and personal sites, through philosophy, culture, reviews and internet culture.
+lede_ko: 요약하고 추천하고 생성하는 일이 알고리즘의 기본값이 된 때에, 감정과 창작 문법, 취향과 성격 유형, 곡의 표시와 개인 사이트가 어떻게 달라졌는지를 철학, 문화, 평론, 인터넷 문화로 읽는다.
+desc_en: Issue 01, Whims of the Age. Philosophy, creative grammar, taste, reviews, internet culture.
+desc_ko: 1호 「시대의 변덕」. 철학, 창작 문법, 취향, 평론, 인터넷 문화.
 line_철학: 감정, 원형 같은 오래된 개념을 오늘의 자료로 읽은 글.
 line_문화: 공연, 음악, 창작이 만들어지고 유통되는 방식을 다룬 글.
 line_인터넷문화: 웹에서 퍼지고 사라지는 것들을 다룬 글.

@@ -10,10 +10,10 @@ date_full_en: December 2026
 date_full_ko: 2026년 12월
 color: #EB4A2D
 cover_text: light
-lede_en: Following a closed channel, migrating communities and vanishing web pages through distribution, markets, venues and records, the issue ends in a philosophy of the day piled up as record.
-lede_ko: 한 창구가 닫히고 커뮤니티가 옮겨 가고 웹 페이지가 사라지는 일을 유통, 시장, 장소, 기록의 문제로 따라가며, 하루를 기록으로 쌓는 철학까지 잇는다.
-desc_en: Issue 02, After the Window Closed. Distribution, markets, venues, records.
-desc_ko: 2호 「창구가 닫힌 뒤」. 유통, 시장, 장소, 기록.
+lede_en: Following closed services, migrating communities and vanishing web pages through distribution, markets, venues and records, the issue reaches the places where taste is displayed and a philosophy of the day piled up as record.
+lede_ko: 서비스가 닫히고 커뮤니티가 옮겨 가고 웹 페이지가 사라지는 일을 유통, 시장, 장소, 기록의 문제로 따라가며, 취향이 진열되는 자리와 하루를 기록으로 쌓는 철학까지 잇는다.
+desc_en: Issue 02, Digital Archive Moving Day. Distribution, markets, venues, records, taste.
+desc_ko: 2호 「디지털 아카이브 이삿짐」. 유통, 시장, 장소, 기록, 취향.
 line_철학: 감정, 원형 같은 오래된 개념을 오늘의 자료로 읽은 글.
 line_문화: 공연, 음악, 창작이 만들어지고 유통되는 방식을 다룬 글.
 line_인터넷문화: 웹에서 퍼지고 사라지는 것들을 다룬 글.
