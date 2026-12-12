@@ -603,6 +603,7 @@ def notes(h, lang):
         parts = items.split('</li>')
         parts = [p + (f' <a class="fnb" href="#fnr-{lang}-{j}-1" aria-label="본문으로">↑</a>' if (p.strip() and str(j) in seen) else '') for j, p in enumerate(parts, 1)]
         h = h[:m.start(3)] + '</li>'.join(parts) + h[m.end(3):]
+        h = h[:m.start(2)] + '<ol class="refs">' + h[m.end(2):]
     return h
 
 

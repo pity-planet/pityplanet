@@ -36,6 +36,9 @@ def plate(a):
 
 
 CSS = '''
+.art-text ol.refl{font-size:.8em;line-height:1.7}
+.art-text ol.refl li{margin-bottom:.5em;overflow-wrap:anywhere}
+.art-text ol.refl .fnb{font-size:.9em}
 .cl{font-family:'MagPx',Galmuri11,monospace;font-weight:700;letter-spacing:0}
 .cl i{color:#FF3D00;font-style:normal}
 .cat-h small,.catchip small{font:400 .72em/1 'MagKR',sans-serif;margin-left:.7em;color:#555}
