@@ -522,13 +522,30 @@ def level():
 
 
 
+# ------------------------------------------------------------------ 71 grammar of AI creation 2
+def drift():
+    """The rule-breaking grammar that becomes the rule: a field of identical strokes, one stroke breaks it, the next rows follow it."""
+    rnd = random.Random(71)
+    W, H = 40, 12
+    cells = [(r, c) for r in range(H) for c in range(W)]
+    rnd.shuffle(cells)
+    rank = {rc: i for i, rc in enumerate(cells)}
+    cv = Cv(W + 2, H)
+    for r in range(H):
+        share = (r / (H - 1)) ** 1.6
+        for c in range(W):
+            broke = (rank[(r, c)] / len(cells)) < share * .98 + (.004 if r == 1 else 0) or (r == 1 and c == 17)
+            cv.put(c, r, '/' if broke else '|', HI if broke else '')
+    return cv.pre('dft')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
     'living-without-story': flatday, 'apple-industrial-design': slabs, 'indie-distribution': rig,
     'lee-government-culture-policy': steps, 'ip-state-obsession': chain, 'korean-arts-market': ticket,
     'mz-generation-jeonnam-gwangju': flap, 'streaming-payouts': splitbar, 'venue-year': seats,
-    'grammar-ai-creation': tiles, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
+    'grammar-ai-creation': tiles, 'grammar-ai-creation-2': drift, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
 
@@ -568,6 +585,8 @@ CAP = {
                    '그림: 한 해의 좌석 배치도. 2025년 공연 하나에 표시 하나, 한 달이 한 줄이다. @ 기획 33, o 시립예술단 78, # 대관 138.'),
     'grammar-ai-creation': ('Drawing: the ten arts of table 1 as element tiles. The symbols are drawn for the picture. The seventh art, film, is orange.',
                             '그림: 표 1의 열 가지 예술을 원소 칸처럼 늘어놓았다. 기호는 그림을 위해 붙였다. 제7예술인 영화가 주황이다.'),
+    'grammar-ai-creation-2': ('Drawing: a field of identical strokes. One breaks the pattern, then more follow, until the broken stroke is the pattern (section 8.5, a grammar that breaks the rules becomes the rule).',
+                              '그림: 같은 획이 늘어선 판. 하나가 어긋나고, 아래로 갈수록 따르는 획이 늘어 마침내 어긋난 획이 판 전체의 모양이 된다. Ⅷ장 5절 「규칙을 어긴 문법이 규칙이 된다」를 그렸다.'),
     'ai-era-institutions': ('Drawing: a temple front with ten columns, one for each project of the proposal (2027 to 2030). The pediment carries the three words of chapter V: memory, judgment, meeting.',
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
