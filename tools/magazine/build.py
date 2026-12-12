@@ -452,7 +452,7 @@ CATS = json.load(open(os.path.join(HERE, 'categories.json'), encoding='utf-8'))
 
 
 def cat_of(fm):
-    k = fm.get('category') or ''
+    k = fm.get('category') or ({'소개': 'play', '헛소리': 'nonsense'}.get(fm.get('section', '')) if not fm.get('category_ko') and not fm.get('topic') else '') or ''
     for c in CATS:
         if k == c['slug'] or k == c['ko'] or (not k and (fm.get('category_ko') == c['ko'] or fm.get('topic') == c['ko'])): return c
     return None
