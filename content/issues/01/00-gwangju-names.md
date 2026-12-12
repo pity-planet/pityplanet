@@ -12,7 +12,7 @@ kind: article
 topic: 기획기사
 category_ko: 기획기사
 category_en: Special Report
-order: 14
+order: 12
 author: 에디터 @yhk
 summary_ko: 2026년 7월 1일 시행된 특별법은 전라남도와 광주광역시를 폐지하고 전남광주통합특별시를 설치했다(제7조). 구·군의 이름과 구역은 그대로 두었고(제9조), 5·18 관련 법률을 포함해 열다섯 건의 법률에서 '광주광역시'와 '전라남도'를 부칙으로 고쳐 썼다(부칙 제16조). 이 글은 법 원문과 보도로 무엇이 사라지고 무엇이 남았는지를 가려 적고, 데리다의 흔적, 아카이브, 유령 개념으로 읽는다. 이름은 한꺼번에 사라지지 않았다. 법은 옛 이름의 서류를 새 이름의 서류로 '본다'고 정했고, 길 위의 표지판에는 석 달 뒤에도 '전라남도'가 남았다. 같은 법 제5조 ⑤는 사라진 광주광역시의 역사적 가치를 이어 가라고 명령한다.
 summary_en: The special act that took effect on 1 July 2026 abolished Jeollanam-do and Gwangju Metropolitan City and created the Jeonnam-Gwangju Special City (Article 7). It kept the names and boundaries of every district and county (Article 9), and its addenda rewrote "Gwangju Metropolitan City" and "Jeollanam-do" in fifteen other laws, including laws on the May 18 uprising (Addenda Article 16). This essay sorts what vanished from what stayed, using the statute and news reports, and reads it through Derrida's trace, archive and spectre. The names did not vanish at once. The law says old-name documents are to be "deemed" new-name documents, and three months later a road sign still read "Jeollanam-do". Article 5, paragraph 5 orders the new city to carry on the historical value of the abolished Gwangju.
