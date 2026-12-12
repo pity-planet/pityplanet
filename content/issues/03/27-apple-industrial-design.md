@@ -176,7 +176,7 @@ draft: true
 
 2026년 2월 20일 맥루머스(MacRumors)는 디 인포메이션(The Information)의 보도를 전했다. 첫 기기는 카메라와 얼굴 인식을 갖춘 스마트 스피커일 수 있고, 가격은 200~300달러, 출시는 2027년 2월 이전에는 어렵다는 내용이었다. 스마트 램프와 스마트 안경은 2028년 이후로 검토되며, 아이브가 거의 모든 디자인 결정의 최종 판단을 내리고 행키가 산업디자인을 이끈다고 이 보도는 전했다. LoveFrom은 OpenAI와 별개로 하드웨어 디자인을 제공하고 제작은 OpenAI의 엔지니어가 맡는다.[^32] 2026년 2월 10일에는 OpenAI의 피터 웰린더(Peter Welinder)의 법원 제출 문서가 보도되었다. 기기가 2027년 2월 말 이전에는 고객에게 출하되지 않으며, 'io'라는 이름을 쓰지 않기로 했다는 내용이다. 이름 문제는 보청기 스타트업 iyO가 제기한 상표 분쟁에서 비롯했다.[^3] 아이브 쪽 대변인은 이 주장을 '전혀 근거 없다'고 했지만, 두 사람은 2025년 말 항소에서 졌다.[^3]
 
-아이브의 외부 작업은 이 기기에 그치지 않는다. 위키백과는 2026년 2월 페라리 루체(Luce)의 실내 공개, 3월 크리스티 경매장의 연단 재디자인, 같은 해 5월 완성차 공개를 그의 이력에 기록한다.[^8] 이 글이 쓰인 2026년 12월 현재, 보도에 따르면 OpenAI는 기기의 이름과 가격, 출시일을 공식 발표하지 않았다.
+아이브의 외부 작업은 이 기기에 그치지 않는다. 위키백과는 2026년 2월 페라리 루체(Luce)의 실내 공개, 3월 크리스티 경매장의 연단 재디자인, 같은 해 5월 완성차 공개를 그의 이력에 기록한다.[^8] 2026년 10월까지의 보도에서 OpenAI는 기기의 이름과 가격, 출시일을 공식 발표하지 않았다.
 
 이 기기가 애플 디자인의 연장인지는 아직 판단할 수 없다. 이유는 둘이다. 첫째, 기기는 화면이 없고 카메라와 마이크로 환경을 읽는 장치라고 전해져, 형태의 문제가 소리와 시선, 상시 켜짐의 문제로 옮겨 간다.[^32] 둘째, 제작은 애플 출신 엔지니어와 OpenAI 엔지니어가 맡으므로, 공급망과 마감의 기준이 애플과 같을지는 알 수 없다. 보도에 OpenAI 직원들이 LoveFrom의 비밀주의와 느린 디자인 수정에 불만을 제기했다는 내용이 있다는 점은, 아이브의 작업 방식이 새 조직에서 마찰을 일으킬 수 있음을 시사한다.[^32]
 
@@ -400,7 +400,7 @@ On May 21, 2025, OpenAI posted a joint letter from Sam Altman and Ive. Ive and L
 
 On February 20, 2026, MacRumors relayed a report from *The Information*. The first device might be a smart speaker with a camera and face recognition, priced at $200 to $300, and not out before February 2027. A smart lamp and smart glasses were being explored for 2028 or later, the report said, with Ive making the final call on almost all design decisions and Hankey leading industrial design. LoveFrom supplies hardware designs separately from OpenAI, and OpenAI's engineers build the products.[^32] On February 10, 2026, a court filing by OpenAI's Peter Welinder was reported. The device would not ship to customers before the end of February 2027, and OpenAI had decided not to use the name "io." The name question arose from a trademark dispute brought by the hearing-aid startup iyO.[^3] Ive's spokesperson called the claim utterly baseless, but the two sides lost an appeal at the end of 2025.[^3]
 
-Ive's outside work is not limited to this device. Wikipedia records the reveal of the Ferrari Luce interior in February 2026, a redesigned rostrum for Christie's in March and the finished car in May.[^8] As of December 2026, by press accounts, OpenAI had not officially announced the device's name, price or release date.
+Ive's outside work is not limited to this device. Wikipedia records the reveal of the Ferrari Luce interior in February 2026, a redesigned rostrum for Christie's in March and the finished car in May.[^8] In press accounts through October 2026, OpenAI had not officially announced the device's name, price or release date.
 
 Whether this device extends Apple design cannot yet be judged, for two reasons. First, the device is reported to have no screen and to read its surroundings through a camera and microphone, so the question of form moves to sound, gaze and always-on operation.[^32] Second, the products are built by engineers from Apple and OpenAI, so it is unknown whether supply chain and finish standards will match Apple's. Reports that OpenAI staff complained about LoveFrom's secrecy and slow design revisions suggest that Ive's way of working may cause friction in a new organization.[^32]
 
