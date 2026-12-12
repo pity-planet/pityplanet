@@ -34,3 +34,18 @@
 .art-text .ko>p+p,.art-text .en>p+p{text-indent:1em}
 .art-text .ko>p.src+p,.art-text .en>p.src+p,.art-text p.kw+p,.art-text p.tcap+p{text-indent:0}
 .art-text p.src,.art-text p.tcap,.art-text p.kw{text-indent:0}
+/* card rhythm: compact chapter turns (no full-screen card) */
+.art-text h2.ch.compact{margin:2.6em 0 .9em;padding-top:12px;border-top:1px solid var(--k)}
+.art-text h2.ch.compact .num{display:inline-block;background:none;color:var(--a);padding:0;margin:0 12px 0 0;font-size:22px;vertical-align:baseline}
+.art-text h2.ch.compact .cht{font-size:clamp(20px,2.4vw,26px)}
+/* term box: low, a thin orange rule; on wide screens it sits in the free column beside the text */
+.art-text aside.term{margin:1.2em 0;padding:2px 0 2px 14px;border:0;border-left:2px solid var(--a);font-size:.9em;line-height:1.7}
+.art-text aside.term b{display:inline;margin-right:8px;font-size:12px}
+@media(min-width:1100px){
+  .art-text h2.ch.compact{margin:72px 0 28px -236px;display:grid;grid-template-columns:196px minmax(0,1fr);column-gap:40px;align-items:baseline;max-width:none;border-top:0;padding-top:0}
+  .art-text h2.ch.compact .num{font-size:40px;margin:0;line-height:1;font-family:"MagUnb",sans-serif;font-weight:700;letter-spacing:-.04em;border-top:1px solid var(--k);padding-top:10px}
+  .art-text h2.ch.compact .cht{border-top:1px solid var(--k);padding-top:12px}
+}
+@media(min-width:1400px){
+  .art-text aside.term{float:right;clear:right;width:190px;margin:.3em -230px 1.2em 0;font-size:.84em}
+}
