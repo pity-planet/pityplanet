@@ -24,6 +24,10 @@ date: 2026-12-12
 
 질문의 배경에는 숫자가 있다. 한국콘텐츠진흥원의 2024년 조사를 인용한 보도에 따르면 오프라인 공연 가운데 라이브 클럽 등 인디 공연을 본 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔다. 같은 시기 공연 시장은 커졌다. 2025년 티켓 판매액은 1조 7,326억 원으로 역대 최대였다. 시장은 자랐는데 인디 공연장은 줄었다. 이 간격이 어디서 생기는지 보는 것이 이 연구의 목적이다.
 
+이 간격을 읽는 방법은 하나가 아니다. 첫째는 수요가 줄었다는 해석이다. 영상과 스트리밍이 편해지면서 공연장까지 갈 이유가 줄었다는 것이다. 둘째는 공급이 줄었다는 해석이다. 클럽이 문을 닫고 영업이 불안해지면서 갈 곳 자체가 사라졌다는 것이다. 셋째는 관객이 대형 공연으로 옮겨 갔다는 해석이다. 2025년 대중음악 티켓 판매액은 29.0% 늘었고 보도는 그 이유로 1만 석 이상 공연을 꼽았다.
+
+세 해석은 서로 부딪히지 않는다. 셋이 함께 맞을 수도 있다. 이 연구는 어느 하나를 증명하지 못한다. 대신 온스테이지가 이 세 흐름 사이에서 어떤 자리에 있었는지를 본다. 온스테이지는 청중이 인디 팀을 처음 알게 되는 입구 가운데 하나였다. 입구가 닫혔을 때 무엇이 달라졌는지가 이 연구의 관심이다.
+
 ### 2. 연구 질문
 
 중심 질문은 다음과 같다.
@@ -40,7 +44,7 @@ date: 2026-12-12
 
 이 연구는 문헌 연구다. 범위는 한국 인디 음악의 영상 유통과 현장 공연 유통이다. 음원 정산은 다루지 않는다. 자료는 다섯 갈래다. 온스테이지의 종료와 10주년 보도, 한국콘텐츠진흥원 이용자 조사 보도, 예술인 실태조사 보도, 공연예술통합전산망(KOPIS) 결산 보도, 문화체육관광부 예산안과 현장 간담회 보도다. 여기에 NPR 타이니 데스크, KEXP, 오디오트리, 컬러스 사례를 더했다.
 
-한계를 먼저 밝힌다. 조사 보고서 원문은 대부분 열어 보지 못하고 보도에서 인용했다. 해당 위치에 그렇게 적었다. 온스테이지의 제작비, 출연자 선정 기준, 출연료는 공개된 자료에서 찾지 못했다. 인디만 따로 집계한 공연 매출도 찾지 못했다. 찾지 못한 것은 비워 두고, 추정은 추정이라고 적었다.
+한계를 먼저 밝힌다. 조사 보고서 원문은 대부분 열어 보지 못하고 보도에서 인용했다. 해당 위치에 그렇게 적었다. 온스테이지의 제작비, 출연자 선정 기준, 출연료는 공개된 자료에서 찾지 못했다. 인디만 따로 집계한 공연 매출도 찾지 못했다. 찾지 못한 것은 비워 두고, 추정은 추정이라고 적었다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 확인한 사실은 출처를 달고, 그것을 이어 붙인 추론과 반대 해석은 추정이라고 밝힌다.
 
 ## Ⅱ. 분석 틀
 
@@ -68,6 +72,12 @@ date: 2026-12-12
 | 공공·재단 | 예산, 기부 | 대관료, 출연료, 영상 제작 | 정책 성과 |
 
 표에서 보듯 돈은 현장에 모이고 노출은 영상과 스트리밍에 모인다. 두 곳을 잇는 장치는 공통으로 없다.
+
+### 3. 비대칭이 뜻하는 것
+
+표 1에서 읽히는 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 재단이 종료 사유로 든 말도 이 점과 맞닿아 있다. 누구나 쉽게 영상을 만들 수 있게 되었다는 것이다. 그러나 공연을 여는 비용은 그대로다. 임대료와 인건비, 음향 장비는 영상 앱이 대신해 주지 않는다. 한국음악레이블산업협회 회장이 공연장 감소와 인건비 상승을 어려움의 이유로 든 것도 이 맥락이다. 발견은 싸지고 현장은 비싸진 셈이다. 청중이 싼 쪽에 머물고 비싼 쪽으로 잘 건너오지 않는 것은 자연스러운 결과일 수 있다. 이것은 필자의 해석이다.
+
+반대 해석도 가능하다. 영상은 처음부터 공연으로 이끄는 홍보 수단이므로 영상 자체에서 돈이 오가지 않는 것은 결함이 아니라는 입장이다. 이 입장을 받아들이면 문제는 다른 곳으로 옮겨 간다. 홍보가 공연 관객으로 돌아오는지를 아무도 재지 않는다는 점이다. 온스테이지는 누적 조회 2억 회라는 숫자를 내놓았다. 공연 예매나 관람과 이은 수치는 공개된 자료에서 찾지 못했다. 재지 않으면 효과가 있었다고도 없었다고도 말할 수 없다. 이 연구가 영상과 예매의 연결을 제안의 첫머리에 두는 까닭이다.
 
 ## Ⅲ. 공연 현장
 
@@ -137,6 +147,18 @@ date: 2026-12-12
 <p class="src">자료: 한국콘텐츠진흥원, 2024 음악 이용자 조사. 뉴스저널리즘(2025.2.27) 보도 인용. 막대 길이는 30%를 끝으로 한다.</p>
 </figure>
 
+### 5. 현장의 변화를 읽는 법
+
+라이브 클럽이 일반음식점으로 등록되어 있다는 사실에서 몇 가지가 따라 나온다. 손님이 춤을 출 수 없으므로 관객이 몸을 움직이는 공연은 영업정지의 위험을 진다. 공연장으로 등록하려면 연 90일 이상 공연해야 하는데 소규모 클럽에는 무겁다. 유흥주점으로 가면 추가 세금이 붙는다. 어느 쪽도 맞지 않으니 클럽은 음식점의 틀 안에서 공연을 한다. 오방가르드 사례처럼 한 번의 처분이 영업을 두 달 멈출 수 있다면 클럽이 시설에 투자하기는 어렵다. 간담회 참석자들이 법적 지위가 시설 투자와 신진 발굴을 막는다고 말한 것도 같은 이야기다. 투자가 줄면 음향과 무대의 질이 오르기 어렵고, 관객이 일부러 찾아갈 이유도 줄어든다. 이 연쇄는 확인된 발언을 이은 추론이며 검증된 인과는 아니다.
+
+카운팅 정산은 두 입장으로 갈린다. 공연장 쪽 논리는 팀마다 티켓 파워가 다르니 똑같이 나누는 것이 공정한지 알 수 없다는 것이다. 이 논리에는 일리가 있다. 균등 분배를 하면 관객을 모으려는 노력이 줄어든다고 볼 수 있다. 뮤지션 쪽은 미리 알리지 않고 0원을 받았다는 점을 문제 삼는다. 두 입장이 부딪히는 곳은 방식보다 고지다. 방식을 알고 들어간 팀은 위험을 스스로 선택한 것이기 때문이다. 한겨레 기사가 제안한 최소 출연료 보장은 두 입장을 함께 받아들이는 길이다. 다만 최소 출연료를 누가 내는지가 남는다. 클럽이 내면 적자가 커지고, 지원금이 내면 라이브클럽데이처럼 외부 재원이 필요하다.
+
+예술인 조사의 숫자는 높게도 낮게도 읽힌다. 75.7%가 월 100만 원 미만이라는 값은 낮은 소득을 보여 준다. 그런데 평균 소득은 3년 전 조사의 695만 원에서 1,055만 원으로 올랐다. 보도는 직전 조사가 코로나19로 활동이 막힌 시기였다고 설명한다. 그래서 형편이 나아지고 있다고 읽을 수도 있고, 회복한 뒤에도 여전히 낮다고 읽을 수도 있다. 필자는 뒤쪽에 무게를 두지만 대중음악 분야 수치를 확인하지 못했으므로 인디 뮤지션이 예술인 평균보다 낮다고 단정하지는 않는다.
+
+시장 성장과 소극장의 관람 비율 하락은 두 갈래로 해석된다. 한 해석은 관객과 돈이 대형 공연으로 옮겨 갔다는 것이다. 시간과 지출에는 한도가 있어서 큰 공연에 쓰면 작은 공연에 쓸 몫이 줄어든다. 다른 해석은 시장이 커지면 공연 문화가 넓어져 소극장에도 관객이 늘어난다는 것이다. 2025년 자료에서 뒤의 해석을 받쳐 주는 인디 수치는 찾지 못했다. 또 하나 따져 볼 점이 있다. 2022년은 코로나19 방역이 풀린 직후였다. 그때 공연 관람이 한꺼번에 늘어 27.5%가 높게 나왔다면 15.4%로의 하락은 평소 수준으로의 복귀일 수 있다. 이것은 필자의 추정이고 조사 원문의 응답 구성을 봐야 가릴 수 있다.
+
+이용 수단 비율은 복수 응답이라 합이 100%를 넘는다. 영상과 공연을 둘 다 이용하는 사람이 있다는 뜻이다. 그러므로 영상 이용률이 높고 공연 이용률이 낮다는 사실만으로 영상이 공연을 대체한다고 말할 수 없다. 영상을 보고 공연을 찾는 사람이 일부 있을 수 있고, 두 집단이 서로 다른 사람일 수도 있다. 이 구분이 이 연구에서 가장 크게 비어 있는 부분이다.
+
 ## Ⅳ. 온스테이지
 
 ### 1. 운영 방식
@@ -184,6 +206,14 @@ date: 2026-12-12
 
 재단은 13년 사이 라이브 영상 플랫폼이 여럿 생겼고 누구나 쉽게 영상을 만들어 팬과 직접 만날 수 있게 되었다고 밝혔다. 다른 보도는 유튜브의 성장을 이유로 들며 재단이 숨은 음악을 지원하는 소임을 다했다고 설명했다고 전한다. 같은 보도는 재단이 새 사업을 검토 중이라고 적었다.
 
+### 5. 온스테이지를 어떻게 평가할 것인가
+
+온스테이지의 힘은 규칙성에서 나왔다고 필자는 본다. 매주 한 팀이라는 약속은 팬이 습관으로 찾아올 이유가 되었다. 출연하는 팀에게는 선택받았다는 신호가 되었다. 13년 동안 이 약속이 지켜졌고, 650여 팀이라는 수는 그 결과다. 규칙성에는 한계도 있다. 650팀을 13년으로 나누면 한 해 50팀 안팎이다. 인디 뮤지션이 3,168팀이라는 집계와 견주면 선택에서 빠진 팀이 훨씬 많다. 온스테이지는 재단이 고른 일부를 비추는 창이었다. 인디 전체를 비춘 것으로 보기는 어렵다.
+
+공개된 자료에서 제작비를 찾지 못한 것이 이 평가의 가장 큰 약점이다. 비영리 재단 사업이어서 수익 없이도 13년을 이어 갔을 것이다. 재단 예산에 기대는 구조는 안정적이지만 재단의 방침이 바뀌면 끝난다. 실제로 그렇게 끝났다. 다만 종료의 이유가 재단 내부 사정이었는지는 확인할 수 없다. 재단은 환경 변화를 이유로 들었고, 보도는 재단이 새 사업을 검토 중이라고만 전했다.
+
+재단의 설명대로 영상을 만들기는 쉬워졌다. 그러나 이 설명은 제작 쪽 이야기다. 누가 만든 영상을 누가 보게 되는지는 다른 문제다. 영상이 많아질수록 어떤 영상을 믿고 볼지 고르기 어려워진다. 이 점에서 큐레이션의 수요는 오히려 커졌을 수 있다. 반대로 읽는 사람도 있을 것이다. 추천 알고리즘이 개인에게 맞는 영상을 찾아 주니 사람의 큐레이션이 필요 없어졌다는 해석이다. 두 해석 모두 가능하다. 가리려면 신인이 어떤 경로로 발견되는지 조사해야 하는데 공개된 조사를 찾지 못했다.
+
 ## Ⅴ. 해외 사례
 
 ### 1. 채널 비교
@@ -206,6 +236,12 @@ date: 2026-12-12
 세션 영상이 아티스트에게 도움이 되는지를 본 자료는 적다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다. 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다.
 
 온스테이지는 구조상 타이니 데스크나 KEXP처럼 공익 기관이 운영하는 쪽에 가까웠다. 이런 기관이 닫히면 영리 채널이 대신 들어서지만 영리 채널은 조회가 나오는 팀을 고르는 경향이 있다. 이 부분은 필자의 추정이다.
+
+### 3. 해외 사례에서 읽을 점
+
+세 가지를 읽을 수 있다. 첫째, 이 채널들은 한 공간과 한 형식을 되풀이한다. 타이니 데스크는 사무실 책상 앞을, 컬러스는 단출한 방을, 온스테이지는 한 번에 찍는 원테이크를 택했다. 되풀이되는 형식이 채널의 얼굴이 된다. 둘째, 돈의 출처가 다르다. 공영 방송, 청취자 후원, 광고와 판매 수익이 각각 재원이다. 온스테이지의 재원은 기업 재단이었다. 기업 재단의 후원은 그 기업의 결정에 좌우된다. 청취자 후원이나 공영 구조에는 다른 위험이 있다. 셋째, 효과는 팀마다 다르다. 차트메트릭의 결과는 같은 형식의 채널이라도 영향이 크게 달랐음을 보여 준다.
+
+이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다. 다만 이 한 가지 자료로 단정하기는 어렵다.
 
 ## Ⅵ. 종료 뒤의 변화
 
@@ -276,31 +312,45 @@ date: 2026-12-12
 | 기록 | 개별 채널 | 공적 보관 체계는 확인하지 못함 |
 | 현장 지원 | 카카오창작재단, 지자체, 문체부 예산 | 라이브 클럽의 법적 지위는 미정 |
 
+### 7. 대체는 충분한가
+
+표 5를 보면 기능은 대부분 누군가 맡고 있다. 문제는 맡는 방식이 다르다는 점이다. 온스테이지는 한 기관이 매주 하나를 고르는 방식이었다. 지금은 공모와 추천과 후원이 각자 따로 돈다. 어느 쪽이 나은지는 단정하기 어렵다. 분산의 장점은 한 곳의 취향에 갇히지 않는다는 데 있다. 단점은 신청한 팀만 볼 수 있는 공모의 성격이다. 마포문화재단 프로그램의 지난해 참여 팀은 376팀이다. 씬디라운지 집계 3,168팀의 약 12%에 해당한다. 두 숫자의 기준이 달라 엄밀한 비교는 아니다. 그래도 지원을 받는 팀과 받지 못하는 팀 사이에 격차가 생길 수 있다는 점은 짚어 둘 만하다. 이 부분은 필자의 추정이다.
+
+라이브클럽데이의 관객 증가는 후원의 효과로 읽을 수 있다. 대관료와 출연료를 지원받아 티켓 가격을 낮게 두고 홍보에 힘을 쏟을 수 있었을 것이다. 그러나 세 가지를 따로 가려야 한다. 코로나19 이후의 회복, 멜론과 이어진 노출, 후원 그 자체가 각각 얼마나 기여했는지는 보도로 알 수 없다. 두 보도의 수치가 조금 다른 점도 비교의 어려움을 보여 준다. 관객 구성 통계가 없어서 새 관객이 늘었는지 같은 관객이 더 자주 왔는지도 모른다. 이 사례는 가능성을 보여 줄 뿐 효과를 증명하지는 못한다.
+
+스트리밍과 숏폼의 발견력은 크다. 카더가든과 한로로가 글로벌 인디 차트 상위에 오른 일은 인디 음악이 해외 청중을 만날 수 있음을 보여 준다. 다만 차트 상위의 이름은 활동 기간이 긴 팀으로 보인다. 신인이 처음 발견되는 길은 따로 봐야 한다. 이 역시 확인하지 않은 추정이다. 숏폼에는 곡이 짧아지고 서사가 줄어든다는 비판이 따라붙는다. 온스테이지가 소개하던 길고 완성된 라이브 한 곡과는 소비되는 방식이 다르다.
+
+예산이 커지는 것은 분명한 변화다. 그러나 쓰임은 아직 정해지지 않았다. 인디음악 허브에 80억 원이 배정되었지만 보도는 무엇을 하는 곳인지 밝히지 않았다. 지역 공연 지원은 20곳에서 70곳으로 늘어난다. 그 70곳이 라이브 클럽 가운데 몇 곳에 해당하는지는 알 수 없다. 예산안은 국회 심의를 거치므로 줄어들 수도 있다. 예산이 곧 기능의 회복은 아니다. 기능을 맡을 주체와 설계가 있어야 한다.
+
 ## Ⅶ. 논의와 제안
 
 ### 1. 영상은 공연으로 이어졌나
 
-온스테이지는 영상 쪽의 가장 큰 인디 창구였다. 같은 기간 인디 공연 관람은 줄었다. 영상이 공연장으로 번졌다면 두 흐름이 반대로 가기 어려웠을 것이라고 추정할 수 있다. 이것은 가설이다. 영상을 본 사람이 공연장에 갔는지 한 이용자 단위로 이은 자료가 없어 검증하지 못했다.
+온스테이지는 영상 쪽의 가장 큰 인디 창구였다. 같은 해들에 인디 공연 관람은 줄었다. 영상이 공연장으로 번졌다면 두 흐름이 반대로 가기 어려웠을 것이라는 추정이 가능하다. 이것은 가설이다. 영상을 본 사람이 공연장에 갔는지를 한 이용자 단위로 이은 자료가 없어서 검증하지 못했다.
 
-그래도 하나는 말할 수 있다. 영상을 보는 비율은 높고 공연을 보는 비율은 낮다. 영상과 공연 사이에는 연결이 필요하다. 라이브클럽데이가 트랙제로와 묶은 것이 그 시도다.
+이 가설은 확인 가능한 형태로 바꿀 수 있다. 영상이 공연으로 이어졌다면 세 가지가 보여야 한다. 하나, 온스테이지에 출연한 팀의 이후 공연 관객이 출연 전보다 늘어야 한다. 둘, 출연 영상의 조회가 많은 팀일수록 늘어난 폭이 커야 한다. 셋, 영상이 올라간 지역과 공연이 많은 지역이 겹쳐야 한다. 세 가지 모두 공개된 자료에서 찾지 못했다. 재단이나 예매 업체가 자료를 갖고 있을 수 있으므로 후속 연구가 접근을 요청할 수 있다.
+
+반대 해석도 짚어 둔다. 영상은 공연을 대신하는 소비가 되었을 수 있다. 집에서 좋은 화질과 음향으로 보는 라이브가 공연장에서 보는 것보다 편하다. 이 경우 영상이 늘수록 공연 관람은 줄 수 있다. 비대면 공연 이용이 줄었다는 조사(7.3% 줄어 21.3%라는 보도)는 이 해석에 단서를 준다. 영상을 대신 소비하는 사람도 팬데믹 뒤에는 줄었기 때문이다. 어느 해석이 맞는지는 이용자 단위의 자료 없이는 가릴 수 없다.
 
 ### 2. 공짜 영상과 값 치르는 공연
 
-온스테이지는 뮤지션에게 영상을 만들어 주고 값을 받지 않았다. 해외 채널 가운데도 타이니 데스크는 같은 방식이다. 영상이 홍보가 된다는 전제가 있다. 그 전제가 맞는지는 차트메트릭의 작은 표본이 보여 주듯 팀마다 다르다. 영상 한 편의 효과가 공연장 관객으로 돌아오는 비율은 공개된 데이터가 없다.
+온스테이지는 뮤지션에게 영상을 만들어 주고 값을 받지 않았다. 해외 채널 가운데 타이니 데스크도 같은 방식으로 알려졌다. 이 방식에는 영상이 홍보가 된다는 전제가 있다. 전제가 맞는지는 팀마다 다르다. 차트메트릭의 작은 표본이 보여 주듯 영상 뒤에 팔로어가 늘어난 팀도 있고 거의 변하지 않은 팀도 있다. 영상 한 편이 공연장 관객으로 돌아오는 비율은 어디에도 공개되어 있지 않다.
+
+공짜 영상의 값은 누가 치르는지도 따져 볼 일이다. 온스테이지에서는 재단이 치렀다. 컬러스에서는 광고가 치르는 것으로 보인다. 라이브클럽데이에서는 후원 재단이 치른다. 어느 경우에도 공연장은 영상 제작 비용도, 영상의 이익도 직접 갖지 않는다. 공연장이 영상 자산을 갖지 못하는 구조가 이어지는 한, 영상이 늘어도 공연장의 형편은 달라지지 않을 수 있다. 이것이 아래 제안 둘째의 출발점이다.
 
 ### 3. 필자의 제안
 
-아래 제안은 이 보고서가 확인한 사실에서 이끌어 낸 것이다. 효과를 검증한 것은 아니다.
+아래 제안은 이 보고서가 확인한 사실에서 이끌어 낸 것이다. 효과를 검증한 것은 아니다. 각 제안에 근거와 예상되는 반론, 확인 방법을 붙였다.
 
-첫째, 영상과 예매를 잇는다. 세션 영상 아래에 가까운 공연의 예매 링크를 붙인다. 영상 조회와 공연 예매를 한 이용자 단위로 세는 방법도 정해야 한다. 이래야 영상이 공연장에 도움이 되는지 처음으로 알 수 있다.
+첫째, 영상과 예매를 잇는다. 세션 영상 아래에 가까운 공연의 예매 링크를 붙이고, 영상 조회와 예매를 한 이용자 단위로 세는 방법을 정한다. 근거는 라이브클럽데이와 트랙제로의 사례다. 온라인 소개와 현장 공연을 묶은 사업에서 관객이 늘었다. 예상되는 반론은 링크를 눌러 실제로 표를 사는 사람이 극히 적을 것이라는 점이다. 맞는 지적이다. 그래서 먼저 재 보아야 한다. 몇 개월 시범으로 클릭과 예매를 세어 보면 영상이 공연장에 얼마나 도움이 되는지 처음으로 숫자로 말할 수 있다.
 
-둘째, 영상 제작을 공연장에 둔다. 온스테이지는 한 스튜디오에서 만들었다. 소극장에 간단한 촬영 설비를 두고 공연을 그대로 담으면 공연장이 영상 자산을 갖는다. 2027년 안의 지역 공연 지원이 70곳으로 늘어나므로 그 예산의 일부를 설비와 촬영에 쓸 수 있는지 검토할 만하다. 이 부분은 예산 담당 부처가 판단할 일이다.
+둘째, 영상 제작을 공연장에 둔다. 온스테이지는 한 스튜디오에서 만들었다. 소극장에 간단한 촬영 설비를 두고 공연을 그대로 담으면 공연장이 영상 자산을 갖게 된다. 근거는 앞 절의 구조 진단이다. 2027년 안에서 지역 공연 지원은 70곳으로 늘어나므로 그 예산의 일부를 설비와 촬영에 쓸 수 있는지 검토할 만하다. 예상되는 반론은 소극장이 촬영과 편집 인력을 감당하기 어렵다는 것이다. 설비를 지원하고 편집을 공동 작업으로 돌리는 방법을 생각할 수 있다. 예산 판단은 소관 부처의 몫이다.
 
-셋째, 정산 기준을 공개한다. 카운팅 공연 논란에서 나온 제안대로 사전 고지와 최소 출연료를 지원 조건에 넣는다. 공적 지원을 받는 공연부터 시작할 수 있다.
+셋째, 정산 기준을 공개한다. 카운팅 공연 논란에서 나온 제안대로 사전 고지와 최소 출연료를 지원 조건에 넣는다. 공적 지원을 받는 공연부터 시작할 수 있다. 근거는 한겨레 보도에서 가장 큰 문제로 꼽힌 사전 미고지다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 최소 출연료를 받치면 부담이 줄어든다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
 
-넷째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 온스테이지 영상이 지금도 모두 재생되는지 이번에 확인하지 못했다. 한 기업의 서비스에 기록을 맡기면 서비스가 닫힐 때 불안하다. 온스테이지가 닫힌 일이 그 예다.
+넷째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 온스테이지 영상이 지금도 모두 재생되는지 이번에 확인하지 못했다. 한 기업의 서비스에 기록을 맡기면 그 서비스가 닫힐 때 불안하다. 온스테이지가 닫힌 일이 그 예다. 예상되는 반론은 보관과 저작권 정리에 비용이 든다는 것이다. 맞다. 그러나 영상 제작 단계에서 보관 조건을 계약에 넣으면 나중의 비용이 줄어든다.
 
-다섯째, 발견의 창구를 다시 만든다. 사람이 고른 한 팀을 매주 소개하는 일은 비용이 크지 않다. 새로 짓는다는 인디음악 허브가 이 일을 맡을 수 있다. 허브의 역할은 아직 공개되지 않았다.
+다섯째, 발견의 창구를 다시 만든다. 사람이 고른 한 팀을 매주 소개하는 일은 비용이 크지 않다. 새로 짓는다는 인디음악 허브가 이 일을 맡을 수 있다. 허브의 역할은 아직 공개되지 않았다. 예상되는 반론은 한 기관의 취향이 인디 지형을 좁힐 수 있다는 것이다. 편집 위원을 돌려가며 맡게 하고 선정 기준을 공개하면 줄일 수 있다. 온스테이지가 선정 기준을 공개하지 않은 점은 이 구조에서 가장 먼저 고칠 부분이다.
 
 ## Ⅷ. 결론
 
@@ -362,6 +412,10 @@ Writing on Onstage usually lists performers and memorable episodes. This study c
 
 Numbers frame the question. Press coverage of the Korea Creative Content Agency's 2024 survey reports that among offline concerts, the share going to live clubs and other indie shows fell from 27.5% in 2022 to 15.4% in 2024. Over the same period the live market grew. Ticket sales in 2025 reached 1.7326 trillion won, a record. The market grew while indie venues shrank. The aim here is to see where that gap comes from.
 
+There is more than one way to read this gap. The first is that demand fell. Video and streaming became easy, and reasons to travel to a venue shrank. The second is that supply fell. Clubs closed and trading became unstable, so places to go disappeared. The third is that audiences moved to large concerts. Popular-music ticket sales rose 29.0% in 2025, and the coverage credited concerts of 10,000 seats or more.
+
+The three readings do not collide. All three may hold. This study cannot prove any one of them. It looks instead at where Onstage stood among the three. Onstage was one of the doors through which listeners first met an indie act. What changed when that door closed is the concern here.
+
 ### 2. Research questions
 
 The central question is this.
@@ -378,7 +432,7 @@ It is split into three sub-questions.
 
 This is a literature study. The scope is video distribution and live-show distribution of Korean indie music. Audio royalties are not covered. Sources come in five groups: reports on Onstage's closure and tenth anniversary; coverage of the Korea Creative Content Agency's user survey; coverage of the Artist Survey; coverage of the Korean Performing Arts Box Office Information System (KOPIS) annual results; and coverage of the Ministry of Culture's budget proposal and a site visit. NPR's Tiny Desk, KEXP, Audiotree and COLORS are added as comparison cases.
 
-The limits come first. Most original survey reports could not be opened, so figures are cited from press coverage and marked as such. Onstage's production costs, selection criteria and performer fees were not found in public sources. Box-office revenue for indie shows alone was not found either. What was not found is left blank, and guesses are labelled.
+The limits come first. Most original survey reports could not be opened, so figures are cited from press coverage and marked as such. Onstage's production costs, selection criteria and performer fees were not found in public sources. Box-office revenue for indie shows alone was not found either. What was not found is left blank, and guesses are labelled. Interpretation separates evidence from the writer's guesses. Facts confirmed in press reports carry a source, and inferences chained from them, along with counter-readings, are marked as guesses.
 
 ## Ⅱ. Framework
 
@@ -406,6 +460,12 @@ The table below sets out where money and exposure move for each participant. It 
 | Public funder or foundation | Budgets, donations | Rental, fees, video production | Policy results |
 
 Money gathers at the live show, and exposure gathers in video and streaming. No common device joins the two.
+
+### 3. What the asymmetry means
+
+The asymmetry in Table 1 has to do with where costs sit. The cost of making video has fallen. The foundation's stated reason for closing points the same way: anyone can now make video easily. The cost of staging a show has not fallen. Rent, labour and sound gear are not replaced by a video app. The president of the Korean Music Label Industry Association named fewer venues and rising labour costs as reasons for the difficulty, which fits this reading. Discovery has become cheap and the live show expensive. It would be natural for listeners to stay on the cheap side and rarely cross to the expensive one. This is the writer's reading.
+
+A counter-reading is possible. Video was always a promotional tool to draw people to shows, so the absence of money in video is no defect. If that view is accepted, the problem moves elsewhere: nobody measures whether the promotion returns as audience. Onstage published a figure of 200 million cumulative views. A figure linked to ticket sales or attendance was not found in public material. Without measurement, neither success nor failure can be claimed. That is why this study puts linking video to ticketing first among its proposals.
 
 ## Ⅲ. The Live Scene
 
@@ -475,6 +535,18 @@ The same coverage says that among offline concerts, the share going to live club
 <p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey, cited from News Journalism (Feb. 27, 2025). Bars end at 30%.</p>
 </figure>
 
+### 5. How to read the change on the ground
+
+Several things follow from live clubs being registered as general restaurants. Patrons may not dance, so a show where the audience moves risks a suspension. Registering as a performance venue requires shows on at least 90 days a year, which is heavy for a small club. The entertainment-bar route carries extra tax. None of the three fits, so clubs stage shows inside the restaurant frame. If one penalty, as in the Obangarde case, can shut a club for two months, investing in the space is hard. Attendees at the site meeting said the same: legal status blocks investment and the discovery of newcomers. With less investment, sound and stage quality struggle to rise, and audiences have less reason to make the trip. This chain is an inference stitched from confirmed remarks, not a verified causal account.
+
+Counting settlement splits opinion. The venue side argues that acts differ in drawing power, so it is unclear that an equal split is fair. There is something in that. An equal split may weaken the effort to bring in an audience. The musicians' side objects to receiving nothing without advance notice. The two sides collide on notice more than on method, because an act that knew the method entered by choosing the risk. The minimum fee suggested in the Hankyoreh piece lets both sides live with it. What remains is who pays the minimum. If the club pays, its losses grow. If grants pay, outside funding is needed, as with Live Club Day.
+
+The numbers from the artist survey can be read high or low. The finding that 75.7% earn under 1 million won a month shows low income. Yet average income rose from 6.95 million won in the survey three years earlier to 10.55 million. The coverage explains that the earlier survey fell in the COVID period when activity was blocked. So one can read it as conditions improving, or as still low after recovery. The writer leans to the latter, but a popular-music figure was not confirmed, so this study does not assert that indie musicians earn less than the artist average.
+
+Market growth and the fall in small-venue attendance can be read two ways. One reading is that audiences and money moved to large concerts. Time and spending are limited, so what goes to big shows leaves less for small ones. The other is that a bigger market widens concert culture and brings more people to small stages too. No indie figure supporting the second reading was found in the 2025 data. Another point deserves checking. 2022 came just after COVID restrictions lifted. If attendance jumped then and made 27.5% unusually high, the fall to 15.4% may be a return to normal. This is the writer's guess and needs the survey's response breakdown to settle.
+
+The usage rates come from multiple answers, so they add up to more than 100%. Some people use both video and concerts. The high video rate and low concert rate therefore do not show that video replaces concerts. Some people may watch video and then look for a show, and the two groups may be different people. This is the biggest blank in the study.
+
 ## Ⅳ. Onstage
 
 ### 1. How it ran
@@ -522,6 +594,14 @@ What marks Onstage is that one body held all five. Today several bodies share th
 
 The foundation said that over thirteen years many live-video platforms had appeared and anyone could now make video and meet fans directly. Another report cites the growth of YouTube and says the foundation felt it had done what it set out to do for hidden music. That report adds that the foundation was reportedly considering a new project.
 
+### 5. How to judge Onstage
+
+Onstage's strength came from regularity, in the writer's view. A promise of one act a week gave fans a habit to return to. For performing acts it was a sign of having been chosen. The promise held for thirteen years, and the count of over 650 acts is its result. Regularity has limits. Dividing 650 acts by 13 years gives about 50 acts a year. Set against the count of 3,168 indie acts, far more were left out than chosen. Onstage was a window on a portion the foundation selected. It is hard to call it a view of indie as a whole.
+
+The biggest weakness of this assessment is that production cost was not found in public sources. As a nonprofit foundation project it could run thirteen years without revenue. Reliance on foundation money is stable until the foundation changes course. That is how it ended. Whether the reason lay inside the foundation cannot be confirmed. The foundation cited a changed environment, and the coverage said only that it was considering a new project.
+
+As the foundation said, video has become easy to make. But that is a statement about production. Who sees whose video is another matter. The more videos there are, the harder it is to choose which to trust. On that point the demand for curation may have grown. Others may read it the opposite way: recommendation systems find videos that suit each person, so human curation is no longer needed. Both readings are possible. Settling it would take research into how newcomers are discovered, and no such public research was found.
+
 ## Ⅴ. Overseas Cases
 
 ### 1. Channel comparison
@@ -544,6 +624,12 @@ Tiny Desk began in 2008 when NPR staff at South by Southwest could not hear a si
 Few sources test whether session videos help artists. Chartmetric compared the weeks before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, 3.5% on average. For Tiny Desk, only four of 13 showed a clear change. The samples are small and tours and promotion at the same time cannot be separated, so it is hard to generalise. It is hard to say a video does the same for everyone.
 
 By structure Onstage was closer to Tiny Desk and KEXP, run by a public-interest body. When such a body closes, a commercial channel can step in, but commercial channels tend to pick acts that draw views. That is the writer's guess.
+
+### 3. What the overseas cases show
+
+Three things can be read. First, these channels repeat one space and one format. Tiny Desk uses a desk in an office, COLORS a plain room, Onstage a single continuous take. The repeated format becomes the channel's face. Second, the money comes from different places: public broadcasting, listener gifts, advertising and sales. Onstage's money came from a corporate foundation, whose support follows that company's decisions. Listener support and public structures carry other risks. Third, effects differ by act. Chartmetric's results show that channels with the same format had very different effects.
+
+The comparison has limits. Market sizes differ. English-language channels reach the whole English-speaking audience. Korean-language indie music faces a language wall on the way to overseas listeners. That Korean indie streams abroad rose 68% in Spotify's 2025 wrap-up may signal a lower wall, but one source cannot settle it.
 
 ## Ⅵ. Change After Closure
 
@@ -614,31 +700,45 @@ The table below is the writer's summary of who now does the jobs Onstage held.
 | Archive | Individual channels | No public archive system was found |
 | Live support | Kakao Creation Foundation, local governments, ministry budget | The legal status of live clubs is undecided |
 
+### 7. Is the replacement enough?
+
+Table 5 shows that most jobs are held by someone. The difference is in how. Onstage worked by one body choosing one act a week. Now open calls, recommendations and sponsorships each run separately. Which is better is hard to say. Dispersal has the merit of not being trapped in one taste. Its weakness is that an open call sees only those who apply. Last year 376 acts took part in the Mapo Cultural Foundation programme, about 12% of the Sindi Lounge count of 3,168. The bases differ, so this is not a strict comparison. Even so, a gap may open between supported and unsupported acts. This is the writer's guess.
+
+The rise in Live Club Day attendance can be read as an effect of sponsorship. With rental and fees covered, tickets could stay cheap and promotion could be pushed. But three things have to be separated: recovery after COVID, exposure through Melon, and the sponsorship itself. The reports do not say how much each contributed. The slight difference between the two reports' figures shows the same difficulty. Without audience-composition data, it is unknown whether new people came or the same people came more often. The case shows a possibility and does not prove an effect.
+
+Streaming and short video have great power to help people find music. That Kader Garden and Hanroro songs topped the global indie chart shows indie music can meet overseas listeners. The names near the top, though, appear to be acts with long careers. How newcomers are first found needs separate study. This too is an unchecked guess. Short video draws the criticism that songs get shorter and lose narrative. It is consumed differently from the long, finished live song Onstage presented.
+
+The budget growing is a clear change. How it will be spent is not yet set. Eight billion won is assigned to the indie hub, but the coverage does not say what it does. Regional performance support grows from 20 sites to 70. How many of those will be live clubs is unknown. The proposal still goes through the National Assembly and may shrink. A budget is not a restored function. A body to hold the function and a design for it are needed.
+
 ## Ⅶ. Proposals
 
 ### 1. Did video lead to shows?
 
 Onstage was the largest video window for indie acts. Indie attendance fell over the same years. If video had spread into attendance, the two would hardly have moved in opposite directions, which is a fair guess. It is a hypothesis. No data link video watching to attendance for the same user, so it could not be tested.
 
-One thing can still be said. The share watching video is high and the share seeing shows is low. A link between video and show is needed. Live Club Day's tie with Track Zero is one attempt.
+The hypothesis can be turned into a checkable form. If video led to shows, three things should show. One, acts that appeared on Onstage should have drawn bigger audiences after appearing than before. Two, the more views an act's video had, the larger that rise should be. Three, regions where video was watched should overlap with regions where shows increased. None of the three was found in public material. The foundation or ticketing firms may hold such data, and follow-up research could request access.
+
+A counter-reading should be noted. Video may have become a substitute for the show. A live set watched at home in good picture and sound is easier than going to a venue. If so, more video could mean fewer visits. The survey finding that remote-concert use fell 7.3% to 21.3%, qualifies this reading, since people who consume video instead also dropped after the pandemic. Which reading holds cannot be decided without user-level data.
 
 ### 2. Free video and paid shows
 
-Onstage made video for musicians and charged nothing. Among overseas channels Tiny Desk works the same way. The premise is that video is promotion. As Chartmetric's small sample shows, that differs by act. How much one video returns to venues as audience is not in any public data.
+Onstage made video for musicians and charged nothing. Among overseas channels Tiny Desk is described as working the same way. The premise is that video is promotion. Whether it holds differs by act. As Chartmetric's small sample shows, some acts gained followers after a video and others barely changed. The rate at which one video returns as venue audience is not public anywhere.
+
+Who pays for the free video is also worth asking. At Onstage the foundation paid. At COLORS advertising seems to pay. At Live Club Day the sponsoring foundation pays. In none of these does the venue hold the production cost or the video's gains directly. As long as venues cannot own video assets, more video may leave venues no better off. This is the starting point of the second proposal below.
 
 ### 3. The writer's proposals
 
-These proposals are drawn from the facts this report confirmed. Their effects were not tested.
+These proposals are drawn from the facts this report confirmed. Their effects were not tested. Each carries its grounds, the likely objection and a way to check.
 
-First, link video to ticketing. Put a ticket link for a nearby show under each session video. Decide too how to count video views and ticket purchases for the same user. Only then can anyone tell whether video helps venues.
+First, link video to ticketing. Put a ticket link for a nearby show under each session video, and decide how to count views and purchases for the same user. The ground is the Live Club Day and Track Zero case, where a project joining online introduction and live shows saw attendance rise. The likely objection is that very few people will click through and buy. That may be right, so measure first. A pilot of a few months counting clicks and purchases would give the first numbers on how much video helps venues.
 
-Second, put production in the venue. Onstage worked from one studio. If small venues had simple filming gear and recorded shows as they happen, venues would own video assets. Regional performance support is to grow to 70 sites in the 2027 proposal, so it is worth asking whether part of that money can go to gear and filming. That is for the budget authority to judge.
+Second, put production in the venue. Onstage worked from one studio. If small venues had simple filming gear and recorded shows as they happen, venues would own video assets. The ground is the structural diagnosis above. Regional performance support is to grow to 70 sites in the 2027 proposal, so it is worth asking whether part of that money can go to gear and filming. The likely objection is that small venues cannot carry filming and editing staff. Funding the gear and sharing the editing is one way around it. The budget judgement belongs to the ministry.
 
-Third, publish settlement standards. As the counting-show dispute suggested, make advance notice and a minimum fee conditions of support. Publicly funded shows can start.
+Third, publish settlement standards. As the counting-show dispute suggested, make advance notice and a minimum fee conditions of support. Publicly funded shows can go first. The ground is the failure to give notice that the Hankyoreh report named the worst fault. The likely objection is that a minimum fee raises clubs' burden. Grants can underwrite the minimum. Performer fees at Live Club Day rising more than 50% show that grants can lift fees.
 
-Fourth, deposit publicly funded video in a public archive. Whether all Onstage videos still play was not confirmed here. Leaving records with one company's service is risky when that service closes. Onstage's closure is the example.
+Fourth, deposit publicly funded video in a public archive. Whether all Onstage videos still play was not confirmed here. Leaving records with one company's service is risky when that service closes. Onstage's closure is the example. The likely objection is that storage and rights clearance cost money. They do. But writing storage terms into the production contract lowers the cost later.
 
-Fifth, rebuild a place for discovery. Introducing one act a week picked by a person costs little. The planned indie hub could take it on. Its role has not been published.
+Fifth, rebuild a place for discovery. Introducing one act a week picked by a person costs little. The planned indie hub could take it on. Its role has not been published. The likely objection is that one body's taste may narrow the indie map. Rotating editors and publishing the selection criteria can reduce that. That Onstage did not publish its criteria is the first thing to fix in this structure.
 
 ## Ⅷ. Conclusion
 

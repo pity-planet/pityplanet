@@ -24,3 +24,19 @@
 .art-text .br.hi .bt i{background:var(--a)}
 .art-text .br b{text-align:right;font-weight:700}
 @media(max-width:600px){.art-text .lg{grid-template-columns:1fr}}
+
+/* print: black and white safe charts, no split tables or figures */
+@media print{
+ .art-text .chart,.art-text .tw,.art-text figure,.art-text .tcap+.tw{break-inside:avoid;page-break-inside:avoid}
+ .art-text .tcap,.art-text .chart figcaption{break-after:avoid;page-break-after:avoid}
+ .art-text .tw{overflow:visible}
+ .art-text table{width:100%;font-size:9.5pt}
+ .art-text tr,.art-text th,.art-text td{break-inside:avoid;page-break-inside:avoid}
+ .art-text thead{display:table-header-group}
+ .art-text .br .bt{background:none;border:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .art-text .br .bt i{background:#000!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .art-text .br.hi .bt i{background:repeating-linear-gradient(45deg,#000 0 2px,#fff 2px 5px)!important;outline:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .art-text .br b{color:#000}
+ .art-text .tcap b,.art-text .chart figcaption b{color:#000}
+ .art-text .chart .src{color:#000}
+}
