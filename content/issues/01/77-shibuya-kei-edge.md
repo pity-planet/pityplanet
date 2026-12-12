@@ -14,7 +14,7 @@ category_ko: 소개
 category_en: Reviews
 category: play
 author: 에디터 @yhk
-order: 12
+order: 11
 summary_ko: 시부야계는 1990년대 초 도쿄의 매장과 잡지에서 이름을 얻은 흐름이다. 피쉬만즈와 폴라리스는 그 주변에서 자주 거론되지만, 두 팀을 같은 갈래로 묶는 일이 타당한지는 따로 따져 볼 문제다.\n이 글은 일본어 문서의 분류, 두 밴드의 이력, 선배 음악과의 계보, 서울에서 이름이 읽힌 방식을 차례로 맞춘다. 곡명에 적힌 참조와 음반 안에서 실제로 들리는 것을 구분하고, 녹음실과 매체가 두 팀에 준 자리도 함께 살핀다.\n그 결과 두 팀은 하피 엔도에서 갈라진 서로 다른 줄기에 서 있으며, 어느 쪽에 놓이는지는 안과 밖이 쓰는 기준에 따라 바뀐다.
 summary_en: Shibuya-kei took its name from shops and magazines in early-1990s Tokyo, and Fishmans and Polaris are often mentioned near it. Setting Japanese-language classifications, the two bands' careers, their lineage from earlier music and their reception in Seoul side by side, this piece shows that they stand on a different branch from Happy End and that whether they are inside or outside depends on the standard used.
 tags: 시부야계 / Shibuya-kei / 渋谷系 / Shibuya-kei / 피쉬만즈 / Fishmans / フィッシュマンズ / Fishmans / 폴라리스 / Polaris / ポラリス / Polaris / 덥 팝 / dub pop / ダブポップ / dub pop / 공중캠프 / Kuchu-Camp
