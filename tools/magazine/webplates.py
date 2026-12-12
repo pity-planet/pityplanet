@@ -36,6 +36,11 @@ def plate(a):
 
 
 CSS = '''
+.cat{padding:44px 0 10px;border-bottom:2px solid #000}
+.cat-h{font:700 1.5rem/1.2 Galmuri11,monospace;margin:0}
+.cat-l{margin:.4rem 0 0;font-size:.92rem;color:#444}
+@media(max-width:980px){.row .g{display:block;grid-column:2;font-size:12px;color:#FF3D00}}
+
 .art-plate{margin:0 0 2rem;max-width:var(--plate-w,34rem)}
 .plate-in{position:relative;aspect-ratio:216/281;container-type:inline-size;overflow:hidden;background:#F7F3EA;border:1px solid #000}
 .plate-in>*{position:absolute}

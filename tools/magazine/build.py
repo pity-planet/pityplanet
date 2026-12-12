@@ -189,6 +189,10 @@ def load():
                 if ln.lstrip().startswith(('#', '>')): KO_HD.update(ln)
             for v in afm.values(): KO_HD.update(v)
         for v in fm.values(): KO_HD.update(v)
+        def _ord(a):
+            try: return (0, int(a['fm'].get('order', '')), a['order'])
+            except ValueError: return (1, 0, a['order'])
+        iss['arts'].sort(key=_ord)  # front matter `order` (issue plan); files without one follow by file number
         if iss['arts']: issues.append(iss)  # an issue with no public article stays hidden
     return issues
 
@@ -377,16 +381,30 @@ DESC_EN = '.webwobble is an independent magazine that reads, at length, what wob
 DESC_KO = '웹에서 흔들리는 것들을 길게 읽는 독립 매거진.'
 
 
+CATS = json.load(open(os.path.join(HERE, 'categories.json'), encoding='utf-8'))
+
+
 def rows(issue, base):
-    out = []
+    """Issue index grouped by subject category (category_ko in front matter), each row with its form label."""
+    groups = []  # [category dict or None, [(n, article)]]
     for i, a in enumerate(issue['arts'], 1):
-        fm = a['fm']
-        en, ko = art_title(a, 'en'), art_title(a, 'ko')
-        pv = ''
-        if fm.get('image'):
-            src = f"@@B@@issues/{issue['num']}/files/{fm['image']}"
-            pv = f' data-pv="{src}" data-pv-ko="{src}"'
-        out.append(f'''<a class="row" href="{base}{a['slug']}/"{pv}>
+        ck = a['fm'].get('category_ko') or a['fm'].get('topic') or ''
+        if groups and groups[-1][2] == ck: groups[-1][1].append((i, a))
+        else: groups.append([next((c for c in CATS if c['ko'] == ck), None), [(i, a)], ck])
+    out = []
+    for cat, items, ck in groups:
+        if cat:
+            out.append(f'<div class="cat"><h2 class="cat-h">{bi(esc(cat["en"]), esc(cat["ko"]))}</h2><p class="cat-l">{bi(esc(cat["line_en"]), esc(cat["line_ko"]))}</p></div>')
+        elif ck:
+            out.append(f'<div class="cat"><h2 class="cat-h">{esc(ck)}</h2></div>')
+        for i, a in items:
+            fm = a['fm']
+            en, ko = art_title(a, 'en'), art_title(a, 'ko')
+            pv = ''
+            if fm.get('image'):
+                src = f"@@B@@issues/{issue['num']}/files/{fm['image']}"
+                pv = f' data-pv="{src}" data-pv-ko="{src}"'
+            out.append(f'''<a class="row" href="{base}{a['slug']}/"{pv}>
 <span class="n">{i:02d}</span><span class="t hdf">{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</span><span class="ar">→</span></a>''')
     return '<div class="ix">' + ''.join(out) + '</div>'
 
