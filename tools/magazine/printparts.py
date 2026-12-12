@@ -204,7 +204,7 @@ CSS += '.dr.top .dr-mid{margin-top:6mm}\n.dr.top .osum p{font-size:8.6pt;line-he
 CSS += '.bmf .mk,.toc .mk{position:static;display:block;height:3pt;line-height:1}\n'
 CSS += r'''
 /* justification (spec 12/12): wider measure per column and tighter set so a line holds about 9 Korean words;
-   extra space goes between characters, not only between words, so no line opens up */
+   justification stays word-spaced (production rule); the wider measure keeps the gaps small */
 .abody{column-gap:7mm;word-break:keep-all;line-break:strict}
-.abody p,.abody li{font-size:8.9pt;letter-spacing:-.015em;text-justify:inter-character}
+.abody p,.abody li{font-size:8.9pt;letter-spacing:-.015em}
 '''

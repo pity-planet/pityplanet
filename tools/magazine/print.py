@@ -453,13 +453,13 @@ figure.pic img{display:block;margin:0 auto 3mm;max-width:100%;max-height:100mm;w
    (except the cover), links. Tints: orange 100 / 35, black 100 / 45 / 15. */
 :root{--o:#FF3D00;--o35:#FFC2AD;--k45:#8C8C8C;--k15:#D9D9D9}
 body{font:9.2pt/1.8 Ser,Mj,serif}
-.abody p,.abody li{text-justify:inter-character}
+.abody p,.abody li{text-justify:inter-word}
 .abody{column-gap:10mm}
 .abody p{margin:0 0 .6em}
 /* chapter head: 16 mm of air before, orange numeral, black name, slice of the opener drawing */
 .abody h2.ch{margin:16mm 0 8mm;border-top:0;padding-top:0;gap:0 6mm;align-items:flex-end}
 .abody h2.ch:first-child{margin-top:4mm}
-.abody h2.ch{break-before:page}
+/* chapters run on; a head that lands low moves to the next page (low_heads) */
 .abody h2.ch:first-child{break-before:auto;margin-top:4mm}
 .abody h2.ch + p, .abody h2.ch + .asc{break-before:avoid}
 .ch .cl{color:var(--o);font:700 7.5pt/1 Px;letter-spacing:.08em;padding:0 0 3mm;border-bottom:.5pt solid #000}
