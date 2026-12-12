@@ -219,7 +219,7 @@ date: 2026-12-12
 <figure class="plate" id="ph1">
 <img src="img/75-assayas.jpg" data-print="photo/issue01/print/75-assayas_print_gray.jpg" alt="무대 위 의자에 앉아 진행자와 대화하는 올리비에 아사야스" loading="lazy">
 <figcaption><b>사진 1</b> 올리비에 아사야스(오른쪽). 2023년 랭스 폴라르 영화제 행사.</figcaption>
-<p class="src">사진: G.Garitan, 2023년 4월 6일. 출처: Wikimedia Commons, ‘Olivier assayas 1511040.jpg’. CC BY-SA 4.0. 인쇄판은 흑백으로 처리했으며 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
+<p class="src">사진: G.Garitan, 2023년 4월 6일. 출처: Wikimedia Commons, ‘Olivier assayas 1511040.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
 </figure>
 
 아사야스는 이 영화를 만들 때 충격에서 회복하던 중이었다고 인터뷰에서 말했다. 그가 준비하던 영화 「아이돌스 아이」가 완성 직전에 무산된 일을 가리킨다.[^4] 모린이 잃은 반쪽과 감독이 잃은 영화를 곧바로 이을 필요는 없다. 다만 감독이 직접 작업의 배경으로 꺼낸 이야기이므로 적어 둔다.
@@ -440,7 +440,7 @@ According to the Cannes festival's official page, Personal Shopper runs 105 minu
 <figure class="plate" id="ph1">
 <img src="img/75-assayas.jpg" data-print="photo/issue01/print/75-assayas_print_gray.jpg" alt="Olivier Assayas seated on a stage next to a moderator" loading="lazy">
 <figcaption><b>Photo 1</b> Olivier Assayas (right) at the Reims Polar festival, 2023.</figcaption>
-<p class="src">Photo: G.Garitan, 6 April 2023. Source: Wikimedia Commons, “Olivier assayas 1511040.jpg”. CC BY-SA 4.0. The print edition is converted to black and white and shared under the same licence.</p>
+<p class="src">Photo: G.Garitan, 6 April 2023. Source: Wikimedia Commons, “Olivier assayas 1511040.jpg”. CC BY-SA 4.0. The black-and-white version is shared under the same licence (CC BY-SA 4.0).</p>
 </figure>
 
 Assayas said in an interview that he was recovering from a shock while making the film. He was referring to the collapse of Idol's Eye, a film he had been preparing, just before completion.[^4] There is no need to connect what Maureen lost directly to what the director lost. It is noted here because the director himself named it as the background to his work.

@@ -128,7 +128,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 <figure class="plate" id="ph1">
 <img src="img/47-gwangju-view.jpg" data-print="photo/issue01/print/47-gwangju-view_print_gray.jpg" alt="무등경기장에서 내려다본 광주 시내 도로와 건물" loading="lazy">
 <figcaption><b>사진 1</b> 무등경기장에서 본 광주 시내. 2014년 5월.</figcaption>
-<p class="src">사진: cezzie901, 2014년 5월 31일. 출처: Flickr, 사진 번호 14323383010. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1024×576이라 인쇄 때는 작게 싣는다.</p>
+<p class="src">사진: cezzie901, 2014년 5월 31일. 출처: Flickr, 사진 번호 14323383010. CC BY 2.0.</p>
 </figure>
 
 ### 1. 청년 인구 52만 9,719명
@@ -770,7 +770,7 @@ With the principles set, the study returns to the city of its first year. How ma
 <figure class="plate" id="ph1">
 <img src="img/47-gwangju-view.jpg" data-print="photo/issue01/print/47-gwangju-view_print_gray.jpg" alt="Roads and buildings of Gwangju seen from Mudeung Stadium" loading="lazy">
 <figcaption><b>Photo 1</b> Gwangju seen from Mudeung Stadium, May 2014.</figcaption>
-<p class="src">Photo: cezzie901, 31 May 2014. Source: Flickr photo 14323383010. CC BY 2.0. The print edition is converted to black and white; the source is 1024×576, so it should run small in print.</p>
+<p class="src">Photo: cezzie901, 31 May 2014. Source: Flickr photo 14323383010. CC BY 2.0.</p>
 </figure>
 
 ### 1. A Youth Population of 529,719

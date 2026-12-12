@@ -26,7 +26,7 @@ date: 2026-12-12
 <figure class="plate" id="ph1">
 <img src="img/00-cityhall-sign.jpg" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="광주광역시청 청사. 건물 옥상에 광주광역시청 글자가 보이고 앞 도로변에 현수막이 걸려 있다" loading="lazy">
 <figcaption><b>사진 1</b> 광주광역시청 청사. 옥상에 ‘광주광역시청’ 글자가 보인다.</figcaption>
-<p class="src">사진: Neoalpha, 2016년 12월 10일 촬영. 출처: Wikimedia Commons, ‘Gwangju Metropolitan City Hall.jpg’. CC0. 인쇄판은 흑백으로 처리했다.</p>
+<p class="src">사진: Neoalpha, 2016년 12월 10일 촬영. 출처: Wikimedia Commons, ‘Gwangju Metropolitan City Hall.jpg’. CC0.</p>
 </figure>
 
 
@@ -90,7 +90,7 @@ date: 2026-12-12
 <figure class="plate" id="ph2">
 <img src="img/00-gwangju-street.jpg" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="광주 시내 도로변에 선 화물차. 번호판에 광주라는 글자가 보이고 뒤로 상가 간판이 이어진다" loading="lazy">
 <figcaption><b>사진 2</b> 광주 시내 도로변. 화물차 번호판에 ‘광주’가 적혀 있다. 2011년 8월.</figcaption>
-<p class="src">사진: Jirka Matousek, 2011년 8월 5일. 출처: Flickr, 사진 번호 8415331992. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1024×683이라 인쇄 때는 작게 싣는다.</p>
+<p class="src">사진: Jirka Matousek, 2011년 8월 5일. 출처: Flickr, 사진 번호 8415331992. CC BY 2.0.</p>
 </figure>
 
 
@@ -195,7 +195,7 @@ date: 2026-12-12
 <figure class="plate" id="ph1">
 <img src="img/00-cityhall-sign.jpg" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="Gwangju City Hall. The words Gwangju Metropolitan City Hall are on the roof, and banners hang along the road in front" loading="lazy">
 <figcaption><b>Photo 1</b> Gwangju City Hall. The words “Gwangju Metropolitan City Hall” stand on the roof.</figcaption>
-<p class="src">Photo: Neoalpha, taken 10 December 2016. Source: Wikimedia Commons, “Gwangju Metropolitan City Hall.jpg”. CC0. The print edition is converted to black and white.</p>
+<p class="src">Photo: Neoalpha, taken 10 December 2016. Source: Wikimedia Commons, “Gwangju Metropolitan City Hall.jpg”. CC0.</p>
 </figure>
 
 ## I. The day the signboard came down
@@ -256,7 +256,7 @@ In Gwangju after 30 June the fever shows in the signboards. No one has said wher
 <figure class="plate" id="ph2">
 <img src="img/00-gwangju-street.jpg" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="A lorry parked on a Gwangju street, its number plate reading Gwangju, with shop signs behind" loading="lazy">
 <figcaption><b>Photo 2</b> A street in Gwangju. The lorry's number plate reads “Gwangju”, August 2011.</figcaption>
-<p class="src">Photo: Jirka Matousek, 5 August 2011. Source: Flickr photo 8415331992. CC BY 2.0. The print edition is converted to black and white; the source is 1024×683, so it should run small in print.</p>
+<p class="src">Photo: Jirka Matousek, 5 August 2011. Source: Flickr photo 8415331992. CC BY 2.0.</p>
 </figure>
 
 

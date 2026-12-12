@@ -77,7 +77,7 @@ date: 2026-12-12
 <figure class="plate" id="ph1">
 <img src="img/91-hyukoh.jpg" data-print="photo/issue01/print/91-hyukoh_print_gray.jpg" alt="푸른 조명 아래 무대에서 연주하는 혁오 세 명과 관객의 뒷모습" loading="lazy">
 <figcaption><b>사진 1</b> 공연 중인 혁오. 2017년 7월 2일, 타이완 가오슝.</figcaption>
-<p class="src">사진: reeqhair, 2017년 7월 2일. 출처: Flickr, 사진 번호 35599026591. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1024×683이라 인쇄 때는 작게 싣는다.</p>
+<p class="src">사진: reeqhair, 2017년 7월 2일. 출처: Flickr, 사진 번호 35599026591. CC BY 2.0.</p>
 </figure>
 
 밴드가 오래 쥐고 있던 앨범이다. 위더랜드(Wonderland) 인터뷰에 따르면 오혁은 6년쯤 전에 초기 데모를 쓰기 시작했고, 본격적인 작업은 2년 반쯤 전에 들어갔다.[^12] 녹음은 영국 바스 근처의 리얼 월드 스튜디오(Real World Studios)에서 시작했고, 베를린에서 녹음과 믹스를 이어 갔으며, 마지막 믹스를 한국에서 했다고 위더랜드는 적었다.[^12] 오마이스타는 후반 작업을 베를린에서, 믹싱과 마스터링을 서울에서 했다고 전하고, 전체 작업 기간을 3년으로 적었다.[^5] 두 기사가 순서를 조금 다르게 쓰지만 서울, 바스 인근, 베를린 세 곳이 모두 들어간다는 점은 같다.
@@ -354,7 +354,7 @@ Set side by side, the two number albums show a clear change of scale. Tracks ros
 <figure class="plate" id="ph1">
 <img src="img/91-hyukoh.jpg" data-print="photo/issue01/print/91-hyukoh_print_gray.jpg" alt="Three members of Hyukoh playing on a stage under blue lights, with the audience in silhouette" loading="lazy">
 <figcaption><b>Photo 1</b> Hyukoh on stage in Kaohsiung, Taiwan, 2 July 2017.</figcaption>
-<p class="src">Photo: reeqhair, 2 July 2017. Source: Flickr photo 35599026591. CC BY 2.0. The print edition is converted to black and white; the source is 1024×683, so it should run small in print.</p>
+<p class="src">Photo: reeqhair, 2 July 2017. Source: Flickr photo 35599026591. CC BY 2.0.</p>
 </figure>
 
 The band held this album for a long time. Oh Hyuk told Wonderland that he began early demos about six years ago, and that formal work started about two and a half years ago.[^12] Recording began at Real World Studios near Bath, continued with recording and mixing in Berlin, and was finished in a final mix in Korea, Wonderland wrote.[^12] OhmyStar says post-production was in Berlin and mixing and mastering in Seoul, and gives three years as the working period.[^5] The two accounts order the stages slightly differently, but both include Seoul, near Bath and Berlin.

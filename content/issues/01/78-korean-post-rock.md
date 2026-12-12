@@ -382,7 +382,7 @@ GBF는 속옷밴드에서 시작한 쌓는 문법을 가장 엄밀하게 밀어�
 <figure class="plate" id="ph1">
 <img src="img/78-jambinai.jpg" data-print="photo/issue01/print/78-jambinai_print_gray.jpg" alt="무대에서 연주하는 잠비나이 멤버 둘" loading="lazy">
 <figcaption><b>사진 1</b> 공연 중인 잠비나이. 2016년 5월 20일.</figcaption>
-<p class="src">사진: Bobo Boom, 2016년 5월 20일. 출처: Wikimedia Commons, ‘Jambinai (26878289980).jpg’. CC BY 2.0. 인쇄판은 흑백으로 처리했다.</p>
+<p class="src">사진: Bobo Boom, 2016년 5월 20일. 출처: Wikimedia Commons, ‘Jambinai (26878289980).jpg’. CC BY 2.0.</p>
 </figure>
 
 잠비나이(Jambinai)는 2009년 결성되었다. 한국예술종합학교 전통예술원 동기인 이일우(기타·피리), 심은용(거문고), 김보미(해금)가 만났고, 이일우는 록 밴드 49몰핀스 출신이다.[^21] 이 팀은 해금과 거문고 같은 국악기*와 전기 기타, 드럼을 한 편성에 놓는다.[^22] 2011년 EBS 스페이스 공감 올해의 헬로루키 심사위원특별상을 받았고, 2012년 첫 정규작 『차연』을 냈고,[^21] 이듬해인 2013년 한국대중음악상에서 '최우수 재즈/크로스오버' 부문을 받았다.[^23] 2015년에는 선정위원회 특별상도 받았다.[^23] 공감리포트는 이 음악이 '메탈국악' 또는 '한국적 포스트락'으로 불리기도 하지만 하나의 장르로 규정하기 어렵다고 쓴다.[^21] 나원영은 『차연』이 장르를 해체하고 다시 맞추는 '포스트'의 태도가 가장 뚜렷한 음반이라고 평한다.[^13]
@@ -914,7 +914,7 @@ Figure 3 links the acts in this essay to venues, labels and platforms. That Loro
 <figure class="plate" id="ph1">
 <img src="img/78-jambinai.jpg" data-print="photo/issue01/print/78-jambinai_print_gray.jpg" alt="Two members of Jambinai performing on stage" loading="lazy">
 <figcaption><b>Photo 1</b> Jambinai on stage, 20 May 2016.</figcaption>
-<p class="src">Photo: Bobo Boom, 20 May 2016. Source: Wikimedia Commons, “Jambinai (26878289980).jpg”. CC BY 2.0. The print edition is converted to black and white.</p>
+<p class="src">Photo: Bobo Boom, 20 May 2016. Source: Wikimedia Commons, “Jambinai (26878289980).jpg”. CC BY 2.0.</p>
 </figure>
 
 Jambinai formed in 2009. Lee Il-woo (guitar, piri), Sim Eun-yong (geomungo) and Kim Bo-mi (haegeum), classmates at the Korea National University of Arts' School of Korean Traditional Arts, met, and Lee came from the rock band 49 Morphines.[^21] The band sets traditional instruments* such as the haegeum and geomungo together with electric guitar and drums.[^22] It won the Judges' Special Prize at the 2011 EBS Space Gonggam Hello Rookie, and it released its first full-length *Differance* in 2012,[^21] and in 2013 it won the Best Jazz/Crossover category at the Korean Music Awards.[^23] In 2015 it also received the Selection Committee Special Award.[^23] The Gonggam report writes that the music is sometimes called "metal gugak" or "Korean post-rock" but is hard to define as one genre.[^21] Na judges that *Differance* is the record where the "post" attitude of dismantling and refitting genres is clearest.[^13]

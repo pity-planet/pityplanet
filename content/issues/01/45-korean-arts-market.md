@@ -88,7 +88,7 @@ date: 2026-12-12
 <figure class="plate" id="ph1">
 <img src="img/45-sac.jpg" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="서울 예술의전당 오페라하우스 외관" loading="lazy">
 <figcaption><b>사진 1</b> 서울 예술의전당. 2011년 7월.</figcaption>
-<p class="src">사진: Jirka Matousek, 2011년 7월 7일. 출처: Flickr, 사진 번호 8405546773. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1024×683이라 인쇄 때는 작게 싣는다.</p>
+<p class="src">사진: Jirka Matousek, 2011년 7월 7일. 출처: Flickr, 사진 번호 8405546773. CC BY 2.0.</p>
 </figure>
 
 ### 1. 판매액 1조 7,326억 원은 예매수와 단가가 함께 올렸다
@@ -712,7 +712,7 @@ With that frame in hand, the first thing to check is the size of the whole marke
 <figure class="plate" id="ph1">
 <img src="img/45-sac.jpg" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="Exterior of the Seoul Arts Center opera house" loading="lazy">
 <figcaption><b>Photo 1</b> The Seoul Arts Center, July 2011.</figcaption>
-<p class="src">Photo: Jirka Matousek, 7 July 2011. Source: Flickr photo 8405546773. CC BY 2.0. The print edition is converted to black and white; the source is 1024×683, so it should run small in print.</p>
+<p class="src">Photo: Jirka Matousek, 7 July 2011. Source: Flickr photo 8405546773. CC BY 2.0.</p>
 </figure>
 
 ### 1. Sales of 1.7326 trillion won came from more tickets and higher prices
