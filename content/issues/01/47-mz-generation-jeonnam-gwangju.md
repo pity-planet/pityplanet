@@ -43,30 +43,12 @@ date: 2026-12-12
 
 ### 3. 방법과 자료
 
-방법은 공개된 통계와 정부 조사, 법령, 학술 논문을 읽고 지표마다 정의와 기준 연도를 적는 문헌 연구다. 문화 향유는 문체부가 2025년 8월에 공개한 『2024 국민문화예술활동조사』의 원문 표를 직접 읽어 광주와 전남, 서울의 값을 뽑았다.[^9] 인구이동, 고용, 주거, 청년 정책의 숫자는 기관 발표문과 그것을 옮겨 쓴 보도에서 가져왔고, 표 1에 숫자마다 확인 수준을 적었다.
+방법은 공개된 통계와 정부 조사, 법령, 학술 논문을 읽고 지표마다 정의와 기준 연도를 적는 문헌 연구다. 문화 향유는 문체부가 2025년 8월에 공개한 『2024 국민문화예술활동조사』의 원문 표를 직접 읽어 광주와 전남, 서울의 값을 뽑았다.[^9] 인구이동, 고용, 주거, 청년 정책의 숫자는 기관이 공표한 자료를 쓰고, 숫자마다 출처를 각주에 적었다.
 
-<p class="tcap" id="tab1"><b>표 1</b> 자료와 확인 수준</p>
-
-| 영역 | 자료 | 기준 | 확인 수준 |
-|---|---|---|---|
-| 인구이동 | 국가데이터처, 2025년 국내인구이동통계 결과 | 2025년 | 기관 발표문 |
-| 광주·전남 연령별 | 위 통계의 연령별 순이동률 | 2025년 | 보도 인용 |
-| 호남권 분기 | 호남지방통계청, 3분기 호남권 지역경제동향 | 2025년 1~3분기 | 보도 인용 |
-| 수도권 이동 20년 | 통계청, 최근 20년간 수도권 인구이동 | 2004~2024년 | 보도 인용 |
-| 광주 청년 이동 | 광주연구원, 인구영향평가 연구용역 | 2015~2024년 | 보도 인용 |
-| 청년 인구 | 행정안전부, 주민등록 인구통계 | 2026년 11월 | 기관 통계표 |
-| 인구 전망 | 예산정책처, 지역인구전망 | 2026~2045년 | 보도 인용 |
-| 청년 고용 | 광주고용노동청, 노동시장 동향 | 2025년 3·4분기 | 보도 인용 |
-| 시군구 고용 | 국가데이터처, 지역별고용조사 | 2025년 하반기 | 보도 인용 |
-| 문화 향유 | 문체부, 2024 국민문화예술활동조사(표본 10,103명) | 2024년 | 기관 보고서 원문 |
-| 청년문화예술패스 | 문체부 보도자료, 한국문화예술위원회 자료를 분석한 국회의원실 발표 | 2026년 | 앞은 발표문, 뒤는 보도 인용 |
-| 법과 조례 | 전남광주통합특별시 설치를 위한 특별법 제4장, 청년 기본 조례안 | 2026년 | 법령 조문, 조례안은 보도 인용 |
-| 청년 이동 정책연구 | 국회입법조사처 의뢰 국토연구원 연구 | 2020~2024년 | 보도 인용 |
-| 학술 | 이찬영 2018, 송유진 2025, 정의솔·황경란 2025, 신진욱·조은혜 2020, 유나영·마강래 2024, 최성은 2025, 이경영 2025, 양대정 2018, 황광훈 외 2025, 오지운 외 2023, 김화연·이대웅 2022, 임태경 2025, 조윤정·백선혜 2024, 성연주 2025, 전영옥·장세길 2024 | 2018~2025년 | 학술지 서지와 초록 |
 
 청년의 나이 구간이 자료마다 다르다. 청년기본법은 19~34세, 통합 전 광주는 19~39세, 전남은 18~45세, 고용 통계는 15~29세를 쓴다. 서로 다른 구간의 숫자는 합치지 않고 같은 해에 나란히 놓는 데까지만 쓴다. 문화 향유 조사의 지역별 값은 전 연령 응답자의 것이므로 청년의 값으로 읽지 않는다. 연령별 값은 전국 단위로만 공표되어 있다.
 
-이 질문들에 답하려면 먼저 청년을 어떤 이름과 나이로 읽을지 정해야 한다. 나이 구간이 자료마다 달라서, 이름의 내력을 따지는 일이 곧 숫자를 읽는 방법이 되기 때문이다.
+이 질문들에 답하려면 먼저 청년을 어떤 이름과 나이로 읽을지 정해야 한다. 'MZ세대'는 누가 어떤 나이 범위로 만들었고, 그 이름으로 청년을 읽어도 되는가?
 
 ## Ⅱ. 스물다섯 해를 묶은 이름
 
@@ -137,7 +119,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 이 연구는 비판을 받아들여 원칙 둘을 세운다. 'MZ세대'는 인용할 때만 쓰고, 분석 단위는 자료가 스스로 정의한 나이 구간으로 둔다. 그리고 같은 구간 안의 차이를 함께 적는다. 20대의 이동과 30대의 이동이 다른 방향이라면 둘을 한 숫자로 합치지 않는다. 같은 광주 청년이라도 구마다 고용률이 다르다면 광역 숫자 하나로 대표하지 않는다.
 
-원칙이 섰으니 통합 첫해의 도시로 돌아간다. 청년이 얼마나 되는지, 그 숫자를 읽을 법의 틀이 무엇인지가 먼저 필요하다.
+원칙이 섰으니 통합 첫해의 도시로 돌아간다. 통합특별시에는 청년이 얼마나 있고, 특별법은 청년에게 무엇을 의무로 정했는가?
 
 ## Ⅲ. 현황: 전남광주통합특별시의 첫해
 
@@ -159,9 +141,9 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 ### 3. 특별법 제325조 제1항의 의무
 
-통합특별시의 근거 법률인 전남광주통합특별시 설치를 위한 특별법은 2026년 3월에 제정되어 7월 1일에 시행되었다.[^18] 제4장 「인재육성 및 복지」에 청년 조항이 모여 있다.[^19] 표 2는 그 조항을 의무와 재량으로 나누어 적은 것이다.
+통합특별시의 근거 법률인 전남광주통합특별시 설치를 위한 특별법은 2026년 3월에 제정되어 7월 1일에 시행되었다.[^18] 제4장 「인재육성 및 복지」에 청년 조항이 모여 있다.[^19] 표 1은 그 조항을 의무와 재량으로 나누어 적은 것이다.
 
-<p class="tcap" id="tab2"><b>표 2</b> 특별법 제4장의 청년 조항</p>
+<p class="tcap" id="tab1"><b>표 1</b> 특별법 제4장의 청년 조항</p>
 
 | 조문 | 내용 | 성격 |
 |---|---|---|
@@ -174,7 +156,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 조문은 청년이 정착할 조건으로 일자리, 주거, 기초생활인프라에 더해 문화 시설을 적었다. 반드시 해야 하는 것은 제325조 제1항 하나이고 나머지는 "할 수 있다"로 끝난다. 이 장에는 청년의 나이를 정하는 조항이 없다. 나이는 청년기본법을 따르거나 조례가 정하게 되어 있고, 그래서 Ⅶ장에서 보는 조례안이 중요하다.
 
 
-도시의 규모와 법의 틀을 확인했으니 청년이 실제로 어디로 움직였는지 본다. 이동은 일자리와 집, 여가의 조건이 만든 결과이므로, 이동에서 시작해 그 조건으로 거슬러 올라간다.
+도시의 규모와 법의 틀을 확인했으니 이동에서 시작한다. 광주와 전남의 청년은 어디로, 무슨 이유로 떠나며, 그 방향은 나이에 따라 어떻게 다른가?
 
 ## Ⅳ. 20대가 떠나는 길
 
@@ -184,7 +166,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 2025년에 시도 경계 안팎에서 주소를 옮긴 사람은 611만 8,000명이고 인구이동률(이동자 수를 인구로 나눈 값)은 12.0%였다. 가장 자주 옮기는 나이는 20대로 이동률이 24.3%에 달해, 20대 네 명 가운데 한 명이 한 해에 이사를 했다. 30대는 20.4%였다. 수도권은 3만 8,000명이 순유입이었는데 전년보다 7,000명 줄어든 값이다. 수도권의 순유입이 줄어든 해에도 광주의 순유출률이 17개 시도 가운데 가장 낮았으므로, 광주의 유출은 수도권 쏠림이 약해졌다는 흐름만으로 설명되지 않는다. 11개 시도가 순유출이었고 광주가 -1.0%로 가장 낮았으며 제주(-0.6%)와 울산(-0.5%)이 뒤를 이었다. 전남은 순유출에서 순유입으로 돌아선 세 곳(대전, 세종, 전남) 가운데 하나였다. 20대만 따로 보면 순유입률은 서울, 인천, 대전 순으로 높았고 순유출률은 경북, 제주, 전남 순으로 높았다.[^6]
 
-연령별 값은 보도로 전해진다. 광주의 20대 순이동률*은 -3.0%이고 전남은 -3.1%다. 광주는 30대(-1.6%)와 40~50대(-0.7%)에서도 순유출이었다. 전남은 30대 이상에서는 순유입이었다. 광주의 한 해 전입은 16만 3,000명이고 전출은 17만 7,000명으로 약 1만 4,000명이 순유출이며, 호남권 전체의 순유출은 1만 6,000명이다. 2025년 12월 한 달만 보아도 광주는 전입 1만 2,992명, 전출 1만 5,015명으로 2,023명이 순유출이었고 전남은 901명이 순유입이었다.[^20]
+국가데이터처의 연령별 순이동률로 보면 광주의 20대는 -3.0%이고 전남은 -3.1%다. 광주는 30대(-1.6%)와 40~50대(-0.7%)에서도 순유출이었다. 전남은 30대 이상에서는 순유입이었다. 광주의 한 해 전입은 16만 3,000명이고 전출은 17만 7,000명으로 약 1만 4,000명이 순유출이며, 호남권 전체의 순유출은 1만 6,000명이다. 2025년 12월 한 달만 보아도 광주는 전입 1만 2,992명, 전출 1만 5,015명으로 2,023명이 순유출이었고 전남은 901명이 순유입이었다.[^20]
 
 [*] 전입자에서 전출자를 뺀 수를 인구로 나눈 값이다. 마이너스면 나간 사람이 더 많다는 뜻이다.
 
@@ -283,7 +265,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 정주 의사를 직접 물은 연구도 있다. 강원도의 20~39세 직장인 261명을 설문한 김화연과 이대웅은 출신지와 거주지가 다른 청년에게는 청년정책과 일자리, 보건·복지 여건에 대한 만족이, 출신지에 사는 청년에게는 자연환경 인프라에 대한 만족이 정주 의사를 높였다고 보고했다.[^26] 머무는 이유가 청년이 어디에서 왔느냐에 따라 다르다는 것이어서, 송유진의 면접이 말한 '지역 출신'이라는 정체성과 이어 읽을 수 있다.
 
-이동의 첫째 이유가 일자리라면, 일자리와 집의 지표가 그 이유를 받쳐 주는지 확인해야 한다.
+이동의 첫째 이유가 일자리라면 그 이유를 지표가 받쳐 주는지 확인해야 한다. 일자리와 주거의 지표는 청년이 떠나는 이유를 얼마나 뒷받침하는가?
 
 ## Ⅴ. 일과 집
 
@@ -388,7 +370,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 2045년에는 이 도시 인구의 절반 안팎만 15~64세이고, 그해 20대가 되는 사람들은 2016~2025년에 태어나 이미 이 도시에 살고 있다.
 
 
-떠나는 이유가 일자리이고 남은 청년의 부담이 집세라면, 그 두 가지로 설명되지 않는 몫이 남는다. 특별법이 청년의 정주 조건에 문화 시설을 적었으므로, 이 몫은 여가와 문화에서 찾는다.
+떠나는 이유가 일자리이고 남은 청년의 부담이 집세라면, 그 둘로 설명되지 않는 몫이 남는다. 특별법이 문화 시설을 정주 조건에 적었으므로 그 몫은 문화에서 찾는다. 청년이 보는 문화와 청년에게 지원되는 문화는 같은 곳에 있는가?
 
 ## Ⅵ. 여가와 문화
 
@@ -493,7 +475,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 청년문화예술패스는 2024년에 시작했고, 문체부와 한국문화예술위원회(이하 문예위)가 운영한다. 2026년 발급 대상은 2006년생과 2007년생이고, 수도권 거주자에게는 15만 원, 비수도권 거주자에게는 20만 원어치 포인트를 준다. 7개 예매처에서 공연, 전시, 영화를 예매할 수 있는데 영화는 2월 발표 기준으로 수도권 2회, 비수도권 4회로 횟수를 제한했다.[^12]
 
-문예위 자료를 분석한 국회의원실의 발표에 따르면 10월 보도 시점까지 2026년 패스 이용액 187억 5,000만 원 가운데 영화가 39.3%, 콘서트가 35.3%를 차지했고 국악은 427만 원, 0.02%였다.[^40] 광주의 패스 결제 3만 272건 가운데 영화가 2만 3,466건으로 77.5%였고, 전남은 3만 191건 가운데 2만 2,336건으로 74.0%였다. 서울(64.2%), 경기(64.7%), 인천(64.9%)보다 9~13%포인트 높고, 광주는 부산(78.5%), 울산(77.9%)에 이어 세 번째다. 콘서트 비중은 광주 5.5%, 전남 6.2%로 서울(9.9%)과 경기(10.4%)의 절반을 조금 웃돈다. 국악 결제는 광주 14건, 전남 25건이고 발레·무용은 광주 25건, 전남 17건이다(그림 9).[^41]
+문예위 자료를 분석한 국회의원실의 발표로는 2026년 10월까지 패스 이용액 187억 5,000만 원 가운데 영화가 39.3%, 콘서트가 35.3%를 차지했고 국악은 427만 원, 0.02%였다.[^40] 광주의 패스 결제 3만 272건 가운데 영화가 2만 3,466건으로 77.5%였고, 전남은 3만 191건 가운데 2만 2,336건으로 74.0%였다. 서울(64.2%), 경기(64.7%), 인천(64.9%)보다 9~13%포인트 높고, 광주는 부산(78.5%), 울산(77.9%)에 이어 세 번째다. 콘서트 비중은 광주 5.5%, 전남 6.2%로 서울(9.9%)과 경기(10.4%)의 절반을 조금 웃돈다. 국악 결제는 광주 14건, 전남 25건이고 발레·무용은 광주 25건, 전남 17건이다(그림 9).[^41]
 
 <figure class="chart" id="fig9">
 <figcaption><b>그림 9</b> 청년문화예술패스 결제 중 영화의 건수 비중, 2026 (%)</figcaption>
@@ -521,7 +503,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 두 제도가 지원하는 장르는 다르다. 패스의 이용은 영화와 콘서트로 75%가 모이고, K-ART는 대상을 순수예술 원천창작으로 한정해 분야 목록에 영화와 대중음악이 없다. 음악, 영상, 웹처럼 대중예술 분야에서 일하는 청년 창작자의 수와 소득은 이 글이 쓴 자료에 없다.
 
-관객으로서의 청년과 창작자로서의 청년을 다르게 부르는 제도는 청년의 나이를 정하는 조례와 같은 달에 만난다. 그 달의 쟁점을 본다.
+관객으로서의 청년과 창작자로서의 청년을 다르게 부르는 제도가 청년의 나이를 정하는 조례와 같은 달에 만난다. 2026년 12월에 청년의 나이와 사업은 어떤 방식으로 정해지고 있는가?
 
 ## Ⅶ. 2026년 12월의 쟁점
 
@@ -531,15 +513,17 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 통합특별시 의회 의원 59명이 발의한 「전남광주통합특별시 청년 기본 조례안」이 12월 3일에 입법예고되었고 의견은 8일까지 받았다. 통합 전 광주는 청년을 19~39세로, 전남은 18~45세로 정했다. 전남은 2023년에 상한을 45세로 올렸다. 조례안은 19~39세를 기본으로 하되 국가가 지정한 인구감소지역 16개 군에서는 45세까지 청년으로 본다.[^5][^46]
 
-22개 시군 가운데 목포, 여수, 순천, 나주, 광양의 5개 시와 무안군, 모두 6곳이 39세를 상한으로 갖는다. 이 6곳의 40~45세 주민은 기본 조례상 청년의 지위를 잃고, 이들이 받던 중소기업 장기근속 장려금과 취업 청년 주거수당, 희망디딤돌통장 같은 사업이 영향을 받는다. 영향을 받는 인원은 보도에 나오지 않는다. 조례안에는 다른 법령이나 조례, 개별 사업의 성격에 따라 나이를 달리 정할 수 있다는 예외 조항이 있고, 어느 사업이 예외에 해당하는지는 적혀 있지 않다.[^5] 이 조례안이 통과하면 기존 청년 관련 조례 5개가 폐지되고, 5년 단위 청년정책 계획과 주거, 구직, 건강, 부채 회복 지원이 조례에 담긴다.[^46] 광남신문은 이 내용을 두고 보성의 42세는 청년이고 순천의 같은 나이는 청년이 아니라고 요약했다.[^47]
+22개 시군 가운데 목포, 여수, 순천, 나주, 광양의 5개 시와 무안군, 모두 6곳이 39세를 상한으로 갖는다. 이 6곳의 40~45세 주민은 기본 조례상 청년의 지위를 잃고, 이들이 받던 중소기업 장기근속 장려금과 취업 청년 주거수당, 희망디딤돌통장 같은 사업이 영향을 받는다. 영향을 받는 인원은 공표된 값이 없다. 조례안에는 다른 법령이나 조례, 개별 사업의 성격에 따라 나이를 달리 정할 수 있다는 예외 조항이 있고, 어느 사업이 예외에 해당하는지는 적혀 있지 않다.[^5] 이 조례안이 통과하면 기존 청년 관련 조례 5개가 폐지되고, 5년 단위 청년정책 계획과 주거, 구직, 건강, 부채 회복 지원이 조례에 담긴다.[^46] 광남신문은 이 내용을 두고 보성의 42세는 청년이고 순천의 같은 나이는 청년이 아니라고 요약했다.[^47]
 
-Ⅱ장에서 따진 나이 구간의 문제는 이 조례안에서 지방 정책의 문제가 된다. 전국에서도 같은 일이 벌어지고 있다. 국회입법조사처 보고서를 전한 보도에 따르면 2025년 2월 기준 17개 광역자치단체 가운데 강원과 전남이 상한을 45세로, 나머지 15곳이 39세로 두었고, 보고서는 39세로의 상향을 긍정적으로 검토하면서 최소한의 국가 가이드라인이 필요하다고 보았다.[^48] 청년의 상한을 올리면 같은 재원을 나누는 사람이 늘고, 상한을 낮추면 나이 든 청년이 지원에서 빠진다. 인구감소지역은 청년 수가 적어서 상한을 높게 두는 이유가 될 수 있다. 어느 쪽이 맞는지는 사업별 예산과 대상 인원이 함께 공개되어야 판단할 수 있다.
+Ⅱ장에서 따진 나이 구간의 문제는 이 조례안에서 지방 정책의 문제가 된다. 전국에서도 같은 일이 벌어지고 있다. 국회입법조사처 보고서에 따르면 2025년 2월 기준 17개 광역자치단체 가운데 강원과 전남이 상한을 45세로, 나머지 15곳이 39세로 두었고, 보고서는 39세로의 상향을 긍정적으로 검토하면서 최소한의 국가 가이드라인이 필요하다고 보았다.[^48] 청년의 상한을 올리면 같은 재원을 나누는 사람이 늘고, 상한을 낮추면 나이 든 청년이 지원에서 빠진다. 인구감소지역은 청년 수가 적어서 상한을 높게 두는 이유가 될 수 있다. 어느 쪽이 맞는지는 사업별 예산과 대상 인원이 함께 공개되어야 판단할 수 있다.
 
 ### 2. 청년정책 94개 사업과 기본계획 워크숍
 
 통합 전 광주시는 2026년에 청년정책 94개 사업에 4,499억 원을 투입한다고 1월에 밝혔다.[^49] 이 숫자는 광주 한 지역의 것이고 통합특별시 전체의 규모가 아니다. 통합특별시는 2027~2031년 청년정책 기본계획을 새로 만들고 있다. 광주연구원이 6월부터 연구를 맡았고, 9월 5일에는 빛고을창업스테이션에서 광주권, 동부권, 서부권 청년 약 140명이 워크숍을 열었다. 일자리, 교육·직업훈련, 주거, 금융·복지·문화, 참여·기반의 5개 영역을 놓고 참가자들은 일자리 수와 함께 임금, 복지, 경력 성장, 교육·주거·교통의 지역 간 격차를 꼽았다. 의견은 권역과 분야별로 정리되어 기본계획에 담길 예정이다.[^50]
 
-기본계획의 예산과 확정 시기는 정해지지 않았다. 계획이 확정되면 표 2의 제325조 제1항이 요구한 일자리, 주거공간, 기초생활인프라, 문화·집회 시설 확충이 어떤 사업과 금액으로 바뀌는지 처음으로 볼 수 있다.
+기본계획의 예산과 확정 시기는 정해지지 않았다. 계획이 확정되면 표 1의 제325조 제1항이 요구한 일자리, 주거공간, 기초생활인프라, 문화·집회 시설 확충이 어떤 사업과 금액으로 바뀌는지 처음으로 볼 수 있다.
+
+나이 기준과 사업이 이렇게 정해지는 중이라면 앞으로 5년은 어디로 흘러갈 수 있는가. 2027~2031년에 어떤 숫자가 전남광주 청년 정책의 방향을 가려 줄 것인가?
 
 ## Ⅷ. 전망: 2027~2031년
 
@@ -547,7 +531,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 ### 1. 줄어드는 청년과 넓어지는 상한
 
-같은 보도에 따르면 전국의 19~34세 인구는 2020년 1,050만 명에서 2030년 869만 명으로 줄어들 것으로 전망되고, 이는 17.2% 감소다(필자 계산).[^48] 광주의 청년 인구는 2020~2024년에 41만 4,000명에서 36만 9,000명으로 10.9% 줄었다(필자 계산).[^15] 숫자가 줄면 청년이라 부르는 나이의 상한은 올라가기 쉽다. 대상을 지키려는 쪽의 논리다. 상향에는 값이 따른다. 청년버팀목 전세대출의 대상을 39세까지 넓히면 대상자가 약 320만 명 늘고 6조 6,000억 원 이상이 더 든다는 분석이 같은 보도에 실렸고, 20대 사회초년생의 지원이 약해질 수 있다는 우려도 함께 전해졌다.[^48]
+같은 보고서는 전국의 19~34세 인구가 2020년 1,050만 명에서 2030년 869만 명으로 줄어들 것으로 내다보며, 이는 17.2% 감소다(필자 계산).[^48] 광주의 청년 인구는 2020~2024년에 41만 4,000명에서 36만 9,000명으로 10.9% 줄었다(필자 계산).[^15] 숫자가 줄면 청년이라 부르는 나이의 상한은 올라가기 쉽다. 대상을 지키려는 쪽의 논리다. 상향에는 값이 따른다. 청년버팀목 전세대출의 대상을 39세까지 넓히면 대상자가 약 320만 명 늘고 6조 6,000억 원 이상이 더 든다는 분석이 같은 보고서에 실렸고, 20대 사회초년생의 지원이 약해질 수 있다는 우려도 함께 전해졌다.[^48]
 
 전남광주의 조례안은 이 흐름의 지방판이다. 인구감소지역 16개 군에서만 45세를 두는 설계는 청년이 줄어드는 곳일수록 상한을 높여 대상을 지키려는 논리와 닿아 있고, 같은 도시 안에서 상한이 둘이 되는 데서 6개 시·군의 40~45세 문제가 생긴다. 정책의 효과를 잰 연구는 지방소멸대응기금에서 나왔다. 임태경은 경상권 기초지자체 65곳에 이중차분법을 적용해, 인구감소지역으로 지정되어 기금을 집행한 지자체의 청년 순유입이 그렇지 않은 곳보다 약 2,040명 많았지만 지역 활력 지표에서는 집행 전후에 통계적으로 유의한 차이가 없었다고 보고했다.[^51] 청년을 부르는 돈이 청년 수를 움직여도 지역의 활력까지 바꾸는지는 따로 재야 한다는 뜻이고, 통합특별시의 청년 예산에도 같은 눈금이 필요하다.
 
@@ -561,9 +545,9 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 ### 3. 일정과 읽을 지표
 
-표 3은 앞 장들이 읽은 지표를 언제, 어떤 단위로 다시 읽을 수 있는지 정리한 것이다. 발표 시기는 2025년분이 2026년 1월 29일(인구이동)과 2월 24일(시군구 고용)에 나온 앞선 해의 일정에 비추어 가늠했다.[^6][^29]
+표 2는 앞 장들이 읽은 지표를 언제, 어떤 단위로 다시 읽을 수 있는지 정리한 것이다. 발표 시기는 2025년분이 2026년 1월 29일(인구이동)과 2월 24일(시군구 고용)에 나온 앞선 해의 일정에 비추어 가늠했다.[^6][^29]
 
-<p class="tcap" id="tab3"><b>표 3</b> 2027~2031년의 일정과 읽을 지표</p>
+<p class="tcap" id="tab2"><b>표 2</b> 2027~2031년의 일정과 읽을 지표</p>
 
 | 시기 | 일정 | 읽을 지표 |
 |---|---|---|
@@ -576,7 +560,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 특별법이 의무로 둔 것은 제325조 제1항 하나다. 나머지 조문은 "할 수 있다"로 끝나므로 청년발전기금이 실제로 만들어지는지, 청년특화구역이 지정되는지는 법 시행 뒤 첫 예산에서 드러난다. 의무와 재량의 구분은 조문에 있고 이행은 예산서에 있다. 2045년에 20대가 되는 사람이 이미 태어나 있다는 점을 생각하면, 2027~2031년의 5년은 줄어드는 코호트를 앞에 두고 상한과 단가, 사업을 정하는 기간이다.
 
-일정이 이렇게 잡혀 있다면, 앞의 장들에서 읽은 숫자가 한 가지 이름으로 모이지 않는다는 점이 정책의 문제로 남는다.
+일정이 이렇게 잡혀 있다면, 앞의 장들에서 읽은 숫자가 한 가지 이름으로 모이지 않는다는 점이 정책의 문제로 남는다. 같은 이름 아래 갈라지는 숫자를 정책은 어떻게 다룰 수 있는가?
 
 ## Ⅸ. 논의
 
@@ -588,7 +572,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 신진욱과 조은혜가 세대 담론을 두고 한 지적, 곧 세대 균열이 고용, 소득, 복지, 정치성향에서 서로 다른 모양이라는 말은 전남광주의 자료에서도 확인된다.[^14]
 
-### 2. 제안
+### 2. 통계 기준과 공표 범위를 정하는 다섯 제안
 
 첫째, 통계의 기준을 정한다. 통합특별시는 조례로 청년의 나이를 정하더라도 청년기본법의 19~34세 구간의 값을 함께 공표해야 한다. 그래야 서울과 다른 시도의 값, 통합 전 광주와 전남의 시계열과 이어 읽을 수 있다. 광주와 전남 사이의 이동이 도시 안의 이동이 되었으므로, 통합 전후를 잇는 환산 값도 한 번은 공표되어야 한다.
 
@@ -600,9 +584,11 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 다섯째, 군 단위의 이동을 따로 공표한다. 도시 안으로 모이는 청년은 통합 통계에서 유출로 잡히지 않으므로, 광주권, 동부권, 서부권처럼 권역별 값이 함께 나와야 Ⅷ장의 가설을 시험할 수 있다.
 
-### 3. 한계
+### 3. 청년 구간과 표본 크기가 정하는 한계
 
 이 연구는 서로 다른 기관이 서로 다른 청년 나이 구간으로 낸 값을 같은 해에 놓고 읽었으므로 값들을 합치거나 서로 비교해 인과를 말할 수 없다. 인구이동 통계는 이동한 사람의 수를 세지만 이동의 이유와 이동한 사람의 학력, 성별, 소득을 함께 담지 않는다. 문화 향유의 지역 값은 전 연령 응답자의 것이고 광주와 전남의 표본이 작아서 장르 사이의 방향만 읽었다. 취업 의향 설문은 307명의 비확률 표본이다. 통합 이후의 연간 인구이동과 고용 값은 아직 나오지 않았고, 청년 기본 조례는 확정 전이어서 적용 범위가 바뀔 수 있다.
+
+제안과 한계를 적었으니 이제 이 연구가 읽은 숫자를 한자리에 모은다. 이 연구가 읽은 숫자는 전남광주의 청년에 대해 무엇을 말하는가?
 
 ## Ⅹ. 결론
 
@@ -693,30 +679,12 @@ What age ranges and what evidence stand behind the name "MZ generation," and in 
 
 ### 3. Method and Data
 
-The method is a literature study that reads published statistics, government surveys, statutes and academic papers, and states the definition and reference year of every indicator. For cultural participation, the original tables of the Ministry of Culture's 2024 National Survey of Cultural and Artistic Activities, released in August 2025, were read directly to extract values for Gwangju, Jeonnam and Seoul.[^9] Figures on migration, employment, housing and youth policy come from agency releases and from press reports that relay them. Table 1 states the level of verification for each.
+The method is a literature study that reads published statistics, government surveys, statutes and academic papers, and states the definition and reference year of every indicator. For cultural participation, the original tables of the Ministry of Culture's 2024 National Survey of Cultural and Artistic Activities, released in August 2025, were read directly to extract values for Gwangju, Jeonnam and Seoul.[^9] Figures on migration, employment, housing and youth policy come from data published by the agencies concerned, and every figure carries its source in a footnote.
 
-<p class="tcap" id="tab1"><b>Table 1</b> Data and level of verification</p>
-
-| Area | Source | Reference | Verification |
-|---|---|---|---|
-| Migration | Ministry of Data and Statistics, 2025 Domestic Migration Statistics | 2025 | Agency release |
-| Gwangju and Jeonnam by age | Age-specific net migration rates in the same statistics | 2025 | Press citation |
-| Honam, by quarter | Honam Regional Statistics Office, Q3 Honam Regional Economic Trends | Q1–Q3 2025 | Press citation |
-| 20 years of movement to the capital region | Statistics Korea, Population Movement to the Capital Region over the Last 20 Years | 2004–2024 | Press citation |
-| Gwangju youth migration | Gwangju Institute, population impact assessment study | 2015–2024 | Press citation |
-| Youth population | Ministry of the Interior and Safety, resident registration statistics | Nov. 2026 | Agency table |
-| Population projection | Budget Office, Regional Population Projections | 2026–2045 | Press citation |
-| Youth employment | Gwangju Regional Employment and Labor Office, labor market trends | Q3 and Q4 2025 | Press citation |
-| Employment by district | Ministry of Data and Statistics, Regional Employment Survey | H2 2025 | Press citation |
-| Cultural participation | Ministry of Culture, 2024 National Survey of Cultural and Artistic Activities (10,103 respondents) | 2024 | Original agency report |
-| Youth Culture and Arts Pass | Ministry of Culture press release; data from the Arts Council Korea analyzed by a lawmaker's office | 2026 | Release for the former, press citation for the latter |
-| Law and ordinance | Chapter 4 of the Special Act on the Jeonnam-Gwangju Special Metropolitan City; draft Youth Basic Ordinance | 2026 | Statutory text; draft ordinance by press citation |
-| Youth migration policy study | Study by the Korea Research Institute for Human Settlements for the National Assembly Research Service | 2020–2024 | Press citation |
-| Scholarship | Lee 2018, Song 2025, Jeong and Hwang 2025, Shin and Cho 2020, Yu and Ma 2024, Choi 2025, Lee 2025, Yang 2018, Hwang et al. 2025, Oh et al. 2023, Kim and Lee 2022, Lim 2025, Jo and Baek 2024, Seong 2025, Jeon and Jang 2024 | 2018–2025 | Journal citation and abstract |
 
 The age range of "youth" differs from source to source. The Framework Act on Youth uses 19 to 34, pre-merger Gwangju used 19 to 39, Jeonnam used 18 to 45, and employment statistics use 15 to 29. Figures built on different ranges are not added together; they are set side by side within the same year and no further. Regional values in the cultural participation survey belong to respondents of all ages and are not read as values for young people. Age-specific values are published at the national level only.
 
-To answer these questions, the study first has to decide under what name and at what age young people are read. Because age ranges differ from source to source, tracing the history of the name is also a way of learning how to read the numbers.
+To answer these questions, the study first has to decide under what name and at what age young people are read. Who made the label “MZ generation,” with what age range, and can young people be read through it?
 
 ## II. A Name That Bundled Twenty-Five Birth Years
 
@@ -787,7 +755,7 @@ The same criticism was made of the MZ label. Professor Koo Jeong-woo of Sungkyun
 
 This study accepts the criticism and sets two principles. "MZ generation" is used only when quoting, and the unit of analysis is the age range that each source defines for itself. Differences within the same range are reported alongside. If migration in the twenties and migration in the thirties go in different directions, the two are not merged into one number. If employment rates differ from district to district among Gwangju's young people, one metropolitan-wide figure does not stand for them.
 
-With the principles set, the study returns to the city of its first year: how many young people there are, and what legal frame governs how the numbers are read.
+With the principles set, the study returns to the city of its first year. How many young people does the Special City have, and what did the special act make a duty toward them?
 
 ## III. Current Status: The First Year of the Special City
 
@@ -809,9 +777,9 @@ For all ages the direction differs. In the first half of 2025, the largest net o
 
 ### 3. The Duty in Article 325, Paragraph 1
 
-The Special Act on the Establishment of the Jeonnam-Gwangju Special Metropolitan City, the statute that underlies the Special City, was enacted in March 2026 and took effect on 1 July.[^18] The provisions on youth are collected in Chapter 4, "Talent Development and Welfare."[^19] Table 2 sorts them into duties and discretionary powers.
+The Special Act on the Establishment of the Jeonnam-Gwangju Special Metropolitan City, the statute that underlies the Special City, was enacted in March 2026 and took effect on 1 July.[^18] The provisions on youth are collected in Chapter 4, "Talent Development and Welfare."[^19] Table 1 sorts them into duties and discretionary powers.
 
-<p class="tcap" id="tab2"><b>Table 2</b> Youth provisions in Chapter 4 of the Special Act</p>
+<p class="tcap" id="tab1"><b>Table 1</b> Youth provisions in Chapter 4 of the Special Act</p>
 
 | Article | Content | Nature |
 |---|---|---|
@@ -824,7 +792,7 @@ The Special Act on the Establishment of the Jeonnam-Gwangju Special Metropolitan
 As conditions for young people to settle, the provisions name jobs, housing and basic living infrastructure, and add cultural facilities. Only Article 325, paragraph 1 is binding; the rest end in "may." The chapter has no provision fixing the age of youth. Age follows the Framework Act on Youth or is set by ordinance, which is why the draft ordinance seen in Chapter VII matters.
 
 
-With the city’s size and legal frame in hand, the next step is where young people actually moved. Migration is the result of conditions in work, housing and leisure, so the study starts from movement and works back to those conditions.
+With the city’s size and legal frame in hand, the study starts from movement. Where do young people in Gwangju and Jeonnam go, for what reasons, and how does the direction differ by age?
 
 ## IV. The Road That Twentysomethings Take Out
 
@@ -834,7 +802,7 @@ With the city’s size and legal frame in hand, the next step is where young peo
 
 In 2025, 6,118,000 people changed address within or across provincial lines, a mobility rate (movers divided by the population) of 12.0%. The age at which people move most often is the twenties, with a rate of 24.3%, so one in four people in their twenties moved house in a year. The rate for the thirties was 20.4%. The capital region had a net inflow of 38,000, 7,000 fewer than the year before. Because Gwangju’s net outmigration rate was the lowest of the 17 even in a year when net inflow to the capital region fell, its outflow cannot be explained only by a weakening of the pull toward the capital region. Eleven provinces and metropolitan cities had a net outflow, with Gwangju lowest at -1.0%, followed by Jeju (-0.6%) and Ulsan (-0.5%). Jeonnam was one of three regions (with Daejeon and Sejong) that turned from net outflow to net inflow. Looking at people in their twenties alone, net inflow rates were highest in Seoul, Incheon and Daejeon, in that order, and net outflow rates highest in North Gyeongsang, Jeju and Jeonnam.[^6]
 
-Age-specific values reach us through press reports. Gwangju's net migration rate in the twenties is -3.0% and Jeonnam's is -3.1%. Gwangju also had a net outflow in the thirties (-1.6%) and in the forties and fifties (-0.7%). Jeonnam had a net inflow in the thirties and above. Gwangju's annual inflow was 163,000 and its outflow 177,000, a net outflow of about 14,000, and the net outflow for the whole Honam region was 16,000. In December 2025 alone, Gwangju had 12,992 arrivals and 15,015 departures, a net outflow of 2,023, while Jeonnam had a net inflow of 901.[^20]
+By the age-specific net migration rates of the Ministry of Data and Statistics, Gwangju's net migration rate in the twenties is -3.0% and Jeonnam's is -3.1%. Gwangju also had a net outflow in the thirties (-1.6%) and in the forties and fifties (-0.7%). Jeonnam had a net inflow in the thirties and above. Gwangju's annual inflow was 163,000 and its outflow 177,000, a net outflow of about 14,000, and the net outflow for the whole Honam region was 16,000. In December 2025 alone, Gwangju had 12,992 arrivals and 15,015 departures, a net outflow of 2,023, while Jeonnam had a net inflow of 901.[^20]
 
 Differences within Jeonnam are also large. Of the 228 cities, counties and districts in the country in 2025, the one with the highest net inflow rate was Sinan County in Jeonnam (10.8%), while Mokpo had a rate of -3.4%, the highest net outflow rate in Jeonnam and the third highest among local governments nationwide.[^20] These values are for all ages and do not describe young people, but Jeonnam contains places with net inflow and places with net outflow.
 
@@ -929,7 +897,7 @@ The movement of young women deserves separate reading. Jeong Ui-sol and Hwang Gy
 
 Some studies ask directly about the intention to settle. Kim Hwa-yeon and Lee Dae-woong surveyed 261 workers aged 20 to 39 in Gangwon Province and reported that, for young people whose place of origin differs from their place of residence, satisfaction with youth policy, jobs, and health and welfare conditions raised the intention to settle, while for those living where they came from, satisfaction with natural-environment infrastructure did.[^26] The reasons for staying differ by where young people come from, which can be read together with the “from the provinces” identity in Song’s interviews.
 
-If work is the first reason for moving, the indicators for jobs and housing have to show whether they support that reason.
+If work is the first reason for moving, the indicators have to show whether they support it. How far do indicators of jobs and housing support the reasons young people give for leaving?
 
 ## V. Work and Home
 
@@ -1028,7 +996,7 @@ In the Budget Office's Regional Population Projections, the share of the populat
 In 2045 only about half of this city's population will be aged 15 to 64, and the people who turn twenty that year, born in 2016–2025, already live here.
 
 
-If the reason for leaving is work and the burden for those who stay is rent, a share remains that neither explains. Because the special act wrote cultural facilities into the conditions for young people to settle, that share is sought in leisure and culture.
+If the reason for leaving is work and the burden for those who stay is rent, a share remains that neither explains. Because the special act wrote cultural facilities into the conditions for settling, that share is sought in culture. Are the culture young people watch and the culture that is funded for them in the same place?
 
 ## VI. Leisure and Culture
 
@@ -1133,7 +1101,7 @@ Where attendance took place is in the same survey tables. The share seen inside 
 
 The Youth Culture and Arts Pass began in 2024 and is run by the Ministry of Culture and the Arts Council Korea (hereafter ARKO). The 2026 recipients are those born in 2006 and 2007, who receive 150,000 won in points if they live in the capital region and 200,000 won if they live outside it. They can book performances, exhibitions and films at seven ticketing sites, and as of the February announcement films were limited to two bookings in the capital region and four outside it.[^12]
 
-According to an announcement by a lawmaker's office that analyzed ARKO data, of 18.75 billion won in 2026 Pass use as of the October press report, film accounted for 39.3% and concerts for 35.3%, and traditional Korean music for 4.27 million won, or 0.02%.[^40] Of 30,272 Pass payments in Gwangju, 23,466 were for film, or 77.5%, and in Jeonnam 22,336 of 30,191, or 74.0%. These are 9 to 13 percentage points higher than Seoul (64.2%), Gyeonggi (64.7%) and Incheon (64.9%), and Gwangju comes third after Busan (78.5%) and Ulsan (77.9%). The concert share is 5.5% in Gwangju and 6.2% in Jeonnam, a little over half of Seoul (9.9%) and Gyeonggi (10.4%). Traditional Korean music payments were 14 in Gwangju and 25 in Jeonnam, and ballet and dance 25 in Gwangju and 17 in Jeonnam (Figure 9).[^41]
+According to an announcement by a lawmaker's office that analyzed ARKO data, of 18.75 billion won in 2026 Pass use through October 2026, film accounted for 39.3% and concerts for 35.3%, and traditional Korean music for 4.27 million won, or 0.02%.[^40] Of 30,272 Pass payments in Gwangju, 23,466 were for film, or 77.5%, and in Jeonnam 22,336 of 30,191, or 74.0%. These are 9 to 13 percentage points higher than Seoul (64.2%), Gyeonggi (64.7%) and Incheon (64.9%), and Gwangju comes third after Busan (78.5%) and Ulsan (77.9%). The concert share is 5.5% in Gwangju and 6.2% in Jeonnam, a little over half of Seoul (9.9%) and Gyeonggi (10.4%). Traditional Korean music payments were 14 in Gwangju and 25 in Jeonnam, and ballet and dance 25 in Gwangju and 17 in Jeonnam (Figure 9).[^41]
 
 <figure class="chart" id="fig9">
 <figcaption><b>Figure 9</b> Film share of Youth Culture and Arts Pass payments by count, 2026 (%)</figcaption>
@@ -1161,7 +1129,7 @@ The K-ART Young Creators Support Program supports young people as creators. Acco
 
 The two systems support different genres. Pass use gathers 75% in film and concerts, while K-ART limits its target to original creation in the fine arts and does not list film or popular music among its fields. The number and income of young creators working in popular art fields such as music, video and the web are not in the data this study used.
 
-The system that calls young people audiences and the one that calls them creators meet, in the same month, the ordinance that fixes the age of youth. That month’s issues come next.
+The systems that call young people audiences and creators meet, in the same month, the ordinance that fixes the age of youth. How are the age of youth and the programs for them being decided in December 2026?
 
 ## VII. The Issues of December 2026
 
@@ -1171,15 +1139,17 @@ The system that calls young people audiences and the one that calls them creator
 
 The draft Jeonnam-Gwangju Special Metropolitan City Youth Basic Ordinance, proposed by 59 members of the Special City council, was announced for public comment on 3 December, with opinions accepted until the 8th. Pre-merger Gwangju defined youth as aged 19 to 39 and Jeonnam as 18 to 45. Jeonnam raised its upper limit to 45 in 2023. The draft ordinance takes 19 to 39 as the base but treats people up to 45 as youth in the 16 counties the state has designated as depopulation areas.[^5][^46]
 
-Of the 22 cities and counties, the five cities of Mokpo, Yeosu, Suncheon, Naju and Gwangyang and Muan County, six places in all, have an upper limit of 39. Residents aged 40 to 45 in these six lose their status as youth under the basic ordinance, and programs they have been receiving, such as the long-service incentive for small and medium-sized enterprises, the housing allowance for employed youth and the Hope Stepping Stone account, are affected. The number of people affected does not appear in press reports. The draft ordinance has an exception clause allowing age to be set differently according to other laws or ordinances or the nature of an individual program, and which programs fall under the exception is not written down.[^5] If the draft passes, five existing youth-related ordinances will be abolished, and five-year youth policy plans and support for housing, job-seeking, health and debt recovery will be put into the ordinance.[^46] The Gwangnam Daily summarized this by saying that a 42-year-old in Boseong is young and a person of the same age in Suncheon is not.[^47]
+Of the 22 cities and counties, the five cities of Mokpo, Yeosu, Suncheon, Naju and Gwangyang and Muan County, six places in all, have an upper limit of 39. Residents aged 40 to 45 in these six lose their status as youth under the basic ordinance, and programs they have been receiving, such as the long-service incentive for small and medium-sized enterprises, the housing allowance for employed youth and the Hope Stepping Stone account, are affected. The number of people affected has not been published. The draft ordinance has an exception clause allowing age to be set differently according to other laws or ordinances or the nature of an individual program, and which programs fall under the exception is not written down.[^5] If the draft passes, five existing youth-related ordinances will be abolished, and five-year youth policy plans and support for housing, job-seeking, health and debt recovery will be put into the ordinance.[^46] The Gwangnam Daily summarized this by saying that a 42-year-old in Boseong is young and a person of the same age in Suncheon is not.[^47]
 
-The problem of age ranges taken up in Chapter II becomes, in this draft ordinance, a matter of local policy. The same thing is happening nationwide. According to a press report on the National Assembly Research Service’s report, as of February 2025 Gangwon and Jeonnam among the 17 regional governments set the upper limit at 45 and the other 15 at 39, and the report took a favorable view of raising it to 39 while saying that minimum national guidelines are needed.[^48] Raising the upper limit for youth increases the number of people sharing the same funds, and lowering it takes older youth out of support. Depopulation areas have few young people, which can be a reason to set a high upper limit. Which side is right can be judged only when the budget and the target number of people for each program are made public together.
+The problem of age ranges taken up in Chapter II becomes, in this draft ordinance, a matter of local policy. The same thing is happening nationwide. According to the National Assembly Research Service’s report, as of February 2025 Gangwon and Jeonnam among the 17 regional governments set the upper limit at 45 and the other 15 at 39, and the report took a favorable view of raising it to 39 while saying that minimum national guidelines are needed.[^48] Raising the upper limit for youth increases the number of people sharing the same funds, and lowering it takes older youth out of support. Depopulation areas have few young people, which can be a reason to set a high upper limit. Which side is right can be judged only when the budget and the target number of people for each program are made public together.
 
 ### 2. 94 Youth Programs and the Basic Plan Workshop
 
 In January, pre-merger Gwangju City said that it would put 449.9 billion won into 94 youth policy programs in 2026.[^49] This number belongs to the Gwangju area and is not the scale of the Special City as a whole. The Special City is now drafting its Basic Plan for Youth Policy 2027–2031. The Gwangju Institute has had the research since June, and on 5 September about 140 young people from the Gwangju, eastern and western areas held a workshop at the Bitgoeul Startup Station. Across the five areas of jobs, education and vocational training, housing, finance, welfare and culture, and participation and infrastructure, participants pointed to the number of jobs together with gaps between regions in wages, welfare, career growth, education, housing and transport. The opinions are to be organized by area and field and included in the basic plan.[^50]
 
-The budget and the date of confirmation for the basic plan have not been set. Once the plan is confirmed, it will be possible for the first time to see into which programs and amounts the expansion of jobs, housing, basic living infrastructure and cultural and assembly facilities required by Article 325, paragraph 1 in Table 2 is turned.
+The budget and the date of confirmation for the basic plan have not been set. Once the plan is confirmed, it will be possible for the first time to see into which programs and amounts the expansion of jobs, housing, basic living infrastructure and cultural and assembly facilities required by Article 325, paragraph 1 in Table 1 is turned.
+
+If age limits and programs are being set this way, where can the next five years go? Which numbers in 2027–2031 will show the direction of youth policy in Jeonnam-Gwangju?
 
 ## VIII. Outlook: 2027–2031
 
@@ -1201,9 +1171,9 @@ In a Special City that holds both a metropolitan city and rural counties, the tw
 
 ### 3. Schedule and Indicators to Read
 
-Table 3 sets out when and in what unit the indicators read in the earlier chapters can be read again. The timing of releases is estimated from the previous year’s schedule, when the 2025 figures came out on 29 January 2026 (migration) and 24 February (employment by district).[^6][^29]
+Table 2 sets out when and in what unit the indicators read in the earlier chapters can be read again. The timing of releases is estimated from the previous year’s schedule, when the 2025 figures came out on 29 January 2026 (migration) and 24 February (employment by district).[^6][^29]
 
-<p class="tcap" id="tab3"><b>Table 3</b> Schedule and indicators to read, 2027–2031</p>
+<p class="tcap" id="tab2"><b>Table 2</b> Schedule and indicators to read, 2027–2031</p>
 
 | When | Event | Indicator to read |
 |---|---|---|
@@ -1216,7 +1186,7 @@ Table 3 sets out when and in what unit the indicators read in the earlier chapte
 
 The special act made only Article 325, paragraph 1 a duty. The other articles end in “may,” so whether the Youth Development Fund is actually created and whether youth special zones are designated will show in the first budget after the act takes effect. The line between duty and discretion is in the articles, and performance is in the budget documents. Considering that the people who will be in their twenties in 2045 are already born, the five years of 2027–2031 are the period in which the limit, the unit amount and the programs are fixed in front of a shrinking cohort.
 
-If the schedule runs this way, what remains for policy is that the numbers read in the earlier chapters do not gather under a single name.
+If the schedule runs this way, what remains for policy is that the numbers read in the earlier chapters do not gather under a single name. How can policy deal with numbers that split under one name?
 
 ## IX. Discussion
 
@@ -1228,7 +1198,7 @@ The numbers in this study are not summarized by the single name "MZ generation."
 
 What Shin and Cho observed about generational discourse, that generational cleavages take different shapes in employment, income, welfare and political orientation, is also confirmed in the data on Jeonnam-Gwangju.[^14]
 
-### 2. Proposals
+### 2. Five Proposals on Statistical Bases and Disclosure
 
 First, fix the basis of the statistics. Even if the Special City sets the age of youth by ordinance, it should also publish values for the 19-to-34 range of the Framework Act on Youth. Only then can they be read against Seoul and other provinces and against the time series of pre-merger Gwangju and Jeonnam. Because movement between Gwangju and Jeonnam has become movement within a city, a conversion value that links the periods before and after the merger should also be published once.
 
@@ -1240,9 +1210,11 @@ Fourth, extend the surveys to a youth unit. In the Ministry of Culture's survey 
 
 Fifth, publish movement at the county level separately. Young people gathering in the city do not appear as outflow in merged statistics, so values by area, such as the Gwangju, eastern and western areas, must come out together before the hypothesis of Chapter VIII can be tested.
 
-### 3. Limitations
+### 3. Limits Set by Age Ranges and Sample Sizes
 
 This study read values issued by different institutions for different age ranges of youth within the same year, so the values cannot be added together or compared to speak of causation. Migration statistics count the people who moved but do not hold the reasons for moving or the education, sex and income of those who moved. Regional values for cultural participation belong to respondents of all ages and the samples for Gwangju and Jeonnam are small, so only the direction between genres was read. The employment-intention survey is a non-probability sample of 307. Annual migration and employment values after the merger are not out yet, and the youth basic ordinance is not final, so its scope may change.
+
+With the proposals and limits stated, the study now gathers the numbers it has read in one place. What do the numbers this study has read say about young people in Jeonnam-Gwangju?
 
 ## X. Conclusion
 
