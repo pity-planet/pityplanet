@@ -386,7 +386,7 @@ date: 2026-12-12
 
 ### 4. 투입과 성과를 나란히 놓으면
 
-계획이 이행되었는지는 계획서 안의 투입액이나 목표와 후속 문서의 성과 수치를 나란히 놓으면 일부는 읽힌다. 계획이 스스로 짝을 맞춰 내놓지 않으므로 아래는 서로 다른 문서에서 가져와 필자가 맞댄 것이다. 같은 연도, 같은 단위가 아니면 맞대지 않았고, 수치의 출처와 기준 연도를 각 항목에 적었다.
+계획이 이행되었는지는 계획서 안의 투입액이나 목표와 후속 문서의 성과 수치를 나란히 놓으면 일부는 읽힌다. 계획이 스스로 짝을 맞춰 내놓지 않으므로 아래는 서로 다른 문서에서 가져와 맞댄 것이다. 같은 연도, 같은 단위가 아니면 맞대지 않았고, 수치의 출처와 기준 연도를 각 항목에 적었다.
 
 #### 지역문화와 문화도시
 
@@ -558,6 +558,8 @@ date: 2026-12-12
 
 법에 수립 조항이 있어도 그 이름으로 발표된 계획이 공개되지 않은 경우가 있다. 영화 및 비디오물의 진흥에 관한 법률 제3조가 정한 영화진흥 기본계획은 위에서 본 대로다. 만화진흥에 관한 법률 제3조는 기본계획을 정하고 시행계획을 2020년 12월 22일 신설 조항으로 매년 수립하도록 하지만, 확인되는 만화 계획은 2014년 5월 28일 중장기계획과 2019년 10월 17일 발전계획이다.[^50][^51][^52] 문화산업진흥 기본법 제4조는 문화산업 진흥의 중·장기 기본계획을 정하지만 확인되는 계획은 2000년 문화산업비전21이고 이후 계획은 분야별 문서로 나뉘었다.[^53][^54] 한복문화산업 진흥법은 2026년 3월 31일 국회 본회의를 통과했고 공포 1년 뒤 시행된다.[^55] 미술진흥법은 2024년 7월 26일 시행되었고 제1차 기본계획(2025~2029)은 2025년 4월 10일 수립 방향 토론회가 열렸다.[^56][^57] 저작권법은 2026년 2월 10일 개정으로 저작권 보호 종합대책과 매년 추진계획을 정했다.[^58]
 
+부록에 새로 올린 계획 28개 가운데 차수와 기간을 적을 수 있는 것은 문학진흥, 공공디자인, 점자, 한국수어, 국민여가활성화, 국제문화교류 여섯 개뿐이다. 서예진흥, 전통문화산업, 한류산업, 지방문화원, 성균관·향교·서원, 지역신문은 법이 5년이나 3년마다 계획을 세우도록 정하지만 부록에 적을 계획 기간이 없고, 체육 여덟 개와 관광 세 개, 국가유산청의 특별법 다섯 개도 근거 조항과 주기만 적혔다.
+
 ### 2. 심의 기관에 따라 달라지는 공개
 
 계획이 어디서 어떻게 나뉘는지도 공개 수준에 영향을 준다. 콘텐츠산업 기본계획은 국무총리 소속 콘텐츠산업진흥위원회가 심의해 확정하고,[^12] 지역문화진흥 기본계획은 지역문화협력위원회가,[^14] 문화예술교육 종합계획은 문화예술교육지원위원회가 심의한다.[^7] 도서관발전종합계획은 2021년 12월 7일 전부개정 법으로 국가도서관위원회 위원장이 수립한다.[^59] 인문학 진흥 기본계획은 교육부장관이, 인문정신문화 진흥 기본계획은 문체부장관이 세워 함께 발표한다.[^60][^61] 같은 산업 안에서도 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상이 법별로 별도의 계획을 요구하고, 게임산업 종합계획은 2024년 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나가 되었다.[^62] 유산 분야는 2024년 국가유산청 출범 뒤 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하고 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^63][^64] 계획이 갈릴수록 집행률과 이행률을 계획 단위로 합쳐 보기가 어려워진다.
@@ -567,7 +569,31 @@ date: 2026-12-12
 
 ### 1. 이미 움직이는 후속 계획
 
-다음 계획을 준비하는 흔적은 문체부 입찰정보에서 읽힌다. 장애예술인 문화예술활동 지원 제2차 기본계획(2027~2031)의 수립 연구는 2026년 4월 16일부터 입찰이 올라왔고, 제4차 정기간행물 진흥 5개년 계획의 수립 연구는 4월 30일 공고 뒤 5월에 재공고되었다. 도서관발전종합계획은 2026년 11월 6일 「2027년도 도서관발전종합계획 수립시행 운영 지원」 용역이 공고되었다.[^65] 지역문화진흥 기본계획 제3차(2026~2030)는 2026년 9월 15일 발표되었다.[^49] 2026년 만료 계획 가운데 장애예술인만 후속 수립 연구가 확인되고, 문화재, 인문학, 출판, 인쇄, 세계유산 후속 계획은 입찰정보에서 확인되지 않는다.
+다음 계획을 준비하는 흔적은 문체부 입찰정보에서 읽힌다. 만료 전해에 수립 연구를 낸 계획은 셋이다. 제5차 국어발전 기본계획 수립 연구는 2026년 3월 18일부터 입찰이 올라와 3월 31일에 재공고되었고, 제3차 인문정신문화 진흥 기본계획 수립 연구는 3월 3일 입찰 뒤 3월 18일에 재공고되었다. 장애예술인 문화예술활동 지원 제2차 기본계획(2027~2031)의 수립 연구는 4월 16일부터 올라왔다.[^65] 세 계획 모두 2026년 만료 계획의 후속이고, 장애예술인은 첫 기본계획의 계획 기간이 끝나기 여덟 달 전에 후속 연구가 시작된 셈이다. 도서관발전종합계획은 2028년에 만료되는데도 2026년 11월 6일 「2027년도 도서관발전종합계획 수립시행 운영 지원」 용역이 공고되어 11월 20일 재공고되었다. 만료 계획의 수립 연구가 아니라 연도별 시행계획을 돕는 용역이다.[^65] 지역문화진흥 기본계획 제3차(2026~2030)는 2026년 9월 15일 발표되었고, 공예문화산업 진흥 기본계획 제2차(2026~2030)는 6월 30일 발표되었다.[^35][^34]
+
+법에 계획 조항이 새로 생긴 쪽에서도 첫 계획이 준비된다. 제1차 치유관광산업 육성 기본계획 수립 연구는 2026년 2월과 5월에 두 차례 입찰이 올랐고, 제4차 관광개발기본계획 재검토 및 정비 연구는 2월에 입찰되었다.[^65] 문화재, 출판, 인쇄, 세계유산, 문화진흥, 문화예술교육, 예술인 복지 계획은 입찰정보에 수립 연구가 오르지 않았다. 법에 수립 조항이 없는 제4차 정기간행물 진흥 5개년 계획의 수립 연구도 4월 30일 공고 뒤 5월에 재공고되었으나 이 글이 센 법정계획에는 들어가지 않는다.[^65]
+
+다음 표는 2026~2028년에 끝나는 17개 계획의 후속 차수와 준비 단서, 앞 계획에서 이어지는 쟁점을 한곳에 모은 것이다. 후속 차수의 시작 연도는 법이 정한 5년 주기에서 계산한 값이다.
+
+| 끝나는 해 | 계획 | 후속 | 준비 단서 | 앞 계획에서 이어지는 쟁점 |
+|---|---|---|---|---|
+| 2026 | 문화재 보존·관리·활용 기본계획(2022~2026) | 2027~ | | 보수정비사업 집행률 목표 85%(2021년 78%), 문화재관리 예산 목표 1.7조 원(2021년 1.14조 원) |
+| 2026 | 국어 발전 기본계획 제4차(2022~2026) | 제5차 | 수립 연구 입찰 3월 | 세종학당 2025년 252개소, 목표 330개소 |
+| 2026 | 인문학 진흥 기본계획 제2차(2022~2026) | 제3차 인문정신문화 | 수립 연구 입찰 3월 | |
+| 2026 | 출판문화산업 진흥 계획 제5차(2022~2026) | 제6차 | | 출판제작업 매출 4.47조 원에서 4.93조 원 목표 |
+| 2026 | 인쇄문화산업 진흥 계획 제5차(2022~2026) | 제6차 | | |
+| 2026 | 장애예술인 기본계획 제1차(2022~2026) | 제2차(2027~2031) | 수립 연구 입찰 4월 | 지원금 연 200억 원 목표, 2022년 67억 원 |
+| 2026 | 세계유산 기본계획(2022~2026) | 2027~ | | |
+| 2027 | 문화진흥 기본계획 제2차(2023~2027) | 제3차 | | 앞 계획 사이 2020~2022년 3년 공백 |
+| 2027 | 문화예술교육 종합계획 제2차(2023~2027) | 제3차 | | 참여율 11.4%에서 25% 목표 |
+| 2027 | 예술인 복지정책 기본계획 제1차(2023~2027) | 제2차 | | 창작준비금 2023년 660억 원 목표 |
+| 2027 | 한국수어발전기본계획 제2차(2023~2027) | 제3차 | | |
+| 2027 | 문화기술 R&D 기본계획 제4차(2023~2027) | 제5차 | | |
+| 2028 | 독서문화진흥 기본계획 제4차(2024~2028) | 제5차 | | |
+| 2028 | 도서관발전종합계획 제4차(2024~2028) | 제5차 | 연도별 시행계획 용역 11월 | 실행계획 49개 가운데 2025년 우수 31개, 미추진 1개 |
+| 2028 | 박물관·미술관 진흥 기본계획 제3차(2024~2028) | 제4차 | | 수치 목표가 없어 평가 지표 신설이 과제 |
+| 2028 | 문화다양성 보호·증진 기본계획 제2차(2025~2028) | 제3차 | | 문화다양성 지수 개발 예정 |
+| 2028 | 점자발전기본계획 제2차(2024~2028) | 제3차 | | |
 
 ### 2. 쟁점과 변수
 
@@ -575,7 +601,7 @@ date: 2026-12-12
 
 ### 3. 시나리오
 
-세 가지 길이 보인다. 첫째 길은 지난 사례의 연장으로, 후속 계획이 시작 연도 몇 달 뒤에 나오고 계획이 비는 해가 생긴다. 24개 계획의 중앙값이 4.1개월이었으므로 2027년과 2028년 시작 계획의 상당수가 이 길을 따를 것이다. 둘째 길은 수립 연구를 만료 전해에 마쳐 시작 전에 발표하는 것으로, 독서문화진흥 기본계획 제2차(2013년 11월 14일)와 인문학 기본계획 제2차(2021년 12월 21일)가 선례다.[^66][^61] 셋째 길은 같은 기간에 끝나는 계획을 문화기본법의 문화진흥 기본계획 아래에서 한 번에 조정하는 것으로, 13개가 2026~2028년에 몰린 지금 이 방식이 중복 수립을 줄일 수 있다. 어느 쪽이든 계획 단위의 집행률과 이행률을 해마다 공개하는 장치가 없으면 다음 계획도 앞 계획의 성과를 계획 문서 속 한 장으로만 평가하게 된다.
+세 가지 길이 보인다. 첫째 길은 지난 사례의 연장으로, 후속 계획이 시작 연도 몇 달 뒤에 나오고 계획이 비는 해가 생긴다. 24개 계획의 중앙값이 4.1개월이었으므로 2027년과 2028년 시작 계획의 상당수가 이 길을 따를 것이다. 둘째 길은 수립 연구를 만료 전해에 마쳐 시작 전에 발표하는 것으로, 독서문화진흥 기본계획 제2차(2013년 11월 14일)와 인문학 기본계획 제2차(2021년 12월 21일)가 선례다.[^66][^61] 셋째 길은 같은 기간에 끝나는 계획을 문화기본법의 문화진흥 기본계획 아래에서 한 번에 조정하는 것으로, 17개가 2026~2028년에 몰린 지금 이 방식이 중복 수립을 줄일 수 있다. 어느 쪽이든 계획 단위의 집행률과 이행률을 해마다 공개하는 장치가 없으면 다음 계획도 앞 계획의 성과를 계획 문서 속 한 장으로만 평가하게 된다.
 
 ## 부록. 법정계획 열거표
 
@@ -1194,6 +1220,8 @@ MCST's share of total government spending rose from 1.01% in 2009 to 1.42% in 20
 
 ## III. Money Promised and Money Spent
 
+### 1. What settlements show
+
 Plan-level execution is not published; settlements come by programme, account and fund. In fiscal 2024 the MCST general account spent 95.2% of its 3.4221 trillion won budget, the regional balance account 91.8% and the Asian Culture Hub City account, which carries the hub city plan, 81.1%. The Culture and Arts Fund spent 85.1% and the Film Development Fund 49.9% of 138.0 billion won;[^7] the Film Act (Article 3) requires a basic plan, which the ministry identifies as the 2019 Korean film industry development plan, expanded and replaced in November 2023 by the video industry leap strategy.[^8][^9][^10] The Heritage Administration's general account spent 95.8% (Figure 4 shows the 2024 rates).[^7] Over three years its rate rose from 95.4% in 2023 to 95.8% and 97.2% in 2025, while the MCST total moved 94.9%, 94.4% and 95.8%; the Asian Culture Hub City special account ran lower and unsteadier at 87.4%, 81.1% and 85.4%. The artists' creative safety net project under the artists' welfare plan spent 99.9% in both 2023 and 2025.[^11][^12]
 
 <figure class="chart" id="figF">
@@ -1214,6 +1242,8 @@ Plan-level execution is not published; settlements come by programme, account an
 <p class="src">Source: NABO, fiscal 2024 settlement analysis by committee.</p>
 </figure>
 
+
+### 2. Where plan targets meet settlements
 
 The cultural properties plan 2022–2026 sets the management budget as an indicator: 415.7 billion won in 2007, 522.8 billion in 2011, 731.1 billion in 2016, 1.1416 trillion in 2021 and a target of 1.7 trillion in 2026, which needs 8.3% annual growth after 9.3% in 2016–2021; the repair project execution rate was 46%, 70%, 60% and 78% in those years with a target of 85% (Figure 5).[^13] The third content plan reported content spending of 4.2 trillion won, 0.13% of five-year government spending, against sales up 1.8 times from 2011 to 2022.[^14] The disability arts plan aims at 20 billion won a year against 6.7 billion in 2022;[^15] the artists' welfare plan targeted 66 billion won for 23,000 recipients of the creation fund in 2023,[^16] and MCST's 2024 plan records the fund rising from 16.5 billion won and 5,500 people in 2019 to 66 billion and 23,000 in 2023.[^17]
 
@@ -1246,6 +1276,8 @@ The cultural properties plan 2022–2026 sets the management budget as an indica
 <p class="src">Source: Basic Plan for Cultural Properties 2022–2026, indicator table. 2026 values are targets; * marks the execution-rate target.</p>
 </figure>
 
+
+### 3. Projects that repeatedly under-execute
 
 Library plan projects show recurrent under-execution: in 2020, year two of the third plan, the library policy project spent 81.8% of 14.5 billion won, and its new pandemic substitute-service line reached 11.9% of its supplementary budget.[^18] In 2023, 0.52 billion of 16.86 billion won went unused, reportedly because the National Library Committee had long gone unformed.[^19] NABO also flagged low execution of MCST local subsidies, with a 33.0% rate for religious culture facilities in 2024.[^7]
 
@@ -1305,6 +1337,8 @@ Industry plans show implementation through successors that report earlier result
 
 ## IV. Plans Evaluated Down to Task Level
 
+### 1. Annual evaluation of the library plan
+
 Only the library plan publishes task-level evaluation. The 2025 evaluation covered 508 tasks of 48 bodies (97 central, 411 metropolitan) against 495 in 2024, through three stages rating each as excellent, normal or insufficient.[^21] Of 49 action plans, 2024 had 20 excellent, 28 normal and 1 not pursued; 2025 had 31, 17 and 1 (Figure 7); by body, 16 and 32 in 2024 and 23 and 25 in 2025, with no insufficient ratings.[^22][^21] The one not pursued is the library culture cluster branch of the National Library. Normal ratings cluster in facilities and collection tasks, excellent in reading culture, programme and digital tasks.[^21]
 
 <figure class="chart" id="figE">
@@ -1326,6 +1360,8 @@ Only the library plan publishes task-level evaluation. The 2025 evaluation cover
 <p class="src">Source: MCST releases on the library plan evaluation.</p>
 </figure>
 
+
+### 2. Regional differences
 
 Of 17 metropolitan and provincial governments, 12 were rated excellent; the five rated normal were North Chungcheong (25 tasks), South Jeolla (25), North Gyeongsang (24), Gwangju (21) and Gangwon (18) (Figure 8). Task count does not decide the rating: Gyeonggi was excellent with 19 and South Jeolla normal with 25.[^21] Gwangju and South Jeolla share the same stage as the unified Jeonnam-Gwangju special city began in July 2026.[^23]
 
@@ -1391,6 +1427,8 @@ Of 17 metropolitan and provincial governments, 12 were rated excellent; the five
 <p class="src">Source: MCST release of 10 April 2026, annex 1.</p>
 </figure>
 
+
+### 3. Plans without implementation evaluation
 
 No other statutory plan is known to publish task-level implementation rates. Reports to the National Assembly are required by the Reading Culture Promotion Act (Art. 15) and the Framework Act on Culture (Art. 12-2),[^24][^25] the cultural properties plan analyses the previous plan without implementation rates,[^13] and the first craft plan was assessed in the second plan's release only qualitatively.[^26]
 
@@ -1560,6 +1598,8 @@ Gaps overlap terms. The content industry plan lapsed in 2016 under Park, had no 
 
 Film Act Art. 3 and the Comics Promotion Act Art. 3 require basic plans, but the film plan is a 2019 development plan without a stated basis and the latest comics plans date from 2014 and 2019.[^46][^47][^48] The Framework Act on Culture Industry Art. 4 is represented by Culture Industry Vision 21 (2000).[^49][^50] The Hanbok Industry Promotion Act passed on 31 March 2026 and is not yet in force;[^51] the Art Promotion Act took effect on 26 July 2024 and a policy forum on its first plan was held on 10 April 2025.[^52][^53] The Copyright Act, amended 10 February 2026, now sets comprehensive measures and yearly action plans.[^54]
 
+Of the 28 plans added to the appendix, only six have a round and period that can be stated: literature, public design, Braille, sign language, leisure and international cultural exchange. Calligraphy, traditional culture industry, Hallyu industry, local culture centres, Confucian academies and regional newspapers have laws requiring plans every five or three years but no plan period to list, and the eight sports, three tourism and five Heritage Administration special-act plans carry only a clause and a cycle.
+
 ### 2. Disclosure that varies with the deliberating body
 
 Confirming bodies differ: the Content Industry Promotion Committee,[^40] the Regional Culture Cooperation Committee,[^55] the Arts Education Support Committee,[^42] the National Library Committee,[^56] and Education and MCST ministers jointly for the humanities.[^57][^58] The industry laws demand separate plans for each field; the 2024 game plan absorbed the e-sports plan,[^59] and after the 2024 creation of the Cultural Heritage Administration heritage plans come under three acts, with Art. 8 of the Heritage Framework Act leaving type-specific plans to separate laws.[^60][^61] The more plans split, the harder execution and implementation are to add up by plan.
@@ -1568,9 +1608,39 @@ Confirming bodies differ: the Content Industry Promotion Committee,[^40] the Reg
 
 ## VII. What Comes Next for the Seventeen
 
-Bid notices show the next round starting: a second disability arts basic plan (2027–2031) research bid opened on 16 April 2026, a fourth periodicals five-year plan research followed on 30 April, and a notice for supporting the 2027 library plan was posted on 6 November.[^62] The third regional culture plan (2026–2030) was announced on 15 September 2026.[^45] No such notice is visible for the cultural properties, humanities, publishing, printing or world heritage successors due in 2026.
+### 1. Successor plans already moving
+
+Signs of the next plans show in MCST procurement notices. Three plans had research tenders in the year before they expire: the fifth Korean language basic plan (tender from 18 March 2026, re-announced 31 March), the third humanities and humanistic spirit promotion plan (3 March, re-announced 18 March) and the second basic plan for artists with disabilities (2027–2031, from 16 April).[^62] All three follow plans that end in 2026, and for the disability arts plan the successor study started eight months before the first plan's period ends. The library plan ends in 2028, yet a service to support the annual action plan for 2027 was tendered on 6 November 2026 and re-announced on 20 November; it supports yearly plans and is not a study for a successor.[^62] The third regional culture plan (2026–2030) was announced on 15 September 2026 and the second crafts plan (2026–2030) on 30 June.[^27][^26]
+
+First plans are also being prepared where a clause is new. The first healing tourism industry plan had two tenders for its research, in February and May 2026, and a review of the fourth tourism development plan was tendered in February.[^62] Tenders for the cultural properties, publishing, printing, world heritage, culture promotion, arts education and artists' welfare plans do not appear. A research tender for the fourth periodicals five-year plan, which has no statutory clause, was announced on 30 April and re-announced in May but is not counted in this article.[^62]
+
+The table gathers the seventeen plans ending in 2026–2028 with their successors, signs of preparation and issues carried over; successor start years are computed from the five-year cycle.
+
+| Ends | Plan | Successor | Sign of preparation | Issue carried over |
+|---|---|---|---|---|
+| 2026 | Cultural properties plan (2022–2026) | 2027– | | repair execution target 85% (78% in 2021); management budget target 1.7 trillion won (1.14 trillion in 2021) |
+| 2026 | Korean language plan, 4th (2022–2026) | 5th | research tender in March | 252 King Sejong Institutes in 2025 against a target of 330 |
+| 2026 | Humanities plan, 2nd (2022–2026) | 3rd, humanistic spirit | research tender in March | |
+| 2026 | Publishing plan, 5th (2022–2026) | 6th | | publishing sales target 4.47 to 4.93 trillion won |
+| 2026 | Printing plan, 5th (2022–2026) | 6th | | |
+| 2026 | Artists with disabilities, 1st (2022–2026) | 2nd (2027–2031) | research tender in April | target of 20 billion won a year, 6.7 billion in 2022 |
+| 2026 | World heritage plan (2022–2026) | 2027– | | |
+| 2027 | Culture promotion plan, 2nd (2023–2027) | 3rd | | three-year gap of 2020–2022 before |
+| 2027 | Arts education plan, 2nd (2023–2027) | 3rd | | participation 11.4% to a target of 25% |
+| 2027 | Artists' welfare plan, 1st (2023–2027) | 2nd | | creative preparation fund target of 66 billion won in 2023 |
+| 2027 | Korean sign language plan, 2nd (2023–2027) | 3rd | | |
+| 2027 | Culture technology R&D plan, 4th (2023–2027) | 5th | | |
+| 2028 | Reading plan, 4th (2024–2028) | 5th | | |
+| 2028 | Library plan, 4th (2024–2028) | 5th | action plan service tendered in November | of 49 action plans, 31 excellent and 1 not pursued in 2025 |
+| 2028 | Museum plan, 3rd (2024–2028) | 4th | | no numeric targets, so indicators are the task |
+| 2028 | Cultural diversity plan, 2nd (2025–2028) | 3rd | | diversity index planned |
+| 2028 | Braille plan, 2nd (2024–2028) | 3rd | | |
+
+### 2. Issues and variables
 
 Three variables could change their shape. The 2027 MCST budget rises 22.6% to 9.6307 trillion won, but 36.6% of the increase is one programme, the Youth Culture Pass, so it matters whether new money reaches plan-linked projects.[^6] The cut of 17 MCST public bodies to 7 announced in September 2026 and the planned merger of the Gugak broadcaster and the traditional performing arts foundation change who issues and who is evaluated.[^6] And the unified Jeonnam-Gwangju special city, which began in July 2026, changes the unit of metropolitan evaluation.[^23]
+
+### 3. Scenarios
 
 Three paths follow. Past cases continue: successors come a few months into their periods, with median 4.1 months, and uncovered years recur. Or research is completed in the year before expiry and plans announced before the start, as with the second reading plan (14 November 2013) and the second humanities plan (21 December 2021).[^63][^58] Or the plans ending in the same three years are reconciled under the culture promotion basic plan. Without yearly plan-level disclosure of execution and implementation, the next round will again be judged by one chapter inside its successor.
 
