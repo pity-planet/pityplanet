@@ -24,7 +24,7 @@ date: 2026-12-12
 
 ### 1. 문제 제기
 
-2026년 가을, 한국 인디 음악의 현장에서 세 가지 일이 겹쳤다. 첫째, 8월에 부산의 라이브 클럽 오방가르드가 관객의 춤을 허용했다는 이유로 두 달 영업정지를 받았다. 11월 13일에는 홍대의 라이브 클럽에 마포구의 현장 점검이 이어졌고, 일부 클럽은 서서 보던 공연을 좌석제로 바꾸었다. 한 클럽의 매니저는 관객이 평소보다 30~40% 줄었다고 말했다.[^1] 문화체육관광부 장관은 11월 19일 부산 현장에서 음악산업법에 라이브 클럽의 기준을 마련하겠다고 밝혔고, 마포구는 12월 2일 문체부에 법령 개정 전의 행정처리 기준을 묻는 공문을 보냈다.[^2][^3] 같은 해 9월에는 소규모 음악공연장의 정의와 관객의 기립을 허용하는 조항을 담은 공연법 개정안이 발의되었다.[^4]
+2026년 가을, 한국 인디 음악의 현장에서 세 가지 일이 겹쳤다. 첫째, 8월에 부산의 라이브 클럽 오방가르드가 관객의 춤을 허용했다는 이유로 두 달 영업정지를 받았다. 11월 13일에는 홍대의 라이브 클럽에 마포구의 현장 점검이 이어졌고, 일부 클럽은 서서 보던 공연을 좌석제로 바꾸었다. 한 클럽의 매니저는 관객이 평소보다 30~40% 줄었다고 말했다.[^1] 문화체육관광부(이하 문체부) 장관은 11월 19일 부산 현장에서 음악산업법에 라이브 클럽의 기준을 마련하겠다고 밝혔고, 마포구는 12월 2일 문체부에 법령 개정 전의 행정처리 기준을 묻는 공문을 보냈다.[^2][^3] 같은 해 9월에는 소규모 음악공연장의 정의와 관객의 기립을 허용하는 조항을 담은 공연법(공연장 등록과 공연 운영의 기준을 정한 법) 개정안이 발의되었다.[^4]
 
 둘째, 음악의 발견 경로가 한꺼번에 흔들렸다. 11월 13일 멜론 톱100 1위에 인공지능이 작곡하고 부른 곡이 올랐고 2주 넘게 자리를 지켰다.[^5][^6] 스트리밍은 곡당 수익이 한 자릿수 원에 머문다는 계산이 공개되었다.[^7]
 
@@ -54,7 +54,7 @@ date: 2026-12-12
 
 경험 자료는 현황 통계와 보도다. 공연예술통합전산망(KOPIS) 결산, 예술인 실태조사, 한국콘텐츠진흥원의 이용자 조사, 문체부 예산안, 공연법 개정안과 지자체 문서의 보도를 썼다. 온스테이지의 운영은 종료와 10주년 보도로 확인했다. 해외 사례로는 NPR 타이니 데스크, KEXP, 오디오트리, 컬러스를 비교했다.
 
-한계가 있다. 통계는 한국콘텐츠진흥원과 예술인복지재단 조사를 다룬 보도에서 가져왔으므로 표본 설계와 문항의 세부는 이 연구의 범위 밖이다. 온스테이지의 제작비와 출연료, 선정 기준, 인디만의 공연 매출, 전국 라이브 클럽의 수는 공개된 자료에 없어 다루지 않는다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 얻은 사실에는 출처를 달고, 그것을 이은 추론과 반대 해석은 추정이라고 밝힌다.
+한계가 있다. 통계는 한국콘텐츠진흥원과 한국예술인복지재단 조사를 다룬 보도에서 가져왔으므로 표본 설계와 문항의 세부는 이 연구의 범위 밖이다. 온스테이지의 제작비와 출연료, 선정 기준, 인디만의 공연 매출, 전국 라이브 클럽의 수는 공개된 자료에 없어 다루지 않는다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 얻은 사실에는 출처를 달고, 그것을 이은 추론과 반대 해석은 추정이라고 밝힌다.
 
 ## Ⅱ. 이론적 배경
 
@@ -214,13 +214,13 @@ date: 2026-12-12
 문체부의 대중음악 예산은 2025년 약 302억 원에서 2026년 579억 원으로 늘었고, 2027년 안은 802억 원으로 38.5% 늘어난다.[^30] 2027년 안에는 인디음악 생태계 조성에 160억 원이 새로 잡혔다. 세부는 인디음악 허브(가칭) 80억 원, 지역 인디음악 축제 30억 원, 다른 장르와의 협업 30억 원, 해외 진출 지원 20억 원이다. 지역 공연 지원은 53억 원에서 113억 원으로, 선정 개소는 20곳에서 70곳으로 늘어난다. 국회 심의 전의 안이며 확정된 금액이 아니다.
 
 <figure class="chart" id="fig5">
-<figcaption><b>그림 5</b> 문체부 대중음악 예산 (억 원)</figcaption>
+<figcaption><b>그림 5</b> 문화체육관광부 대중음악 예산 (억 원)</figcaption>
 <div class="bars" role="img" aria-label="2025년 약 302, 2026년 579, 2027년 안 802">
 <div class="br"><span class="bl">2025</span><span class="bt"><i style="width:33.6%" title="약 302억 원"></i></span><b>302</b></div>
 <div class="br"><span class="bl">2026</span><span class="bt"><i style="width:64.3%" title="579억 원"></i></span><b>579</b></div>
 <div class="br hi"><span class="bl">2027 안</span><span class="bt"><i style="width:89.1%" title="802억 원"></i></span><b>802</b></div>
 </div>
-<p class="src">자료: 문체부 대중음악 예산 보도. 2025년 값은 보도의 "약 302억 원"이고 2027년은 국회 심의 전의 안이다. 막대 길이는 900억 원을 끝으로 한다.[^30][^31]</p>
+<p class="src">자료: 문화체육관광부 대중음악 예산 보도. 2025년 값은 보도의 "약 302억 원"이고 2027년은 국회 심의 전의 안이다. 막대 길이는 900억 원을 끝으로 한다.[^30][^31]</p>
 </figure>
 
 민간 후원도 있다. 카카오창작재단은 2024년 5월부터 홍대 라이브클럽데이의 대관료와 출연료를 지원한다. 2026년 유료 관객은 약 6,000명으로 2023년의 3,200명보다 약 88% 늘었고 회당 평균 관객은 640명에서 약 1,000명이 되었다.[^32] 다른 보도는 2026년 4월 기준으로 회당 관객이 600명에서 987명, 출연팀이 109팀에서 135팀, 출연료가 50% 넘게 올랐다고 전한다.[^33] 멜론의 트랙제로는 매주 인디 음악 플레이리스트와 방송을 내고 홍대에서 공연 시리즈 트랙제로 얼라이브를 여는 사업으로, 3년 동안 1,000여 팀을 소개했다고 한다.[^34] 후원 이전에는 기존 클럽이 평소 받는 금액 이상을 받지 않는다는 원칙 때문에 표를 다 팔아도 수익이 거의 없었고 행사는 연 3~6회에 그쳤다.
@@ -387,7 +387,7 @@ date: 2026-12-12
 
 | 기능 | 지금 맡는 곳 | 남은 틈 |
 |---|---|---|
-| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | EBS가 스페이스 공감 라이브와 헬로루키를 재개한다고 밝혔으나 매주 한 팀을 골라 이름을 거는 방식을 이어받은 곳은 뚜렷하지 않음[^48] |
+| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | EBS(한국교육방송공사)가 스페이스 공감 라이브와 헬로루키를 재개한다고 밝혔으나 매주 한 팀을 골라 이름을 거는 방식을 이어받은 곳은 뚜렷하지 않음[^48] |
 | 검증 | 공모 상금, 차트, 페스티벌 출연 | 한 곳의 이력으로 모이지 않음 |
 | 제작 | 세션 채널, 재단 지원 | 인디 대상 상설 제작은 허밋과 사운드그리드 등으로 확인되며 |
 | 배포 | 유튜브, 스트리밍 | 영상과 예매가 이어지는 곳은 라이브클럽데이와 멜론 트랙제로 사례 정도 |
@@ -508,7 +508,7 @@ date: 2026-12-12
 
 ### 1. The problem
 
-In autumn 2026 three things happened at once in Korea's indie music scene. First, in August the Busan live club Obangarde was suspended for two months because it let its audience dance. On November 13 Mapo District carried out on-site inspections of Hongdae live clubs, and some clubs turned standing shows into seated ones. One club manager said attendance fell by 30 to 40 percent.[^1] On November 19 the Minister of Culture, Sports and Tourism said in Busan that standards for live clubs would be written into the music industry act, and on December 2 Mapo District sent the ministry an official inquiry asking how to handle cases before the law is revised.[^2][^3] In September an amendment to the Performance Act had been introduced that would define small music venues and allow audiences to stand.[^4]
+In autumn 2026 three things happened at once in Korea's indie music scene. First, in August the Busan live club Obangarde was suspended for two months because it let its audience dance. On November 13 Mapo District carried out on-site inspections of Hongdae live clubs, and some clubs turned standing shows into seated ones. One club manager said attendance fell by 30 to 40 percent.[^1] On November 19 the Minister of Culture, Sports and Tourism said in Busan that standards for live clubs would be written into the music industry act, and on December 2 Mapo District sent the Ministry of Culture, Sports and Tourism (hereafter the ministry) an official inquiry asking how to handle cases before the law is revised.[^2][^3] In September an amendment to the Performance Act, the law that sets standards for venue registration and show operation, had been introduced that would define small music venues and allow audiences to stand.[^4]
 
 Second, the routes by which music is discovered shifted all at once. On November 13 a song composed and sung by artificial intelligence reached No. 1 on Melon's Top 100 and held the spot for more than two weeks.[^5][^6] A published calculation put streaming income at a single-digit number of won per play.[^7]
 
@@ -536,7 +536,7 @@ It divides into three sub-questions.
 
 This is a literature study. Its theoretical frame comes from three strands of academic work: studies that treat live music as an ecology of interdependent places and actors, studies of the platformization of cultural production and algorithmic curation, and Korean studies of the Hongdae indie scene.[^11][^12][^13][^14][^15][^16][^17][^18]
 
-The empirical material is current statistics and press reports: the KOPIS year-end report from the Performing Arts Integrated Network, the Artists Survey, the Korea Creative Content Agency's user survey, the Ministry's budget proposal, and reports on the Performance Act amendment and local-government documents. Onstage's operation was checked through reports on its closure and its tenth anniversary. For overseas cases the study compares NPR's Tiny Desk, KEXP, Audiotree and COLORS.
+The empirical material is current statistics and press reports: the KOPIS year-end report from the Performing Arts Integrated Network, the Artists Survey, the Korea Creative Content Agency's user survey, the Ministry of Culture, Sports and Tourism's budget proposal, and reports on the Performance Act amendment and local-government documents. Onstage's operation was checked through reports on its closure and its tenth anniversary. For overseas cases the study compares the Tiny Desk of National Public Radio (NPR), KEXP, a Seattle public radio station, Audiotree and COLORS.
 
 There are limits. The statistics come from press coverage of the Korea Creative Content Agency and Korea Artists Welfare Foundation surveys, so the survey design and question wording lie outside this study. Onstage's production cost, appearance fees and selection criteria, revenue from indie shows alone, and the number of live clubs nationwide are not in public sources and are not treated. Interpretation is marked apart from evidence: facts taken from reports carry a source, and inference or counter-readings built on them are labelled as estimates.
 
@@ -871,7 +871,7 @@ Table 6 is the author's arrangement of who now holds the functions Onstage held,
 
 | Function | Who holds it now | Remaining gap |
 |---|---|---|
-| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but no one has clearly taken over choosing one act a week[^48] |
+| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS (Korea Educational Broadcasting System) said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but no one has clearly taken over choosing one act a week[^48] |
 | Vetting | Prize money from contests, charts, festival slots | Not gathered into one record |
 | Production | Session channels, foundation support | Permanent production for indie is confirmed at Hermit, Soundgrid and a few others |
 | Distribution | YouTube, streaming | Places linking video to ticketing are limited to cases such as Live Club Day and Melon's Track Zero |
