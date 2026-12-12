@@ -158,3 +158,8 @@ html[lang] .art-text .ko>p.gloss+p,html[lang] .art-text .en>p.gloss+p{text-inden
  .toc-rail a:hover{background:#0B0B0B;color:#F7F6F3}
 }
 @media print{.toc-rail{display:none!important}}
+
+/* ---- 12. Opener plates (page-proportioned colour fields and type plates): small, aligned to the text column ---- */
+.art-plate{margin:1.6rem 22px 2rem;max-width:min(calc(100% - 44px),15rem)}
+@media(min-width:981px) and (max-width:1399px){.art-plate{margin-left:max(40px,calc((100% - 780px)/2));max-width:15rem}}
+@media(min-width:1400px){.art-plate{margin-left:max(40px,calc((100% - 1240px)/2));max-width:17rem}}
