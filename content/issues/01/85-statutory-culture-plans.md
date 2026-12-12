@@ -1,10 +1,10 @@
 ---
 title_en: "Culture Plans the Law Requires: Were They on Time?"
 title_ko: 법이 정한 문화 계획, 제때 나왔나
-dek_en: Twenty-seven statutory culture plans end within three years of each other, and the record of the last round shows late first plans, gaps and little published evaluation.
-dek_ko: 법이 정한 문화 계획 27개가 2026~2028년에 한꺼번에 끝난다. 지난 계획의 집행률과 이행 평가, 늦은 발표와 빈 해를 읽고 다음 순서를 가늠했다. 열거표는 부록이다.
-cover_en: Twenty-seven plans end in three years
-cover_ko: 27개 계획이 3년 안에 끝난다
+dek_en: Thirty statutory culture plans end within three years of each other, and the record of the last round shows late first plans, gaps and little published evaluation.
+dek_ko: 법이 정한 문화 계획 30개가 2026~2028년에 한꺼번에 끝난다. 지난 계획의 집행률과 이행 평가, 늦은 발표와 빈 해를 읽고 다음 순서를 가늠했다. 열거표는 부록이다.
+cover_en: Thirty plans end in three years
+cover_ko: 30개 계획이 3년 안에 끝난다
 tag_en: Sourcebook
 tag_ko: 자료
 section: 자료
@@ -14,8 +14,8 @@ category_ko: 문화정책
 category_en: Cultural Policy
 order: 18
 author: 에디터 @yhk
-summary_ko: 법이 수립을 정한 문화 분야 계획 가운데 기간이 확인되는 27개가 2026~2028년에 끝난다. 이 글은 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 집행, 이행, 현황, 전망 순으로 읽는다. 문체부 소관 결산 집행률은 2023~2025년 94~96%로 높고 산업 계획의 프로그램 집행률은 99%대이지만, K-콘텐츠펀드 자펀드가 결성 첫 해에 투자한 비율은 2020년 22.8%에서 2025년 6.3%로 낮아졌다. 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이며, 법 시행 뒤 첫 기본계획까지는 예술인복지법 10년 남짓, 문화예술교육 약 11.5년이 걸렸다. 후속 계획 수립연구가 이미 시작된 만큼, 행정통합과 지방이양, 예산 비중 회복이 다음 27개 계획의 틀을 정할 변수다. 법정계획 열거표는 부록에 있다.
-summary_en: Twenty-seven statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came over 10 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next twenty-seven plans. The enumerated tables are in the appendix.
+summary_ko: 법이 수립을 정한 문화 분야 계획 가운데 기간이 확인되는 30개가 2026~2028년에 끝난다. 이 글은 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 집행, 이행, 현황, 전망 순으로 읽는다. 문체부 소관 결산 집행률은 2023~2025년 94~96%로 높고 산업 계획의 프로그램 집행률은 99%대이지만, K-콘텐츠펀드 자펀드가 결성 첫 해에 투자한 비율은 2020년 22.8%에서 2025년 6.3%로 낮아졌다. 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이며, 법 시행 뒤 첫 기본계획까지는 예술인복지법 10년 남짓, 문화예술교육 약 11.5년이 걸렸다. 후속 계획 수립연구가 이미 시작된 만큼, 행정통합과 지방이양, 예산 비중 회복이 다음 27개 계획의 틀을 정할 변수다. 법정계획 열거표는 부록에 있다.
+summary_en: Thirty statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came over 10 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next twenty-seven plans. The enumerated tables are in the appendix.
 tags: 법정계획 / statutory plans / 法定計画 / plans légaux / 기본계획 / basic plans / 基本計画 / plans de base / 문화정책 / cultural policy / 文化政策 / politique culturelle / 자료집 / sourcebook / 資料集 / recueil de sources
 date: 2026-12-12
 ---
@@ -24,9 +24,11 @@ date: 2026-12-12
 
 ## Ⅰ. 서론
 
-### 1. 계획 27개가 3년 안에 끝난다
+### 1. 계획 30개가 3년 안에 끝난다
 
-법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 9개, 2027년에 7개, 2028년에 11개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 국어, 인문학, 출판, 인쇄, 장애예술인, 세계유산, 지방문화원 계획과 체육의 바둑 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지, 한국수어, 문화기술 R&D, 문학진흥, 국민여가 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성, 점자, 지역신문 계획과 체육의 스포츠 진흥, 스포츠산업, 스포츠클럽, 태권도 계획, 관광의 국제회의산업 계획이 끝난다. 한 부처가 3년 사이에 27개의 후속 계획을 내야 하는 시기에, 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 확인하는 일이 먼저다.
+법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 10개, 2027년에 7개, 2028년에 13개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 국어, 인문학, 출판, 인쇄, 장애예술인, 세계유산, 지방문화원, 무형유산 계획과 체육의 바둑 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지, 한국수어, 문화기술 R&D, 문학진흥, 국민여가 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성, 점자, 지역신문 계획과 체육의 스포츠 진흥, 스포츠산업, 스포츠클럽, 태권도 계획, 관광의 국제회의산업 계획에 더해 아시아문화중심도시 조성 종합계획과 게임산업 진흥 종합계획이 끝난다. 이 글은 계획 이름에 기본계획이나 종합계획이 붙은, 법에 수립 조항이 있고 계획 기간이 확인되는 계획을 센다. 한 부처가 3년 사이에 30개의 후속 계획을 내야 하는 시기에, 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 확인하는 일이 먼저다.
+
+<aside class="term"><b>법정계획</b> 법이 세우도록 정한 계획이다. 5년쯤 앞을 내다보는 큰 틀이 기본계획이고, 그 틀 안에서 해마다 세부를 정하는 것이 시행계획이다.</aside>
 
 이 글은 법정계획의 현황, 집행, 이행, 수립 시점, 공개 수준, 전망을 차례로 본다. 계획이 약속한 규모와 실제 결산을 맞대어 보고, 이행 평가가 공개된 계획에서는 과제 수준까지 내려가며, 수치가 공개되지 않은 곳은 공개되지 않았다는 사실 자체를 분석 대상으로 삼는다. 법정계획의 열거표와 계획 기간 연표(그림 11)는 부록에 있다.
 
@@ -34,17 +36,17 @@ date: 2026-12-12
 <figcaption><b>그림 1</b> 기간이 끝나는 해별 법정계획 수, 2025~2030년</figcaption>
 <svg viewBox="0 0 640 210" width="100%" role="img" aria-label="연도별 계획 만료 수" font-size="11" font-family="inherit">
 <text x="68.0" y="174" text-anchor="middle" fill="currentColor">2025</text>
-<rect x="40" y="114" width="56" height="44" fill="currentColor"/><text x="68.0" y="109" text-anchor="middle" fill="currentColor">2</text>
+<rect x="40" y="138" width="56" height="20" fill="currentColor"/><text x="68.0" y="133" text-anchor="middle" fill="currentColor">2</text>
 <text x="164.0" y="174" text-anchor="middle" fill="currentColor">2026</text>
-<rect x="136" y="-40" width="56" height="198" fill="currentColor"/><text x="164.0" y="-45" text-anchor="middle" fill="currentColor">9</text>
+<rect x="136" y="58" width="56" height="100" fill="currentColor"/><text x="164.0" y="53" text-anchor="middle" fill="currentColor">10</text>
 <text x="260.0" y="174" text-anchor="middle" fill="currentColor">2027</text>
-<rect x="232" y="4" width="56" height="154" fill="currentColor"/><text x="260.0" y="-1" text-anchor="middle" fill="currentColor">7</text>
+<rect x="232" y="88" width="56" height="70" fill="currentColor"/><text x="260.0" y="83" text-anchor="middle" fill="currentColor">7</text>
 <text x="356.0" y="174" text-anchor="middle" fill="currentColor">2028</text>
-<rect x="328" y="-84" width="56" height="242" fill="currentColor"/><text x="356.0" y="-89" text-anchor="middle" fill="currentColor">11</text>
+<rect x="328" y="28" width="56" height="130" fill="currentColor"/><text x="356.0" y="23" text-anchor="middle" fill="currentColor">13</text>
 <text x="452.0" y="174" text-anchor="middle" fill="currentColor">2029</text>
-<rect x="424" y="92" width="56" height="66" fill="currentColor"/><text x="452.0" y="87" text-anchor="middle" fill="currentColor">3</text>
+<rect x="424" y="108" width="56" height="50" fill="currentColor"/><text x="452.0" y="103" text-anchor="middle" fill="currentColor">5</text>
 <text x="548.0" y="174" text-anchor="middle" fill="currentColor">2030</text>
-<rect x="520" y="114" width="56" height="44" fill="currentColor"/><text x="548.0" y="109" text-anchor="middle" fill="currentColor">2</text>
+<rect x="520" y="138" width="56" height="20" fill="currentColor"/><text x="548.0" y="133" text-anchor="middle" fill="currentColor">2</text>
 <line x1="34" y1="158" x2="630" y2="158" stroke="currentColor"/>
 </svg>
 <p class="src">자료: 부록 표의 계획 기간. 기간이 확인된 계획만 센 것이다.</p>
@@ -165,6 +167,8 @@ date: 2026-12-12
 ### 1. 결산이 알려 주는 것
 
 계획 단위의 집행률은 공개되지 않는다. 결산은 사업과 회계, 기금 단위로 나오기 때문에 계획에 묶인 돈은 사업명을 하나씩 찾아 맞춰야 한다. 국회예산정책처의 2024회계연도 결산 분석으로 문체부와 국가유산청 소관의 집행률을 보면, 문체부 일반회계는 예산현액 3조 4,221억 원 가운데 95.2%를 지출했고 938억 원을 다음 해로 이월, 716억 원을 불용 처리했다. 지역균형발전특별회계는 91.8%, 아시아문화중심도시조성특별회계는 81.1%였다.[^17] 아시아문화중심도시조성특별회계는 종합계획(제3차 수정 2022~2028)을 집행하는 회계이고, 예산현액 1,297억 원 가운데 1,052억 원을 지출하고 152억 원을 이월했다.[^17]
+
+<aside class="term"><b>결산 읽는 법</b> 예산현액은 올해 쓸 수 있게 확정된 돈이다. 집행은 실제로 지출한 돈, 이월은 다음 해로 넘긴 돈, 불용은 쓰지 않고 남긴 돈이다. 일반회계는 세금으로 짜는 기본 예산이고, 기금은 문화예술진흥기금처럼 특정한 목적에 쓰려고 따로 모은 돈이다.</aside>
 
 기금은 편차가 더 크다. 문화예술진흥기금의 지출 집행률은 85.1%였고, 영화발전기금은 계획현액 1,380억 원 가운데 689억 원을 지출해 49.9%에 그쳤다.[^17] 영화 및 비디오물의 진흥에 관한 법률 제3조는 영화진흥 기본계획을 정하고, 문체부는 2019년 10월의 한국영화산업 발전계획을 그 기본계획으로 설명한다. 2023년 11월의 영상산업 도약전략이 이를 확대해 대체했다.[^10][^18][^19] 기본계획이 있는 분야의 기금도 절반만 쓰였다(그림 4). 국가유산청 일반회계는 예산현액 1조 2,390억 원 가운데 11,872억 원을 지출해 95.8%였고 불용은 255억 원이었다.[^17] 3년 흐름으로 보면 국가유산청 일반회계 집행률은 2023년 95.4%, 2024년 95.8%, 2025년 97.2%로 완만히 올랐고,[^20][^21] 문체부 소관 합계는 94.9%, 94.4%, 95.8%로 움직였다. 아시아문화중심도시조성특별회계는 87.4%, 81.1%, 85.4%로 일반회계보다 낮고 해마다 흔들린다.[^20][^21] 예술인 복지 기본계획의 사업인 예술인 창작안전망 구축은 2023년과 2025년 모두 99.9%였다.[^20][^21]
 
@@ -550,7 +554,7 @@ date: 2026-12-12
 
 공백과 지각을 발표한 시점의 정부로 나누어 보면 모양이 갈린다. 24개 계획의 발표 시점을 정부별로 묶으면 박근혜 정부 3개(시작 연도 기준 중앙값 1.5개월 뒤), 문재인 정부 9개(1.3개월 뒤), 윤석열 정부 8개(4.3개월 뒤), 이재명 정부 3개(8.5개월 뒤)다. 이명박 정부는 콘텐츠산업 제1차 한 건이다. 문재인 정부는 건수가 가장 많고 시작 연도 안에 낸 것이 많았지만 방송영상 제5차는 11.5개월이 걸렸다. 윤석열 정부에서는 박물관·미술관 제3차가 11.8개월, 장애예술인 기본계획이 8.2개월 늦었다. 이재명 정부의 3건 중 문화다양성 제2차는 2025년 10월, 지역문화 제3차는 2026년 9월에 발표되어 각각 10.0개월과 8.5개월이 지난 뒤였다. 표본이 24건이므로 정부 사이의 차이를 정권의 성격으로 읽기는 어렵다. 늦은 계획은 임기 초에도, 임기 중반에도 나와서 임기의 시기로 설명되지도 않는다.
 
-계획이 끊긴 해는 정부의 임기와 겹친다. 콘텐츠산업 진흥 기본계획은 박근혜 정부 때인 2016년에 제2차 기간이 끝났고, 문재인 정부 임기 내내 후속 계획이 나오지 않았으며, 윤석열 정부 3년 차인 2024년 6월에 제3차가 나왔다. 문화진흥 기본계획의 2020~2022년 공백은 문재인 정부 후반과 윤석열 정부 첫해에 걸치고 제2차는 윤석열 정부 취임 1년 안인 2023년 4월에 발표되었다. 공예문화산업 진흥 기본계획의 2023~2025년 공백은 윤석열 정부와 이재명 정부 초기에 걸치고, 제2차는 2026년 6월 이재명 정부에서 나왔다. 지역문화진흥 기본계획의 2025년 공백은 윤석열 정부 말기에서 이재명 정부 첫해로 이어졌다. 한 정부의 임기 전체에 걸쳐 후속 차수가 나오지 않은 사례는 콘텐츠산업 계획의 문재인 정부 때가 유일하다. 2026~2028년에 끝나는 27개 계획의 후속 차수는 시작 연도가 2027~2029년이라 모두 이재명 정부 임기(2030년 6월까지) 안에 나와야 한다.
+계획이 끊긴 해는 정부의 임기와 겹친다. 콘텐츠산업 진흥 기본계획은 박근혜 정부 때인 2016년에 제2차 기간이 끝났고, 문재인 정부 임기 내내 후속 계획이 나오지 않았으며, 윤석열 정부 3년 차인 2024년 6월에 제3차가 나왔다. 문화진흥 기본계획의 2020~2022년 공백은 문재인 정부 후반과 윤석열 정부 첫해에 걸치고 제2차는 윤석열 정부 취임 1년 안인 2023년 4월에 발표되었다. 공예문화산업 진흥 기본계획의 2023~2025년 공백은 윤석열 정부와 이재명 정부 초기에 걸치고, 제2차는 2026년 6월 이재명 정부에서 나왔다. 지역문화진흥 기본계획의 2025년 공백은 윤석열 정부 말기에서 이재명 정부 첫해로 이어졌다. 한 정부의 임기 전체에 걸쳐 후속 차수가 나오지 않은 사례는 콘텐츠산업 계획의 문재인 정부 때가 유일하다. 2026~2028년에 끝나는 30개 계획의 후속 차수는 시작 연도가 2027~2029년이라 모두 이재명 정부 임기(2030년 6월까지) 안에 나와야 한다.
 
 ## Ⅵ. 이름만 있거나 보이지 않는 계획
 
@@ -565,7 +569,7 @@ date: 2026-12-12
 계획이 어디서 어떻게 나뉘는지도 공개 수준에 영향을 준다. 콘텐츠산업 기본계획은 국무총리 소속 콘텐츠산업진흥위원회가 심의해 확정하고,[^12] 지역문화진흥 기본계획은 지역문화협력위원회가,[^14] 문화예술교육 종합계획은 문화예술교육지원위원회가 심의한다.[^7] 도서관발전종합계획은 2021년 12월 7일 전부개정 법으로 국가도서관위원회 위원장이 수립한다.[^59] 인문학 진흥 기본계획은 교육부장관이, 인문정신문화 진흥 기본계획은 문체부장관이 세워 함께 발표한다.[^60][^61] 같은 산업 안에서도 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상이 법별로 별도의 계획을 요구하고, 게임산업 종합계획은 2024년 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나가 되었다.[^62] 유산 분야는 2024년 국가유산청 출범 뒤 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하고 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^63][^64] 계획이 갈릴수록 집행률과 이행률을 계획 단위로 합쳐 보기가 어려워진다.
 
 
-## Ⅶ. 27개 계획의 다음 순서
+## Ⅶ. 30개 계획의 다음 순서
 
 ### 1. 이미 움직이는 후속 계획
 
@@ -573,7 +577,7 @@ date: 2026-12-12
 
 법에 계획 조항이 새로 생긴 쪽에서도 첫 계획이 준비된다. 제1차 치유관광산업 육성 기본계획 수립 연구는 2026년 2월과 5월에 두 차례 입찰이 올랐고, 제4차 관광개발기본계획 재검토 및 정비 연구는 2월에 입찰되었다.[^65] 문화재, 출판, 인쇄, 세계유산, 문화진흥, 문화예술교육, 예술인 복지 계획은 입찰정보에 수립 연구가 오르지 않았다. 법에 수립 조항이 없는 제4차 정기간행물 진흥 5개년 계획의 수립 연구도 4월 30일 공고 뒤 5월에 재공고되었으나 이 글이 센 법정계획에는 들어가지 않는다.[^65]
 
-다음 표는 2026~2028년에 끝나는 27개 계획의 후속 차수와 준비 단서, 앞 계획에서 이어지는 쟁점을 한곳에 모은 것이다. 후속 차수의 시작 연도는 법이 정한 5년 주기에서 계산한 값이다.
+다음 표는 2026~2028년에 끝나는 30개 계획의 후속 차수와 준비 단서, 앞 계획에서 이어지는 쟁점을 한곳에 모은 것이다. 후속 차수의 시작 연도는 법이 정한 5년 주기에서 계산한 값이다.
 
 | 끝나는 해 | 계획 | 후속 | 준비 단서 | 앞 계획에서 이어지는 쟁점 |
 |---|---|---|---|---|
@@ -584,6 +588,7 @@ date: 2026-12-12
 | 2026 | 인쇄문화산업 진흥 계획 제5차(2022~2026) | 제6차 | | |
 | 2026 | 장애예술인 기본계획 제1차(2022~2026) | 제2차(2027~2031) | 수립 연구 입찰 4월 | 지원금 연 200억 원 목표, 2022년 67억 원 |
 | 2026 | 세계유산 기본계획(2022~2026) | 2027~ | | |
+| 2026 | 무형유산 보전·진흥 기본계획 제2차(2022~2026) | 제3차 | | |
 | 2026 | 지방문화원 지원·육성 기본계획 제1차(2022~2026) | 제2차 | | 문화원 231개 |
 | 2026 | 바둑진흥기본계획 제1차(2022~2026) | 제2차 | | 의정부 바둑전용경기장 396억 원, 초등 바둑교실 60개교 목표 |
 | 2027 | 문화진흥 기본계획 제2차(2023~2027) | 제3차 | | 앞 계획 사이 2020~2022년 3년 공백 |
@@ -604,6 +609,8 @@ date: 2026-12-12
 | 2028 | 스포츠클럽 진흥 기본계획 제1차(2024~2028) | 제2차 | | 등록 스포츠클럽 5만 개 목표 |
 | 2028 | 태권도 진흥 기본계획 제4차(2024~2028) | 제5차 | | |
 | 2028 | 국제회의산업육성기본계획 제5차(2024~2028) | 제6차 | | 외국인 참가자 130만 명 목표 |
+| 2028 | 아시아문화중심도시 조성 종합계획 제3차 수정(2022~2028) | 후속 종합계획 | | |
+| 2028 | 게임산업 진흥 종합계획(2024~2028) | 후속 종합계획 | | |
 
 ### 2. 쟁점과 변수
 
@@ -611,7 +618,7 @@ date: 2026-12-12
 
 ### 3. 시나리오
 
-세 가지 길이 보인다. 첫째 길은 지난 사례의 연장으로, 후속 계획이 시작 연도 몇 달 뒤에 나오고 계획이 비는 해가 생긴다. 24개 계획의 중앙값이 4.1개월이었으므로 2027년과 2028년 시작 계획의 상당수가 이 길을 따를 것이다. 둘째 길은 수립 연구를 만료 전해에 마쳐 시작 전에 발표하는 것으로, 독서문화진흥 기본계획 제2차(2013년 11월 14일)와 인문학 기본계획 제2차(2021년 12월 21일)가 선례다.[^66][^61] 셋째 길은 같은 기간에 끝나는 계획을 문화기본법의 문화진흥 기본계획 아래에서 한 번에 조정하는 것으로, 27개가 2026~2028년에 몰린 지금 이 방식이 중복 수립을 줄일 수 있다. 어느 쪽이든 계획 단위의 집행률과 이행률을 해마다 공개하는 장치가 없으면 다음 계획도 앞 계획의 성과를 계획 문서 속 한 장으로만 평가하게 된다.
+세 가지 길이 보인다. 첫째 길은 지난 사례의 연장으로, 후속 계획이 시작 연도 몇 달 뒤에 나오고 계획이 비는 해가 생긴다. 24개 계획의 중앙값이 4.1개월이었으므로 2027년과 2028년 시작 계획의 상당수가 이 길을 따를 것이다. 둘째 길은 수립 연구를 만료 전해에 마쳐 시작 전에 발표하는 것으로, 독서문화진흥 기본계획 제2차(2013년 11월 14일)와 인문학 기본계획 제2차(2021년 12월 21일)가 선례다.[^66][^61] 셋째 길은 같은 기간에 끝나는 계획을 문화기본법의 문화진흥 기본계획 아래에서 한 번에 조정하는 것으로, 30개가 2026~2028년에 몰린 지금 이 방식이 중복 수립을 줄일 수 있다. 어느 쪽이든 계획 단위의 집행률과 이행률을 해마다 공개하는 장치가 없으면 다음 계획도 앞 계획의 성과를 계획 문서 속 한 장으로만 평가하게 된다.
 
 ## 부록. 법정계획 열거표
 
@@ -1137,25 +1144,27 @@ date: 2026-12-12
 
 ## I. Introduction
 
-### 1. Twenty-seven plans end within three years
+### 1. Thirty plans end within three years
 
-Counting statutory culture plans with known periods by the year they end gives 9 in 2026, 7 in 2027 and 11 in 2028 (Figure 1). The 2026 group is the cultural properties, Korean language, humanities, publishing, printing, disability arts, world heritage and local culture centre plans, plus the baduk plan; 2027 brings the culture promotion, arts education, artists' welfare, sign language, culture technology R&D, literature and leisure plans; 2028 the reading, library, museum, cultural diversity, Braille and regional newspaper plans, four sports plans (promotion, industry, clubs, taekwondo) and the convention industry plan. Before one ministry drafts twenty-seven successors in three years, it is worth checking how far the last round was carried out in money and in tasks. This article reads the plans' state, execution, implementation, timing, disclosure and outlook; the enumerated tables are in the appendix.
+Counting statutory culture plans with known periods by the year they end gives 10 in 2026, 7 in 2027 and 13 in 2028 (Figure 1). The 2026 group is the cultural properties, Korean language, humanities, publishing, printing, disability arts, world heritage, local culture centre and intangible heritage plans, plus the baduk plan; 2027 brings the culture promotion, arts education, artists' welfare, sign language, culture technology R&D, literature and leisure plans; 2028 the reading, library, museum, cultural diversity, Braille and regional newspaper plans, four sports plans (promotion, industry, clubs, taekwondo) and the convention industry plan, together with the Asian Culture City master plan and the game industry plan. The count covers plans whose statute requires a basic or master plan and whose period is known. Before one ministry drafts thirty successors in three years, it is worth checking how far the last round was carried out in money and in tasks. This article reads the plans' state, execution, implementation, timing, disclosure and outlook; the enumerated tables are in the appendix.
+
+<aside class="term"><b>Statutory plan</b> A plan that a law orders the government to draw up. The basic plan is the large frame looking about five years ahead; the annual implementation plan sets the details each year.</aside>
 
 <figure class="chart" id="figX">
 <figcaption><b>Figure 1</b> Statutory plans by year their period ends, 2025–2030</figcaption>
 <svg viewBox="0 0 640 210" width="100%" role="img" aria-label="연도별 계획 만료 수" font-size="11" font-family="inherit">
 <text x="68.0" y="174" text-anchor="middle" fill="currentColor">2025</text>
-<rect x="40" y="114" width="56" height="44" fill="currentColor"/><text x="68.0" y="109" text-anchor="middle" fill="currentColor">2</text>
+<rect x="40" y="138" width="56" height="20" fill="currentColor"/><text x="68.0" y="133" text-anchor="middle" fill="currentColor">2</text>
 <text x="164.0" y="174" text-anchor="middle" fill="currentColor">2026</text>
-<rect x="136" y="-40" width="56" height="198" fill="currentColor"/><text x="164.0" y="-45" text-anchor="middle" fill="currentColor">9</text>
+<rect x="136" y="58" width="56" height="100" fill="currentColor"/><text x="164.0" y="53" text-anchor="middle" fill="currentColor">10</text>
 <text x="260.0" y="174" text-anchor="middle" fill="currentColor">2027</text>
-<rect x="232" y="4" width="56" height="154" fill="currentColor"/><text x="260.0" y="-1" text-anchor="middle" fill="currentColor">7</text>
+<rect x="232" y="88" width="56" height="70" fill="currentColor"/><text x="260.0" y="83" text-anchor="middle" fill="currentColor">7</text>
 <text x="356.0" y="174" text-anchor="middle" fill="currentColor">2028</text>
-<rect x="328" y="-84" width="56" height="242" fill="currentColor"/><text x="356.0" y="-89" text-anchor="middle" fill="currentColor">11</text>
+<rect x="328" y="28" width="56" height="130" fill="currentColor"/><text x="356.0" y="23" text-anchor="middle" fill="currentColor">13</text>
 <text x="452.0" y="174" text-anchor="middle" fill="currentColor">2029</text>
-<rect x="424" y="92" width="56" height="66" fill="currentColor"/><text x="452.0" y="87" text-anchor="middle" fill="currentColor">3</text>
+<rect x="424" y="108" width="56" height="50" fill="currentColor"/><text x="452.0" y="103" text-anchor="middle" fill="currentColor">5</text>
 <text x="548.0" y="174" text-anchor="middle" fill="currentColor">2030</text>
-<rect x="520" y="114" width="56" height="44" fill="currentColor"/><text x="548.0" y="109" text-anchor="middle" fill="currentColor">2</text>
+<rect x="520" y="138" width="56" height="20" fill="currentColor"/><text x="548.0" y="133" text-anchor="middle" fill="currentColor">2</text>
 <line x1="34" y1="158" x2="630" y2="158" stroke="currentColor"/>
 </svg>
 <p class="src">Source: plan periods in the appendix tables. Only plans with stated periods are counted.</p>
@@ -1268,6 +1277,8 @@ MCST's share of total government spending rose from 1.01% in 2009 to 1.42% in 20
 ### 1. What settlements show
 
 Plan-level execution is not published; settlements come by programme, account and fund. In fiscal 2024 the MCST general account spent 95.2% of its 3.4221 trillion won budget, the regional balance account 91.8% and the Asian Culture Hub City account, which carries the hub city plan, 81.1%. The Culture and Arts Fund spent 85.1% and the Film Development Fund 49.9% of 138.0 billion won;[^7] the Film Act (Article 3) requires a basic plan, which the ministry identifies as the 2019 Korean film industry development plan, expanded and replaced in November 2023 by the video industry leap strategy.[^8][^9][^10] The Heritage Administration's general account spent 95.8% (Figure 4 shows the 2024 rates).[^7] Over three years its rate rose from 95.4% in 2023 to 95.8% and 97.2% in 2025, while the MCST total moved 94.9%, 94.4% and 95.8%; the Asian Culture Hub City special account ran lower and unsteadier at 87.4%, 81.1% and 85.4%. The artists' creative safety net project under the artists' welfare plan spent 99.9% in both 2023 and 2025.[^11][^12]
+
+<aside class="term"><b>Budget terms</b> The budget figure is what the year's budget allowed to be spent after adjustments. Execution is actual spending, carry-over is money moved to the next year, and unused is money left unspent. The general account is the basic budget funded by taxes; a fund is money set aside for a specific purpose, such as the Culture and Arts Fund.</aside>
 
 <figure class="chart" id="figF">
 <figcaption><b>Figure 4</b> Execution rates in fiscal 2024 settlements, MCST and Heritage Administration (spending ÷ budget, %)</figcaption>
@@ -1651,7 +1662,7 @@ Confirming bodies differ: the Content Industry Promotion Committee,[^40] the Reg
 
 
 
-## VII. What Comes Next for the Twenty-seven
+## VII. What Comes Next for the Thirty
 
 ### 1. Successor plans already moving
 
@@ -1659,7 +1670,7 @@ Signs of the next plans show in MCST procurement notices. Three plans had resear
 
 First plans are also being prepared where a clause is new. The first healing tourism industry plan had two tenders for its research, in February and May 2026, and a review of the fourth tourism development plan was tendered in February.[^62] Tenders for the cultural properties, publishing, printing, world heritage, culture promotion, arts education and artists' welfare plans do not appear. A research tender for the fourth periodicals five-year plan, which has no statutory clause, was announced on 30 April and re-announced in May but is not counted in this article.[^62]
 
-The table gathers the twenty-seven plans ending in 2026–2028 with their successors, signs of preparation and issues carried over; successor start years are computed from the five-year cycle.
+The table gathers the thirty plans ending in 2026–2028 with their successors, signs of preparation and issues carried over; successor start years are computed from the five-year cycle.
 
 | Ends | Plan | Successor | Sign of preparation | Issue carried over |
 |---|---|---|---|---|
@@ -1670,6 +1681,7 @@ The table gathers the twenty-seven plans ending in 2026–2028 with their succes
 | 2026 | Printing plan, 5th (2022–2026) | 6th | | |
 | 2026 | Artists with disabilities, 1st (2022–2026) | 2nd (2027–2031) | research tender in April | target of 20 billion won a year, 6.7 billion in 2022 |
 | 2026 | World heritage plan (2022–2026) | 2027– | | |
+| 2026 | Intangible heritage plan, 2nd (2022–2026) | 3rd | | |
 | 2026 | Local culture centres plan, 1st (2022–2026) | 2nd | | 231 centres |
 | 2026 | Baduk plan, 1st (2022–2026) | 2nd | | Uijeongbu arena 39.6 billion won; 60 schools with baduk classes targeted |
 | 2027 | Culture promotion plan, 2nd (2023–2027) | 3rd | | three-year gap of 2020–2022 before |
@@ -1690,6 +1702,8 @@ The table gathers the twenty-seven plans ending in 2026–2028 with their succes
 | 2028 | Sports club plan, 1st (2024–2028) | 2nd | | 50,000 registered clubs targeted |
 | 2028 | Taekwondo plan, 4th (2024–2028) | 5th | | |
 | 2028 | Convention industry plan, 5th (2024–2028) | 6th | | 1.3 million foreign participants targeted |
+| 2028 | Asian Culture City master plan, 3rd revision (2022–2028) | successor master plan | | |
+| 2028 | Game industry master plan (2024–2028) | successor master plan | | |
 
 ### 2. Issues and variables
 
