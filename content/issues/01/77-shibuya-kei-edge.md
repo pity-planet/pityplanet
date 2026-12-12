@@ -1,6 +1,6 @@
 ---
-title_en: The Edge of Shibuya-kei: Fishmans and Polaris
-title_ko: 시부야계의 가장자리, 피쉬만즈와 폴라리스
+title_en: Two Bands at the Edge of Shibuya-kei
+title_ko: 시부야계의 가장자리에 선 두 밴드
 dek_en: Both bands are often cited as standing at the border of Shibuya-kei. Following where the name came from and who inherited whom, this piece asks on what ground that border is drawn.
 dek_ko: 두 밴드는 흔히 시부야계의 경계에 선 팀으로 불린다. 이름이 어디서 나왔고 누가 누구를 이어받았는지 따라가며, 그 경계가 어떤 기준에서 그어지는지 살핀다.
 cover_en: Fishmans fans opened a café in Hongdae in 2003

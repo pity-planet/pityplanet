@@ -1,6 +1,6 @@
 ---
-title_en: One Venue's 2025, Read Program by Program
-title_ko: 한 극장의 2025년, 공연 249건을 읽다
+title_en: One Venue's 2025
+title_ko: 한 극장의 2025년
 dek_en: Of 218 stagings in the two halls of Gwangju Arts Center, 63% were rentals and 14% were programmed by the venue itself.
 dek_ko: 광주예술의전당 대극장과 소극장의 무대 218건 가운데 63%는 빌려 준 무대였고, 극장이 직접 기획한 공연은 14%였다.
 cover_en: 63% of hall stages were rentals
