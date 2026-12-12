@@ -171,3 +171,83 @@ def for_article(slug, a):
     else:
         return None
     return (pre,) + CAPTIONS[slug]
+
+
+# ================================================================ category dividers (print, black page; light ink)
+JAMO_L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
+JAMO_V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'
+JAMO_T = ['', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ', 'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ']
+
+
+def _jamo(c):
+    o = ord(c) - 0xAC00
+    if not 0 <= o < 11172: return [c]
+    return [JAMO_L[o // 588], JAMO_V[o % 588 // 28]] + ([JAMO_T[o % 28]] if o % 28 else [])
+
+
+def jamo(titles, W=60):
+    """Philosophy: each title, then the same title taken apart into its letters, a line at a time further."""
+    L = []
+    for t in titles:
+        L.append([(cut(t, W), '')])
+        parts = [_jamo(c) for c in t]
+        n = len(parts)
+        for step in (n // 3, 2 * n // 3, n):
+            s = ''.join(''.join(p) for p in parts[:step]) + ''.join(t[step:])
+            L.append([(cut(s, W), 'hi' if step == n else '')])
+        L.append('')
+    return _pre(L[:-1], 'jam')
+
+
+def tree(arts_chs, W=60):
+    """Culture: the pieces and their chapters as a directory tree."""
+    L = ['.']
+    for k, (no, title, chs) in enumerate(arts_chs):
+        last = k == len(arts_chs) - 1
+        L.append([('└── ' if last else '├── ', ''), (f'{no:02d} ', 'hi'), (cut(title, W - 8), '')])
+        for j, c in enumerate(chs):
+            L.append(('    ' if last else '│   ') + ('└── ' if j == len(chs) - 1 else '├── ') + cut(c, W - 8))
+    return _pre(L, 'tre')
+
+
+def bars(rows, unit, W=40):
+    """Policy: box-drawing bars, one per value; rows = [(label, value)]. Scale: the largest value fills W cells."""
+    m = max(v for _, v in rows)
+    L = []
+    for lab, v in rows:
+        n = round(v / m * W / 2)  # full blocks are two cells wide
+        L.append([(pad(lab, 14), ''), ('█' * n, 'hi'), (f' {v:g}{unit}', '')])
+    L.append([(' ' * 14 + '└' + '─' * (W // 2 - 1), '')])
+    return _pre(L, 'bar')
+
+
+def board(rows, W=62):
+    """Internet culture: a community board list. rows = [(no, title, author, page)]."""
+    head = pad('번호', 6) + pad('제목', W - 26) + '글쓴이'
+    L = [[(head, 'hi')], '─' * (W // 2)]
+    for no, t, au, pg in rows:
+        L.append(pad(f'{no:02d}', 6) + pad(cut(t, W - 28), W - 26) + cut(au, 14) + (f'  {pg}' if pg else ''))
+    L.append('─' * (W // 2))
+    return _pre(L, 'brd')
+
+
+def names_band(names, W=62, rows=6):
+    """Region: the place names the pieces name, repeated across the band."""
+    s = ' · '.join(names) + ' · '
+    L, i = [], 0
+    for r in range(rows):
+        line = ''
+        while width(line) < W:
+            line += s[i % len(s)]; i += 1
+        L.append([(cut(line, W), 'hi' if r % 2 else '')])
+    return _pre(L, 'nmb')
+
+
+def ruler(first, last, per=5):
+    """Index: a page ruler of the issue, one mark per five pages (+), a long one per ten (|), a number per fifty."""
+    ps = list(range((first + per - 1) // per * per, last + 1, per))
+    ticks = ''.join('|' if p % 10 == 0 else '+' for p in ps)
+    nums = ''
+    for k, p in enumerate(ps):
+        if p % 50 == 0: nums += ' ' * (k - len(nums)) + str(p)
+    return _pre([nums, [(ticks, 'hi')], [(ticks.replace('+', ' '), 'hi')]], 'rul')
