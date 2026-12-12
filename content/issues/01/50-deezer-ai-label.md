@@ -10,6 +10,8 @@ tag_ko: 노트
 section: 노트
 kind: note
 topic: 인터넷문화
+category_ko: 인터넷문화
+category_en: Internet Culture
 order: 11
 author: 에디터 @yhk
 summary_en: Since June 2025 the music service Deezer has tagged albums that contain fully AI-generated tracks and has dropped those tracks from recommendations, and in October 2026 it announced a switch to hide them from search. This note reads Deezer's public documents beside the policies of Spotify, YouTube, Apple Music and Bandcamp and asks what a label settles and what it does not. The label began as the service's own sorting tool against fraudulent streaming and catalogue overload, and only later became information for listeners. A detector's label speaks only for what the detector caught, and the absence of a label means something different on each service. Research suggests the label itself changes how a song is heard. For a label to be useful, services need to say who decided, what the object was, what absence means and who corrects an error.
