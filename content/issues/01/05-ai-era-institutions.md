@@ -24,13 +24,13 @@ date: 2026-12-12
 
 같은 해 인공지능을 둘러싼 환경도 달라졌다. 1월 22일 AI 기본법이 시행되었다. 생성형 AI 결과물의 표기 의무는 1년 이상의 계도기간을 두어 사실 조사와 과태료가 미뤄졌다(코리아넷뉴스 2026). 2월에 유네스코는 『창의성을 위한 정책 재편』 4판에서 생성형 AI 때문에 2028년까지 음악 창작자는 수입의 24%를, 영상 창작자는 21%를 잃을 수 있다고 전망했다(UNESCO 2026). 문체부는 문화인공지능정책과를 새로 두고 AI 콘텐츠 진흥법의 연내 발의를 추진하고 있다(디지털데일리 2026.7.14).
 
-이 변화가 지역 예술인에게 닿는 모양은 숫자로 보인다. 광주 동구가 2026년 1~3월에 예술인 502명을 조사한 결과 월평균 총소득은 212만 원으로 2026년 최저임금 월 215만 6,880원에 못 미쳤다. 순수한 창작 활동의 월평균 소득은 67만 2천 원이었다(경향신문 2026.10.7). 한 해로 환산하면 약 806만 원이다. 이 환산은 필자의 계산이다.
+이 변화가 지역 예술인에게 닿는 모양은 숫자로 보인다. 광주 동구가 2026년 1~3월에 예술인 502명을 조사한 결과 월평균 총소득은 212만 원으로 2026년 최저임금 월 215만 6,880원에 못 미쳤다. 순수한 창작 활동의 월평균 소득은 67만 2천 원이었다(경향신문 2026.10.7). 한 해로 환산하면 약 806만 원으로 추정한다.
 
 새 행정 체계가 문화 조직과 상징을 짜는 중이고 기관이 AI를 쓰고 규제하는 기준은 비어 있다. 이 시점에 정한 기준과 이름은 이후 사업의 바탕이 된다. 이 글은 그 기준을 어디서부터 세울지 제안한다.
 
 ### 2. 연구 질문
 
-이 글은 세 가지를 묻는다. 첫째, 문화예술 기관이 맡아 온 일 가운데 AI가 가장 크게 건드리는 것은 무엇인가. 둘째, 그 변화 속에서 문화예술이 사회에서 맡는 소임은 어디까지 좁힐 수 있는가. 셋째, 통합특별시는 문화 기반과 브랜드를 어떤 순서로 정리해야 하는가. 마지막 질문에는 실행 가능한 제안서로 답한다.
+AI가 건드리는 기관의 일은 무엇이고, 그 뒤에도 남는 문화예술의 소임은 어디까지인가? 이 글은 이 두 물음을 앞세운다. 세 번째 물음은 통합특별시가 문화 기반과 브랜드를 어떤 순서로 정리해야 하는가이며, 실행 가능한 제안서로 답한다.
 
 ### 3. 연구 방법과 범위
 
@@ -160,7 +160,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 유네스코 보고서는 120여 개국의 자료를 쓰며 창작자 수입의 35%가 디지털에서 나온다고 했다. 2018년의 17%에서 두 배가 된 수치다. 문화에 대한 직접 공공 재정은 세계 평균 GDP의 0.6% 아래이고 줄고 있다(UNESCO 2026). 같은 수치를 CISAC이 위탁한 연구도 냈다. 이 연구는 5년 누적 손실을 약 220억 유로로 추정하고, AI 관련 음악과 영상 수익이 약 30억 유로에서 640억 유로로 늘 수 있다고 보았다(CISAC 2024). 전망치이고 실제 손실이 아니다.
 
-영국 아트카운슬은 2025년 6월에 『실무에서의 책임 있는 AI』를 냈다. 내부 거버넌스 구조, 내부 AI 정책, 지원 심사에서의 AI 사용에 관한 공개 성명이 들어 있다. 지원 심사와 의사결정에 생성형 AI를 쓰지 않는다고 밝히고 있다. 2019년부터 2025년까지 약 400만 파운드를 AI를 쓰는 창작 실무자 200여 건에 지원했고 그 분석을 2026년 1월에 공개했다(Arts Council England 2025, 2026). 건당 평균은 약 2만 파운드다. 이는 필자의 계산이다. 이 사례에서 옮길 점은 두 가지다. 기관 스스로 쓰는 기준을 공개했고, 창작 지원을 했으면 그 결과를 분석해서 공개했다.
+영국 아트카운슬은 2025년 6월에 『실무에서의 책임 있는 AI』를 냈다. 내부 거버넌스 구조, 내부 AI 정책, 지원 심사에서의 AI 사용에 관한 공개 성명이 들어 있다. 지원 심사와 의사결정에 생성형 AI를 쓰지 않는다고 밝히고 있다. 2019년부터 2025년까지 약 400만 파운드를 AI를 쓰는 창작 실무자 200여 건에 지원했고 그 분석을 2026년 1월에 공개했다(Arts Council England 2025, 2026). 건당 평균은 약 2만 파운드로 계산된다. 이 사례에서 옮길 점은 두 가지다. 기관 스스로 쓰는 기준을 공개했고, 창작 지원을 했으면 그 결과를 분석해서 공개했다.
 
 ### 7. 확인하지 못한 현황
 
@@ -264,7 +264,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 6. 소요 예산
 
-예산은 필자의 추정이다. 근거는 두 가지다. 정부가 밝힌 재정 인센티브는 4년간 최대 20조 원이다. 그 0.1%는 200억 원이다. 또 2026년 광주의 AI 예산은 1,597억 원이다. 이 제안의 연평균 50억 원은 그 약 3.1%에 해당한다. 두 계산은 필자의 것이다. 인센티브는 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어 확정된 재원이 아니다. 따라서 표 4의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
+예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 인센티브는 4년간 최대 20조 원이다. 그 0.1%는 200억 원이다. 또 2026년 광주의 AI 예산은 1,597억 원이다. 이 제안의 연평균 50억 원은 그 약 3.1%에 해당한다. 두 계산은 필자가 했다. 인센티브는 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어 확정된 재원이 아니다. 따라서 표 4의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
 
 <p class="tcap" id="tab4"><b>표 4</b> 소요 예산 개요, 4년 합계 (필자 추정)</p>
 
@@ -279,7 +279,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 | 브랜드와 환류 | 9, 평가 | 16 | 8% | 기준 제작, 평가 보고서 |
 | 합계 |  | 200 | 100% |  |
 
-일부 항목은 비율만 정하고 단가를 정하지 않았다. 건당 지원액과 인력 규모는 근거가 되는 자료가 지역에 없다. 아트카운슬의 건당 평균 약 2만 파운드는 영국의 사정이므로 그대로 쓰지 않았다. 1단계의 실태조사와 상담 수요 조사 결과가 나오면 2027년 하반기에 단가를 확정한다.
+각주 1) 총액 200억 원은 인센티브 상한 20조 원의 0.1%를 기준점으로 삼은 필자 추정이다. 연평균 50억 원은 2026년 광주 AI 예산 1,597억 원의 약 3.1%다. 사업군 비율도 필자 추정이며 산정 근거 열은 가정을 밝힌 것이다. 일부 항목은 비율만 정하고 단가를 정하지 않았다. 건당 지원액과 인력 규모는 근거가 되는 자료가 지역에 없다. 아트카운슬의 건당 평균 약 2만 파운드는 영국의 사정이므로 그대로 쓰지 않았다. 1단계의 실태조사와 상담 수요 조사 결과가 나오면 2027년 하반기에 단가를 확정한다.
 
 ### 7. 성과 지표
 
@@ -330,7 +330,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 2. 한계
 
-이 글에는 한계가 있다. 보도에서 인용한 수치는 원문과 대조하지 못했다. 광주 동구 조사는 한 구의 502명이고 전남 시군의 소득 자료는 없다. 학술 문헌 가운데 Doshi와 Hauser, Zhou와 Lee는 실험 연구여서 지역 예술의 현실에 바로 옮길 수 없다. 예산과 목표치는 필자의 추정이다. 통합특별시의 문화 조직과 재단 개편은 이 글을 쓰는 시점에 확정되지 않은 부분이 있다. 필자는 광주 문화예술계에서 일하며, 이 경험이 시각에 영향을 주었을 수 있다. 소속 기관의 내부 문서는 쓰지 않았다.
+이 글에는 한계가 있다. 보도에서 인용한 수치는 원문과 대조하지 못했다. 광주 동구 조사는 한 구의 502명이고 전남 시군의 소득 자료는 없다. 학술 문헌 가운데 Doshi와 Hauser, Zhou와 Lee는 실험 연구여서 지역 예술의 현실에 바로 옮길 수 없다. 예산과 목표치는 필자의 추정이다. 통합특별시의 문화 조직과 재단 개편은 이 글을 쓰는 시점에 확정되지 않은 부분이 있다. 내부 문서는 쓰지 않았다.
 
 ## Ⅸ. 결론
 
@@ -399,7 +399,7 @@ At midnight on 1 July 2026, Jeollanam-do and Gwangju Metropolitan City were abol
 
 The AI environment changed in the same year. The AI Basic Act took effect on 22 January. Labeling of generative output got a grace period of at least a year, which defers fact-finding and fines (Korea.net News 2026). In February UNESCO's *Re|Shaping Policies for Creativity*, fourth edition, projected that by 2028 generative AI could cost music creators 24% of their income and audiovisual creators 21% (UNESCO 2026). The Ministry of Culture set up a new Culture AI Policy Division and is pushing to table an AI content promotion bill within the year (Digital Daily 2026.7.14).
 
-How this reaches local artists shows in one survey. In January to March 2026, Gwangju's Dong District surveyed 502 artists. Their mean monthly total income was 2.12 million won, below the 2026 minimum wage of 2,156,880 won a month. Income from creative work alone averaged 672,000 won a month (Kyunghyang 2026.10.7). That is about 8.06 million won a year, by the author's conversion.
+How this reaches local artists shows in one survey. In January to March 2026, Gwangju's Dong District surveyed 502 artists. Their mean monthly total income was 2.12 million won, below the 2026 minimum wage of 2,156,880 won a month. Income from creative work alone averaged 672,000 won a month (Kyunghyang 2026.10.7). That comes to about 8.06 million won a year, by the author's estimate.
 
 The new administration is still building its cultural bureaus and symbols, and institutions have no shared rule for using or restraining AI. Whatever is set now becomes the base for later projects. This article proposes where to start.
 
@@ -535,7 +535,7 @@ On the industry side, Gwangju fixed an AI budget of 159.7 billion won for 2026. 
 
 The UNESCO report uses data from over 120 countries and says digital sources make up 35% of creators' income, double the 17% of 2018. Direct public funding for culture is under 0.6% of GDP worldwide and falling (UNESCO 2026). A CISAC-commissioned study put the same projections at 24% for music and 21% for audiovisual, estimated cumulative losses of about 22 billion euros over five years, and saw AI-related music and audiovisual revenue rising from about 3 billion to 64 billion euros (CISAC 2024). These are projections, not measured losses.
 
-Arts Council England published *Responsible AI in Practice* in June 2025. It sets out an internal governance structure, an internal AI policy and a public statement on AI in grant-making, and says it does not use generative AI in assessment and decisions. Between 2019 and 2025 it put about 4 million pounds into some 200 projects by practitioners using AI, and published its analysis in January 2026 (Arts Council England 2025, 2026). That is about 20,000 pounds a project, by the author's calculation. Two things carry over: the institution published the rules it uses itself, and having funded work, it analyzed and published the results.
+Arts Council England published *Responsible AI in Practice* in June 2025. It sets out an internal governance structure, an internal AI policy and a public statement on AI in grant-making, and says it does not use generative AI in assessment and decisions. Between 2019 and 2025 it put about 4 million pounds into some 200 projects by practitioners using AI, and published its analysis in January 2026 (Arts Council England 2025, 2026). That works out to about 20,000 pounds a project. Two things carry over: the institution published the rules it uses itself, and having funded work, it analyzed and published the results.
 
 ### 7. What could not be confirmed
 
@@ -639,7 +639,7 @@ The schedule runs four years, 2027 to 2030. Four years is the author's choice, m
 
 ### 6. Budget
 
-The budget is the author's estimate, resting on two reference points. The government has spoken of fiscal incentives of up to 20 trillion won over four years, and 0.1% of that is 20 billion won. Gwangju's 2026 AI budget is 159.7 billion won, and the proposal's 5 billion a year is about 3.1% of it. Both calculations are the author's. Because the incentive's binding clauses were reported to have become optional, it is not secured funding. The total in Table 4 therefore does not mean funding is settled. It gives a sense of scale.
+The budget is the author's estimate, resting on two reference points. The government has spoken of fiscal incentives of up to 20 trillion won over four years, and 0.1% of that is 20 billion won. Gwangju's 2026 AI budget is 159.7 billion won, and the proposal's 5 billion a year is about 3.1% of it. Both calculations are the author's own. Because the incentive's binding clauses were reported to have become optional, it is not secured funding. The total in Table 4 therefore does not mean funding is settled. It gives a sense of scale.
 
 <p class="tcap" id="tab4"><b>Table 4</b> Budget overview, four-year total (author's estimate)</p>
 
@@ -654,7 +654,7 @@ The budget is the author's estimate, resting on two reference points. The govern
 | Brand and feedback | 9, evaluation | 16 | 8% | Standards, evaluation report |
 | Total |  | 200 | 100% |  |
 
-Some lines fix only a share and not a unit cost. No regional data exist for grant size and staffing. The British average of about 20,000 pounds a project was not used because it reflects British conditions. Unit costs are fixed in the second half of 2027, after the first survey and a demand survey for advice.
+Note 1) The 20 billion won total is the author's estimate, anchored on 0.1% of the 20 trillion won incentive ceiling; 5 billion a year is about 3.1% of Gwangju's 2026 AI budget of 159.7 billion won; the shares are also the author's estimates. Some lines fix only a share and not a unit cost. No regional data exist for grant size and staffing. The British average of about 20,000 pounds a project was not used because it reflects British conditions. Unit costs are fixed in the second half of 2027, after the first survey and a demand survey for advice.
 
 ### 7. Indicators
 
@@ -705,7 +705,7 @@ The third is that AI's effect is smaller than the income problem. On present evi
 
 ### 2. Limits
 
-The article has limits. Figures from press reports were not checked against originals. The Dong District survey covers 502 people in one district, and there is no income data for Jeonnam counties. Doshi and Hauser, and Zhou and Lee, are experiments and do not transfer directly to regional art. Budget and targets are the author's estimates. Parts of the special city's cultural organization and the foundations' reform were unsettled when this was written. The author works in Gwangju's cultural field, and that may have shaped the view. No internal documents of the author's organization were used.
+The article has limits. Figures from press reports were not checked against originals. The Dong District survey covers 502 people in one district, and there is no income data for Jeonnam counties. Doshi and Hauser, and Zhou and Lee, are experiments and do not transfer directly to regional art. Budget and targets are the author's estimates. Parts of the special city's cultural organization and the foundations' reform were unsettled when this was written. No internal documents were used.
 
 ## Ⅸ. Conclusion
 
