@@ -161,7 +161,7 @@ date: 2026-12-12
 
 정규 회차만 세면 2020년 9월은 488개로 540에 52개 모자라고, 2023년 11월은 636개로 650에 14개 모자란다. 플러스를 더하면 2020년은 531개로 9개 모자라지만 2023년은 678개로 28개 넘는다. 라이브까지 더하면 두 시점 모두 보도를 넘는다. 두 시점에 같은 기준이 맞지 않는다는 뜻이다. 공개된 자료에는 재단의 집계 기준이 없다.
 
-영상 수는 같은 크기다. 채널 소개 페이지는 2,702개, 영상 탭에서 세면 2,690개이고 뉴시스는 2,700여 편이라고 썼다. 목록이 근거로 삼은 제목은 2,686편이다.[^3][^2][^1]
+영상 수도 출처마다 조금씩 다르다. 채널 소개 페이지는 2,702개, 영상 탭에서 세면 2,690개이고 뉴시스는 2,700여 편이라고 썼다. 목록이 근거로 삼은 제목은 2,686편이다.[^3][^2][^1]
 
 채널 영상 탭의 2,690개를 제목 머리말로 나누면 번호 있는 본편이 1,139개(382회, 회당 3.0개), 2.0이 696개(236행, 행당 2.9개), 플러스 129개, 라이브 107개, 번호 없는 정규 28개다. 나머지 약 590개는 예고편, 리마스터, 기획과 협업 영상이다.[^3] 보도의 두 시점 사이 증가분은 팀 110개에 영상 1,100편, 곧 팀당 10편이다.[^4][^2] 2.0의 행당 2.9편으로는 이 차이를 설명할 수 없고, 정규 밖 영상이 늘었거나 집계 기준이 달랐을 가능성이 남는다.
 
@@ -190,13 +190,13 @@ date: 2026-12-12
 
 ### 1. 기록에서 읽히는 흐름
 
-정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개씩 올라갔고 2.0은 한 행에 영상 2.9개를 붙여 냈는데, 이 규칙성은 재단이 13년 동안 비용을 댄 결과이며 재단이 2023년 11월 16일에 사업을 끝내자 정규 회차도 멈췄다.[^1][^3][^5][^2] 채널 영상 탭에서 가장 최근에 올라온 영상은 11월 23일의 After ONSTAGE다.[^3]
+정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개씩 올라갔고 2.0은 한 행에 영상 2.9개를 붙여 냈다. 이 규칙성은 재단이 13년 동안 비용을 댄 결과이고, 재단이 2023년 11월 16일에 사업을 끝내자 정규 회차도 멈췄다.[^1][^3][^5][^2] 채널 영상 탭에서 가장 최근에 올라온 영상은 11월 23일의 After ONSTAGE다.[^3]
 
-라이브와 기획 같은 정규 밖 행은 2017년과 2018년에 30개와 42개로 몰렸다가 2019년에 10개로 줄었고, 로컬 라이브 보드는 2022년 8월부터 2023년 1월까지 광주, 대구, 인천, 부산의 7팀을 올리고 본 시리즈와 함께 끝났으니 정규 밖의 시도는 오래 이어지지 않았다.[^1][^3][^5]
+라이브와 기획 같은 정규 밖 행은 2017년과 2018년에 30개와 42개로 몰렸다가 2019년에 10개로 줄었고, 로컬 라이브 보드는 2022년 8월부터 2023년 1월까지 광주, 대구, 인천, 부산의 7팀을 올리고 본 시리즈와 함께 끝났다. 정규 밖의 시도는 오래 이어지지 않았다.[^1][^3][^5]
 
-재단이 밝힌 팀 수는 목록과 맞지 않고 본편 번호 열두 개는 채널에도 목록에도 없으며 장르와 지역은 영상 설명란에 항목이 없어서 기록이 여러 곳에 흩어져 있는데, 그 사이 채널의 누적 조회수는 2026년 12월 12일 기준 4억 1,663만 회에 이르렀다.[^4][^2][^3]
+재단이 밝힌 팀 수는 목록과 맞지 않고 본편 번호 열두 개는 채널에도 목록에도 없으며 장르와 지역은 영상 설명란에 항목이 없어서 기록이 여러 곳에 흩어져 있다. 그 사이 채널의 누적 조회수는 2026년 12월 12일 기준 4억 1,663만 회에 이르렀다.[^4][^2][^3]
 
-위의 흐름으로 보아 필자는 한 후원자가 13년 동안 매주 한 팀을 대는 방식이 다시 생기기는 어렵다고 본다. 시리즈의 존속이 재단 한 곳의 결정에 달려 있어 그 결정이 바뀌면 곧바로 끝나는 후원 구조이기 때문이다. 이어질 만한 규모는 로컬 라이브 보드처럼 지역과 기간을 정한 시즌제다. 영상은 이미 쌓여 있으니 앞으로의 일은 새로 만드는 것보다 쌓인 영상을 찾을 수 있게 남기는 데 더 많이 걸려 있다.
+위의 흐름으로 보아 필자는 한 후원자가 13년 동안 매주 한 팀을 대는 방식이 다시 생기기는 어렵다고 본다. 시리즈의 존속이 재단 한 곳의 결정에 달려 있어 그 결정이 바뀌면 곧바로 끝나는 후원 구조이기 때문이다. 이어질 만한 규모는 로컬 라이브 보드처럼 지역과 기간을 정한 시즌제다. 영상은 이미 쌓여 있으니 앞으로는 쌓인 영상을 찾을 수 있게 남기는 일이 더 중요하다.
 
 ### 2. 제작사에게
 
@@ -368,7 +368,7 @@ The foundation gave 540-plus acts in September 2020 and 650-plus in November 202
 
 Regular episodes alone give 488 in September 2020, 52 short of 540, and 636 in November 2023, 14 short of 650. Adding Plus gives 531 for 2020, 9 short, and 678 for 2023, 28 over. Adding Live puts both dates above the press. The same rule does not fit both dates, and the published material gives no counting rule.
 
-Video counts are of the same size. The channel's About page shows 2,702 videos, the Videos tab holds 2,690, and Newsis wrote 2,700-plus. The list rests on 2,686 titles.[^3][^2][^1]
+Video counts also differ by source. The channel's About page shows 2,702 videos, the Videos tab holds 2,690, and Newsis wrote 2,700-plus. The list rests on 2,686 titles.[^3][^2][^1]
 
 Split by title prefix, the 2,690 videos are 1,139 in numbered main episodes (382 episodes, 3.0 each), 696 in 2.0 (236 rows, 2.9 each), 129 in Plus, 107 in Live and 28 in unnumbered regular episodes. About 590 more are trailers, remasters, specials and collaborations.[^3] Between the two press dates acts rose by 110 and videos by 1,100, ten per added act.[^4][^2] At 2.9 per row, 2.0 cannot explain that. Videos outside the regular series may have grown, or the counting rule may differ.
 
@@ -397,13 +397,13 @@ Genre and region show only in part. Video descriptions are performer biographies
 
 ### 1. What the Record Shows
 
-Regular episodes ran at 47 to 57 a year in the eleven years other than 2018 and 2023, and 2.0 attached 2.9 videos to each row, but this steadiness was the result of the foundation paying for thirteen years, and when it ended the programme on 16 November 2023 the regular episodes stopped too.[^1][^3][^5][^2] The newest video on the channel's Videos tab is After ONSTAGE, posted on 23 November.[^3]
+Regular episodes ran at 47 to 57 a year in the eleven years other than 2018 and 2023, and 2.0 attached 2.9 videos to each row. This steadiness was the result of the foundation paying for thirteen years, and when it ended the programme on 16 November 2023 the regular episodes stopped too.[^1][^3][^5][^2] The newest video on the channel's Videos tab is After ONSTAGE, posted on 23 November.[^3]
 
-Rows outside the regular series peaked at 30 and 42 in 2017 and 2018 and fell to 10 in 2019, and the Local Live Board ran from August 2022 to January 2023 with seven acts from Gwangju, Daegu, Incheon and Busan before ending with the main programme, so attempts outside the regular series did not last long.[^1][^3][^5]
+Rows outside the regular series peaked at 30 and 42 in 2017 and 2018 and fell to 10 in 2019, and the Local Live Board ran from August 2022 to January 2023 with seven acts from Gwangju, Daegu, Incheon and Busan before ending with the main programme. Attempts outside the regular series did not last long.[^1][^3][^5]
 
-The foundation's act counts do not match the list, twelve main-series numbers appear on neither channel nor list, and video descriptions have no genre or region field, so the record is scattered, while the channel's cumulative views reached 416.63 million as of 12 December 2026.[^4][^2][^3]
+The foundation's act counts do not match the list, twelve main-series numbers appear on neither channel nor list, and video descriptions have no genre or region field, so the record is scattered. Meanwhile the channel's cumulative views reached 416.63 million as of 12 December 2026.[^4][^2][^3]
 
-On this evidence the author thinks a weekly series paid for by one sponsor over thirteen years is unlikely to return. A series like that lives on one foundation's decision and ends as soon as the decision changes. A size that can last is a season with a set place and period, like the Local Live Board. The videos are already piled up, so the work ahead depends more on keeping them findable than on making new ones.
+On this evidence the author thinks a weekly series paid for by one sponsor over thirteen years is unlikely to return. A series like that lives on one foundation's decision and ends as soon as the decision changes. A size that can last is a season with a set place and period, like the Local Live Board. The videos are already piled up, so the work ahead is mostly to keep them findable.
 
 ### 2. For Producers
 
