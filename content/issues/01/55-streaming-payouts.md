@@ -24,7 +24,7 @@ date: 2026-12-12
 
 ## 1. 한 달 구독료가 가는 곳
 
-스트리밍 서비스가 음악가에게 돈을 나누는 규칙이 2023년부터 여러 곳에서 한꺼번에 바뀌었다. 스포티파이는 2023년 11월에 새 규칙을 발표하고 2024년 4월 1일부터 적용했다. 최근 12개월 동안 재생이 1,000회에 못 미치는 곡에는 녹음 음원 수익을 주지 않는다는 조항이 그 가운데 하나다.[^1][^2] 디저는 2023년 9월에 유니버설뮤직그룹과 함께 '아티스트 중심' 모델을 내놓았다.[^3] 한국에서는 문화체육관광부가 2023년 9월에 음악저작물 사용료 징수규정 개정안을 최종 승인했고, 이용자별로 구독료를 나누는 인별정산이 선택지로 들어갔다.[^4]
+스트리밍 서비스가 음악가에게 돈을 나누는 규칙이 2023년부터 여러 곳에서 한꺼번에 바뀌었다. 스포티파이는 2023년 11월에 새 규칙을 발표하고 2024년 4월 1일부터 적용했다. 최근 12개월 동안 재생이 1,000회에 못 미치는 곡에는 녹음 음원 수익을 주지 않는다는 조항이 그 가운데 하나다.[^1][^2] 디저는 2023년 9월에 유니버설뮤직그룹과 함께 '아티스트 중심' 모델을 내놓았다.[^3] 한국에서는 문화체육관광부(이하 문체부)가 2023년 9월에 음악저작물 사용료 징수규정 개정안을 최종 승인했고, 이용자별로 구독료를 나누는 인별정산이 선택지로 들어갔다.[^4]
 
 세 규칙은 서로 다르게 생겼지만 같은 물음에 답한다. 매달 모인 구독료를 누구 몫으로 나눌 것인가. 같은 호의 인디 공연 유통 글이 정산을 한 대목으로 다뤘는데, 이 노트는 그 대목을 따로 떼어 더 자세히 읽는다. 순서는 두 가지 계산법의 설명, 프랑스 국립음악센터의 2021년 연구, 학술 연구, 디저와 스포티파이의 기준, 한국의 도입 경과, 작은 음악가에게 닿는 효과다. 근거는 공개된 보고서와 서비스의 공지, 학술 논문, 보도에서 가져왔다.
 
@@ -51,13 +51,13 @@ date: 2026-12-12
 
 ## 3. 프랑스 국립음악센터가 잰 것
 
-두 방식을 같은 자료로 처음 견준 큰 연구는 프랑스 국립음악센터(CNM)의 보고서다. 프랑스 문화부가 맡겨 2021년 1월에 공개되었고 컨설팅사 딜로이트가 분석을 도왔다.[^7] 자료는 2019년 프랑스 시장이다. 디저가 전체 이용자의 청취 기록을, 스포티파이가 유료 이용자 10만 명의 표본을 내놓았다. 이전에 나온 연구가 서로 다른 방법을 써서 결과가 엇갈렸기 때문에, 이 보고서는 먼저 공통 계산 방법을 정하는 데 힘을 들였다.
+두 방식을 같은 자료로 처음 견준 큰 연구는 프랑스 국립음악센터(Centre national de la musique, 이하 CNM)의 보고서다. 프랑스 문화부가 맡겨 2021년 1월에 공개되었고 컨설팅사 딜로이트가 분석을 도왔다.[^7] 자료는 2019년 프랑스 시장이다. 디저가 전체 이용자의 청취 기록을, 스포티파이가 유료 이용자 10만 명의 표본을 내놓았다. 이전에 나온 연구가 서로 다른 방법을 써서 결과가 엇갈렸기 때문에, 이 보고서는 먼저 공통 계산 방법을 정하는 데 힘을 들였다.
 
 가장 큰 차이는 많이 듣는 사람이 만드는 몫에서 나왔다. 디저 자료에서 이용자의 30.9%를 차지하는 '헤비 유저'는 비례배분에서 전체 수익의 69.2%를 만들었다. UCPS로 바꾸면 이 비율이 31.0%로 내려와 이용자 비중과 같아진다. 이용자를 청취량 순으로 10등분했을 때 가장 적게 듣는 10%가 만드는 수익은 3,000% 넘게 늘고, 가장 많이 듣는 10%가 만드는 수익은 평균 72% 줄었다.[^7]
 
 음악가 쪽의 변화는 아래와 같다. 순위는 연 수익이 큰 순서다.
 
-<p class="tcap" id="tab2"><b>표 2</b> UCPS로 바꿨을 때 음악가 순위별 수익 비중 (프랑스, 디저 자료, 2019)</p>
+<p class="tcap" id="tab2"><b>표 2</b> 이용자 중심 정산으로 바꿨을 때 음악가 순위별 수익 비중 (프랑스, 디저 자료, 2019)</p>
 
 | 음악가 순위 | 비례배분 | UCPS | 변화 |
 |---|---|---|---|
@@ -93,9 +93,9 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 ## 6. 한국, 바이브에서 징수규정까지
 
-한국에서 UCPS를 먼저 쓴 곳은 네이버 바이브다. 2020년 3월에 인별정산 시스템 'VPS'를 발표하고 5월부터 적용했다.[^14] 1년 뒤 네이버가 밝힌 숫자는 이렇다. 유통사 340곳 가운데 311곳, 91%가 VPS로 정산하고, 정산을 받은 음악가는 20만 8,252팀이다. 정산액이 가장 크게 오른 곡은 77% 올랐다. 정산이 늘어난 곡은 OST, 종교 음악, 동요에서 두드러졌고, 정산이 늘어난 곡의 80% 넘게가 오래 듣는 곡이었다.[^14] 같은 시기 네이버는 월 이용자와 유료 가입자가 1년 사이 각각 22%, 20% 늘었다고 설명했다. 이 증가가 정산 방식 때문인지는 이 숫자만으로 알 수 없다.
+한국에서 UCPS를 먼저 쓴 곳은 네이버 바이브다. 2020년 3월에 인별정산 시스템 '바이브 페이먼트 시스템'(Vibe Payment System, 이하 VPS)을 발표하고 5월부터 적용했다.[^14] 1년 뒤 네이버가 밝힌 숫자는 이렇다. 유통사 340곳 가운데 311곳, 91%가 VPS로 정산하고, 정산을 받은 음악가는 20만 8,252팀이다. 정산액이 가장 크게 오른 곡은 77% 올랐다. 정산이 늘어난 곡은 오리지널 사운드트랙(이하 OST), 종교 음악, 동요에서 두드러졌고, 정산이 늘어난 곡의 80% 넘게가 오래 듣는 곡이었다.[^14] 같은 시기 네이버는 월 이용자와 유료 가입자가 1년 사이 각각 22%, 20% 늘었다고 설명했다. 이 증가가 정산 방식 때문인지는 이 숫자만으로 알 수 없다.
 
-바이브 한 곳이 바꾼다고 시장 전체가 바뀌지는 않는다. 한국에서 사용료는 신탁단체가 서비스에서 받아 권리자에게 나눈다. 음악저작물 사용료 징수규정 제4조는 신탁단체의 몫을 이용 횟수의 비율로 계산하도록 정해 두었다. 그래서 바이브가 이용자별로 정산해도 네 신탁단체에 내는 돈은 2021년에도 비례배분으로 나뉘었다.[^14][^15] 2021년 7월의 보도 당시 네이버는 신탁단체와 인별정산을 규정에 선택지로 넣는 방안을 논의하는 중이었다.[^15] 그해 8월에 한국음악실연자연합회(음실련) 이사회가 개정 신청을 의결했다. 음실련은 모의계산에서 인별정산이 비례배분보다 총징수액을 늘렸고, 실연자별로는 늘어나는 사람이 훨씬 많았다고 밝혔다.[^16]
+바이브 한 곳이 바꾼다고 시장 전체가 바뀌지는 않는다. 한국에서 사용료는 신탁단체가 서비스에서 받아 권리자에게 나눈다. 음악저작물 사용료 징수규정 제4조는 신탁단체의 몫을 이용 횟수의 비율로 계산하도록 정해 두었다. 그래서 바이브가 이용자별로 정산해도 네 신탁단체에 내는 돈은 2021년에도 비례배분으로 나뉘었다.[^14][^15] 2021년 7월의 보도 당시 네이버는 신탁단체와 인별정산을 규정에 선택지로 넣는 방안을 논의하는 중이었다.[^15] 그해 8월에 한국음악실연자연합회(이하 음실련) 이사회가 개정 신청을 의결했다. 음실련은 모의계산에서 인별정산이 비례배분보다 총징수액을 늘렸고, 실연자별로는 늘어나는 사람이 훨씬 많았다고 밝혔다.[^16]
 
 이어진 논쟁에서 찬반은 이렇게 갈렸다. 2021년 11월의 공청회에서 네이버는 비례배분에서는 소수 계정의 반복 재생으로 정산금을 가져갈 수 있다고 주장하고, 자기들은 정산 비용이 두 배로 든다고 말했다. 한국음악레이블산업협회는 상위 1~200위 곡이 전체 매출의 30%를 가져가고 나머지 곡이 70%를 나눈다고 짚었다. 지니뮤직은 바꾸려면 개발 비용과 시간이 든다며 내부에서 판단 중이라고 답했고, 한국음반산업협회는 중립이라고 했다.[^17] 2022년 9월 27일에 음실련, 한국음반산업협회, 함께하는음악저작인협회가 개정안을 문체부에 냈지만 가장 큰 한국음악저작권협회는 빠졌다. 일부 권리자의 정산액이 줄 수 있어 합의가 어렵다는 이유였고, 중소 서비스는 두 방식을 함께 돌릴 때의 인력과 비용을 걱정했다.[^18] 문체부는 2023년 9월에 이 개정안을 최종 승인했다. 신탁단체가 인별정산을 쓸지 고르는 선택지가 규정에 생긴 것이며 모든 서비스가 따라야 하는 의무는 아니다.[^4]
 
@@ -144,7 +144,7 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 ## 1. Where a month of subscription fees goes
 
-The rules by which streaming services pay musicians began to change in several places at once in 2023. Spotify announced new rules in November 2023 and applied them from April 1, 2024. One of them withholds recorded-music royalties from tracks with fewer than 1,000 streams in the past 12 months.[^1][^2] In September 2023 Deezer launched an "artist-centric" model together with Universal Music Group.[^3] In Korea the Ministry of Culture, Sports and Tourism gave final approval in September 2023 to an amendment of the music royalty collection rules that added per-person settlement, which divides fees user by user, as an option.[^4]
+The rules by which streaming services pay musicians began to change in several places at once in 2023. Spotify announced new rules in November 2023 and applied them from April 1, 2024. One of them withholds recorded-music royalties from tracks with fewer than 1,000 streams in the past 12 months.[^1][^2] In September 2023 Deezer launched an "artist-centric" model together with Universal Music Group.[^3] In Korea the Ministry of Culture, Sports and Tourism (hereafter the ministry) gave final approval in September 2023 to an amendment of the music royalty collection rules that added per-person settlement, which divides fees user by user, as an option.[^4]
 
 The three rules look different but answer the same question: whose share is a month of pooled fees? The indie live distribution piece in this issue handled payouts in one section, and this note takes that section apart. It first explains the two calculations, then reads a 2021 study by the French national music centre, academic work, the new standards of Deezer and Spotify, and Korea's course. It ends with what these mean for a small act. The sources are public reports, service notices, academic papers and press coverage.
 
@@ -177,7 +177,7 @@ The largest difference came from what heavy listeners generate. In Deezer's data
 
 For musicians the change is as follows. Rank is by annual revenue, highest first.
 
-<p class="tcap" id="tab2"><b>Table 2</b> Share of revenue by artist rank under UCPS (France, Deezer data, 2019)</p>
+<p class="tcap" id="tab2"><b>Table 2</b> Share of revenue by artist rank under user-centric payment (France, Deezer data, 2019)</p>
 
 | Artist rank | Pro-rata | UCPS | Change |
 |---|---|---|---|
@@ -213,7 +213,7 @@ The two rules reach a small act in different shapes. Deezer lowers the bottom bu
 
 ## 6. Korea, from VIBE to the collection rules
 
-In Korea, Naver VIBE was the first to use UCPS. It announced its per-person system VPS in March 2020 and applied it from May.[^14] One year later Naver reported these numbers. Of 340 distributors, 311, or 91%, settle through VPS, and 208,252 acts have been paid. The largest rise for a single track was 77%. Increases stood out for soundtracks, religious music and children's songs, and more than 80% of tracks with higher payouts were long-running favorites.[^14] Around the same time Naver said monthly users and paying subscribers had grown 22% and 20% in a year. These figures cannot show whether the payout method caused the growth.
+In Korea, Naver VIBE was the first to use UCPS. It announced its per-person system, the Vibe Payment System (VPS), in March 2020 and applied it from May.[^14] One year later Naver reported these numbers. Of 340 distributors, 311, or 91%, settle through the VPS, and 208,252 acts have been paid. The largest rise for a single track was 77%. Increases stood out for soundtracks, religious music and children's songs, and more than 80% of tracks with higher payouts were long-running favorites.[^14] Around the same time Naver said monthly users and paying subscribers had grown 22% and 20% in a year. These figures cannot show whether the payout method caused the growth.
 
 One platform changing does not change the market. In Korea, collecting societies receive royalties from services and pass them to rights holders. Article 4 of the music works royalty collection rules sets the societies' share by the ratio of usage counts. So even with VIBE settling per person, the money paid to the four societies was still divided pro-rata in 2021.[^14][^15] A July 2021 report said Naver was discussing with the societies how to add per-person settlement to the rules as an option.[^15] In August the board of the performers' society (Eumsilryeon) approved an application to amend. The society said its simulation showed that per-person settlement raised total collections over pro-rata, and that far more performers gained than lost.[^16]
 
