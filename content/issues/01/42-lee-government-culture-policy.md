@@ -7,6 +7,8 @@ cover_en: 36.6% of the increase is one programme
 cover_ko: 증가분의 36.6%가 한 사업
 tag_en: Research
 tag_ko: 연구
+section: 연구
+kind: article
 author: 에디터 @yhk
 summary_ko: 문화체육관광부(이하 문체부)의 2027년 예산은 9조 6,307억 원으로 확정되어 22.6% 늘었고, 문화예산이 1%를 넘은 2000년 이후 20%대 증가는 처음이다. 그러나 정부 지출에서 문체부가 차지하는 몫은 2022년 1.22%에서 2025년 1.05%로 내려갔다가 2027년에 1.17%로 돌아오는 수준이어서, 문재인 정부 평균 1.24%와 박근혜 정부 말기 1.42%에는 못 미친다. 증가분 1조 7,752억 원의 36.6%는 청년문화예술패스 한 사업이고 이 사업의 집행률은 2024년 24.9%, 2025년 39.0%, 2026년 8월 27.2%였다. 앞선 보수 정부의 비용은 블랙리스트(9,273건), 콘텐츠 쪽으로 기운 배분(2022~2025년 콘텐츠 11.2% 증가, 문화예술 4.6% 감소), 학교예술강사 국고 77.4% 감축에서 확인된다. 이 연구는 규모, 배분, 전달, 자율 네 층에서 정부별 흐름을 숫자로 비교하고, 현 정부의 증액이 어떤 구조에 실려 있는지 읽는다.
 summary_en: The budget of the Ministry of Culture, Sports and Tourism (MCST) for 2027 was settled at 9.6307 trillion won, up 22.6%, the first rise in the twenties since culture spending passed 1% in 2000. Yet the ministry's share of government spending fell from 1.22% in 2022 to 1.05% in 2025 and returns only to 1.17% in 2027, below the Moon-government average of 1.24% and the Park government's 1.42% at its end. Of the 1.7752 trillion won increase, 36.6% is one programme, the Youth Culture Pass, whose execution rate was 24.9% in 2024, 39.0% in 2025 and 27.2% by August 2026. The cost of the earlier conservative governments shows in the blacklist (9,273 cases), an allocation tilted toward content (content up 11.2% and arts down 4.6% from 2022 to 2025) and a 77.4% cut in national funding for school arts instructors. The study compares governments in figures on four layers, scale, allocation, delivery and autonomy, and reads what structure carries the present increase.
