@@ -11,6 +11,10 @@ summary_en: This report examines how theories of archetypes and of the Zeitgeist
 summary_ko: 이 보고서는 원형과 시대정신 이론이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 먼저 2025~2026년 생성형 AI의 이용 현황과 최근 쟁점을 살펴 왜 지금 이 질문이 중요한지를 보인다. 방법은 실험과 현장 자료, 과학사회학 문헌의 검토다. 원형처럼 보이는 패턴은 실제로 나타나며, 개념상 두 겹으로 나뉜다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
 author: 에디터 @yhk
 tags: 원형 / archetype / 元型 / archétype / 집단무의식 / collective unconscious / 集合的無意識 / inconscient collectif / 시대정신 / Zeitgeist / 時代精神 / esprit du temps / 동시 발견 / multiple discovery / 同時発見 / découverte simultanée / 생성형 AI / generative AI / 生成AI / IA générative / 문화적 끌개 / cultural attractor / 文化的アトラクター / attracteur culturel / 동질화 / homogenization / 均質化 / homogénéisation / 되먹임 / feedback loop / フィードバック / boucle de rétroaction / 축의 시대 / Axial Age / 枢軸時代 / âge axial / 융 / Jung / ユング / Jung / 머튼 / Merton / マートン / Merton / 확산 모델 / diffusion model / 拡散モデル / modèle de diffusion
+image: img/02-two-statuettes.jpg
+image_alt: 3세기 키프로스의 테라코타 여인상 두 점
+image_credit_en: Two terracotta statuettes of a woman, Cypriot, 3rd century BCE. The Metropolitan Museum of Art, 74.51.1728 and 74.51.1732, The Cesnola Collection. CC0 public domain. Duotone by .webwobble.
+image_credit_ko: 여인상 두 점, 키프로스, 기원전 3세기, 테라코타. 메트로폴리탄미술관 74.51.1728, 74.51.1732, The Cesnola Collection. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
 date: 2026-12-12
 ---
 === en
@@ -112,6 +116,12 @@ The same pattern has been measured in images. Hintze and colleagues reported in 
 ### 1. Why unconnected people look alike
 
 Carl G. Jung held that beneath each person's private unconscious lies a layer shared by all humans, the collective unconscious. Its innate forms are archetypes, such as the mother, the shadow or the wise old man. Jung said an archetype is an empty form. What is inherited is the capacity to form a picture, and the picture itself is left to experience.
+
+<figure class="plate" id="pl1">
+<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="Three standing figures with arms folded or held at the chest: Cycladic marble, Japanese earthenware, Inca silver" loading="lazy">
+<figcaption><b>Plate 1</b> Left to right: Cycladic marble female figure (2600–2400 BCE); Dogū earthenware figurine, Japan (undated); Inca silver female figurine (1400–1533).</figcaption>
+<p class="src">Collection of The Metropolitan Museum of Art, accession 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
+</figure>
 
 Adolf Bastian wrote in 1860 that humans share elementary ideas and that local environments dress them differently. Joseph Campbell argued in 1949 that hero myths around the world follow one frame of departure, trial and return. Claude Lévi-Strauss said that the likeness of myths lies in oppositions that the mind uses to organize the world, such as raw and cooked.
 
@@ -492,6 +502,12 @@ Shumailov 연구진은 2024년 모델이 이전 모델의 출력으로 거듭 �
 ### 1. 교류가 없는데 왜 닮는가
 
 칼 구스타프 융은 개인의 무의식 아래에 모든 사람이 공유하는 층이 있다고 보고 집단무의식이라 불렀다. 이 층에 타고난 틀이 원형이다. 어머니, 그림자, 현명한 노인 같은 것이다. 융은 원형을 내용이 빠진 틀로 보았다. 물려받는 것은 그림을 만들어 내는 능력이라는 뜻이다.
+
+<figure class="plate" id="pl1">
+<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="두 팔을 가슴께에 모은 세 점의 서 있는 인물상. 키클라데스 대리석, 일본 토제, 잉카 은제" loading="lazy">
+<figcaption><b>도판 1</b> 왼쪽부터 키클라데스 대리석 여인상(기원전 2600~2400년), 일본 도구(土偶) 토제 인형(연대 미상), 잉카 은제 여인상(1400~1533년).</figcaption>
+<p class="src">소장: 메트로폴리탄미술관, 소장번호 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
+</figure>
 
 아돌프 바스티안은 1860년에 인류에게 공통된 기본 관념이 있고 지역의 환경이 거기에 다른 옷을 입힌다고 썼다. 조지프 캠벨은 1949년에 세계의 영웅 신화가 떠남과 시련, 귀환이라는 같은 틀을 따른다고 분석했다. 클로드 레비스트로스는 신화가 닮은 이유를 날것과 익힌 것 같은 대립으로 세상을 정리하는 정신의 구조에서 찾았다.
 

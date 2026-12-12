@@ -11,6 +11,10 @@ author: 에디터 @yhk
 summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 이 연구는 한 틀에서 본다. 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나누고, 2025~2026년의 시장과 공연장, 소득, 관객, 지원 현황 위에서 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악이 이 구조를 어떻게 바꾸는지도 따진다. 공연 시장은 커졌는데 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로(보도 인용) 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능의 후계는 찾지 못했다. 라이브 클럽 센서스, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 영상 시청이 공연 관람으로 이어졌는지는 자료가 없어 가리지 못했다.
 summary_en: In autumn 2026 a live club suspension and inspections, an AI-made song at No. 1 on a chart, and the third anniversary of Onstage's closing arrived together. This study looks in one frame at which stretch of the route by which indie music reaches its audience is empty. Drawing on ecology and platformization research, it first divides distribution into four stages: discovery, vetting, live show and record. It then sets out the 2025-2026 situation in the market, venues, income, audiences and support, and compares the five jobs Onstage held in one place with overseas session channels. Next it weighs how recent issues, including the legal status of live clubs, session channels, streaming settlement, short video and AI music, change this structure. The live market grew, yet the share seeing indie shows fell from 27.5% in 2022 to 15.4% in 2024 (as reported in the press), and money gathers at the live show while exposure gathers in video, with few devices joining the two. The jobs passed to several hands, but this study found no one who has taken over a person picking one act a week and presenting it. The study therefore proposes a live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video, and a rebuilt window for discovery. Survey figures were cited from press reports, and no data were found on whether watching video led to attending shows.
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
+image: img/03-caudieux.jpg
+image_alt: 무대 위에서 팔을 들어 올린 가수를 그린 석판화
+image_credit_en: Henri de Toulouse-Lautrec, Caudieux at the Petit Casino, from Le Café Concert, 1893, lithograph. The Metropolitan Museum of Art, 23.30.3.8, Harris Brisbane Dick Fund, 1923. CC0 public domain. Duotone by .webwobble.
+image_credit_ko: 앙리 드 툴루즈로트레크, 〈프티 카지노의 코디외〉(《카페 콩세르》 연작), 1893년, 석판화. 메트로폴리탄미술관 23.30.3.8, Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
 date: 2026-12-12
 ---
 === ko
@@ -57,6 +61,12 @@ date: 2026-12-12
 ### 1. 라이브 음악 생태계
 
 라이브 음악 연구에서 가장 널리 쓰이는 개념은 생태계다. 영국의 라이브 뮤직 익스체인지 연구진은 라이브 음악이 특정한 장소와 시기의 조건에서 이루어지는 일이라고 보고 이를 생태계로 부른다(Behr et al. 2016). 이 연구진은 2017년 영국 전역에서 첫 라이브 음악 센서스를 실시했다. 글래스고, 옥스퍼드, 뉴캐슬-게이츠헤드에서는 2017년 3월 9일 하루 동안 자원봉사자가 공연장을 돌며 관찰과 설문을 했고, 3월부터 6월까지는 관객, 뮤지션, 공연장, 기획자를 대상으로 온라인 설문을 병행했다(Behr et al. 2019).
+
+<figure class="plate" id="pl1">
+<img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="검은 석판화로 그린 카페 콘서트 무대 위의 가수" loading="lazy">
+<figcaption><b>도판 1</b> 앙리 드 툴루즈로트레크, 〈미국인 가수〉(《카페 콩세르》 연작), 1893년, 석판화.</figcaption>
+<p class="src">소장: 메트로폴리탄미술관, 소장번호 23.30.3.11. Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
+</figure>
 
 영국 센서스가 정책에 준 결론은 세 가지로 요약된다. 첫째, 규모가 다른 공연장은 서로 의존한다. 한 공연장의 운명이 같은 지역의 다른 공연장에 영향을 준다. 둘째, 영국 라이브 음악 생태계에서 가장 약한 고리는 중소 규모의 독립 공연장이다. 이들은 주변 개발과 인허가, 도시계획 규제에 가장 크게 흔들린다. 셋째, 지방정부의 부서 사이에서 문화 부서와 인허가·환경 부서의 태도가 다르다. 작은 공연장이 사라지면 신인이 처음 서는 무대가 사라지고, 그 무대에서 경력이 시작되는 더 큰 산업에도 영향이 간다(Behr et al. 2019).
 
@@ -533,6 +543,12 @@ The limits come first. The original reports of the Korea Creative Content Agency
 ### 1. The live music ecology
 
 The most widely used concept in live music research is the ecology. The UK Live Music Exchange team sees live music as something that happens under the conditions of a particular place and time, and calls this an ecology (Behr et al. 2016). In 2017 the team ran the first Live Music Census across the UK. In Glasgow, Oxford and Newcastle-Gateshead, volunteers visited venues on March 9, 2017 to observe and survey, and from March to June an online survey of audiences, musicians, venues and promoters ran alongside (Behr et al. 2019).
+
+<figure class="plate" id="pl1">
+<img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="A singer on a café-concert stage, drawn in black lithograph" loading="lazy">
+<figcaption><b>Plate 1</b> Henri de Toulouse-Lautrec, American Singer, from Le Café Concert, 1893, lithograph.</figcaption>
+<p class="src">Collection of The Metropolitan Museum of Art, accession 23.30.3.11. Harris Brisbane Dick Fund, 1923. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
+</figure>
 
 The census's policy conclusions can be summed up in three points. First, venues of different sizes depend on one another; the fate of one affects others in the same area. Second, the weakest link in the UK live music ecology is the small and medium independent venue, which is most exposed to nearby development, licensing and planning rules. Third, within local government, culture departments and licensing or environmental departments take different attitudes. When a small venue disappears, so does the stage where newcomers first play, and the larger industry whose careers begin there is affected too (Behr et al. 2019).
 
