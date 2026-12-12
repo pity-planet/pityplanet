@@ -62,6 +62,9 @@ date: 2026-12-12
 
 법률이 계획의 수립을 정하고, 실제로 수립해 발표한 문서가 공개된 경우를 세었다. 법정계획이 아닌 것과 근거 법 없이 부른 계획은 표에 넣지 않았다. 같은 법의 연도별 시행계획은 기본계획 아래에 묶었다. 문화체육관광부(이하 문체부) 소관이지만 관광은 부록에 한 줄만 두었다. 법이 정한 주기는 3년(콘텐츠산업 진흥법)과 4년(문화다양성의 보호와 증진에 관한 법률, 이하 문화다양성법), 5년(대부분의 법), 10년(관광개발기본계획)으로 나뉘고, 게임산업진흥에 관한 법률과 음악산업진흥에 관한 법률은 주기를 정하지 않는다.
 
+서른 개라는 수는 기간이 확인되는 계획만 센 값이고, 이 계획들의 끝이 3년 안에 몰린다는 점이 이 글의 출발점이다. 같은 시기에 후속 계획을 세워야 하니 수립 일정과 예산 확보가 한꺼번에 부담이 되는데, 그 부담이 어느 정도 규모의 법과 재정 위에 놓여 있는지가 첫 질문이다.
+
+
 ## Ⅱ. 법과 재정의 규모
 
 > [질문] 계획이 한꺼번에 끝난다면 그 계획들은 어떤 법에서, 어느 정도의 예산 위에서 나왔는가?
@@ -319,6 +322,8 @@ date: 2026-12-12
 <p class="src">자료: 각 계획과 후속 계획 문서. 실적 연도와 목표 연도가 같지 않은 항목이 있어 표 3에 연도를 적었다.</p>
 </figure>
 
+결산을 계획에 맞대면 집행률과 목표 달성이 따로 움직인다는 점이 드러난다. 문체부 소관 합계 집행률은 2023~2025년 94.4~95.8%로 높고 안정적인데, 만화의 수출은 목표 1억 달러에 4,030만 달러, 게임 일자리는 목표 10.2만 개에 8.4만 개, 애니메이션 수출은 목표 3.6억 달러에 1.2억 달러였고 매출만 목표를 넘었다. 집행률은 예산을 썼는지를 알려 줄 뿐 계획의 목표가 이루어졌는지는 말해 주지 않는다. 그러므로 이행 여부는 과제 단위의 평가가 있어야 읽을 수 있고, 다음 장은 그런 평가가 실제로 공개되는지를 본다.
+
 
 ## Ⅳ. 과제 단위까지 평가가 공개된 계획
 
@@ -485,6 +490,9 @@ date: 2026-12-12
 
 영화발전기금은 이 간극을 결산으로 볼 수 있는 드문 사례다. 기금 지출은 2020년 1,218.5억 원, 2021년 1,414.1억 원, 2023년 1,625.6억 원이었다가 2024년 558.4억 원으로 줄고 2025년 925.4억 원으로 늘었다. 같은 기간 영화관 입장권 부과금 수입은 2020년 105.2억 원에서 2025년 224.5억 원으로 113% 늘었다.[^19] 수입은 두 배가 되었는데 지출은 2023년의 절반 아래로 내려간 해가 있었다는 뜻이다.
 
+과제 단위 평가를 공개하는 계획은 도서관발전종합계획뿐이고, 나머지는 투입이나 성과 가운데 한쪽만 알 수 있다. 영화발전기금은 부과금 수입이 2020년 105.2억 원에서 2025년 224.5억 원으로 두 배가 되었는데 지출은 2023년 1,625.6억 원에서 2024년 558.4억 원으로 줄어, 투입의 방향이 성과 지표와 어긋날 수 있음을 보여 준다. 이행률을 계산할 자료가 드물다면 남는 확인 수단은 날짜여서, 다음 장은 법과 계획 사이의 시간을 잰다.
+
+
 ## Ⅴ. 첫 계획은 법이 생기고 몇 해 뒤에 나왔나
 
 > [질문] 법이 계획을 세우라고 정했을 때 계획은 제때 나왔는가?
@@ -633,6 +641,9 @@ date: 2026-12-12
 
 지역문화진흥 기본계획의 2025년 공백은 윤석열 정부 말기에서 이재명 정부 첫해로 이어졌다. 한 정부의 임기 전체에 걸쳐 후속 차수가 나오지 않은 사례는 콘텐츠산업 계획의 문재인 정부 때가 유일하다. 2026~2028년에 끝나는 30개 계획의 후속 차수는 시작 연도가 2027~2029년이라 모두 이재명 정부 임기(2030년 6월까지) 안에 나와야 한다.
 
+날짜로 보면 지연은 흔하지만 한 정부의 성격으로 설명되지는 않는다. 시행 뒤 첫 기본계획까지 예술인복지법은 10.2년, 문화예술교육 지원법은 11.5년이 걸렸고, 정부별 지연 중앙값은 1.3개월에서 8.5개월까지 흩어져 있다. 법이 시행되었다는 사실이 계획의 시작일을 보장하지 않는다는 뜻이고, 시작일조차 확인되지 않는 계획이 있다는 점이 다음 장의 주제다.
+
+
 ## Ⅵ. 이름만 있거나 보이지 않는 계획
 
 > [질문] 법에 계획 조항이 있는데도 계획이 보이지 않는 분야는 어디인가?
@@ -652,6 +663,8 @@ date: 2026-12-12
 계획이 어디서 어떻게 나뉘는지도 공개 수준에 영향을 준다. 콘텐츠산업 기본계획은 국무총리 소속 콘텐츠산업진흥위원회가 심의해 확정하고,[^12] 지역문화진흥 기본계획은 지역문화협력위원회가,[^14] 문화예술교육 종합계획은 문화예술교육지원위원회가 심의한다.[^7] 도서관발전종합계획은 2021년 12월 7일 전부개정 법으로 국가도서관위원회 위원장이 수립한다.[^59] 인문학 진흥 기본계획은 교육부장관이, 인문정신문화 진흥 기본계획은 문체부장관이 세워 함께 발표한다.[^60][^61]
 
 같은 산업 안에서도 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상이 법별로 별도의 계획을 요구하고, 게임산업 종합계획은 2024년 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나가 되었다.[^62] 유산 분야는 2024년 국가유산청 출범 뒤 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하고 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^63][^64] 계획이 갈릴수록 집행률과 이행률을 계획 단위로 합쳐 보기가 어려워진다.
+
+부록에 올린 계획 28개 가운데 차수와 기간이 적히는 것은 여섯 개뿐이다. 계획이 보이는 정도는 법이 공표를 요구하는지, 어느 위원회가 심의하는지에 따라 달라진다. 중앙에서 이처럼 흐릿한 계획이 시·도로 내려가면 어떻게 보이는지가 다음 장의 질문이다.
 
 
 ## Ⅶ. 광주와 전남의 시행계획
@@ -1213,7 +1226,7 @@ date: 2026-12-12
 7. 「문화예술교육 지원법」, 법률 제7774호로 제정(2005.12.29 공포, 2006.6.30 시행), 제6조. 국가법령정보센터, law.go.kr.
 8. 「게임산업진흥에 관한 법률」 제3조, 법률 제7941호(2006.4.28). 국가법령정보센터, law.go.kr.
 9. 「음악산업진흥에 관한 법률」 제3조, 법률 제7942호(2006.4.28). 국가법령정보센터, law.go.kr.
-10. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
+10. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 국가법령정보센터, law.go.kr.
 11. 「독서문화진흥법」, 법률 제21447호(2026.3.5 타법개정), 제5조·제6조·제15조. 국가법령정보센터, law.go.kr.
 12. 「콘텐츠산업 진흥법」 제5조·제6조, 법률 제10369호(2010.6.10) 제정. 국가법령정보센터, law.go.kr.
 13. 문화체육관광부, 「3월 31일부터 「문화기본법」시행돼」, 보도자료, 2014.3.27.
@@ -1320,7 +1333,7 @@ date: 2026-12-12
 114. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
 115. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
 116. 문화체육관광부, 「제4차 문화기술(CT) 연구개발 기본계획(2023~2027)」 발표 보도, 2022.12.21.
-117. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
+117. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 국가법령정보센터, law.go.kr.
 118. 「문학진흥법」 제5조, 「서예진흥에 관한 법률」 제4조, 「전통문화산업 진흥법」 제5조, 「공공디자인의 진흥에 관한 법률」 제5조·제6조, 「점자법」 제7조, 「한국수화언어법」 제6조, 「국민여가활성화기본법」 제7조, 「국제문화교류 진흥법」 제5조~제7조, 「한류산업진흥 기본법」 제6조·제7조, 「지방문화원진흥법」 제3조의2, 「성균관ㆍ향교ㆍ서원 전통문화의 계승ㆍ발전 및 지원에 관한 법률」 제5조·제6조, 「지역신문발전지원 특별법」 제6조. 국가법령정보센터, law.go.kr.
 119. 문화체육관광부 보도자료, 문학진흥기본계획 2017.12.19(pSeq=16461), 제2차 계획 게시 2024.5.28(deptView pSeq=1900), 전통문화산업 진흥 기본계획 2024.12.26(pSeq=21573), 공공디자인 진흥 종합계획 2018.5.2(pSeq=16676), 점자발전기본계획 2018.12.17(pSeq=17035)·2024.3.8(pSeq=20904), 한국수어발전기본계획 2017.9.19(pSeq=16261)·2023.2.6(pSeq=20019), 국민여가활성화 기본계획 2018.6.5(pSeq=16723)·제2차 게시 2023.6.19(deptView pSeq=1769), 국제문화교류 진흥 종합계획 2018.5.28(pSeq=16712), 지방문화원 지원·육성 기본계획 2021.12.22(pSeq=19282), 성균관·향교·서원 전통문화 종합계획 2025.9.16(pSeq=21999), 지역신문발전 지원계획 제8차 2026.7.31(pSeq=22619), mcst.go.kr.
 120. 문화체육관광부 보도자료, 인문학 및 인문정신문화 진흥 기본계획 제1차 2017.1.12(pSeq=15836)·제2차 2021.12.21(pSeq=19278), mcst.go.kr.
@@ -1364,6 +1377,9 @@ Counting statutory culture plans with known periods by the year they end gives 1
 
 
 A plan is counted if a statute requires it and a public plan document exists. Cycles set by law are 3 years (Content Industry Promotion Act), 4 years (Framework Act on the Protection and Promotion of Cultural Diversity, the Cultural Diversity Act), 5 years (most others) and 10 years (tourism, appendix); the game and music industry acts set none. MCST is the Ministry of Culture, Sports and Tourism.
+
+The figure of thirty counts only plans whose periods are known, and the fact that they end within three years is where this article starts. Successors must be drawn up in the same window, so scheduling and budget requests arrive together; the first question is how large the laws and finances beneath them are.
+
 
 ## II. The Scale of Laws and Finance
 
@@ -1598,6 +1614,8 @@ Industry plans show implementation through successors that report earlier result
 <p class="src">Source: each plan and its successor document. Result and target years differ for some items; see Table 3 in the appendix of this article.</p>
 </figure>
 
+Set against plans, settlements show execution rates and goal attainment moving separately. The MCST total execution rate was a steady 94.4–95.8% in 2023–2025, yet comics exports reached 40.3 million dollars against a 100 million target, game jobs 84,000 against 102,000, and animation exports 120 million against 360 million, with only sales above target. An execution rate says whether the budget was spent, not whether the plan's goals were met. Delivery can therefore be read only from task-level evaluation, and the next chapter asks whether such evaluation is published.
+
 
 ## IV. Plans Evaluated Down to Task Level
 
@@ -1729,6 +1747,9 @@ The second arts education plan targets a participation rate of 25% in 2027 from 
 Industry targets are almost all outcome indicators (market, exports, jobs) and inputs are stated only for some. The first content plan promised 1.6 trillion won by 2013 for a 100 trillion market, 5.2 billion dollars of exports and 50,000 jobs; government content budgets were 600.4 billion won (2011) and 659.5 billion (2012). The second plan's 2015 implementation input was 452.2 billion won, with 2016 targets of a 112 trillion industry and fund assets up from 1.1221 to 1.65 trillion. The third plan targets policy finance of about 5 trillion won (3.4 trillion funds, 900 billion completion guarantees, 700 billion interest support) and 25 billion dollars of exports in 2027, with the content budget up 17.6% from 852.2 to 1,002.3 billion in 2024; the National Assembly cut 25 billion from the 2025 K-Content Fund contribution (320 to 295 billion). The 2024 result is sales of 157 trillion won and exports of 14.1 billion dollars.[^36][^20] Games: 230 billion won by 2019 (2014 plan); 102,000 jobs and 19.9 trillion sales by 2024 (2020 plan); 2024–2028 targets of 630 billion in funds, 30 trillion sales, 12 billion dollars of exports and 95,000 jobs, which from the 2022 base (22.2 trillion, 84,000 jobs) means 35% more sales and 13% more jobs. Comics: 1 trillion sales and 100 million dollars exports by 2018, then 1.5 trillion and 100 million by 2023 with piracy cut from 44.6% to 10%. Animation: 1 trillion sales, 360 million exports and 7,500 workers by 2025 against 1.1 trillion, 120 million and 6,417 in 2023; the 2025–2030 plan aims at 1.9 trillion, 170 million (below the earlier 2025 export target) and 9,000. Music (2009–2013) promised 127.5 billion won of national funds to double a market of 844 billion won to 1.7 trillion; the fourth publishing plan began with a 36.7 billion won budget in 2017 and the fifth aims to raise publishing sales 10.3% from 4.47 to 4.93 trillion; broadcasting targeted a 20 billion dollar market (2012) and then 50 billion won of fund contributions.[^36] Targets are written as outcomes without saying how inputs reach them, and where inputs are stated no successor reports what was spent.
 
 The Film Development Fund is a rare case seen in settlements: spending was 121.85 billion won in 2020, 141.41 billion in 2021 and 162.56 billion in 2023, dropped to 55.84 billion in 2024 and rose to 92.54 billion in 2025, while admission levy revenue grew 113% from 10.52 to 22.45 billion won in 2020–2025.[^10]
+
+Only the library plan publishes task-level evaluation; for the rest only inputs or results can be seen, not both. The Film Development Fund levy income doubled from 10.52 billion won in 2020 to 22.45 billion in 2025 while spending fell from 162.56 billion in 2023 to 55.84 billion in 2024, showing that inputs can move against the result indicators. If implementation rates can rarely be computed, dates remain the check, and the next chapter measures the time between law and plan.
+
 
 ## V. How Many Years After the Law Did the First Plan Appear?
 
@@ -1866,6 +1887,9 @@ Splitting by the government in office at announcement gives: Park Geun-hye 3 pla
 
 Gaps overlap terms. The content industry plan lapsed in 2016 under Park, had no successor through Moon's entire term and was replaced in June 2024 under Yoon. The culture promotion plan's 2020–2022 gap spans the later Moon years and Yoon's first year. The crafts gap of 2023–2025 spans Yoon and Lee's first months, and the regional culture gap of 2025 runs from Yoon's end to Lee's first year. The only case of a whole term without a successor is the content industry plan under Moon. Successors for the twenty-seven plans ending 2026–2028 start in 2027–2029 and so fall within Lee's term, which runs to June 2030.
 
+By date, delay is common but not explained by any one government. The first basic plan took 10.2 years after the Artists' Welfare Act took effect and 11.5 years after the Arts Education Act, and the median delay by government ranges from 1.3 to 8.5 months. A law taking effect does not guarantee a start date, and some plans have no confirmed start at all, which is the subject of the next chapter.
+
+
 ## VI. Clauses Without Visible Plans
 
 > [Question] Where does a plan clause exist without a plan that can be seen?
@@ -1882,6 +1906,7 @@ Of the 28 plans added to the appendix, only six have a round and period that can
 
 Confirming bodies differ: the Content Industry Promotion Committee,[^40] the Regional Culture Cooperation Committee,[^55] the Arts Education Support Committee,[^42] the National Library Committee,[^56] and Education and MCST ministers jointly for the humanities.[^57][^58] The industry laws demand separate plans for each field; the 2024 game plan absorbed the e-sports plan,[^59] and after the 2024 creation of the Cultural Heritage Administration heritage plans come under three acts, with Art. 8 of the Heritage Framework Act leaving type-specific plans to separate laws.[^60][^61] The more plans split, the harder execution and implementation are to add up by plan.
 
+Of the 28 plans added to the appendix, only six carry a round and period. How visible a plan is depends on whether the law requires publication and which committee deliberates it. How such blurred plans look once passed down to provinces is the question of the next chapter.
 
 
 ## VII. Gwangju and Jeonnam Implementation Plans
@@ -2415,7 +2440,7 @@ The plans of Gwangju and Jeonnam that this article confirmed in documents are as
 5. 국가기록원, 「문화재 보존·관리·활용 기본계획」 주제 해설, archives.go.kr.
 6. 본지 3호, 「늘어난 문화예산은 어디로 갔나」 표 2·표 3(문체부 연도별 예산 보도자료와 국회예산정책처 분야별 재원배분 분석에서 정리).
 7. 국회예산정책처, 『2024회계연도 결산 위원회별 분석』(교육위원회·문화체육관광위원회), 문화체육관광부·국가유산청 소관 세출·기금 결산, nabo.go.kr (fid=33318676).
-8. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
+8. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 국가법령정보센터, law.go.kr.
 9. 정책브리핑, 「한국영화산업 발전계획」 보도, 2019.10.14, korea.kr (newsId=156355472).
 10. 국회예산정책처, 「영화산업 육성정책·사업 평가」, 2026.11.16, nabo.go.kr (analysisView.do?idx=9550).
 11. 국회예산정책처, 『2023회계연도 결산 위원회별 분석』(교육위원회·문화체육관광위원회), nabo.go.kr (fid=33318078).
@@ -2524,7 +2549,7 @@ The plans of Gwangju and Jeonnam that this article confirmed in documents are as
 114. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
 115. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
 116. 문화체육관광부, 「제4차 문화기술(CT) 연구개발 기본계획(2023~2027)」 발표 보도, 2022.12.21.
-117. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
+117. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 국가법령정보센터, law.go.kr.
 118. 「문학진흥법」 제5조, 「서예진흥에 관한 법률」 제4조, 「전통문화산업 진흥법」 제5조, 「공공디자인의 진흥에 관한 법률」 제5조·제6조, 「점자법」 제7조, 「한국수화언어법」 제6조, 「국민여가활성화기본법」 제7조, 「국제문화교류 진흥법」 제5조~제7조, 「한류산업진흥 기본법」 제6조·제7조, 「지방문화원진흥법」 제3조의2, 「성균관ㆍ향교ㆍ서원 전통문화의 계승ㆍ발전 및 지원에 관한 법률」 제5조·제6조, 「지역신문발전지원 특별법」 제6조. 국가법령정보센터, law.go.kr.
 119. 문화체육관광부 보도자료, 문학진흥기본계획 2017.12.19(pSeq=16461), 제2차 계획 게시 2024.5.28(deptView pSeq=1900), 전통문화산업 진흥 기본계획 2024.12.26(pSeq=21573), 공공디자인 진흥 종합계획 2018.5.2(pSeq=16676), 점자발전기본계획 2018.12.17(pSeq=17035)·2024.3.8(pSeq=20904), 한국수어발전기본계획 2017.9.19(pSeq=16261)·2023.2.6(pSeq=20019), 국민여가활성화 기본계획 2018.6.5(pSeq=16723)·제2차 게시 2023.6.19(deptView pSeq=1769), 국제문화교류 진흥 종합계획 2018.5.28(pSeq=16712), 지방문화원 지원·육성 기본계획 2021.12.22(pSeq=19282), 성균관·향교·서원 전통문화 종합계획 2025.9.16(pSeq=21999), 지역신문발전 지원계획 제8차 2026.7.31(pSeq=22619), mcst.go.kr.
 120. 문화체육관광부 보도자료, 인문학 및 인문정신문화 진흥 기본계획 제1차 2017.1.12(pSeq=15836)·제2차 2021.12.21(pSeq=19278), mcst.go.kr.
