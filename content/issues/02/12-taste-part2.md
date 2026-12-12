@@ -136,7 +136,7 @@ date: 2026-12-12
 
 팝업스토어에서 가장 흔하게 오가는 것은 값이 크지 않은 물건이다. 시사저널이 취재한 팝업의 굿즈는 대개 1만 원에서 4만 원 사이였다.[^3] 값이 낮다는 것은 진입 장벽이 낮다는 뜻이고, 그만큼 많은 사람이 자신의 취향을 물건으로 바꿔 들고 나올 수 있다는 뜻이다. 벨크(Russell Belk)가 1988년 논문에서 제안한 확장된 자기(extended self)는 사람이 소유물을 자기의 일부로 느끼고 그것으로 자신을 드러낸다는 생각이다.[^23] 작은 굿즈는 이 확장된 자기를 가장 값싸게 늘리는 수단이다. 가방에 매단 인형이나 책상 위의 엽서 한 장은 그 사람이 무엇을 좋아하는지를 한눈에 말해 준다.
 
-방문자의 말에도 이 점이 드러난다. 같은 기사에서 한 방문자는 한정 판매하는 굿즈라서 기다릴 만했다고 했고, 다른 방문자는 원하는 굿즈가 없어서 짜증이 났다고 했다.[^3] 기다림의 값은 물건의 쓸모에서 나오지 않는다. 그 물건이 지금 여기 아니면 구하기 어렵다는 사실, 곧 기호 가치에서 나온다. 한정이라는 말이 붙는 순간 굿즈는 좋아한다는 사실의 증명서 노릇을 한다. 오래 열려 있는 가게에서 언제든 살 수 있는 물건으로는 증명하기 어려운 것을, 며칠만 열리는 공간에서 두 시간을 기다려 산 물건은 증명한다. 시간을 쓴 사실이 곧 얼마나 좋아하는지의 근거가 되는 셈이다.
+방문자의 말에도 이 점이 드러난다. 같은 기사에서 한 방문자는 한정 판매하는 굿즈라서 기다릴 만했다고 했고, 다른 방문자는 원하는 굿즈가 없어서 짜증이 났다고 했다.[^3] 기다림의 값은 물건의 쓸모에서 나오지 않는다. 그 물건이 지금 여기 아니면 구하기 어렵다는 사실, 곧 기호 가치에서 나온다. 한정이라는 말이 붙는 순간 굿즈는 좋아한다는 사실의 증명서 노릇을 한다. 오래 열려 있는 가게에서 언제든 살 수 있는 물건으로는 증명하기 어려운 것을, 며칠만 열리는 공간에서 두 시간을 기다려 산 물건은 증명한다. 시간을 쓴 사실이 곧 얼마나 좋아하는지의 근거로 읽힌다.
 
 이 논리는 1부에서 본 취향의 진정성 문제와 이어진다. 엠브레인 2026 조사에서 응답자의 53.0%는 어떤 문화를 얼마나 진심으로 좋아하는지 구분할 필요가 없다고 했다.[^5] 사람들이 남의 진정성을 따지지 않겠다고 말하는 동안, 시장은 진정성을 대신 증명해 주는 물건과 줄을 만든다. 구분은 필요 없다고 하면서 구분의 도구는 팔리고 있다.
 
@@ -186,7 +186,7 @@ date: 2026-12-12
 
 전시 환경의 또 다른 특징은 속도다. 스위트스팟 리포트에서 월평균 팝업 개최 건수는 2024년 상반기 113건에서 2026년 상반기 355건으로 늘었고, 일주일이 안 되는 단기 팝업은 3년째 늘었다.[^2] 한 공간이 열려 있는 시간이 짧아지고 공간의 수가 늘면 같은 사람이 접하는 취향의 가짓수도 늘고, 하나하나에 머무는 시간은 줄어든다. 이는 1부의 자이언스 실험과 거꾸로 가는 흐름이다. 단순 노출 효과는 같은 대상을 여러 번 만날수록 호감이 생긴다고 했는데, 짧게 열렸다 닫히는 공간은 같은 대상을 여러 번 만나는 일을 어렵게 한다.[^24] 호감이 쌓이기 전에 다음 대상이 나타나는 환경에서 취향은 깊어지기보다 목록으로 늘어나기 쉽다.
 
-이 점은 엠브레인의 수치와 흥미롭게 어긋난다. 2026년 조사에서 한 분야를 전문가처럼 깊이 파고들어 즐긴다는 응답은 40.6%로 1년 전보다 늘었다.[^5] 한쪽에서는 속도가 빨라지고 다른 쪽에서는 깊이를 원하는 사람이 늘어난 셈이다. 두 흐름이 한 사회 안에 공존하는 것은 사람마다 다른 방식으로 대응하기 때문일 수 있고, 한 사람이 어떤 분야에서는 빠르게 훑고 다른 분야에서는 깊이 파기 때문일 수도 있다. 이 자료로는 둘을 구별할 수 없다. 다만 취향의 순환 속도가 빨라진 문제는 3부에서 다룰 유행의 단명과 직접 이어진다.
+이 점은 엠브레인의 수치와 흥미롭게 어긋난다. 2026년 조사에서 한 분야를 전문가처럼 깊이 파고들어 즐긴다는 응답은 40.6%로 1년 전보다 늘었다.[^5] 한쪽에서는 속도가 빨라지고 다른 쪽에서는 깊이를 원하는 사람이 늘어나고 있다. 두 흐름이 한 사회 안에 공존하는 것은 사람마다 다른 방식으로 대응하기 때문일 수 있고, 한 사람이 어떤 분야에서는 빠르게 훑고 다른 분야에서는 깊이 파기 때문일 수도 있다. 이 자료로는 둘을 구별할 수 없다. 다만 취향의 순환 속도가 빨라진 문제는 3부에서 다룰 유행의 단명과 직접 이어진다.
 
 ### 4. 구별은 어디로 옮겨 가는가
 
@@ -281,7 +281,7 @@ date: 2026-12-12
 7. Hogan, Bernie. "The Presentation of Self in the Age of Social Media: Distinguishing Performances and Exhibitions Online." Bulletin of Science, Technology & Society 30(6) (2010): 377–386. https://doi.org/10.1177/0270467610385893
 8. Marwick, Alice E., and danah boyd. "I Tweet Honestly, I Tweet Passionately: Twitter Users, Context Collapse, and the Imagined Audience." New Media & Society 13(1) (2011): 114–133. https://doi.org/10.1177/1461444810365313
 9. Diehl, Kristin, Gal Zauberman, and Alixandra Barasch. "How Taking Photos Increases Enjoyment of Experiences." Journal of Personality and Social Psychology 111(2) (2016): 119–140. https://doi.org/10.1037/pspa0000055
-10. Barasch, Alixandra, Gal Zauberman, and Kristin Diehl. "How the Intention to Share Can Undermine Enjoyment: Photo-Taking Goals and Evaluation of Experiences." SSRN working paper, 2018. https://doi.org/10.2139/ssrn.3113448
+10. Barasch, Alixandra, Gal Zauberman, and Kristin Diehl. "How the Intention to Share Can Undermine Enjoyment: Photo-Taking Goals and Evaluation of Experiences." 워킹페이퍼(SSRN), 2018. https://doi.org/10.2139/ssrn.3113448
 11. Berger, Jonah, and Chip Heath. "Where Consumers Diverge from Others: Identity Signaling and Product Domains." Journal of Consumer Research 34(2) (2007): 121–134. https://doi.org/10.1086/519142
 12. Veblen, Thorstein. The Theory of the Leisure Class. New York: Macmillan, 1899.
 13. Baudrillard, Jean. The Consumer Society: Myths and Structures. Trans. Chris Turner. London: Sage, 1998. (프랑스어 원저 La Société de consommation, Paris: Denoël, 1970)
