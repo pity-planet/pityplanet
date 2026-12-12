@@ -1,10 +1,10 @@
 ---
 title_en: "Culture Plans the Law Requires: Were They on Time?"
 title_ko: 법이 정한 문화 계획, 제때 나왔나
-dek_en: Thirteen statutory culture plans end within three years of each other, and the record of the last round shows late first plans, gaps and little published evaluation.
-dek_ko: 법이 정한 문화 계획 13개가 2026~2028년에 한꺼번에 끝난다. 지난 계획의 집행률과 이행 평가, 늦은 발표와 빈 해를 읽고 다음 순서를 가늠했다. 열거표는 부록이다.
-cover_en: Thirteen plans end in three years
-cover_ko: 13개 계획이 3년 안에 끝난다
+dek_en: Seventeen statutory culture plans end within three years of each other, and the record of the last round shows late first plans, gaps and little published evaluation.
+dek_ko: 법이 정한 문화 계획 17개가 2026~2028년에 한꺼번에 끝난다. 지난 계획의 집행률과 이행 평가, 늦은 발표와 빈 해를 읽고 다음 순서를 가늠했다. 열거표는 부록이다.
+cover_en: Seventeen plans end in three years
+cover_ko: 17개 계획이 3년 안에 끝난다
 tag_en: Sourcebook
 tag_ko: 자료
 section: 자료
@@ -14,8 +14,8 @@ category_ko: 문화정책
 category_en: Cultural Policy
 order: 18
 author: 에디터 @yhk
-summary_ko: 법이 수립을 정한 문화 분야 계획 가운데 기간이 확인되는 13개가 2026~2028년에 끝난다. 이 글은 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 집행, 이행, 현황, 전망 순으로 읽는다. 문체부 소관 결산 집행률은 2023~2025년 94~96%로 높고 산업 계획의 프로그램 집행률은 99%대이지만, K-콘텐츠펀드 자펀드가 결성 첫 해에 투자한 비율은 2020년 22.8%에서 2025년 6.3%로 낮아졌다. 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이며, 법 시행 뒤 첫 기본계획까지는 예술인복지법 10년 남짓, 문화예술교육 약 11.5년이 걸렸다. 후속 계획 수립연구가 이미 시작된 만큼, 행정통합과 지방이양, 예산 비중 회복이 다음 13개 계획의 틀을 정할 변수다. 법정계획 열거표는 부록에 있다.
-summary_en: Thirteen statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came over 10 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next thirteen plans. The enumerated tables are in the appendix.
+summary_ko: 법이 수립을 정한 문화 분야 계획 가운데 기간이 확인되는 17개가 2026~2028년에 끝난다. 이 글은 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 집행, 이행, 현황, 전망 순으로 읽는다. 문체부 소관 결산 집행률은 2023~2025년 94~96%로 높고 산업 계획의 프로그램 집행률은 99%대이지만, K-콘텐츠펀드 자펀드가 결성 첫 해에 투자한 비율은 2020년 22.8%에서 2025년 6.3%로 낮아졌다. 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이며, 법 시행 뒤 첫 기본계획까지는 예술인복지법 10년 남짓, 문화예술교육 약 11.5년이 걸렸다. 후속 계획 수립연구가 이미 시작된 만큼, 행정통합과 지방이양, 예산 비중 회복이 다음 17개 계획의 틀을 정할 변수다. 법정계획 열거표는 부록에 있다.
+summary_en: Seventeen statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came over 10 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next seventeen plans. The enumerated tables are in the appendix.
 tags: 법정계획 / statutory plans / 法定計画 / plans légaux / 기본계획 / basic plans / 基本計画 / plans de base / 문화정책 / cultural policy / 文化政策 / politique culturelle / 자료집 / sourcebook / 資料集 / recueil de sources
 date: 2026-12-12
 ---
@@ -24,9 +24,9 @@ date: 2026-12-12
 
 ## Ⅰ. 서론
 
-### 1. 계획 13개가 3년 안에 끝난다
+### 1. 계획 17개가 3년 안에 끝난다
 
-법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 6개, 2027년에 3개, 2028년에 4개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 인문학, 출판, 인쇄, 장애예술인, 세계유산 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성 계획이 끝난다. 한 부처가 3년 사이에 13개의 후속 계획을 내야 하는 시기에, 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 확인하는 일이 먼저다.
+법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 7개, 2027년에 5개, 2028년에 5개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 국어, 인문학, 출판, 인쇄, 장애예술인, 세계유산 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지, 한국수어, 문화기술 R&D 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성, 점자 계획이 끝난다. 한 부처가 3년 사이에 17개의 후속 계획을 내야 하는 시기에, 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 확인하는 일이 먼저다.
 
 이 글은 법정계획의 현황, 집행, 이행, 수립 시점, 공개 수준, 전망을 차례로 본다. 계획이 약속한 규모와 실제 결산을 맞대어 보고, 이행 평가가 공개된 계획에서는 과제 수준까지 내려가며, 수치가 공개되지 않은 곳은 공개되지 않았다는 사실 자체를 분석 대상으로 삼는다. 법정계획의 열거표와 계획 기간 연표(그림 11)는 부록에 있다.
 
@@ -36,11 +36,11 @@ date: 2026-12-12
 <text x="68.0" y="174" text-anchor="middle" fill="currentColor">2025</text>
 <rect x="40" y="114" width="56" height="44" fill="currentColor"/><text x="68.0" y="109" text-anchor="middle" fill="currentColor">2</text>
 <text x="164.0" y="174" text-anchor="middle" fill="currentColor">2026</text>
-<rect x="136" y="26" width="56" height="132" fill="currentColor"/><text x="164.0" y="21" text-anchor="middle" fill="currentColor">6</text>
+<rect x="136" y="4" width="56" height="154" fill="currentColor"/><text x="164.0" y="-1" text-anchor="middle" fill="currentColor">7</text>
 <text x="260.0" y="174" text-anchor="middle" fill="currentColor">2027</text>
-<rect x="232" y="92" width="56" height="66" fill="currentColor"/><text x="260.0" y="87" text-anchor="middle" fill="currentColor">3</text>
+<rect x="232" y="48" width="56" height="110" fill="currentColor"/><text x="260.0" y="43" text-anchor="middle" fill="currentColor">5</text>
 <text x="356.0" y="174" text-anchor="middle" fill="currentColor">2028</text>
-<rect x="328" y="70" width="56" height="88" fill="currentColor"/><text x="356.0" y="65" text-anchor="middle" fill="currentColor">4</text>
+<rect x="328" y="48" width="56" height="110" fill="currentColor"/><text x="356.0" y="43" text-anchor="middle" fill="currentColor">5</text>
 <text x="452.0" y="174" text-anchor="middle" fill="currentColor">2029</text>
 <rect x="424" y="136" width="56" height="22" fill="currentColor"/><text x="452.0" y="131" text-anchor="middle" fill="currentColor">1</text>
 <text x="548.0" y="174" text-anchor="middle" fill="currentColor">2030</text>
@@ -431,7 +431,7 @@ date: 2026-12-12
 <line x1="480.0" y1="4" x2="480.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="480.0" y="220" text-anchor="middle" fill="currentColor">9년</text>
 <line x1="590.0" y1="4" x2="590.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="590.0" y="220" text-anchor="middle" fill="currentColor">12년</text>
 <text x="142" y="19" text-anchor="end" fill="currentColor">예술인복지법</text>
-<rect x="150" y="8" width="410.7" height="15" fill="currentColor"/><text x="565.7" y="20" fill="currentColor">11.2</text>
+<rect x="150" y="8" width="374.0" height="15" fill="currentColor"/><text x="529.0" y="20" fill="currentColor">10.2</text>
 <text x="142" y="41" text-anchor="end" fill="currentColor">문화예술교육 지원법</text>
 <rect x="150" y="30" width="421.7" height="15" fill="currentColor"/><text x="576.7" y="42" fill="currentColor">11.5</text>
 <text x="142" y="63" text-anchor="end" fill="currentColor">문화다양성법</text>
@@ -449,7 +449,7 @@ date: 2026-12-12
 <text x="142" y="195" text-anchor="end" fill="currentColor">콘텐츠산업 진흥법</text>
 <rect x="150" y="184" width="34.8" height="15" fill="currentColor"/><text x="189.8" y="196" fill="currentColor">0.95</text>
 </svg>
-<p class="src">자료: 부록 표. 예술인복지법은 제정 연도, 콘텐츠산업 진흥법은 제정일, 나머지는 시행일을 기준으로 했고 문화예술교육 제1차 계획은 2018년 1월로 잡았다.</p>
+<p class="src">자료: 부록 표. 시행일을 기준으로 했고, 콘텐츠산업 진흥법만 제정일을 썼다(시행일 기준은 이보다 짧다). 문화예술교육 제1차 계획은 2018년 1월로 잡았다.</p>
 </figure>
 
 
@@ -550,7 +550,7 @@ date: 2026-12-12
 
 공백과 지각을 발표한 시점의 정부로 나누어 보면 모양이 갈린다. 24개 계획의 발표 시점을 정부별로 묶으면 박근혜 정부 3개(시작 연도 기준 중앙값 1.5개월 뒤), 문재인 정부 9개(1.3개월 뒤), 윤석열 정부 8개(4.3개월 뒤), 이재명 정부 3개(8.5개월 뒤)다. 이명박 정부는 콘텐츠산업 제1차 한 건이다. 문재인 정부는 건수가 가장 많고 시작 연도 안에 낸 것이 많았지만 방송영상 제5차는 11.5개월이 걸렸다. 윤석열 정부에서는 박물관·미술관 제3차가 11.8개월, 장애예술인 기본계획이 8.2개월 늦었다. 이재명 정부의 3건 중 문화다양성 제2차는 2025년 10월, 지역문화 제3차는 2026년 9월에 발표되어 각각 10.0개월과 8.5개월이 지난 뒤였다. 표본이 24건이므로 정부 사이의 차이를 정권의 성격으로 읽기는 어렵다. 늦은 계획은 임기 초에도, 임기 중반에도 나와서 임기의 시기로 설명되지도 않는다.
 
-계획이 끊긴 해는 정부의 임기와 겹친다. 콘텐츠산업 진흥 기본계획은 박근혜 정부 때인 2016년에 제2차 기간이 끝났고, 문재인 정부 임기 내내 후속 계획이 나오지 않았으며, 윤석열 정부 3년 차인 2024년 6월에 제3차가 나왔다. 문화진흥 기본계획의 2020~2022년 공백은 문재인 정부 후반과 윤석열 정부 첫해에 걸치고 제2차는 윤석열 정부 취임 1년 안인 2023년 4월에 발표되었다. 공예문화산업 진흥 기본계획의 2023~2025년 공백은 윤석열 정부와 이재명 정부 초기에 걸치고, 제2차는 2026년 6월 이재명 정부에서 나왔다. 지역문화진흥 기본계획의 2025년 공백은 윤석열 정부 말기에서 이재명 정부 첫해로 이어졌다. 한 정부의 임기 전체에 걸쳐 후속 차수가 나오지 않은 사례는 콘텐츠산업 계획의 문재인 정부 때가 유일하다. 2026~2028년에 끝나는 13개 계획의 후속 차수는 시작 연도가 2027~2029년이라 모두 이재명 정부 임기(2030년 6월까지) 안에 나와야 한다.
+계획이 끊긴 해는 정부의 임기와 겹친다. 콘텐츠산업 진흥 기본계획은 박근혜 정부 때인 2016년에 제2차 기간이 끝났고, 문재인 정부 임기 내내 후속 계획이 나오지 않았으며, 윤석열 정부 3년 차인 2024년 6월에 제3차가 나왔다. 문화진흥 기본계획의 2020~2022년 공백은 문재인 정부 후반과 윤석열 정부 첫해에 걸치고 제2차는 윤석열 정부 취임 1년 안인 2023년 4월에 발표되었다. 공예문화산업 진흥 기본계획의 2023~2025년 공백은 윤석열 정부와 이재명 정부 초기에 걸치고, 제2차는 2026년 6월 이재명 정부에서 나왔다. 지역문화진흥 기본계획의 2025년 공백은 윤석열 정부 말기에서 이재명 정부 첫해로 이어졌다. 한 정부의 임기 전체에 걸쳐 후속 차수가 나오지 않은 사례는 콘텐츠산업 계획의 문재인 정부 때가 유일하다. 2026~2028년에 끝나는 17개 계획의 후속 차수는 시작 연도가 2027~2029년이라 모두 이재명 정부 임기(2030년 6월까지) 안에 나와야 한다.
 
 ## Ⅵ. 이름만 있거나 보이지 않는 계획
 
@@ -563,7 +563,7 @@ date: 2026-12-12
 계획이 어디서 어떻게 나뉘는지도 공개 수준에 영향을 준다. 콘텐츠산업 기본계획은 국무총리 소속 콘텐츠산업진흥위원회가 심의해 확정하고,[^12] 지역문화진흥 기본계획은 지역문화협력위원회가,[^14] 문화예술교육 종합계획은 문화예술교육지원위원회가 심의한다.[^7] 도서관발전종합계획은 2021년 12월 7일 전부개정 법으로 국가도서관위원회 위원장이 수립한다.[^59] 인문학 진흥 기본계획은 교육부장관이, 인문정신문화 진흥 기본계획은 문체부장관이 세워 함께 발표한다.[^60][^61] 같은 산업 안에서도 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상이 법별로 별도의 계획을 요구하고, 게임산업 종합계획은 2024년 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나가 되었다.[^62] 유산 분야는 2024년 국가유산청 출범 뒤 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하고 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^63][^64] 계획이 갈릴수록 집행률과 이행률을 계획 단위로 합쳐 보기가 어려워진다.
 
 
-## Ⅶ. 13개 계획의 다음 순서
+## Ⅶ. 17개 계획의 다음 순서
 
 ### 1. 이미 움직이는 후속 계획
 
@@ -579,7 +579,7 @@ date: 2026-12-12
 
 ## 부록. 법정계획 열거표
 
-아래 표는 법정계획을 같은 순서로 열거한 것이다. 모든 표는 계획, 근거 조항과 주기, 차수와 기간, 수립 주체, 추진 현황의 다섯 칸이고, 추진 현황에는 발표 날짜와 계획이 밝힌 목표, 공개된 평가를 적었다. 표에 오른 것은 법이 수립을 정했고 발표 문서가 공개된 계획이다. 모든 수치와 날짜에는 번호 각주를 달았다.
+아래 표는 법정계획을 같은 순서로 열거한 것이다. 모든 표는 계획, 근거 조항과 주기, 차수와 기간, 수립 주체, 추진 현황의 다섯 칸이고, 추진 현황에는 발표 날짜와 계획이 밝힌 목표, 공개된 평가를 적었다. 표에 오른 것은 법이 수립을 정한 계획이고, 발표된 계획은 차수와 날짜를 적었다. 모든 수치와 날짜에는 번호 각주를 달았다.
 
 ### 문화 일반
 
@@ -678,14 +678,16 @@ date: 2026-12-12
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
 | 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제1차 2007~2011 | 문화관광부 국립국어원 | 2007년 3월 30일 발표했다. 법 시행 2005년 7월 이후 20개월 만이다. 보도는 추진 예산을 979억 원으로 전했고 세종학당을 2011년까지 100여 곳으로 늘린다는 목표를 두었다.[^77][^78] |
+| 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제3차 2017~2021 | 문체부 | 제4차 계획서가 앞 계획의 후속으로 이어진다.[^43] |
+| 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제4차 2022~2026 | 문체부 | 2022년 5월 계획서를 공개했다. 세종학당을 2022년 270개소, 2025년 330개소, 2026년 350개소로, 한국어 학습자 말뭉치를 1,000만 어절로 늘리는 목표를 두었다.[^43] |
 | 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제2차 2012~2016 | 문체부 | 2012년 2월 22일 발표했다. 비전은 「창조와 상생, 도약을 이끄는 국어정책」이다.[^79] |
 
 ### 박물관·예술인·공예·아시아문화중심도시 관련 법
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조 | 제2차 2019~2023 | 문체부장관 | 제3차 계획이 이 계획의 후속으로 수립되었다.[^37] |
-| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조 | 제3차 2024~2028 | 문체부장관 | 2024년 12월 26일 발표했다. 4대 전략 12개 중점과제로 구성했고 국립 박물관·미술관 지역 분관 확충과 세종 국립박물관단지가 들어 있다.[^37] |
+| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조의2, 5년마다 | 제2차 2019~2023 | 문체부장관 | 제3차 계획이 이 계획의 후속으로 수립되었다.[^37] |
+| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조의2, 5년마다 | 제3차 2024~2028 | 문체부장관 | 2024년 12월 26일 발표했다. 4대 전략 12개 중점과제로 구성했고 국립 박물관·미술관 지역 분관 확충과 세종 국립박물관단지가 들어 있다.[^37] |
 | 예술인 복지 정책 기본계획 | 예술인 복지법 | 제1차 2023~2027 | 문체부장관 | 2023년 1월 19일 발표했다. 법이 2011년 제정된 뒤 12년 만이며 문체부는 역대 정부 최초라고 밝혔다. 4개 전략 13개 세부과제로 구성했다.[^25] |
 | 장애예술인 문화예술활동 지원 기본계획 | 장애예술인 문화예술활동 지원에 관한 법률 | 제1차 2022~2026 | 문체부 | 2022년 9월 8일 확정했다. 공모사업 지원금액을 연 200억 원까지 늘리는 것을 목표로 두었고, 2022년 지원금액은 67억 원이었다.[^24] |
 | 공예문화산업 진흥 기본계획 | 공예문화산업 진흥법 제5조 | 제1차 2018~2022 | 문체부, 공예문화산업 진흥위원회 심의 | 2017년 12월 7일 발표했다. 5대 전략 14개 핵심과제로 구성했다.[^80] |
@@ -700,7 +702,7 @@ date: 2026-12-12
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
 | 국악진흥 기본계획 | 국악진흥법 | 제1차 2025~2029 | 문체부 | 2025년 4월 17일 수립 방향을 논의했다. 국립국악원, 전통공연예술진흥재단, 국악방송의 기관별 중장기계획도 함께 발표했다.[^82] |
-| 공연예술진흥 기본계획 | 공연법 | 기간 표기 없음 | 문체부 | 2019년 7월 9일 수립을 위한 준비 포럼을 열었다.[^83] |
+| 공연예술진흥 기본계획 | 공연법 제3조 제2항, 5년마다 | 기간 표기 없음 | 문체부장관 | 2019년 7월 9일 수립을 위한 준비 포럼을 열었다.[^83] |
 | 전통무예 진흥 기본계획 | 전통무예진흥법 | 기간 표기 없음 | 문체부 | 2019년 8월 14일 발표했다. 3대 전략 8개 과제로 구성했다.[^84] |
 | 무형유산 보전·진흥 기본계획 | 무형유산의 보전 및 진흥에 관한 법률(옛 무형문화재 보전 및 진흥에 관한 법률) 제7조, 5년마다 | 제2차 2022~2026 | 국가유산청장 | 문화재청 고시 제2022-9호로 2022년 1월 25일 시행되었다. 법은 2015년 3월 27일 법률 제13248호로 제정되었다.[^85][^86] |
 | 국가유산 유형별 기본계획 | 국가유산기본법 제8조 | 기간 표기 없음 | 국가 | 제8조는 국가가 유형별 기본계획을 수립하고 필요한 사항은 따로 법률로 정하도록 한다. 법은 2023년 5월 16일 법률 제19409호로 제정되어 2024년 5월 17일 국가유산청 출범과 함께 시행되었다.[^64] |
@@ -752,24 +754,80 @@ date: 2026-12-12
 | 한국영화산업 발전계획 | 영화 및 비디오물의 진흥에 관한 법률 제3조는 영화진흥 기본계획을 정함 | 기간 표기 없음 | 문체부장관 | 법은 2006년 4월 28일 법률 제7943호로 제정되었다. 제3조가 기본계획과 시행계획의 수립을 정한다.[^10] 2019년 10월 14일 한국영화산업 발전계획을 발표했으나 보도자료에 법적 근거와 기간은 적혀 있지 않다.[^18] |
 | 만화산업 육성 중장기계획 | 만화진흥에 관한 법률 제3조 | 2014~2018 | 문체부 | 법은 2012년 2월 17일 제정되었고 제3조는 문체부장관이 만화 창작과 만화산업을 육성·지원하는 기본계획을 수립하도록 한다. 시행계획은 2020년 12월 22일 신설 조항에 따라 매년 수립한다. 2014년 5월 28일 계획을 발표했고 2018년 매출 1조 원, 수출 1억 달러를 목표로 두었다.[^50][^51] |
 | 만화산업 발전 계획 | 같은 법 | 2019 | 문체부 | 2019년 10월 17일 발표했다. 웹툰의 법적 근거 마련이 들어 있다.[^52] |
-| 문화산업비전21 문화산업진흥 5개년 계획 | 문화산업진흥 기본법 제4조 | 2000 | 문화관광부 | 제4조 제2항은 문체부장관이 문화산업 진흥의 중·장기 기본계획과 분야별·기간별 세부시행계획을 수립·시행하도록 한다.[^53] 국가기록원은 2000년 2월 이 계획이 확대 발전되었다고 설명한다.[^54] |
-| 문화기술 R&D 기본계획 | 보도자료에 근거 조항이 적혀 있지 않음 | 제1차 2008, 제2차 2013 | 문체부 | 제1차를 2008년 12월 수립했고 제2차를 2013년 12월 19일 발표했다. 2017년까지 기술 수준을 선진국 대비 72.5%에서 85%로 올리는 것을 목표로 두었다.[^103] |
-| 저작권 보호 종합대책과 추진계획 | 저작권법 제2조의2 | 종합대책, 추진계획은 매년 | 문체부장관 | 2026년 2월 10일 개정된 조항이 종합대책에 따른 추진계획을 매년 수립하도록 정한다. 부칙 제3조는 종전의 저작권 보호 시책을 이 종합대책과 추진계획으로 본다.[^58] |
+| 문화산업비전21 문화산업진흥 5개년 계획 | 문화산업진흥 기본법 제4조, 시행령 제4조(중기 5년마다, 장기 10년마다), 세부시행계획 매년 | 2000 | 문화관광부 | 제4조 제2항은 문체부장관이 문화산업 진흥의 중·장기 기본계획과 분야별·기간별 세부시행계획을 수립·시행하도록 한다.[^53] 국가기록원은 2000년 2월 이 계획이 확대 발전되었다고 설명한다.[^54] |
+| 문화기술 R&D 기본계획 | 문화산업진흥 기본법 제4조 | 제1차 2008, 제2차 2013, 제4차 2023~2027 | 문체부 | 제1차를 2008년 12월 수립했고 제2차를 2013년 12월 19일 발표했다. 2017년까지 기술 수준을 선진국 대비 72.5%에서 85%로 올리는 것을 목표로 두었다.[^103] 제4차 계획(2023~2027)은 2022년 12월 21일 발표되었다.[^104] |
+| 저작권 보호 종합대책과 추진계획 | 저작권법 제2조의2, 종합대책 3년마다 | 종합대책 3년, 추진계획은 매년 | 문체부장관 | 2026년 2월 10일 개정된 조항이 종합대책에 따른 추진계획을 매년 수립하도록 정한다. 부칙 제3조는 종전의 저작권 보호 시책을 이 종합대책과 추진계획으로 본다.[^58] |
 | 한복문화산업진흥 기본계획 | 한복문화산업 진흥법 제5조, 5년마다 | 법 시행 전 | 문체부 | 법안이 2026년 3월 31일 국회 본회의를 통과했고 공포 1년 뒤 시행된다. 법안 제5조는 5년마다 기본계획을, 매년 시행계획을 수립하도록 한다.[^55] |
 
-대중문화예술산업발전법은 2014년 1월 28일 법률 제12349호로 제정되었고 기본계획이나 종합계획을 수립하도록 정한 조항이 없다.[^104]
+대중문화예술산업발전법은 2014년 1월 28일 법률 제12349호로 제정되었고 기본계획이나 종합계획을 수립하도록 정한 조항이 없다.[^105]
+
+### 문학·전통·여가·국제교류 등 그 밖의 문화 계획
+
+아래 계획은 문화체육관광부장관이 법에 따라 5년마다(지역신문은 3년마다) 세우도록 한 것이다. 근거 조항과 주기, 수립 주체는 국가법령정보센터의 현행 법령에서 읽었고, 차수와 기간은 계획을 발표한 보도자료에서 읽었다.[^106]
+
+| 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
+|---|---|---|---|---|
+| 문학진흥기본계획 | 문학진흥법 제5조, 5년마다, 세부 시행계획 매년 | 제1차 2018~2022 | 문체부장관, 시·도지사 의견 청취 | 2017년 12월 19일 4대 전략 15개 과제로 발표했다.[^107] |
+| 서예진흥기본계획 | 서예진흥에 관한 법률 제4조, 5년마다 | 법 제정 2018년 12월 11일, 시행 2019년 6월 12일 | 문체부장관 | 시행계획을 매년 세우도록 한다. |
+| 전통문화산업진흥기본계획 | 전통문화산업 진흥법 제5조, 5년마다 | 법 제정 2023년 9월 14일, 시행 2024년 9월 15일 | 문체부장관 | 세부 시행계획을 매년 세우도록 한다. |
+| 공공디자인 진흥 종합계획 | 공공디자인의 진흥에 관한 법률 제5조, 5년마다. 시·도지사는 제6조로 지역계획을 5년마다 | 제1차 2018~2022 | 문체부장관 | 2018년 5월 2일 발표했다.[^107] |
+| 점자발전기본계획 | 점자법 제7조, 5년마다 | 제2차 2024~2028 | 문체부장관 | 2024년 3월 공개했다.[^107] |
+| 한국수어발전기본계획 | 한국수화언어법 제6조, 5년마다 | 제2차 2023~2027 | 문체부장관 | 2023년 2월 4전략 12과제로 발표했다.[^107] |
+| 국민여가활성화 기본계획 | 국민여가활성화기본법 제7조, 5년마다, 시행계획 매년 | 2018~2022 | 문체부장관 | 법이 시행계획을 매년 세우도록 한다. |
+| 국제문화교류 진흥 종합계획 | 국제문화교류 진흥법 제5조, 5년마다. 시행계획은 제6조로 매년, 시·도지사 지역계획은 제7조로 매년 | 제1차 2018~2022 | 문체부장관 | 2018년 5월 28일 이 법의 첫 종합계획으로 발표했다.[^107] |
+| 한류산업등 진흥 중·장기 기본계획 | 한류산업진흥 기본법 제6조, 5년마다. 시행계획은 제7조로 매년 | 기간 없음 | 문체부장관 | 법이 시행계획을 매년 세우도록 한다. |
+| 지방문화원 지원·육성 기본계획 | 지방문화원진흥법 제3조의2, 5년마다 | 기간 없음 | 문체부장관, 시·도지사 협의 | 2020년 6월 9일 공포, 2021년 1월 1일 시행된 조항이다. |
+| 성균관·향교·서원 전통문화 종합계획 | 성균관ㆍ향교ㆍ서원 전통문화의 계승ㆍ발전 및 지원에 관한 법률 제5조, 5년마다. 시행계획은 제6조로 매년 | 기간 없음 | 문체부장관, 시·도지사 협의 | 2024년 1월 26일 시행된 법에 근거한다. |
+| 지역신문 발전지원계획 | 지역신문발전지원 특별법 제6조, 3년마다 | 기간 없음 | 문체부장관, 지역신문발전위원회 의견 | 법이 3년마다 계획을 세우도록 정한다. |
+
+### 체육 계획
+
+체육 계획은 모두 문체부장관이 5년마다 세우는 것으로 법에 정해져 있다.[^108]
+
+| 계획 | 근거 | 비고 |
+|---|---|---|
+| 스포츠 진흥 기본계획 | 스포츠기본법 제8조, 국가스포츠정책위원회 심의 | 2021년 8월 10일 제정, 2022년 6월 16일 시행. 시행계획 매년 |
+| 스포츠산업 진흥 기본계획 | 스포츠산업 진흥법 제5조 | 분야별·기간별 세부시행계획, 매년 추진실적 평가 |
+| 생활체육 진흥 기본계획 | 생활체육진흥법 제6조 | 지방자치단체 시행계획 |
+| 스포츠클럽 진흥 기본계획 | 스포츠클럽법 제5조 | 지방자치단체 시행계획 |
+| 태권도 진흥 기본계획 | 태권도 진흥 및 태권도공원 조성 등에 관한 법률 제5조 | |
+| 바둑진흥기본계획 | 바둑 진흥법 제5조 | |
+| 씨름진흥기본계획 | 씨름 진흥법 제5조 | |
+| 체육시설 안전관리 기본계획 | 체육시설의 설치ㆍ이용에 관한 법률 제4조의2 | 안전관리계획 매년 |
+
+### 관광 계획
+
+관광개발기본계획(관광진흥법 제49조)은 아래 항목에 이어 둔다. 다음 세 계획은 별도의 법에 근거한다.[^109]
+
+| 계획 | 근거 | 수립 |
+|---|---|---|
+| 관광진흥기본계획 | 관광기본법 제3조, 5년마다, 연도별 시행계획 제3조 제4항 | 정부, 국가관광전략회의 심의 |
+| 국제회의산업육성기본계획 | 국제회의산업 육성에 관한 법률 제6조, 5년마다 | 문체부장관 |
+| 치유관광산업 육성 기본계획 | 치유관광산업 육성에 관한 법률 제5조, 5년마다. 시행계획은 제6조로 매년 | 문체부장관 |
+
+### 국가유산청의 특별법 계획
+
+아래 다섯 계획은 국가유산청장이 법에 따라 세운다.[^110]
+
+| 계획 | 근거 | 수립 |
+|---|---|---|
+| 국가유산수리등에 관한 기본계획 | 국가유산수리 등에 관한 법률 제4조, 5년마다 | 국가유산청장, 시·도지사 의견과 국가유산수리기술위원회 심의 |
+| 고도보존육성기본계획 | 고도 보존 및 육성에 관한 특별법 제8조, 고도를 지정하면 5년 단위. 시행계획은 제8조의2 | 국가유산청장 |
+| 신라왕경 핵심유적 복원·정비 종합계획 | 신라왕경 핵심유적 복원ㆍ정비에 관한 특별법 제5조, 5년마다. 연도별 시행계획은 제6조 | 국가유산청장, 경상북도지사와 경주시장 의견 |
+| 역사문화권 정비기본계획 | 역사문화권 정비 등에 관한 특별법 제9조, 5년 단위 | 국가유산청장 |
+| 풍납토성 보존·관리 종합계획 | 풍납토성 보존 및 관리에 관한 특별법 제5조, 5년마다 | 국가유산청장 |
 
 ### 계획 기간 연표
 
 <figure class="chart" id="figT">
 <figcaption><b>그림 11</b> 법정계획의 기간, 2007~2030년. 검은 막대는 계획 기간, 빗금 칸은 어느 계획에도 속하지 않는 해, 마름모는 기간 없이 발표한 해다.</figcaption>
-<svg viewBox="0 0 760 357" width="100%" role="img" aria-label="법정계획 기간 연표" font-size="10" font-family="inherit">
+<svg viewBox="0 0 760 425" width="100%" role="img" aria-label="법정계획 기간 연표" font-size="10" font-family="inherit">
 <defs><pattern id="hz" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1"/></pattern></defs>
-<line x1="197.0" y1="20" x2="197.0" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="197.0" y="16" text-anchor="middle" fill="currentColor">2010</text>
-<line x1="328.7" y1="20" x2="328.7" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="328.7" y="16" text-anchor="middle" fill="currentColor">2015</text>
-<line x1="460.3" y1="20" x2="460.3" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="460.3" y="16" text-anchor="middle" fill="currentColor">2020</text>
-<line x1="592.0" y1="20" x2="592.0" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="592.0" y="16" text-anchor="middle" fill="currentColor">2025</text>
-<line x1="723.7" y1="20" x2="723.7" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="723.7" y="16" text-anchor="middle" fill="currentColor">2030</text>
+<line x1="197.0" y1="20" x2="197.0" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="197.0" y="16" text-anchor="middle" fill="currentColor">2010</text>
+<line x1="328.7" y1="20" x2="328.7" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="328.7" y="16" text-anchor="middle" fill="currentColor">2015</text>
+<line x1="460.3" y1="20" x2="460.3" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="460.3" y="16" text-anchor="middle" fill="currentColor">2020</text>
+<line x1="592.0" y1="20" x2="592.0" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="592.0" y="16" text-anchor="middle" fill="currentColor">2025</text>
+<line x1="723.7" y1="20" x2="723.7" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="723.7" y="16" text-anchor="middle" fill="currentColor">2030</text>
 <text x="112" y="37" text-anchor="end" fill="currentColor">문화진흥</text>
 <rect x="460.3" y="28" width="79.0" height="12" fill="url(#hz)" stroke="currentColor" stroke-dasharray="2 2"/>
 <rect x="328.7" y="28" width="130.2" height="12" fill="currentColor"/>
@@ -834,6 +892,14 @@ date: 2026-12-12
 <path d="M315.5 334 l5 5 l-5 5 l-5 -5z" fill="currentColor"/>
 <path d="M473.5 334 l5 5 l-5 5 l-5 -5z" fill="currentColor"/>
 <rect x="565.7" y="334" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="360" text-anchor="end" fill="currentColor">국어 제4차</text>
+<rect x="513.1" y="351" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="377" text-anchor="end" fill="currentColor">한국수어 제2차</text>
+<rect x="539.5" y="368" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="394" text-anchor="end" fill="currentColor">문화기술 제4차</text>
+<rect x="539.5" y="385" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="411" text-anchor="end" fill="currentColor">점자 제2차</text>
+<rect x="565.8" y="402" width="130.2" height="12" fill="currentColor"/>
 </svg>
 <p class="src">자료: 이 자료집 표 기준. 기간을 밝힌 계획만 그렸다.</p>
 </figure>
@@ -879,7 +945,7 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 관광개발기본계획 | 관광진흥법 제49조 | 제3차 2012~2021, 제4차 2022~2031 | 문체부 | 제4차는 2021년 12월 30일 발표했다. 비전은 「미래를 여는 관광한국, 관광으로 행복한 국민」이고 6대 전략 17개 추진과제로 구성했다. 제3차의 기간 만료에 따라 수립했다.[^105] |
+| 관광개발기본계획 | 관광진흥법 제49조 | 제3차 2012~2021, 제4차 2022~2031 | 문체부 | 제4차는 2021년 12월 30일 발표했다. 비전은 「미래를 여는 관광한국, 관광으로 행복한 국민」이고 6대 전략 17개 추진과제로 구성했다. 제3차의 기간 만료에 따라 수립했다.[^111] |
 
 ## 참고문헌
 
@@ -986,17 +1052,23 @@ date: 2026-12-12
 101. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9411, 「제3차 방송영상산업 진흥 5개년계획(2008~2012)」, 2008.7.25.
 102. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
 103. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
-104. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
-105. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
+104. 문화체육관광부, 「제4차 문화기술(CT) 연구개발 기본계획(2023~2027)」 발표 보도, 2022.12.21.
+105. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
+106. 「문학진흥법」 제5조, 「서예진흥에 관한 법률」 제4조, 「전통문화산업 진흥법」 제5조, 「공공디자인의 진흥에 관한 법률」 제5조·제6조, 「점자법」 제7조, 「한국수화언어법」 제6조, 「국민여가활성화기본법」 제7조, 「국제문화교류 진흥법」 제5조~제7조, 「한류산업진흥 기본법」 제6조·제7조, 「지방문화원진흥법」 제3조의2, 「성균관ㆍ향교ㆍ서원 전통문화의 계승ㆍ발전 및 지원에 관한 법률」 제5조·제6조, 「지역신문발전지원 특별법」 제6조. 국가법령정보센터, law.go.kr.
+107. 문화체육관광부 보도자료, 문학진흥기본계획 2017.12.19, 공공디자인 진흥 종합계획 2018.5.2, 국제문화교류 진흥 종합계획 2018.5.28, 한국수어발전기본계획 2023.2, 점자발전기본계획 2024.3, mcst.go.kr.
+108. 「스포츠기본법」 제8조, 「스포츠산업 진흥법」 제5조, 「생활체육진흥법」 제6조, 「스포츠클럽법」 제5조, 「태권도 진흥 및 태권도공원 조성 등에 관한 법률」 제5조, 「바둑 진흥법」 제5조, 「씨름 진흥법」 제5조, 「체육시설의 설치ㆍ이용에 관한 법률」 제4조의2. 국가법령정보센터, law.go.kr.
+109. 「관광기본법」 제3조, 「국제회의산업 육성에 관한 법률」 제6조, 「치유관광산업 육성에 관한 법률」 제5조·제6조. 국가법령정보센터, law.go.kr.
+110. 「국가유산수리 등에 관한 법률」 제4조, 「고도 보존 및 육성에 관한 특별법」 제8조·제8조의2, 「신라왕경 핵심유적 복원ㆍ정비에 관한 특별법」 제5조·제6조, 「역사문화권 정비 등에 관한 특별법」 제9조, 「풍납토성 보존 및 관리에 관한 특별법」 제5조. 국가법령정보센터, law.go.kr.
+111. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
 
 === en
 <p class="kw"><span>Keywords</span> statutory plans, cultural policy, basic plans, Framework Act on Culture, library development plan, heritage basic plan, content industry plan, planning gaps</p>
 
 ## I. Introduction
 
-### 1. Thirteen plans end within three years
+### 1. Seventeen plans end within three years
 
-Counting statutory culture plans with known periods by the year they end gives 6 in 2026, 3 in 2027 and 4 in 2028 (Figure 1). The 2026 group is the cultural properties, humanities, publishing, printing, disability arts and world heritage plans; 2027 brings the culture promotion, arts education and artists' welfare plans; 2028 the reading, library, museum and cultural diversity plans. Before one ministry drafts thirteen successors in three years, it is worth checking how far the last round was carried out in money and in tasks. This article reads the plans' state, execution, implementation, timing, disclosure and outlook; the enumerated tables are in the appendix.
+Counting statutory culture plans with known periods by the year they end gives 7 in 2026, 5 in 2027 and 5 in 2028 (Figure 1). The 2026 group is the cultural properties, Korean language, humanities, publishing, printing, disability arts and world heritage plans; 2027 brings the culture promotion, arts education, artists' welfare, sign language and culture technology R&D plans; 2028 the reading, library, museum, cultural diversity and Braille plans. Before one ministry drafts seventeen successors in three years, it is worth checking how far the last round was carried out in money and in tasks. This article reads the plans' state, execution, implementation, timing, disclosure and outlook; the enumerated tables are in the appendix.
 
 <figure class="chart" id="figX">
 <figcaption><b>Figure 1</b> Statutory plans by year their period ends, 2025–2030</figcaption>
@@ -1004,11 +1076,11 @@ Counting statutory culture plans with known periods by the year they end gives 6
 <text x="68.0" y="174" text-anchor="middle" fill="currentColor">2025</text>
 <rect x="40" y="114" width="56" height="44" fill="currentColor"/><text x="68.0" y="109" text-anchor="middle" fill="currentColor">2</text>
 <text x="164.0" y="174" text-anchor="middle" fill="currentColor">2026</text>
-<rect x="136" y="26" width="56" height="132" fill="currentColor"/><text x="164.0" y="21" text-anchor="middle" fill="currentColor">6</text>
+<rect x="136" y="4" width="56" height="154" fill="currentColor"/><text x="164.0" y="-1" text-anchor="middle" fill="currentColor">7</text>
 <text x="260.0" y="174" text-anchor="middle" fill="currentColor">2027</text>
-<rect x="232" y="92" width="56" height="66" fill="currentColor"/><text x="260.0" y="87" text-anchor="middle" fill="currentColor">3</text>
+<rect x="232" y="48" width="56" height="110" fill="currentColor"/><text x="260.0" y="43" text-anchor="middle" fill="currentColor">5</text>
 <text x="356.0" y="174" text-anchor="middle" fill="currentColor">2028</text>
-<rect x="328" y="70" width="56" height="88" fill="currentColor"/><text x="356.0" y="65" text-anchor="middle" fill="currentColor">4</text>
+<rect x="328" y="48" width="56" height="110" fill="currentColor"/><text x="356.0" y="43" text-anchor="middle" fill="currentColor">5</text>
 <text x="452.0" y="174" text-anchor="middle" fill="currentColor">2029</text>
 <rect x="424" y="136" width="56" height="22" fill="currentColor"/><text x="452.0" y="131" text-anchor="middle" fill="currentColor">1</text>
 <text x="548.0" y="174" text-anchor="middle" fill="currentColor">2030</text>
@@ -1365,7 +1437,7 @@ From a law taking effect to its first basic plan took 10 years 2 months for the 
 <line x1="480.0" y1="4" x2="480.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="480.0" y="220" text-anchor="middle" fill="currentColor">9 yr</text>
 <line x1="590.0" y1="4" x2="590.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="590.0" y="220" text-anchor="middle" fill="currentColor">12 yr</text>
 <text x="142" y="19" text-anchor="end" fill="currentColor">Artists' Welfare Act</text>
-<rect x="150" y="8" width="410.7" height="15" fill="currentColor"/><text x="565.7" y="20" fill="currentColor">11.2</text>
+<rect x="150" y="8" width="374.0" height="15" fill="currentColor"/><text x="529.0" y="20" fill="currentColor">10.2</text>
 <text x="142" y="41" text-anchor="end" fill="currentColor">Arts Education Act</text>
 <rect x="150" y="30" width="421.7" height="15" fill="currentColor"/><text x="576.7" y="42" fill="currentColor">11.5</text>
 <text x="142" y="63" text-anchor="end" fill="currentColor">Cultural Diversity Act</text>
@@ -1383,7 +1455,7 @@ From a law taking effect to its first basic plan took 10 years 2 months for the 
 <text x="142" y="195" text-anchor="end" fill="currentColor">Content Industry Act</text>
 <rect x="150" y="184" width="34.8" height="15" fill="currentColor"/><text x="189.8" y="196" fill="currentColor">0.95</text>
 </svg>
-<p class="src">Source: appendix tables. Artists' Welfare Act counted from enactment year, Content Industry Act from enactment, the rest from entry into force; arts education plan taken as January 2018.</p>
+<p class="src">Source: appendix tables. All counted from entry into force except the Content Industry Act, counted from enactment (from entry into force it would be shorter); arts education plan taken as January 2018.</p>
 </figure>
 
 
@@ -1480,7 +1552,7 @@ Gaps: culture promotion 2020–2022 (attributed by the press to COVID-19),[^44] 
 
 Splitting by the government in office at announcement gives: Park Geun-hye 3 plans (median 1.5 months after the start year began), Moon Jae-in 9 (1.3), Yoon Suk-yeol 8 (4.3), Lee Jae-myung 3 (8.5), and one under Lee Myung-bak. Moon's government published the most and mostly within the start year, but the fifth broadcasting plan took 11.5 months. Under Yoon the third museum plan was 11.8 months late and the disability arts plan 8.2. Of Lee Jae-myung's three, the regional culture plan came in September 2026 (8.5 months) and the second diversity plan in October 2025 (10.0). With 24 cases these differences cannot be read as a trait of any government, and late plans appear early and mid-term alike.
 
-Gaps overlap terms. The content industry plan lapsed in 2016 under Park, had no successor through Moon's entire term and was replaced in June 2024 under Yoon. The culture promotion plan's 2020–2022 gap spans the later Moon years and Yoon's first year. The crafts gap of 2023–2025 spans Yoon and Lee's first months, and the regional culture gap of 2025 runs from Yoon's end to Lee's first year. The only case of a whole term without a successor is the content industry plan under Moon. Successors for the thirteen plans ending 2026–2028 start in 2027–2029 and so fall within Lee's term, which runs to June 2030.
+Gaps overlap terms. The content industry plan lapsed in 2016 under Park, had no successor through Moon's entire term and was replaced in June 2024 under Yoon. The culture promotion plan's 2020–2022 gap spans the later Moon years and Yoon's first year. The crafts gap of 2023–2025 spans Yoon and Lee's first months, and the regional culture gap of 2025 runs from Yoon's end to Lee's first year. The only case of a whole term without a successor is the content industry plan under Moon. Successors for the seventeen plans ending 2026–2028 start in 2027–2029 and so fall within Lee's term, which runs to June 2030.
 
 ## VI. Clauses Without Visible Plans
 
@@ -1494,7 +1566,7 @@ Confirming bodies differ: the Content Industry Promotion Committee,[^40] the Reg
 
 
 
-## VII. What Comes Next for the Thirteen
+## VII. What Comes Next for the Seventeen
 
 Bid notices show the next round starting: a second disability arts basic plan (2027–2031) research bid opened on 16 April 2026, a fourth periodicals five-year plan research followed on 30 April, and a notice for supporting the 2027 library plan was posted on 6 November.[^62] The third regional culture plan (2026–2030) was announced on 15 September 2026.[^45] No such notice is visible for the cultural properties, humanities, publishing, printing or world heritage successors due in 2026.
 
@@ -1601,6 +1673,8 @@ Art. 6 of the Framework Act on the Korean Language requires the Minister to draw
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
 | Korean Language Development Basic Plan | Art. 6, every 5 yrs | 1st, 2007–2011 | Ministry of Culture and Tourism, National Institute of Korean Language | Announced 30 March 2007, 20 months after the Act took effect; press reported a budget of 97.9 billion won.[^75][^76] |
+| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 3rd, 2017–2021 | MCST | The fourth plan follows it.[^35] |
+| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 4th, 2022–2026 | MCST | Plan published May 2022; targets of 270 King Sejong Institutes in 2022, 330 in 2025 and 350 in 2026, and a 10-million-word learner corpus.[^35] |
 | Korean Language Development Basic Plan | Art. 6, every 5 yrs | 2nd, 2012–2016 | MCST | Announced 22 February 2012; vision "Korean language policy leading creation, coexistence and leap".[^77] |
 
 ### Museum, Artist, Craft and Asian Culture Hub City Acts
@@ -1623,7 +1697,7 @@ The Culture and Arts Promotion Act has no basic-plan clause in its current text.
 | Plan | Basis | Period | Issuer | Status |
 |---|---|---|---|---|
 | Gugak Promotion Basic Plan | Gugak Promotion Act | 1st, 2025–2029 | MCST | Direction discussed 17 April 2025, with mid-term plans for three affiliated bodies.[^80] |
-| Performing Arts Promotion Basic Plan | Performance Act | none stated | MCST | Preparatory forum held 9 July 2019.[^81] |
+| Performing Arts Promotion Basic Plan | Performance Act Art. 3(2), every 5 years | none stated | MCST | Preparatory forum held 9 July 2019.[^81] |
 | Traditional Martial Arts Basic Plan | Traditional Martial Arts Promotion Act | none stated | MCST | Announced 14 August 2019; 3 strategies, 8 tasks.[^82] |
 | Intangible Heritage Basic Plan | Intangible Heritage Act Art. 7, every 5 yrs | 2nd, 2022–2026 | Heritage Administration | Notice No. 2022-9, in force 25 January 2022; Act enacted 27 March 2015 as No. 13248.[^83][^84] |
 | Heritage Type-specific Basic Plans | Heritage Framework Act Art. 8 | none stated | State | Art. 8 has the State draw up plans by type and leaves details to separate laws; Act enacted 16 May 2023, in force 17 May 2024.[^61] |
@@ -1674,23 +1748,79 @@ Art. 4 of the Publishing Industry Promotion Act and Art. 5 of the Printing Indus
 | Comics Industry Mid- and Long-term Plan | Comics Promotion Act Art. 3 | 2014–2018 | MCST | Art. 3 requires the Minister to draw up a basic plan for comics creation and industry; yearly implementation plans follow a clause added 22 December 2020. Announced 28 May 2014; targets of 1 trillion won in sales and 100 million dollars in exports by 2018.[^46][^47] |
 | Comics Industry Development Plan | Same | 2019 | MCST | Announced 17 October 2019; includes a legal basis for webtoons.[^48] |
 | Culture Industry Vision 21 Five-year Plan | Framework Act on Culture Industry Art. 4 | 2000 | Ministry of Culture and Tourism | Art. 4(2) requires mid- and long-term basic plans and detailed plans by field and period.[^49] The National Archives describes the plan as expanded in February 2000.[^50] |
-| Culture Technology R&D Basic Plan | no clause cited in the releases | 1st 2008, 2nd 2013 | MCST | 2nd plan announced 19 December 2013; target of 85% of advanced-country level by 2017 from 72.5%.[^103] |
+| Culture Technology R&D Basic Plan | Culture Industry Promotion Act Art. 4 | 1st 2008, 2nd 2013, 4th 2023–2027 | MCST | 2nd plan announced 19 December 2013; target of 85% of advanced-country level by 2017 from 72.5%.[^103] The fourth plan (2023–2027) was announced on 21 December 2022.[^104] |
 | Copyright Protection Comprehensive Measures | Copyright Act Art. 2-2 | annual action plans | Minister | Clause amended 10 February 2026 requires yearly action plans; addendum Art. 3 treats earlier measures as the new ones.[^54] |
 | Hanbok Industry Basic Plan | Hanbok Industry Promotion Act Art. 5, every 5 yrs | before entry into force | MCST | The bill passed the National Assembly on 31 March 2026 and takes effect one year after promulgation.[^51] |
 
-The Popular Culture and Arts Industry Development Act, enacted 28 January 2014 as No. 12349, has no basic-plan clause.[^104]
+The Popular Culture and Arts Industry Development Act, enacted 28 January 2014 as No. 12349, has no basic-plan clause.[^105]
+
+### Other culture plans: literature, tradition, leisure, exchange
+
+The plans below are set by the Minister of Culture, Sports and Tourism every five years (regional newspapers every three) under the laws shown. Clauses, cycles and issuers come from the current statutes at the National Law Information Center; rounds and periods come from the announcement releases.[^106]
+
+| Plan | Basis | Round and period | Issuer | Status |
+|---|---|---|---|---|
+| Literature Promotion Basic Plan | Literature Promotion Act Art. 5, 5 years, annual action plans | 1st, 2018–2022 | Minister, with provincial governors | Announced 19 December 2017 with 4 strategies and 15 tasks.[^107] |
+| Calligraphy Promotion Basic Plan | Calligraphy Promotion Act Art. 4, 5 years | Act enacted 11 Dec 2018, in force 12 Jun 2019 | Minister | Annual action plans required. |
+| Traditional Culture Industry Basic Plan | Traditional Culture Industry Promotion Act Art. 5, 5 years | Act enacted 14 Sep 2023, in force 15 Sep 2024 | Minister | Annual action plans required. |
+| Public Design Promotion Plan | Public Design Act Art. 5, 5 years; governors' regional plans under Art. 6 | 1st, 2018–2022 | Minister | Announced 2 May 2018.[^107] |
+| Braille Development Basic Plan | Braille Act Art. 7, 5 years | 2nd, 2024–2028 | Minister | Released March 2024.[^107] |
+| Korean Sign Language Development Basic Plan | Korean Sign Language Act Art. 6, 5 years | 2nd, 2023–2027 | Minister | Announced February 2023 with 4 strategies and 12 tasks.[^107] |
+| National Leisure Activation Basic Plan | Framework Act on Leisure Art. 7, 5 years | 2018–2022 | Minister | Annual action plans required. |
+| International Cultural Exchange Plan | Act Art. 5, 5 years; annual action plans Art. 6; governors' regional plans Art. 7 | 1st, 2018–2022 | Minister | Announced 28 May 2018 as the first plan under the Act.[^107] |
+| Korean Wave Industry Mid- and Long-term Plan | Hallyu Industry Promotion Act Art. 6, 5 years; annual action plans Art. 7 | none | Minister | Annual action plans required. |
+| Local Culture Centres Support Plan | Local Culture Centres Act Art. 3-2, 5 years | none | Minister, with governors | Clause promulgated 9 Jun 2020, in force 1 Jan 2021. |
+| Confucian Academies Tradition Plan | Act on Seonggyungwan, Hyanggyo and Seowon Art. 5, 5 years; annual plans Art. 6 | none | Minister, with governors | Act in force 26 Jan 2024. |
+| Regional Newspaper Support Plan | Regional Newspaper Special Act Art. 6, 3 years | none | Minister, with the committee | The law sets a three-year cycle. |
+
+### Sports plans
+
+All sports plans are set by the Minister every five years under the laws shown.[^108]
+
+| Plan | Basis | Note |
+|---|---|---|
+| Sports Promotion Basic Plan | Framework Act on Sports Art. 8, with the national sports policy committee | Enacted 10 Aug 2021, in force 16 Jun 2022; annual action plans |
+| Sports Industry Promotion Plan | Sports Industry Promotion Act Art. 5 | Detailed plans by field and period; annual performance review |
+| Lifestyle Sports Promotion Plan | Lifestyle Sports Promotion Act Art. 6 | Local government action plans |
+| Sports Club Promotion Plan | Sports Club Act Art. 5 | Local government action plans |
+| Taekwondo Promotion Plan | Taekwondo Promotion Act Art. 5 | |
+| Baduk Promotion Plan | Baduk Promotion Act Art. 5 | |
+| Ssireum Promotion Plan | Ssireum Promotion Act Art. 5 | |
+| Sports Facility Safety Plan | Sports Facilities Act Art. 4-2 | Annual safety plans |
+
+### Tourism plans
+
+The tourism development plan under Article 49 of the Tourism Promotion Act follows in its own entry. Three other plans rest on separate laws.[^109]
+
+| Plan | Basis | Issuer |
+|---|---|---|
+| Tourism Promotion Plan | Framework Act on Tourism Art. 3, 5 years, annual plans under Art. 3(4) | Government, with the national tourism strategy council |
+| Convention Industry Plan | Convention Industry Act Art. 6, 5 years | Minister |
+| Healing Tourism Industry Plan | Healing Tourism Act Art. 5, 5 years; annual plans Art. 6 | Minister |
+
+### Heritage Administration special-act plans
+
+The five plans below are set by the Administrator under the laws shown.[^110]
+
+| Plan | Basis | Issuer |
+|---|---|---|
+| Heritage Repair Basic Plan | Heritage Repair Act Art. 4, 5 years | Administrator, with governors and the repair technology committee |
+| Ancient Capitals Preservation Plan | Ancient Capitals Act Art. 8, 5-year units once a capital is designated; action plans Art. 8-2 | Administrator |
+| Silla Royal Capital Core Sites Plan | Special Act Art. 5, 5 years; yearly plans Art. 6 | Administrator, hearing the governor and the mayor of Gyeongju |
+| Historic Culture Zones Plan | Special Act Art. 9, 5-year units | Administrator |
+| Pungnap Earthen Fortress Plan | Special Act Art. 5, 5 years | Administrator |
 
 ### Timeline of Plan Periods
 
 <figure class="chart" id="figT">
 <figcaption><b>Figure 11</b> Statutory plan periods, 2007–2030. Black bars are plan periods, hatched boxes are years covered by no plan, diamonds are years of plans issued without a stated period.</figcaption>
-<svg viewBox="0 0 760 357" width="100%" role="img" aria-label="Timeline of statutory plan periods" font-size="10" font-family="inherit">
+<svg viewBox="0 0 760 425" width="100%" role="img" aria-label="Timeline of statutory plan periods" font-size="10" font-family="inherit">
 <defs><pattern id="hz" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="currentColor" stroke-width="1"/></pattern></defs>
-<line x1="197.0" y1="20" x2="197.0" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="197.0" y="16" text-anchor="middle" fill="currentColor">2010</text>
-<line x1="328.7" y1="20" x2="328.7" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="328.7" y="16" text-anchor="middle" fill="currentColor">2015</text>
-<line x1="460.3" y1="20" x2="460.3" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="460.3" y="16" text-anchor="middle" fill="currentColor">2020</text>
-<line x1="592.0" y1="20" x2="592.0" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="592.0" y="16" text-anchor="middle" fill="currentColor">2025</text>
-<line x1="723.7" y1="20" x2="723.7" y2="334" stroke="currentColor" stroke-opacity=".25"/><text x="723.7" y="16" text-anchor="middle" fill="currentColor">2030</text>
+<line x1="197.0" y1="20" x2="197.0" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="197.0" y="16" text-anchor="middle" fill="currentColor">2010</text>
+<line x1="328.7" y1="20" x2="328.7" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="328.7" y="16" text-anchor="middle" fill="currentColor">2015</text>
+<line x1="460.3" y1="20" x2="460.3" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="460.3" y="16" text-anchor="middle" fill="currentColor">2020</text>
+<line x1="592.0" y1="20" x2="592.0" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="592.0" y="16" text-anchor="middle" fill="currentColor">2025</text>
+<line x1="723.7" y1="20" x2="723.7" y2="402" stroke="currentColor" stroke-opacity=".25"/><text x="723.7" y="16" text-anchor="middle" fill="currentColor">2030</text>
 <text x="112" y="37" text-anchor="end" fill="currentColor">Culture promotion</text>
 <rect x="460.3" y="28" width="79.0" height="12" fill="url(#hz)" stroke="currentColor" stroke-dasharray="2 2"/>
 <rect x="328.7" y="28" width="130.2" height="12" fill="currentColor"/>
@@ -1755,6 +1885,14 @@ The Popular Culture and Arts Industry Development Act, enacted 28 January 2014 a
 <path d="M315.5 334 l5 5 l-5 5 l-5 -5z" fill="currentColor"/>
 <path d="M473.5 334 l5 5 l-5 5 l-5 -5z" fill="currentColor"/>
 <rect x="565.7" y="334" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="360" text-anchor="end" fill="currentColor">Korean 4th</text>
+<rect x="513.1" y="351" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="377" text-anchor="end" fill="currentColor">Sign language 2nd</text>
+<rect x="539.5" y="368" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="394" text-anchor="end" fill="currentColor">Culture tech 4th</text>
+<rect x="539.5" y="385" width="130.2" height="12" fill="currentColor"/>
+<text x="112" y="411" text-anchor="end" fill="currentColor">Braille 2nd</text>
+<rect x="565.8" y="402" width="130.2" height="12" fill="currentColor"/>
 </svg>
 <p class="src">Source: tables in this sourcebook. Only plans with stated periods are drawn.</p>
 </figure>
@@ -1794,7 +1932,7 @@ Press reports attributed the delay of the second Culture Promotion Basic Plan to
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Tourism Development Basic Plan | Tourism Promotion Act Art. 49 | 3rd 2012–2021, 4th 2022–2031 | MCST | The 4th plan was announced 30 December 2021, with the vision "Tourism Korea that opens the future"; 6 strategies, 17 tasks.[^105] |
+| Tourism Development Basic Plan | Tourism Promotion Act Art. 49 | 3rd 2012–2021, 4th 2022–2031 | MCST | The 4th plan was announced 30 December 2021, with the vision "Tourism Korea that opens the future"; 6 strategies, 17 tasks.[^111] |
 
 ## References
 
@@ -1901,5 +2039,11 @@ Press reports attributed the delay of the second Culture Promotion Basic Plan to
 101. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9411, 「제3차 방송영상산업 진흥 5개년계획(2008~2012)」, 2008.7.25.
 102. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
 103. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
-104. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
-105. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
+104. 문화체육관광부, 「제4차 문화기술(CT) 연구개발 기본계획(2023~2027)」 발표 보도, 2022.12.21.
+105. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
+106. 「문학진흥법」 제5조, 「서예진흥에 관한 법률」 제4조, 「전통문화산업 진흥법」 제5조, 「공공디자인의 진흥에 관한 법률」 제5조·제6조, 「점자법」 제7조, 「한국수화언어법」 제6조, 「국민여가활성화기본법」 제7조, 「국제문화교류 진흥법」 제5조~제7조, 「한류산업진흥 기본법」 제6조·제7조, 「지방문화원진흥법」 제3조의2, 「성균관ㆍ향교ㆍ서원 전통문화의 계승ㆍ발전 및 지원에 관한 법률」 제5조·제6조, 「지역신문발전지원 특별법」 제6조. 국가법령정보센터, law.go.kr.
+107. 문화체육관광부 보도자료, 문학진흥기본계획 2017.12.19, 공공디자인 진흥 종합계획 2018.5.2, 국제문화교류 진흥 종합계획 2018.5.28, 한국수어발전기본계획 2023.2, 점자발전기본계획 2024.3, mcst.go.kr.
+108. 「스포츠기본법」 제8조, 「스포츠산업 진흥법」 제5조, 「생활체육진흥법」 제6조, 「스포츠클럽법」 제5조, 「태권도 진흥 및 태권도공원 조성 등에 관한 법률」 제5조, 「바둑 진흥법」 제5조, 「씨름 진흥법」 제5조, 「체육시설의 설치ㆍ이용에 관한 법률」 제4조의2. 국가법령정보센터, law.go.kr.
+109. 「관광기본법」 제3조, 「국제회의산업 육성에 관한 법률」 제6조, 「치유관광산업 육성에 관한 법률」 제5조·제6조. 국가법령정보센터, law.go.kr.
+110. 「국가유산수리 등에 관한 법률」 제4조, 「고도 보존 및 육성에 관한 특별법」 제8조·제8조의2, 「신라왕경 핵심유적 복원ㆍ정비에 관한 특별법」 제5조·제6조, 「역사문화권 정비 등에 관한 특별법」 제9조, 「풍납토성 보존 및 관리에 관한 특별법」 제5조. 국가법령정보센터, law.go.kr.
+111. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
