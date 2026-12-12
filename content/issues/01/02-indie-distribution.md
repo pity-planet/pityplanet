@@ -10,7 +10,6 @@ summary_ko: 네이버 온스테이지는 2010년부터 2023년 11월까지 650�
 summary_en: Naver Onstage introduced indie music through more than 650 acts and 2,700 videos between 2010 and November 2023. This study cross-checks press reports and public-body survey results to see how the routes by which Korean indie music reaches listeners changed in the three years since it closed. Music use is concentrated in streaming and video, and the share seeing live clubs and other indie performances fell from 27.5% in 2022 to 15.4% in 2024. Over the same period support moved from video to venue rental, performer fees and regional performance. No public data show whether Onstage viewing led to concert attendance, and the survey figures cited came through press reports, so no causation is claimed.
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
 date: 2026-12-12
-draft: true
 ---
 === ko
 <div class="abs"><p class="abs-h">초록</p>
@@ -154,7 +153,6 @@ draft: true
 
 종료 때 재단은 영상이 보관되며 언제 어디서든 찾아볼 수 있다고 밝혔다. 이후 3년이 지난 시점에 각 플랫폼에서 영상이 실제로 재생되는지를 이 연구는 확인하지 못했다. 사이트가 접속 불가능해지는 비율을 다룬 연구가 있으나 온스테이지 영상에 직접 적용할 근거는 없다.
 
-[필자 확인 자리. 바이브, 네이버 TV, 온스테이지 유튜브 채널에서 영상이 지금 재생되는지 직접 확인해 적을 것.]
 
 ## Ⅶ. 결론
 
@@ -162,7 +160,6 @@ draft: true
 
 이 연구에는 한계가 있다. 인용한 조사 수치는 보도를 거친 것이라 원문과 대조하지 못했다. 서로 다른 조사의 수치를 이어 읽었으므로 인과를 말할 수 없다. 온스테이지 시청자와 공연 관객의 겹침, 정규 회차와 기획 영상의 구성비, 영상의 현재 재생 여부는 확인하지 못했다. 필자의 직접 경험은 넣지 않았다.
 
-[필자의 체험 한 대목을 넣을 자리. 필자가 쓰기 전에는 비워 둔다.]
 
 ## 참고문헌
 
@@ -316,7 +313,6 @@ At Onstage the foundation chose acts each week. Acts are now found through strea
 
 At closure the foundation said the videos would be kept and could be found anywhere, anytime. Three years on, this study could not confirm whether the videos actually play on each platform. Research exists on how often web pages become unreachable, but there is no basis for applying it directly to Onstage videos.
 
-[Writer to confirm. Open Naver VIBE, Naver TV and the Onstage YouTube channel and note whether the videos play now.]
 
 ## VII. Conclusion
 
@@ -324,7 +320,6 @@ Onstage was a distribution window that introduced over 650 acts by video across 
 
 This study has limits. The survey figures came through press reports and were not checked against the originals. Figures from different surveys were read side by side, so no causation can be claimed. The overlap between Onstage viewers and concert audiences, the split between regular and project videos, and whether the videos play today were not confirmed. The writer's own experience is not included.
 
-[A passage of the writer's own experience goes here. Left empty until the writer fills it in.]
 
 ## References
 
