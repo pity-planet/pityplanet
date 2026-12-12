@@ -2,7 +2,7 @@
 title_en: "Culture Plans the Law Requires: Were They on Time?"
 title_ko: 법이 정한 문화 계획, 제때 나왔나
 dek_en: Thirteen statutory culture plans end within three years of each other, and the record of the last round shows late first plans, gaps and little published evaluation.
-dek_ko: 법이 정한 문화 계획 13개가 2026~2028년에 한꺼번에 끝난다. 지난 계획의 지각과 공백, 공개된 이행 평가를 계산해 읽고 열거표를 부록으로 붙였다.
+dek_ko: 법이 정한 문화 계획 13개가 2026~2028년에 한꺼번에 끝난다. 지난 계획의 늦은 발표와 빈 해, 공개된 이행 평가를 세어 읽고, 열거표는 부록으로 붙였다.
 cover_en: Thirteen plans end in three years
 cover_ko: 13개 계획이 3년 안에 끝난다
 tag_en: Sourcebook
@@ -304,7 +304,7 @@ date: 2026-12-12
 
 같은 산업 안에서도 계획이 법별로 갈린다. 문화산업진흥 기본법, 콘텐츠산업 진흥법, 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상을 정한 법이 각각 별도의 계획을 요구한다. 게임산업 종합계획은 2024년에 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나로 통합되었다.[^42] 출판 제5차와 인쇄 제5차는 같은 날인 2022년 8월 1일 같은 과에서 발표했다.[^55][^56] 유산 분야는 문화재청이 2024년 국가유산청으로 바뀌면서 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하는 구조가 되었고, 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^57][^58]
 
-## Ⅷ. 되풀이되는 것과 앞으로
+## Ⅷ. 늦은 발표와 빈 해, 만료가 몰리는 2026~2028년
 
 계산으로 드러난 되풀이는 네 가지다. 첫째, 계획의 기간이 시작되고도 발표가 따라오지 않는 일이 흔하다. 24개 계획 가운데 21개가 시작 연도 안이나 뒤에 발표되었다. 둘째, 계획 사이가 비는 경우가 네 분야에서 확인되고 가장 긴 공백은 7년이다. 셋째, 첫 계획이 법 시행 6년 이상 뒤에 나온 법이 세 개다. 넷째, 연차 평가를 공개하는 계획은 도서관 분야뿐이고 나머지는 목표 숫자와 발표 날짜까지만 확인된다.
 
@@ -950,7 +950,7 @@ Plans state targets in sales, exports and budgets: 1.6 trillion won for the firs
 
 Most issuers are the Minister, but confirmation differs: the Content Industry Promotion Committee,[^18] the Regional Culture Cooperation Committee,[^44] the Arts Education Support Committee,[^7] and, for libraries, the National Library Committee since the December 2021 revision.[^45] The humanities plan is issued by the Ministers of Education and of MCST together.[^46][^47] Industry laws each demand their own plan; the 2024 game plan absorbed the e-sports plan,[^37] and publishing and printing plans came out on the same day from the same division.[^48][^49] After the 2024 creation of the Cultural Heritage Administration, heritage plans are set under three acts, while Art. 8 of the Heritage Framework Act leaves type-specific plans to separate laws.[^50][^51]
 
-## VIII. What Repeats and What Follows
+## VIII. Late Releases, Empty Years and the 2026–2028 Expiry Cluster
 
 Four patterns repeat. Announcements often follow the start of the period (21 of 24). Gaps appear in four fields, the longest seven years. Three laws took six years or more to produce a first plan. Only the library plan publishes annual evaluations. Next, thirteen plans end in 2026–2028, so the same divisions and committees must produce successors together. Past cases suggest successors will come a few months into their periods; avoiding uncovered years would mean finishing planning research the year before expiry, and setting a drafting schedule at the time a law takes effect.
 
