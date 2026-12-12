@@ -7,8 +7,8 @@ cover_en: Same tools, same-looking work
 cover_ko: 같은 도구를 쓰면 결과물도 닮아간다
 tag_en: Research
 tag_ko: 연구
-summary_en: This report examines how theories of archetypes and of the Zeitgeist work in the age of generative artificial intelligence (AI) and where they are heading. The old question is why people who never met come to think alike, and the study asks how it recurs inside AI. The study first surveys the state of generative AI in 2025 and 2026 and the recent disputes, which show why the question matters now. The method is a review of experiments, field data and the sociology of science. Archetype-like patterns do appear, in two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.
-summary_ko: 이 보고서는 원형과 시대정신 이론이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 먼저 2025~2026년 생성형 AI의 이용 현황과 최근 쟁점을 살펴 왜 지금 이 질문이 중요한지를 보인다. 방법은 실험과 현장 자료, 과학사회학 문헌의 검토다. 원형처럼 보이는 패턴은 실제로 나타나며 두 겹이다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
+summary_en: This report examines how theories of archetypes and of the Zeitgeist work in the age of generative artificial intelligence (AI) and where they are heading. The old question is why people who never met come to think alike, and the study asks how it recurs inside AI. The study first surveys the state of generative AI in 2025 and 2026 and the recent disputes, which show why the question matters now. The method is a review of experiments, field data and the sociology of science. Archetype-like patterns do appear, and they divide conceptually into two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.
+summary_ko: 이 보고서는 원형과 시대정신 이론이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 먼저 2025~2026년 생성형 AI의 이용 현황과 최근 쟁점을 살펴 왜 지금 이 질문이 중요한지를 보인다. 방법은 실험과 현장 자료, 과학사회학 문헌의 검토다. 원형처럼 보이는 패턴은 실제로 나타나며, 개념상 두 겹으로 나뉜다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
 author: 에디터 @yhk
 tags: 원형 / archetype / 元型 / archétype / 집단무의식 / collective unconscious / 集合的無意識 / inconscient collectif / 시대정신 / Zeitgeist / 時代精神 / esprit du temps / 동시 발견 / multiple discovery / 同時発見 / découverte simultanée / 생성형 AI / generative AI / 生成AI / IA générative / 문화적 끌개 / cultural attractor / 文化的アトラクター / attracteur culturel / 동질화 / homogenization / 均質化 / homogénéisation / 되먹임 / feedback loop / フィードバック / boucle de rétroaction / 축의 시대 / Axial Age / 枢軸時代 / âge axial / 융 / Jung / ユング / Jung / 머튼 / Merton / マートン / Merton / 확산 모델 / diffusion model / 拡散モデル / modèle de diffusion
 date: 2026-12-12
@@ -28,17 +28,18 @@ There is a reason to ask now. Generative AI became a mainstream tool within a fe
 
 ### 2. Questions of this report
 
-The central question is how archetype-like patterns and a shared sense of the times are made in the age of generative AI, and where they are heading. It has three parts.
+The central question is how archetype-like patterns and a shared sense of the times are made in the age of generative AI, and where they are heading. It has four parts.
 
 1. What is it, concretely, that looks like an archetype inside generative AI?
 2. By what route is a shared sense of the times made when AI is in daily use?
-3. As AI spreads further, which way will these forces push, and on what evidence?
+3. Can the arrival of generative AI itself be read as multiple discovery, the old pattern of similar things appearing at the same time?
+4. As AI spreads further, which way will these forces push, and on what evidence?
 
 ### 3. Method and scope
 
 This is a literature review. Theories come from primary works or standard records. AI evidence is limited to papers in journals and conference proceedings, with arXiv preprints marked as such. No new experiment was run, and every number is a value reported in the original paper. Chapter Ⅱ gathers 2025–2026 figures from surveys, company statements as relayed by the press, court records and official guidelines, and says which is which. Technical terms are explained where they first appear.
 
-Some passages state the author's own judgment. They are marked "the author's view" and are kept apart from findings. Section Ⅷ lists the limits of the evidence.
+Some passages state the author's own judgment. They are marked "the author's view" and are kept apart from findings. Section Ⅷ lists the limits of the evidence. One of them is that few studies measured Korean directly.
 
 ## Ⅱ. Current state and recent issues
 
@@ -94,7 +95,9 @@ Korea put its AI Basic Act into force on January 22, 2026. Output of generative 
 
 The source of training material is also a question in court. In the US, in the Bartz case brought by authors against Anthropic, the judge ruled in June 2025 that training itself was fair use but that obtaining the books from pirate sites was unlawful. On September 25, 2025 the judge gave preliminary approval to a $1.5 billion settlement, about $3,000 per book. The UK High Court ruled on November 4, 2025 in Getty Images v Stability AI, largely for Stability AI. A model does not store copyright works, it held, so it is not an infringing copy under the law, and only a narrow trademark claim succeeded. Getty dropped its claim about training itself during the trial.
 
-The two cases come from different countries and turn on different issues. They share one feature. What was used for training became the legal question. It is the same problem as the skew layer discussed later.
+In Korea, the three terrestrial broadcasters (KBS, MBC and SBS) sued Naver in January 2025, claiming that it used their news articles without permission to train its HyperCLOVA models, and asking for damages and a ban on that training. Naver answered that news reporting is not protected under the copyright act. The broadcasters argued that their supply contracts assumed portal display and did not cover AI training. A second hearing took place in November 2025. This account rests on press reports, and the author could not confirm whether a ruling has been issued.
+
+The three cases come from different countries and turn on different issues. They share one feature. What was used for training became the legal question. It is the same problem as the skew layer discussed later.
 
 ### 5. The model collapse debate
 
@@ -171,7 +174,7 @@ Atari and colleagues compared language-model responses with cross-cultural data.
 
 ### 4. Two layers
 
-The evidence sorts into two layers, and keeping them apart is the main analytic step of this report.
+The evidence can be sorted into two layers, and keeping them apart is the main analytic step of this report. The split is conceptual. With the evidence now available the two layers overlap.
 
 <p class="tcap" id="tab3"><b>Table 3</b> Two layers of archetype-like patterns in AI</p>
 
@@ -183,6 +186,8 @@ The evidence sorts into two layers, and keeping them apart is the main analytic 
 | Evidence | Acerbi and Stubbersfield; Perez et al. | Bianchi et al.; Atari et al.; Bender et al. |
 
 The mistake in calling AI a collective unconscious is to treat the second layer as if it were the first. What a model returns looks like humanity's common stock. A large part of it is the stock of those who have the most text online. An archetype in Jung's sense is innate and is claimed to hold for all humans. The skew layer is acquired and does not.
+
+Whether the two layers really separate is not yet visible. Acerbi and Stubbersfield themselves allowed that the content biases a model showed may simply reflect how common such content is in its training data. Then the attractor in human minds and the skew in the data are one lump. A test that would separate them exists. If the same experiment, run with speakers outside the West and with data in other languages, shows the same bias, it belongs to the attractor layer, and if it does not, it belongs to the skew layer. The studies of universals in song and sound symbolism (Mehr et al., Ćwiek et al.) in Ⅲ-1 are precedents for such a test. In the literature surveyed here, the author found no study that applies it to models.
 
 ## Ⅴ. The feedback loop
 
@@ -239,7 +244,7 @@ Put together, the loop runs as follows. People use the same few tools. Their out
 
 ### 4. Reading it as a Zeitgeist
 
-If a Zeitgeist means a mood shared across an age, the loop is a way of making one. Hegel's version needs a spirit outside individuals. The studies above point to narrower causes that can be checked: tool defaults, tuning choices, skewed data and recommendation design. The Padmakumar and He drop appeared with one tuned model and not with its untuned predecessor, which places the cause in a design choice. The author's view is that the Zeitgeist of the AI age can be described without any outside spirit, as the accumulated effect of shared defaults.
+If a Zeitgeist means a mood shared across an age, the loop is a way of making one. Hegel's version needs a spirit outside individuals. The studies above point to narrower causes that can be checked: tool defaults, tuning choices, skewed data and recommendation design. The Padmakumar and He drop appeared with one tuned model and not with its untuned predecessor. That is a comparison of one pair of models, so it only points toward a design choice. The author's view is that the Zeitgeist of the AI age can be described without any outside spirit, as the accumulated effect of shared defaults.
 
 ## Ⅵ. Multiple discovery
 
@@ -303,11 +308,11 @@ Three forces work in the other direction. First, choice. Anderson and colleagues
 
 Three points follow from the evidence. They are judgments and not findings.
 
-First, the archetype is better treated as an attractor than as an inherited box. An attractor can be moved by changing the path along which things are passed. Generative AI adds a fast and wide path, and so it deepens attractors and shortens the time they take to form.
+First, the archetype is better treated as an attractor than as an inherited box. An attractor can be moved by changing the path along which things are passed. Generative AI adds a fast and wide path, and so the number of rounds needed to settle into an attractor may fall. This carries the convergence seen in the repeated-transmission experiments of Perez et al. over to transmission among people. It is an extrapolation, and no one has measured it yet.
 
-Second, the question that decides the sense of the times shifts to who designs the defaults. Under the Zeitgeist model, an age speaks through its people. Under the loop model, a handful of default settings speak through everyone. A change to one tuning method, one data mix or one recommendation rule can move many people at once.
+Second, the question that decides the sense of the times shifts to who designs the defaults. Under the Zeitgeist model an age speaks through its people, and under the loop model a handful of default settings speak through everyone. A change to a tuning method, a data mix or a recommendation rule can move many people at once.
 
-Third, the value of work moves. Output near the average becomes cheap and abundant. What stays scarce is what the average does not contain, such as personal experience, local detail and the trace of a hand. This is a prediction and not a measurement.
+Third, the value of work moves. Output near the average becomes cheap and abundant. What stays scarce is what the average does not contain, such as personal experience or local detail. This is a prediction and not a measurement.
 
 A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded. The wording of public writing can be tracked as Kobak and Yakura did. Without such numbers the loop would go unseen.
 
@@ -317,7 +322,7 @@ This report asked how archetypes and the Zeitgeist work in the age of generative
 
 First, the current data show that the issue is already at everyday scale. In Korea 44.5% have used generative AI, AI-made tracks passed half of Deezer's daily uploads, and marking rules have taken effect in Korea and the EU.
 
-Second, archetype-like patterns do appear in generative AI, in two layers. One layer comes from attractors in human minds that models reproduce. The other comes from data skew and design choices, and it passes as universal.
+Second, archetype-like patterns do appear in generative AI. They can be divided conceptually into two layers. One comes from attractors in human minds that models reproduce, and the other comes from data skew and design choices and passes as universal. With the present evidence the layers overlap, and the test that would separate them has not yet been applied to models.
 
 Third, a feedback loop spreads the two layers. People use the same few tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech.
 
@@ -403,17 +408,18 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 2. 연구 질문
 
-중심 질문은 AI 시대에 원형처럼 보이는 패턴과 시대의 공통 감각이 어떻게 만들어지고 어디로 향하는가이다. 세 가지로 나눈다.
+중심 질문은 AI 시대에 원형처럼 보이는 패턴과 시대의 공통 감각이 어떻게 만들어지고 어디로 향하는가이다. 네 가지로 나눈다.
 
 1. 생성형 AI 안에서 원형처럼 보이는 것은 구체적으로 무엇인가?
 2. AI를 일상에서 쓰는 환경에서 시대의 공통 감각은 어떤 경로로 만들어지는가?
-3. AI가 더 퍼지면 이 힘들은 어느 쪽으로 작용하며, 그 근거는 무엇인가?
+3. 생성형 AI의 등장 자체를 비슷한 것이 같은 때에 나오는 오래된 현상, 곧 동시 발견으로 읽을 수 있는가?
+4. AI가 더 퍼지면 이 힘들은 어느 쪽으로 작용하며, 그 근거는 무엇인가?
 
 ### 3. 연구 방법과 범위
 
 이 보고서는 문헌 연구다. 이론은 1차 저작이나 표준 서지를 따랐다. AI 근거는 학술지와 학회 논문집에 실린 논문으로 한정하고, arXiv 사전 공개본은 그렇게 표시했다. 새 실험은 하지 않았고 인용한 수치는 모두 원 논문이 보고한 값이다. Ⅱ장은 2025~2026년 수치를 조사 통계, 언론이 전한 회사 발표, 판결, 정부 지침으로 나누어 모으고 어느 것인지 밝혔다. 전문 용어는 처음 나올 때 풀어 썼다.
 
-필자의 판단이 들어간 대목은 '필자의 견해'라고 밝혀서 연구 결과와 구분했다. 근거의 한계는 Ⅷ에 모았다.
+필자의 판단이 들어간 대목은 '필자의 견해'라고 밝혀서 연구 결과와 구분했다. 근거의 한계는 Ⅷ에 모았다. 한국어로 직접 잰 연구가 드물다는 점도 그 한계에 든다.
 
 ## Ⅱ. 현황과 최근 쟁점
 
@@ -469,7 +475,9 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 학습 자료의 출처는 법정에서도 쟁점이다. 미국에서는 작가들이 Anthropic을 상대로 낸 Bartz 사건에서 판사가 2025년 6월 AI 학습 자체는 공정 이용이라고 보면서도 해적판 사이트에서 책을 확보한 방식은 위법이라고 판단했다. 2025년 9월 25일 판사는 15억 달러 규모의 합의안을 예비 승인했다. 책 한 권당 약 3,000달러 수준이다. 영국 고등법원은 2025년 11월 4일 Getty Images가 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 법이 말하는 침해 복제물로 볼 수 없다는 이유였고, 상표 청구만 아주 좁은 범위에서 인정되었다. Getty는 학습 자체를 문제 삼은 청구를 재판 중에 철회했다.
 
-두 판단은 서로 다른 나라의 사건이고 쟁점도 다르다. 그래도 공통점이 있다. 무엇을 학습시켰느냐가 법의 질문이 되었다. 이는 뒤에서 다룰 치우침 겹과 같은 문제다.
+한국에서는 지상파 3사(KBS·MBC·SBS)가 2025년 1월 네이버를 상대로 소송을 냈다. 뉴스 기사를 하이퍼클로바 계열 모델의 학습에 무단으로 썼다며 손해배상과 학습 금지를 청구한 것이다. 네이버는 시사보도용 뉴스는 저작권법의 보호 대상이 아니라고 맞섰고, 방송사들은 기사 공급 계약이 포털 노출을 전제로 했으므로 AI 학습은 포함되지 않는다고 주장했다. 2025년 11월에 두 번째 변론이 열렸다. 이 내용은 언론 보도에서 확인한 것이고, 이 글을 쓰는 시점에 판결이 났는지는 확인하지 못했다.
+
+세 사건은 서로 다른 나라의 사건이고 쟁점도 다르다. 그래도 공통점이 있다. 무엇을 학습시켰느냐가 법의 질문이 되었다. 이는 뒤에서 다룰 치우침 겹과 같은 문제다.
 
 ### 5. 모델 붕괴 논쟁
 
@@ -546,7 +554,7 @@ Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주�
 
 ### 4. 두 겹
 
-근거는 두 겹으로 나뉜다. 이 둘을 가르는 것이 이 보고서의 핵심 분석이다.
+근거는 두 겹으로 나누어 볼 수 있다. 이 둘을 가르는 것이 이 보고서의 핵심 분석이다. 다만 이 구분은 개념상의 것이다. 현재 증거로는 두 겹이 겹친다.
 
 <p class="tcap" id="tab3"><b>표 3</b> AI 안의 원형 같은 패턴, 두 겹</p>
 
@@ -558,6 +566,8 @@ Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주�
 | 근거 | Acerbi·Stubbersfield, Perez 외 | Bianchi 외, Atari 외, Bender 외 |
 
 AI를 집단무의식이라 부를 때 생기는 착각은 둘째 겹을 첫째 겹으로 여기는 것이다. 모델이 돌려주는 것은 인류의 공통 재고처럼 보인다. 그 상당 부분은 온라인에 글이 가장 많은 사람들의 재고다. 융의 원형은 타고난 것이고 모든 사람에게 해당한다고 주장된다. 치우침 겹은 후천적이고 모든 사람에게 해당하지 않는다.
+
+그런데 두 겹이 실제로 갈리는지는 아직 보이지 않았다. Acerbi와 Stubbersfield도 모델이 보인 내용 편향이 학습 자료에 그런 내용이 흔해서일 수 있다고 보았다. 그러면 사람 마음의 끌개와 자료의 치우침은 한 덩어리다. 가르는 시험은 있다. 서구 바깥 화자와 다른 언어의 자료로 같은 실험을 했을 때 같은 편향이 나오면 끌개 쪽이고, 나오지 않으면 치우침 쪽이다. Ⅲ-1에서 본 노래와 소리의 보편성 연구(Mehr 외, Ćwiek 외)가 이런 시험의 선례다. 모델에 이 시험을 적용한 연구는 이 글이 조사한 범위에서 찾지 못했다.
 
 ## Ⅴ. 되먹임 고리와 시대 감각
 
@@ -608,13 +618,13 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 추천 시스템 연구가 이런 고리가 닫히는 방식을 보여 준다. Chaney, Stewart, Engelhardt는 시스템이 자기 추천에 영향을 받은 사용자의 자료로 학습하는 경우를 모의실험했다. 사용자의 행동은 더 획일적으로 변했고 시스템의 쓸모는 늘지 않았다. Anderson 연구진은 Spotify 청취를 분석했다. 추천에 따라 듣는 청취는 다양성이 낮은 쪽과 함께 나타났고, 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다. Bommasani 연구진은 공정성 벤치마크에서 학습 데이터를 공유하면 결과가 같아지는 정도가 꾸준히 커진다고 보고했다. 파운데이션 모델에서는 결과가 엇갈렸고, 공유 자체보다 모델을 어떻게 맞췄느냐가 더 크게 작용했다. Sourati 연구진은 의견 논문에서 모델이 지배적인 문체를 반영하고 강화하며, 모두가 같은 모델에 기댈수록 수렴이 커진다고 논증했다.
 
-Shumailov 연구진은 고리의 극단을 보였다. 모델을 이전 모델의 출력으로 거듭 학습시키면 원래 분포의 꼬리가 사라진다. 이를 모델 붕괴라 부른다. 이들의 설정은 모델 출력으로 재귀 학습을 하는 경우이고, 실제 속도는 사람이 쓴 자료가 얼마나 섞이는지에 달려 있다.
+고리의 극단은 Ⅱ-5에서 본 모델 붕괴다. 실제 속도는 사람이 쓴 자료가 얼마나 섞이는지에 달려 있다.
 
 이어 붙이면 고리는 이렇게 돈다. 사람들이 같은 몇 개의 도구를 쓴다. 결과물이 비슷해지고 말투가 퍼진다. 그 결과물이 웹으로 돌아가 모델과 추천 시스템의 다음 자료가 된다. 모양은 스퍼버의 끌개, Kirby의 반복 학습과 같다. 다만 사슬의 한 자리를 기계가 차지했고 사슬이 빠르게 돈다.
 
 ### 4. 시대정신으로 읽기
 
-시대정신이 한 시대가 공유하는 분위기를 뜻한다면 이 고리는 그것을 만드는 한 방식이다. 헤겔의 판본은 개인 밖의 정신을 요구한다. 위 연구들은 확인할 수 있는 더 좁은 원인을 가리킨다. 도구의 기본값, 조정 방식, 치우친 자료, 추천 설계다. Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았으므로 원인이 설계 선택에 있다. 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
+시대정신이 한 시대가 공유하는 분위기를 뜻한다면 이 고리는 그것을 만드는 한 방식이다. 헤겔의 판본은 개인 밖의 정신을 요구한다. 위 연구들은 확인할 수 있는 더 좁은 원인을 가리킨다. 도구의 기본값, 조정 방식, 치우친 자료, 추천 설계다. Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았다. 모델 한 쌍의 비교이므로 원인이 설계 선택 쪽에 있다고 짐작할 수 있을 뿐이다. 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
 
 ## Ⅵ. AI의 등장과 동시 발견
 
@@ -678,11 +688,11 @@ Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 �
 
 근거에서 세 가지가 따라 나온다. 셋 모두 필자의 판단이다.
 
-첫째, 원형은 물려받은 상자보다 끌개로 보는 편이 낫다. 끌개는 전달 경로를 바꾸면 움직인다. 생성형 AI는 빠르고 넓은 경로를 더했다. 그래서 끌개가 더 깊어지고 형성되는 시간은 짧아진다.
+첫째, 원형은 물려받은 상자보다 끌개로 보는 편이 낫다. 끌개는 전달 경로를 바꾸면 움직인다. 생성형 AI는 빠르고 넓은 경로를 더했다. 그러면 끌개로 수렴하는 데 걸리는 반복 횟수가 줄 수 있다. 이는 Perez 외의 반복 전달 실험이 보여 준 수렴을 사람 사이의 전달에 옮겨 놓은 추정이고, 아직 재 본 사람은 없다.
 
-둘째, 시대의 감각을 정하는 문제가 기본값을 누가 설계하느냐로 옮겨 간다. 시대정신 모델에서는 시대가 사람들의 입을 빌려 말한다. 되먹임 모델에서는 소수의 기본 설정이 모든 사람의 입을 빌려 말한다. 조정 방식 하나, 자료 구성 하나, 추천 규칙 하나가 바뀌면 많은 사람이 한꺼번에 움직일 수 있다.
+둘째, 시대의 감각을 정하는 문제가 기본값을 누가 설계하느냐로 옮겨 간다. 시대정신 모델에서는 시대가 사람들의 입을 빌려 말하고 되먹임 모델에서는 소수의 기본 설정이 모든 사람의 입을 빌려 말한다. 조정 방식이나 자료 구성, 추천 규칙 중 하나만 바뀌어도 많은 사람이 한꺼번에 움직일 수 있다.
 
-셋째, 작업의 값이 이동한다. 평균 가까이에 있는 결과물은 싸고 흔해진다. 평균에 담기지 않은 것은 귀하게 남는다. 개인의 경험, 지역의 세부, 손의 흔적 같은 것이다. 이 말은 측정값이 없는 예측이다.
+셋째, 작업의 값이 이동한다. 평균 가까이에 있는 결과물은 싸고 흔해진다. 평균에 담기지 않은 것, 이를테면 개인의 경험이나 지역의 세부는 귀하게 남는다. 이 말은 측정값이 없는 예측이다.
 
 실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록할 수 있다. 공개된 글의 말투를 Kobak과 Yakura처럼 추적할 수 있다. 이런 숫자가 없으면 고리는 눈에 띄지 않은 채 돈다.
 
@@ -692,7 +702,7 @@ Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 �
 
 첫째, 현황 자료는 이 문제가 이미 일상의 규모에 이르렀음을 보여 준다. 한국에서 44.5%가 생성형 AI를 써 보았고, Deezer 하루 업로드의 절반 넘게가 AI 곡이며, 한국과 유럽연합에서 표시 규칙이 시행되었다.
 
-둘째, 원형처럼 보이는 패턴은 생성형 AI 안에서 실제로 나타나며 두 겹이다. 한 겹은 사람 마음의 끌개를 모델이 되풀이한 것이다. 다른 한 겹은 자료의 치우침과 설계 선택에서 온 것이고 보편적인 척한다.
+둘째, 원형처럼 보이는 패턴은 생성형 AI 안에서 실제로 나타난다. 개념상 두 겹으로 나눌 수 있다. 한 겹은 사람 마음의 끌개를 모델이 되풀이한 것이고, 다른 한 겹은 자료의 치우침과 설계 선택에서 온 것이어서 보편적인 척한다. 현재 증거로는 두 겹이 겹쳐 있고, 이를 가를 시험은 아직 모델에 적용되지 않았다.
 
 셋째, 되먹임 고리가 두 겹을 퍼뜨린다. 사람들이 같은 몇 개의 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다.
 
