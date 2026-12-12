@@ -374,3 +374,6 @@ html[data-fs=l][lang=en] .art-text{font-size:22px}
 .printlink{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;font-family:'MagPx','MagKR',sans-serif;font-size:13px}
 .printlink a{color:inherit;border-bottom:2px solid currentColor;padding-bottom:1px;font-weight:700;text-decoration:none}
 .printlink span{opacity:.85;font-size:12px}
+
+.art-text h4{font-family:'MagSerif',sans-serif;font-weight:700;font-size:17px;line-height:1.4;letter-spacing:-.02em;margin:2em 0 .5em;color:#0B0B0B}
+html[lang=ko] .art-text h4{font-family:'MagKR','MagSerif',sans-serif;letter-spacing:-.03em}
