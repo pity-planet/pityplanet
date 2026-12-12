@@ -306,7 +306,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 광주시는 19~34세의 무주택 청년으로 중위소득 60% 이하, 재산 1억 2,200만 원 이하인 경우에 월 최대 20만 원을 최장 24개월까지 지원한다. 2026년 대상은 약 1,900명이고 이 사업은 한시 사업에서 계속 사업으로 바뀌었다.[^31] 2025년에는 신청자가 두 배로 늘어 5월부터 지원을 일시 중단했고, 시는 국비 33억 6,000만 원을 추가로 확보했다고 밝혔지만 재개 시점은 하반기로만 알렸다.[^32]
 
-주거는 광주 청년의 전출 사유에서 7.7%로 작은 몫이다. 월세 지원 신청자가 두 배로 늘어 예산이 먼저 바닥났으니, 떠나지 않고 남은 청년에게도 집세는 부담이다. 남은 쪽의 숫자는 이동 통계에 잡히지 않는다.
+주거는 광주 청년의 전출 사유에서 7.7%로 작은 몫이다. 월세 지원 신청자가 두 배로 늘어 예산이 먼저 바닥났으니, 떠나지 않고 남은 청년에게도 집세는 부담이고, 그 사정은 이동 통계에 잡히지 않는다.
 
 2025년 9월 포럼에서 소개된 청년 설문은 광주에 정착할 조건으로 일자리(75%), 주거(42%), 복지(27.4%)를 꼽았다고 전한다.[^15] 복수 응답 여부와 응답 대상은 소개된 자료에 나오지 않는다.
 
@@ -351,7 +351,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 <p class="src">자료: 예산정책처, 지역인구전망 2026~2045.[^7] 지역 개발 사업의 효과는 반영되지 않았다. 실선은 광주, 점선은 전남이다.</p>
 </figure>
 
-2045년에는 이 도시 인구의 절반 안팎만 15~64세다. 그해 20대가 되는 사람은 2016~2025년에 태어나 이미 이 세상에 있다.
+2045년에는 이 도시 인구의 절반 안팎만 15~64세이고, 그해 20대가 되는 사람들은 2016~2025년에 태어나 이미 이 도시에 살고 있다.
 
 
 ## Ⅵ. 여가와 문화
@@ -489,7 +489,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 22개 시군 가운데 목포, 여수, 순천, 나주, 광양의 5개 시와 무안군, 모두 6곳이 39세를 상한으로 갖는다. 이 6곳의 40~45세 주민은 기본 조례상 청년의 지위를 잃고, 이들이 받던 중소기업 장기근속 장려금과 취업 청년 주거수당, 희망디딤돌통장 같은 사업이 영향을 받는다. 영향을 받는 인원은 보도에 나오지 않는다. 조례안에는 다른 법령이나 조례, 개별 사업의 성격에 따라 나이를 달리 정할 수 있다는 예외 조항이 있고, 어느 사업이 예외에 해당하는지는 적혀 있지 않다.[^5] 이 조례안이 통과하면 기존 청년 관련 조례 5개가 폐지되고, 5년 단위 청년정책 계획과 주거, 구직, 건강, 부채 회복 지원이 조례에 담긴다.[^37] 광남신문은 이 내용을 두고 보성의 42세는 청년이고 순천의 같은 나이는 청년이 아니라고 요약했다.[^38]
 
-Ⅱ장에서 본 나이 구간의 문제가 이 조례안에서는 지방 정책의 문제로 나타난다. 청년의 상한을 올리면 같은 재원을 나누는 사람이 늘고, 상한을 낮추면 나이 든 청년이 지원에서 빠진다. 인구감소지역은 청년 수가 적어서 상한을 높게 두는 이유가 될 수 있다. 어느 쪽이 맞는지는 사업별 예산과 대상 인원이 함께 공개되어야 판단할 수 있다.
+Ⅱ장에서 따진 나이 구간의 문제는 이 조례안에서 지방 정책의 문제가 된다. 청년의 상한을 올리면 같은 재원을 나누는 사람이 늘고, 상한을 낮추면 나이 든 청년이 지원에서 빠진다. 인구감소지역은 청년 수가 적어서 상한을 높게 두는 이유가 될 수 있다. 어느 쪽이 맞는지는 사업별 예산과 대상 인원이 함께 공개되어야 판단할 수 있다.
 
 ### 2. 청년정책 94개 사업과 기본계획 워크숍
 
@@ -501,7 +501,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 통합 첫해의 숫자는 앞선 해의 일정으로 보면 2027년 1월부터 차례로 나온다. 2025년 국내인구이동통계는 2026년 1월 29일에 발표되었고, 2025년 하반기 지역별고용조사의 시군구 값은 2월 24일에 보도되었다.[^6][^27] 2026년분이 같은 시기에 나온다면 이 글이 읽은 지표를 통합 뒤의 값으로 다시 놓을 수 있다. 이때 광주와 전남을 합친 청년 순이동률은 19~34세와 19~39세로 함께 보고, 청년 고용률은 구와 군 사이의 격차까지 보며, 패스는 결제 건수의 영화 비중과 지역의 공연 판매액을 한 표에 놓는다.
 
-청년발전기금과 청년특화구역은 재량 조항이어서, 실제로 만들어지고 지정되는지는 법 시행 뒤 첫 예산에서 드러난다.
+청년발전기금과 청년특화구역은 재량 조항이어서, 실제로 만들어지고 지정되는지는 법 시행 뒤 첫 예산을 보면 알 수 있다.
 
 ## Ⅷ. 논의
 
@@ -529,7 +529,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 2025년의 광주는 순유출률이 17개 시도 가운데 가장 낮은(-1.0%) 도시였고, 20대의 순이동률은 광주 -3.0%, 전남 -3.1%였다. 호남권에서 2025년 1~3분기에 순유출된 사람의 92%가 20대였다. 이유는 학술 연구와 광주연구원의 조사에서 모두 일자리가 첫째로 나왔다. 광주 청년의 전출 사유에서 직업이 46.9%였고, 광주 청년 고용률은 7개 특별시·광역시 가운데 가장 낮았다.
 
-떠나지 않은 청년의 생활에서 지표는 나뉜다. 월세 지원은 신청자가 두 배로 늘어 일시 중단되었고, 문화 향유에서 전국의 20대는 10명 가운데 9명이 영화를 보았고, 광주 시민의 영화 관람률은 서울과 같았지만 뮤지컬 관람률은 서울의 10분의 1이었다. 패스의 영화 비중은 광주 77.5%로 서울보다 13%포인트 남짓 높았고, 청년 창작자를 돕는 K-ART는 순수예술 분야의 120명에게 연 900만 원을 준다.
+떠나지 않은 청년의 생활에서 지표는 나뉜다. 월세 지원은 신청자가 두 배로 늘어 일시 중단되었다. 문화 향유에서는 전국의 20대 10명 가운데 9명이 영화를 보았고, 광주 시민의 영화 관람률은 서울과 같았지만 뮤지컬 관람률은 서울의 10분의 1이었다. 패스의 영화 비중은 광주 77.5%로 서울보다 13%포인트 남짓 높았고, 청년 창작자를 돕는 K-ART는 순수예술 분야의 120명에게 연 900만 원을 준다.
 
 통합특별시는 특별법으로 청년의 정주 조건에 일자리, 주거, 기초생활인프라와 함께 문화 시설을 적었다. 청년의 나이를 몇 살까지로 둘지는 12월의 조례안이, 사업과 금액이 무엇이 될지는 2027~2031년의 기본계획이 정한다. 2026년 연간 인구이동과 고용 통계, 확정된 청년 기본 조례와 기본계획이 나오면 이 글의 값을 통합 뒤의 값으로 다시 놓고 읽을 수 있다.
 
@@ -863,7 +863,7 @@ The universities, which are the entrance through which young people come into Gw
 
 Gwangju City supports young people aged 19 to 34 who own no home, with income at or below 60% of the median and assets of 122 million won or less, with up to 200,000 won a month for up to 24 months. The 2026 target is about 1,900 people, and the program has changed from a temporary one to a continuing one.[^31] In 2025 the number of applicants doubled and support was suspended from May; the city said it had secured an additional 3.36 billion won in national funds, but gave only "the second half" as the time of resumption.[^32]
 
-Housing is a small share of the reasons Gwangju's young people give for leaving, at 7.7%. Because applicants for rent support doubled and the programme was paused, rent is evidently a burden for young people who stayed too. The numbers on the side that stays are not caught in migration statistics.
+Housing is a small share of the reasons Gwangju's young people give for leaving, at 7.7%. Because applicants for rent support doubled and the programme was paused, rent is evidently a burden for young people who stayed too, and their circumstances do not appear in migration statistics.
 
 A youth survey introduced at the September 2025 forum reports that the conditions for settling in Gwangju were jobs (75%), housing (42%) and welfare (27.4%).[^15] The introduced material does not say whether multiple answers were allowed or who was surveyed.
 
@@ -908,7 +908,7 @@ In the Budget Office's Regional Population Projections, the share of the populat
 <p class="src">Source: NABO, Regional Population Projections 2026–2045.[^7] Effects of regional development projects are not included. Solid line: Gwangju; dashed line: Jeonnam.</p>
 </figure>
 
-In 2045, only about half of this city's population will be aged 15 to 64. The people who will be in their twenties that year were born in 2016–2025 and are already in the world.
+In 2045 only about half of this city's population will be aged 15 to 64, and the people who turn twenty that year, born in 2016–2025, already live here.
 
 
 ## VI. Leisure and Culture
@@ -1046,7 +1046,7 @@ The draft Jeonnam-Gwangju Special Metropolitan City Youth Basic Ordinance, propo
 
 Of the 22 cities and counties, the five cities of Mokpo, Yeosu, Suncheon, Naju and Gwangyang and Muan County, six places in all, have an upper limit of 39. Residents aged 40 to 45 in these six lose their status as youth under the basic ordinance, and programs they have been receiving, such as the long-service incentive for small and medium-sized enterprises, the housing allowance for employed youth and the Hope Stepping Stone account, are affected. The number of people affected does not appear in press reports. The draft ordinance has an exception clause allowing age to be set differently according to other laws or ordinances or the nature of an individual program, and which programs fall under the exception is not written down.[^5] If the draft passes, five existing youth-related ordinances will be abolished, and five-year youth policy plans and support for housing, job-seeking, health and debt recovery will be put into the ordinance.[^37] The Gwangnam Daily summarized this by saying that a 42-year-old in Boseong is young and a person of the same age in Suncheon is not.[^38]
 
-The problem of age ranges seen in Chapter II reappears in this draft ordinance as a matter of local policy. Raising the upper limit for youth increases the number of people sharing the same funds, and lowering it takes older youth out of support. Depopulation areas have few young people, which can be a reason to set a high upper limit. Which side is right can be judged only when the budget and the target number of people for each program are made public together.
+The problem of age ranges taken up in Chapter II becomes, in this draft ordinance, a matter of local policy. Raising the upper limit for youth increases the number of people sharing the same funds, and lowering it takes older youth out of support. Depopulation areas have few young people, which can be a reason to set a high upper limit. Which side is right can be judged only when the budget and the target number of people for each program are made public together.
 
 ### 2. 94 Youth Programs and the Basic Plan Workshop
 
@@ -1058,7 +1058,7 @@ The budget and the date of confirmation for the basic plan have not been set. On
 
 Going by the previous year's schedule, the first-year figures of the merged city will come out in order from January 2027. The 2025 Domestic Migration Statistics were announced on 29 January 2026, and the district-level values of the Regional Employment Survey for the second half of 2025 were reported on 24 February.[^6][^27] If the 2026 figures come out at the same time, the indicators read in this study can be set again as values for the merged city. The combined youth net migration rate of Gwangju and Jeonnam should be reported for both ages 19–34 and 19–39, the youth employment rate should be seen down to the gap between districts and counties, and for the Pass the film share of payments and the region's performance sales should be put in one table.
 
-The special act made only Article 325, paragraph 1 a duty. The other articles end in "may," so whether the Youth Development Fund is actually created and whether youth special zones are designated will show in the first budget after the act takes effect.
+The special act made only Article 325, paragraph 1 a duty. The other articles end in "may," so whether the Youth Development Fund is actually created and whether youth special zones are designated can be told from the first budget after the act takes effect.
 
 ## VIII. Discussion
 
