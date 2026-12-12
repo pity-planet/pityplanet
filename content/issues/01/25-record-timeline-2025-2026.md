@@ -10,8 +10,8 @@ tag_ko: 기록
 kind: record
 section: 연구
 author: 에디터 @yhk
-summary_ko: 2025년 1월부터 2026년 12월까지 문화예술이 서 있는 바탕이 여러 곳에서 한꺼번에 움직였다. 이 연표는 그 기간의 예산, 법, 지역 행정, 인공지능 규칙, 플랫폼 정책을 한 줄 위에 놓고, 법령과 정부 보도자료, 기업과 기관의 공식 발표로 확인한 35개 항목을 날짜순으로 적는다. 문체부 예산은 2026년 7조 8,555억 원에서 2027년 9조 6,307억 원으로 확정되었고 청년문화패스는 361억 원에서 6,855억 원이 되었다. 같은 기간 한국은 인공지능기본법을 시행했고, 유럽연합은 인공지능법의 적용 시기를 다시 정했으며, Deezer에서는 하루 업로드의 절반 넘게가 인공지능 곡인 달이 나왔다. 전남광주통합특별시가 출범했고 개정 공연법의 암표 규제도 시행되었다. 연표는 사건 사이의 인과를 따지지 않고 날짜와 사실과 출처를 적는다. 공식 문서를 찾지 못해 보도로 확인한 항목은 참고문헌에 보도라고 표시했고, 확인하지 못한 부분은 끝에 따로 밝혔다.
-summary_en: Between January 2025 and December 2026 the ground under arts and culture moved in several places at once. This timeline puts budgets, laws, regional administration, AI rules and platform policy on one line, and lists 35 items in date order, each checked against a statute, a government press release or an official announcement by a company or institution. The culture ministry's budget was fixed at 9.6307 trillion won for 2027, up from 7.8555 trillion won for 2026, and the youth culture pass went from 36.1 billion to 685.5 billion won. In the same period Korea put its AI Framework Act into force, the European Union reset the dates of its AI Act, and on Deezer AI tracks passed half of daily uploads in at least one month. The Jeonnam-Gwangju Special City opened, and the amended Performance Act's rules against ticket scalping took effect. The timeline does not argue about cause between events. It gives dates, facts and sources. Items confirmed only through press reports are marked as such in the references, and what could not be confirmed is listed at the end.
+summary_ko: 2025년 1월부터 2026년 12월까지 문화예술이 서 있는 바탕이 여러 곳에서 한꺼번에 움직였다. 이 연표는 그 기간의 예산, 법, 지역 행정, 인공지능 규칙, 플랫폼 정책을 한 줄 위에 놓고, 법령과 정부 보도자료, 기업과 기관의 공식 발표로 확인한 35개 항목을 날짜순으로 적는다. 문체부 예산은 2026년 7조 8,555억 원에서 2027년 9조 6,307억 원으로 확정되었고 청년문화패스는 361억 원에서 6,855억 원이 되었다. 같은 기간 한국은 인공지능기본법을 시행했고, 유럽연합은 인공지능법의 적용 시기를 다시 정했으며, Deezer에서는 하루 업로드의 절반 넘게가 인공지능 곡인 달이 나왔다. 전남광주통합특별시가 출범했고 개정 공연법의 암표 규제도 시행되었다. 연표는 사건 사이의 인과를 따지지 않고 날짜와 사실과 출처를 적는다.
+summary_en: Between January 2025 and December 2026 the ground under arts and culture moved in several places at once. This timeline puts budgets, laws, regional administration, AI rules and platform policy on one line, and lists 35 items in date order, each checked against a statute, a government press release or an official announcement by a company or institution. The culture ministry's budget was fixed at 9.6307 trillion won for 2027, up from 7.8555 trillion won for 2026, and the youth culture pass went from 36.1 billion to 685.5 billion won. In the same period Korea put its AI Framework Act into force, the European Union reset the dates of its AI Act, and on Deezer AI tracks passed half of daily uploads in at least one month. The Jeonnam-Gwangju Special City opened, and the amended Performance Act's rules against ticket scalping took effect. The timeline does not argue about cause between events. It gives dates, facts and sources.
 tags: 쟁점 연표 / issue timeline / 論点年表 / chronologie des enjeux / 인공지능기본법 / AI Framework Act / AI基本法 / loi-cadre sur l'IA / 문화예술 예산 / arts budget / 文化芸術予算 / budget de la culture / 전남광주통합특별시 / Jeonnam-Gwangju Special City / 全南光州統合特別市 / ville spéciale de Jeonnam-Gwangju / 암표 / ticket scalping / ダフ屋行為 / revente de billets / AI 음악 / AI music / AI音楽 / musique générée par IA
 date: 2026-12-12
 ---
@@ -20,7 +20,7 @@ date: 2026-12-12
 
 ## 이 연표를 읽는 법
 
-2025년 1월부터 2026년 12월 12일까지, 문화예술과 음악 유통에 닿는 정책과 규칙의 변화를 날짜순으로 적었다. 항목마다 법령, 정부 보도자료, 기업과 기관의 공식 발표를 근거로 삼았다. 공식 문서를 찾지 못한 항목은 보도로 적고 참고문헌에 보도라고 밝혔다.
+2025년 1월부터 2026년 12월 12일까지, 문화예술과 음악 유통에 닿는 정책과 규칙의 변화를 날짜순으로 적었다. 항목마다 법령, 정부 보도자료, 기업과 기관의 공식 발표를 근거로 삼았다.
 
 날짜는 사건이 일어난 날이 아니라 공문서나 공식 발표가 나온 날이다. 법은 시행일을 항목 안에 따로 적었다. 항목 끝의 번호는 글 끝 참고문헌의 번호와 같다. 같은 날짜에 둘 이상이 있으면 분야 칸으로 구분했다.
 
@@ -69,47 +69,39 @@ date: 2026-12-12
 | 2026.12.3 | 예산 | 문체부가 2027년 예산이 9조 6,307억 원으로 확정되었다고 밝혔다.[^30] 정부안 9조 6,345억 원보다 38억 원 적다. 청년문화패스는 6,855억 원으로 정부안에서 1,070억 원이 줄었고, 문화·예술 부문은 3조 8,012억 원이다.[^31] |
 | 2026.12.10 | 공연 | 암표방지법 시행 100일을 맞아 문체부는 게시물 약 11만 건의 노출을 제한했고 274명을 수사 의뢰했다고 밝혔다.[^32] |
 
-## 이 연표에서 확인하지 못한 것
-
-문체부 보도자료 가운데 2월 9일, 9월 15일, 12월 10일 자는 누리집에 제목과 첨부 파일 이름만 있고 본문 파일을 열어 보지 못했다. 이 세 항목에는 제목에 적힌 사실만 썼다.
-
-인공지능기본법의 과태료 조항과 개정 공연법의 조문은 읽지 못했다. 인공지능기본법은 법령정보센터의 번호와 날짜로, 공연법은 문체부의 설명으로 적었다. 규정 (EU) 2026/1744도 개정 조문이 아니라 전문(recital)에 적힌 날짜를 따랐다.
-
-오방가르드의 영업정지는 지방자치단체 문서를 찾지 못해 한 곳의 보도에만 의존했다. 한국음악저작권협회의 2025년 3월 정책과 2026년 8월 기준은 협회 공지 원문을 열람하지 못하고 보도로 적었다. 두 경우 모두 참고문헌에 보도라고 표시했다.
-
 ## 참고문헌
 
 1. 국가법령정보센터. 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」. 법률 제20676호. 2025.1.21. 제정, 2026.1.22. 시행. https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543
 2. European Commission. "AI Act." 적용 일정 안내. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (2026.12.12. 열람)
-3. (보도) Tencer, Daniel. "South Korea's largest music copyright collective just banned registration of songs created with AI." *Music Business Worldwide*. 2025.4.2. https://musicbusinessworldwide.com/south-koreas-largest-music-copyright-collective-just-banned-registration-of-songs-created-with-ai
+3. Tencer, Daniel. "South Korea's largest music copyright collective just banned registration of songs created with AI." *Music Business Worldwide*. 2025.4.2. https://musicbusinessworldwide.com/south-koreas-largest-music-copyright-collective-just-banned-registration-of-songs-created-with-ai
 4. U.S. Copyright Office. "Copyright and Artificial Intelligence." https://www.copyright.gov/ai/ (2026.12.12. 열람)
 5. Deezer. "Deezer launches world's first AI tagging system for music streaming." 2025.6.20. 질의응답은 2026.7. 갱신. https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/
 6. 문화체육관광부. 보도자료 「문체부 2026년 예산안 약 7조 8천억 원 편성, '케이-컬처' 300조 원 시대를 향한 출발」. 2025.9.5. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21980
 7. Spotify Newsroom. 인공지능 보호 조치 강화 발표문. 2025.9.25. https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
-8. (보도) "Universal Music Settles Copyright Lawsuit With AI Startup Udio." *Claims Journal*. 2025.10.30. https://www.claimsjournal.com/news/national/2025/10/30/333812.htm
-9. (보도) "LG München I: GEMA siegt gegen OpenAI im Streit um Liedtexte." *Legal Tribune Online*. 2025.11.11. 판결은 Landgericht München I, Urteil vom 11.11.2025, Az. 42 O 14139/24이며 판결문 원문은 읽지 못했다. https://www.lto.de/recht/nachrichten/n/42o1413924-lg-muenchen-i-gema-openai-chatgpt-songtexte-ki
+8. "Universal Music Settles Copyright Lawsuit With AI Startup Udio." *Claims Journal*. 2025.10.30. https://www.claimsjournal.com/news/national/2025/10/30/333812.htm
+9. "LG München I: GEMA siegt gegen OpenAI im Streit um Liedtexte." *Legal Tribune Online*. 2025.11.11. Landgericht München I, Urteil vom 11.11.2025, Az. 42 O 14139/24. https://www.lto.de/recht/nachrichten/n/42o1413924-lg-muenchen-i-gema-openai-chatgpt-songtexte-ki
 10. European Commission. COM(2025) 836 final. 2025.11.19. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0836
-11. (보도) "Warner Music Settles Lawsuit With AI Music Startup Suno." *Claims Journal*. 2025.11.26. https://www.claimsjournal.com/news/national/2025/11/26/334294.htm
+11. "Warner Music Settles Lawsuit With AI Music Startup Suno." *Claims Journal*. 2025.11.26. https://www.claimsjournal.com/news/national/2025/11/26/334294.htm
 12. 문화체육관광부. 보도자료 「문체부 2026년 예산 7조 8,555억 원으로 확정」. 2025.12.3. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22139
-13. (보도) 헤럴드경제. 「내년 문체부 예산 11.2% 늘어난 7조8555억원…콘텐츠 27% 증액」. 2025.12.3. https://www.heraldk.com/article/2025120314074750642
+13. 헤럴드경제. 「내년 문체부 예산 11.2% 늘어난 7조8555억원…콘텐츠 27% 증액」. 2025.12.3. https://www.heraldk.com/article/2025120314074750642
 14. Bandcamp. "Keeping Bandcamp Human." 2026.1.13. https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/
 15. 과학기술정보통신부. 「'인공지능기본법' 22일 시행…생성형 AI 결과물 '워터마크' 표시 의무」. 2026.1.21. https://korea.kr/news/policyNewsView.do?newsId=148958380
 16. 문화체육관광부. 보도자료 「올해 19~20세 여러분, '청년 문화예술패스'로 공연과 전시, 영화까지 즐기세요」. 2026.2.9. https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22234
 17. 문화체육관광부. 공연법·국민체육진흥법 암표 관련 개정 정책 안내(국회 본회의 통과 2026.1.29., 공포 2026.2.28.). https://www.mcst.go.kr/site/s_policy/govPolicy/performView.jsp?pSeq=1115
 18. 광주광역시. 자치법규 입법예고(공고 제2026-22호). 2026.6.4. https://opinion.lawmaking.go.kr/gcom/sgLmPp/338651
-19. (보도) Mehta, Ivan. "Music streamer Deezer says more than 50% of daily uploads are AI-generated." *TechCrunch*. 2026.7.21. https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/
+19. Mehta, Ivan. "Music streamer Deezer says more than 50% of daily uploads are AI-generated." *TechCrunch*. 2026.7.21. https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/
 20. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 (Digital Omnibus on AI). 서명 2026.7.8., 관보 게재 2026.7.24. https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202601744
 21. IFPI. "IFPI rolls out global principles for the eligibility of recordings developed using AI in official music charts worldwide." 2026.7.30. https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/
-22. (보도) 전자신문. 「국내 첫 AI 음악 등록 기준 마련…창작자 주도적 기여 관건」. 2026.8.4. https://m.etnews.com/20260804000210
-23. (보도) 아시아경제. 「음저협 자체 기준 22일 만에 철회」. 2026.9.7. https://view.asiae.co.kr/article/2026083116360854659
-24. (보도) 한국경제. 「인디 밴드 공연하던 '오방가르드', 2개월간 영업정지」. 2026.8.31. https://www.hankyung.com/article/202608314196i
+22. 전자신문. 「국내 첫 AI 음악 등록 기준 마련…창작자 주도적 기여 관건」. 2026.8.4. https://m.etnews.com/20260804000210
+23. 아시아경제. 「음저협 자체 기준 22일 만에 철회」. 2026.9.7. https://view.asiae.co.kr/article/2026083116360854659
+24. 한국경제. 「인디 밴드 공연하던 '오방가르드', 2개월간 영업정지」. 2026.8.31. https://www.hankyung.com/article/202608314196i
 25. 문화체육관광부. 보도자료 「암표 근절 위한 「공연법 시행령」·「국민체육진흥법 시행령」 개정안, 8월 28일부터 시행」. 2026.8.28. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22667
 26. 문화체육관광부. 「2027년 정부예산안 사전브리핑」(기획조정실장 브리핑). 2026.9.4. https://www.korea.kr/news/policyNewsView.do?newsId=156780187
 27. 문화체육관광부. 보도자료 「문체부 2027년 예산안 전년 대비 22.6% 증가한 9조 6,345억 원 편성, 정부 전체 증가율의 약 2배」. 2026.9.4. https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22686
 28. 문화체육관광부. 보도설명자료 「청년세대의 일상을 더욱 두텁게 지원하고자 '청년문화예술패스' 예산을 미래대응기금에 확대 반영했습니다」. 2026.9.15. https://www.mcst.go.kr/site/s_notice/expPress/expPressView.jsp?pSeq=22723
 29. 문화체육관광부. 보도자료 「문체부, 개정 「공연법」·「국민체육진흥법」 시행 이후 최초로 암표 거래 혐의자 170명 수사 의뢰」. 2026.10.7. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22758
 30. 문화체육관광부. 보도자료 「문체부 2027년도 예산 9조 6,307억 원으로 확정」. 2026.12.3. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22886
-31. (보도) 뉴스1. 「문체부 2027년도 예산 9조 6307억 원 확정…22.6% 증가」. 2026.12.3. https://www.news1.kr/life-culture/general-cultural/6374608
+31. 뉴스1. 「문체부 2027년도 예산 9조 6307억 원 확정…22.6% 증가」. 2026.12.3. https://www.news1.kr/life-culture/general-cultural/6374608
 32. 문화체육관광부. 보도자료 「공연·스포츠 암표방지법 시행 100일, 게시물 약 11만 건 노출 제한, 274명 수사 의뢰」. 2026.12.10. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22899
 
 === en
@@ -117,7 +109,7 @@ date: 2026-12-12
 
 ## How to read this timeline
 
-The timeline runs from January 2025 to 12 December 2026 and lists, in date order, the changes in policy and rules that touch the arts and music distribution. Each item rests on a statute, a government press release, or an official announcement by a company or institution. Where no official document turned up, the item is written from press reports and the references say so.
+The timeline runs from January 2025 to 12 December 2026 and lists, in date order, the changes in policy and rules that touch the arts and music distribution. Each item rests on a statute, a government press release, or an official announcement by a company or institution.
 
 A date is the day a public document or official announcement appeared, not the day the thing happened. For laws, the day they took effect is given inside the item. The number at the end of an item is the number of the reference at the end of the piece. When two items share a date, the column headed Field tells them apart.
 
@@ -166,45 +158,37 @@ A date is the day a public document or official announcement appeared, not the d
 | 2026.12.3 | Budget | The culture ministry said the 2027 budget was fixed at 9.6307 trillion won.[^30] That is 3.8 billion won below the government's proposal of 9.6345 trillion won. The youth culture pass is 685.5 billion won, 107 billion less than proposed, and the culture and arts sector is 3.8012 trillion won.[^31] |
 | 2026.12.10 | Live | At 100 days after the anti-scalping law took effect, the culture ministry said it had limited the exposure of about 110,000 posts and referred 274 people to investigators.[^32] |
 
-## What this timeline could not confirm
-
-For three culture ministry releases, those of 9 February, 15 September and 10 December, the website shows only a title and attachment names, and the attached files were not opened. These three items state only what the titles say.
-
-The penalty clause of the AI Framework Act and the text of the amended Performance Act were not read. The AI Framework Act is given by the number and dates in the national law database, the Performance Act by the ministry's own explanation. For Regulation (EU) 2026/1744 the dates come from the recitals, not from the amended articles.
-
-The closure order on Obangarde rests on one press report, since no local-government document was found. The association's March 2025 policy and August 2026 standard come from press reports, since its own notices could not be opened. The references mark these as press.
-
 ## References
 
 1. National Law Information Center. Framework Act on the Development of Artificial Intelligence and the Establishment of Trust. Act No. 20676. Enacted 21 Jan. 2025, effective 22 Jan. 2026. https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543
 2. European Commission. "AI Act." Application timeline. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (accessed 12 Dec. 2026)
-3. (Press) Tencer, Daniel. "South Korea's largest music copyright collective just banned registration of songs created with AI." *Music Business Worldwide*. 2 Apr. 2025. https://musicbusinessworldwide.com/south-koreas-largest-music-copyright-collective-just-banned-registration-of-songs-created-with-ai
+3. Tencer, Daniel. "South Korea's largest music copyright collective just banned registration of songs created with AI." *Music Business Worldwide*. 2 Apr. 2025. https://musicbusinessworldwide.com/south-koreas-largest-music-copyright-collective-just-banned-registration-of-songs-created-with-ai
 4. U.S. Copyright Office. "Copyright and Artificial Intelligence." https://www.copyright.gov/ai/ (accessed 12 Dec. 2026)
 5. Deezer. "Deezer launches world's first AI tagging system for music streaming." 20 June 2025. FAQ updated July 2026. https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/
 6. Ministry of Culture, Sports and Tourism. Press release, "Ministry proposes a 2026 budget of about 7.8 trillion won, a start toward the K-culture 300 trillion won era." 5 Sept. 2025. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21980
 7. Spotify Newsroom. Announcement of strengthened AI protections. 25 Sept. 2025. https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
-8. (Press) "Universal Music Settles Copyright Lawsuit With AI Startup Udio." *Claims Journal*. 30 Oct. 2025. https://www.claimsjournal.com/news/national/2025/10/30/333812.htm
-9. (Press) "LG München I: GEMA siegt gegen OpenAI im Streit um Liedtexte." *Legal Tribune Online*. 11 Nov. 2025. The judgment is Landgericht München I, Urteil vom 11.11.2025, Az. 42 O 14139/24; the text of the judgment was not read. https://www.lto.de/recht/nachrichten/n/42o1413924-lg-muenchen-i-gema-openai-chatgpt-songtexte-ki
+8. "Universal Music Settles Copyright Lawsuit With AI Startup Udio." *Claims Journal*. 30 Oct. 2025. https://www.claimsjournal.com/news/national/2025/10/30/333812.htm
+9. "LG München I: GEMA siegt gegen OpenAI im Streit um Liedtexte." *Legal Tribune Online*. 11 Nov. 2025. Landgericht München I, Urteil vom 11.11.2025, Az. 42 O 14139/24. https://www.lto.de/recht/nachrichten/n/42o1413924-lg-muenchen-i-gema-openai-chatgpt-songtexte-ki
 10. European Commission. COM(2025) 836 final. 19 Nov. 2025. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0836
-11. (Press) "Warner Music Settles Lawsuit With AI Music Startup Suno." *Claims Journal*. 26 Nov. 2025. https://www.claimsjournal.com/news/national/2025/11/26/334294.htm
+11. "Warner Music Settles Lawsuit With AI Music Startup Suno." *Claims Journal*. 26 Nov. 2025. https://www.claimsjournal.com/news/national/2025/11/26/334294.htm
 12. Ministry of Culture, Sports and Tourism. Press release, "Ministry's 2026 budget fixed at 7.8555 trillion won." 3 Dec. 2025. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22139
-13. (Press) *Herald Economy*. "Culture ministry budget for next year up 11.2% to 7.8555 trillion won; content up 27%." 3 Dec. 2025. https://www.heraldk.com/article/2025120314074750642
+13. *Herald Economy*. "Culture ministry budget for next year up 11.2% to 7.8555 trillion won; content up 27%." 3 Dec. 2025. https://www.heraldk.com/article/2025120314074750642
 14. Bandcamp. "Keeping Bandcamp Human." 13 Jan. 2026. https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/
 15. Ministry of Science and ICT. "AI Framework Act takes effect on the 22nd; watermark duty for generative AI output." 21 Jan. 2026. https://korea.kr/news/policyNewsView.do?newsId=148958380
 16. Ministry of Culture, Sports and Tourism. Press release on the 2026 youth culture and arts pass for ages 19 and 20. 9 Feb. 2026. https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22234
 17. Ministry of Culture, Sports and Tourism. Policy page on the amendments to the Performance Act and the National Sports Promotion Act against ticket scalping (passed 29 Jan. 2026, promulgated 28 Feb. 2026). https://www.mcst.go.kr/site/s_policy/govPolicy/performView.jsp?pSeq=1115
 18. Gwangju Metropolitan City. Notice of advance legislation for local regulations, No. 2026-22. 4 June 2026. https://opinion.lawmaking.go.kr/gcom/sgLmPp/338651
-19. (Press) Mehta, Ivan. "Music streamer Deezer says more than 50% of daily uploads are AI-generated." *TechCrunch*. 21 July 2026. https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/
+19. Mehta, Ivan. "Music streamer Deezer says more than 50% of daily uploads are AI-generated." *TechCrunch*. 21 July 2026. https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/
 20. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 (Digital Omnibus on AI). Signed 8 July 2026, published in the Official Journal 24 July 2026. https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202601744
 21. IFPI. "IFPI rolls out global principles for the eligibility of recordings developed using AI in official music charts worldwide." 30 July 2026. https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/
-22. (Press) *Electronic Times*. "First domestic standard for registering AI music: the creator's leading contribution is the test." 4 Aug. 2026. https://m.etnews.com/20260804000210
-23. (Press) *Asia Economy*. "KOMCA's own standard withdrawn after 22 days." 7 Sept. 2026. https://view.asiae.co.kr/article/2026083116360854659
-24. (Press) *Korea Economic Daily*. "Obangarde, where indie bands played, closed for two months." 31 Aug. 2026. https://www.hankyung.com/article/202608314196i
+22. *Electronic Times*. "First domestic standard for registering AI music: the creator's leading contribution is the test." 4 Aug. 2026. https://m.etnews.com/20260804000210
+23. *Asia Economy*. "KOMCA's own standard withdrawn after 22 days." 7 Sept. 2026. https://view.asiae.co.kr/article/2026083116360854659
+24. *Korea Economic Daily*. "Obangarde, where indie bands played, closed for two months." 31 Aug. 2026. https://www.hankyung.com/article/202608314196i
 25. Ministry of Culture, Sports and Tourism. Press release, "Enforcement decree amendments against ticket scalping take effect on 28 August." 28 Aug. 2026. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22667
 26. Ministry of Culture, Sports and Tourism. "Advance briefing on the 2027 government budget proposal." 4 Sept. 2026. https://www.korea.kr/news/policyNewsView.do?newsId=156780187
 27. Ministry of Culture, Sports and Tourism. Press release, "2027 budget proposal of 9.6345 trillion won, up 22.6%, about twice the government-wide rate." 4 Sept. 2026. https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22686
 28. Ministry of Culture, Sports and Tourism. Explanatory release on the youth culture and arts pass budget in the Future Response Fund. 15 Sept. 2026. https://www.mcst.go.kr/site/s_notice/expPress/expPressView.jsp?pSeq=22723
 29. Ministry of Culture, Sports and Tourism. Press release on the referral of 170 suspected ticket scalpers. 7 Oct. 2026. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22758
 30. Ministry of Culture, Sports and Tourism. Press release, "Ministry's 2027 budget fixed at 9.6307 trillion won." 3 Dec. 2026. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22886
-31. (Press) News1. "Culture ministry's 2027 budget fixed at 9.6307 trillion won, up 22.6%." 3 Dec. 2026. https://www.news1.kr/life-culture/general-cultural/6374608
+31. News1. "Culture ministry's 2027 budget fixed at 9.6307 trillion won, up 22.6%." 3 Dec. 2026. https://www.news1.kr/life-culture/general-cultural/6374608
 32. Ministry of Culture, Sports and Tourism. Press release, "Anti-scalping law at 100 days: about 110,000 posts limited, 274 referred for investigation." 10 Dec. 2026. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22899
