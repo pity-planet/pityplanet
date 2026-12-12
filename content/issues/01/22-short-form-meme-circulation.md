@@ -40,7 +40,7 @@ date: 2026-12-12
 
 중심 질문은 다음과 같다.
 
-> 숏폼 피드에서 밈은 어떤 구조로 퍼지고 사라지며, 2025~2026년의 AI 생성물과 규제는 그 구조를 어떻게 바꾸고 있는가?
+> [질문] 숏폼 피드에서 밈은 어떤 구조로 퍼지고 사라지며, 2025~2026년의 AI 생성물과 규제는 그 구조를 어떻게 바꾸고 있는가?
 
 이를 세 개의 세부 질문으로 나눈다.
 
@@ -59,6 +59,8 @@ date: 2026-12-12
 한계는 세 가지다. 첫째, 플랫폼 안의 조회·추천 기록은 공개되지 않는다. 그래서 추천 알고리즘의 동작은 바깥에서 계정을 만들어 관찰한 감사 연구에 기대어 읽는다. 둘째, 숏폼의 정의와 조사 문항이 기관마다 달라 수치를 서로 바로 견줄 수 없다. 셋째, 틱톡을 다룬 학술 연구 가운데는 미국과 영어권 이용자를 대상으로 한 것이 많아 한국 이용자에게 그대로 옮기기 어렵다. 밈의 수명처럼 틱톡 안의 길이를 직접 잰 연구가 드문 주제는 레딧과 트위터 같은 다른 플랫폼의 연구를 빌려 구조를 읽고, 그 사실을 본문에 밝힌다.
 
 ## Ⅱ. 개념과 선행 연구
+
+> [질문] 밈, 숏폼, 추천 피드는 학계에서 어떤 개념으로 다뤄져 왔는가?
 
 ### 1. 밈
 
@@ -83,6 +85,8 @@ date: 2026-12-12
 피드의 중심이 친구와 구독 관계에서 알고리즘의 판단으로 옮겨 가면 이용자가 자신을 드러내는 방식도 달라진다. 아파르나 반다리(Aparajita Bhandari)와 사라 비모(Sara Bimo)는 틱톡 앱 둘러보기와 14명 인터뷰에서 이용자들이 알고리즘을 의식하고, 맥락 없이 낱개로 소비되는 콘텐츠를 만들고, 여러 플랫폼에 걸쳐 자신을 만든다는 세 주제를 찾아 '알고리즘화된 자아'라는 개념을 내놓았다.[^20] 숏폼의 유통을 읽을 때 영상을 올리는 사람과 알고리즘과 보는 사람을 따로 떼어 놓을 수 없는 까닭이다.
 
 ## Ⅲ. 이용 현황
+
+> [질문] 한국과 해외 이용자는 어느 플랫폼에서 숏폼을 얼마나 보는가?
 
 ### 1. 한국
 
@@ -155,6 +159,8 @@ date: 2026-12-12
 
 ## Ⅳ. 유통 구조
 
+> [질문] 피드와 앱의 설계는 어떤 방식으로 밈을 퍼뜨리는가?
+
 ### 1. 피드는 무엇을 보고 고르는가
 
 플랫폼이 추천 원리를 공개해도 실제 동작은 바깥에서 확인하기 어렵다. 그래서 연구자들은 가짜 계정을 여러 개 만들어 정해진 행동을 시키고 피드가 어떻게 달라지는지를 기록한다.
@@ -204,6 +210,8 @@ Lee와 Kim은 2025년 논문에서 원본과 재가공 영상을 모두 본 경�
 
 ## Ⅴ. 밈의 수명
 
+> [질문] 퍼진 밈은 얼마나 오래 살아남는가?
+
 ### 1. 한정된 주의와 짧아지는 수명
 
 밈이 얼마나 오래 사는지를 직접 잰 연구는 틱톡 밖에 더 많다. 그 구조를 먼저 읽어 두면 숏폼에서 일어나는 일을 해석하기 쉽다.
@@ -249,6 +257,8 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 ## Ⅵ. 음원으로 번지는 경로
 
+> [질문] 숏폼에서 얻은 인기는 음원과 상품으로 얼마나 옮겨 가는가?
+
 ### 1. 상위 10% 곡이 틱톡 영상 제작의 96%를 차지한다
 
 숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다.[^9]
@@ -279,6 +289,8 @@ Winkler 등의 자료에서 상위 10%가 영상 제작의 96%를 차지했으�
 숏폼에서 옮겨 가는 것은 곡만이 아니다. 앞서 본 콘진원 조사에서 숏폼 이용자의 33.3%가 영상 속 쇼핑 링크에 들어갔고, 그중 31.4%가 샀다.[^4] 두 비율을 이어 계산하면 숏폼 이용자 열 명 가운데 한 명꼴(약 10.5%)이 링크로 구매한 경험이 있다. 원작 시청으로 이어진 비율 11.3%와 비슷한 크기다. 두 비율은 분모가 달라 크기를 가늠하는 데만 쓴다.
 
 ## Ⅶ. AI가 만든 밈
+
+> [질문] AI가 밈을 만드는 비용을 낮추면 앞의 구조는 어떻게 달라지는가?
 
 ### 1. 올해의 단어가 브레인 롯에서 슬롭으로 옮겨 갔다
 
@@ -323,6 +335,8 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 ## Ⅷ. 최근 쟁점
 
+> [질문] AI 생성물의 확산과 청소년 보호 논의는 규제를 어디로 이끄는가?
+
 ### 1. 중독 설계를 겨냥한 규제
 
 규제가 손대는 곳은 영상이 나오는 방식이다.
@@ -366,7 +380,9 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 ## Ⅸ. 전망
 
-이 장은 앞의 근거에서 끌어낸 해석이며 예측이 아니다. 각 항목 끝에는 이후 지켜볼 지표를 붙였다.
+> [질문] 앞의 근거로 볼 때 무엇이 달라지고 무엇을 지켜봐야 하는가?
+
+쟁점은 아직 결론이 나지 않았으므로 이 장에서는 앞의 근거가 가리키는 방향만 짚는다. 이 장은 앞의 근거에서 끌어낸 해석이며 예측이 아니다. 각 항목 끝에는 이후 지켜볼 지표를 붙였다.
 
 첫째, 밈의 수명은 짧아지는 쪽으로 계속 움직일 가능성이 크다. 콘텐츠가 늘수록 주의가 더 빨리 소진된다는 연구 결과가 있고,[^14][^15] AI가 제작 비용을 크게 낮추었기 때문이다. 이 추세를 막는 요인은 아직 보이지 않는다. 다만 소라처럼 이용자가 AI 영상만의 피드에 머물지 않은 사례도 있다. 확인할 일은 한국 이용자를 대상으로 챌린지와 소리의 수명을 직접 재는 것이다.
 
@@ -377,6 +393,8 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 넷째, 표시와 선택권이 쟁점이 된다. 틱톡이 AI 노출을 줄이는 조절 기능을 넣고 유럽 규제기관이 설계를 겨냥하는 흐름은 이용자에게 무엇이 어떤 이유로 보이는지를 알려 주는 쪽으로 이어진다. 이용자가 자기 피드를 조정할 수 있게 되면 밈의 확산 모양도 이용자 설정에 따라 갈라질 것이다. 집행위의 최종 결정과 틱톡 미국 합작법인의 재학습 이후 추천을 따로 살피는 감사가 이 방향을 확인할 자료가 된다.
 
 ## Ⅹ. 결론
+
+> [질문] 서론에서 던진 질문에 이 연구는 어떻게 답하는가?
 
 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 구조를 여섯 대목으로 나누어 읽었다. 추천은 이용자의 행동에 반응하면서도 낯선 영상을 일부러 섞는다. 설계는 같은 소리와 형식으로 따라 하기 쉽게 만들고, 따라 한 영상들이 모여 밈이 된다. 한국에서는 방송과 영화의 편집본이 큰 몫을 차지하며, 그 시청이 원작으로 이어지는 비율은 11.3%다. 연구들은 밈의 수명이 한정된 주의를 두고 벌이는 경쟁 때문에 짧아진다고 보고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠려 있다.
 
@@ -460,7 +478,7 @@ So the question is timely. By what route does one short clip reach millions of s
 
 The central question is this.
 
-> By what structure do memes spread and disappear in short-form feeds, and how are AI-generated material and regulation in 2025 and 2026 changing that structure?
+> [Question] By what structure do memes spread and disappear in short-form feeds, and how are AI-generated material and regulation in 2025 and 2026 changing that structure?
 
 It divides into three.
 
@@ -479,6 +497,8 @@ The empirical material is official statistics, institutional reports, platforms'
 The design has limits. Platforms do not release their viewing and recommendation logs, so how recommendation works is read through audit studies that observe from outside with created accounts. Definitions of short-form video and survey wording differ between institutions, so figures cannot be set side by side directly. Much of the academic work on TikTok studies US and English-language users and does not carry over to Korea without care. Where few studies measure a thing inside TikTok itself, as with meme lifespans, the article borrows the structure from research on Reddit and Twitter and says so in the text.
 
 ## II. Concepts and earlier research
+
+> [Question] Which concepts have scholars used to read memes, short video and recommendation feeds?
 
 ### 1. Memes
 
@@ -503,6 +523,8 @@ In June 2020 TikTok published how its For You feed recommends. User actions come
 When the centre of the feed moves from friends and subscriptions to the algorithm's judgement, the way users present themselves changes. In a walkthrough of the app and 14 interviews, Aparajita Bhandari and Sara Bimo found three themes: awareness of the algorithm, content without context, and self-creation across platforms. They named the result "the algorithmized self."[^20] It is why, in short-form circulation, the poster, the algorithm and the viewer cannot be treated apart.
 
 ## III. The state of use
+
+> [Question] On which platforms, and how much, do Korean and overseas users watch short video?
 
 ### 1. Korea
 
@@ -575,6 +597,8 @@ Read together, these figures describe two layers of short-form circulation. In o
 
 ## IV. How circulation is built
 
+> [Question] How do the feed and the app's design spread memes?
+
 ### 1. What the feed looks at
 
 Even when a platform publishes its principles, how its recommender behaves is hard to check from outside. Researchers therefore create many fake accounts, give them set behaviours, and record how the feed changes.
@@ -624,6 +648,8 @@ Kangwoo Lee and Hun Kim surveyed users who had seen both originals and re-edits.
 
 ## V. Meme lifespans
 
+> [Question] How long does a meme that has spread survive?
+
 ### 1. Limited attention and shrinking lives
 
 Studies that measure directly how long memes live lie mostly outside TikTok. Reading their structure first makes it easier to interpret what happens in short video.
@@ -669,6 +695,8 @@ Variation changes how a life runs. The dictionary site listed "six-sendy" and "4
 
 ## VI. The route into music and goods
 
+> [Question] How far does popularity won in short video carry over to music and goods?
+
 ### 1. The top 10% of songs take 96% of TikTok creations
 
 Music is where short video's popularity most clearly moves into another market. As Harper notes, TikTok is a platform with music at the centre of its corporate promotion and its screen. When videos using the same sound pile up, the play of unnamed users lifts a song's recognition. She finds that among such collective creations, odd novelty pieces often gain great emotional resonance.[^9]
@@ -699,6 +727,8 @@ Such cases show that the route by which a short-video fad reaches music consumpt
 What moves out of short video is not only songs. In the KOCCA survey above, 33.3% of short-form users opened a shopping link in a video and 31.4% of them bought.[^4] Chaining the two rates gives about one purchaser in ten short-form users (about 10.5%) who has bought through a link. That is close to the 11.3% who moved to the original. The two rates have different denominators, so they are used only to gauge size.
 
 ## VII. Memes made by AI
+
+> [Question] When AI lowers the cost of making memes, how does the structure above change?
 
 ### 1. The word of the year moved from brain rot to slop
 
@@ -743,6 +773,8 @@ The seeking side has begun to change too. In the Reuters Institute's 2026 report
 
 ## VIII. Recent issues
 
+> [Question] Where are the spread of AI-made content and the debate over protecting teens pushing regulation?
+
 ### 1. Rules aimed at addictive design
 
 Regulation now reaches the way video arrives.
@@ -786,7 +818,9 @@ Re-edited short-form video collides with the rights of the original's owner. Lee
 
 ## IX. Outlook
 
-This chapter is my own reading of the evidence above and not a forecast. Each item ends with what to check next.
+> [Question] Judging from the evidence above, what will change and what should be watched?
+
+The issues are still unsettled, so this chapter only points to the directions the evidence suggests. This chapter is my own reading of the evidence above and not a forecast. Each item ends with what to check next.
 
 First, meme lifespans are likely to keep moving toward shorter spans. Studies find that attention is used up faster as content grows,[^14][^15] and AI has sharply cut the cost of making content. Nothing yet in view checks the trend, though Sora shows a case where users did not stay in an AI-only feed. What to check is a direct measurement of the lifespan of challenges and sounds among Korean users.
 
@@ -797,6 +831,8 @@ Third, the move into music is likely to stay concentrated in a few songs. The to
 Fourth, labelling and user choice will be at issue. TikTok's control for reducing AI content, and European regulators aiming at design, lead toward telling users what they see and why. Once users can adjust their own feeds, the shape of meme spread may divide by user setting. The Commission's final decision and audits of recommendation after the US joint venture's retraining will be the data to check this direction.
 
 ## X. Conclusion
+
+> [Question] How does this study answer the question posed at the start?
 
 This study divided the structure by which memes spread and vanish in short-form feeds into six parts. Recommendation responds to user behaviour and still mixes in unfamiliar videos on purpose. Design makes the same sound and format easy to copy, and copies add up to a meme. In Korea cuts of broadcasts and films hold a large share, and the share of viewers who go on to the original is 11.3%. Studies find meme lifespans shortening under competition for limited attention, and the spillover from short video to a song is concentrated in a few songs.
 
