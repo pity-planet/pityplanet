@@ -500,7 +500,7 @@ draft: true
 8. 문화체육관광부. 보도자료(제3차 지역문화진흥기본계획 2026~2030). 2026.9.15. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22720
 9. 서울경제. 문화예술진흥법 전면개정안 정책토론회 보도. 2026.10.28.
 10. 문화체육관광부. 보도자료(2027년도 예산안). 2026.9.4. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22686
-11. 김자영. 「한국 문화예술정책의 기조로서 팔길이 원칙의 담론적 정합성과 구조적 부정합성」. 『문화정책논총』 38(3): 5–. 2024. https://doi.org/10.16937/jcp.2024.38.3.5
+11. 김자영. 「한국 문화예술정책의 기조로서 팔길이 원칙의 담론적 정합성과 구조적 부정합성」. 『문화정책논총』 38(3): 5–32. 2024. https://doi.org/10.16937/jcp.2024.38.3.5
 12. 정인숙. 「한국 문화예술 지원 정책의 팔길이 원칙 이념과 실현의 문제: 박근혜 정부의 블랙리스트 사건을 중심으로」. 『언론정보연구』 54(3): 7–40. 2017.
 13. 박민권·장웅조. 「문화예술위원회와 문화체육관광부 관계 변화 속에 나타난 자율성과 책임성 연구」. 『문화정책논총』 34(1): 99–127. 2020. https://doi.org/10.16937/jcp.2020.34.1.99
 14. 조은영. 「문화체육관광부의 예산분석을 통한 정부의 주요 문화정책 방향 도출」. 『사회과학논총』 26: 51–75. 2023.
@@ -1041,7 +1041,7 @@ The limits are these. Scale is compared on MCST total expenditure, which differs
 8. MCST. Press release on the Third Regional Culture Promotion Plan 2026–2030. 2026.9.15. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22720
 9. Seoul Economic Daily. Report on the policy symposium on the full revision of the Culture and Arts Promotion Act. 2026.10.28.
 10. MCST. Press release on the proposed 2027 budget. 2026.9.4. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22686
-11. Kim Ja-young. "Discursive Coherence and Structural Incoherence of the Arm's-Length Principle as the Basis of Korean Arts Policy." Journal of Cultural Policy 38(3): 5–. 2024. https://doi.org/10.16937/jcp.2024.38.3.5
+11. Kim Ja-young. "Discursive Coherence and Structural Incoherence of the Arm's-Length Principle as the Basis of Korean Arts Policy." Journal of Cultural Policy 38(3): 5–32. 2024. https://doi.org/10.16937/jcp.2024.38.3.5
 12. Jung In-sook. "The Ideal and Realisation of the Arm's-Length Principle in Korean Arts Support Policy: The Blacklist Case of the Park Geun-hye Government." Journal of Communication and Information Studies 54(3): 7–40. 2017.
 13. Park Min-gwon and Jang Ung-jo. "A Study of Autonomy and Accountability in the Changing Relationship between the Arts Council and the Ministry of Culture, Sports and Tourism." Journal of Cultural Policy 34(1): 99–127. 2020. https://doi.org/10.16937/jcp.2020.34.1.99
 14. Cho Eun-young. "Deriving the Government's Main Cultural Policy Directions through Budget Analysis of the Ministry of Culture, Sports and Tourism." Sahoegwahak Nonchong 26: 51–75. 2023.
