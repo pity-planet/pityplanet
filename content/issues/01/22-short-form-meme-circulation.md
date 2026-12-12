@@ -9,6 +9,10 @@ tag_en: Research
 tag_ko: 연구
 section: 연구
 kind: article
+topic: 인터넷문화
+category_ko: 인터넷문화
+category_en: Internet Culture
+order: 9
 author: 에디터 @yhk
 summary_ko: 2026년 로이터저널리즘연구소 조사에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었고, 한국의 숏폼 이용 플랫폼은 유튜브 쇼츠가 93.4%로 가장 높다. 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 과정을 추천, 모방, 재가공, 음원 전이의 순서로 읽는다. 가짜 계정 감사와 밈 수명 연구를 근거로 보면, 추천은 낯선 영상을 일부러 섞고, 앱의 설계는 같은 소리와 형식을 따라 하기 쉽게 만든다. 밈의 수명은 한정된 주의를 두고 벌이는 경쟁 때문에 짧아지고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠린다. 2025~2026년에는 AI가 밈의 제작 비용을 낮추어 슬롭이 올해의 단어가 되었고, 유럽연합과 호주, 한국은 추천과 무한 스크롤 같은 설계 자체를 규제 대상으로 올렸다. 틱톡 안에서 밈의 수명을 직접 잰 연구가 드물다는 한계가 있어, 한국 이용자를 대상으로 한 추천 감사와 수명 측정을 다음 과제로 남긴다.
 summary_en: In 2026 the Reuters Institute found that social and video networks had, for the first time, become the largest online gateway to news, and in Korea YouTube Shorts leads short-form use at 93.4%. This study reads how memes spread and fade in short-video feeds in four steps: recommendation, imitation, re-editing, and the move into music. Audits with sock-puppet accounts and studies of meme lifespans suggest that recommenders deliberately mix in unfamiliar videos, that app design makes copying the same sound and format easy, that meme lifespans are moving toward shorter spans under competition for limited attention, and that the lift from short video to a song concentrates in a few songs. In 2025 and 2026 AI cut the cost of making memes and "slop" became a word of the year, while the European Union, Australia and Korea began to treat design features such as recommendation and infinite scroll as objects of regulation. Few studies measure meme lifespans inside TikTok itself, so audits of recommendation for Korean users and direct lifespan measurement are left as next tasks.
