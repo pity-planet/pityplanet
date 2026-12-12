@@ -509,6 +509,47 @@ def make_cover(work):
     im.resize((im.width * 5, im.height * 5), Image.NEAREST).save(os.path.join(work, 'cover.png'), optimize=True)
 
 
+
+JUSTIFY_JS = """() => {
+  const skip = el => el.closest('.refs,.tw,.tfig,figure,aside,.osum,.opener,.toc');
+  let n = 0;
+  document.querySelectorAll('.abody p, .abody li').forEach(p => {
+    if (skip(p)) return;
+    const tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+    const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
+    const words = [];
+    nodes.forEach(t => {
+      const parts = t.data.split(/( )/);
+      if (parts.length === 1 && !t.data.trim()) return;
+      const f = document.createDocumentFragment();
+      parts.forEach(s => {
+        if (s === '') return;
+        if (s === ' ') { f.appendChild(document.createTextNode(' ')); return; }
+        const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = s; f.appendChild(sp); words.push(sp);
+      });
+      t.replaceWith(f);
+    });
+    if (words.length < 2) return;
+    const R = words.map(w => w.getBoundingClientRect());
+    const pr = p.getBoundingClientRect(), cs = getComputedStyle(p);
+    const target = pr.right - parseFloat(cs.paddingRight);
+    const lines = []; let cur = [], top = null;
+    R.forEach((r, i) => {
+      if (top === null || Math.abs(r.top - top) > r.height * .6) { if (cur.length) lines.push(cur); cur = []; top = r.top; }
+      cur.push(i);
+    });
+    if (cur.length) lines.push(cur);
+    const hasGap = w => w.nextSibling && w.nextSibling.nodeType === 3 && w.nextSibling.data.startsWith(' ');
+    lines.slice(0, -1).forEach(L => {
+      const right = Math.max(...L.map(i => R[i].right));
+      const slack = target - right - 0.4;
+      const gaps = L.slice(0, -1).filter(i => hasGap(words[i]));
+      if (slack > 0 && gaps.length) { gaps.forEach(i => words[i].style.marginRight = (slack / gaps.length) + 'px'); n++; }
+    });
+  });
+  return n;
+}"""
+
 def render(work, html_text, pdf):
     from playwright.sync_api import sync_playwright
     hp = os.path.join(work, 'print.html')
@@ -519,6 +560,10 @@ def render(work, html_text, pdf):
         pg.goto('file://' + hp)
         pg.evaluate('document.fonts.ready')
         pg.wait_for_timeout(400)
+        # justify by word gaps only: measure each line in a 150 mm text block (same column width as print), then fill it
+        pg.set_viewport_size({'width': round(TXT_W * 96 / 25.4), 'height': 900}); pg.emulate_media(media='print')
+        pg.wait_for_timeout(200)
+        print('justified lines:', pg.evaluate(JUSTIFY_JS))
         pg.pdf(path=pdf, prefer_css_page_size=True, print_background=True)
         b.close()
 
