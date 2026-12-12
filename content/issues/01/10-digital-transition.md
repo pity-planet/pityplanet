@@ -15,6 +15,7 @@ category_en: Philosophy
 category: think
 order: 1
 author: 에디터 @yhk
+summary_en: In November 2025 Deezer reported more than 50,000 fully AI-generated tracks delivered each day, and in its test 97% of listeners could not tell them from human recordings. Korea's AI Basic Act took effect in January 2026. Against this background the paper reviews the literature on the object of feeling, the shift from reproduction to generation, the 2025–2026 disputes, the conditions under which a work survives, and the coming year. It reaches three conclusions. The problem of affect concerns how long feeling stays attached to one object. Authenticity does not rest on the creator's experience alone, and disclosing origin helps fix the object. A classic needs technical accessibility to remain one.
 summary_ko: 2025년 11월 음악 서비스 디저에는 하루 5만 곡이 넘는 완전 인공지능 곡이 들어왔고, 청취자 97%는 그런 곡과 사람이 만든 곡을 가려내지 못했다. 2026년 1월에는 한국에서 인공지능기본법이 시행되어 생성형 인공지능 결과물의 표시 의무가 생겼다. 이 글은 두 장면을 출발점으로 디지털 전환이 예술 경험의 조건을 어떻게 바꾸었는지 묻는다. 방법은 문헌 연구이고, 감정과 대상의 관계, 복제에서 생성으로의 이동, 2025~2026년 쟁점, 작품이 남는 조건, 앞으로 일 년의 전망을 차례로 본다. 결론은 세 가지다. 디지털 환경의 정서 문제는 감정의 양보다 감정이 한 대상에 머무는 시간과 관련이 깊다. 정서적 진정성은 창작자의 체험 한 곳에 놓이지 않고, 출처를 밝히는 표시는 그 가운데 대상을 확정하는 근거가 된다. 고전의 조건에는 미학적 가치와 수용의 역사에 더해 기술적으로 접근할 수 있는가가 들어간다.
 tags: 디지털 전환 / digital transition / デジタル転換 / transition numérique / 정서 / affect / 感情 / affect / 대상 / object / 対象 / objet / 알고리즘 / algorithm / アルゴリズム / algorithme / 플랫폼 / platform / プラットフォーム / plateforme / 아우라 / aura / オーラ / aura / 복제 / reproduction / 複製 / reproduction / 생성 / generation / 生成 / génération / 생성형 인공지능 / generative AI / 生成AI / IA générative / 진정성 / authenticity / 真正性 / authenticité / 고전 / classic / 古典 / classique / 보존 / preservation / 保存 / conservation / 디지털 유산 / digital heritage / デジタル遺産 / patrimoine numérique / 아카이브 / archive / アーカイブ / archive / 주의 / attention / 注意 / attention / 기억 / memory / 記憶 / mémoire / 벤야민 / Benjamin / ベンヤミン / Benjamin
 image: img/01-great-wave.jpg
@@ -23,6 +24,411 @@ image_credit_en: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave
 image_credit_ko: 가쓰시카 호쿠사이, 〈가나가와 해변의 높은 파도 아래〉, 1830~32년경, 목판화. 메트로폴리탄미술관 JP1847, H. O. Havemeyer Collection. 퍼블릭 도메인(CC0). 출처: metmuseum.org/art/collection/search/45434. 듀오톤 처리 .webwobble.
 date: 2026-12-11
 ---
+=== en
+<p class="kw"><span>Keywords</span> digital transition, affect, determinable object, aura, generative AI, attention, digital heritage, classic</p>
+
+## Ⅰ. Introduction
+
+### 1. Problem statement
+
+In November 2025 the music service Deezer received more than 50,000 fully AI-generated tracks a day.[^1] Every note of these tracks came from generative AI, and they made up 34% of the tracks delivered that day, yet they accounted for only about 0.5% of all plays on the service. In a survey announced the same month, 97% of listeners could not tell AI-made tracks from human-made ones.[^1] In April 2026 Deezer said that 44% of newly uploaded tracks were AI tracks.[^2]
+
+In South Korea, the Framework Act on the Development of Artificial Intelligence and Establishment of Trust (hereafter the AI Basic Act) took effect on 22 January 2026. It requires businesses to label generative AI output so that users can recognize it.[^3] Generative AI is software that takes written instructions and makes new images, music and text. The speed of making tracks has risen, but the time people have for listening has not. Works that are harder to tell apart now come with a demand to disclose their origin, and this study starts from that point.
+
+Digital transition is usually described as a change of media. Paper books became e-books, and records became streams. That is not wrong, but it is narrow. As networks, platforms, recommendation algorithms and generative AI spread, the routes by which people meet works, the time they stay with one work, and the way they remember and keep what they have seen have all changed together.
+
+Art experience used to be tied to a particular place and time and to the physical existence of the work. People went to the gallery, bought a book and shelved it, played the same record many times, and in doing so formed a relation of time and space with the work. Now works circulate free of place and original. They can be opened at any moment and copied, and they sit on one screen beside content of an entirely different kind, so appreciation has left the time set aside for it and entered the everyday flow of information consumption.
+
+This study treats the change as a question about the conditions of experience under which art exists. The arrival of new creative tools is only one part of it.
+
+### 2. Research question
+
+The central question is as follows.
+
+> [Question] In an age said to have thinned out affect, is a feeling with a determinable object still possible?
+
+What it means for an object to be determinable is defined in Ⅱ-1. The diagnosis that affect has thinned belongs to writers such as Turkle and Han*, so this study does not prove it and holds it as a working hypothesis. The limits are stated again in Ⅷ.
+
+[*] Turkle and Han are scholars who have criticized relationships in the digital age. Sherry Turkle is a social psychologist at MIT in the United States, and Byung-Chul Han is a Korean-born philosopher working in Germany.
+
+The central question is divided into five sub-questions.
+
+1. How do digital networks and recommendation algorithms intervene in the relation between feeling and object?
+2. Where does the emotional authenticity of a work lie in a creative environment that has moved from reproduction to generation?
+3. How do the AI music disputes of 2025 and 2026 test this question?
+4. What does a work need in order to remain a classic in an environment where records disappear easily?
+5. What can be checked over the coming year to test the interpretation in this study?
+
+### 3. Method and scope
+
+This is a literature study. The relation between feeling and object draws on Sara Ahmed; technological reproduction and aura on Walter Benjamin and on Bechtold and Sprigman; the scarcity of attention on Herbert Simon and Gloria Mark; and digital relationships on Sherry Turkle and Byung-Chul Han. Algorithmic mediation relies on Tarleton Gillespie and Eli Pariser, and generation and creative agency on the work of Oshri Bar-Gil. For preservation and the classic, the study follows the UNESCO (United Nations Educational, Scientific and Cultural Organization) charter, Jeff Rothenberg and Frank Kermode.
+
+On authenticity and recent disputes (Ⅳ-2 and Ⅴ), the study reads five experimental and survey papers on viewers and listeners. It does not treat effect sizes and reports only the direction of each finding. For fact-checking, industry data, reports on legislation and company announcements serve as supplements.
+
+The supporting indicators are three public sources: the revenue breakdown of the International Federation of the Phonographic Industry (IFPI, hereafter IFPI), Gloria Mark's research on how long people stay on a screen, and the 2024 Pew Research Center survey of vanishing web content. They are used only as reference points for trends, and the study does not try to verify its claims with statistics. The art considered is visual art, music, and images and video circulated digitally.
+
+## Ⅱ. Theoretical background
+
+> [Question] What does it mean for a feeling to stay with one object, and what makes that possible?
+
+To answer the question posed in the introduction, the terms feeling, affect and object must be fixed first. This chapter sets those definitions and takes from theory the two conditions under which they are tested, reproduction and attention.
+
+### 1. Named feelings and lasting affect
+
+This study separates emotion from affect. An emotion is a reaction that arises from some occasion and receives a name. Words such as glad or afraid belong here. Affect lasts longer and is closer to the ground from which a person meets the world, and between the two stands an object. When feeling toward one object is repeated and accumulates it becomes attachment, and when attachment lasts it becomes part of affect, as when someone plays a favorite record dozens of times.
+
+Sara Ahmed* did not treat emotion as only a psychological state inside a person. Emotion circulates between bodies and objects, sticks to particular objects as it circulates, and in the end seems to be a quality of that object.[^4] The study takes one thing from Ahmed. To deal with feeling, one must also look at the route by which an object is given and how it circulates.
+
+[*] A cultural theorist who studies how emotions circulate and accumulate in society.
+
+In this study, an object is determinable when three conditions hold.
+
+1. One can point to what the feeling is directed at.
+2. One can go back later to the same thing.
+3. One can know who made it and by what process, that is, its origin.
+
+In an environment flooded with recommendations the first condition wavers, where records vanish the second does, and in a generative AI environment the third. Chapter Ⅲ deals mainly with the first and second, Ⅳ and Ⅴ with the third, and Ⅵ with the second.
+
+### 2. A file worth 69.3 million dollars
+
+Walter Benjamin held that reproduction technology weakens the aura of a work.[^5] Aura is the sense, when standing before a work, that this exists here and now and only once. That sense comes from the history the work has passed through, while reproduction technology lifts a work from its original place and puts it before more people. As access widens, the authority a work carries and the way people receive it also change. Benjamin wrote that the weight of art shifts from the value it had in ritual to the value of being put on show.
+
+<figure class="plate" id="pl1">
+<img src="img/01-printing.jpg" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="Engraving of people setting type and printing paper inside a print shop, around 1600" loading="lazy">
+<figcaption><b>Plate 1</b> Jan Collaert I, "The Invention of Book Printing" from Nova Reperta, ca. 1600, engraving.</figcaption>
+<p class="src">Collection: The Metropolitan Museum of Art, accession no. 34.30(5). Harris Brisbane Dick Fund, 1934. Source: metmuseum.org/art/collection/search/659683. Public domain (CC0, Met Open Access). The print edition converts the original to grayscale.</p>
+</figure>
+
+Nearly ninety years have passed. Copying now costs almost nothing, yet the wish for aura has not faded. Stefan Bechtold* and Christopher Jon Sprigman analyze how aura did not wither after reproduction became common.[^6] They divide the stories that make aura into those that rest on the author, on the place, and on the fact of being the original, and they hold that law and markets make and maintain such stories. This study uses only the point that aura can be newly made. Korean scholarship points the same way. Je Un Park reads aura in an age when algorithms handle reproduction as not vanishing but returning in a spectral form, and holds that responsibility for creation does not gather in one person.[^7]
+
+[*] Bechtold and Sprigman are legal scholars who study copyright and intellectual property.
+
+In March 2021 at Christie's, the digital artist Beeple's Everydays: The First 5000 Days sold for about 69.3 million dollars.[^8] It was an image file that anyone could download and view, but what had a price was the record proving that the file was the original, an NFT (non-fungible token).
+
+<aside class="term"><b>NFT</b> Short for non-fungible token. A record of ownership attached to a file is written in a shared ledger called a blockchain, and that record is what is bought and sold. A file can be copied endlessly, but the owner on record is one person.</aside>
+
+### 3. What runs short when information grows
+
+Herbert A. Simon* wrote in 1971 that when information becomes plentiful, something is consumed by that information. It is the attention of the recipient.[^9] From this diagnosis that abundant information makes attention scarce, the debate on the attention economy began. The attention economy treats human attention as a limited resource and examines the competition to win it.
+
+[*] An economist and cognitive scientist who received the Nobel Prize in Economics in 1978.
+
+<figure class="plate" id="pl2">
+<img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="Oil painting of a woman at a window holding a water pitcher, one hand on the window" loading="lazy">
+<figcaption><b>Plate 2</b> Johannes Vermeer, Young Woman with a Water Pitcher, ca. 1662, oil on canvas.</figcaption>
+<p class="src">Collection: The Metropolitan Museum of Art, accession no. 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. Source: metmuseum.org/art/collection/search/437881. Public domain (CC0, Met Open Access). The print edition converts the original to grayscale.</p>
+</figure>
+
+Art experience also takes attention. The time spent before a work and the number of times one returns are the material of a relation with it. Hartmut Rosa* analyzed modern society in terms of acceleration. When more experience is processed in the same time, less time is left for each experience.[^10] This study takes that as its ground for treating affect together with attention.
+
+[*] A German sociologist who studies the speeding up of modern society.
+
+## Ⅲ. Works inside the screen
+
+> [Question] In an environment where connection and recommendation are routine, what objects does feeling reach?
+
+This chapter examines how the three conditions set in Ⅱ are kept on an actual screen, in the order of connection between people, algorithmic recommendation, and the way a work exists.
+
+### 1. If connections grow, do relationships deepen?
+
+Digital transition has greatly increased the ways people can reach one another. More ways to reach does not mean a deeper relationship.
+
+Sherry Turkle recorded in hundreds of interviews how technology changes intimacy. She observed that a gap can open between being connected by technology and actually being in a relationship.[^11] Byung-Chul Han called the people gathered in digital networks a swarm. It is a group that stays scattered without knowing one another's faces and gathers and disperses quickly only when something stirs a reaction. In his diagnosis, it is strong at reacting at once and spreading information but weak at making a lasting shared experience.[^12]
+
+Their words are circumstances that explain why talk of thinned affect arises. They are not evidence that affect has thinned, so this study holds the idea only as a working hypothesis.
+
+The digital environment offers many places to show feeling. Feeling is carried in posts, comments, images and video, and it swells or fades at once as it receives other people's reactions, so in such a flow feeling can be spent and finished in expression and reaction before it settles on one object.
+
+This cannot be declared inevitable, of course. Digital media keep distant relationships going, gather scattered minorities, and let people record and share personal memory. The thing to ask is in what way connection makes and keeps relationships.
+
+### 2. Taste in an age when streaming is 69%
+
+Advertising, distribution, criticism and institutions affected taste before, but the one who chose a work was mostly the individual. On a platform, a person's searches, viewing, listening and reactions pile up as data, and content is recommended and arranged from that data.
+
+Tarleton Gillespie* pointed out that recommendation and search algorithms judge what counts as relevant information and so set the range of what people see.[^13] Eli Pariser** called the way personalized recommendation keeps users around what they already like a filter bubble.[^14]
+
+[*] An American media scholar.
+
+[**] An American internet activist and writer. His 2011 book The Filter Bubble made the term widely known.
+
+<aside class="term"><b>Filter bubble</b> A phenomenon in which a recommendation algorithm learns a user's past choices and keeps showing similar things, enclosing the user like a bubble. Chances to meet things outside one's taste decrease.</aside>
+
+Music is where this change has gone furthest. Global recorded music revenue in 2025 was 31.7 billion dollars, up 6.4% on the year. Streaming made up 69.6% of it, and paid subscriptions alone 52.4%. There were 837 million paid subscription accounts.[^15] In 2024 streaming was 69.0% and paid subscriptions 51.2% (Figure 1).[^16] A share of revenue is not the same as a route of listening, but it is clear that the main place where music circulates has become a platform that moves by recommendation and playlist.
+
+<figure class="chart" id="fig1">
+<figcaption><b>Figure 1</b> Streaming share of global recorded music revenue (%)</figcaption>
+<div class="bars" role="img" aria-label="All streaming was 69.0% in 2024 and 69.6% in 2025. Paid subscriptions were 51.2% in 2024 and 52.4% in 2025">
+<div class="br"><span class="bl">All 2024</span><span class="bt"><i style="width:69%" title="69.0%"></i></span><b>69.0</b></div>
+<div class="br hi"><span class="bl">All 2025</span><span class="bt"><i style="width:69.6%" title="69.6%"></i></span><b>69.6</b></div>
+<div class="br"><span class="bl">Paid 2024</span><span class="bt"><i style="width:51.2%" title="51.2%"></i></span><b>51.2</b></div>
+<div class="br hi"><span class="bl">Paid 2025</span><span class="bt"><i style="width:52.4%" title="52.4%"></i></span><b>52.4</b></div>
+</div>
+<p class="src">Source: IFPI, Global Music Report 2025 (2024 values) and 2026 (2025 values). All is total streaming including ad-supported; Paid is paid subscription streaming within it. Bar length ends at 100%.[^15][^16]</p>
+</figure>
+
+In such an environment the objects a person meets are not set by that person's choice alone. The route by which a work was found, repeated exposure, other people's judgments and platform recommendation all enter the process in which attachment forms. To explain feeling, one must look not only at the relation between person and object but also at the technical and commercial structure that arranges it.
+
+It is hard to tell whether one came to like a work because of one's relation to it or because the environment was designed to expose it repeatedly. The two can happen together, but in examining the emotional ground of art, the process by which attachment forms must be told apart from the outside structure that enters it.
+
+### 3. Where is the file?
+
+Works in the analog age mostly lived with a physical body. A painting existed as canvas and pigment, music as a record, a book as printed paper. Photography, film and broadcasting were also technologies that copied and spread images, so it is not accurate to explain analog art only through the original, but in the digital environment it is far harder to bind the existence of a work to a physical original.
+
+A digital image is stored as data and copied, and the same file opens in many places at once. Music leaves a particular record and plays on streaming services, and video moves across platforms and devices. A work is experienced as data, screen, playback environment and the access the platform permits, joined together.
+
+So the claim that an object is determinable does not end with being able to point to a work. All three conditions of Ⅱ-1 are needed. One must be able to point to it, to return to it, and to know its origin. Whether attachment can build up to a work in an environment of endless copying and circulation depends on how well these three conditions are kept.
+
+## Ⅳ. After the portrait sold for 432,500 dollars
+
+> [Question] When a work is generated rather than merely reproduced, where do its origin and authenticity remain?
+
+What Ⅲ examined was how works already made are met on a screen. When a work is made without a human hand, the third condition, origin, wavers first, so this chapter puts generative AI at the center.
+
+### 1. Why did Eldagsen refuse the prize?
+
+Photography and film copied the look of reality by machine and spread it. Generative AI makes new images, music and text from the patterns of the data it has learned, so the issue has moved from reproduction to generation.
+
+Creation used to center on a creator observing an object, interpreting experience and realizing it in some medium. With generative AI one need not make each element of expression by hand. One writes the desired result as text, an instruction known as a prompt, then chooses, edits and arranges what comes out to build the work. The creator's role does not vanish, and what changes is the point in the process where judgment sits.
+
+Oshri Bar-Gil continues this change from Benjamin.[^17] The reproduction technology Benjamin treated copied works made with a clear human intention. In works of generative AI, agency is divided among several places. The person who writes the prompt, the algorithm that interprets it, and the people who made the training data all take part. Bar-Gil calls this distributed agency. This study borrows only the point that origin does not gather in one person.
+
+Two cases stand out. Portrait of Edmond de Belamy sold at Christie's in 2018 for 432,500 dollars against an estimate of 7,000 to 10,000 dollars.[^18] It was reported as the first generated image sold as a work in the art market. In the Creative category of the 2023 Sony World Photography Awards, Boris Eldagsen won with an image made by generative AI and then refused the prize. By his account he wanted to test whether photography competitions were ready for such images. The organizers replied that he had confirmed beforehand that the work was an AI co-creation and that the judges knew.[^19] The facts are disputed, but how origin should be disclosed had become a matter of competition rules.
+
+### 2. Can a feeling not lived be real?
+
+The problem of generation leads to the problem of authenticity. If an algorithm can express a feeling the creator never lived through, where does the work's emotional authenticity come from? The question asks us to separate the creator's feeling from the audience's. That a work produces an emotional experience in its audience and that its creator really lived that feeling are different facts. The places where authenticity can lie are divided as in Table 1.
+
+<p class="tcap" id="tab1"><b>Table 1</b> Where authenticity lies and how it changes in a generative environment</p>
+
+| Location | Ground of authenticity | Change in a generative environment |
+|---|---|---|
+| Creator's experience | The feeling the creator actually lived is carried into the work. | Forms of feeling can be made without experience, so the ground weakens. |
+| Form and choice | Judgment about what to treat and how to arrange it | Judgment in choosing, editing and arranging moves to the center of creation. |
+| Audience experience | The real affect the work produces in the audience | Affect can arise regardless of origin, so its weight grows. |
+| Context and record | Information on the making process and historical context | Disclosing whether and how something was generated becomes a condition of trust. |
+
+The importance of audience perception also appears in a Korean survey study. Choi Cheol-young and Jin Mu-wei surveyed adults who had seen digitally made AI artworks and found, by structural equation* modeling, that the more authentic viewers perceived the work to be, the higher their aesthetic judgment and the more positive their attitude of acceptance.[^20] The result shows that authenticity is also something the audience perceives. The author reads this as the place where the audience-experience row and the context-and-record row of Table 1 meet, since what viewers take as grounds for authenticity may depend on information about origin.
+
+[*] A statistical method that estimates, all at once, how several variables influence one another.
+
+It has become hard to measure authenticity by the creator's experience alone. One must also look at what a work treats and what kind of experience it produces in its audience. This study does not ask whether AI can make things better than people. It asks where judgment and responsibility remain in the process. The last row of the table, context and record, returns in Ⅴ.
+
+### 3. Forty-seven seconds on one screen
+
+When the barrier to creative tools drops, more people make their thoughts and feelings into works. More works do not mean more art experience, and the more works are made in bulk and spread fast, the harder it becomes to give one work attention, to interpret it, and to remember it for long.
+
+There is research that measured attention. Gloria Mark has measured how long people stay on one screen while working. The time was about 150 seconds in 2004, about 75 seconds in 2012, and 47 seconds in the 2016 to 2020 studies (Figure 2).[^21] Because it measures screen switching during office work, it cannot be carried over to the appreciation of art as it stands, so this study takes from it only the direction in which the time attention stays on a screen is getting shorter.
+
+<figure class="chart" id="fig2">
+<figcaption><b>Figure 2</b> Average time on one screen (seconds)</figcaption>
+<div class="bars" role="img" aria-label="150 seconds in 2004, 75 seconds in 2012, 47 seconds in 2016 to 2020">
+<div class="br"><span class="bl">2004</span><span class="bt"><i style="width:100%" title="150 s"></i></span><b>150</b></div>
+<div class="br"><span class="bl">2012</span><span class="bt"><i style="width:50%" title="75 s"></i></span><b>75</b></div>
+<div class="br hi"><span class="bl">2016–2020</span><span class="bt"><i style="width:31.3%" title="47 s"></i></span><b>47</b></div>
+</div>
+<p class="src">Source: Gloria Mark, Attention Span (2023) and the author's interviews. Average time on one computer screen during work before moving to another.[^21]</p>
+</figure>
+
+Freedom of expression and the capacity to produce have grown, while the attention each work receives has shrunk. What remains is to choose one among many expressions and keep a long relation with that object, and for that, both finding the object and securing time to stay with it are needed.
+
+## Ⅴ. Fifty thousand tracks a day
+
+> [Question] When tens of thousands of generated tracks pour in each day, what do listeners and institutions try to determine?
+
+### 1. Plays are 1 to 3 percent
+
+This chapter tests the frame set in Ⅳ, that authenticity also lies in context and record, against cases from 2025 and 2026. The place where generative AI tracks piled up fastest is the music service. Deezer has counted uploads of fully AI tracks since January 2025. From 10,000 a day at the first count, they passed 50,000 in November 2025 and made up 34% of tracks received that day.[^1] In April 2026 there were about 75,000 a day, 44% of newly uploaded tracks (Figure 3).[^2]
+
+Plays were different. The share of plays for fully AI tracks was about 0.5% in November 2025 and 1 to 3% in April 2026. Even that was largely fraudulent plays. A fraudulent play is one that inflates the play count by manipulating accounts. Deezer detected up to 70% of AI track plays as fraudulent in November 2025 and 85% in April 2026, and removed them from royalty payments. It also said it leaves tracks marked as AI out of algorithmic recommendations and editorial playlists.[^1][^2]
+
+<figure class="chart" id="fig3">
+<figcaption><b>Figure 3</b> Share of fully AI-generated tracks on Deezer (%)</figcaption>
+<div class="bars" role="img" aria-label="Share of uploads was 34% in November 2025 and 44% in April 2026. Share of plays was about 0.5% in November 2025 and 1 to 3% in April 2026">
+<div class="br"><span class="bl">Uploads 2025.11</span><span class="bt"><i style="width:68%" title="34%"></i></span><b>34</b></div>
+<div class="br hi"><span class="bl">Uploads 2026.4</span><span class="bt"><i style="width:88%" title="44%"></i></span><b>44</b></div>
+<div class="br"><span class="bl">Plays 2025.11</span><span class="bt"><i style="width:1%" title="about 0.5%"></i></span><b>~0.5</b></div>
+<div class="br hi"><span class="bl">Plays 2026.4</span><span class="bt"><i style="width:6%" title="1 to 3%"></i></span><b>1–3</b></div>
+</div>
+<p class="src">Source: Deezer announcement of 12 November 2025 (as reported by Music Business Worldwide) and of 20 April 2026 (as reported by TechCrunch). Uploads are the share of fully AI tracks among tracks delivered in a day; plays are the share of all plays. Bar length ends at 50%, and 1 to 3% is drawn at the upper limit of 3%. Deezer is the party that counted these figures itself.[^1][^2]</p>
+</figure>
+
+Making a track takes almost no time, but listening takes the listener's time, so if tracks overflow and plays do not rise with them, what is blocked is attention. The problem seen in Ⅳ-3 has reappeared on a music service. The share of fraudulent plays points the same way. A kind of track has appeared that piles up play counts with no listener for feeling to reach. This is the author's interpretation, and it rests on the count of one service.
+
+### 2. Ninety-seven percent could not tell
+
+A survey from the same period showed that telling them apart was the problem. Deezer commissioned the polling firm Ipsos to survey 9,000 people in eight countries. In blind listening, 97% of respondents could not tell fully AI tracks from human-made ones. Eighty percent agreed that fully AI tracks should be clearly labeled.[^1] In an experiment with poems, too, AI poems selected by a human could not be told apart reliably.[^22]
+
+The responses converged on labeling and records of origin. Table 2 compares three of them confirmed for 2025 and 2026.
+
+<p class="tcap" id="tab2"><b>Table 2</b> Responses to AI music, 2025 to 2026</p>
+
+| Actor | Time | Content | Relation to the conditions of a determinable object |
+|---|---|---|---|
+| Spotify[^23] | Announced September 2025 | Support for an industry standard (DDEX) for recording AI use in track information, a spam filter, and a ban on voice imitation. More than 75 million spam tracks removed in the past 12 months | Leaves origin in the track information. |
+| Deezer[^1][^2] | Announced November 2025 and April 2026 | Detects fully AI tracks, labels them and removes them from recommendations, and excludes fraudulent plays from payment | Separates origin and reduces exposure. |
+| Korea's AI Basic Act[^3] | In force 22 January 2026 | Deepfake output must be labeled so users can clearly recognize it; non-deepfake output such as webtoons and animation may use invisible watermarks. Applies to businesses, with a fine-free guidance period of at least one year | Requires labeling of origin by law. |
+
+DDEX is a standard format the music industry uses to exchange track information. A deepfake is fake video or audio made to be hard to tell from the real thing. A guidance period is a time in which authorities respond first by advising rather than punishing.
+
+All three responses aim at the third condition of a determinable object, that origin can be known. They fill the last row of Table 1, context and record, with institutions. What a label can tell is origin alone, and it cannot tell whether a track is good or a feeling is real.
+
+The Korean law is new and a guidance period hangs over it, so there is no known data on whether listeners actually meet the label or whether their appreciation changes when they do.
+
+### 3. When told it is AI
+
+Experimental studies have not converged on whether knowing origin changes appreciation.
+
+Kobe Millet and colleagues reported, from four experiments with 1,708 people, that the same work was judged less creative and produced less awe when labeled as AI. The effect was larger among people who believe creativity belongs only to humans. It was a study of visual works, with participants recruited from two Western developed countries.[^24]
+
+Music gave a different result. Suqi Chia and colleagues reported that labeling pop music as AI actually produced higher ratings of positive affect.[^25] The medium, design and nature of the pieces differ, so the two results are hard to set against each other. This study reads only the direction. There is as yet no agreed result on the effect of disclosing origin on appreciation.
+
+Two more strands of research exist. Nils Köbis and Luca Mossink reported, from two experiments with 830 participants, a slight aversion to AI-written poems whether or not people knew the origin.[^22] Rebecca Chamberlain and colleagues confirmed a bias against computer-made art, but reported that the bias reversed when observers could watch robots at work.[^26] In the author's interpretation, these results suggest that stating origin in words and showing the process before one's eyes may have different effects.
+
+### 4. What does origin determine?
+
+Putting the three strands together gives a provisional answer. Listeners can feel without knowing origin, and the survey in which 97% could not tell is the example. If so, it is hard to say that origin is needed for feeling to arise. Yet for feeling to accumulate on an object, one must be able to go back to that object and call it by name. Origin serves here to determine where the feeling stays.
+
+This study goes no further. As the experiments in Ⅴ-3 show, the effect of a label on listeners' attachment is unclear, and the data of this study cannot settle it.
+
+## Ⅵ. Files that will not open, and the classic
+
+> [Question] Can a file that will not open still be called a work, and by what does a classic remain?
+
+Ⅴ dealt with whether origin can be known. Even when origin is known, a work that will not open cannot be visited again, so this chapter looks at the second condition.
+
+### 1. Thirty-eight percent of 2013's web pages
+
+To discuss the persistence of art, one must begin with how works are preserved. Traditional works persisted by preserving the physical original and its materials. Digital works depend on file formats, software, hardware, operating systems, platforms and network environments. Even if the file remains, once the environment that runs or plays it disappears, it is practically unviewable.
+
+Jeff Rothenberg pointed to this problem early. Before the medium decays, the software and hardware that can read a digital document may be gone first.[^27] UNESCO defined knowledge and expressions created digitally or converted into digital form as digital heritage. The charter states that such resources disappear easily and must therefore be preserved systematically.[^28]
+
+There is data on the scale of loss. The Pew Research Center reopened in October 2023 a sample of web pages collected each year from 2013 to 2023. Of the 2013 pages, 38% were no longer accessible (Figure 4). Of the 2023 pages, 8% had already vanished, and in the same survey 54% of Wikipedia articles, 23% of news-site pages and 21% of government-site pages contained at least one broken link (Figure 5). About 18% of tweets, three months after posting, were no longer publicly visible.[^29]
+
+<figure class="chart" id="fig4">
+<figcaption><b>Figure 4</b> Share of web pages by collection year no longer accessible in October 2023 (%)</figcaption>
+<div class="bars" role="img" aria-label="38% of 2013 pages, about 20% of 2021 pages, 8% of 2023 pages">
+<div class="br hi"><span class="bl">2013 pages</span><span class="bt"><i style="width:76%" title="38%"></i></span><b>38</b></div>
+<div class="br"><span class="bl">2021 pages</span><span class="bt"><i style="width:40%" title="about 20%"></i></span><b>~20</b></div>
+<div class="br"><span class="bl">2023 pages</span><span class="bt"><i style="width:16%" title="8%"></i></span><b>8</b></div>
+</div>
+<p class="src">Source: Pew Research Center, When Online Content Disappears (2024). Only the years for which the report gives figures are shown. The 2021 value follows the report's "about one in five." Bar length ends at 50%.[^29]</p>
+</figure>
+
+<figure class="chart" id="fig5">
+<figcaption><b>Figure 5</b> Share of pages with at least one broken link (%)</figcaption>
+<div class="bars" role="img" aria-label="54% of Wikipedia pages, 23% of news-site pages, 21% of government-site pages">
+<div class="br hi"><span class="bl">Wikipedia pages</span><span class="bt"><i style="width:54%" title="54%"></i></span><b>54</b></div>
+<div class="br"><span class="bl">News-site pages</span><span class="bt"><i style="width:23%" title="23%"></i></span><b>23</b></div>
+<div class="br"><span class="bl">Government-site pages</span><span class="bt"><i style="width:21%" title="21%"></i></span><b>21</b></div>
+</div>
+<p class="src">Source: Pew Research Center, When Online Content Disappears (2024). For Wikipedia, broken links in references; the report's summary gives 54% and its text 53%, and the summary value is used. Bar length ends at 100%.[^29]</p>
+</figure>
+
+The same happened in art. Many of the animations, games and interactive works on the web in the 2000s were made with Adobe's Flash. When Adobe ended support for Flash at the end of 2020, these works would no longer open in ordinary browsers. In November 2020 the Internet Archive added the emulator Ruffle and made some of them viewable again. An emulator is a program that runs old software in a new environment. The Flash items then uploaded numbered a little over 1,000, and the Archive said compatibility fell short of 100%.[^30] The files remained, but the conditions for experiencing the works came back only through extra effort.
+
+A classic of the digital age cannot last on aesthetic value alone. It needs a technical and institutional base that lets the work be played, reached and brought back close to the original experience. The second condition of Ⅱ-1, that one can go back to it, becomes here a technical problem.
+
+### 2. A classic remains in three layers
+
+Frank Kermode described a classic as a work that accepts new interpretations as ages change. It does not stay tied to one fixed meaning, and survives by being read differently in each age.[^31] This view can be used in the digital age too, but for a digital work to be read anew it must first open.
+
+Platforms widen access to works but differ in nature from public archives that guarantee long-term survival. A work with high view counts on one platform can become hard to open when the platform's policy or service changes. A work consumed by a small audience can also gain lasting cultural value through record, preservation, criticism and reinterpretation. The formation of a classic in the digital age can be examined in the three layers of Table 3.
+
+<p class="tcap" id="tab3"><b>Table 3</b> Three layers of the classic in the digital age</p>
+
+| Layer | Core condition | Main issue |
+|---|---|---|
+| Aesthetic persistence | Distinct form and openness to interpretation | Does it keep yielding new meaning over time? |
+| Social persistence | Repeated reception and cultural memory | Is it passed on to the next generation of audiences? |
+| Technical persistence | Records, preservation and access environment | Can it still be experienced after technology changes? |
+
+Take Flash works as a test of the three layers. Technical persistence was cut in 2020, and aesthetic and social persistence differed by work, but one thing can be read. That the Archive and emulator developers took up restoration means there were people who remembered those works and wanted to see them again. Social persistence became the motive that revived technical persistence. The reverse direction is not confirmed. Without an emulator, it is unknown how much social memory would have remained. A single case cannot yield a general law, but one can set up the hypothesis that a break in one layer affects the persistence of another.
+
+Digital technology speeds up the birth of classics and makes their persistence unstable. Works spread fast and are forgotten fast, and even when copying and preservation seem easier, risks follow from obsolete file formats, closed platforms and lost data. The classic of the digital age must be redefined by adding technical preservability to aesthetic value and historical reception.
+
+## Ⅶ. The coming year
+
+> [Question] When the guidance period ends and AI tracks increase further, how will the problems of labeling and attention unfold?
+
+What has been described so far has already happened. This chapter sets out, with conditions attached, what can be checked within the coming year from the same data. A forecast is a testable hypothesis, so the conditions under which it would be wrong are stated with it.
+
+### 1. Does the label reach listeners?
+
+Fines under Korea's AI Basic Act follow a guidance period of at least one year, so the shape of enforcement will appear no sooner than 22 January 2027.[^3] Spotify opened a beta of AI credits on 16 April 2026. The label appears in track information only when an artist has voluntarily disclosed it through a record label or distributor.[^32] As label data accumulates, the divided experimental results of Ⅴ-3 can be tested again in real listening environments. The key indicator is whether listeners who saw a label go back to the same track. If labels cannot change return visits, this study's reading gains force that a label stops at determining origin and does not reach attachment.
+
+### 2. Share of uploads and share of plays
+
+Deezer's share of uploads rose from 34% to 44% in five months.[^1][^2] Whether the trend continues will be shown by Deezer's next announcement. There are two cases. If uploads keep rising while the share of plays stays at 1 to 3%, what is blocked is attention, as Ⅴ-1 reads it. If the share of plays rises noticeably, the problem of oversupply moves to the listening stage, and human-made and AI tracks compete for the same attention. Then which side a recommendation shows governs the first condition of a determinable object. Deezer is removing tracks marked as AI from recommendations,[^2] so whether that policy holds is also a variable.
+
+### 3. The lifespan of origin records
+
+If records of origin stay in a platform's track information, they can disappear along with the platform when it closes or changes policy. The finding that 38% of web pages vanished in ten years is evidence for gauging that possibility.[^29] The author's reading is that determining origin by labels depends on the second condition, that one can go back to the work. The indicator is whether a way is found to preserve origin records outside the platform.
+
+<p class="tcap" id="tab4"><b>Table 4</b> Forecasts for the coming year and conditions for testing them</p>
+
+| Forecast | Basis | What to check | Condition under which it is wrong |
+|---|---|---|---|
+| Labels determine origin but do not change attachment | Guidance period of at least one year; Spotify's label beta | How the law is enforced after 22 January 2027; return visits by listeners who saw a label | Return visits change markedly after a label is seen |
+| The share of plays stays far below the share of uploads | Uploads from 34% to 44%; plays 1 to 3% | Deezer's next announcement | The share of plays rises at about the same pace as uploads |
+| Preservation of origin records becomes a new issue | 38% of web pages lost | Emergence of preservation outside platforms | External preservation of origin records takes hold |
+
+## Ⅷ. Conclusion and limits
+
+> [Question] How far has this study answered the question it began with?
+
+This study examined digital transition as a structural change that runs through how feeling arises and objects exist, how art is produced and received, and how works are preserved and handed down. The results are five.
+
+First, the emotional problem of the digital age arises less from a shortage of feeling than from the difficulty of keeping a relation between feeling and object going. More connection and expression do not bring a deeper relationship. Mark's measurement points the same way, but it is only a supporting indicator that measures screen switching at work.
+
+Second, the way works exist has changed. A work leaves its physical original and exists in the form of data and screen, and platforms and algorithms enter the process by which a person finds an object. That 69.6% of recorded music revenue comes from streaming shows that this mediation is already a basic condition.[^15]
+
+Third, generative AI rewrites the concept of the creative subject. If works that arouse emotional experience in an audience can be made without the creator's own experience, authenticity cannot be ascribed to the creator's actual feeling alone. It is divided among judgment in form and choice, the audience's experience, and context and record.
+
+Fourth, AI music in 2025 and 2026 was a case that tested this frame. Uploaded tracks surged while plays stayed low, listeners could not tell the difference, and businesses and the law answered with labels and records of origin. Origin was a condition for determining the object where feeling stays, and feeling did not need origin in order to arise. There is no agreed result on the effect of labels on appreciation.
+
+Fifth, a classic of the digital age needs technical persistence in addition to aesthetic and social persistence. The finding that 38% of 2013 web pages were gone in ten years, and the case of Flash, show that easier copying has not made preservation easier.[^29]
+
+The forecasts for the coming year (Ⅶ) can be tested in three ways: the return visits of listeners who saw a label, the trend in the share of plays, and the external preservation of origin records (Table 4). If any one of them fails, the interpretation in this study must be revised.
+
+What remains for the artist of the digital age is to choose one object among many expressions, to live through the relation with it fully, and to organize it in one's own form. If such a work can start a new experience in the next generation beyond the technology and fashion of its day, a classic can still be born in the digital age.
+
+This study has limits. First, the premise that affect has thinned is a working hypothesis borrowed from the diagnoses of Turkle and Han and has not been proved. Second, the supporting indicators measure music industry revenue, screen switching at work, and the accessibility of web pages, so they do not measure art appreciation directly. Third, Deezer's figures were counted and published by a single service and cannot be generalized to other services. Fourth, the experiments on the effect of labels differ in medium and design and could not be combined, and this study read only the direction of their conclusions. Fifth, Korea's AI Basic Act is in its early stage and under a guidance period, so it is too soon to judge its effect. Sixth, a single case of Flash cannot generalize the relation among the three layers. Later research should directly measure the time spent with one work and the frequency of return visits in exhibitions, streaming and social media, track listeners' return visits and attachment by whether a label was shown, and survey the state of preservation of digital works institution by institution.
+
+## References
+
+1. Deezer and Ipsos. Announcement of fully AI-generated track uploads and listener survey, 12 November 2025. Cited from Music Business Worldwide, "50,000 AI tracks flood Deezer daily as study shows 97% of listeners can't tell the difference between human-made vs fully AI-generated music."
+2. Malik, Aisha. "Deezer says 44% of songs uploaded to its platform daily are AI-generated." TechCrunch, 20 April 2026.
+3. Republic of Korea Policy Briefing (korea.kr). Policy news on the entry into force of the AI Basic Act, January 2026.
+4. Ahmed, Sara. *The Cultural Politics of Emotion*. Edinburgh University Press, 2004.
+5. Benjamin, Walter. "The Work of Art in the Age of Its Technological Reproducibility" (1935–1936). Korean edition in *Selected Writings of Walter Benjamin 2*, trans. Choi Seong-man, Gil Publishers, 2007.
+6. Bechtold, Stefan, and Christopher Jon Sprigman. "Intellectual Property and the Manufacture of Aura." *Harvard Journal of Law & Technology* 36(2), 2023, pp. 291–358.
+7. Park, Je Un. "The Debate over 'Distributed Copyright' in the Age of Algorithmic Reproduction after Postproduction: Centered on Spectral Aura and Posthuman Ethics." *CONTENTS PLUS* 23(5), Korean Society of Imaging, 2025, pp. 5–22. In Korean.
+8. AFP. "Art world rocked as digital 'NFT' work fetches $69.3 mn." March 2021.
+9. Simon, Herbert A. "Designing Organizations for an Information-Rich World." In M. Greenberger (ed.), *Computers, Communications, and the Public Interest*. Johns Hopkins Press, 1971, pp. 37–72.
+10. Rosa, Hartmut. *Social Acceleration: A New Theory of Modernity*. Columbia University Press, 2013. German edition 2005.
+11. Turkle, Sherry. *Alone Together: Why We Expect More from Technology and Less from Each Other*. Basic Books, 2011.
+12. Han, Byung-Chul. *Im Schwarm: Ansichten des Digitalen*. Matthes & Seitz, 2013. English edition *In the Swarm: Digital Prospects*, MIT Press, 2017.
+13. Gillespie, Tarleton. "The Relevance of Algorithms." In T. Gillespie, P. J. Boczkowski and K. A. Foot (eds.), *Media Technologies: Essays on Communication, Materiality, and Society*. MIT Press, 2014, pp. 167–194.
+14. Pariser, Eli. *The Filter Bubble: What the Internet Is Hiding from You*. Penguin Press, 2011.
+15. IFPI. *Global Music Report 2026*. 18 March 2026.
+16. IFPI. *Global Music Report 2025*. 2025. 2024 values cited from Music Business Worldwide, "11 quick (and important) takeaways from IFPI's Global Music Report 2025."
+17. Bar-Gil, Oshri. "The transformation of artistic creation: from Benjamin's reproduction to AI generation." *AI & Society* 40(8), 2025, pp. 6439–6453. doi:10.1007/s00146-025-02432-5
+18. Artnet News. "The First AI-Generated Portrait Ever Sold at Auction Shatters Expectations, Fetching $432,500—43 Times Its Estimate." 2018.
+19. Seymour, Tom. "The camera never lies? Creator of AI image rejects prestigious photo award." The Art Newspaper, 18 April 2023.
+20. Choi Cheol-young and Jin Mu-wei. "The Impact of the Effect of Viewers' Perception of Authenticity on AI Generation Digital Artworks on Aesthetic Judgment and Acceptance Attitudes." *Journal of Contents and Industry* 7(6), 2025, pp. 233–237. In Korean.
+21. Mark, Gloria. *Attention Span: A Groundbreaking Way to Restore Balance, Happiness and Productivity*. Hanover Square Press, 2023.
+22. Köbis, Nils, and Luca D. Mossink. "Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry." *Computers in Human Behavior* 114, 2021, 106553. doi:10.1016/j.chb.2020.106553
+23. Spotify. Spotify Newsroom, announcement of AI protections, 25 September 2025.
+24. Millet, Kobe, Florian Buehler, Guanzhong Du, and Michail D. Kokkoris. "Defending humankind: Anthropocentric bias in the appreciation of AI art." *Computers in Human Behavior* 143, 2023, 107707. doi:10.1016/j.chb.2023.107707
+25. Chia, Suqi, Andree Hartanto, and Eddie M. W. Tong. "Do listeners devalue AI-generated pop music? Exploring negative biases in listeners' responses to AI-labelled vs human-labelled pop music." *Computers in Human Behavior: Artificial Humans* 6, 2025, 100217. doi:10.1016/j.chbah.2025.100217
+26. Chamberlain, Rebecca, Caitlin Mullin, Bram Scheerlinck, and Johan Wagemans. "Putting the art in artificial: Aesthetic responses to computer-generated art." *Psychology of Aesthetics, Creativity, and the Arts* 12(2), 2018, pp. 177–192. doi:10.1037/aca0000136
+27. Rothenberg, Jeff. "Ensuring the Longevity of Digital Documents." *Scientific American* 272(1), 1995, pp. 42–47.
+28. UNESCO. *Charter on the Preservation of Digital Heritage*. 2003.
+29. Pew Research Center. "When Online Content Disappears." 17 May 2024.
+30. Scott, Jason. "Flash Animations Live Forever at the Internet Archive." Internet Archive Blog, 19 November 2020.
+31. Kermode, Frank. *The Classic: Literary Images of Permanence and Change*. Faber and Faber, 1975.
+32. Music Business Worldwide. "Spotify to show AI tags in Song Credits, where artists have chosen to disclose through their label or distributor." April 2026.
+
 === ko
 <p class="kw"><span>주제어</span> 디지털 전환, 정서, 대상 확정 가능성, 아우라, 생성형 인공지능, 주의, 디지털 유산, 고전</p>
 
