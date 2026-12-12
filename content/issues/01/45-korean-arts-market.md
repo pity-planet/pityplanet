@@ -183,7 +183,7 @@ date: 2026-12-12
 
 [**] 비교하는 기준 시점의 값이 유난히 커서 변화가 크게 보이는 현상이다.
 
-두 번의 전환을 보면 분기 숫자 하나로 추세를 말하기 어렵다. 수도권 비중은 2025년 3분기에 76.3%였다가 2026년 3분기에 83.8%가 된다(2026년 3분기 비중 83.8%와 증가분 7.5%포인트에서 필자가 거슬러 계산한 값이다). 한 분기에 7.5%포인트가 움직이는 시장은 소수 대형 공연의 유무가 지역 숫자를 정하는 시장이다.
+두 번의 전환을 보면 분기 숫자 하나로 추세를 말하기 어렵다. 수도권 비중은 2026년 3분기에 83.8%로, 한 해 앞선 같은 분기보다 7.5%포인트 높다. 한 분기에 7.5%포인트가 움직이는 시장은 소수 대형 공연의 유무가 지역 숫자를 정하는 시장이다.
 
 증가분이 대형 공연과 대중예술에 몰렸다면 그 공연이 열린 곳도 함께 보아야 한다. 다음 장은 판매액을 지역으로 나눈다.
 
@@ -546,7 +546,7 @@ date: 2026-12-12
 
 ### 2. 읽을 때 조심할 것
 
-판매액의 증가를 관객의 증가로 읽으면 틀린다. 2025년 증가의 약 40%는 단가에서 나왔고 뮤지컬 관람률은 내려갔다. 분기 숫자 하나로 추세를 말하는 것도 위험하다. 수도권 비중은 2025년 3분기 76.3%에서 2026년 3분기 83.8%가 되었다. 정의가 다른 숫자는 합쳐서도 안 된다. 공연 티켓 판매액과 공연예술 실태조사의 시장 규모는 같은 해에도 값이 다르다. 광주를 전국과 비교할 때 인구는 2025년 5월이고 전국 인구는 같은 해 말이라는 점도 감안해야 한다. 광주 장르별 단가를 해석한 대목은 추정이다.
+판매액의 증가를 관객의 증가로 읽으면 틀린다. 2025년 증가의 약 40%는 단가에서 나왔고 뮤지컬 관람률은 내려갔다. 분기 숫자 하나로 추세를 말하는 것도 위험하다. 수도권 비중은 2026년 3분기에 83.8%로 한 해 전 같은 분기보다 7.5%포인트 높아졌다. 정의가 다른 숫자는 합쳐서도 안 된다. 공연 티켓 판매액과 공연예술 실태조사의 시장 규모는 같은 해에도 값이 다르다. 광주를 전국과 비교할 때 인구는 2025년 5월이고 전국 인구는 같은 해 말이라는 점도 감안해야 한다. 광주 장르별 단가를 해석한 대목은 추정이다.
 
 ### 3. 필자의 제안
 
@@ -583,6 +583,8 @@ date: 2026-12-12
 이 다섯 지표는 서로 다른 해에 나온다. 그래서 한 해의 숫자 하나로 시장 전체를 판정하기 어렵고, 같은 질문을 여러 해에 걸쳐 되풀이해서 묻는 쪽이 낫다. 결론은 그 질문들을 정리한 것이다.
 
 ## Ⅻ. 결론과 한계
+
+> [질문] 2025~2026년의 숫자는 커진 몫이 어디에 쌓였다고 말하는가, 이 연구는 어디까지 말할 수 있는가?
 
 이 연구는 2025~2026년 한국 문화예술 시장의 공연, 미술, 영화, 독서, 음악과 예술인 소득을 원자료와 공개 보고로 나란히 놓고, 커진 몫이 어디에 쌓였는지 확인했다. 결과는 다섯 가지다.
 
@@ -795,7 +797,7 @@ The third-quarter drop was largest outside the capital. Sales in the capital are
 
 [*] A production made in Korea after buying the performance rights to an overseas original.
 
-What the two turns show is that one quarterly figure cannot carry a trend. The capital area's share was 76.3% in the third quarter of 2025 and 83.8% in the third quarter of 2026 (the earlier value is worked back from the reported 7.5-point increase). A market whose share moves 7.5 points in a quarter is one where the presence or absence of a few large shows sets the regional number.
+What the two turns show is that one quarterly figure cannot carry a trend. The capital area's share was 83.8% in the third quarter of 2026, 7.5 points above the same quarter a year earlier. A market whose share moves 7.5 points in a quarter is one where the presence or absence of a few large shows sets the regional number.
 
 If the increase gathered in large productions and popular entertainment, the places where they were staged must be read too. The next chapter divides sales by region.
 
@@ -1146,7 +1148,7 @@ It can be called the Korean form of the winner-take-most structure Rosen describ
 
 ### 2. Cautions in reading
 
-Reading a rise in sales as a rise in audience is wrong. About 40% of the 2025 increase came from price, and the musical attendance rate fell. Reading a trend from one quarterly figure is wrong. The capital-area share went from 76.3% in the third quarter of 2025 to 83.8% in 2026. So is adding up figures with different definitions: KOPIS ticket sales and the Performing Arts Survey's market size differ even for the same year. In comparing Gwangju with the nation, the city's population is for May 2025 and the national one for the end of that year. The reading of Gwangju's price by genre is an inference.
+Reading a rise in sales as a rise in audience is wrong. About 40% of the 2025 increase came from price, and the musical attendance rate fell. Reading a trend from one quarterly figure is wrong. The capital-area share in the third quarter of 2026 was 83.8%, 7.5 points above the same quarter a year earlier. So is adding up figures with different definitions: KOPIS ticket sales and the Performing Arts Survey's market size differ even for the same year. In comparing Gwangju with the nation, the city's population is for May 2025 and the national one for the end of that year. The reading of Gwangju's price by genre is an inference.
 
 ### 3. The author's proposals
 
@@ -1183,6 +1185,8 @@ The last is artists' income. The current survey reports 2023 income in 2025, so 
 These five indicators appear in different years. A single number from one year cannot judge the whole market, so it is better to ask the same questions again over several years. The conclusion sets those questions in order.
 
 ## Ⅻ. Conclusion and limits
+
+> [Question] Where do the figures of 2025 and 2026 say the larger share has settled, and how far can this study go in saying so?
 
 This study put side by side the original data and public reports on performance, art, film, reading, music and artists' income in Korea's 2025 and 2026 arts market, and checked where the larger share settled. It has five results.
 
