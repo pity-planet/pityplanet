@@ -408,12 +408,20 @@ def page_archive(issues, B='../'):
     return fix(h + body, B)
 
 
+def printlink(issue, B):
+    # print edition PDF (built by print.py); linked only when the file exists in the repo
+    n = issue['num']
+    if not os.path.exists(os.path.join(ROOT, 'print', f'webwobble-{n}.pdf')): return ''
+    return (f'<p class="printlink"><a href="{B}print/webwobble-{n}.pdf">{bi("Print edition (PDF)", "인쇄판 PDF")}</a>'
+            f'<span>{bi("The issue as it goes to paper: 210 × 275 mm, trim size.", "종이로 묶는 1호를 판형 그대로 읽는다. 210 × 275mm, 재단 크기.")}</span></p>')
+
+
 def page_issue(issue, B='../../'):
     fm = issue['fm']
     h = head(B, g(fm, 'title', 'en'), g(fm, 'title', 'ko'), g(fm, 'desc', 'en') or g(fm, 'lede', 'en'), g(fm, 'desc', 'ko') or g(fm, 'lede', 'ko'))
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
     body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
-<p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p></div></section>
+<p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>{printlink(issue, B)}</div></section>
 <section class="sec"><div class="in">{rows(issue, '')}</div></section></main>{foot(B)}'''
     return fix(h + body, B)
 

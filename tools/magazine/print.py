@@ -532,14 +532,25 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
     for pg in r.pages: w.add_page(pg)
     if len(w.pages) % 2:  # back cover must fall on an even page: blank leaf before it
         w.insert_blank_page(width=w.pages[0].mediabox.width, height=w.pages[0].mediabox.height, index=len(w.pages) - 1)
-    if logo_pdf and body_pages:  # running-head logo, stamped as vector on every body page
-        from pypdf import Transformation
+    if logo_pdf and body_pages:  # running-head logo: one shared vector form, placed on every body page
+        from pypdf.generic import ArrayObject, DecodedStreamObject, DictionaryObject, FloatObject, NameObject
+        lp = PdfReader(logo_pdf).pages[0]
+        form = DecodedStreamObject(); form.set_data(lp.get_contents().get_data())
+        form[NameObject('/Type')] = NameObject('/XObject'); form[NameObject('/Subtype')] = NameObject('/Form')
+        form[NameObject('/BBox')] = ArrayObject([FloatObject(0), FloatObject(0), FloatObject(float(lp.mediabox.width)), FloatObject(float(lp.mediabox.height))])
+        form[NameObject('/Resources')] = lp['/Resources'].clone(w)
+        fref = w._add_object(form)
         for pn in body_pages:
             pg = w.pages[pn - 1]
-            lg = PdfReader(logo_pdf).pages[0]
-            x = (44 if pn % 2 == 0 else 22) * MM  # left edge of the text block (2-colour system margins)
-            y = float(pg.mediabox.top) - 24 * MM
-            pg.merge_transformed_page(lg, Transformation().translate(x, y))
+            res = pg['/Resources'].get_object()
+            if '/XObject' not in res: res[NameObject('/XObject')] = DictionaryObject()
+            res['/XObject'].get_object()[NameObject('/WWLogo')] = fref
+            x = (21 if pn % 2 == 0 else 27) * MM; y = float(pg.mediabox.top) - 21 * MM
+            st = DecodedStreamObject(); st.set_data(f'q 1 0 0 1 {x:.2f} {y:.2f} cm /WWLogo Do Q'.encode())
+            old = pg.raw_get('/Contents')
+            arr = ArrayObject(list(old.get_object())) if isinstance(old.get_object(), ArrayObject) else ArrayObject([old])
+            arr.append(w._add_object(st))
+            pg[NameObject('/Contents')] = arr
     d = BLEED * MM
     for pg in w.pages:
         mb = pg.mediabox
@@ -548,7 +559,33 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
         pg.trimbox = RectangleObject([x0 + d, y0 + d, x1 - d, y1 - d])
     w.add_metadata({'/Title': title, '/Author': '.webwobble', '/Creator': 'tools/magazine/print.py', '/Producer': '.webwobble',
                     '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
+    w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    for pg in w.pages: pg.compress_content_streams()
     with open(pdf_out, 'wb') as f: w.write(f)
+    marks_out = pdf_out.replace('.pdf', '-marks.pdf')
+    from pypdf import PageObject, Transformation
+    from pypdf.generic import DecodedStreamObject, NameObject
+    m = 14 * MM; g0 = 4 * MM; ln = 6 * MM
+    wm = PdfWriter(); rm = PdfReader(pdf_out)
+    for pg in rm.pages:
+        W, H = float(pg.mediabox.width), float(pg.mediabox.height)
+        np_ = PageObject.create_blank_page(width=W + 2 * m, height=H + 2 * m)
+        np_.merge_transformed_page(pg, Transformation().translate(m, m))
+        t0, t1 = m + d, m + W - d; u0, u1 = m + d, m + H - d
+        cmds = ['0.3 w 0 0 0 1 K']  # registration-black cut marks (CMYK K=1)
+        for tx in (t0, t1):
+            for ty in (u0, u1):
+                sx = -1 if tx == t0 else 1; sy = -1 if ty == u0 else 1
+                cmds.append(f'{tx + sx * g0:.2f} {ty:.2f} m {tx + sx * (g0 + ln):.2f} {ty:.2f} l S')
+                cmds.append(f'{tx:.2f} {ty + sy * g0:.2f} m {tx:.2f} {ty + sy * (g0 + ln):.2f} l S')
+        mk = PageObject.create_blank_page(width=W + 2 * m, height=H + 2 * m)
+        st = DecodedStreamObject(); st.set_data(' '.join(cmds).encode())
+        mk[NameObject('/Contents')] = wm._add_object(st)
+        np_.merge_page(mk)
+        wm.add_page(np_)
+    wm.add_metadata({'/Title': title + ' (crop marks)', '/Author': '.webwobble', '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
+    wm.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    with open(marks_out, 'wb') as f: wm.write(f)
     s = PdfWriter()
     r2 = PdfReader(pdf_out)
     for pg in r2.pages:
@@ -590,6 +627,8 @@ def main():
         open(os.path.join(work, 'logo_head.html'), 'w').write('<style>@page{size:34mm 5mm;margin:0}body{margin:0}img{display:block;width:34mm}</style><img src="logo_color.svg">')
         render_file(work, 'logo_head.html', lp)
         finish(tmp, os.path.join(OUT, f'webwobble-{num}.pdf'), os.path.join(OUT, f'webwobble-{num}-screen.pdf'), f'.webwobble {num}호', body, lp)
+        mk = os.path.join(OUT, f'webwobble-{num}-marks.pdf')
+        if not os.environ.get('WW_MARKS') and os.path.exists(mk): os.remove(mk)  # crop-mark file only on request (large)
         print('wrote', os.path.join(OUT, f'webwobble-{num}.pdf'))
     finally:
         if not os.environ.get('WW_KEEP'): shutil.rmtree(work, ignore_errors=True)

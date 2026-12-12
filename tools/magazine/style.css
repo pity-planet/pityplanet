@@ -369,3 +369,8 @@ html[data-fs=l][lang=en] .art-text{font-size:22px}
 .art-text figure.pull{margin:0 0 2.2em;padding:18px 0 14px;border-top:2px solid var(--k);border-bottom:1px solid var(--k)}
 .art-text figure.pull blockquote{margin:0;padding:0;border:0;font-family:'MagPx','MagKR',sans-serif;font-size:20px;line-height:1.55;font-weight:700}
 .art-text figure.pull figcaption{margin-top:10px;font-family:'MagPx','MagKR',sans-serif;font-size:12px;color:var(--m)}
+
+/* print edition link on issue page */
+.printlink{margin:22px 0 0;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;font-family:'MagPx','MagKR',sans-serif;font-size:13px}
+.printlink a{color:inherit;border-bottom:2px solid currentColor;padding-bottom:1px;font-weight:700;text-decoration:none}
+.printlink span{opacity:.85;font-size:12px}
