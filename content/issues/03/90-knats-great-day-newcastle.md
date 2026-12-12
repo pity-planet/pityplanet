@@ -12,6 +12,9 @@ kind: review
 topic: 소개
 category_ko: 소개
 category_en: Reviews
+category_ko: 소개
+category_en: Reviews
+category: play
 order: 3
 author: 에디터 @yhk
 summary_ko: 영국 뉴캐슬의 재즈 팀 냇츠가 2026년 5월 1일에 낸 두 번째 앨범 〈A Great Day in Newcastle〉을 읽는다. 앨범은 아홉 곡이고 게오르디 그립이 프로듀서를 맡았으며, 시인 쿠퍼 롭슨의 낭독이 앨범 곳곳에 들어간다. 글은 팀이 만들어진 경위, 낭독 시가 들어와 곡의 짜임이 바뀐 과정, 아홉 곡의 구성과 쓰인 악기, 메시앙의 선법을 쓴 〈Wor Jackie〉, 평단의 엇갈린 반응을 차례로 따진다. 음악 구조는 공개된 크레디트와 곡 길이, 연주자와 평자의 발언에서 확인되는 만큼만 적었다.

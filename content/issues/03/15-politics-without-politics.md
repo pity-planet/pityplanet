@@ -12,6 +12,9 @@ kind: article
 topic: 철학
 category_ko: 철학
 category_en: Philosophy
+category_ko: 철학
+category_en: Philosophy
+category: think
 order: 2
 author: 에디터 @yhk
 draft: true
