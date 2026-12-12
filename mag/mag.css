@@ -435,6 +435,10 @@ sup.fn a[aria-expanded=true]{background:#FF3D00;color:#fff}
 }
 @media (max-width:560px){ .art-text .chart .wwc svg{min-width:0} }
 
+.cl{font-family:'MagPx',Galmuri11,monospace;font-weight:700;letter-spacing:0}
+.cl i{color:#FF3D00;font-style:normal}
+.cat-h small,.catchip small{font:400 .72em/1 'MagKR',sans-serif;margin-left:.7em;color:#555}
+.catchip{margin:0 0 .6rem;font-size:1.05rem}
 .art-text blockquote:not(.rq){border-top:1px solid #999;border-bottom:0;font-weight:500}
 .art-text blockquote:not(.rq)::before{content:"C";color:#999}
 .art-text blockquote.rq{border-top:2px solid var(--a);border-bottom:1px solid var(--k)}
