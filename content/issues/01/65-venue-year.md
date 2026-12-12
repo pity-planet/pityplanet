@@ -12,7 +12,7 @@ kind: note
 topic: 문화
 category_ko: 문화
 category_en: Culture
-order: 5
+order: 7
 author: 에디터 @yhk
 summary_ko: 광주예술의전당이 2025년 누리집 공연일정에 올린 공연 249건을 구분, 장소, 가격으로 세었다. 대관이 138건(55.4%), 시립예술단이 78건(31.3%), 극장이 직접 기획한 공연이 33건(13.3%)이다. 시립예술단의 찾아가는 공연 29건을 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 기획이 14.2%다. 대관의 49.3%는 값을 받지 않았고, 가격이 적힌 유료 대관 66건 가운데 23건은 가장 비싼 표가 10만 원 이상이었다. 최고가의 중앙값은 시립예술단 2만 원, 기획 3만 원, 대관 6만 500원이다. 극장은 2025년 8월에 2026년부터 공연의 절반 이상을 자체 기획으로 올리겠다고 밝혔는데, 2025년 목록에서 기획은 13.3%였고 시립예술단까지 합쳐도 44.6%였다. 대관 사용료는 한 번에 대극장 최대 21만 원, 소극장 최대 9만 원이다. 집계 범위는 극장 누리집의 공개 일정이며 건수는 회차나 관객 수가 아니다.
 summary_en: We counted the 249 programs that Gwangju Arts Center listed on its website schedule for 2025, by category, place and price. Rentals were 138 (55.4%), programs by the city's resident ensembles 78 (31.3%), and programs the venue planned itself 33 (13.3%). Leaving out 29 outreach performances by the ensembles, the 218 stagings inside the main and small halls were 63.3% rentals and 14.2% the venue's own programs. Of the rentals, 49.3% charged nothing, and of the 66 paid rentals with a stated price, 23 had a top ticket of 100,000 won or more. The median top ticket was 20,000 won for the ensembles, 30,000 for the venue's own programs and 60,500 for rentals. In August 2025 the venue said that from 2026 more than half of its performances would be its own planned productions, yet its own programs were 13.3% of the 2025 list, and 44.6% with the ensembles added. A rental fee for one block is at most 210,000 won in the main hall and 90,000 won in the small hall. The range is the venue's public schedule, and the counts are programs, not performances or audience.
@@ -32,7 +32,11 @@ date: 2026-12-12
 
 ## 무대를 채운 쪽
 
-249건 가운데 대관이 138건(55.4%), 시립예술단이 78건(31.3%), 기획이 33건(13.3%)이다. 시립예술단 78건에는 병원 로비나 공원에서 연 찾아가는 공연 29건이 들어 있다. 이를 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 시립예술단이 22.5%, 기획이 14.2%다(그림 1). 객석이 1,517석인 대극장에서는 85건 중 54건이, 464석인 소극장에서는 133건 중 84건이 대관이었다.[^2]
+249건 가운데 대관*이 138건(55.4%), 시립예술단**이 78건(31.3%), 기획이 33건(13.3%)이다. 시립예술단 78건에는 병원 로비나 공원에서 연 찾아가는 공연 29건이 들어 있다. 이를 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 시립예술단이 22.5%, 기획이 14.2%다(그림 1). 객석이 1,517석인 대극장에서는 85건 중 54건이, 464석인 소극장에서는 133건 중 84건이 대관이었다.[^2]
+
+[*] 극장이 공연자에게 장소를 빌려 주는 일이다.
+
+[**] 시가 운영하는 전속 예술단이다.
 
 <figure class="chart" id="fig1">
 <figcaption><b>그림 1</b> 대극장과 소극장에서 올린 무대 218건의 구분별 비중 (%)</figcaption>

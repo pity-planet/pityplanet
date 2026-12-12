@@ -12,7 +12,7 @@ kind: article
 topic: 문화
 category_ko: 문화
 category_en: Culture
-order: 3
+order: 5
 author: 에디터 @yhk
 summary_ko: 2025년 공연 티켓 판매액은 1조 7,326억 원으로 기록을 세웠는데 2026년 3분기에는 비수도권 판매액이 약 37% 줄었고, 미술시장은 2년 연속 감소 뒤 처음 반등해 6,382억 원이 되었다. 이 연구는 늘어난 매출이 어디에 쌓였는지 확인하려고 공연, 미술, 영화, 독서, 음악과 예술인 소득의 최신 자료를 한 해 안에 놓는다. 방법은 예술경영지원센터의 KOPIS 연간 보고서와 미술시장조사, 영화진흥위원회 결산 보고서, 문화체육관광부의 독서·관람·예술인 조사와 문화체육관광부의 예산 확정 보도자료를 기준 자료로 삼고, 후원과 예산 정부안은 보도된 값을 써서 정의의 차이를 밝히는 것이다. 공연 판매액 증가는 예매수 10.8%와 단가 7.2%가 함께 만들었고, 판매액의 59.9%가 대중예술에서, 30.7%가 1만 석 이상 공연장에서, 82.7%가 인구의 51.0%인 수도권에서 나왔다. 광주는 판매액이 전국의 1.64%로 인구 비중에 못 미치고 70.8%가 대중음악이어서 2026년에 반기마다 50% 안팎으로 오르내렸다. 미술의 반등은 작품 수가 줄고 평균 가격이 오른 경매가 끌었고 공공 구입은 10.1% 줄었다. 극장 매출은 12.4%, 성인 독서율은 4.5%포인트 내려갔고 예술인의 연평균 수입은 1,055만 원이다. 시장은 커졌으나 늘어난 돈이 닿는 곳은 좁다. 2027년 확정 예산이 청년문화패스를 361억 원에서 6,855억 원으로 늘리므로 사용처와 지역을 함께 설계하라고 제안한다. 다만 공연 외 수치는 보도 인용이고 2026년 3분기는 잠정값이다.
 summary_en: Performing-arts ticket sales reached a record 1.7326 trillion won in 2025, yet in the third quarter of 2026 sales outside the capital area fell by about 37%, and the art market rose for the first time after two years of decline, to 638.2 billion won. This study asks where the larger pie has settled, and sets recent figures for live performance, art, film, reading, music and artists' income side by side. It reads the KOPIS annual report, the art market survey, the Korean Film Council review and the MCST reading, attendance and artists' surveys in the original, reads the MCST press release on the settled budget, and cites corporate support and the budget proposal through the press, and states where definitions differ. The 18.8% rise in ticket sales came from 10.8% more tickets and a 7.2% higher average price. Popular entertainment produced 59.9% of sales, venues of 10,000 seats or more 30.7%, and the capital area, home to 51.0% of the population, 82.7%. Gwangju accounted for 1.64% of national sales, below its population share, and 70.8% of that was popular music, so its figures swung by about 50% from one half-year to the next in 2026. The art market's rebound was led by auctions, where fewer works sold at higher average prices, while public purchases fell 10.1%. Cinema revenue fell 12.4%, the adult reading rate fell 4.5 points, and artists earn 10.55 million won a year on average. The market has grown, but the money reaches few places. Because the settled 2027 budget raises the Youth Culture Pass from 36.1 billion to 685.5 billion won, the study proposes that where and how it can be spent be designed together. Figures outside live performance are cited from press reports, and the 2026 third-quarter figures are provisional.
@@ -71,21 +71,23 @@ date: 2026-12-12
 
 ### 1. 비용병과 슈퍼스타
 
-공연 시장을 읽는 가장 오래된 틀은 보몰과 보엔의 비용병이다. 두 사람은 현악 사중주의 연주에 필요한 사람 수와 시간이 백 년 전과 같다는 점에서 출발했다.[^8] 다른 산업은 기계와 공정으로 생산성이 오르고 임금도 따라 오른다. 공연은 생산성이 제자리인데 임금은 경제 전체를 따라 올라 상대 비용이 계속 커진다. 이 이론은 입장료 수입만으로 공연이 유지되지 않는 이유를 설명하는 데 쓰인다.
+공연 시장을 읽는 가장 오래된 틀은 보몰과 보엔의 비용병*이다. 두 사람은 현악 사중주의 연주에 필요한 사람 수와 시간이 백 년 전과 같다는 점에서 출발했다.[^8] 다른 산업은 기계와 공정으로 생산성이 오르고 임금도 따라 오른다. 공연은 생산성이 제자리인데 임금은 경제 전체를 따라 올라 상대 비용이 계속 커진다. 이 이론은 입장료 수입만으로 공연이 유지되지 않는 이유를 설명하는 데 쓰인다.
+
+[*] 공연처럼 생산성이 오르기 어려운 분야에서 임금만 따라 올라 비용 부담이 커지는 현상이다. 보몰과 보엔은 미국의 경제학자다.
 
 한국 자료로는 임찬묵과 김현희가 2008~2017년에 올라간 대극장 뮤지컬 101편의 예산을 분석해 제작비 생산성이 떨어졌고 배우 출연료 쪽의 하락이 가장 컸다고 보고했다.[^9] 김희석은 영국 국립극단의 실황중계 NT Live(공연을 영화관에 생중계하는 사업)를 분석해 공연 공간을 넓혀 관객 수를 늘리는 방식이 비용병을 덜 수 있다고 보았다.[^10] 이 연구는 두 연구가 쓴 지표, 곧 단가와 공급 규모를 KOPIS 숫자에 적용한다.
 
 <aside class="term"><b>비용병</b> 공연은 연주자 수와 시간을 기계로 줄일 수 없어 생산성이 거의 오르지 않는다. 그런데 임금은 경제 전체를 따라 오르므로 공연의 상대 비용만 커진다. 보몰과 보엔이 이 현상에 이름을 붙였다.</aside>
 
-비용병이 비용의 이야기라면 슈퍼스타 이론은 수입의 이야기다. 로젠은 재능 차이가 조금만 있어도 복제와 전달 비용이 낮으면 수입이 최상위에 몰린다고 보였다.[^11] 경기장 공연과 영상 중계는 한 공연자가 닿는 관객을 크게 늘려 이 쏠림을 키운다. 이 연구에서는 상위 10개 공연의 점유율과 1만 석 이상 공연장의 판매액 비중이 이 이론에 대응하는 지표다.
+비용병이 비용의 이야기라면 슈퍼스타 이론은 수입의 이야기다. 미국 경제학자 로젠은 재능 차이가 조금만 있어도 복제와 전달 비용이 낮으면 수입이 최상위에 몰린다고 보였다.[^11] 경기장 공연과 영상 중계는 한 공연자가 닿는 관객을 크게 늘려 이 쏠림을 키운다. 이 연구에서는 상위 10개 공연의 점유율과 1만 석 이상 공연장의 판매액 비중이 이 이론에 대응하는 지표다.
 
 <aside class="term"><b>슈퍼스타 시장</b> 재능 차이가 작아도 최상위 소수가 수입 대부분을 가져가는 시장. 복제와 전달에 드는 비용이 낮을수록 쏠림이 커진다.</aside>
 
 ### 2. 취향, 지역, 노동시장
 
-관람률을 읽을 때는 문화자본과 취향의 이론이 필요하다. 문화자본은 가정과 교육에서 쌓인 지식과 안목을 뜻한다. 부르디외는 취향이 계층의 표지라고 보았지만,[^12] 피터슨과 커른은 상층이 고급 장르만 고집하지 않고 여러 장르를 오가는 쪽으로 바뀌었다고 보고했다.[^13] 이 연구는 두 이론 가운데 어느 쪽이 한국에 맞는지 가리지 않는다. 다만 영화와 대중음악이 관람률 맨 위에 있고 클래식과 국악은 한 자릿수에 있다는 사실이 계층 구분의 결과인지 장르 선택의 결과인지 이 자료로는 알 수 없다는 점을 한계로 둔다.
+관람률을 읽을 때는 문화자본과 취향의 이론이 필요하다. 문화자본은 가정과 교육에서 쌓인 지식과 안목을 뜻한다. 프랑스 사회학자 부르디외는 취향이 계층의 표지라고 보았지만,[^12] 미국 사회학자 피터슨과 커른은 상층이 고급 장르만 고집하지 않고 여러 장르를 오가는 쪽으로 바뀌었다고 보고했다.[^13] 이 연구는 두 이론 가운데 어느 쪽이 한국에 맞는지 가리지 않는다. 다만 영화와 대중음악이 관람률 맨 위에 있고 클래식과 국악은 한 자릿수에 있다는 사실이 계층 구분의 결과인지 장르 선택의 결과인지 이 자료로는 알 수 없다는 점을 한계로 둔다.
 
-멩제르는 예술 노동시장을 고용과 실업이 함께 늘고 공급이 넘치는 시장으로 정리했다. 종사자는 유연한 계약과 여러 일을 겹쳐 하는 방식으로 위험을 나눈다.[^14] 애빙은 예술가의 가난이 이 분야의 오래된 특징이며 돈으로 환산되지 않는 보상과 부업이 그것을 받치고 보조금도 가난을 줄이지 못했다고 보았다.[^15] 이 연구는 예술인 소득 장에서 이 두 가지 구조를 한국의 수치에 맞대 본다. 지역 격차는 예술경영지원센터의 공연 통계로 직접 가른다.
+프랑스 사회학자 멩제르는 예술 노동시장을 고용과 실업이 함께 늘고 공급이 넘치는 시장으로 정리했다. 종사자는 유연한 계약과 여러 일을 겹쳐 하는 방식으로 위험을 나눈다.[^14] 네덜란드 경제학자 애빙은 예술가의 가난이 이 분야의 오래된 특징이며 돈으로 환산되지 않는 보상과 부업이 그것을 받치고 보조금도 가난을 줄이지 못했다고 보았다.[^15] 이 연구는 예술인 소득 장에서 이 두 가지 구조를 한국의 수치에 맞대 본다. 지역 격차는 예술경영지원센터의 공연 통계로 직접 가른다.
 
 ### 3. 지표의 정의
 
@@ -123,7 +125,7 @@ date: 2026-12-12
 <p class="src">자료: 예술경영지원센터, 2025년 공연시장 티켓판매 현황 분석 보고서, 표 1.[^1] 막대 길이는 2조 원을 끝으로 한다.</p>
 </figure>
 
-2025년 증가분 2,738억 원은 예매수 10.8% 증가와 평균 단가 7.2% 증가가 함께 만들었다. 두 증가율의 로그를 나누어 보면 판매액 증가의 약 60%가 예매수, 약 40%가 단가에서 나왔다(필자 계산). 사람이 더 왔고 한 장당 값도 올랐다. 평균 단가는 약 7만 원으로 2022년보다 24.7% 올랐다. 같은 기간 판매액은 68.5% 늘었다.
+2025년 증가분 2,738억 원은 예매수 10.8% 증가와 평균 단가 7.2% 증가가 함께 만들었다. 예매수와 단가의 증가는 곱해져 판매액이 되므로, 두 증가율에 로그를 씌워 더하는 방식으로 몫을 나누면 판매액 증가의 약 60%가 예매수, 약 40%가 단가에서 나왔다(필자 계산). 사람이 더 왔고 한 장당 값도 올랐다. 평균 단가는 약 7만 원으로 2022년보다 24.7% 올랐다. 같은 기간 판매액은 68.5% 늘었다.
 
 달력으로 보면 판매액은 12월에 2,301억 원으로 연간의 13.3%가 몰리고, 가장 낮은 2월은 865억 원이다. 연말에 몰리는 구조는 2024년과 같았다. 공급은 11월에 이미 늘기 시작해 12월에 건수와 회차가 모두 최고였다.
 
@@ -189,9 +191,11 @@ date: 2026-12-12
 | 2026 상반기 | 약 8,095억 원 | +8.9% | 81.0% |
 | 2026 3분기 | 약 4,274억 원 | -7.5% | 83.8% |
 
-3분기의 하락은 지역에서 크게 나타났다. 수도권 판매액은 약 1.5% 늘었고 수도권 밖은 약 36.7% 줄었다. 부산이 53.0%, 울산이 51.0%, 전북이 50.5%, 경남이 38.0% 줄었고 강원만 31.6% 늘었다. 부산의 감소는 2025년 3분기에 열린 대형 라이선스* 뮤지컬과 해외 서커스 장기 공연이 올해 없었던 기저 효과로 해석된다.[^3][^18] 3분기 자료는 10월 14일에 추출한 값이어서 바뀔 수 있다.
+3분기의 하락은 지역에서 크게 나타났다. 수도권 판매액은 약 1.5% 늘었고 수도권 밖은 약 36.7% 줄었다. 부산이 53.0%, 울산이 51.0%, 전북이 50.5%, 경남이 38.0% 줄었고 강원만 31.6% 늘었다. 부산의 감소는 2025년 3분기에 열린 대형 라이선스* 뮤지컬과 해외 서커스 장기 공연이 올해 없었던 기저 효과**로 해석된다.[^3][^18] 3분기 자료는 10월 14일에 추출한 값이어서 바뀔 수 있다.
 
 [*] 해외 원작의 공연권을 사서 국내에서 제작하는 방식을 말한다.
+
+[**] 비교하는 기준 시점의 값이 유난히 커서 변화가 크게 보이는 현상이다.
 
 두 번의 전환을 보면 분기 숫자 하나로 추세를 말하기 어렵다. 수도권 비중은 2025년 3분기에 76.3%였다가 2026년 3분기에 83.8%가 된다(2026년 3분기 비중 83.8%와 증가분 7.5%포인트에서 필자가 거슬러 계산한 값이다). 한 분기에 7.5%포인트가 움직이는 시장은 소수 대형 공연의 유무가 지역 숫자를 정하는 시장이다.
 
@@ -249,7 +253,9 @@ date: 2026-12-12
 
 ### 4. 수도권 안의 위계
 
-수도권을 하나로 묶으면 안쪽의 차이가 지워진다. 나보리(2026)는 수도권 기초지자체의 예술인 규모, 문화기반시설, 문화예산 비중, 비거주지 향유 비율 등을 표준화해 군집분석을 했다.[^22] 군집은 다섯 개로 나뉘었고 서울의 자치구는 군집 4와 5에, 경기와 인천의 기초지자체는 군집 1, 2, 3에 모였다. 행정구역이 곧 예술 환경의 경계와 거의 같다는 해석이다.
+수도권을 하나로 묶으면 안쪽의 차이가 지워진다. 나보리(2026)는 수도권 기초지자체의 예술인 규모, 문화기반시설, 문화예산 비중, 비거주지 향유 비율 등을 표준화해 군집분석*을 했다.[^22] 군집은 다섯 개로 나뉘었고 서울의 자치구는 군집 4와 5에, 경기와 인천의 기초지자체는 군집 1, 2, 3에 모였다. 행정구역이 곧 예술 환경의 경계와 거의 같다는 해석이다.
+
+[*] 비슷한 특성을 가진 대상끼리 묶는 통계 방법이다.
 
 군집 4(서울 강남, 마포, 서초 등)는 문화기반시설 규모의 표준화 값이 +2.905, 예술인 규모가 +1.850로 가장 높았고, 서울 종로구는 이상치로 따로 두었는데도 예술인 규모와 시설 규모, 예술가 1인당 전시공연 규모가 다른 지자체의 3배 이상이었다. 반대로 경기 가평, 양평, 이천과 인천 강화, 옹진 같은 군집 1은 예술인 규모와 문화예산 비중이 가장 낮고 다른 곳으로 나가서 문화를 즐기는 비율이 높았다. 저자는 수도권을 중심, 준주변, 주변의 3단계로 읽어야 한다고 결론짓는다.
 
@@ -370,7 +376,9 @@ date: 2026-12-12
 
 경매 쪽 다른 집계도 같은 방향이다. 한국미술시가감정협회와 아트프라이스는 국내 8개 경매사의 순수미술 낙찰총액을 약 1,405억 원으로 집계해 전년 1,151억 원보다 22.1% 늘었다고 12월 29일 발표했다. 낙찰률은 53.4%로 3년 가운데 가장 높았으나 출품작은 약 4,600점 줄어 18,339점이었다. 연간 최고 낙찰가는 샤갈의 '꽃다발' 94억 원으로 국내 경매 사상 최고가였고 해외 작가가 3년 만에 연간 1위를 차지했다.[^26] 이 1,405억 원은 조사의 경매 1,449억 원과 대상 범위가 달라 숫자가 같지 않다.
 
-아트페어는 관객이 늘었다. 2025년 9월 서울에서 열린 국제 아트페어 키아프와 프리즈는 각각 약 8만 2,000명과 7만 명이 찾았고, 프리즈 서울은 마크 브래드퍼드 작품 3점을 450만 달러에 팔아 단일 최고가를 냈다.[^26] 2026년 9월에는 키아프 8만 명 이상, 프리즈 7만 명 이상이 방문했고 현대화랑이 31억 원, 국화랑이 20억 원 이상에 작품을 팔았다. 지역 화랑 대표 한 사람은 100만 원대 작품 10점 이상을 팔았다고 말했다.[^27]
+아트페어는 관객이 늘었다. 2025년 9월 서울에서 열린 국제 아트페어 키아프*와 프리즈는 각각 약 8만 2,000명과 7만 명이 찾았고, 프리즈 서울은 마크 브래드퍼드 작품 3점을 450만 달러에 팔아 단일 최고가를 냈다.[^26] 2026년 9월에는 키아프 8만 명 이상, 프리즈 7만 명 이상이 방문했고 현대화랑이 31억 원, 국화랑이 20억 원 이상에 작품을 팔았다. 지역 화랑 대표 한 사람은 100만 원대 작품 10점 이상을 팔았다고 말했다.[^27]
+
+[*] 서울에서 열리는 국제 아트페어다. 프리즈 서울도 같은 성격의 행사다.
 
 화랑미술제는 2026년 4월에 역대 최대인 169개 화랑이 참여해 닷새 동안 약 5만 명이 찾았고 중저가 작품이 많이 팔렸다고 전해졌다.[^28] 다만 이 모든 보도에 거래 총액은 없다. 프리즈가 판매 집계를 공개하는 관행이 없어서 관람객 수와 몇 건의 고가 거래가 숫자의 전부다. 머니투데이는 시장이 1조 원 시대를 되찾을 수 있다는 기대가 나온다고 전했으나 이를 받치는 공식 집계나 전망치는 없다.
 
@@ -382,7 +390,9 @@ date: 2026-12-12
 
 세계 시장의 모양도 한국과 같다. 비싼 쪽은 오르고 싼 쪽은 줄거나 제자리다. 규모는 다르다. 1달러를 1,400원으로 잡으면 한국의 6,382억 원은 약 4억 5,600만 달러이고 세계 시장의 0.8%다. 두 숫자의 정의가 달라 대략의 비교일 뿐이다. 또 하나 다른 점은 한국 조사가 공공 구입을 시장의 21%로 따로 센다는 것이다. 세계 보고서와 항목을 직접 맞출 수 없다.
 
-민간 후원은 줄고 있다. 한국메세나협회에 따르면 2025년 기업의 미술·전시 지원은 27.7% 줄었다. 유통업계의 지원이 줄어든 영향으로 설명된다.[^31] 메세나협회가 분야별로 발표한 증감 가운데 미술·전시는 감소 폭이 가장 컸다.
+민간 후원은 줄고 있다. 한국메세나협회*에 따르면 2025년 기업의 미술·전시 지원은 27.7% 줄었다. 유통업계의 지원이 줄어든 영향으로 설명된다.[^31] 메세나협회가 분야별로 발표한 증감 가운데 미술·전시는 감소 폭이 가장 컸다.
+
+[*] 기업의 문화예술 지원(메세나)을 모으고 조사하는 협회다.
 
 미술 시장에서도 돈은 위쪽 거래로 모였다. 그러면 시장 바깥에서 사람들이 문화를 쓰는 방식은 어떻게 달라졌는가. 다음 장은 관람과 독서를 본다.
 
@@ -693,19 +703,19 @@ The mismatch calls for a frame to read it. The next chapter chooses the theories
 
 ### 1. Cost disease and superstars
 
-The oldest frame for reading a live-performance market is Baumol and Bowen's cost disease. They began from the observation that a string quartet needs the same number of players and the same hours as a hundred years ago.[^8] Other industries raise productivity with machines and processes, and wages follow. Live performance stays put while wages rise with the whole economy, so its relative cost keeps growing. The theory explains why box-office income alone does not sustain performance. Korean studies give two applications. Lim and Kim analysed the budgets of 101 large-theatre musicals staged from 2008 to 2017 and found that productivity of production cost fell, with the fall largest in actors' fees.[^9] Kim analysed the National Theatre's NT Live broadcasts (live relays of stage productions to cinemas) and judged that widening the performance space to raise audience numbers could ease the disease.[^10] This study borrows the indicators those works use, price per ticket and scale of supply, and applies them to KOPIS figures.
+The oldest frame for reading a live-performance market is the cost disease of the American economists Baumol and Bowen. They began from the observation that a string quartet needs the same number of players and the same hours as a hundred years ago.[^8] Other industries raise productivity with machines and processes, and wages follow. Live performance stays put while wages rise with the whole economy, so its relative cost keeps growing. The theory explains why box-office income alone does not sustain performance. Korean studies give two applications. Lim and Kim analysed the budgets of 101 large-theatre musicals staged from 2008 to 2017 and found that productivity of production cost fell, with the fall largest in actors' fees.[^9] Kim analysed the National Theatre's NT Live broadcasts (live relays of stage productions to cinemas) and judged that widening the performance space to raise audience numbers could ease the disease.[^10] This study borrows the indicators those works use, price per ticket and scale of supply, and applies them to KOPIS figures.
 
 <aside class="term"><b>Cost disease</b> A live performance cannot cut its players or hours with machines, so its productivity barely rises. Wages across the economy keep rising, so the relative cost of performance grows. Baumol and Bowen named the effect.</aside>
 
-If cost disease is a story about cost, the superstar theory is a story about income. Rosen showed that when reproduction and delivery are cheap, a small difference in talent produces a large difference in earnings and the top takes most of it.[^11] Stadium concerts and video broadcast widen the audience one performer can reach, and so deepen the concentration. In this study the share of the top ten productions and the share of sales at venues of 10,000 seats or more are the indicators that correspond to this theory.
+If cost disease is a story about cost, the superstar theory is a story about income. The American economist Rosen showed that when reproduction and delivery are cheap, a small difference in talent produces a large difference in earnings and the top takes most of it.[^11] Stadium concerts and video broadcast widen the audience one performer can reach, and so deepen the concentration. In this study the share of the top ten productions and the share of sales at venues of 10,000 seats or more are the indicators that correspond to this theory.
 
 <aside class="term"><b>Superstar market</b> A market in which a small top group takes most of the income even when talent differs only slightly. The cheaper it is to copy and deliver the work, the stronger the concentration.</aside>
 
 ### 2. Taste, region and the labour market
 
-Reading attendance rates calls for theories of cultural capital and taste. Cultural capital means the knowledge and judgement a person builds up through family and schooling. Bourdieu took taste as a marker of class,[^12] while Peterson and Kern reported that the upper strata moved away from loyalty to high genres toward moving among many.[^13] This study does not decide which fits Korea. It records instead that film and popular music top the attendance table while classical music and traditional music sit in single digits, and that these data cannot tell whether that is a result of class or of choosing among genres.
+Reading attendance rates calls for theories of cultural capital and taste. Cultural capital means the knowledge and judgement a person builds up through family and schooling. The French sociologist Bourdieu took taste as a marker of class,[^12] while the American sociologists Peterson and Kern reported that the upper strata moved away from loyalty to high genres toward moving among many.[^13] This study does not decide which fits Korea. It records instead that film and popular music top the attendance table while classical music and traditional music sit in single digits, and that these data cannot tell whether that is a result of class or of choosing among genres.
 
-Menger summarised the artistic labour market as one where employment and unemployment grow together and supply exceeds demand, and where workers share the risk through flexible contracts and several jobs at once.[^14] Abbing argued that artists' poverty is a lasting feature of the field, held up by rewards that are not money and by second jobs, and that subsidies have not reduced it.[^15] The chapter on artists' income sets these two structures against the Korean figures. Regional gaps are measured here directly from KAMS's performance statistics.
+The French sociologist Menger summarised the artistic labour market as one where employment and unemployment grow together and supply exceeds demand, and where workers share the risk through flexible contracts and several jobs at once.[^14] the Dutch economist Abbing argued that artists' poverty is a lasting feature of the field, held up by rewards that are not money and by second jobs, and that subsidies have not reduced it.[^15] The chapter on artists' income sets these two structures against the Korean figures. Regional gaps are measured here directly from KAMS's performance statistics.
 
 ### 3. Definitions of the indicators
 
@@ -743,7 +753,7 @@ In 2025 there were 23,608 productions and 136,579 performances, 24.78 million ti
 <p class="src">Source: KAMS, 2025 Performing Arts Market Ticket Sales Report, Table 1.[^1] Bar length ends at 2 trillion won.</p>
 </figure>
 
-The 273.8 billion won added in 2025 came from a 10.8% rise in tickets booked and a 7.2% rise in average price. Splitting the two growth rates by their logarithms, about 60% of the increase came from volume and about 40% from price (author's calculation). More people came, and each ticket cost more. The average price of about 70,000 won is 24.7% above that of 2022, while sales over the same period grew 68.5%.
+The 273.8 billion won added in 2025 came from a 10.8% rise in tickets booked and a 7.2% rise in average price. Because the two growth rates multiply into sales, taking logarithms turns them into sums that can be shared out; on that basis about 60% of the increase came from volume and about 40% from price (author's calculation). More people came, and each ticket cost more. The average price of about 70,000 won is 24.7% above that of 2022, while sales over the same period grew 68.5%.
 
 By month, December alone brought 230.1 billion won, 13.3% of the year, and February, the lowest, 86.5 billion. The year-end peak was the same in 2024. Supply began to rise in November, and December had the most productions and performances.
 
@@ -807,7 +817,7 @@ In the third quarter the direction reversed. National sales were about 427.4 bil
 | 2026, first half | about 809.5 billion won | +8.9% | 81.0% |
 | 2026, third quarter | about 427.4 billion won | -7.5% | 83.8% |
 
-The third-quarter drop was largest outside the capital. Sales in the capital area rose about 1.5% and fell about 36.7% elsewhere. Busan fell 53.0%, Ulsan 51.0%, Jeonbuk 50.5% and Gyeongnam 38.0%, while only Gangwon rose, by 31.6%. Busan's drop is read as a base effect, since a long-running licensed musical and an overseas circus ran in the third quarter of 2025 and not in 2026.[^3][^18] The third-quarter data were extracted on October 14 and may change.
+The third-quarter drop was largest outside the capital. Sales in the capital area rose about 1.5% and fell about 36.7% elsewhere. Busan fell 53.0%, Ulsan 51.0%, Jeonbuk 50.5% and Gyeongnam 38.0%, while only Gangwon rose, by 31.6%. Busan's drop is read as a base effect, an illusion produced when the comparison year was unusually large, since a long-running licensed musical and an overseas circus ran in the third quarter of 2025 and not in 2026.[^3][^18] The third-quarter data were extracted on October 14 and may change.
 
 What the two turns show is that one quarterly figure cannot carry a trend. The capital area's share was 76.3% in the third quarter of 2025 and 83.8% in the third quarter of 2026 (the earlier value is worked back from the reported 7.5-point increase). A market whose share moves 7.5 points in a quarter is one where the presence or absence of a few large shows sets the regional number.
 
@@ -865,7 +875,7 @@ The 81.0% of the first half of 2026 looked like a pause in the rise, and the 83.
 
 ### 4. The hierarchy inside the capital area
 
-Taken as one block, the capital area hides differences within it. Na Bori (2026) standardised the number of artists, cultural facilities, cultural budget share and the share of residents who take part elsewhere for the municipalities of the capital area, and ran a cluster analysis.[^22] The municipalities fell into five clusters. Seoul's districts gathered in clusters 4 and 5 and those of Gyeonggi and Incheon in clusters 1, 2 and 3, which the author reads as the administrative boundary nearly matching the boundary of the arts environment. Cluster 4 (Gangnam, Mapo, Seocho and others in Seoul) had the highest standardised values, +2.905 for facilities and +1.850 for the number of artists. Jongno-gu, set aside as an outlier, still held more than three times the artists, facilities and exhibition and performance activity per artist of other municipalities. Cluster 1, such as Gapyeong, Yangpyeong and Icheon in Gyeonggi and Ganghwa and Ongjin in Incheon, had the lowest numbers of artists and the lowest budget share, and a high rate of going elsewhere for culture. The author concludes that the capital area should be read as a three-tier structure of centre, semi-periphery and periphery.
+Taken as one block, the capital area hides differences within it. Na Bori (2026) standardised the number of artists, cultural facilities, cultural budget share and the share of residents who take part elsewhere for the municipalities of the capital area, and ran a cluster analysis, a statistical method that groups similar cases together.[^22] The municipalities fell into five clusters. Seoul's districts gathered in clusters 4 and 5 and those of Gyeonggi and Incheon in clusters 1, 2 and 3, which the author reads as the administrative boundary nearly matching the boundary of the arts environment. Cluster 4 (Gangnam, Mapo, Seocho and others in Seoul) had the highest standardised values, +2.905 for facilities and +1.850 for the number of artists. Jongno-gu, set aside as an outlier, still held more than three times the artists, facilities and exhibition and performance activity per artist of other municipalities. Cluster 1, such as Gapyeong, Yangpyeong and Icheon in Gyeonggi and Ganghwa and Ongjin in Incheon, had the lowest numbers of artists and the lowest budget share, and a high rate of going elsewhere for culture. The author concludes that the capital area should be read as a three-tier structure of centre, semi-periphery and periphery.
 
 The study uses indicators other than the sales data of this article, so its figures cannot be joined to ours. It does suggest that inside the capital area's 82.7% the share may gather again in central Seoul. The earlier shift of sales from Seoul toward Gyeonggi is hard to read, in this hierarchy, as venues and artists moving to Gyeonggi. It is more likely that sales grew there.
 
@@ -984,7 +994,7 @@ Works sold fell 3.1% while value rose 3.8%, so the average value per work rose 7
 
 Another count of auctions points the same way. The Korea Art Appraisal Association and Art Price reported on December 29 that eight domestic auction houses sold about 140.5 billion won of fine art in 2025, up 22.1% from 115.1 billion. The sell-through rate was 53.4%, the highest of three years, but lots offered fell by about 4,600 to 18,339. The top price of the year was Chagall's *Bouquet* at 9.4 billion won, the highest ever at a Korean auction, and a foreign artist topped the annual ranking for the first time in three years [^26]. The 140.5 billion won differs from the survey's 144.9 billion for auctions because the scope is different.
 
-Art-fair attendance grew. In September 2025 the Seoul art fairs Kiaf and Frieze drew about 82,000 and 70,000 visitors, and Frieze Seoul sold three works by Mark Bradford for 4.5 million dollars, the highest single price in its Seoul history.[^26] In September 2026 Kiaf drew more than 80,000 and Frieze more than 70,000. Gallery Hyundai sold works for 3.1 billion won, and Kuk Gallery sold a Yoo Youngkuk for more than 2 billion. One head of a regional gallery said they sold more than ten works priced around one million won [^27]. The Hwarang Art Fair in April 2026 had a record 169 galleries and about 50,000 visitors over five days, and mid- and low-priced works sold well [^28]. None of these reports gives a total for transactions. Frieze has no custom of publishing sales totals, so visitor numbers and a few high-priced deals are all there is. Money Today reported hopes that the market could return to the trillion-won era, but no official count or forecast supports that.
+Art-fair attendance grew. In September 2025 the international art fairs Kiaf and Frieze, held in Seoul, drew about 82,000 and 70,000 visitors, and Frieze Seoul sold three works by Mark Bradford for 4.5 million dollars, the highest single price in its Seoul history.[^26] In September 2026 Kiaf drew more than 80,000 and Frieze more than 70,000. Gallery Hyundai sold works for 3.1 billion won, and Kuk Gallery sold a Yoo Youngkuk for more than 2 billion. One head of a regional gallery said they sold more than ten works priced around one million won [^27]. The Hwarang Art Fair in April 2026 had a record 169 galleries and about 50,000 visitors over five days, and mid- and low-priced works sold well [^28]. None of these reports gives a total for transactions. Frieze has no custom of publishing sales totals, so visitor numbers and a few high-priced deals are all there is. Money Today reported hopes that the market could return to the trillion-won era, but no official count or forecast supports that.
 
 The Gwangju Biennale opened on September 5, 2026 and runs to November 15 [^29]. No data show that it leads to sales at local galleries. This study has no figures on the number or sales of galleries by region, Gwangju included.
 
@@ -994,7 +1004,7 @@ The 2026 report by Art Basel (the Swiss art fair) and the Swiss bank UBS estimat
 
 The shape matches Korea's. The expensive end rises and the cheap end falls or stands still. The scale differs. At 1,400 won to the dollar, Korea's 638.2 billion won is about 456 million dollars, 0.8% of the global figure. The definitions differ, so this is only a rough comparison. Another difference is that the Korean survey counts public purchases separately, at 21% of the market, so the items cannot be matched directly with the global report.
 
-Private support is shrinking. According to the Korea Mecenat Association, corporate support for art and exhibitions fell 27.7% in 2025, a drop explained by retailers pulling back.[^31] Among the fields the association reported, art and exhibitions saw the largest fall.
+Private support is shrinking. According to the Korea Mecenat Association, which surveys corporate support for the arts (mécénat), corporate support for art and exhibitions fell 27.7% in 2025, a drop explained by retailers pulling back.[^31] Among the fields the association reported, art and exhibitions saw the largest fall.
 
 In the art market, too, money gathered in the upper trades. We then need to ask how people use culture outside the market. The next chapter looks at attendance and reading.
 

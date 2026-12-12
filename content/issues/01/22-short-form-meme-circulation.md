@@ -12,7 +12,7 @@ kind: article
 topic: 인터넷문화
 category_ko: 인터넷문화
 category_en: Internet Culture
-order: 7
+order: 9
 author: 에디터 @yhk
 summary_ko: 2026년 로이터저널리즘연구소 조사에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었고, 한국의 숏폼 이용 플랫폼은 유튜브 쇼츠가 93.4%로 가장 높다. 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 과정을 추천, 모방, 재가공, 음원 전이의 순서로 읽는다. 가짜 계정 감사와 밈 수명 연구를 근거로 보면, 추천은 낯선 영상을 일부러 섞고, 앱의 설계는 같은 소리와 형식을 따라 하기 쉽게 만든다. 밈의 수명은 한정된 주의를 두고 벌이는 경쟁 때문에 짧아지고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠린다. 2025~2026년에는 AI가 밈의 제작 비용을 낮추어 슬롭이 올해의 단어가 되었고, 유럽연합과 호주, 한국은 추천과 무한 스크롤 같은 설계 자체를 규제 대상으로 올렸다. 틱톡 안에서 밈의 수명을 직접 잰 연구가 드물다는 한계가 있어, 한국 이용자를 대상으로 한 추천 감사와 수명 측정을 다음 과제로 남긴다.
 summary_en: In 2026 the Reuters Institute found that social and video networks had, for the first time, become the largest online gateway to news, and in Korea YouTube Shorts leads short-form use at 93.4%. This study reads how memes spread and fade in short-video feeds in four steps: recommendation, imitation, re-editing, and the move into music. Audits with sock-puppet accounts and studies of meme lifespans suggest that recommenders deliberately mix in unfamiliar videos, that app design makes copying the same sound and format easy, that meme lifespans are moving toward shorter spans under competition for limited attention, and that the lift from short video to a song concentrates in a few songs. In 2025 and 2026 AI cut the cost of making memes and "slop" became a word of the year, while the European Union, Australia and Korea began to treat design features such as recommendation and infinite scroll as objects of regulation. Few studies measure meme lifespans inside TikTok itself, so audits of recommendation for Korean users and direct lifespan measurement are left as next tasks.
@@ -111,7 +111,9 @@ date: 2026-12-12
 <p class="src">자료: 문화체육관광부·한국콘텐츠진흥원, 『2025 콘텐츠 이용행태 조사』(전국 10세 이상 6,554명, 면접 조사). 복수 응답이다. 막대 길이는 100%를 끝으로 한다.[^3][^4]</p>
 </figure>
 
-다른 조사도 같은 순서를 보인다. 소비자 조사 전문 업체 컨슈머인사이트가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다.
+다른 조사도 같은 순서를 보인다. 소비자 조사 전문 업체 컨슈머인사이트*가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다.
+
+[*] 소비자 조사 전문 업체다.
 
 이용자가 숏폼을 보는 이유는 짧아서 부담이 없다는 응답이 76.0%로 가장 많았고, 재미있는 부분만 보려고(51.4%), 추천 알고리즘 때문(47.0%)이 뒤를 이었다.[^4] 응답자의 거의 절반이 알고리즘을 이유로 들었으니, 이용자들이 피드가 가져다주는 것을 보는 방식에 익숙해진 듯하다.
 

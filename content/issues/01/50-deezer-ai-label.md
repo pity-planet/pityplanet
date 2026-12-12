@@ -12,7 +12,7 @@ kind: note
 topic: 인터넷문화
 category_ko: 인터넷문화
 category_en: Internet Culture
-order: 9
+order: 11
 author: 에디터 @yhk
 summary_en: Since June 2025 the music service Deezer has tagged albums that contain fully AI-generated tracks and has dropped those tracks from recommendations, and in October 2026 it announced a switch to hide them from search. This note reads Deezer's public documents beside the policies of Spotify, YouTube, Apple Music and Bandcamp and asks what a label settles and what it does not. The label began as the service's own sorting tool against fraudulent streaming and catalogue overload, and only later became information for listeners. A detector's label speaks only for what the detector caught, and the absence of a label means something different on each service. Research suggests the label itself changes how a song is heard. For a label to be useful, services need to say who decided, what the object was, what absence means and who corrects an error.
 summary_ko: 디저는 완전히 AI가 만든 곡이 들어 있는 앨범에 표시를 붙여 추천에서 빼고 있고, 2026년 10월에는 이용자가 검색 결과에서도 이런 곡을 숨길 수 있게 하겠다고 밝혔다. 이 글은 디저가 공개한 자료를 기준으로 스포티파이, 유튜브, 애플뮤직, 밴드캠프의 방침을 견주어, 그 표시가 듣는 사람에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 본다. 디저의 표시는 가짜 재생과 과잉 업로드를 정리하려는 서비스 쪽 필요에서 먼저 생겼고, 듣는 사람에게 알리는 구실은 그 뒤에 붙었다. 탐지기가 붙이는 표시는 탐지기가 잡아낸 곡만 가리키며, 표시가 없을 때의 뜻은 서비스마다 다르다. 연구에서는 AI 표시만으로도 곡을 듣는 방식이 달라졌다. 표시가 쓸모 있으려면 누가 판정했는지, 무엇을 대상으로 했는지, 표시가 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다.
@@ -76,7 +76,9 @@ date: 2026-12-12
 
 그런데 표시는 읽는 순간 듣는 방식을 바꾼다. 알테이와 길라르디는 미국과 영국의 4,976명을 대상으로 한 두 실험에서, 같은 헤드라인에 AI가 만들었다는 표시를 붙이자 참이든 거짓이든 사람이 썼든 AI가 썼든 정확하다고 느끼는 정도와 공유하려는 뜻이 함께 내려갔다고 보고했다. 내려간 폭은 2.66%포인트로, '거짓'이라는 표시가 낳은 9.33%포인트보다 훨씬 작았다. 연구진은 독자가 AI 표시를 보면 주제를 고르고 글을 쓰는 일을 AI가 전부 했다고 받아들이기 때문이라고 풀이했고, AI가 가볍게 고쳤을 뿐이라는 정의를 함께 주자 표시가 불신을 낳지 않았다.[^17] 이 연구가 다룬 것은 뉴스 헤드라인이다. 그래도 표시 하나에 무엇이 담겼는지를 읽는 사람이 스스로 채운다는 결과는 음악 표시에도 비춰 볼 만하다.
 
-음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI(Musical Instrument Digital Interface, 연주 정보를 기호로 담은 파일 형식, 이하 MIDI) 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 
+음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록* 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI(Musical Instrument Digital Interface, 연주 정보를 기호로 담은 파일 형식, 이하 MIDI) 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 
+
+[*] 실험을 하기 전에 계획을 공개해 두는 방식이다. 결과를 본 뒤 분석을 바꾸는 일을 막는다.
 
 둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA(Artificial Intelligence Virtual Artist)로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 
 

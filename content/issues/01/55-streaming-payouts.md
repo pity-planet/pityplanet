@@ -12,7 +12,7 @@ kind: note
 topic: 문화
 category_ko: 문화
 category_en: Culture
-order: 4
+order: 6
 author: 에디터 @yhk
 summary_ko: 스트리밍 서비스가 한 달 구독료를 음악가에게 나누는 방식이 2023년부터 여러 곳에서 동시에 바뀌고 있다. 스포티파이는 12개월 재생 1,000회 미만 곡에 녹음 음원 수익을 주지 않고, 디저는 월 재생 1,000회와 고유 청취자 500명을 넘는 음악가의 재생을 두 배로 센다. 한국에서는 문화체육관광부가 2023년 9월 이용자별로 구독료를 나누는 인별정산을 징수규정에 선택지로 넣었다. 이 노트는 모든 구독자의 재생을 한 풀에 모아 나누는 비례배분과 구독자 한 사람의 돈을 그 사람이 들은 곡에만 나누는 이용자 중심 정산을 간단한 계산으로 설명하고, 프랑스 국립음악센터의 2021년 연구와 학술 연구, 디저와 스포티파이의 새 기준, 네이버 바이브의 3년 사례를 공개 자료로 읽는다. 프랑스 연구에서 이용자 중심 정산으로 가면 상위 10팀의 수익은 평균 17.2% 줄고 1만 위 밖 음악가는 5.2% 늘지만, 금액으로 바꾸면 한 팀당 연 몇 유로를 넘지 않았다. 이용자 중심 정산은 돈이 가는 곳을 바꾸고 스포티파이의 기준은 문턱을 세우며 디저의 모델은 중간 규모 음악가의 재생 값을 높여, 세 방식이 해결하려는 문제가 다르다. 멜론과 지니뮤직, 플로는 2023년 말 기준으로 비례배분을 쓰고 있다.
 summary_en: Since 2023 several streaming services have changed how they divide a month of subscription fees among musicians. Spotify pays no recorded-music royalty on tracks with fewer than 1,000 streams in 12 months, and Deezer counts streams twice for acts above 1,000 monthly streams and 500 unique listeners. In September 2023 Korea's Ministry of Culture added the user-centric method, called per-person settlement, to the royalty collection rules as an option. This note explains pro-rata, which pools all streams, and user-centric payment, which divides each subscriber's money only among the tracks that subscriber played, with a short calculation. It then reads public sources on a 2021 French national music centre study, academic work, the new rules of Deezer and Spotify, and three years of Naver VIBE. In the French study, moving to user-centric payment cut the top 10 artists' royalties by 17.2% on average and raised those beyond the top 10,000 by 5.2%, yet in money the change stayed at a few euros a year per act. User-centric payment changes where the money goes, Spotify's rule builds a floor, and Deezer's model raises the middle, so the three address different problems. As of late 2023 Melon, Genie Music and FLO use pro-rata.
@@ -24,7 +24,9 @@ date: 2026-12-12
 
 ## 1. 한 달 구독료가 가는 곳
 
-스트리밍 서비스가 음악가에게 돈을 나누는 규칙이 2023년부터 여러 곳에서 한꺼번에 바뀌었다. 스포티파이는 2023년 11월에 새 규칙을 발표하고 2024년 4월 1일부터 적용했다. 최근 12개월 동안 재생이 1,000회에 못 미치는 곡에는 녹음 음원 수익을 주지 않는다는 조항이 그 가운데 하나다.[^1][^2] 디저는 2023년 9월에 유니버설뮤직그룹과 함께 '아티스트 중심' 모델을 내놓았다.[^3] 한국에서는 문화체육관광부(이하 문체부)가 2023년 9월에 음악저작물 사용료 징수규정 개정안을 최종 승인했고, 이용자별로 구독료를 나누는 인별정산이 선택지로 들어갔다.[^4]
+스트리밍 서비스가 음악가에게 돈을 나누는 규칙이 2023년부터 여러 곳에서 한꺼번에 바뀌었다. 스포티파이는 2023년 11월에 새 규칙을 발표하고 2024년 4월 1일부터 적용했다. 최근 12개월 동안 재생이 1,000회에 못 미치는 곡에는 녹음 음원 수익을 주지 않는다는 조항이 그 가운데 하나다.[^1][^2] 디저는 2023년 9월에 유니버설뮤직그룹과 함께 '아티스트 중심' 모델을 내놓았다.[^3] 한국에서는 문화체육관광부(이하 문체부)가 2023년 9월에 음악저작물 사용료 징수규정* 개정안을 최종 승인했고, 이용자별로 구독료를 나누는 인별정산이 선택지로 들어갔다.[^4]
+
+[*] 음악 저작권료를 얼마나, 어떻게 걷어 나눌지 정한 규칙이다. 개정에는 문화체육관광부 승인이 필요하다.
 
 세 규칙은 서로 다르게 생겼지만 같은 물음에 답한다. 매달 모인 구독료를 누구 몫으로 나눌 것인가.
 
@@ -83,7 +85,9 @@ date: 2026-12-12
 
 하나는 자료다. CNM 보고서에 따르면 서비스와 단체가 각자 낸 연구가 디저는 하위 순위로 돈이 흘러내린다고, 스포티파이는 오래된 곡과 해외 음악가가 늘고 독립 음반사와 프랑스 음악가가 줄 것이라고, 작곡 쪽을 본 사콤(Sacem)은 현재 상위 곡이 유리하다고, 메를랭(Merlin)은 대형 음반사 유통 곡이 유리하다고 보았다. 표본과 기간, 장르 분류, 계약 반영 방식이 공개되지 않아 서로 견줄 수 없다는 것이 보고서의 진단이다.[^8] 또 하나는 시기와 나라다. 페데르센의 정리에서 핀란드와 프랑스의 최근 연구는 최상위 밖 창작자의 이득을, 앞선 노르웨이와 덴마크의 연구는 상위와 중위의 이득을 가리켰다.[^10]
 
-마지막은 가정이다. 수학 연구는 모형 안의 가정에서 결론이 나온다. 알라에이 등은 플랫폼과 음악가의 이해를 함께 놓고 비례배분이 나을 수 있다고 보았고,[^11] 베르간티뇨스 등은 공리를 세워 UCPS 쪽을 지지했다.[^7]
+마지막은 가정이다. 수학 연구는 모형 안의 가정에서 결론이 나온다. 알라에이 등은 플랫폼과 음악가의 이해를 함께 놓고 비례배분이 나을 수 있다고 보았고,[^11] 베르간티뇨스 등은 공리*를 세워 UCPS 쪽을 지지했다.[^7]
+
+[*] 증명 없이 받아들이는 기본 전제를 말한다.
 
 부정 재생도 같은 모양이다. UCPS가 클릭 농장에 강하다는 점은 두 문헌이 같지만, CNM 보고서는 부정이 저활동 계정과 가족 요금제 하위 계정으로 옮겨 갈 수 있다고 덧붙였다.[^8] 그래서 하위 음악가가 이득을 본다는 방향은 대체로 겹치되, 그 크기는 서비스와 나라, 연도에 따라 달라진다.
 

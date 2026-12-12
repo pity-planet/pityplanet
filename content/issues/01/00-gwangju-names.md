@@ -12,7 +12,7 @@ kind: article
 topic: 기획기사
 category_ko: 기획기사
 category_en: Special Report
-order: 12
+order: 14
 author: 에디터 @yhk
 summary_ko: 2026년 7월 1일 시행된 특별법은 전라남도와 광주광역시를 폐지하고 전남광주통합특별시를 설치했다(제7조). 구·군의 이름과 구역은 그대로 두었고(제9조), 5·18 관련 법률을 포함해 열다섯 건의 법률에서 '광주광역시'와 '전라남도'를 부칙으로 고쳐 썼다(부칙 제16조). 이 글은 법 원문과 보도로 무엇이 사라지고 무엇이 남았는지를 가려 적은 다음, 데리다의 흔적, 아카이브, 유령 개념으로 풀어 본다. 이름은 한꺼번에 사라지지 않았다. 법은 옛 이름의 서류를 새 이름의 서류로 '본다'고 정했고, 길 위의 표지판에는 석 달 뒤에도 '전라남도'가 남았다. 같은 법 제5조 ⑤는 사라진 광주광역시의 역사적 가치를 이어 가라고 정해 두었다.
 summary_en: The special act that took effect on 1 July 2026 abolished Jeollanam-do and Gwangju Metropolitan City and created the Jeonnam-Gwangju Special City (Article 7). It kept the names and boundaries of every district and county (Article 9), and its addenda rewrote "Gwangju Metropolitan City" and "Jeollanam-do" in fifteen other laws, including laws on the May 18 uprising (Addenda Article 16). This essay sorts what vanished from what stayed, using the statute and news reports, and reads it through Derrida's trace, archive and spectre. The names did not vanish at once. The law says old-name documents are to be "deemed" new-name documents, and three months later a road sign still read "Jeollanam-do". Article 5, paragraph 5 orders the new city to carry on the historical value of the abolished Gwangju.
@@ -30,7 +30,7 @@ date: 2026-12-12
 
 광주광역시라는 이름은 1995년 1월 1일에 시작됐다. 법률 제4789호가 행정구역을 그대로 둔 채 광주직할시를 광주광역시로 고쳤다.[^3] 그 앞의 직할시는 1986년 11월 1일에 생겼고, 그때 광주는 전라남도에서 갈라졌다.[^1][^3] 직할시 이전의 광주는 시였다. 이름이 바뀐 것은 이번이 처음이 아니다.
 
-이 글은 6월 30일 이후 그 이름이 어디서 어떻게 됐는지를 따라간다. 자료는 특별법 원문과 보도, 국가기록원의 기관 연혁이다. 읽는 도구로는 자크 데리다(1930~2004)의 개념 몇 개를 빌렸다. 데리다는 없어진 것이 깨끗이 없어지지 않고 자국을 남긴다는 생각을 오래 붙들고 글을 쓴 철학자다. 개념은 쓰는 자리에서 하나씩 풀어 둔다.
+이 글은 6월 30일 이후 그 이름이 어디서 어떻게 됐는지를 따라간다. 자료는 특별법 원문과 보도, 정부 기록을 보존하는 국가기록원의 기관 연혁이다. 읽는 도구로는 자크 데리다(1930~2004)의 개념 몇 개를 빌렸다. 데리다는 없어진 것이 깨끗이 없어지지 않고 자국을 남긴다는 생각을 오래 붙들고 글을 쓴 철학자다. 개념은 쓰는 자리에서 하나씩 풀어 둔다.
 
 ## Ⅱ. 지운 것과 남긴 것
 
@@ -61,7 +61,9 @@ date: 2026-12-12
 
 ## Ⅲ. 서류를 '본다'는 규정
 
-부칙 제7조 ②는 통합특별시를 설치할 때 등기부나 그 밖의 공부에 적힌 종전의 전라남도와 광주광역시 명의를 통합특별시의 명의로 본다고 정한다.[^2] ③은 설치 뒤 60일이 지날 때까지 옛 도지사, 광주광역시장, 교육감, 그리고 시장·군수·구청장 명의로 나가는 공문서와 민원문서와 납세고지서를 새 명의로 발급된 것으로 본다고 정한다.[^2] 조례와 규칙은 새것이 만들어질 때까지 종전 지역에만 적용된다(제10조 ①). 옛 법정계획과 행정서비스도 새 계획이 나올 때까지 효력을 유지한다(제14조).[^2]
+부칙* 제7조 ②는 통합특별시를 설치할 때 등기부나 그 밖의 공부에 적힌 종전의 전라남도와 광주광역시 명의를 통합특별시의 명의로 본다고 정한다.[^2] ③은 설치 뒤 60일이 지날 때까지 옛 도지사, 광주광역시장, 교육감, 그리고 시장·군수·구청장 명의로 나가는 공문서와 민원문서와 납세고지서를 새 명의로 발급된 것으로 본다고 정한다.[^2] 조례와 규칙은 새것이 만들어질 때까지 종전 지역에만 적용된다(제10조 ①). 옛 법정계획과 행정서비스도 새 계획이 나올 때까지 효력을 유지한다(제14조).[^2]
+
+[*] 부칙: 법의 끝에 붙어 시행일과 경과 규정을 적는 부분이다.
 
 법은 이름을 한꺼번에 바꾸지 않았다. 옛 이름으로 쓴 종이는 그대로 두고, 그 종이를 새 이름의 종이로 읽는 방법을 정했다.
 

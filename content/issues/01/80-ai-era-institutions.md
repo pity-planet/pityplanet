@@ -12,7 +12,7 @@ kind: article
 topic: 지역
 category_ko: 지역
 category_en: Region
-order: 20
+order: 22
 author: 에디터 @yhk
 summary_ko: 2026년 7월 1일 전라남도와 광주광역시가 폐지되고 인구 320만의 전남광주통합특별시가 출범했다. 1월에는 AI 기본법이 시행되었고 국제저작권관리단체연합(CISAC)의 2024년 연구는 2028년까지 음악 창작자의 수입이 24% 줄 수 있다고 전망했고 유네스코가 2026년 2월 보고서에서 이를 다시 실었다. 같은 해 광주 동구의 조사에서 지역 예술인의 창작 소득은 월 67만 2천 원이었다. 새 행정 체계가 문화 조직과 상징을 아직 정하는 중이고 기관이 쓸 AI 기준도 비어 있으므로, 지금 정한 기준이 이후 사업의 바탕이 된다. 이 글은 문화예술 기관이 맡아 온 일을 보존, 생산, 매개, 교육, 보호 다섯 기능으로 나누어 AI가 각 기능에 어떤 영향을 주는지 살핀다. 이어 문화예술의 소임을 기억과 판단과 만남으로 좁혀 놓고, 전남광주의 문화 기반과 브랜드 현황을 검토한다. 국내외 자료에서 확인되는 것은 기관의 공개 기준, 창작자 소득의 기록, 공공 자료의 이용 조건이 먼저 필요하다는 점이다. 이에 따라 2027년부터 2030년까지 열 개 사업, 총 200억 원 안팎의 규모를 제안한다. 예산과 목표치는 필자의 추정이며 근거와 계산을 함께 밝힌다.
 summary_en: On 1 July 2026 Jeollanam-do and Gwangju Metropolitan City were abolished and a special city of 3.2 million took their place. The AI Basic Act took effect in January, and a 2024 study commissioned by the International Confederation of Societies of Authors and Composers (CISAC) projected that music creators could lose 24% of their income by 2028, a figure UNESCO repeated in its February 2026 report. A 2026 survey in Gwangju's Dong District put local artists' creative income at 672,000 won a month. The new administration is still setting its cultural bureaus and its symbols, and institutions have no shared rule for AI, so what is decided now becomes the base for later projects. The article divides what cultural institutions do into five functions, preservation, production, mediation, education and protection, and asks how AI touches each. It narrows the mission of culture to memory, judgment and encounter, then reviews the region's cultural base and branding. The sources show that three things are needed first: published institutional rules, a record of creators' income, and stated terms for public materials. The article therefore proposes ten projects over 2027 to 2030, roughly 20 billion won in total. Budget and targets are the author's estimates, with their basis and arithmetic stated.
@@ -48,7 +48,11 @@ date: 2026-12-12
 
 ### 3. 연구 방법과 범위
 
-이론 문헌과 정책 문서, 공개 통계, 보도를 함께 읽었다. 학술 자료는 공공 가치론, 복제와 생성 기술이 창작의 다양성에 미치는 영향에 관한 실험 연구, 장소 브랜딩 연구를 골랐다. 해외 사례는 영국 예술위원회(Arts Council England, 이하 아트카운슬)가 2025~2026년에 낸 책임 있는 AI 보고서와 유네스코의 2026년 보고서를 썼다. 지역 자료는 문화체육관광부(이하 문체부)의 문화기반시설 총람, 광주광역시(이하 광주시)의 아시아문화중심도시 20년 성과 발표, 광주 동구의 예술인 실태조사, 통합특별시 출범과 조직 개편 보도다.
+이론 문헌과 정책 문서, 공개 통계, 보도를 함께 읽었다. 학술 자료는 공공 가치론**, 복제와 생성 기술이 창작의 다양성에 미치는 영향에 관한 실험 연구, 장소 브랜딩* 연구를 골랐다. 해외 사례는 영국 예술위원회(Arts Council England, 이하 아트카운슬)가 2025~2026년에 낸 책임 있는 AI 보고서와 유네스코의 2026년 보고서를 썼다. 지역 자료는 문화체육관광부(이하 문체부)의 문화기반시설 총람, 광주광역시(이하 광주시)의 아시아문화중심도시 20년 성과 발표, 광주 동구의 예술인 실태조사, 통합특별시 출범과 조직 개편 보도다.
+
+[*] 도시나 지역의 이미지를 만들고 알리는 일을 말한다.
+
+[**] 공공 기관이 사회에 어떤 가치를 만들어야 하는지를 따지는 이론이다.
 
 범위는 전남광주 전체를 다루되 광주 쪽 자료가 많다. 모든 수치는 공개된 보도와 문헌에서 가져왔고, 필자가 계산하거나 정한 숫자에는 그렇게 표시했다.
 

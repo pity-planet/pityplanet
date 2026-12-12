@@ -12,7 +12,7 @@ kind: article
 topic: 기획기사
 category_ko: 기획기사
 category_en: Special Report
-order: 13
+order: 15
 author: 에디터 @yhk
 summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 이 연구는 한 틀에서 본다. 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나누고, 2025~2026년의 시장과 공연장, 소득, 관객, 지원 현황 위에서 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악이 이 구조를 어떻게 바꾸는지도 살핀다. 공연 시장은 커졌는데 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능은 이어받은 곳이 뚜렷하지 않다. 라이브 클럽 전수 조사, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 영상 시청이 공연 관람으로 이어졌는지는 이용자 단위 자료가 없어 알 수 없다.
 summary_en: In autumn 2026 a live club suspension and inspections, an AI-made song at No. 1 on a chart, and the third anniversary of Onstage's closing arrived together. This study looks in one frame at which stretch of the route by which indie music reaches its audience is empty. Drawing on ecology and platformization research, it first divides distribution into four stages: discovery, vetting, live show and record. It then sets out the 2025-2026 situation in the market, venues, income, audiences and support, and compares the five jobs Onstage held in one place with overseas session channels. Next it weighs how recent issues, including the legal status of live clubs, session channels, streaming settlement, short video and AI music, change this structure. The live market grew, yet the share seeing indie shows fell from 27.5% in 2022 to 15.4% in 2024 (as reported in the press), and money gathers at the live show while exposure gathers in video, with few devices joining the two. The jobs passed to several hands, but no one has clearly taken over a person picking one act a week and presenting it. The study therefore proposes a live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video, and a rebuilt window for discovery. No user-level data show whether watching video led to attending shows.
@@ -96,7 +96,9 @@ date: 2026-12-12
 
 [*] 플랫폼이 이용자와 제작자에게 적용하는 규칙을 정하고 집행하는 방식을 뜻한다.
 
-모리스는 음악 추천 알고리즘이 문화 중개의 방식을 바꾼다고 본다.[^15] 부르디외의 문화 중개자 개념을 알고리즘 도구와 그 운영 회사로 넓혀 이들을 정보 중개자(infomediary)라 부르고, 데이터 마이닝으로 취향을 읽고 청중을 만드는 계산적 권력을 논의한다.
+모리스는 음악 추천 알고리즘이 문화 중개의 방식을 바꾼다고 본다.[^15] 부르디외*의 문화 중개자 개념을 알고리즘 도구와 그 운영 회사로 넓혀 이들을 정보 중개자(infomediary)라 부르고, 데이터 마이닝으로 취향을 읽고 청중을 만드는 계산적 권력을 논의한다.
+
+[*] 프랑스의 사회학자다.
 
 보니니와 간디니는 스포티파이 플레이리스트의 운영을 민속지적 연구로 좇아, 방송 편성자와 기자가 하던 문지기 구실이 사람 편집자와 알고리즘이 섞인 플랫폼으로 옮겨 갔다고 본다. 이들은 이를 편집과 알고리즘이 함께 청취의 의제를 정하는 힘이라 보고 '알고토리얼 권력'이라 불렀다.[^20] 프레이는 판도라와 스포티파이가 청취자를 보는 방식이 광고주가 요구하는 소비자 범주에 크게 좌우된다고 분석했다.[^21]
 
@@ -104,7 +106,9 @@ date: 2026-12-12
 
 ### 3. 국내 인디 씬 연구
 
-국내 연구는 홍대 씬을 중심으로 쌓였다. 이기형은 참여 관찰로 홍대 클럽 문화를 분석하고, 버밍엄 학파의 하위문화 이론이 한국 맥락에서 갖는 한계를 짚었다.[^16] 홍대 인디 문화는 계급적 저항성이나 단일한 정체성을 뚜렷이 보이지 않는다는 것이 결론이다. 양인화는 홍대 씬을 사례로 음악인이 활동 지역을 고르는 이유를 살폈다.[^17] 김효민은 2020년 1월부터 2022년 1월까지 포털에 쌓인 '홍대'와 '인디' 관련 텍스트를 네트워크 분석해, 팬데믹 이후 홍대의 공연이 실제 공간과 디지털 공간을 오가는 하이브리드 형태가 되었다고 분석했다.[^18] 이 연구는 공공기관, 방송국, 기업이 운영하는 디지털 플랫폼이 쓰였다는 점도 보였다. 다만 웹 텍스트에 의존한 분석이어서 현장을 직접 조사하지는 않았다는 한계가 있다.
+국내 연구는 홍대 씬을 중심으로 쌓였다. 이기형은 참여 관찰로 홍대 클럽 문화를 분석하고, 버밍엄 학파*의 하위문화 이론이 한국 맥락에서 갖는 한계를 짚었다.[^16] 홍대 인디 문화는 계급적 저항성이나 단일한 정체성을 뚜렷이 보이지 않는다는 것이 결론이다. 양인화는 홍대 씬을 사례로 음악인이 활동 지역을 고르는 이유를 살폈다.[^17] 김효민은 2020년 1월부터 2022년 1월까지 포털에 쌓인 '홍대'와 '인디' 관련 텍스트를 네트워크 분석해, 팬데믹 이후 홍대의 공연이 실제 공간과 디지털 공간을 오가는 하이브리드 형태가 되었다고 분석했다.[^18] 이 연구는 공공기관, 방송국, 기업이 운영하는 디지털 플랫폼이 쓰였다는 점도 보였다. 다만 웹 텍스트에 의존한 분석이어서 현장을 직접 조사하지는 않았다는 한계가 있다.
+
+[*] 영국 버밍엄대학에서 나온 청년 하위문화 연구의 흐름이다.
 
 플랫폼 지원과 영상 쪽을 다룬 연구도 있다. 네이버 뮤지션 리그를 분석한 연구는 문헌 조사와 관계자 인터뷰로 음원 공유, 오픈 마켓, 앨범 제작과 유통 지원이 인디 뮤지션의 진출로 이어졌다고 본다.[^22] 유재선은 유튜브에 원테이크 라이브 채널을 열어 인디 뮤지션 10명을 촬영하고 참여자를 인터뷰해, 유튜브가 홍보 매체 가운데 영향력이 크고 비용 대비 효율이 높다고 평가했으며 구독자 확보와 오프라인 연계를 과제로 꼽았다.[^23] 두 연구는 지원과 영상의 효과를 사례와 참여자 평가로 보았을 뿐 그것이 공연 관객으로 돌아오는지는 재지 않았고, 후자는 참여자가 적어 일반화에 한계가 있다고 밝혔다.
 
