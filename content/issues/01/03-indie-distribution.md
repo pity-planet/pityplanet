@@ -13,8 +13,8 @@ summary_en: In autumn 2026 a live club suspension and inspections, an AI-made so
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
 image: img/03-caudieux.jpg
 image_alt: 무대 위에서 팔을 들어 올린 가수를 그린 석판화
-image_credit_en: Henri de Toulouse-Lautrec, Caudieux at the Petit Casino, from Le Café Concert, 1893, lithograph. The Metropolitan Museum of Art, 23.30.3.8, Harris Brisbane Dick Fund, 1923. CC0 public domain. Duotone by .webwobble.
-image_credit_ko: 앙리 드 툴루즈로트레크, 〈프티 카지노의 코디외〉(《카페 콩세르》 연작), 1893년, 석판화. 메트로폴리탄미술관 23.30.3.8, Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
+image_credit_en: Henri de Toulouse-Lautrec, Caudieux at the Petit Casino, from Le Café Concert, 1893, lithograph. The Metropolitan Museum of Art, 23.30.3.8, Harris Brisbane Dick Fund, 1923. CC0 public domain. Source: metmuseum.org/art/collection/search/333861. Duotone by .webwobble.
+image_credit_ko: 앙리 드 툴루즈로트레크, 〈프티 카지노의 코디외〉(《카페 콩세르》 연작), 1893년, 석판화. 메트로폴리탄미술관 23.30.3.8, Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0). 출처: metmuseum.org/art/collection/search/333861. 듀오톤 처리 .webwobble.
 date: 2026-12-12
 ---
 === ko
@@ -65,7 +65,7 @@ date: 2026-12-12
 <figure class="plate" id="pl1">
 <img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="검은 석판화로 그린 카페 콘서트 무대 위의 가수" loading="lazy">
 <figcaption><b>도판 1</b> 앙리 드 툴루즈로트레크, 〈미국인 가수〉(《카페 콩세르》 연작), 1893년, 석판화.</figcaption>
-<p class="src">소장: 메트로폴리탄미술관, 소장번호 23.30.3.11. Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
+<p class="src">소장: 메트로폴리탄미술관, 소장번호 23.30.3.11. Harris Brisbane Dick Fund, 1923. 출처: metmuseum.org/art/collection/search/333864. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
 
 영국 센서스가 정책에 준 결론은 세 가지로 요약된다. 첫째, 규모가 다른 공연장은 서로 의존한다. 한 공연장의 운명이 같은 지역의 다른 공연장에 영향을 준다. 둘째, 영국 라이브 음악 생태계에서 가장 약한 고리는 중소 규모의 독립 공연장이다. 이들은 주변 개발과 인허가, 도시계획 규제에 가장 크게 흔들린다. 셋째, 지방정부의 부서 사이에서 문화 부서와 인허가·환경 부서의 태도가 다르다. 작은 공연장이 사라지면 신인이 처음 서는 무대가 사라지고, 그 무대에서 경력이 시작되는 더 큰 산업에도 영향이 간다(Behr et al. 2019).
@@ -547,7 +547,7 @@ The most widely used concept in live music research is the ecology. The UK Live 
 <figure class="plate" id="pl1">
 <img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="A singer on a café-concert stage, drawn in black lithograph" loading="lazy">
 <figcaption><b>Plate 1</b> Henri de Toulouse-Lautrec, American Singer, from Le Café Concert, 1893, lithograph.</figcaption>
-<p class="src">Collection of The Metropolitan Museum of Art, accession 23.30.3.11. Harris Brisbane Dick Fund, 1923. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
+<p class="src">Collection of The Metropolitan Museum of Art, accession 23.30.3.11. Harris Brisbane Dick Fund, 1923. Source: metmuseum.org/art/collection/search/333864. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
 </figure>
 
 The census's policy conclusions can be summed up in three points. First, venues of different sizes depend on one another; the fate of one affects others in the same area. Second, the weakest link in the UK live music ecology is the small and medium independent venue, which is most exposed to nearby development, licensing and planning rules. Third, within local government, culture departments and licensing or environmental departments take different attitudes. When a small venue disappears, so does the stage where newcomers first play, and the larger industry whose careers begin there is affected too (Behr et al. 2019).
