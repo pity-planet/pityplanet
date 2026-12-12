@@ -57,6 +57,8 @@ SHAFT = {('01', 1): '경험 구조의 변화다', ('01', 2): '감정과 대상',
          ('01', 4): '무엇이 지속되는가', ('01', 5): '존재 조건'}
 SHAFT_COL = ['red', 'black', 'white']
 CUR_TAGS = ''
+CUR_SLUG = ''
+FLOW_FILL = ''
 
 
 def shaft_phrase(heading):
@@ -83,7 +85,7 @@ def shaft_card(num, n, total, heading):
     tags = f'<span class="sh-g" lang="und">{tg}</span>' if tg else ''
     return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}" aria-hidden="true">'
             f'<span class="sh-n">{n:02d}</span>{tags}<span class="sh-t">{words}</span>'
-            f'<span class="sh-a">{asc_html(40 + n * 7 + len(num))}</span>'
+            f'<span class="sh-a">{asc_html(40 + n * 7 + len(num), CUR_SLUG, asciiart.words(CUR_TAGS))}</span>'
             f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
 
 
@@ -176,8 +178,19 @@ def ascii_block(cols, rows, seed):
     return f'<pre aria-hidden="true">{esc(chr(10).join(out))}</pre>{svg}'
 
 
-def asc_html(seed):
-    return f'<div class="ascw s">{ascii_block(56, 13, seed)}</div><div class="ascw l">{ascii_block(206, 17, seed + 1)}</div>'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import asciiart
+
+
+def asc_html(seed, motif='', fill='', cap=False):
+    if not (motif and asciiart.has(motif)):
+        return f'<div class="ascw s">{ascii_block(56, 13, seed)}</div><div class="ascw l">{ascii_block(206, 17, seed + 1)}</div>'
+    rs, rl = (13, 17) if motif == 'flow' else (18, 24)
+    out = f'<div class="ascw s">{asciiart.art(motif, 56, rs, fill, seed)}</div><div class="ascw l">{asciiart.art(motif, 206, rl, fill, seed + 1)}</div>'
+    if cap:
+        ce, ck = asciiart.CAPTIONS[motif]
+        out += f'<p class="asc-cap">{bi(esc(ce), esc(ck))}</p>'
+    return out
 
 
 def tags_html(tags):
@@ -247,7 +260,7 @@ def og_image(path, title, line):
 
 def masthead(B, deck_en, deck_ko, tags, seed, foot_l, foot_r):
     return f"""<section class="wmast"><div class="in"><h1 class="mx wm" aria-label=".webwobble">{WM}</h1><div class="mrule"></div>
-<p class="mdeck">{bi(esc(deck_en), esc(deck_ko))}</p>{tags_html(tags)}{asc_html(seed)}
+<p class="mdeck">{bi(esc(deck_en), esc(deck_ko))}</p>{tags_html(tags)}{asc_html(seed, 'flow', FLOW_FILL, True)}
 <p class="mfoot"><span>{foot_l}</span><span>{foot_r}</span></p></div></section>"""
 
 
@@ -425,10 +438,11 @@ def idx(a):
 
 
 def page_article(issue, i, B='../../../'):
-    global CUR_TAGS
+    global CUR_TAGS, CUR_SLUG
     a = issue['arts'][i]
     fm = a['fm']
     CUR_TAGS = fm.get('tags', '')
+    CUR_SLUG = a['slug']
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
     cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt=""></figure>' if fm.get('image') else ''
@@ -465,7 +479,7 @@ def page_article(issue, i, B='../../../'):
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True)}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
@@ -557,8 +571,9 @@ def fonts(body_text=''):
 
 
 def main():
-    global TICK, COLO
+    global TICK, COLO, FLOW_FILL
     issues = load()
+    if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
     for old in ('issues', 'about', 'projects'):

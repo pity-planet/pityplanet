@@ -23,3 +23,6 @@
 @media(min-width:760px){.ft .fw{font-size:calc((100vw - 80px) / 7.4)!important}}
 @media(min-width:1100px){.ft .fw{font-size:154px!important}}
 .ic-lines{grid-template-columns:1fr}.ic-lines li{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+/* ascii drawings: caption says what is drawn */
+.asc-cap{font-family:'MagPx','MagKR',sans-serif;font-size:11px;line-height:1.6;color:var(--m);margin:-6px 0 14px;max-width:62em;word-break:keep-all}
+.shaft .asc-cap{display:none}

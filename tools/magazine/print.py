@@ -53,10 +53,10 @@ def article_chapters(a):
 CONTENT_DIR = ['']
 
 
-def ascii_print(cols, rows, seed):
-    """B.ascii_block scaled to the text width (mono font advance is 0.5 em)."""
+def ascii_print(cols, rows, seed, motif='', fill=''):
+    """An ASCII drawing scaled to the text width (mono font advance is 0.5 em)."""
     fs = TXT_W / (cols * .5)  # mm per em
-    blk = B.ascii_block(cols, rows, seed)
+    blk = B.asciiart.art(motif, cols, rows, fill, seed) if motif and B.asciiart.has(motif) else B.ascii_block(cols, rows, seed)
     return f'<div class="asc" style="font-size:{fs:.3f}mm;height:{rows * .917 * fs:.2f}mm">{blk}</div>'
 
 
@@ -74,6 +74,7 @@ def build_html(iss, pages):
     theme = fm.get('theme_ko', ''); theme_en = fm.get('theme_en', '')
     date = fm.get('date', '')
     arts = iss['arts']
+    FLOW = ' / '.join(B.g(a['fm'], 'cover', 'en') for a in arts if B.g(a['fm'], 'cover', 'en'))
     alltags = ' / '.join(a['fm'].get('tags', '') for a in arts if a['fm'].get('tags'))
     seen, tl = set(), []
     for t in alltags.split('/'):
@@ -108,7 +109,8 @@ def build_html(iss, pages):
         body.append(f'''
 <section class="opener">
   <div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>
-  {ascii_print(104, 14, 40 + i)}
+  {ascii_print(104, 22, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}
+  <p class="acap">{esc(B.asciiart.CAPTIONS.get(a['slug'], ('', ''))[1])}</p>
   <div class="omid">
     <h1>{esc(title)}</h1>
     <p class="odek">{esc(dek)}</p>
@@ -136,7 +138,7 @@ def build_html(iss, pages):
   <div class="tochd"><span>CONTENTS</span><b>목차</b></div>
   <p class="tocth">{num}호 · {esc(theme)}</p>
   <ol>{"".join(toc)}</ol>
-  {ascii_print(104, 8, 7)}
+  {ascii_print(104, 8, 7, 'flow', FLOW)}
 </section>
 {"".join(body)}
 <section class="colo">
@@ -149,13 +151,14 @@ def build_html(iss, pages):
     <dt>수록</dt><dd><ul>{items}</ul></dd>
     <dt>누리집</dt><dd>https://pity-planet.github.io/pityplanet/</dd>
     <dt>글꼴</dt><dd>제호와 표제는 갈무리11(SIL OFL 1.1)과 Unbounded(SIL OFL 1.1), 본문은 조선일보명조(© 조선일보, 개인과 기업에 무료 제공)와 Source Serif 4(SIL OFL 1.1)로 짠다.</dd>
+    <dt>그림</dt><dd><ul><li>{esc(B.asciiart.CAPTIONS['flow'][1])} (목차, 뒤표지)</li>{"".join(f"<li>{i:02d} {esc(B.asciiart.CAPTIONS[a['slug']][1])}</li>" for i, a in enumerate(arts, 1) if a['slug'] in B.asciiart.CAPTIONS)}</ul></dd>
     <dt>저작권</dt><dd>각 글의 저작권은 필자에게 있다. 이 인쇄판은 같은 호의 누리집 판과 같은 원고로 만든다.</dd>
   </dl>
 </section>
 <section class="back">
   <div class="b-logo"><span class="o">.web</span>wobble</div>
   <div class="b-url">pity-planet.github.io/pityplanet</div>
-  {ascii_print(104, 14, 99)}
+  {ascii_print(104, 14, 99, 'flow', FLOW)}
 </section>
 </body></html>'''
 
@@ -224,6 +227,7 @@ i{font-style:normal}
 .toc .asc{margin-top:auto}
 
 /* ascii */
+.acap{font:7.5pt/1.5 Px;color:#000;margin:1.5mm 0 0}
 .asc{position:relative;width:168mm;overflow:hidden}
 .asc pre{margin:0;font-family:PxM;line-height:.917;white-space:pre;color:#000}
 .asc svg{position:absolute;left:0;top:0;width:100%;height:100%}
