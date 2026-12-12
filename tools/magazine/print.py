@@ -124,7 +124,7 @@ def build_html(iss, pages):
     ctx = dict(ascii=lambda a, motif, cols, rows, seed: ascii_fixed(a, motif, cols, rows, seed),
                cap=lambda slug: B.asciiart.CAPTIONS.get(slug, ('', ''))[1], chs=article_chapters)
     # sections in order of first appearance (front matter section_ko, else tag_ko)
-    SEC_EN = {'특집': 'Feature', '연구': 'Research', '노트': 'Notes', '기고': 'Contribution', '제안': 'Proposal', '색인': 'Index', '기록': 'Record'}
+    SEC_EN = {'특집': 'Feature', '연구': 'Research', '노트': 'Notes', '기고': 'Contribution', '제안': 'Proposal', '색인': 'Index', '기록': 'Record', '헛소리': 'Nonsense', '자료': 'Data'}
     kind_of = lambda a: a['fm'].get('kind') or {'기록': 'record', '노트': 'note', '특집': 'feature', '대화': 'interview', '인터뷰': 'interview', '헛소리': 'column'}.get(B.g(a['fm'], 'tag', 'ko'), '')
     def sec_of(a):
         k = a['fm'].get('section') or a['fm'].get('section_ko') or ('연구' if kind_of(a) == 'record' else B.g(a['fm'], 'tag', 'ko'))
@@ -229,7 +229,7 @@ def build_html(iss, pages):
     # ---- sections
     mid_html = ''
     for si, (sk, sa) in enumerate(sections):
-        mid_html += f'<section class="full R kfill sdiv"><div class="sd-name"><i>{si + 1:02d}</i>{esc(sk[0])} · {esc(sk[1]).upper()}</div></section>'
+        if sk[0] not in NODIV: mid_html += f'<section class="full R kfill sdiv"><div class="sd-name"><i>{si + 1:02d}</i>{esc(sk[0])} · {esc(sk[1]).upper()}</div></section>'
         for j, a in sa: mid_html += units[j]['html']
         if si < len(sections) - 1:
             mid_html += f"""<section class="full L"><div class="xp"><h2>{esc(sk[0])} · 발췌</h2>{"".join(f'<div class="xi"><blockquote>{esc(units[j]["quote"])}</blockquote><p><b>{j:02d}</b>{esc(units[j]["title"])}</p></div>' for j, _ in sa)}</div></section>"""
@@ -659,6 +659,7 @@ def render_file(work, name, pdf):
 
 FULLS = []  # [head, full-page sections...] of the last build
 MARKS = {}
+NODIV = {'헛소리'}  # sections that open without a divider (the closing column)
 BLANKS = set()  # parity markers that need a blank leaf in front
 FILL = set()   # articles whose body ends on an even page: an end page is added so the next opener spread starts even
 PAD = [0]      # reserve blank pages before the colophon so the book is a whole number of 16-page signatures
