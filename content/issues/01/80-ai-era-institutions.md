@@ -123,22 +123,7 @@ Doshi와 Hauser의 글쓰기 실험에서 AI가 낸 아이디어를 받은 사�
 
 2024년 예술인 실태조사(2025년 3월 발표)에서 2023년 예술인 1인당 평균 연소득은 1,055만 원이었고 국민 평균 2,554만 원의 41.3%였다. 분야별로 건축은 4,261만 원, 만화는 2,684만 원, 방송·연예는 2,485만 원이었고 음악은 901만 원, 무용 802만 원, 미술 603만 원, 문학 454만 원, 사진 334만 원이었다. 예술 경력 단절의 주된 이유는 수입 부족으로 65.5%였다.[^23][^24]
 
-<figure class="chart" id="fig3">
-<figcaption><b>그림 2</b> 예술인 연소득, 전국 평균과 분야별, 2023년 (만 원)</figcaption>
-<div class="bars" role="img" aria-label="국민 평균 2554, 예술인 전국 평균 1055, 건축 4261, 만화 2684, 방송연예 2485, 음악 901, 무용 802, 미술 603, 문학 454, 사진 334">
-<div class="br"><span class="bl">국민 1인 평균</span><span class="bt"><i style="width:59.9%" title="2,554"></i></span><b>2,554</b></div>
-<div class="br hi"><span class="bl">예술인 전체 평균</span><span class="bt"><i style="width:24.8%" title="1,055"></i></span><b>1,055</b></div>
-<div class="br hi"><span class="bl">건축</span><span class="bt"><i style="width:100%" title="4,261만 원"></i></span><b>4,261</b></div>
-<div class="br"><span class="bl">만화</span><span class="bt"><i style="width:63%" title="2,684만 원"></i></span><b>2,684</b></div>
-<div class="br"><span class="bl">방송·연예</span><span class="bt"><i style="width:58.3%" title="2,485만 원"></i></span><b>2,485</b></div>
-<div class="br"><span class="bl">음악</span><span class="bt"><i style="width:21.1%" title="901만 원"></i></span><b>901</b></div>
-<div class="br"><span class="bl">무용</span><span class="bt"><i style="width:18.8%" title="802만 원"></i></span><b>802</b></div>
-<div class="br"><span class="bl">미술</span><span class="bt"><i style="width:14.2%" title="603만 원"></i></span><b>603</b></div>
-<div class="br"><span class="bl">문학</span><span class="bt"><i style="width:10.7%" title="454만 원"></i></span><b>454</b></div>
-<div class="br"><span class="bl">사진</span><span class="bt"><i style="width:7.8%" title="334만 원"></i></span><b>334</b></div>
-</div>
-<p class="src">자료: 문화체육관광부·한국문화관광연구원 2024 예술인 실태조사, 서울신문 보도 인용. 광주 동구 조사의 창작 소득은 정의와 표본이 달라 넣지 않았다. 막대 길이는 4,261만 원을 끝으로 한다.[^23][^24]</p>
-</figure>
+분야별 소득을 그린 도표는 같은 호의 「한국 문화예술 시장 2025~2026」에 실려 있다.
 
 광주 동구의 조사는 같은 문제를 더 가까이서 보인다. 창작 소득이 100만 원 미만인 응답자가 51.1%, 창작 소득이 아예 없는 응답자가 23.4%, 300만 원 이상은 4.6%였다. 응답자의 73.7%가 창작 외의 스트레스를 겪었고 그중 70.3%가 낮은 보수를 이유로 꼽았다. 필요한 지원으로는 지원금 규모 확대가 62.7%로 가장 많았다.[^6] 이 조사는 동구 한 곳의 502명이 대상이다.
 
@@ -516,22 +501,7 @@ Total stock does not secure access. In a report using the 2025 local culture cen
 
 In the 2024 Artists Survey, released March 2025, the mean annual income of an artist in 2023 was 10.55 million won, or 41.3% of the national mean of 25.54 million. By field, architecture earned 42.61 million, comics 26.84 million and broadcasting and entertainment 24.85 million, while music earned 9.01 million, dance 8.02 million, fine art 6.03 million, literature 4.54 million and photography 3.34 million. Lack of income was the main reason for career breaks at 65.5%.[^22][^23]
 
-<figure class="chart" id="fig3">
-<figcaption><b>Figure 2</b> Annual artist income, national mean and by field, 2023 (10,000 won)</figcaption>
-<div class="bars" role="img" aria-label="National mean 2554, artists overall 1055, architecture 4261, comics 2684, broadcast 2485, music 901, dance 802, fine art 603, literature 454, photography 334">
-<div class="br"><span class="bl">National mean</span><span class="bt"><i style="width:59.9%" title="2,554"></i></span><b>2,554</b></div>
-<div class="br hi"><span class="bl">Artists overall</span><span class="bt"><i style="width:24.8%" title="1,055"></i></span><b>1,055</b></div>
-<div class="br hi"><span class="bl">Architecture</span><span class="bt"><i style="width:100%" title="4,261"></i></span><b>4,261</b></div>
-<div class="br"><span class="bl">Comics</span><span class="bt"><i style="width:63%" title="2,684"></i></span><b>2,684</b></div>
-<div class="br"><span class="bl">Broadcast, entertainment</span><span class="bt"><i style="width:58.3%" title="2,485"></i></span><b>2,485</b></div>
-<div class="br"><span class="bl">Music</span><span class="bt"><i style="width:21.1%" title="901"></i></span><b>901</b></div>
-<div class="br"><span class="bl">Dance</span><span class="bt"><i style="width:18.8%" title="802"></i></span><b>802</b></div>
-<div class="br"><span class="bl">Fine art</span><span class="bt"><i style="width:14.2%" title="603"></i></span><b>603</b></div>
-<div class="br"><span class="bl">Literature</span><span class="bt"><i style="width:10.7%" title="454"></i></span><b>454</b></div>
-<div class="br"><span class="bl">Photography</span><span class="bt"><i style="width:7.8%" title="334"></i></span><b>334</b></div>
-</div>
-<p class="src">Source: Ministry of Culture, Sports and Tourism and Korea Culture and Tourism Institute, 2024 Artists Survey, via Seoul Shinmun. The Dong District creative income uses a different definition and sample and is left out. Bar length ends at 42.61 million won.[^22][^23]</p>
-</figure>
+A chart of income by field appears in "The Korean Arts Market, 2025–2026" in the same issue.
 
 The Dong District survey shows the same problem closer up. Respondents with creative income under one million won a month were 51.1%, those with none 23.4%, and those above three million 4.6%. Of respondents, 73.7% reported stress outside the work itself, and 70.3% of those named low pay. The most wanted support was larger grants, at 62.7%.[^6] The survey covers 502 people in one district.
 
