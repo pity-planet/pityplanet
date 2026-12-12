@@ -24,6 +24,8 @@ date: 2026-12-12
 
 ## Ⅰ. 서론
 
+> [질문] 판이 커졌다는 말과 지역 시장이 꺾였다는 말은 어떻게 같은 해에 함께 참일 수 있는가?
+
 ### 1. 문제 제기
 
 2026년 가을에 문화예술 시장을 말하는 숫자 세 개가 가까운 시기에 나왔다. 예술경영지원센터는 2월에 낸 보고서에서 2025년 공연 티켓 판매액이 1조 7,326억 원으로 전년보다 18.8% 늘었다고 집계했다.[^1] 문화체육관광부(이하 문체부)와 예술경영지원센터가 낸 2026 미술시장조사는 2025년 미술시장을 6,382억 원으로 보았다. 전년보다 3.8% 커졌지만 2022년의 8,066억 원에는 20.9% 못 미친다.[^2] 11월 초에 보도된 2026년 3분기 공연시장 분석은 전국 판매액이 전년 같은 분기보다 7.5% 줄었고 수도권 밖은 약 36.7% 줄었다고 전했다.[^3]
@@ -59,7 +61,11 @@ date: 2026-12-12
 
 서로 다른 기관이 정의를 달리해 낸 숫자이므로 합산하지 않는다. 한 해의 증감을 나란히 세우는 데까지만 쓴다. 광주 인구와 같은 보조 수치는 해당 지방정부와 행정안전부 발표를 인용했다.
 
+그렇다면 이 어긋남을 설명할 틀이 필요하다. 다음 장은 공연 시장의 구조와 예술인의 소득을 함께 읽을 수 있는 이론을 고른다.
+
 ## Ⅱ. 분석 틀
+
+> [질문] 공연 시장의 쏠림과 예술인의 낮은 소득을 한 번에 설명하는 이론은 무엇인가?
 
 ### 1. 비용병과 슈퍼스타
 
@@ -81,7 +87,11 @@ date: 2026-12-12
 
 공연 티켓 판매액은 전산 발권된 유료 판매액이다. 무료 공연이 예매수에는 들어가지만 판매액에는 들어가지 않는다. 그래서 '티켓 1매당 평균 판매액'은 무료 표를 평균에 넣은 값이다. 현장 판매나 전산 연계가 되지 않은 소규모 공연은 빠질 수 있다.[^1] 미술시장 규모는 화랑, 경매, 아트페어의 거래액에 미술관과 공공기관의 구입액을 더한 값이고, 아트페어는 화랑 판매와 겹치는 부분을 뺀다. 극장 매출, 독서율, 관람률은 각각 다른 조사다. 한 숫자를 다른 영역의 숫자와 합산하거나 비율로 만들지 않는다. 단, 이 연구가 직접 계산한 값, 예컨대 인구 대비 비중이나 가격 분해는 계산식을 본문에 밝히고 필자 계산이라고 적는다.
 
+이 틀을 쥐고 보면 먼저 확인할 곳은 판 전체의 크기다. 다음 장은 공연 시장이 2025년에 얼마나 커졌고 그 증가가 어떤 공연에서 나왔는지 본다.
+
 ## Ⅲ. 공연 시장
+
+> [질문] 2025년 공연 판매액 18.8% 증가는 무엇이 만들었고, 2026년에는 왜 방향이 두 번 바뀌었는가?
 
 ### 1. 규모와 성장
 
@@ -175,7 +185,11 @@ date: 2026-12-12
 
 두 번의 전환을 보면 분기 숫자 하나로 추세를 말하기 어렵다. 수도권 비중은 2025년 3분기에 76.3%였다가 2026년 3분기에 83.8%가 된다(2026년 3분기 비중 83.8%와 증가분 7.5%포인트에서 필자가 거슬러 계산한 값이다). 한 분기에 7.5%포인트가 움직이는 시장은 소수 대형 공연의 유무가 지역 숫자를 정하는 시장이다.
 
+증가분이 대형 공연과 대중예술에 몰렸다면 그 공연이 열린 곳도 함께 보아야 한다. 다음 장은 판매액을 지역으로 나눈다.
+
 ## Ⅳ. 수도권 집중
+
+> [질문] 수도권의 판매액 비중이 인구 비중보다 이만큼 높은 격차는 어디서 생기는가?
 
 ### 1. 공급과 수요의 간격
 
@@ -221,7 +235,11 @@ date: 2026-12-12
 
 2026년 상반기의 81.0%는 상승이 멈춘 것처럼 보였다. 3분기의 83.8%는 이를 되돌렸다. 한 해 안에서 반기마다 방향이 달랐으므로 2026년 연간 값이 나오기 전에는 비중이 내려가는지 말할 수 없다.
 
+수도권의 몫이 이만큼 크다면 그 바깥에서는 시장이 어떤 모양으로 남는가. 다음 장은 광주와 전남을 들여다본다.
+
 ## Ⅴ. 광주와 전남
+
+> [질문] 전국 판매액의 1.64%를 가진 광주는 어떤 구성으로 움직이고, 전남은 무엇이 다른가?
 
 ### 1. 규모
 
@@ -288,7 +306,11 @@ date: 2026-12-12
 
 확인된 것만 정리하면 이렇다. 광주의 공연 공급(건수)은 인구 비중에 가깝고 수요(판매액)는 인구 비중의 6할이다. 수요를 채우는 장르가 한 곳에 치우쳐 있어서 해마다 대형 공연의 유치 여부가 판매액을 정한다. 클래식은 한 해에 절반 넘게 줄었다. 원인은 이 자료로 알 수 없고 지역 공연장의 기획 목록과 대조해야 한다.
 
+공연 한 분야만으로는 지역 시장의 사정을 다 말할 수 없다. 다음 장은 같은 해 미술 시장을 놓고 쏠림이 다른 분야에서도 나타나는지 확인한다.
+
 ## Ⅵ. 미술 시장
+
+> [질문] 6,382억 원으로 돌아선 미술 시장은 어디가 끌었고, 시장의 중간은 어떻게 되었는가?
 
 ### 1. 국내 시장
 
@@ -338,7 +360,11 @@ date: 2026-12-12
 
 민간 후원은 줄고 있다. 한국메세나협회에 따르면 2025년 기업의 미술·전시 지원은 27.7% 줄었다. 유통업계의 지원이 줄어든 영향으로 설명된다.[^27] 메세나협회가 분야별로 발표한 증감 가운데 미술·전시는 감소 폭이 가장 컸다.
 
+미술 시장에서도 돈은 위쪽 거래로 모였다. 그러면 시장 바깥에서 사람들이 문화를 쓰는 방식은 어떻게 달라졌는가. 다음 장은 관람과 독서를 본다.
+
 ## Ⅶ. 관람과 독서
+
+> [질문] 공연 판매액이 늘어난 해에 관람률, 독서율, 극장 매출은 왜 함께 줄었는가?
 
 ### 1. 관람률
 
@@ -390,7 +416,11 @@ date: 2026-12-12
 | 독서 | 성인 종합독서율 | 38.5% | -4.5%p(2023년 대비) |
 | 후원 | 기업 문화예술 지원 | 1,968억 원 | -7.4% |
 
+소비하는 사람의 수가 줄었는데 판매액이 늘었다면, 이 시장에서 일하는 사람에게 돌아가는 몫이 따로 있는지 물어야 한다. 다음 장은 예술인의 소득과 후원을 본다.
+
 ## Ⅷ. 일하는 사람과 후원
+
+> [질문] 커진 시장의 몫은 예술인의 소득과 기업 후원에 닿는가?
 
 ### 1. 예술인의 소득
 
@@ -443,12 +473,16 @@ date: 2026-12-12
 | 예술인 생활자금 융자 | 140억 원 | 200억 원 | 200억 원 |
 | 예술인 전세자금 융자 | 140억 원 | 400억 원 | 400억 원 |
 | 지역예술활성화(신규) | 없음 | 215억 원 | 215억 원 |
-| 케이-콘텐츠 펀드 출자 | 4,300억 원 | 확인 못 함 | 5,795억 원 |
-| 콘텐츠 정책금융 합계 | 확인 못 함 | 2조 2,000억 원(보도) | 확정 보도자료에 합계 없음 |
+| 케이-콘텐츠 펀드 출자 | 4,300억 원 | 자료 없음 | 5,795억 원 |
+| 콘텐츠 정책금융 합계 | 자료 없음 | 2조 2,000억 원(보도) | 확정 보도자료에 합계 없음 |
 
 청년문화패스의 확정 증가분 6,494억 원은 문체부 전체 증가분의 36.6%다(필자 계산). 정부안은 헤럴드경제 보도에서, 확정치와 2026년 값은 문체부 보도자료에서 가져왔다.
 
+시장의 몫과 일하는 사람의 소득이 이만큼 떨어져 있다면 정책은 이 간격을 어떻게 다루고 있는가. 다음 장은 최근 쟁점을 살핀다.
+
 ## Ⅸ. 최근 쟁점
+
+> [질문] 확정된 2027년 예산은 지금의 시장 구조 어디로 흘러 들어가는가?
 
 ### 1. 수요 보조의 설계
 
@@ -470,7 +504,11 @@ date: 2026-12-12
 
 한국의 공연 통계는 「공연법」 제4조가 공연 정보 제공을 의무로 해서 2019년 6월 이후 비교적 정확하다.[^1] 미술은 문체부의 시장조사가, 극장은 영화진흥위원회가, 독서는 문체부의 별도 조사가 따로 낸다. 같은 해에 이 영역들을 한 표에 놓으려면 필자가 이 연구에서 한 것처럼 보도와 보고서를 일일이 모아야 한다. 정의가 다른 통계들을 이어 보는 한 곳의 편람이 없다는 점은 이 연구의 한계이기도 하다.
 
+쟁점을 짚어 보면 예산의 방향이 시장 구조와 맞물리는 지점이 보인다. 다음 장은 지금까지의 숫자를 모아 시장을 하나의 그림으로 읽고 제안을 낸다.
+
 ## Ⅹ. 논의와 제안
+
+> [질문] 숫자들을 한 장의 그림으로 읽으면 어떤 시장이 보이고, 무엇을 바꾸어야 하는가?
 
 ### 1. 두 개의 시장
 
@@ -496,7 +534,27 @@ date: 2026-12-12
 
 다섯째, 예술인 소득 조사를 시장 통계와 같은 해에 맞춘다. 예술인 실태조사는 2023년 소득을 2025년에 발표했고 공연 판매액은 2025년을 2026년에 발표한다. 시장이 커진 해에 예술인 소득이 어떻게 움직였는지 같은 해 기준으로 비교할 수 있어야 시장 성장이 일하는 사람에게 닿는지 말할 수 있다.
 
-## Ⅺ. 결론과 한계
+제안은 지금의 숫자에서 나왔으므로 앞으로의 숫자가 어떻게 움직이는지에 따라 달라진다. 다음 장은 어떤 지표를 지켜보아야 하는지 정리한다.
+
+## Ⅺ. 전망
+
+> [질문] 앞으로 1~2년 사이 어떤 숫자가 이 연구의 읽기를 확인하거나 뒤집는가?
+
+아래는 필자의 전망이다. 지금까지 확인한 숫자에서 이어지는 범위에서만 말하고, 새로운 수치는 더하지 않는다.
+
+먼저 공연 시장에서 수도권의 몫이다. 이 몫은 2022년 76.3%에서 2025년 82.7%로 3년 연속 올랐고, 2026년에는 상반기 81.0%, 3분기 83.8%로 갈렸다. 2026년 연간 값이 나오면 상반기 숫자의 하락이 일시적이었는지 판가름이 난다. 연간 몫이 82.7%를 넘으면 쏠림은 이어진 것이고, 그 밑으로 내려오면 지역 공연의 몫이 처음 되돌아온 해가 된다. 이 숫자는 2027년 2월쯤 예술경영지원센터의 연간 보고서에서 나올 것이다.
+
+다음은 청년문화패스다. 확정 예산은 6,855억 원으로 2025년 공연 티켓 판매액의 40%에 해당하는 크기이고, 1인당 국비가 수도권 10만 원, 비수도권 15만 원으로 다르게 설계되었다. 이 차등이 지역의 소비를 얼마나 끌어올리는지는 사용처별, 지역별 집행 결과가 공개되어야 볼 수 있다. 보조가 공연 판매액에서 수도권의 몫을 낮추는지, 아니면 이미 큰 시장의 판매액을 더 키우는지에 따라 이 사업의 평가가 갈린다.
+
+세 번째는 광주와 전남이다. 전남광주통합특별시가 출범하면 두 지역의 공연 통계는 한 행정구역으로 합쳐 집계된다. 광주 1.64%와 전남의 62억 원이 합쳐진 값이 앞으로의 기준선이 된다. 합산 이후의 숫자를 합산 이전과 이어서 읽으려면 지금의 광주, 전남 값을 따로 보존해 두어야 한다.
+
+넷째는 미술 시장이다. 2025년의 6,382억 원은 2022년의 8,066억 원에 아직 1,684억 원 모자란다. 반등을 끈 것은 경매였고 공공 구입은 10.1% 줄었다. 2026년 조사에서 경매가 다시 오르고 공공 구입이 계속 줄면, 회복은 위쪽 거래에 한정된 것으로 읽어야 한다. 반대로 공공 구입이 늘면서 화랑이 함께 오르면 시장의 중간이 살아난다는 뜻이다.
+
+마지막은 예술인의 소득이다. 지금의 소득 조사는 2023년 값을 2025년에 알려서 시장이 커진 해와 맞출 수 없다. 다음 조사에서 창작 활동 소득이 1,055만 원보다 늘면 시장의 성장이 일하는 사람에게 닿기 시작한 것으로 볼 수 있다. 시장은 커졌는데 소득이 제자리면 이 연구가 말한 간격은 더 벌어진 것이다.
+
+이 다섯 지표는 서로 다른 해에 나온다. 그래서 한 해의 숫자 하나로 시장 전체를 판정하기 어렵고, 같은 질문을 여러 해에 걸쳐 되풀이해서 묻는 쪽이 낫다. 결론은 그 질문들을 정리한 것이다.
+
+## Ⅻ. 결론과 한계
 
 이 연구는 2025~2026년 한국 문화예술 시장의 공연, 미술, 영화, 독서, 음악과 예술인 소득을 원자료와 공개 보고로 나란히 놓고, 커진 몫이 어디에 쌓였는지 확인했다. 결과는 다섯 가지다.
 
@@ -555,6 +613,8 @@ date: 2026-12-12
 
 ## Ⅰ. Introduction
 
+> [Question] How can 'the market grew' and 'the regional market fell' both be true in the same year?
+
 ### 1. The problem
 
 Three numbers about Korea's arts market arrived within weeks of each other in the autumn of 2026. In its annual report, published in February, the Korea Arts Management Service (KAMS) counted 1.7326 trillion won in performing-arts ticket sales for 2025, up 18.8%.[^1] The Ministry of Culture, Sports and Tourism (MCST) and KAMS released the 2026 Art Market Survey, which put the domestic art market in 2025 at 638.2 billion won. That is 3.8% above the year before and still 20.9% below the 806.6 billion won of 2022.[^2] In early November, coverage of the third-quarter performing-arts report said national ticket sales were 7.5% lower than a year earlier, and sales outside the capital area about 36.7% lower.[^3]
@@ -590,7 +650,11 @@ The method is a documentary review of published primary data and government surv
 
 Because different agencies define their numbers differently, the figures are not added together. They are lined up only to compare the direction of change in a given year. Where this study calculates a value itself, such as a population share or a price decomposition, the formula is given in the text and marked as the author's calculation.
 
+The mismatch calls for a frame to read it. The next chapter chooses the theories that can read the structure of the performance market and artists' income together.
+
 ## Ⅱ. Analytical frame
+
+> [Question] Which theories explain both the concentration of the performance market and artists' low incomes?
 
 ### 1. Cost disease and superstars
 
@@ -612,7 +676,11 @@ Menger summarised the artistic labour market as one where employment and unemplo
 
 Ticket sales in KOPIS are paid sales through electronic ticketing. Free performances count in the number of tickets booked but not in sales, so "average sales per ticket" averages free tickets in. Walk-up sales and small performances not linked to the system may be missing.[^1] The size of the art market is the transactions of galleries, auctions and art fairs plus purchases by museums and public bodies, and art-fair sales are counted net of what galleries sold there. Cinema revenue, reading rates and attendance rates come from separate surveys. No figure is added to a figure from another area. Values calculated for this study are marked as the author's calculation.
 
+With that frame in hand, the first thing to check is the size of the whole market. The next chapter looks at how far the performance market grew in 2025 and in which productions the growth came.
+
 ## Ⅲ. The performance market
+
+> [Question] What produced the 18.8% rise in 2025 performance sales, and why did the direction change twice in 2026?
 
 ### 1. Scale and growth
 
@@ -706,7 +774,11 @@ The third-quarter drop was largest outside the capital. Sales in the capital are
 
 What the two turns show is that one quarterly figure cannot carry a trend. The capital area's share was 76.3% in the third quarter of 2025 and 83.8% in the third quarter of 2026 (the earlier value is worked back from the reported 7.5-point increase). A market whose share moves 7.5 points in a quarter is one where the presence or absence of a few large shows sets the regional number.
 
+If the increase gathered in large productions and popular entertainment, the places where they were staged must be read too. The next chapter divides sales by region.
+
 ## Ⅳ. The capital-area concentration
+
+> [Question] Where does the gap between the capital area's share of sales and its share of population come from?
 
 ### 1. The gap between supply and demand
 
@@ -752,7 +824,11 @@ Figure 4 extends the capital-area share of sales over five years. It was 79.9% i
 
 The 81.0% of the first half of 2026 looked like a pause in the rise, and the 83.8% of the third quarter reversed it. The direction differed from one half-year to the next within the same year, so whether the share is coming down cannot be said before the 2026 full-year value is out.
 
+If the capital area's share is this large, we need to know what shape the market takes outside it. The next chapter looks at Gwangju and Jeonnam.
+
 ## Ⅴ. Gwangju and Jeonnam
+
+> [Question] By what composition does Gwangju, with 1.64% of national sales, move, and how does Jeonnam differ?
 
 ### 1. Scale
 
@@ -819,7 +895,11 @@ Population is the background. Gwangju's population fell about 78,000, or 5.3%, o
 
 What can be stated is this. Gwangju's supply of productions is close to its population share, and its demand in sales is six-tenths of it. The genre that fills demand is concentrated in one place, so whether large shows are brought in decides sales each year. Classical music fell by more than half in one year. The cause cannot be read from these data and would have to be checked against venues' programme lists.
 
+One field cannot describe a regional market in full. The next chapter takes the art market of the same year and asks whether the concentration appears there too.
+
 ## Ⅵ. The art market
+
+> [Question] What led the art market's return to 638.2 billion won, and what happened to the middle of the market?
 
 ### 1. The domestic market
 
@@ -869,7 +949,11 @@ The shape matches Korea's. The expensive end rises and the cheap end falls or st
 
 Private support is shrinking. According to the Korea Mecenat Association, corporate support for art and exhibitions fell 27.7% in 2025, a drop explained by retailers pulling back.[^26] Among the fields the association reported, art and exhibitions saw the largest fall.
 
+In the art market, too, money gathered in the upper trades. We then need to ask how people use culture outside the market. The next chapter looks at attendance and reading.
+
 ## Ⅶ. Attendance and reading
+
+> [Question] Why did attendance, reading and cinema revenue fall together in a year when performance sales rose?
 
 ### 1. Attendance
 
@@ -921,7 +1005,11 @@ Table 7 gathers the figures of this chapter and the last. Because definitions di
 | Reading | Adult reading rate | 38.5% | -4.5 pts (vs 2023) |
 | Support | Corporate arts support | 196.9 billion won | -7.4% |
 
+If the number of consumers fell while sales rose, we must ask whether anything of the rise goes to the people who work in the market. The next chapter looks at artists' income and corporate support.
+
 ## Ⅷ. People who work, and who pays
+
+> [Question] Does the larger share of the market reach artists' income and corporate support?
 
 ### 1. Artists' income
 
@@ -979,7 +1067,11 @@ The MCST's 2027 budget was settled on December 3 at 9.6307 trillion won. That is
 
 The settled rise in the Youth Culture Pass, 649.4 billion won, is 36.6% of the ministry's total rise (author's calculation). The proposal comes from Herald Business, the settled figures and 2026 values from the MCST press release.
 
+If the market's share and workers' income stand this far apart, how does policy treat the gap? The next chapter takes up recent issues.
+
 ## Ⅸ. Recent issues
+
+> [Question] Into which part of today's market structure does the settled 2027 budget flow?
 
 ### 1. Designing demand subsidies
 
@@ -1001,7 +1093,11 @@ The United States put the economic size of arts and culture at 4.2% of GDP, 1.17
 
 Korea's performance statistics are fairly accurate from June 2019 because Article 4 of the Performance Act obliges the supply of ticketing data [^1]. Art comes from an MCST market survey, cinema from the Korean Film Council and reading from a separate MCST survey. To put these areas in one table for one year, as this study does, someone has to collect reports and press coverage one by one. The lack of a single handbook that joins statistics with different definitions is a limit of this study as well.
 
+Reading the issues shows where the budget's direction meets the market's structure. The next chapter gathers the figures into one picture and makes proposals.
+
 ## Ⅹ. Discussion and proposals
+
+> [Question] What kind of market appears when the figures are read as one picture, and what should change?
 
 ### 1. Two markets
 
@@ -1027,7 +1123,27 @@ Fourth, respond to the fall in public purchases. In the art market they were 137
 
 Fifth, align the survey of artists' income with market statistics for the same year. The artists' survey published income for 2023 in 2025, and performance sales for 2025 came out in 2026. Only when the two can be compared for the same year can anyone say whether market growth reaches the people who work in it.
 
-## Ⅺ. Conclusion and limits
+The proposals come from today's figures, so they depend on how the coming figures move. The next chapter sets out which indicators to watch.
+
+## Ⅺ. Outlook
+
+> [Question] Which figures in the next year or two will confirm or overturn the reading in this study?
+
+What follows is the author's outlook. It stays within what the figures above support and adds no new numbers.
+
+The first is the capital area's share of performance sales. It rose for three years, from 76.3% in 2022 to 82.7% in 2025, and in 2026 it split into 81.0% in the first half and 83.8% in the third quarter. The 2026 annual figure will settle whether the first-half drop was temporary. A share above 82.7% means the concentration continued, and a share below it would make 2026 the first year in which regional performance regained ground. The figure should appear around February 2027 in the annual report of the Korea Arts Management Service.
+
+The second is the Youth Culture Pass. The settled budget of 685.5 billion won is equal to 40% of 2025 ticket sales, and the national subsidy per person is designed to differ, at 100,000 won in the capital area and 150,000 won elsewhere. How far this difference lifts regional spending can be seen only when results by use and by region are made public. Whether the subsidy lowers the capital area's share, or adds to sales in a market that is already large, will decide how the programme is judged.
+
+The third is Gwangju and Jeonnam. When the Jeonnam-Gwangju Special City starts, the performance statistics of the two areas will be counted as one administrative area. The sum of Gwangju's 1.64% and Jeonnam's 6.2 billion won becomes the new baseline. To read the later figures in line with the earlier ones, today's separate values for Gwangju and Jeonnam need to be kept.
+
+The fourth is the art market. The 638.2 billion won of 2025 is still 168.4 billion won short of the 806.6 billion won of 2022. Auctions led the rebound while public purchases fell 10.1%. If auctions rise again in the 2026 survey while public purchases keep falling, the recovery has to be read as confined to the upper trades. If public purchases rise and galleries rise with them, the middle of the market is coming back.
+
+The last is artists' income. The current survey reports 2023 income in 2025, so it cannot be matched to the year the market grew. If creative-work income in the next survey exceeds 10.55 million won, the growth has begun to reach the people who work. If the market has grown and income stays where it is, the gap this study describes has widened.
+
+These five indicators appear in different years. A single number from one year cannot judge the whole market, so it is better to ask the same questions again over several years. The conclusion sets those questions in order.
+
+## Ⅻ. Conclusion and limits
 
 This study put side by side the original data and public reports on performance, art, film, reading, music and artists' income in Korea's 2025 and 2026 arts market, and checked where the larger share settled. It has five results.
 
