@@ -211,9 +211,12 @@ def main():
     ap.add_argument('src'); ap.add_argument('tech', choices=sorted(TECH)); ap.add_argument('out')
     ap.add_argument('--width-mm', type=float, default=0); ap.add_argument('--dpi', type=int, default=300)
     ap.add_argument('--hue', default='0,45'); ap.add_argument('--mask'); ap.add_argument('--cell', type=int, default=0)
+    ap.add_argument('--ink', default='', help='spot colour of the issue, e.g. #485CC7 (default brand #FF3D00)')
     ap.add_argument('--fit', default='fill', choices=['fill', 'open', 'dark', 'none'])
     ap.add_argument('--point', help='treat only this region (mask PNG or shapes, see region()); the rest keeps the photo tone')
     a = ap.parse_args()
+    global ORANGE
+    if a.ink: ORANGE = np.array([int(a.ink.lstrip('#')[i:i + 2], 16) for i in (0, 2, 4)], float)
     if os.path.abspath(a.src) == os.path.abspath(a.out): raise SystemExit('refusing to overwrite the original')
     wpx = round(a.width_mm / 25.4 * a.dpi) if a.width_mm else 0
     im = _load(a.src, wpx)
