@@ -490,7 +490,7 @@ date: 2026-12-12
 
 영화발전기금은 이 간극을 결산으로 볼 수 있는 드문 사례다. 기금 지출은 2020년 1,218.5억 원, 2021년 1,414.1억 원, 2023년 1,625.6억 원이었다가 2024년 558.4억 원으로 줄고 2025년 925.4억 원으로 늘었다. 같은 기간 영화관 입장권 부과금 수입은 2020년 105.2억 원에서 2025년 224.5억 원으로 113% 늘었다.[^19] 수입은 두 배가 되었는데 지출은 2023년의 절반 아래로 내려간 해가 있었다는 뜻이다.
 
-과제 단위 평가를 공개하는 계획은 도서관발전종합계획뿐이고, 나머지는 투입이나 성과 가운데 한쪽만 알 수 있다. 영화발전기금은 부과금 수입이 2020년 105.2억 원에서 2025년 224.5억 원으로 두 배가 되었는데 지출은 2023년 1,625.6억 원에서 2024년 558.4억 원으로 줄어, 투입의 방향이 성과 지표와 어긋날 수 있음을 보여 준다. 이행률을 계산할 자료가 드물다면 남는 확인 수단은 날짜여서, 다음 장은 법과 계획 사이의 시간을 잰다.
+과제 단위 평가를 공개하는 계획은 도서관발전종합계획뿐이고, 나머지는 투입이나 성과 가운데 한쪽만 알 수 있다. 영화발전기금처럼 투입이 결산으로 보이는 경우에도 수입과 지출의 방향이 어긋나는 해가 있어, 투입을 안다고 성과를 안다고 할 수 없다. 이행률을 계산할 자료가 드물다면 남는 확인 수단은 날짜여서, 다음 장은 법과 계획 사이의 시간을 잰다.
 
 
 ## Ⅴ. 첫 계획은 법이 생기고 몇 해 뒤에 나왔나
@@ -664,7 +664,7 @@ date: 2026-12-12
 
 같은 산업 안에서도 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상이 법별로 별도의 계획을 요구하고, 게임산업 종합계획은 2024년 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나가 되었다.[^62] 유산 분야는 2024년 국가유산청 출범 뒤 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하고 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^63][^64] 계획이 갈릴수록 집행률과 이행률을 계획 단위로 합쳐 보기가 어려워진다.
 
-부록에 올린 계획 28개 가운데 차수와 기간이 적히는 것은 여섯 개뿐이다. 계획이 보이는 정도는 법이 공표를 요구하는지, 어느 위원회가 심의하는지에 따라 달라진다. 중앙에서 이처럼 흐릿한 계획이 시·도로 내려가면 어떻게 보이는지가 다음 장의 질문이다.
+계획이 보이는 정도는 법이 공표를 요구하는지, 어느 위원회가 심의하는지에 따라 달라진다. 중앙에서 이처럼 흐릿한 계획이 시·도로 내려가면 어떻게 보이는지가 다음 장의 질문이다.
 
 
 ## Ⅶ. 광주와 전남의 시행계획
@@ -1748,7 +1748,7 @@ Industry targets are almost all outcome indicators (market, exports, jobs) and i
 
 The Film Development Fund is a rare case seen in settlements: spending was 121.85 billion won in 2020, 141.41 billion in 2021 and 162.56 billion in 2023, dropped to 55.84 billion in 2024 and rose to 92.54 billion in 2025, while admission levy revenue grew 113% from 10.52 to 22.45 billion won in 2020–2025.[^10]
 
-Only the library plan publishes task-level evaluation; for the rest only inputs or results can be seen, not both. The Film Development Fund levy income doubled from 10.52 billion won in 2020 to 22.45 billion in 2025 while spending fell from 162.56 billion in 2023 to 55.84 billion in 2024, showing that inputs can move against the result indicators. If implementation rates can rarely be computed, dates remain the check, and the next chapter measures the time between law and plan.
+Only the library plan publishes task-level evaluation; for the rest only inputs or results can be seen, not both. Even where inputs show up in settlements, as with the Film Development Fund, income and spending can move in opposite directions in a year, so knowing the input does not tell the result. If implementation rates can rarely be computed, dates remain the check, and the next chapter measures the time between law and plan.
 
 
 ## V. How Many Years After the Law Did the First Plan Appear?
@@ -1906,7 +1906,7 @@ Of the 28 plans added to the appendix, only six have a round and period that can
 
 Confirming bodies differ: the Content Industry Promotion Committee,[^40] the Regional Culture Cooperation Committee,[^55] the Arts Education Support Committee,[^42] the National Library Committee,[^56] and Education and MCST ministers jointly for the humanities.[^57][^58] The industry laws demand separate plans for each field; the 2024 game plan absorbed the e-sports plan,[^59] and after the 2024 creation of the Cultural Heritage Administration heritage plans come under three acts, with Art. 8 of the Heritage Framework Act leaving type-specific plans to separate laws.[^60][^61] The more plans split, the harder execution and implementation are to add up by plan.
 
-Of the 28 plans added to the appendix, only six carry a round and period. How visible a plan is depends on whether the law requires publication and which committee deliberates it. How such blurred plans look once passed down to provinces is the question of the next chapter.
+How visible a plan is depends on whether the law requires publication and which committee deliberates it. How such blurred plans look once passed down to provinces is the question of the next chapter.
 
 
 ## VII. Gwangju and Jeonnam Implementation Plans
