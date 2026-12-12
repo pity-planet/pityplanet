@@ -89,7 +89,7 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 스포티파이의 규칙은 문턱을 세운다. 한 곡이 최근 12개월에 1,000회 이상 재생되어야 녹음 음원 수익을 받는다. 서로 다른 청취자가 최소 몇 명이어야 하는지도 요건에 들어 있지만 그 수는 공개하지 않는다.[^2] 스포티파이는 재생 1~1,000회 곡이 전체 재생과 수익의 0.5%를 차지하고 한 곡당 평균 한 달 0.03달러를 번다고 밝혔다. 합치면 연 4,000만 달러쯤이며, 풀의 총액은 그대로 두고 문턱을 넘은 곡들에 돌린다고 했다. 1,000회가 안 되는 곡의 수익은 대개 인출 최소액인 2~50달러에 못 미쳐 어차피 음악가 손에 닿지 않는다는 설명도 붙었다.[^1] 소음 트랙에는 최소 길이 2분을 두었고, 인위적 재생이 드러나면 음반사와 유통사에 곡당 요금을 물린다.[^1]
 
-두 규칙이 작은 음악가에게 닿는 모양은 다르다. 디저는 아래쪽을 줄이되 남기고, 스포티파이는 문턱 아래를 없앤다. 그리고 문턱이 곡 단위라는 점이 중요하다. 같은 팀이 곡 스무 개를 냈고 곡마다 1년에 400회씩 재생된다면 합계는 8,000회여서 적은 숫자가 아니지만, 스포티파이의 기준으로는 스무 곡이 모두 문턱 아래다. 한 음악 산업 매체는 디저 모델을 스포티파이에 옮기면 월 청취자 500명 미만 음악가 약 813만 명이 손해를 보고 약 87만 명이 이득을 본다고 어림했다.[^3] 이 숫자는 2022년의 공개 통계를 바탕으로 한 해당 매체의 추정이다.
+두 규칙이 작은 음악가에게 닿는 모양은 다르다. 디저는 아래쪽을 줄이되 남기고, 스포티파이는 문턱 아래를 없앤다. 문턱이 곡 단위라는 점도 따져야 한다. 같은 팀이 곡 스무 개를 냈고 곡마다 1년에 400회씩 재생된다면 합계는 8,000회여서 적은 숫자가 아니지만, 스포티파이의 기준으로는 스무 곡이 모두 문턱 아래다. 한 음악 산업 매체는 디저 모델을 스포티파이에 옮기면 월 청취자 500명 미만 음악가 약 813만 명이 손해를 보고 약 87만 명이 이득을 본다고 어림했다.[^3] 이 숫자는 2022년의 공개 통계를 바탕으로 한 해당 매체의 추정이다.
 
 ## 6. 한국, 바이브에서 징수규정까지
 
@@ -103,9 +103,9 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 ## 7. 작은 음악가에게 닿는 모양
 
-이 자료들을 한 음악가의 처지에서 다시 읽으면 몇 가지가 드러난다.
+이 자료들을 한 음악가의 처지에서 다시 읽으면 네 가지로 정리된다.
 
-첫째, UCPS가 작은 팀에 주는 이득은 비율로는 크고 금액으로는 작다. 프랑스 연구에서 1만 위 밖 음악가는 5.2% 늘었지만 금액으로는 한 팀당 연 몇 유로다.[^7] 가상의 표 1이 보여 준 25배는 극단적인 청취 패턴을 골랐을 때의 값이다. 바이브의 사례에서도 정산이 크게 오른 곡은 오래 듣는 곡과 OST 같은 부류였다.[^14] 팬 몇 명이 그 팀만 꾸준히 듣는 구조일 때 UCPS가 힘을 낸다는 쪽으로 읽을 수 있지만, 이는 청취 패턴에 기댄 해석이다.
+첫째, UCPS가 작은 팀에 주는 이득은 비율로는 크고 금액으로는 작다. 프랑스 연구에서 1만 위 밖 음악가는 5.2% 늘었지만 금액으로는 한 팀당 연 몇 유로다.[^7] 가상의 표 1에서 나온 25배는 극단적인 청취 패턴을 골랐을 때의 값이다. 바이브의 사례에서도 정산이 크게 오른 곡은 오래 듣는 곡과 OST 같은 부류였다.[^14] 팬 몇 명이 그 팀만 꾸준히 듣는 구조일 때 UCPS가 힘을 낸다는 쪽으로 읽을 수 있지만, 이는 청취 패턴에 기댄 해석이다.
 
 둘째, UCPS는 돈이 가는 곳을 바꾸고 스포티파이의 문턱은 받는 자격을 가른다. 스포티파이에서 문턱 아래 곡은 계산법과 관계없이 지금 0원이다. 디저의 모델은 중간 이상에 가산을 주는 쪽에 가깝고 그 기준선은 서비스가 바꿀 수 있다. 디저와 유니버설은 모델을 앞으로 손볼 수 있다고 밝혀 두었다.[^3] 세 방식은 서로를 대신하지 않는다. 한 서비스가 UCPS를 쓰면서 문턱도 둘 수 있다.
 
@@ -223,9 +223,9 @@ A November 2023 ZDNet Korea article described Melon, Genie Music and FLO as pro-
 
 ## 7. What this means for a small act
 
-Reading these sources again from one musician's position brings out four points.
+Read again from one musician's position, these sources come down to four points.
 
-First, the gain UCPS gives small acts is large in percentage and small in money. In the French study, acts beyond rank 10,000 gained 5.2%, which came to a few euros a year.[^7] The 25-fold gap in the hypothetical Table 1 comes from a chosen listening pattern. In VIBE's case, too, the tracks with big increases were long-running favorites and soundtracks.[^14] One reading is that UCPS helps when a few fans listen to that act steadily, but that is a reading that rests on listening patterns.
+First, the gain UCPS gives small acts is large in percentage and small in money. In the French study, acts beyond rank 10,000 gained 5.2%, which came to a few euros a year.[^7] The 25-fold gap in the hypothetical Table 1 came from a chosen listening pattern. In VIBE's case, too, the tracks with big increases were long-running favorites and soundtracks.[^14] One reading is that UCPS helps when a few fans listen to that act steadily, but that is a reading that rests on listening patterns.
 
 Second, UCPS changes where money goes, and Spotify's floor decides who is eligible. On Spotify a track under the floor earns zero today, whatever the calculation. Deezer's model leans toward adding weight above a line, and the service can move the line. Deezer and Universal have said they may adjust the model later.[^3] The three do not replace one another. A service could use UCPS and a floor together.
 
