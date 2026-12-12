@@ -54,7 +54,7 @@ date: 2026-12-12
 
 경험 자료는 현황 통계와 보도다. 공연예술통합전산망(KOPIS) 결산, 예술인 실태조사, 한국콘텐츠진흥원의 이용자 조사, 문체부 예산안, 공연법 개정안과 지자체 문서의 보도를 썼다. 온스테이지의 운영은 종료와 10주년 보도로 확인했다. 해외 사례로는 NPR 타이니 데스크, KEXP, 오디오트리, 컬러스를 비교했다.
 
-한계를 먼저 밝힌다. 한국콘텐츠진흥원과 예술인복지재단의 조사 원문은 열지 못해 보도를 인용했다. 진흥원 자료실 페이지는 접속되지 않았고 검색으로 찾은 것은 국회도서관 목차 기록뿐이어서, 이 목차로 보고서에 음악공연 관람 현황 장이 있다는 사실만 확인했다. 인디 공연 관람 비율을 실은 보도는 조사 대상과 표본을 밝히지 않았다. 학술 문헌 가운데 Behr et al.은 전문을 읽었고, Nieborg and Poell은 서두와 핵심 논의를 읽었다.[^12][^13] Morris, Holt, 이기형, 양인화는 초록 수준에서 확인했다.[^14][^18][^15][^16] 온스테이지의 제작비, 출연자 선정 기준, 출연료와 인디만의 공연 매출, 전국 라이브 클럽의 수는 공개 자료에서 찾지 못했다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 확인한 사실에는 출처를 달고, 그것을 이은 추론과 반대 해석은 추정이라고 밝힌다.
+한계를 먼저 밝힌다. 한국콘텐츠진흥원과 예술인복지재단의 조사 원문은 열지 못해 보도를 인용했다. 진흥원 자료실 페이지는 접속되지 않았고 검색으로 찾은 것은 국회도서관 목차 기록뿐이어서, 이 목차로 보고서에 음악공연 관람 현황 장이 있다는 사실만 확인했다. 인디 공연 관람 비율을 실은 보도는 조사 대상과 표본을 밝히지 않았다. 국회도서관 목차에는 음악공연 이용률 변화와 경험률을 다룬 표가 있다고 나오므로, 인쇄 전에 소장본이나 진흥원에서 원문을 받아 대조해야 한다. 학술 문헌 가운데 Behr et al.은 전문을 읽었고, Nieborg and Poell은 서두와 핵심 논의를 읽었다.[^12][^13] Morris, Holt, 이기형, 양인화는 초록 수준에서 확인했다.[^14][^18][^15][^16] 온스테이지의 제작비, 출연자 선정 기준, 출연료와 인디만의 공연 매출, 전국 라이브 클럽의 수는 공개 자료에서 찾지 못했다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 확인한 사실에는 출처를 달고, 그것을 이은 추론과 반대 해석은 추정이라고 밝힌다.
 
 ## Ⅱ. 이론적 배경
 
@@ -82,7 +82,7 @@ date: 2026-12-12
 
 모리스는 음악 추천 알고리즘이 문화 중개의 방식을 바꾼다고 본다.[^14] 부르디외의 문화 중개자 개념을 알고리즘 도구와 그 운영 회사로 넓혀 이들을 정보 중개자(infomediary)라 부르고, 데이터 마이닝으로 취향을 읽고 청중을 만드는 계산적 권력을 논의한다.
 
-두 연구는 온스테이지의 종료를 읽는 틀이 된다. 온스테이지에서는 한 기관의 사람이 팀을 골랐다. 지금의 발견 경로에서는 플랫폼이 데이터로 팀을 고른다. 이 이동이 인디 음악에 주는 의미는 뒤에서 따진다.
+두 연구는 온스테이지의 종료를 읽는 틀이 된다. 온스테이지에서는 한 기관의 사람이 팀을 골랐지만 지금의 발견 경로에서는 플랫폼이 데이터로 팀을 고르며, 이 이동이 인디 음악에 무엇을 뜻하는지는 뒤에서 따진다.
 
 ### 3. 국내 인디 씬 연구
 
@@ -119,7 +119,7 @@ date: 2026-12-12
 
 ### 3. 돈은 현장에, 노출은 영상에
 
-표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지 종료 사유에서 재단이 한 말도 이와 맞닿는다. 누구나 쉽게 영상을 만들 수 있게 되었다는 것이다.[^19] 그러나 공연을 여는 비용은 그대로다. 임대료와 인건비, 음향 장비는 영상 앱이 대신하지 못한다. 한국음악레이블산업협회 회장이 공연장 감소와 인건비 상승을 어려움의 이유로 꼽은 것도 이 맥락이다.[^7] 발견은 싸지고 현장은 비싸진 셈이다. 청중이 싼 쪽에 머물고 비싼 쪽으로 건너오지 않는 것은 자연스러운 결과일 수 있다고 추정한다.
+표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지를 닫으며 재단은 누구나 쉽게 영상을 만들 수 있게 되었다고 설명했다.[^19] 공연을 여는 비용은 그대로여서, 임대료와 인건비와 음향 장비를 영상 앱이 대신해 주지는 못한다. 한국음악레이블산업협회 회장도 공연장 감소와 인건비 상승을 어려움의 이유로 꼽았다.[^7] 발견은 싸지고 현장은 비싸졌으니 청중이 싼 쪽에 머물고 비싼 쪽으로 건너오지 않는 것은 자연스러운 결과일 수 있다고 추정한다.
 
 반대 해석도 가능하다. 영상은 처음부터 공연으로 이끄는 홍보 수단이므로 영상에서 돈이 오가지 않아도 결함이 아니라는 입장이다. 이 입장을 받아들이면 문제는 다른 곳으로 옮겨 간다. 홍보가 공연 관객으로 돌아오는지를 아무도 재지 않는다는 점이다. 온스테이지는 누적 조회 2억 회라는 숫자를 내놓았다. 공연 예매나 관람과 이은 수치는 공개 자료에서 찾지 못했다. 재지 않았으므로 효과를 말할 근거가 없다.
 
@@ -154,21 +154,21 @@ date: 2026-12-12
 
 | 시점 | 내용 | 출처 |
 |---|---|---|
-| 8월 | 부산 오방가르드가 관객의 춤을 허용했다는 이유로 2개월 영업정지 | 데일리연합 2026.11.20 |
-| 9월 9일 | 소규모음악공연장 정의와 관객 기립 허용 조항을 담은 공연법 개정안 발의 | 베타뉴스 2026.9.10 |
-| 11월 2일 | 국무조정실 규제합리화위원회 현장 간담회 | 사이드뷰 2026.11.30 |
-| 11월 13일 | 홍대 라이브클럽데이 익스텐디드 기간에 마포구 현장 점검 | 매트릭스뉴스 2026.11.27 |
-| 11월 19일 | 문체부 장관의 부산 현장 간담회, 라이브 클럽 기준 마련과 협의체 구성 방침 | 데일리연합 2026.11.20 |
-| 11월 23일 | 라이브클럽협동조합 소속 클럽 등의 공동 입장문과 마포구청장 면담 요청 | 사이드뷰 2026.11.30 |
-| 12월 2일 | 마포구가 문체부에 6개 항목 질의 | 아시아경제 2026.12.3 |
+| 8월 | 부산 오방가르드가 관객의 춤을 허용했다는 이유로 2개월 영업정지 | [^2] |
+| 9월 9일 | 소규모음악공연장 정의와 관객 기립 허용 조항을 담은 공연법 개정안 발의 | [^4] |
+| 11월 2일 | 국무조정실 규제합리화위원회 현장 간담회 | [^1] |
+| 11월 13일 | 홍대 라이브클럽데이 익스텐디드 기간에 마포구 현장 점검 | [^21] |
+| 11월 19일 | 문체부 장관의 부산 현장 간담회, 라이브 클럽 기준 마련과 협의체 구성 방침 | [^2] |
+| 11월 23일 | 라이브클럽협동조합 소속 클럽 등의 공동 입장문과 마포구청장 면담 요청 | [^1] |
+| 12월 2일 | 마포구가 문체부에 6개 항목 질의 | [^3] |
 
 마포구의 질의는 미등록 라이브 클럽이 공연법상 공연장에 해당하는지, 법령 개정 전의 행정처리 기준, 과태료 부과와 감경 기준, 공연장 등록 매뉴얼 개선, 안전관리와 지자체의 책임 범위를 묻는 내용이다. 구는 제도 개선 논의 중이라는 이유로 위반 판단이나 과태료 부과를 미룰 수 없다는 입장이다. 법적 정의와 시설 기준, 영업 허용 범위는 아직 정해지지 않았다.[^2]
 
-공연장의 수와 영업 상태에 가장 가까운 숫자는 과거 보도뿐이다. 한국공연장협회 자료를 인용한 보도에 따르면 2021년 서울 마포구의 라이브 클럽 80여 곳 가운데 10여 곳이 폐업을 결정했고 50곳 이상이 약 1년간 운영을 멈추었다.[^7] 코로나19 때인 2020년에 홍대에서만 416건의 공연이 취소되었고 팔지 못한 티켓만 약 20억 원이었다는 협회 집계도 있다.[^21] 2026년 6월에는 홍대의 공연장 클럽온에어가 건물 사정으로 7월부터 무기한 휴지에 들어간다고 밝혔다.[^22]
+공연장의 수와 영업 상태에 가장 가까운 숫자는 과거 보도뿐이다. 한국공연장협회 자료를 인용한 보도에 따르면 2021년 서울 마포구의 라이브 클럽 80여 곳 가운데 10여 곳이 폐업을 결정했고 50곳 이상이 약 1년간 운영을 멈추었다.[^7] 코로나19 때인 2020년에 홍대에서만 416건의 공연이 취소되었고 팔지 못한 티켓만 약 20억 원이었다는 협회 집계도 있다.[^22] 2026년 6월에는 홍대의 공연장 클럽온에어가 건물 사정으로 7월부터 무기한 휴지에 들어간다고 밝혔다.[^23]
 
 ### 3. 예술인 75.7%의 월수입
 
-2024 예술인 실태조사는 전국 예술인 5,059명을 대상으로 했고 기준 연도는 2023년이다. 예술 활동으로 번 수입이 연 1,200만 원, 곧 월 100만 원 미만인 예술인이 75.7%였다. 예술 활동 수입이 없다는 응답은 31%였다. 평균 연 수입은 1,055만 원이다.[^23] 조사의 대상은 예술인 전체여서 대중음악이나 인디 뮤지션은 따로 묻지 않았다.
+2024 예술인 실태조사는 전국 예술인 5,059명을 대상으로 했고 기준 연도는 2023년이다. 예술 활동으로 번 수입이 연 1,200만 원, 곧 월 100만 원 미만인 예술인이 75.7%였다. 예술 활동 수입이 없다는 응답은 31%였다. 평균 연 수입은 1,055만 원이다.[^24] 조사의 대상은 예술인 전체여서 대중음악이나 인디 뮤지션은 따로 묻지 않았다.
 
 <figure class="chart" id="fig2">
 <figcaption><b>그림 2</b> 예술인의 예술 활동 수입 분포 (%)</figcaption>
@@ -176,14 +176,14 @@ date: 2026-12-12
 <div class="br hi"><span class="bl">월 100만 원 미만</span><span class="bt"><i style="width:75.7%" title="75.7%"></i></span><b>75.7</b></div>
 <div class="br"><span class="bl">수입 없음</span><span class="bt"><i style="width:31%" title="31.0%"></i></span><b>31.0</b></div>
 </div>
-<p class="src">자료: 한국예술인복지재단, 2024 예술인 실태조사. 기준 연도 2023년, 응답자 5,059명. 두 항목은 겹친다. 수입 없음도 월 100만 원 미만에 들어간다. 막대 길이는 100%를 끝으로 한다.[^23][^24]</p>
+<p class="src">자료: 한국예술인복지재단, 2024 예술인 실태조사. 기준 연도 2023년, 응답자 5,059명. 두 항목은 겹친다. 수입 없음도 월 100만 원 미만에 들어간다. 막대 길이는 100%를 끝으로 한다.[^24][^25]</p>
 </figure>
 
 영국 센서스와 견주면 구성이 다르다. 영국에서는 전문 뮤지션의 연간 수입에서 공연이 49%, 녹음이 3%를 차지했다.[^12] 한국에는 같은 방식으로 수입의 출처를 나눈 자료가 없다. 공연과 영상, 스트리밍이 각각 수입에 얼마나 기여하는지 알 수 없다는 뜻이다.
 
 ### 4. 27.5%에서 15.4%로
 
-한국콘텐츠진흥원의 2024년 음악 이용자 조사에서 주 1회 이상 음악을 듣는 사람은 86.1%였다.[^25] 이 조사를 인용한 보도에 따르면 이용 수단은 음원 스트리밍이 65.8%, 온라인 동영상 사이트가 61.6%로 가장 높았다. 오프라인 음악공연은 14.2%였다.
+한국콘텐츠진흥원의 2024년 음악 이용자 조사에서 주 1회 이상 음악을 듣는 사람은 86.1%였다.[^26] 이 조사를 인용한 보도에 따르면 이용 수단은 음원 스트리밍이 65.8%, 온라인 동영상 사이트가 61.6%로 가장 높았다. 오프라인 음악공연은 14.2%였다.
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 음악 이용 수단별 이용 비율 (%)</figcaption>
@@ -195,7 +195,7 @@ date: 2026-12-12
 <div class="br hi"><span class="bl">오프라인 공연</span><span class="bt"><i style="width:20.3%" title="14.2%"></i></span><b>14.2</b></div>
 <div class="br"><span class="bl">비대면 공연</span><span class="bt"><i style="width:12.6%" title="8.8%"></i></span><b>8.8</b></div>
 </div>
-<p class="src">자료: 한국콘텐츠진흥원, 2024 음악 이용자 조사. 원문은 확인하지 못했고 보도로 인용했다. 복수 응답이다. 막대 길이는 70%를 끝으로 한다.[^7][^26]</p>
+<p class="src">자료: 한국콘텐츠진흥원, 2024 음악 이용자 조사. 원문은 확인하지 못했고 보도로 인용했다. 복수 응답이다. 막대 길이는 70%를 끝으로 한다.[^7][^27]</p>
 </figure>
 
 같은 보도는 오프라인 공연 가운데 라이브 클럽 등 인디 공연을 본 비율이 2022년 27.5%에서 2024년 15.4%로 내려갔다고 적었다. 이 비율의 모집단은 보도 문장에 기대고 있어 원문 확인이 필요하다.
@@ -206,12 +206,12 @@ date: 2026-12-12
 <div class="br"><span class="bl">2022</span><span class="bt"><i style="width:91.7%" title="27.5%"></i></span><b>27.5</b></div>
 <div class="br hi"><span class="bl">2024</span><span class="bt"><i style="width:51.3%" title="15.4%"></i></span><b>15.4</b></div>
 </div>
-<p class="src">자료: 한국콘텐츠진흥원, 2024 음악 이용자 조사. 막대 길이는 30%를 끝으로 한다.[^7][^26]</p>
+<p class="src">자료: 한국콘텐츠진흥원, 2024 음악 이용자 조사. 막대 길이는 30%를 끝으로 한다.[^7][^27]</p>
 </figure>
 
 ### 5. 802억 원 예산안과 카카오창작재단
 
-문체부의 대중음악 예산은 2025년 약 302억 원에서 2026년 579억 원으로 늘었고, 2027년 안은 802억 원으로 38.5% 늘어난다.[^27] 2027년 안에는 인디음악 생태계 조성에 160억 원이 새로 잡혔다. 세부는 인디음악 허브(가칭) 80억 원, 지역 인디음악 축제 30억 원, 다른 장르와의 협업 30억 원, 해외 진출 지원 20억 원이다. 지역 공연 지원은 53억 원에서 113억 원으로, 선정 개소는 20곳에서 70곳으로 늘어난다. 국회 심의 전의 안이며 확정된 금액이 아니다.
+문체부의 대중음악 예산은 2025년 약 302억 원에서 2026년 579억 원으로 늘었고, 2027년 안은 802억 원으로 38.5% 늘어난다.[^28] 2027년 안에는 인디음악 생태계 조성에 160억 원이 새로 잡혔다. 세부는 인디음악 허브(가칭) 80억 원, 지역 인디음악 축제 30억 원, 다른 장르와의 협업 30억 원, 해외 진출 지원 20억 원이다. 지역 공연 지원은 53억 원에서 113억 원으로, 선정 개소는 20곳에서 70곳으로 늘어난다. 국회 심의 전의 안이며 확정된 금액이 아니다.
 
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 문체부 대중음악 예산 (억 원)</figcaption>
@@ -220,10 +220,10 @@ date: 2026-12-12
 <div class="br"><span class="bl">2026</span><span class="bt"><i style="width:64.3%" title="579억 원"></i></span><b>579</b></div>
 <div class="br hi"><span class="bl">2027 안</span><span class="bt"><i style="width:89.1%" title="802억 원"></i></span><b>802</b></div>
 </div>
-<p class="src">자료: 문체부 대중음악 예산 보도. 2025년 값은 보도의 "약 302억 원"이고 2027년은 국회 심의 전의 안이다. 막대 길이는 900억 원을 끝으로 한다.[^27][^28]</p>
+<p class="src">자료: 문체부 대중음악 예산 보도. 2025년 값은 보도의 "약 302억 원"이고 2027년은 국회 심의 전의 안이다. 막대 길이는 900억 원을 끝으로 한다.[^28][^29]</p>
 </figure>
 
-민간 후원도 있다. 카카오창작재단은 2024년 5월부터 홍대 라이브클럽데이의 대관료와 출연료를 지원한다. 2026년 유료 관객은 약 6,000명으로 2023년의 3,200명보다 약 88% 늘었고 회당 평균 관객은 640명에서 약 1,000명이 되었다.[^29] 다른 보도는 2026년 4월 기준으로 회당 관객이 600명에서 987명, 출연팀이 109팀에서 135팀, 출연료가 50% 넘게 올랐다고 전한다.[^30] 멜론의 트랙제로는 매주 인디 음악 플레이리스트와 방송을 내고 홍대에서 공연 시리즈 트랙제로 얼라이브를 여는 사업으로, 3년 동안 1,000여 팀을 소개했다고 한다.[^31] 후원 이전에는 기존 클럽이 평소 받는 금액 이상을 받지 않는다는 원칙 때문에 표를 다 팔아도 수익이 거의 없었고 행사는 연 3~6회에 그쳤다.
+민간 후원도 있다. 카카오창작재단은 2024년 5월부터 홍대 라이브클럽데이의 대관료와 출연료를 지원한다. 2026년 유료 관객은 약 6,000명으로 2023년의 3,200명보다 약 88% 늘었고 회당 평균 관객은 640명에서 약 1,000명이 되었다.[^30] 다른 보도는 2026년 4월 기준으로 회당 관객이 600명에서 987명, 출연팀이 109팀에서 135팀, 출연료가 50% 넘게 올랐다고 전한다.[^31] 멜론의 트랙제로는 매주 인디 음악 플레이리스트와 방송을 내고 홍대에서 공연 시리즈 트랙제로 얼라이브를 여는 사업으로, 3년 동안 1,000여 팀을 소개했다고 한다.[^32] 후원 이전에는 기존 클럽이 평소 받는 금액 이상을 받지 않는다는 원칙 때문에 표를 다 팔아도 수익이 거의 없었고 행사는 연 3~6회에 그쳤다.
 
 <figure class="chart" id="fig6">
 <figcaption><b>그림 6</b> 라이브클럽데이 회당 평균 관객 (명)</figcaption>
@@ -231,10 +231,10 @@ date: 2026-12-12
 <div class="br"><span class="bl">2023</span><span class="bt"><i style="width:64%" title="640명"></i></span><b>640</b></div>
 <div class="br hi"><span class="bl">2026</span><span class="bt"><i style="width:100%" title="약 1000명"></i></span><b>약 1,000</b></div>
 </div>
-<p class="src">자료: 라이브클럽데이 보도. 다른 보도는 같은 항목을 600명에서 987명으로 전했다. 막대 길이는 1,000명을 끝으로 한다.[^29][^30]</p>
+<p class="src">자료: 라이브클럽데이 보도. 다른 보도는 같은 항목을 600명에서 987명으로 전했다. 막대 길이는 1,000명을 끝으로 한다.[^30][^31]</p>
 </figure>
 
-지자체와 재단의 프로그램도 이어진다. 마포문화재단은 인디 뮤지션 육성 프로그램인 인디스커버리를 운영하고 지난해 참여 팀은 376팀이었다. 우수 팀에는 상금 약 600만 원과 이듬해 페스티벌 출연 기회가 주어진다고 한다.[^32] 보도 본문이 일부 깨져 있어 세부는 재단 공지로 확인해야 한다. 경기도의 인디스땅스는 오디션 무대와 영상 제작, 총상금 2,500만 원을 내걸었다.
+지자체와 재단의 프로그램도 이어진다. 마포문화재단은 인디 뮤지션 육성 프로그램인 인디스커버리를 운영하고 지난해 참여 팀은 376팀이었다. 우수 팀에는 상금 약 600만 원과 이듬해 페스티벌 출연 기회가 주어진다고 한다.[^33] 보도 본문이 일부 깨져 있어 세부는 재단 공지로 확인해야 한다. 경기도의 인디스땅스는 오디션 무대와 영상 제작, 총상금 2,500만 원을 내걸었다.
 
 ### 6. 확인하지 못한 현황
 
@@ -252,7 +252,7 @@ date: 2026-12-12
 
 ### 2. 650팀, 2,700편
 
-2020년 10주년 때 온스테이지는 540여 팀을 소개했고 영상은 1,600편이었다. 누적 조회는 2억 회를 넘었다. 종료 때는 650여 팀에 2,700여 편이었다.
+2020년 10주년 때 온스테이지는 540여 팀을 소개했고 영상은 1,600편이었다. 누적 조회는 2억 회를 넘었다.[^34] 종료 때는 650여 팀에 2,700여 편이었다.
 
 <p class="tcap" id="tab3"><b>표 3</b> 온스테이지 누적 규모</p>
 
@@ -268,22 +268,22 @@ date: 2026-12-12
 <div class="br"><span class="bl">2020</span><span class="bt"><i style="width:53.3%" title="1600편"></i></span><b>1,600</b></div>
 <div class="br hi"><span class="bl">2023</span><span class="bt"><i style="width:90%" title="2700여 편"></i></span><b>2,700</b></div>
 </div>
-<p class="src">자료: 온스테이지 10주년과 종료 보도. 2023년 값은 "2700여 편"이다. 막대 길이는 3,000편을 끝으로 한다.[^33][^19]</p>
+<p class="src">자료: 온스테이지 10주년과 종료 보도. 2023년 값은 "2700여 편"이다. 막대 길이는 3,000편을 끝으로 한다.[^35][^19]</p>
 </figure>
 
-매주 한 편이면 3년에 150편 남짓이다. 실제 증가분은 그 일곱 배가 넘는다. 종료 보도는 기획 프로젝트 영상도 함께 보관한다고 적었다. 정규 회차 밖의 영상이 많았다는 뜻이다. 2020년 보도에 따르면 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 강아솔, 백예린, 박문치다. 국악, 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
+매주 한 편씩 올렸다면 3년에 150편 남짓이지만 실제 증가분은 그 일곱 배가 넘는다. 종료 보도가 기획 프로젝트 영상도 함께 보관한다고 적은 것을 보면 정규 회차 밖의 영상이 많았던 듯하다. 2020년 보도에 따르면 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자에는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 백예린, 박문치가 들어 있고, 국악과 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
 
 ### 3. 한 곳이 맡던 다섯 가지 일
 
 온스테이지는 한 곳에서 다섯 가지 일을 했다. 이것은 공개된 운영 방식에서 끌어낸 필자의 분석이며 재단이 밝힌 내용은 아니다.
 
-하나, 발견이다. 재단이 매주 한 팀을 골랐고 그 선택이 곧 소개였다. 둘, 검증이다. 온스테이지에 출연했다는 사실이 팀의 이력이 되었다. 셋, 제작이다. 재단이 촬영과 음향을 맡아 뮤지션은 영상을 비용 없이 받은 것으로 보이나 비용 부담의 구조는 공개되지 않았다. 넷, 배포다. 영상은 네이버와 바이브, NOW., 유튜브에 올라 이미 있는 이용자에게 닿았다. 다섯, 기록이다. 종료 뒤에도 영상은 블로그와 유튜브, 인스타그램에 남기기로 했다.
+첫째는 발견이다. 재단이 매주 한 팀을 골랐고 그 선택이 곧 소개였다. 출연했다는 사실은 팀의 이력이 되었으니 검증도 같은 자리에서 이루어졌다. 제작은 재단이 촬영과 음향을 맡아 뮤지션이 영상을 비용 없이 받은 것으로 보이나 비용을 누가 어떻게 나눴는지는 공개되지 않았다. 영상은 네이버와 바이브, NOW., 유튜브에 올라 이미 있는 이용자에게 닿았고, 종료 뒤에도 블로그와 유튜브, 인스타그램에 남기기로 했다.
 
 이 다섯 기능은 앞 장의 네 단계 가운데 발견, 검증, 기록과 확산에 걸친다. 현장 단계에는 직접 닿지 않았다. 재단이 오프라인 공연을 지원했다고 하나 그 규모는 공개되지 않았다.
 
 ### 4. 왜 끝냈나
 
-재단은 13년 사이 라이브 영상 플랫폼이 여럿 생겼고 누구나 쉽게 영상을 만들어 팬과 직접 만날 수 있게 되었다고 밝혔다.[^19] 다른 보도는 유튜브의 성장을 이유로 들며 재단이 숨은 음악을 지원하는 소임을 다했다고 설명했다고 전한다.[^34] 같은 보도는 재단이 새 사업을 검토 중이라고 적었다.
+재단은 13년 사이 라이브 영상 플랫폼이 여럿 생겼고 누구나 쉽게 영상을 만들어 팬과 직접 만날 수 있게 되었다고 밝혔다.[^19] 다른 보도는 유튜브의 성장을 이유로 들며 재단이 숨은 음악을 지원하는 소임을 다했다고 설명했다고 전한다.[^36] 같은 보도는 재단이 새 사업을 검토 중이라고 적었다.
 
 ### 5. 매주 한 팀의 힘과 한계
 
@@ -308,17 +308,17 @@ date: 2026-12-12
 | 오디오트리 | 2011년 시카고 | 회사. 세션 영상 판매 수익을 아티스트와 나눈다고 알려짐 | 구독자 70만 명 이상, 조회 2억 8천만 회(2022년) |
 | 컬러스 | 2016년 베를린 | 두 명이 시작한 회사. 광고 수익이 기반으로 보임 | 월 4천만 조회, 주 2회 업로드(2019년) |
 
-타이니 데스크는 2008년 사우스 바이 사우스웨스트에서 관객 소음 때문에 노래가 들리지 않아 답답해한 NPR 직원들이 한 가수에게 사무실 책상에서 부르라고 농담한 일에서 시작했다. 한 달 뒤 실제로 녹화했고 첫해에는 10회 정도였다. KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다. 오디오트리와 컬러스는 광고와 판매에 기대는 회사다. 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.
+타이니 데스크는 2008년 사우스 바이 사우스웨스트에서 관객 소음 때문에 노래가 들리지 않아 답답해한 NPR 직원들이 한 가수에게 사무실 책상에서 부르라고 농담한 일에서 시작했다. 한 달 뒤 실제로 녹화했고 첫해에는 10회 정도였다.[^37] KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다.[^38] 오디오트리와 컬러스는 광고와 판매에 기대는 회사다.[^39] 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.[^40]
 
 ### 2. 영상을 올리면 팔로어가 느나
 
-세션 영상이 아티스트에게 도움이 되는지를 다룬 학술 논문은 이번 조사에서 찾지 못했다. 타이데스크를 다룬 연구도 취향 체계를 분석한 석사논문 한 편 정도였다.[^35] 그래서 이 장은 비교의 참고로만 쓴다. 효과를 본 자료도 업계 분석에 그친다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다. 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다. 이 자료는 업계 분석이며 학술 문헌은 아니다.
+세션 영상이 아티스트에게 도움이 되는지를 다룬 학술 논문은 이번 조사에서 찾지 못했다. 타이데스크를 다룬 연구도 취향 체계를 분석한 석사논문 한 편 정도였다.[^41] 그래서 이 장은 비교의 참고로만 쓴다. 효과를 본 자료도 업계 분석에 그친다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다.[^42] 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다. 이 자료는 업계 분석이며 학술 문헌은 아니다.
 
 ### 3. 세 가지 공통점
 
-세 가지를 읽을 수 있다. 첫째, 이 채널들은 한 공간과 한 형식을 되풀이한다. 타이니 데스크는 사무실 책상 앞을, 컬러스는 단출한 방을, 온스테이지는 한 번에 찍는 원테이크를 택했다. 되풀이되는 형식이 채널의 얼굴이 된다. 둘째, 돈의 출처가 다르다. 공영 방송, 청취자 후원, 광고와 판매가 각각 재원이다. 온스테이지의 재원은 기업 재단이었다. 기업 재단의 후원은 그 기업의 결정에 좌우된다. 청취자 후원이나 공영 구조에는 다른 위험이 있다. 셋째, 효과는 팀마다 다르다. 차트메트릭의 결과는 같은 형식의 채널이라도 영향이 크게 달랐음을 보여 준다.
+이 채널들은 한 공간과 한 형식을 되풀이한다. 타이니 데스크는 사무실 책상 앞을, 컬러스는 단출한 방을, 온스테이지는 한 번에 찍는 원테이크를 택했고, 되풀이되는 형식이 채널의 얼굴이 되었다. 돈의 출처는 다르다. 공영 방송, 청취자 후원, 광고와 판매가 각각 재원이며 온스테이지는 기업 재단이었다. 기업 재단의 후원은 그 기업의 결정에 좌우되고 청취자 후원이나 공영 구조에는 또 다른 위험이 따른다. 효과도 팀마다 달랐다. 차트메트릭의 결과를 보면 같은 형식의 채널이라도 영향이 크게 갈렸다.
 
-이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다.[^36] 다만 이 한 가지 자료로 단정하기는 어렵다.
+이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다.[^43] 다만 이 한 가지 자료로 단정하기는 어렵다.
 
 ## Ⅶ. 최근 쟁점
 
@@ -332,7 +332,7 @@ date: 2026-12-12
 
 ### 2. 세션 채널로 옮겨 간 영상 제작
 
-종료 뒤 인디 세션 영상을 만드는 곳은 여럿으로 갈라졌다. 허밋 라이브세션은 숨은 인디 뮤지션을 찾아 합정 인근에서 촬영해 매주 공개한다고 채널 소개에 적었다. 2026년 11월에는 AoB와 KT&G 상상마당 춘천이 만든 라이브 시리즈 사운드그리드에서 한 밴드의 세션이 공개되었다.[^37] 딩고의 킬링보이스는 같은 형식이지만 출연자가 대부분 이름이 알려진 가수다.
+종료 뒤 인디 세션 영상을 만드는 곳은 여럿으로 갈라졌다. 허밋 라이브세션은 숨은 인디 뮤지션을 찾아 합정 인근에서 촬영해 매주 공개한다고 채널 소개에 적었다.[^44] 2026년 11월에는 AoB와 KT&G 상상마당 춘천이 만든 라이브 시리즈 사운드그리드에서 한 밴드의 세션이 공개되었다.[^45] 딩고의 킬링보이스는 같은 형식이지만 출연자가 대부분 이름이 알려진 가수다.
 
 인디 세션 채널이 늘었다는 근거는 이번 조사에서 확인하지 못했다. 채널의 구독자와 조회 수를 정리한 자료가 없고 현재 운영 여부를 확인한 곳도 일부다. 부상한다는 인상은 있으나 규모는 증명되지 않았다. 이 점이 쟁점의 첫 과제다. 어떤 채널이 인디 팀을 소개하고 그 영상이 얼마나 보이는지를 세는 작업이 필요하다.
 
@@ -359,7 +359,7 @@ date: 2026-12-12
 
 ### 4. 숏폼과 알고리즘 발견
 
-숏폼은 발견의 힘이 크다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다.[^36] 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
+숏폼은 발견의 힘이 크다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다.[^43] 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
 
 한계도 있다. 차트 상위의 이름은 활동 기간이 긴 팀으로 보인다. 신인이 처음 발견되는 경로는 따로 봐야 하며 이는 확인하지 않은 추정이다. 숏폼에는 곡이 짧아지고 서사가 줄어든다는 비판이 따라붙는다. 모리스의 논의를 따르면 추천 체계는 취향을 읽는 중개자이며, 팀을 고르는 기준이 사람의 안목에서 데이터로 옮겨 간다.[^14] 이 경우 온스테이지가 하던 공개적인 선택과 달리 선택의 기준이 외부에 보이지 않는다.
 
@@ -373,7 +373,7 @@ date: 2026-12-12
 
 ### 6. 팬 플랫폼과 페스티벌
 
-팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다.[^38] 인디 뮤지션의 입점 조건과 이용 규모는 알려진 바 없다. 팬과 직접 만나는 수익 경로가 대형 기획사에 집중되어 있을 가능성이 있으나 증거는 없다.
+팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다.[^46] 인디 뮤지션의 입점 조건과 이용 규모는 알려진 바 없다. 팬과 직접 만나는 수익 경로가 대형 기획사에 집중되어 있을 가능성이 있으나 증거는 없다.
 
 페스티벌은 가격 정보가 확인되었다. 예매 안내 기준으로 대형 페스티벌의 1일권은 10만 원대 초중반이었다. 한 페스티벌은 개최 열흘 전에 취소되었다. 라인업의 쏠림이나 인디 팀의 출연료를 다룬 분석은 찾지 못했다. 이 두 쟁점은 후속 조사가 필요하다.
 
@@ -387,14 +387,14 @@ date: 2026-12-12
 
 | 기능 | 지금 맡는 곳 | 남은 틈 |
 |---|---|---|
-| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | 사람이 매주 고르고 이름을 거는 방식은 이어받은 곳을 찾지 못함. EBS는 2026년 4월 스페이스 공감 무료 라이브를 3년 만에 재개하고 헬로루키를 되살린다고 밝혔으나 운영 방식은 확인하지 못함[^39] |
+| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | 사람이 매주 고르고 이름을 거는 방식은 이어받은 곳을 찾지 못함. EBS는 2026년 4월 스페이스 공감 무료 라이브를 3년 만에 재개하고 헬로루키를 되살린다고 밝혔으나 운영 방식은 확인하지 못함[^47] |
 | 검증 | 공모 상금, 차트, 페스티벌 출연 | 한 곳의 이력으로 모이지 않음 |
 | 제작 | 세션 채널, 재단 지원 | 인디 대상 상설 제작은 허밋과 사운드그리드 등으로 확인되며 규모는 미확인 |
 | 배포 | 유튜브, 스트리밍 | 영상과 예매가 이어지는 곳은 라이브클럽데이와 멜론 트랙제로 사례 정도 |
 | 기록 | 개별 채널 | 공적 보관 체계는 확인하지 못함 |
 | 현장 지원 | 카카오창작재단, 지자체, 문체부 예산 | 라이브 클럽의 법적 지위는 미정 |
 
-기능은 대부분 누군가 맡고 있다. 문제는 맡는 방식이 다르다는 점이다. 온스테이지는 한 기관이 매주 하나를 고르는 방식이었다. 지금은 공모와 추천과 후원이 따로 돈다. 어느 쪽이 나은지는 단정하기 어렵다. 분산의 장점은 한 곳의 취향에 갇히지 않는다는 데 있다. 단점은 신청한 팀만 볼 수 있는 공모의 성격이다. 마포문화재단 프로그램의 지난해 참여 팀 376팀은 인디 뮤지션 집계 3,168팀의 약 12%다. 두 숫자의 기준이 달라 엄밀한 비교는 아니다. 그래도 지원을 받는 팀과 받지 못하는 팀 사이에 격차가 생길 수 있다는 점은 짚어 둘 만하다고 추정한다.
+기능은 대부분 누군가 맡고 있으나 맡는 방식이 달라졌다. 온스테이지는 한 기관이 매주 하나를 골랐고 지금은 공모와 추천과 후원이 따로 돈다. 어느 쪽이 나은지는 단정하기 어렵다. 분산의 장점은 한 곳의 취향에 갇히지 않는다는 데 있고, 단점은 신청한 팀만 볼 수 있다는 공모의 성격이다. 마포문화재단 프로그램의 지난해 참여 팀 376팀은 인디 뮤지션 집계 3,168팀의 약 12%인데, 두 숫자의 기준이 달라 엄밀한 비교는 아니다. 그래도 지원을 받는 팀과 받지 못하는 팀 사이에 격차가 생길 수 있다고 추정한다.
 
 라이브클럽데이의 관객 증가는 후원의 효과로 읽을 수 있다. 대관료와 출연료를 지원받아 티켓 가격을 낮게 두고 홍보에 힘을 쏟을 수 있었을 것이다. 그러나 세 가지를 따로 가려야 한다. 코로나19 이후의 회복, 멜론과 이어진 노출, 후원 자체가 각각 얼마나 기여했는지는 보도로 알 수 없다. 관객 구성 통계가 없어 새 관객이 늘었는지 같은 관객이 더 자주 왔는지도 모른다. 이 사례는 가능성을 보여 줄 뿐 효과를 증명하지는 못한다.
 
@@ -404,7 +404,7 @@ date: 2026-12-12
 
 영상은 공연장으로 이어졌는가? 온스테이지는 영상 쪽의 가장 큰 인디 창구였다. 같은 시기에 인디 공연 관람은 줄었다. 영상이 공연장으로 번졌다면 두 흐름이 반대로 가기 어려웠을 것이라는 추정이 가능하다. 이것은 가설이다. 영상을 본 사람이 공연장에 갔는지를 한 이용자 단위로 이은 자료가 없어 검증하지 못했다.
 
-이 가설은 확인 가능한 형태로 바꿀 수 있다. 영상이 공연으로 이어졌다면 세 가지가 보여야 한다. 하나, 온스테이지에 출연한 팀의 이후 공연 관객이 출연 전보다 늘어야 한다. 둘, 출연 영상의 조회가 많은 팀일수록 늘어난 폭이 커야 한다. 셋, 영상이 많이 시청된 지역과 공연이 늘어난 지역이 겹쳐야 한다. 세 가지 모두 공개 자료에서 찾지 못했다. 재단이나 예매 업체가 자료를 갖고 있을 수 있으므로 후속 연구가 접근을 요청할 수 있다.
+이 가설은 시험할 수 있다. 영상이 공연으로 이어졌다면 온스테이지에 출연한 팀의 공연 관객이 출연 뒤에 늘었어야 하고, 출연 영상의 조회가 많은 팀일수록 늘어난 폭이 컸어야 하며, 영상이 많이 시청된 지역에서 공연도 늘었어야 한다. 이 자료는 공개된 곳에서 찾지 못했다. 재단이나 예매 업체가 갖고 있을 수 있으니 후속 연구는 접근을 요청해 볼 만하다.
 
 반대 해석도 있다. 영상은 공연을 대신하는 소비가 되었을 수 있다. 집에서 좋은 화질과 음향으로 보는 라이브가 공연장에서 보는 것보다 편하다. 이 경우 영상이 늘수록 공연 관람은 줄 수 있다. 어느 해석이 맞는지는 이용자 단위의 자료 없이는 가릴 수 없다. 비교 구간 자체도 문제다. 2022년이 방역 완화 직후의 높은 기준이었다면 줄어든 폭의 일부는 반등 뒤의 조정일 수 있고, 온스테이지의 종료와 무관한 몫이 얼마인지 이 자료로는 나눌 수 없다.
 
@@ -414,7 +414,7 @@ date: 2026-12-12
 
 온스테이지는 뮤지션에게 영상을 만들어 주고 값을 받지 않았다. 해외에서는 타이니 데스크가 같은 방식으로 알려졌다. 이 방식에는 영상이 홍보가 된다는 전제가 있다. 전제가 맞는지는 팀마다 다르다. 차트메트릭의 작은 표본이 보여 주듯 영상 뒤에 팔로어가 늘어난 팀도 있고 거의 변하지 않은 팀도 있다. 영상 한 편이 공연장 관객으로 돌아오는 비율은 어디에도 공개되어 있지 않다.
 
-공짜 영상의 값을 누가 치르는지도 따져 볼 일이다. 온스테이지에서는 재단이 치렀다. 컬러스에서는 광고가 치르는 것으로 보인다. 라이브클럽데이에서는 후원 재단이 치른다. 어느 경우에도 공연장은 영상 제작 비용도, 영상의 이익도 직접 갖지 않는다. 공연장이 영상 자산을 갖지 못하는 구조가 이어지는 한 영상이 늘어도 공연장의 형편은 달라지지 않을 수 있다.
+공짜 영상의 값은 누가 치르는가? 온스테이지에서는 재단이, 컬러스에서는 광고가, 라이브클럽데이에서는 후원 재단이 치르는 것으로 보인다. 어느 경우에도 공연장은 영상 제작 비용도 영상의 이익도 직접 갖지 않는다. 공연장이 영상 자산을 갖지 못하는 구조가 이어지는 한 영상이 늘어도 공연장의 형편은 달라지지 않을 수 있다.
 
 ### 4. 필자의 제안
 
@@ -422,11 +422,11 @@ date: 2026-12-12
 
 첫째, 라이브 클럽의 센서스를 실시한다. 근거는 현황 장에서 확인한 빈칸이다. 제도 논의가 한창인데 대상이 되는 공연장의 수와 영업 형태, 대관료와 소득 구조를 보여 주는 통계가 없다. 영국 센서스는 하루의 관찰과 온라인 설문을 결합해 정책 담당자에게 보여 줄 자료를 만들었다.[^12] 예상되는 반론은 조사 비용이다. 영국은 연구자가 무료 도구를 공개했으므로 이를 바탕으로 시작할 수 있다.
 
-둘째, 영상과 예매를 잇는다. 세션 영상 아래에 가까운 공연의 예매 링크를 붙이고 영상 조회와 예매를 한 이용자 단위로 세는 방법을 정한다. 근거는 라이브클럽데이와 트랙제로의 사례다. 트랙제로는 멜론이 1,000여 아티스트를 소개해 온 코너로 2025년 4월에 3주년을 맞았다.[^31] 온라인 소개와 현장 공연을 묶은 사업에서 관객이 늘었다. 예상되는 반론은 링크를 눌러 실제로 표를 사는 사람이 극히 적을 것이라는 점이다. 맞는 지적이다. 그래서 먼저 재 보아야 한다. 몇 개월의 시범으로 클릭과 예매를 세어 보면 영상이 공연장에 얼마나 도움이 되는지 처음으로 숫자로 말할 수 있다.
+둘째, 영상과 예매를 잇는다. 세션 영상 아래에 가까운 공연의 예매 링크를 붙이고 영상 조회와 예매를 한 이용자 단위로 세는 방법을 정한다. 근거는 라이브클럽데이와 트랙제로의 사례다. 트랙제로는 멜론이 1,000여 아티스트를 소개해 온 코너로 2025년 4월에 3주년을 맞았다.[^32] 온라인 소개와 현장 공연을 묶은 사업에서 관객이 늘었다. 예상되는 반론은 링크를 눌러 실제로 표를 사는 사람이 극히 적을 것이라는 점이다. 맞는 지적이다. 그래서 먼저 재 보아야 한다. 몇 개월의 시범으로 클릭과 예매를 세어 보면 영상이 공연장에 얼마나 도움이 되는지 처음으로 숫자로 말할 수 있다.
 
 셋째, 영상 제작을 공연장에 둔다. 온스테이지는 한 스튜디오에서 만들었다. 소극장에 간단한 촬영 설비를 두고 공연을 그대로 담으면 공연장이 영상 자산을 갖게 된다. 근거는 앞 절의 구조 진단이다. 2027년 안에서 지역 공연 지원은 70곳으로 늘어나므로 그 예산의 일부를 설비와 촬영에 쓸 수 있는지 검토할 만하다. 예상되는 반론은 소극장이 촬영과 편집 인력을 감당하기 어렵다는 것이다. 설비를 지원하고 편집을 공동 작업으로 돌리는 방법을 생각할 수 있다. 예산 판단은 소관 부처의 몫이다.
 
-넷째, 정산 기준을 공개한다. 카운팅 공연은 공연장이 팀별로 모은 관객 수에 따라 정산하는 공연이다. 한 보도에 따르면 공연장 쪽은 개별 정산을 유지하되 섭외 때 이를 더 분명히 알리겠다고 했고, 카운팅 공연이 무급 노동으로 이어진다는 지적에는 공연을 열어도 손해인 '마이너스 노동'이 현실이라고 답했다(노컷뉴스, 게재일 미확인). 쟁점은 방식보다 고지에 있다고 본다. 사전 고지와 최소 출연료를 공적 지원의 조건에 넣을 수 있다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 받치면 줄일 수 있으나 지원 규모가 정해지지 않은 지금은 이 반론이 풀리지 않는다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
+넷째, 정산 기준을 공개한다. 카운팅 공연은 관객이 응원하는 팀을 지목한 횟수에 따라 공연비를 나누는 공연이다. 한 보도에 따르면 공연장 쪽은 개별 정산을 유지하되 섭외 때 이를 더 분명히 알리겠다고 했고, 카운팅 공연이 무급 노동으로 이어진다는 지적에는 공연을 열어도 손해인 '마이너스 노동'이 현실이라고 답했다.[^48] 쟁점은 방식보다 고지에 있다고 본다. 사전 고지와 최소 출연료를 공적 지원의 조건에 넣을 수 있다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 받치면 줄일 수 있으나 지원 규모가 정해지지 않은 지금은 이 반론이 풀리지 않는다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
 
 다섯째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 온스테이지 영상이 지금도 모두 재생되는지 이번에 확인하지 못했다. 한 기업의 서비스에 기록을 맡기면 그 서비스가 닫힐 때 불안하다. 온스테이지의 종료가 그 예다. 예상되는 반론은 보관과 저작권 정리에 비용이 든다는 것이다. 그러나 영상 제작 단계에서 보관 조건을 계약에 넣으면 나중의 비용이 줄어든다.
 
@@ -450,6 +450,7 @@ date: 2026-12-12
 
 ## 참고문헌
 
+
 1. 사이드뷰. 「[르포] 공연은 허용, 춤은 금지…낡은 규제에 갇힌 라이브클럽」. 2026.11.30. https://www.sideview.co.kr/news/articleView.html?idxno=20819
 2. 데일리연합. 「문체부, 인디음악 육성 본격화…라이브클럽 법적 지위 개선 추진」. 2026.11.20. https://www.dailyan.com/news/article.html?no=784974
 3. 아시아경제. 「홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의」. 2026.12.3. https://view.asiae.co.kr/article/2026120307284422438
@@ -470,37 +471,34 @@ date: 2026-12-12
 18. Holt, Fabian. "The Economy of Live Music in the Digital Age." *European Journal of Cultural Studies* 13(2), 2010, pp. 243–261.
 19. 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.13. https://www.newsis.com/view/NISX20231013_0002482467
 20. 서울경제. 「부산 인디공연장 방문 최휘영 "비틀스도 라이브클럽서 시작…현행 제도 개선"」. 2026.11. https://www.sedaily.com/article/20116816
-21. Korea JoongAng Daily. "Small concert venues implore the government for help as they reach the end of the line". 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
-22. Korea Herald. "Hongdae live music venue Club On-Air to enter hiatus from July". 2026.6.12. https://www.koreaherald.com/article/10770804
-23. 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
-24. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3. (보도 인용)
-25. S저널. 「한국콘텐츠진흥원, 2024 콘텐츠 장르별 이용자 조사 보고서 5종 발간」. https://www.s-journal.co.kr/news/articleView.html?idxno=25874
-26. 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
-27. 이투데이. 「대중음악 예산 802억원 편성…인디·지역 공연 지원 확대」. 2026.9.16. https://www.etoday.co.kr/news/view/2626359
-28. MTN. 「대중음악 예산 802억원, 인디·중소기획사 다 살린다」. 2026.9.16. https://news.mtn.co.kr/news-detail/2026091616580838978
-29. 데일리안. 「카카오창작재단 후원 나서니…홍대 인디 뮤지션 공연 관객 두 배 됐다」. 2026.12.1. https://www.dailian.co.kr/news/view/1721733
-30. ZDNet Korea. 「홍대 인디음악 생태계 힘 싣는 카카오엔터…'라이브클럽데이' 가보니」. 2026.12.1. https://zdnet.co.kr/view/?no=20261201083646
-31. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
-32. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
-33. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
-34. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
-35. University of New Mexico. Tiny Desk Concerts를 다룬 2019년 연구(서지 미확인, 석사논문 또는 학술대회 포스터). https://digitalrepository.unm.edu/skc/2019/posters/5
-36. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
-37. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
-38. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
-39. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
-40. 경향신문. 「월수입 69만원… 배고픈 음악가 '인디밴드'」. 2012.2.10. https://www.khan.co.kr/article/201202102124545
-41. 노컷뉴스. 카운팅 공연 정산 관련 공연장 입장 보도(게재일 미확인). https://nocutnews.co.kr/news/5889655
-42. 메가경제. 「뮤지컬 VIP석 22만원 시대…'과징금 50배' 개정 공연법 시행에도 암표 시장 들썩이는 이유」. 2026. https://megaeconomy.co.kr/news/newsview.php?ncode=1065571900306848
-43. 충남일보. 「암표 신고 21배 늘었지만… 대전 공연 티켓은 정가 3배 웃돈 거래」. 2026.12.10. http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926151
-44. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
-45. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
-46. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
-47. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-48. Matrix News. "Hongdae live venues face inspections as Korea's dance ban debate returns". 2026.11.27. https://web.matrixnews.in/news/ily6vs33dixak/hongdae-live-venues-face-inspections-as-koreas-dance-ban-debate-returns
-49. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
-50. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
-51. Wikipedia. "Tiny Desk Concerts". https://en.wikipedia.org/wiki/Tiny_Desk_Concerts
+21. Matrix News. "Hongdae live venues face inspections as Korea's dance ban debate returns". 2026.11.27. https://web.matrixnews.in/news/ily6vs33dixak/hongdae-live-venues-face-inspections-as-koreas-dance-ban-debate-returns
+22. Korea JoongAng Daily. "Small concert venues implore the government for help as they reach the end of the line". 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
+23. Korea Herald. "Hongdae live music venue Club On-Air to enter hiatus from July". 2026.6.12. https://www.koreaherald.com/article/10770804
+24. 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
+25. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3. (보도 인용)
+26. S저널. 「한국콘텐츠진흥원, 2024 콘텐츠 장르별 이용자 조사 보고서 5종 발간」. https://www.s-journal.co.kr/news/articleView.html?idxno=25874
+27. 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
+28. 이투데이. 「대중음악 예산 802억원 편성…인디·지역 공연 지원 확대」. 2026.9.16. https://www.etoday.co.kr/news/view/2626359
+29. MTN. 「대중음악 예산 802억원, 인디·중소기획사 다 살린다」. 2026.9.16. https://news.mtn.co.kr/news-detail/2026091616580838978
+30. 데일리안. 「카카오창작재단 후원 나서니…홍대 인디 뮤지션 공연 관객 두 배 됐다」. 2026.12.1. https://www.dailian.co.kr/news/view/1721733
+31. ZDNet Korea. 「홍대 인디음악 생태계 힘 싣는 카카오엔터…'라이브클럽데이' 가보니」. 2026.12.1. https://zdnet.co.kr/view/?no=20261201083646
+32. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
+33. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
+34. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
+35. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
+36. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
+37. Wikipedia. "Tiny Desk Concerts". https://en.wikipedia.org/wiki/Tiny_Desk_Concerts
+38. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
+39. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
+40. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
+41. University of New Mexico. Tiny Desk Concerts를 다룬 2019년 연구(서지 미확인, 석사논문 또는 학술대회 포스터). https://digitalrepository.unm.edu/skc/2019/posters/5
+42. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
+43. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
+44. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
+45. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
+46. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
+47. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
+48. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
 
 === en
 <p class="kw"><span>Keywords</span> Onstage, indie music, live clubs, live music ecology, platformization, session channels, streaming payouts, live-music subsidies, archives</p>
@@ -539,7 +537,7 @@ This is a literature study. Its theoretical frame comes from three strands of ac
 
 The empirical material is current statistics and press reports: the KOPIS year-end report from the Performing Arts Integrated Network, the Artists Survey, the Korea Creative Content Agency's user survey, the Ministry's budget proposal, and reports on the Performance Act amendment and local-government documents. Onstage's operation was checked through reports on its closure and its tenth anniversary. For overseas cases the study compares NPR's Tiny Desk, KEXP, Audiotree and COLORS.
 
-The limits come first. The original reports of the Korea Creative Content Agency and the Korea Artists Welfare Foundation could not be opened, so press reports are cited. The agency's archive page did not load, and a search turned up only a National Assembly Library table of contents, which confirms no more than that the report has a chapter on music concert attendance. The press report carrying the indie-attendance share did not state the survey population or sample. Of the academic literature, Behr et al. was read in full and Nieborg and Poell in its introduction and main argument.[^12][^13] Morris, Holt, Lee and Yang were checked at abstract level.[^14][^18][^15][^16] Onstage's production cost, selection criteria, appearance fees, revenue from indie shows alone, and the number of live clubs nationwide could not be found in public sources. Interpretation is marked apart from evidence: facts confirmed in reports carry a source, and inference or counter-readings built on them are labelled as estimates.
+The limits come first. The original reports of the Korea Creative Content Agency and the Korea Artists Welfare Foundation could not be opened, so press reports are cited. The agency's archive page did not load, and a search turned up only a National Assembly Library table of contents, which confirms no more than that the report has a chapter on music concert attendance. The press report carrying the indie-attendance share did not state the survey population or sample. The library's table of contents lists tables on changes in concert attendance and experience rates, so the original should be obtained from a library copy or the agency and checked before printing. Of the academic literature, Behr et al. was read in full and Nieborg and Poell in its introduction and main argument.[^12][^13] Morris, Holt, Lee and Yang were checked at abstract level.[^14][^18][^15][^16] Onstage's production cost, selection criteria, appearance fees, revenue from indie shows alone, and the number of live clubs nationwide could not be found in public sources. Interpretation is marked apart from evidence: facts confirmed in reports carry a source, and inference or counter-readings built on them are labelled as estimates.
 
 ## Ⅱ. Theoretical background
 
@@ -604,7 +602,7 @@ Money gathers at the live show and exposure gathers in video and streaming. The 
 
 ### 3. Money at the show, exposure in the video
 
-The asymmetry in Table 1 relates to where costs sit. The cost of making video has fallen. The foundation's stated reason for closing Onstage points the same way: anyone can now make video easily.[^19] The cost of opening a show has not changed. Rent, wages and sound equipment cannot be replaced by a video app. The head of the Korea Music Label Industry Association named the decline in venues and rising labor costs as hardships in the same context.[^7] Discovery became cheap and the live show became expensive. It may be a natural result that audiences stay on the cheap side and do not cross to the expensive one. This is the author's estimate.
+The asymmetry in Table 1 relates to where costs sit. The cost of making video has fallen; closing Onstage, the foundation said anyone can now make video easily.[^19] The cost of opening a show has not changed, because rent, wages and sound equipment cannot be replaced by a video app. The head of the Korea Music Label Industry Association likewise named the decline in venues and rising labor costs as hardships.[^7] Discovery became cheap and the live show became expensive, so it may be a natural result that audiences stay on the cheap side and do not cross to the expensive one, as this study estimates.
 
 A counter-reading is possible. Video was a means of promotion leading to the show from the start, so it is no defect that no money moves in video. If that is accepted, the problem moves elsewhere: nobody measures whether promotion returns as audience. Onstage published a figure of 200 million cumulative views. A figure linking it to ticketing or attendance could not be found in public sources. With no measurement there is no basis for judging the effect.
 
@@ -639,21 +637,21 @@ In the second half of 2026 this structure blew up. Table 2 sets out the public r
 
 | Date | Event | Source |
 |---|---|---|
-| August | Busan's Obangarde suspended for two months for allowing audience dancing | Daily Yeonhap 2026.11.20 |
-| September 9 | Performance Act amendment introduced, defining small music venues and allowing standing | Betanews 2026.9.10 |
-| November 2 | Field meeting of the Regulatory Rationalization Committee, Office for Government Policy Coordination | Sideview 2026.11.30 |
-| November 13 | Mapo District on-site inspection during the Hongdae Live Club Day extended period | Matrix News 2026.11.27 |
-| November 19 | Minister's meeting in Busan; policy to set live club standards and form a council | Daily Yeonhap 2026.11.20 |
-| November 23 | Joint statement by clubs including members of the Live Club Cooperative; request to meet the district head | Sideview 2026.11.30 |
-| December 2 | Mapo District sends six questions to the ministry | Asia Economy 2026.12.3 |
+| August | Busan's Obangarde suspended for two months for allowing audience dancing | [^2] |
+| September 9 | Performance Act amendment introduced, defining small music venues and allowing standing | [^4] |
+| November 2 | Field meeting of the Regulatory Rationalization Committee, Office for Government Policy Coordination | [^1] |
+| November 13 | Mapo District on-site inspection during the Hongdae Live Club Day extended period | [^21] |
+| November 19 | Minister's meeting in Busan; policy to set live club standards and form a council | [^2] |
+| November 23 | Joint statement by clubs including members of the Live Club Cooperative; request to meet the district head | [^1] |
+| December 2 | Mapo District sends six questions to the ministry | [^3] |
 
 Mapo's inquiry asks whether unregistered live clubs count as performance venues under the Performance Act, how to handle cases before the law changes, the criteria for imposing and reducing fines, improvement of the venue registration manual, and the scope of safety management and local-government responsibility. The district holds that it cannot postpone judging violations or imposing fines on the ground that the system is under discussion. The legal definition, facility standards and permitted scope of business are still undecided.[^2]
 
-The nearest figures on venue numbers and operating status are older reports. Citing Korea Performing Arts Venue Association data, a report said that in 2021 about 10 of more than 80 live clubs in Seoul's Mapo District decided to close and more than 50 stopped operating for about a year.[^7] The association also counted 416 canceled shows in Hongdae alone in 2020, during Covid-19, with about 2 billion won of unsold tickets.[^21] In June 2026 the Hongdae venue Club On-Air announced an indefinite hiatus from July because of the building's circumstances.[^22]
+The nearest figures on venue numbers and operating status are older reports. Citing Korea Performing Arts Venue Association data, a report said that in 2021 about 10 of more than 80 live clubs in Seoul's Mapo District decided to close and more than 50 stopped operating for about a year.[^7] The association also counted 416 canceled shows in Hongdae alone in 2020, during Covid-19, with about 2 billion won of unsold tickets.[^22] In June 2026 the Hongdae venue Club On-Air announced an indefinite hiatus from July because of the building's circumstances.[^23]
 
 ### 3. The monthly pay of 75.7% of artists
 
-The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the reference year. Of these, 75.7% earned less than 12 million won a year, or 1 million won a month, from artistic work, and 31% reported no income from it. Mean annual income was 10.55 million won.[^23] The survey covers artists in general and did not ask about popular music or indie musicians separately.
+The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the reference year. Of these, 75.7% earned less than 12 million won a year, or 1 million won a month, from artistic work, and 31% reported no income from it. Mean annual income was 10.55 million won.[^24] The survey covers artists in general and did not ask about popular music or indie musicians separately.
 
 <figure class="chart" id="fig2">
 <figcaption><b>Figure 2</b> Distribution of artists' income from artistic work (%)</figcaption>
@@ -661,14 +659,14 @@ The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the refer
 <div class="br hi"><span class="bl">Under 1M won/month</span><span class="bt"><i style="width:75.7%" title="75.7%"></i></span><b>75.7</b></div>
 <div class="br"><span class="bl">No income</span><span class="bt"><i style="width:31%" title="31.0%"></i></span><b>31.0</b></div>
 </div>
-<p class="src">Source: Korea Artists Welfare Foundation, 2024 Artists Survey. Reference year 2023, 5,059 respondents. The two items overlap; no income falls within under 1 million won a month. Bar length ends at 100%.[^23][^24]</p>
+<p class="src">Source: Korea Artists Welfare Foundation, 2024 Artists Survey. Reference year 2023, 5,059 respondents. The two items overlap; no income falls within under 1 million won a month. Bar length ends at 100%.[^24][^25]</p>
 </figure>
 
 The composition differs from the UK census. In the UK, live performance made up 49% of a professional musician's annual income and recording 3%.[^12] Korea has no data that divides income by source in the same way, so how much performance, video and streaming each contribute is unknown.
 
 ### 4. From 27.5% to 15.4%
 
-In the Korea Creative Content Agency's 2024 music user survey, 86.1% listened to music at least once a week.[^25] According to a report citing the survey, the most common means were music streaming at 65.8% and online video sites at 61.6%. Offline concerts were 14.2%.
+In the Korea Creative Content Agency's 2024 music user survey, 86.1% listened to music at least once a week.[^26] According to a report citing the survey, the most common means were music streaming at 65.8% and online video sites at 61.6%. Offline concerts were 14.2%.
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Use of music by means (%)</figcaption>
@@ -680,7 +678,7 @@ In the Korea Creative Content Agency's 2024 music user survey, 86.1% listened to
 <div class="br hi"><span class="bl">Offline concerts</span><span class="bt"><i style="width:20.3%" title="14.2%"></i></span><b>14.2</b></div>
 <div class="br"><span class="bl">Remote concerts</span><span class="bt"><i style="width:12.6%" title="8.8%"></i></span><b>8.8</b></div>
 </div>
-<p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey. The original was not checked and the figures are cited from a press report. Multiple responses allowed. Bar length ends at 70%.[^7][^26]</p>
+<p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey. The original was not checked and the figures are cited from a press report. Multiple responses allowed. Bar length ends at 70%.[^7][^27]</p>
 </figure>
 
 The same report said the share of offline-concert goers who saw indie shows such as those at live clubs fell from 27.5% in 2022 to 15.4% in 2024. The base of this share rests on the report's wording, so the original needs checking.
@@ -691,12 +689,12 @@ The same report said the share of offline-concert goers who saw indie shows such
 <div class="br"><span class="bl">2022</span><span class="bt"><i style="width:91.7%" title="27.5%"></i></span><b>27.5</b></div>
 <div class="br hi"><span class="bl">2024</span><span class="bt"><i style="width:51.3%" title="15.4%"></i></span><b>15.4</b></div>
 </div>
-<p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey. Bar length ends at 30%.[^7][^26]</p>
+<p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey. Bar length ends at 30%.[^7][^27]</p>
 </figure>
 
 ### 5. An 80.2 billion won budget and the Kakao foundation
 
-The ministry's popular-music budget rose from about 30.2 billion won in 2025 to 57.9 billion in 2026, and the 2027 proposal is 80.2 billion, up 38.5%.[^27] The 2027 proposal newly allots 16 billion won to building an indie music ecosystem: 8 billion for an indie music hub (working name), 3 billion for regional indie festivals, 3 billion for collaboration with other genres and 2 billion for overseas expansion. Support for regional performance rises from 5.3 billion to 11.3 billion won, and the number of selected sites from 20 to 70. This is a proposal before National Assembly review, not a fixed amount.
+The ministry's popular-music budget rose from about 30.2 billion won in 2025 to 57.9 billion in 2026, and the 2027 proposal is 80.2 billion, up 38.5%.[^28] The 2027 proposal newly allots 16 billion won to building an indie music ecosystem: 8 billion for an indie music hub (working name), 3 billion for regional indie festivals, 3 billion for collaboration with other genres and 2 billion for overseas expansion. Support for regional performance rises from 5.3 billion to 11.3 billion won, and the number of selected sites from 20 to 70. This is a proposal before National Assembly review, not a fixed amount.
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Ministry popular-music budget (100 million won)</figcaption>
@@ -705,10 +703,10 @@ The ministry's popular-music budget rose from about 30.2 billion won in 2025 to 
 <div class="br"><span class="bl">2026</span><span class="bt"><i style="width:64.3%" title="579"></i></span><b>579</b></div>
 <div class="br hi"><span class="bl">2027 proposal</span><span class="bt"><i style="width:89.1%" title="802"></i></span><b>802</b></div>
 </div>
-<p class="src">Source: press reports on the ministry's popular-music budget. The 2025 value is the reported "about 30.2 billion won"; the 2027 figure is a proposal before Assembly review. Bar length ends at 90 billion won.[^27][^28]</p>
+<p class="src">Source: press reports on the ministry's popular-music budget. The 2025 value is the reported "about 30.2 billion won"; the 2027 figure is a proposal before Assembly review. Bar length ends at 90 billion won.[^28][^29]</p>
 </figure>
 
-Private sponsorship exists too. Since May 2024 the Kakao Creative Foundation has supported venue rental and appearance fees for Hongdae Live Club Day. In 2026 paid attendance was about 6,000, up about 88% from 3,200 in 2023, and average attendance per event rose from 640 to about 1,000.[^29] Another report says that as of April 2026 attendance per event rose from 600 to 987, acts from 109 to 135, and appearance fees by more than 50%.[^30] Melon's Track Zero issues a weekly indie playlist and broadcast and runs the Hongdae show series Track Zero Alive; it is said to have introduced about 1,000 acts in three years.[^31] Before the sponsorship, clubs followed a rule of not taking more than they usually receive, so earnings were close to nil even when every ticket sold, and the event ran only three to six times a year.
+Private sponsorship exists too. Since May 2024 the Kakao Creative Foundation has supported venue rental and appearance fees for Hongdae Live Club Day. In 2026 paid attendance was about 6,000, up about 88% from 3,200 in 2023, and average attendance per event rose from 640 to about 1,000.[^30] Another report says that as of April 2026 attendance per event rose from 600 to 987, acts from 109 to 135, and appearance fees by more than 50%.[^31] Melon's Track Zero issues a weekly indie playlist and broadcast and runs the Hongdae show series Track Zero Alive; it is said to have introduced about 1,000 acts in three years.[^32] Before the sponsorship, clubs followed a rule of not taking more than they usually receive, so earnings were close to nil even when every ticket sold, and the event ran only three to six times a year.
 
 <figure class="chart" id="fig6">
 <figcaption><b>Figure 6</b> Average attendance per Live Club Day event (people)</figcaption>
@@ -716,10 +714,10 @@ Private sponsorship exists too. Since May 2024 the Kakao Creative Foundation has
 <div class="br"><span class="bl">2023</span><span class="bt"><i style="width:64%" title="640"></i></span><b>640</b></div>
 <div class="br hi"><span class="bl">2026</span><span class="bt"><i style="width:100%" title="about 1,000"></i></span><b>about 1,000</b></div>
 </div>
-<p class="src">Source: press reports on Live Club Day. Another report gives the same item as 600 rising to 987. Bar length ends at 1,000 people.[^29][^30]</p>
+<p class="src">Source: press reports on Live Club Day. Another report gives the same item as 600 rising to 987. Bar length ends at 1,000 people.[^30][^31]</p>
 </figure>
 
-Local-government and foundation programs continue. The Mapo Foundation for Arts and Culture runs Indiscovery, a program for developing indie musicians, with 376 participating acts last year. Top acts are said to receive about 6 million won in prize money and a festival slot the following year.[^32] The body of the report is partly garbled, so details must be checked against the foundation's notice. Gyeonggi Province's Indie Stands offered an audition stage, video production and 25 million won in total prizes.
+Local-government and foundation programs continue. The Mapo Foundation for Arts and Culture runs Indiscovery, a program for developing indie musicians, with 376 participating acts last year. Top acts are said to receive about 6 million won in prize money and a festival slot the following year.[^33] The body of the report is partly garbled, so details must be checked against the foundation's notice. Gyeonggi Province's Indie Stands offered an audition stage, video production and 25 million won in total prizes.
 
 ### 6. What could not be confirmed
 
@@ -737,7 +735,7 @@ The foundation said it supported offline shows and music production beyond relea
 
 ### 2. 650 acts, 2,700 videos
 
-At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 1,600 videos. Cumulative views exceeded 200 million. At closing it stood at more than 650 acts and more than 2,700 videos.
+At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 1,600 videos. Cumulative views exceeded 200 million.[^34] At closing it stood at more than 650 acts and more than 2,700 videos.
 
 <p class="tcap" id="tab3"><b>Table 3</b> Onstage's cumulative scale</p>
 
@@ -753,7 +751,7 @@ At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 
 <div class="br"><span class="bl">2020</span><span class="bt"><i style="width:53.3%" title="1,600"></i></span><b>1,600</b></div>
 <div class="br hi"><span class="bl">2023</span><span class="bt"><i style="width:90%" title="over 2,700"></i></span><b>2,700</b></div>
 </div>
-<p class="src">Source: press reports on Onstage's tenth anniversary and closing. The 2023 value is "over 2,700". Bar length ends at 3,000 videos.[^33][^19]</p>
+<p class="src">Source: press reports on Onstage's tenth anniversary and closing. The 2023 value is "over 2,700". Bar length ends at 3,000 videos.[^35][^19]</p>
 </figure>
 
 One video a week would be a little over 150 in three years. The actual increase is more than seven times that. The closing report said project videos were archived with the rest, which means many videos fell outside the regular episodes. According to a 2020 report, the video with Leenalchi and the Ambiguous Dance Company passed 4.08 million views. The representative guests named in the closing report were Leenalchi, Jambinai, Hyukoh, Jannabi, Se So Neon, Beenzino, Kang Asol, Baek Yerin and Park Moonchi. Gugak, blues, world music and hip-hop were gathered in one program.
@@ -768,7 +766,7 @@ Of the four stages in the previous chapter these five span discovery, vetting, a
 
 ### 4. Why it closed
 
-The foundation said that over thirteen years several live-video platforms had appeared and anyone could easily make video and meet fans directly.[^19] Another report cites the growth of YouTube and says the foundation described its mission of supporting hidden music as fulfilled.[^34] The same report said the foundation was considering a new program.
+The foundation said that over thirteen years several live-video platforms had appeared and anyone could easily make video and meet fans directly.[^19] Another report cites the growth of YouTube and says the foundation described its mission of supporting hidden music as fulfilled.[^36] The same report said the foundation was considering a new program.
 
 ### 5. One act a week: strength and limit
 
@@ -788,22 +786,22 @@ Several overseas channels do the same job. Table 4 compares them from public sou
 
 | Channel | Start | Operator and funding | Scale (as of date confirmed) |
 |---|---|---|---|
-| NPR Tiny Desk | 2008 | Public broadcaster NPR. It is commonly said artists are unpaid, but this was not confirmed in NPR's own material | 1,100+ episodes, 45 million views a month on average (August 2024) |
+| NPR Tiny Desk | 2008 | Public broadcaster NPR. It is commonly said artists are unpaid, but this was not confirmed in NPR's own material | 1,100+ episodes, 45 million views a month on average, as of August 2024 |
 | KEXP | Seattle radio station | Nonprofit. Funded by listeners, businesses, foundations and government. Of about 12.1 million dollars in 2019 revenue, 6.3% came from the Corporation for Public Broadcasting | 1 billion cumulative YouTube views (2019 report) |
 | Audiotree | 2011, Chicago | Company. Said to share session video sales revenue with artists | 700,000+ subscribers, 280 million views (2022) |
 | COLORS | 2016, Berlin | Company started by two people. Advertising appears to be the base | 40 million views a month, two uploads a week (2019) |
 
-Tiny Desk began in 2008 at South by Southwest, when NPR staff, frustrated that a singer could not be heard over the crowd, joked that she should play at a desk in their office. They recorded it a month later, and the first year had about ten episodes. KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports. Audiotree and COLORS are companies that rely on advertising and sales. COLORS' founder said he picks artists on the verge of a breakthrough.
+Tiny Desk began in 2008 at South by Southwest, when NPR staff, frustrated that a singer could not be heard over the crowd, joked that she should play at a desk in their office. They recorded it a month later, and the first year had about ten episodes.[^37] KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports.[^38] Audiotree and COLORS are companies that rely on advertising and sales.[^39] COLORS' founder said he picks artists on the verge of a breakthrough.[^40]
 
 ### 2. Does posting a video raise followers?
 
-No academic paper on whether session video helps the artist turned up in this survey; the only Tiny Desk study found was a master's thesis on its taste system.[^35] This chapter is therefore used only as a reference for comparison, and the effect data below are industry analysis. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change. The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
+No academic paper on whether session video helps the artist turned up in this survey; the only Tiny Desk study found was a master's thesis on its taste system.[^41] This chapter is therefore used only as a reference for comparison, and the effect data below are industry analysis. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change.[^42] The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
 
 ### 3. Three things in common
 
 Three points can be read. First, these channels repeat one space and one format. Tiny Desk chose the front of an office desk, COLORS a plain room, Onstage a single continuous take. The repeated format becomes the channel's face. Second, the sources of money differ: public broadcasting, listener donations, and advertising and sales. Onstage's funding was a corporate foundation, whose sponsorship depends on the decisions of that company. Listener funding and public structures carry other risks. Third, effects differ by act. Chartmetric's results show that even channels with the same format had very different impact.
 
-The comparison has limits. Market sizes differ. English-language channels meet the whole English-speaking audience, while Korean-language indie music faces a language barrier when it goes abroad. That Spotify's 2025 year-end report showed overseas streams of Korean indie up 68% may be a sign that the barrier is lowering.[^36] Still, this one source is hard to rely on alone.
+The comparison has limits. Market sizes differ. English-language channels meet the whole English-speaking audience, while Korean-language indie music faces a language barrier when it goes abroad. That Spotify's 2025 year-end report showed overseas streams of Korean indie up 68% may be a sign that the barrier is lowering.[^43] Still, this one source is hard to rely on alone.
 
 ## Ⅶ. Recent issues
 
@@ -817,7 +815,7 @@ The move to seated shows displays the first link of this chain. The same report 
 
 ### 2. Video production moves to session channels
 
-After the closing, places making indie session video split into several. Hermit Live Session says in its channel introduction that it finds hidden indie musicians, films near Hapjeong and releases weekly. In November 2026 a band's session was released on Soundgrid, a live series made by AoB and KT&G Sangsangmadang Chuncheon.[^37] Dingo's Killing Voice has the same format, but most of its guests are well-known singers.
+After the closing, places making indie session video split into several. Hermit Live Session says in its channel introduction that it finds hidden indie musicians, films near Hapjeong and releases weekly.[^44] In November 2026 a band's session was released on Soundgrid, a live series made by AoB and KT&G Sangsangmadang Chuncheon.[^45] Dingo's Killing Voice has the same format, but most of its guests are well-known singers.
 
 Evidence that indie session channels have grown could not be confirmed in this survey. No material compiles channel subscribers and views, and whether the channels are still operating was confirmed for only some. There is an impression of a rise, but its scale is unproven. That is the first task of this issue: counting which channels introduce indie acts and how much their videos are seen.
 
@@ -844,7 +842,7 @@ This issue connects to the income structure of indie musicians. In the UK study,
 
 ### 4. Short video and algorithmic discovery
 
-Short video has great power of discovery. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth.[^36] Such cases show that indie music can meet overseas audiences.
+Short video has great power of discovery. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth.[^43] Such cases show that indie music can meet overseas audiences.
 
 There are limits. The names at the top of the chart seem to be acts with long careers. How a newcomer is first discovered must be looked at separately, and this is an unconfirmed estimate. Short video draws the criticism that songs get shorter and narrative thins out. Following Morris, a recommendation system is an intermediary that reads taste, and the criterion for picking acts moves from human judgment to data.[^14] Unlike the public choosing Onstage did, the criterion of choice is then not visible from outside.
 
@@ -858,7 +856,7 @@ There is a hypothesis that this issue could raise the value of live performance.
 
 ### 6. Fan platforms and festivals
 
-The range checked for fan platforms and festivals is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit.[^38] Entry terms and fees for indie musicians and the scale of indie use could not be confirmed. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
+The range checked for fan platforms and festivals is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit.[^46] Entry terms and fees for indie musicians and the scale of indie use could not be confirmed. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
 
 For festivals, price information was confirmed. According to ticketing notices, one-day passes at large festivals were in the low-to-mid 100,000-won range. One festival was canceled ten days before opening. No analysis of lineup concentration or indie acts' fees was found. These two issues need follow-up research.
 
@@ -872,14 +870,14 @@ Table 6 is the author's arrangement of who now holds the functions Onstage held,
 
 | Function | Who holds it now | Remaining gap |
 |---|---|---|
-| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but how they run was not confirmed[^39] |
+| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but how they run was not confirmed[^47] |
 | Vetting | Prize money from contests, charts, festival slots | Not gathered into one record |
 | Production | Session channels, foundation support | Permanent production for indie is confirmed at Hermit, Soundgrid and a few others; scale unconfirmed |
 | Distribution | YouTube, streaming | Places linking video to ticketing are limited to cases such as Live Club Day and Melon's Track Zero |
 | Record | Individual channels | No public archive system confirmed |
 | Live-show support | Kakao Creative Foundation, local governments, ministry budget | Legal status of live clubs undecided |
 
-Nearly every function has someone holding it. The problem is that they hold it differently. Onstage was one institution choosing one act a week. Now calls for entries, recommendation and sponsorship run separately. Which is better is hard to say. The advantage of dispersion is not being confined to one body's taste. The drawback is the nature of a call for entries, which can see only those who apply. The 376 acts in the Mapo foundation program last year are about 12% of the 3,168 indie musician teams counted. The two figures use different bases and are not a strict comparison. Still, it is worth noting that a gap may open between acts that get support and acts that do not. This is the author's estimate.
+Nearly every function has someone holding it, but in a different way. Onstage was one institution choosing one act a week; now calls for entries, recommendation and sponsorship run separately. Which is better is hard to say. Dispersion keeps one body's taste from confining the field, but a call for entries can see only those who apply. The 376 acts in the Mapo foundation program last year are about 12% of the 3,168 indie musician teams counted, though the two figures use different bases and the comparison is not strict. Still, a gap may open between acts that get support and acts that do not, as this study estimates.
 
 The rise in Live Club Day attendance can be read as an effect of sponsorship. With rental and fees supported, they probably kept ticket prices low and put effort into promotion. But three things must be separated: recovery after Covid-19, exposure linked with Melon, and the sponsorship itself. The reports cannot say how much each contributed. Without statistics on audience composition, one cannot tell whether new people came or the same people came more often. The case shows a possibility and does not prove an effect.
 
@@ -907,11 +905,11 @@ The proposals below are drawn from the facts this study confirmed. Their effects
 
 First, run a census of live clubs. The ground is the blank confirmed in the situation chapter. While the policy debate is at its height, there are no statistics on the number of venues in question, their business forms, rental fees or income structure. The UK census combined a day of observation with an online survey to produce data for policymakers.[^12] The expected objection is survey cost. Since the UK researchers released free tools, a start can be made from them.
 
-Second, link video to ticketing. Put a booking link for a nearby show under session video, and decide how to count video views and bookings at the level of one user. The ground is the cases of Live Club Day and Track Zero, where programs joining online introduction with live shows saw audiences grow.[^31] The expected objection is that very few people will click and actually buy. That is fair, so measure first. A pilot of a few months counting clicks and bookings would give the first numbers on how much video helps venues.
+Second, link video to ticketing. Put a booking link for a nearby show under session video, and decide how to count video views and bookings at the level of one user. The ground is the cases of Live Club Day and Track Zero, where programs joining online introduction with live shows saw audiences grow.[^32] The expected objection is that very few people will click and actually buy. That is fair, so measure first. A pilot of a few months counting clicks and bookings would give the first numbers on how much video helps venues.
 
 Third, put video production in venues. Onstage worked from one studio. If small theaters had simple filming gear and recorded shows as they are, venues would hold video assets. The ground is the structural diagnosis in the previous section. Since regional performance support rises to 70 sites in the 2027 proposal, it is worth examining whether part of that budget can go to gear and filming. The expected objection is that small theaters cannot manage filming and editing staff. Supporting the gear and sharing the editing work is one way. Budget decisions belong to the responsible ministry.
 
-Fourth, publish settlement standards. A counting show is one where the venue settles by the number of audience members each act brings. In one report the venue side said it would keep individual settlement but state it more clearly when booking, and answered the charge that counting shows amount to unpaid labor by saying that 'negative labor', where holding a show loses money, is the reality (Nocut News, date unconfirmed). The point of dispute seems to lie in notice more than in method. Prior notice and a minimum fee could be made conditions of public support. The expected objection is that a minimum fee raises clubs' burden. Subsidy could back it, but with the scale of support undecided this objection is not resolved. The Live Club Day case, where fees rose by more than 50%, shows fees can be raised with support money.
+Fourth, publish settlement standards. A counting show is one where performance fees are divided according to how many times the audience names an act as the one it is cheering for. In one report the venue side said it would keep individual settlement but state it more clearly when booking, and answered the charge that counting shows amount to unpaid labor by saying that 'negative labor', where holding a show loses money, is the reality.[^48] The point of dispute seems to lie in notice more than in method. Prior notice and a minimum fee could be made conditions of public support. The expected objection is that a minimum fee raises clubs' burden. Subsidy could back it, but with the scale of support undecided this objection is not resolved. The Live Club Day case, where fees rose by more than 50%, shows fees can be raised with support money.
 
 Fifth, entrust publicly funded video to a public archive. Whether all Onstage videos still play could not be confirmed this time. Leaving records to one company's service is risky when that service closes; Onstage's closing is the example. The expected objection is that storage and copyright clearance cost money. But writing storage conditions into the contract at the production stage reduces later cost.
 
@@ -935,6 +933,7 @@ This study has limits. The Korea Creative Content Agency and Korea Artists Welfa
 
 ## References
 
+
 1. 사이드뷰. 「[르포] 공연은 허용, 춤은 금지…낡은 규제에 갇힌 라이브클럽」. 2026.11.30. https://www.sideview.co.kr/news/articleView.html?idxno=20819
 2. 데일리연합. 「문체부, 인디음악 육성 본격화…라이브클럽 법적 지위 개선 추진」. 2026.11.20. https://www.dailyan.com/news/article.html?no=784974
 3. 아시아경제. 「홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의」. 2026.12.3. https://view.asiae.co.kr/article/2026120307284422438
@@ -955,34 +954,31 @@ This study has limits. The Korea Creative Content Agency and Korea Artists Welfa
 18. Holt, Fabian. "The Economy of Live Music in the Digital Age." *European Journal of Cultural Studies* 13(2), 2010, pp. 243–261.
 19. 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.13. https://www.newsis.com/view/NISX20231013_0002482467
 20. 서울경제. 「부산 인디공연장 방문 최휘영 "비틀스도 라이브클럽서 시작…현행 제도 개선"」. 2026.11. https://www.sedaily.com/article/20116816
-21. Korea JoongAng Daily. "Small concert venues implore the government for help as they reach the end of the line". 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
-22. Korea Herald. "Hongdae live music venue Club On-Air to enter hiatus from July". 2026.6.12. https://www.koreaherald.com/article/10770804
-23. 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
-24. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3. (보도 인용)
-25. S저널. 「한국콘텐츠진흥원, 2024 콘텐츠 장르별 이용자 조사 보고서 5종 발간」. https://www.s-journal.co.kr/news/articleView.html?idxno=25874
-26. 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
-27. 이투데이. 「대중음악 예산 802억원 편성…인디·지역 공연 지원 확대」. 2026.9.16. https://www.etoday.co.kr/news/view/2626359
-28. MTN. 「대중음악 예산 802억원, 인디·중소기획사 다 살린다」. 2026.9.16. https://news.mtn.co.kr/news-detail/2026091616580838978
-29. 데일리안. 「카카오창작재단 후원 나서니…홍대 인디 뮤지션 공연 관객 두 배 됐다」. 2026.12.1. https://www.dailian.co.kr/news/view/1721733
-30. ZDNet Korea. 「홍대 인디음악 생태계 힘 싣는 카카오엔터…'라이브클럽데이' 가보니」. 2026.12.1. https://zdnet.co.kr/view/?no=20261201083646
-31. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
-32. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
-33. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
-34. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
-35. University of New Mexico. Tiny Desk Concerts를 다룬 2019년 연구(서지 미확인, 석사논문 또는 학술대회 포스터). https://digitalrepository.unm.edu/skc/2019/posters/5
-36. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
-37. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
-38. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
-39. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
-40. 경향신문. 「월수입 69만원… 배고픈 음악가 '인디밴드'」. 2012.2.10. https://www.khan.co.kr/article/201202102124545
-41. 노컷뉴스. 카운팅 공연 정산 관련 공연장 입장 보도(게재일 미확인). https://nocutnews.co.kr/news/5889655
-42. 메가경제. 「뮤지컬 VIP석 22만원 시대…'과징금 50배' 개정 공연법 시행에도 암표 시장 들썩이는 이유」. 2026. https://megaeconomy.co.kr/news/newsview.php?ncode=1065571900306848
-43. 충남일보. 「암표 신고 21배 늘었지만… 대전 공연 티켓은 정가 3배 웃돈 거래」. 2026.12.10. http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926151
-44. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
-45. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
-46. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
-47. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-48. Matrix News. "Hongdae live venues face inspections as Korea's dance ban debate returns". 2026.11.27. https://web.matrixnews.in/news/ily6vs33dixak/hongdae-live-venues-face-inspections-as-koreas-dance-ban-debate-returns
-49. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
-50. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
-51. Wikipedia. "Tiny Desk Concerts". https://en.wikipedia.org/wiki/Tiny_Desk_Concerts
+21. Matrix News. "Hongdae live venues face inspections as Korea's dance ban debate returns". 2026.11.27. https://web.matrixnews.in/news/ily6vs33dixak/hongdae-live-venues-face-inspections-as-koreas-dance-ban-debate-returns
+22. Korea JoongAng Daily. "Small concert venues implore the government for help as they reach the end of the line". 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
+23. Korea Herald. "Hongdae live music venue Club On-Air to enter hiatus from July". 2026.6.12. https://www.koreaherald.com/article/10770804
+24. 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
+25. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3. (보도 인용)
+26. S저널. 「한국콘텐츠진흥원, 2024 콘텐츠 장르별 이용자 조사 보고서 5종 발간」. https://www.s-journal.co.kr/news/articleView.html?idxno=25874
+27. 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
+28. 이투데이. 「대중음악 예산 802억원 편성…인디·지역 공연 지원 확대」. 2026.9.16. https://www.etoday.co.kr/news/view/2626359
+29. MTN. 「대중음악 예산 802억원, 인디·중소기획사 다 살린다」. 2026.9.16. https://news.mtn.co.kr/news-detail/2026091616580838978
+30. 데일리안. 「카카오창작재단 후원 나서니…홍대 인디 뮤지션 공연 관객 두 배 됐다」. 2026.12.1. https://www.dailian.co.kr/news/view/1721733
+31. ZDNet Korea. 「홍대 인디음악 생태계 힘 싣는 카카오엔터…'라이브클럽데이' 가보니」. 2026.12.1. https://zdnet.co.kr/view/?no=20261201083646
+32. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
+33. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
+34. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
+35. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
+36. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
+37. Wikipedia. "Tiny Desk Concerts". https://en.wikipedia.org/wiki/Tiny_Desk_Concerts
+38. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
+39. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
+40. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
+41. University of New Mexico. Tiny Desk Concerts를 다룬 2019년 연구(서지 미확인, 석사논문 또는 학술대회 포스터). https://digitalrepository.unm.edu/skc/2019/posters/5
+42. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
+43. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
+44. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
+45. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
+46. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
+47. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
+48. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
