@@ -9,6 +9,8 @@ tag_en: Record
 tag_ko: 기록
 section: 연구
 kind: record
+topic: 문화정책
+order: 16
 author: 에디터 @yhk
 summary_ko: 2025년 1월부터 2026년 12월까지 문화예술이 서 있는 바탕이 여러 곳에서 한꺼번에 움직였다. 이 연표는 그 기간의 예산, 법, 지역 행정, 인공지능 규칙, 플랫폼 정책을 한 줄 위에 놓고, 법령과 정부 보도자료, 기업과 기관의 공식 발표로 확인한 35개 항목을 날짜순으로 적는다. 문화체육관광부 예산은 2026년 7조 8,555억 원에서 2027년 9조 6,307억 원으로 확정되었고 청년문화패스는 361억 원에서 6,855억 원이 되었다. 같은 기간 한국은 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」을 시행했고, 유럽연합은 인공지능법의 적용 시기를 다시 정했으며, Deezer에서는 하루 업로드의 절반 넘게가 인공지능 곡인 달이 나왔다. 전남광주통합특별시가 출범했고 개정 「공연법」의 암표 규제도 시행되었다. 연표는 사건 사이의 인과를 따지지 않고 날짜와 사실과 출처를 적는다.
 summary_en: Between January 2025 and December 2026 the ground under arts and culture moved in several places at once. This timeline puts budgets, laws, regional administration, AI rules and platform policy on one line, and lists 35 items in date order, each checked against a statute, a government press release or an official announcement by a company or institution. The culture ministry's budget was fixed at 9.6307 trillion won for 2027, up from 7.8555 trillion won for 2026, and the youth culture pass went from 36.1 billion to 685.5 billion won. In the same period Korea put its AI Framework Act into force, the European Union reset the dates of its AI Act, and on Deezer AI tracks passed half of daily uploads in at least one month. The Jeonnam-Gwangju Special City opened, and the amended Performance Act's rules against ticket scalping took effect. The timeline does not argue about cause between events. It gives dates, facts and sources.

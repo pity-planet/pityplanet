@@ -9,6 +9,8 @@ tag_en: Research
 tag_ko: 연구
 section: 연구
 kind: article
+topic: 철학
+order: 1
 author: 에디터 @yhk
 summary_ko: 2025년 11월 음악 서비스 디저에는 하루 5만 곡이 넘는 완전 인공지능 곡이 들어왔고, 청취자 97%는 그런 곡과 사람이 만든 곡을 가려내지 못했다. 2026년 1월에는 한국에서 인공지능기본법이 시행되어 생성형 인공지능 결과물의 표시 의무가 생겼다. 이 글은 두 장면을 출발점으로 디지털 전환이 예술 경험의 조건을 어떻게 바꾸었는지 묻는다. 방법은 문헌 연구이고, 감정과 대상의 관계, 복제에서 생성으로의 이동, 2025~2026년 쟁점, 작품이 남는 조건을 차례로 본다. 결론은 세 가지다. 디지털 환경의 정서 문제는 감정의 양보다 감정이 한 대상에 머무는 시간과 관련이 깊다. 정서적 진정성은 창작자의 체험 한 곳에 놓이지 않고, 출처를 밝히는 표시는 그 가운데 대상을 확정하는 근거가 된다. 고전의 조건에는 미학적 가치와 수용의 역사에 더해 기술적으로 접근할 수 있는가가 들어간다.
 tags: 디지털 전환 / digital transition / デジタル転換 / transition numérique / 정서 / affect / 感情 / affect / 대상 / object / 対象 / objet / 알고리즘 / algorithm / アルゴリズム / algorithme / 플랫폼 / platform / プラットフォーム / plateforme / 아우라 / aura / オーラ / aura / 복제 / reproduction / 複製 / reproduction / 생성 / generation / 生成 / génération / 생성형 인공지능 / generative AI / 生成AI / IA générative / 진정성 / authenticity / 真正性 / authenticité / 고전 / classic / 古典 / classique / 보존 / preservation / 保存 / conservation / 디지털 유산 / digital heritage / デジタル遺産 / patrimoine numérique / 아카이브 / archive / アーカイブ / archive / 주의 / attention / 注意 / attention / 기억 / memory / 記憶 / mémoire / 벤야민 / Benjamin / ベンヤミン / Benjamin
