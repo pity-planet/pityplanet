@@ -123,6 +123,9 @@ def space_cards(h):
     return h
 
 
+WEB_ALL_CARDS = True  # web: every chapter gets a small card (print keeps its own rhythm, WW_ALLCARDS=1 there for the same)
+
+
 def major_chapters(h):
     """Chapter-card rhythm: a full card only where the reading changes gear. The longest half of the chapters get one,
     never chapter 1 (the opener has just been read) and never the closing chapter of 2 short paragraphs or less."""
@@ -135,13 +138,29 @@ def major_chapters(h):
     return set(cand[:max(1, len(lens) // 2)])
 
 
-def rq(h):
-    """`> [질문] ...` / `> [Question] ...` becomes the question block (orange rule, arrow); a plain `>` stays a quotation."""
-    return re.sub(r'<blockquote>(\s*)<p>\[(?:질문|Question)\]\s*', r'<blockquote class="rq">\1<p>', h)
+def gloss_pre(text):
+    """Term notes: write `용어*` in a paragraph and put `[*] 용어: 설명` lines right below it (`**` for a second one).
+    The marker becomes a small orange sup, the note a small grey line under the paragraph."""
+    out = []
+    for blk in re.split(r'\n[ \t]*\n', text):
+        lines = [l for l in blk.split('\n') if l.strip()]
+        if out and lines and all(re.match(r'\[\*{1,3}\]\s*\S', l) for l in lines):
+            prev, notes = out[-1], []
+            for l in lines:
+                m = re.match(r'\[(\*{1,3})\]\s*(.+)$', l); n = len(m.group(1)); body = m.group(2)
+                tm = re.match(r'(.+?)\s*[:：]\s*(.+)$', body)
+                term, desc = (tm.group(1), tm.group(2)) if tm else ('', body)
+                st = '&#42;' * n
+                prev = re.sub(r'(?<![\*\s])\*{%d}(?!\*)(?=[\s.,;:)\]”’」』]|$)' % n, '<sup class="gref">' + st + '</sup>', prev, count=1)
+                notes.append('<p class="gloss"><span class="gm">' + st + '</span>' + ('<b>' + term + '</b> ' if term else '') + desc + '</p>')
+            out[-1] = prev; out.append('\n'.join(notes))
+        else:
+            out.append(blk)
+    return '\n\n'.join(out)
 
 
 def md(text, num):
-    h = rq(glue(markdown.markdown(text, extensions=['sane_lists','tables'])))
+    h = glue(markdown.markdown(gloss_pre(text), extensions=['sane_lists','tables']))
     # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
     roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
     cnt = [0]
@@ -159,7 +178,7 @@ def md(text, num):
             return m.group(0)
         else:
             cnt[0] += 1; n = cnt[0]
-        if roman and n not in major:  # small turn: numeral and title only, no card
+        if roman and not WEB_ALL_CARDS and n not in major:  # small turn: numeral and title only, no card
             return f'<h2 class="ch compact"><span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
         return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, plain)}<span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
     h = re.sub(r'<h2>(.*?)</h2>', _ch, h)
@@ -385,7 +404,7 @@ def foot(B):
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
 {TICK}<div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
-<script src="{B}mag/mag.js"></script><script src="{B}mag/shaft.js"></script></body></html>'''
+<script src="{B}mag/mag.js"></script><script src="{B}mag/shaft.js"></script><script src="{B}mag/tocrail.js"></script></body></html>'''
 
 
 def band(items):
@@ -735,6 +754,8 @@ def main():
     write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read() + webplates.CSS)
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
+    write('mag/tocrail.js', open(os.path.join(HERE, 'tocrail.js'), encoding='utf-8').read())
+    write('mag/responsive.css', open(os.path.join(HERE, 'responsive.css'), encoding='utf-8').read())
     write('mag/mag.js', open(os.path.join(HERE, 'script.js'), encoding='utf-8').read())
     old = sorted(n for n in os.listdir(PL) if os.path.isdir(os.path.join(PL, n)))
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))
