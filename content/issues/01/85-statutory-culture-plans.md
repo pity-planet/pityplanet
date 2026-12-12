@@ -14,8 +14,8 @@ category_ko: 문화정책
 category_en: Cultural Policy
 order: 18
 author: 에디터 @yhk
-summary_ko: 법이 수립을 정한 문화 분야 계획 가운데 기간이 확인되는 13개가 2026~2028년에 끝난다. 이 글은 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 집행, 이행, 현황, 전망 순으로 읽는다. 문체부 소관 결산 집행률은 2023~2025년 94~96%로 높고 산업 계획의 프로그램 집행률은 99%대이지만, K-콘텐츠펀드 자펀드가 결성 첫 해에 투자한 비율은 2020년 22.8%에서 2025년 6.3%로 낮아졌다. 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이며, 법 시행 뒤 첫 기본계획까지는 예술인복지법 약 12년, 문화예술교육 약 11.5년이 걸렸다. 후속 계획 수립연구가 이미 시작된 만큼, 행정통합과 지방이양, 예산 비중 회복이 다음 13개 계획의 틀을 정할 변수다. 법정계획 열거표는 부록에 있다.
-summary_en: Thirteen statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came about 12 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next thirteen plans. The enumerated tables are in the appendix.
+summary_ko: 법이 수립을 정한 문화 분야 계획 가운데 기간이 확인되는 13개가 2026~2028년에 끝난다. 이 글은 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 집행, 이행, 현황, 전망 순으로 읽는다. 문체부 소관 결산 집행률은 2023~2025년 94~96%로 높고 산업 계획의 프로그램 집행률은 99%대이지만, K-콘텐츠펀드 자펀드가 결성 첫 해에 투자한 비율은 2020년 22.8%에서 2025년 6.3%로 낮아졌다. 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이며, 법 시행 뒤 첫 기본계획까지는 예술인복지법 11년 남짓, 문화예술교육 약 11.5년이 걸렸다. 후속 계획 수립연구가 이미 시작된 만큼, 행정통합과 지방이양, 예산 비중 회복이 다음 13개 계획의 틀을 정할 변수다. 법정계획 열거표는 부록에 있다.
+summary_en: Thirteen statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came over 11 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next thirteen plans. The enumerated tables are in the appendix.
 tags: 법정계획 / statutory plans / 法定計画 / plans légaux / 기본계획 / basic plans / 基本計画 / plans de base / 문화정책 / cultural policy / 文化政策 / politique culturelle / 자료집 / sourcebook / 資料集 / recueil de sources
 date: 2026-12-12
 ---
@@ -28,7 +28,7 @@ date: 2026-12-12
 
 법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 6개, 2027년에 3개, 2028년에 4개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 인문학, 출판, 인쇄, 장애예술인, 세계유산 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성 계획이 끝난다. 한 부처가 3년 사이에 13개의 후속 계획을 내야 하는 시기에, 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 확인하는 일이 먼저다.
 
-이 글은 법정계획의 현황, 집행, 이행, 수립 시점, 공개 수준, 전망을 차례로 본다. 계획이 약속한 규모와 실제 결산을 맞대어 보고, 이행 평가가 공개된 계획에서는 과제 수준까지 내려가며, 수치가 공개되지 않은 곳은 공개되지 않았다는 사실 자체를 분석 대상으로 삼는다. 법정계획의 열거표와 연표는 부록에 있다.
+이 글은 법정계획의 현황, 집행, 이행, 수립 시점, 공개 수준, 전망을 차례로 본다. 계획이 약속한 규모와 실제 결산을 맞대어 보고, 이행 평가가 공개된 계획에서는 과제 수준까지 내려가며, 수치가 공개되지 않은 곳은 공개되지 않았다는 사실 자체를 분석 대상으로 삼는다. 법정계획의 열거표와 계획 기간 연표(그림 11)는 부록에 있다.
 
 <figure class="chart" id="figX">
 <figcaption><b>그림 1</b> 기간이 끝나는 해별 법정계획 수, 2025~2030년</figcaption>
@@ -55,7 +55,7 @@ date: 2026-12-12
 
 법률이 계획의 수립을 정하고, 실제로 수립해 발표한 문서가 공개된 경우를 세었다. 법정계획이 아닌 것과 근거 법 없이 부른 계획은 표에 넣지 않았다. 같은 법의 연도별 시행계획은 기본계획 아래에 묶었다. 문화체육관광부(이하 문체부) 소관이지만 관광은 부록에 한 줄만 두었다. 법이 정한 주기는 3년(콘텐츠산업 진흥법)과 4년(문화다양성의 보호와 증진에 관한 법률, 이하 문화다양성법), 5년(대부분의 법), 10년(관광개발기본계획)으로 나뉘고, 게임산업진흥에 관한 법률과 음악산업진흥에 관한 법률은 주기를 정하지 않는다.
 
-## Ⅱ. 현황: 법과 재정의 규모
+## Ⅱ. 법과 재정의 규모
 
 ### 1. 법이 늘어난 시기
 
@@ -160,7 +160,7 @@ date: 2026-12-12
 </figure>
 
 
-## Ⅲ. 집행: 계획이 약속한 돈과 쓰인 돈
+## Ⅲ. 계획이 약속한 돈과 쓰인 돈
 
 ### 1. 결산이 알려 주는 것
 
@@ -281,11 +281,11 @@ date: 2026-12-12
 <circle cx="256.3" cy="185" r="5" fill="currentColor"/>
 <text x="531.1" y="189" fill="currentColor" font-size="10">1.2억/3.6억 달러</text>
 </svg>
-<p class="src">자료: 각 계획과 후속 계획 문서. 실적 연도와 목표 연도가 같지 않은 항목이 있어 위치를 가늠하는 값으로 읽어야 한다.</p>
+<p class="src">자료: 각 계획과 후속 계획 문서. 실적 연도와 목표 연도가 같지 않은 항목이 있어 표 3에 연도를 적었다.</p>
 </figure>
 
 
-## Ⅳ. 이행: 과제 수준에서 읽을 수 있는 계획
+## Ⅳ. 과제 단위까지 평가가 공개된 계획
 
 ### 1. 도서관발전종합계획의 연차 평가
 
@@ -384,11 +384,11 @@ date: 2026-12-12
 
 도서관 외에 이행률을 과제 단위로 공개하는 법정계획은 확인되지 않는다. 독서문화진흥법은 제15조로, 문화기본법은 제12조의2로 시책 결과를 국회에 제출하도록 하지만,[^11][^33] 제출 문서가 일반에 공개된 형태로 쉽게 확인되지는 않는다. 문화재 기본계획은 다음 차수 문서의 2장에서 이전 계획의 성과와 한계를 분석하지만 과제 수 대비 이행률을 수치로 제시하지 않는다.[^22] 공예문화산업 진흥 기본계획 제1차는 제2차 보도자료에서 창작거점과 유통기반 등 토대는 마련했으나 소규모 창작 주체 중심 구조 등 한계가 있다고만 평가되었다.[^34]
 
-## Ⅴ. 수립 시점이 이행에 미치는 영향
+## Ⅴ. 첫 계획은 법이 생기고 몇 해 뒤에 나왔나
 
 ### 1. 법에서 첫 계획까지
 
-법이 시행된 뒤 첫 기본계획이 나오기까지는 1년 안팎에서 12년까지 걸렸다(그림 9). 예술인 복지법(이하 예술인복지법)은 2011년 제정되었는데 첫 기본계획은 2023년 1월 19일에 나왔고, 문체부는 이를 역대 정부 최초의 기본계획이라고 밝혔다.[^25] 문화예술교육 지원법은 2006년 6월 30일 시행되었고 제1차 종합계획은 2018년 1월에 발표되었다.[^35] 문화다양성법은 2014년 11월 29일 시행 뒤 6년 반이 지난 2021년 5월 26일 첫 계획을 냈다.[^36] 반대로 콘텐츠산업 진흥법은 제정 1년 안인 2011년 5월 23일 제1차 계획을 확정했다.[^37] 주기를 정한 법이 양쪽 모두에 있어서 법이 정한 주기로 차이를 설명하기 어렵다.[^12][^15][^7][^6]
+법이 시행된 뒤 첫 기본계획이 나오기까지는 1년 안팎에서 11년 남짓까지 걸렸다(그림 9). 예술인 복지법(이하 예술인복지법)은 2011년 11월 제정되어 1년 뒤 시행되었는데 첫 기본계획은 2023년 1월 19일에 나왔고, 문체부는 이를 역대 정부 최초의 기본계획이라고 밝혔다.[^25] 문화예술교육 지원법은 2006년 6월 30일 시행되었고 제1차 종합계획은 2018년 1월에 발표되었다.[^35] 문화다양성법은 2014년 11월 29일 시행 뒤 6년 반이 지난 2021년 5월 26일 첫 계획을 냈다.[^36] 반대로 콘텐츠산업 진흥법은 제정 1년 안인 2011년 5월 23일 제1차 계획을 확정했다.[^37] 주기를 정한 법이 양쪽 모두에 있어서 법이 정한 주기로 차이를 설명하기 어렵다.[^12][^15][^7][^6]
 
 <figure class="chart" id="figD">
 <figcaption><b>그림 9</b> 법 시행(제정)부터 첫 기본계획 발표까지 걸린 햇수</figcaption>
@@ -399,7 +399,7 @@ date: 2026-12-12
 <line x1="480.0" y1="4" x2="480.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="480.0" y="220" text-anchor="middle" fill="currentColor">9년</text>
 <line x1="590.0" y1="4" x2="590.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="590.0" y="220" text-anchor="middle" fill="currentColor">12년</text>
 <text x="142" y="19" text-anchor="end" fill="currentColor">예술인복지법</text>
-<rect x="150" y="8" width="440.0" height="15" fill="currentColor"/><text x="595.0" y="20" fill="currentColor">12</text>
+<rect x="150" y="8" width="410.7" height="15" fill="currentColor"/><text x="565.7" y="20" fill="currentColor">11.2</text>
 <text x="142" y="41" text-anchor="end" fill="currentColor">문화예술교육 지원법</text>
 <rect x="150" y="30" width="421.7" height="15" fill="currentColor"/><text x="576.7" y="42" fill="currentColor">11.5</text>
 <text x="142" y="63" text-anchor="end" fill="currentColor">문화다양성법</text>
@@ -514,13 +514,18 @@ date: 2026-12-12
 </figure>
 
 
-## Ⅵ. 공개 수준: 이름만 있거나 보이지 않는 계획
+## Ⅵ. 이름만 있거나 보이지 않는 계획
+
+### 1. 수립 조항은 있으나 계획이 보이지 않는 분야
 
 법에 수립 조항이 있어도 그 이름으로 발표된 계획이 공개되지 않은 경우가 있다. 영화 및 비디오물의 진흥에 관한 법률 제3조가 정한 영화진흥 기본계획은 위에서 본 대로다. 만화진흥에 관한 법률 제3조는 기본계획을 정하고 시행계획을 2020년 12월 22일 신설 조항으로 매년 수립하도록 하지만, 확인되는 만화 계획은 2014년 5월 28일 중장기계획과 2019년 10월 17일 발전계획이다.[^41][^42][^43] 문화산업진흥 기본법 제4조는 문화산업 진흥의 중·장기 기본계획을 정하지만 확인되는 계획은 2000년 문화산업비전21이고 이후 계획은 분야별 문서로 나뉘었다.[^44][^45] 한복문화산업 진흥법은 2026년 3월 31일 국회 본회의를 통과했고 공포 1년 뒤 시행된다.[^46] 미술진흥법은 2024년 7월 26일 시행되었고 제1차 기본계획(2025~2029)은 2025년 4월 10일 수립 방향 토론회가 열렸다.[^47][^48] 저작권법은 2026년 2월 10일 개정으로 저작권 보호 종합대책과 매년 추진계획을 정했다.[^49]
 
+### 2. 심의 기관에 따라 달라지는 공개
+
 계획이 어디서 어떻게 나뉘는지도 공개 수준에 영향을 준다. 콘텐츠산업 기본계획은 국무총리 소속 콘텐츠산업진흥위원회가 심의해 확정하고,[^12] 지역문화진흥 기본계획은 지역문화협력위원회가,[^14] 문화예술교육 종합계획은 문화예술교육지원위원회가 심의한다.[^7] 도서관발전종합계획은 2021년 12월 7일 전부개정 법으로 국가도서관위원회 위원장이 수립한다.[^50] 인문학 진흥 기본계획은 교육부장관이, 인문정신문화 진흥 기본계획은 문체부장관이 세워 함께 발표한다.[^51][^52] 같은 산업 안에서도 게임, 음악, 만화, 애니메이션, 출판, 인쇄, 방송영상이 법별로 별도의 계획을 요구하고, 게임산업 종합계획은 2024년 이스포츠 진흥에 관한 법률 제6조의 종합계획을 함께 담아 하나가 되었다.[^53] 유산 분야는 2024년 국가유산청 출범 뒤 문화유산법, 무형유산법, 자연유산법이 각각 계획을 정하고 국가유산기본법 제8조는 유형별 기본계획을 별도 법률로 정하도록 한다.[^54][^55] 계획이 갈릴수록 집행률과 이행률을 계획 단위로 합쳐 보기가 어려워진다.
 
-## Ⅶ. 전망: 13개 계획의 다음 순서
+
+## Ⅶ. 13개 계획의 다음 순서
 
 ### 1. 이미 움직이는 후속 계획
 
@@ -970,7 +975,7 @@ Counting statutory culture plans with known periods by the year they end gives 6
 
 A plan is counted if a statute requires it and a public plan document exists. Cycles set by law are 3 years (Content Industry Promotion Act), 4 years (Framework Act on the Protection and Promotion of Cultural Diversity, the Cultural Diversity Act), 5 years (most others) and 10 years (tourism, appendix); the game and music industry acts set none. MCST is the Ministry of Culture, Sports and Tourism.
 
-## II. State of Laws and Finance
+## II. The Scale of Laws and Finance
 
 The Cultural Heritage Protection Act was enacted on 10 January 1962 as Act No. 961;[^1] the Culture and Arts Promotion Act of 1972 had no basic-plan clause,[^2] and the 1974 five-year revival plan[^3] and the 1990 ten-year development plan (3.8568 trillion won)[^4] were not statutory. The earliest statutory basis in the tables is the 1999 amendment behind the cultural properties plan.[^5]
 
@@ -1069,7 +1074,7 @@ MCST's share of total government spending rose from 1.01% in 2009 to 1.42% in 20
 </figure>
 
 
-## III. Execution: Promised Money and Money Spent
+## III. Money Promised and Money Spent
 
 Plan-level execution is not published; settlements come by programme, account and fund. In fiscal 2024 the MCST general account spent 95.2% of its 3.4221 trillion won budget, the regional balance account 91.8% and the Asian Culture Hub City account, which carries the hub city plan, 81.1%. The Culture and Arts Fund spent 85.1% and the Film Development Fund 49.9% of 138.0 billion won;[^7] the Film Act (Article 3) requires a basic plan, which the ministry identifies as the 2019 Korean film industry development plan, expanded and replaced in November 2023 by the video industry leap strategy.[^8][^9][^10] The Heritage Administration's general account spent 95.8% (Figure 4 shows the 2024 rates).[^7] Over three years its rate rose from 95.4% in 2023 to 95.8% and 97.2% in 2025, while the MCST total moved 94.9%, 94.4% and 95.8%; the Asian Culture Hub City special account ran lower and unsteadier at 87.4%, 81.1% and 85.4%. The artists' creative safety net project under the artists' welfare plan spent 99.9% in both 2023 and 2025.[^11][^12]
 
@@ -1176,11 +1181,11 @@ Industry plans show implementation through successors that report earlier result
 <circle cx="256.3" cy="185" r="5" fill="currentColor"/>
 <text x="531.1" y="189" fill="currentColor" font-size="10">1.2억/3.6억 달러</text>
 </svg>
-<p class="src">Source: each plan and its successor document. Result and target years differ for some items, so read them as positions rather than attainment rates.</p>
+<p class="src">Source: each plan and its successor document. Result and target years differ for some items; see Table 3 in the appendix of this article.</p>
 </figure>
 
 
-## IV. Implementation Down to Task Level
+## IV. Plans Evaluated Down to Task Level
 
 Only the library plan publishes task-level evaluation. The 2025 evaluation covered 508 tasks of 48 bodies (97 central, 411 metropolitan) against 495 in 2024, through three stages rating each as excellent, normal or insufficient.[^21] Of 49 action plans, 2024 had 20 excellent, 28 normal and 1 not pursued; 2025 had 31, 17 and 1 (Figure 7); by body, 16 and 32 in 2024 and 23 and 25 in 2025, with no insufficient ratings.[^22][^21] The one not pursued is the library culture cluster branch of the National Library. Normal ratings cluster in facilities and collection tasks, excellent in reading culture, programme and digital tasks.[^21]
 
@@ -1271,9 +1276,9 @@ Of 17 metropolitan and provincial governments, 12 were rated excellent; the five
 
 No other statutory plan is known to publish task-level implementation rates. Reports to the National Assembly are required by the Reading Culture Promotion Act (Art. 15) and the Framework Act on Culture (Art. 12-2),[^24][^25] the cultural properties plan analyses the previous plan without implementation rates,[^13] and the first craft plan was assessed in the second plan's release only qualitatively.[^26]
 
-## V. Timing and Its Effects
+## V. How Many Years After the Law Did the First Plan Appear?
 
-From a law taking effect to its first basic plan took about 12 years for the Artists' Welfare Act (enacted 2011; plan 19 January 2023),[^16] 11.5 for arts education (in force 30 June 2006; plan January 2018),[^27] and 6.5 for the Cultural Diversity Act (in force 29 November 2014; plan 26 May 2021),[^28] against under a year for the Content Industry Act (23 May 2011)[^29] (Figure 9). Both groups have cycles of 3 to 5 years.[^30][^31][^32][^33]
+From a law taking effect to its first basic plan took over 11 years for the Artists' Welfare Act (enacted November 2011; plan 19 January 2023),[^16] 11.5 for arts education (in force 30 June 2006; plan January 2018),[^27] and 6.5 for the Cultural Diversity Act (in force 29 November 2014; plan 26 May 2021),[^28] against under a year for the Content Industry Act (23 May 2011)[^29] (Figure 9). Both groups have cycles of 3 to 5 years.[^30][^31][^32][^33]
 
 <figure class="chart" id="figD">
 <figcaption><b>Figure 9</b> Years from a law taking effect (or enacted) to the first basic plan</figcaption>
@@ -1284,7 +1289,7 @@ From a law taking effect to its first basic plan took about 12 years for the Art
 <line x1="480.0" y1="4" x2="480.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="480.0" y="220" text-anchor="middle" fill="currentColor">9 yr</text>
 <line x1="590.0" y1="4" x2="590.0" y2="206" stroke="currentColor" stroke-opacity=".25"/><text x="590.0" y="220" text-anchor="middle" fill="currentColor">12 yr</text>
 <text x="142" y="19" text-anchor="end" fill="currentColor">Artists' Welfare Act</text>
-<rect x="150" y="8" width="440.0" height="15" fill="currentColor"/><text x="595.0" y="20" fill="currentColor">12</text>
+<rect x="150" y="8" width="410.7" height="15" fill="currentColor"/><text x="565.7" y="20" fill="currentColor">11.2</text>
 <text x="142" y="41" text-anchor="end" fill="currentColor">Arts Education Act</text>
 <rect x="150" y="30" width="421.7" height="15" fill="currentColor"/><text x="576.7" y="42" fill="currentColor">11.5</text>
 <text x="142" y="63" text-anchor="end" fill="currentColor">Cultural Diversity Act</text>
@@ -1395,13 +1400,19 @@ Gaps: culture promotion 2020–2022 (attributed by the press to COVID-19),[^34] 
 </figure>
 
 
-## VI. Disclosure: Clauses Without Visible Plans
+## VI. Clauses Without Visible Plans
+
+### 1. Fields with a plan clause but no visible plan
 
 Film Act Art. 3 and the Comics Promotion Act Art. 3 require basic plans, but the film plan is a 2019 development plan without a stated basis and the latest comics plans date from 2014 and 2019.[^37][^38][^39] The Framework Act on Culture Industry Art. 4 is represented by Culture Industry Vision 21 (2000).[^40][^41] The Hanbok Industry Promotion Act passed on 31 March 2026 and is not yet in force;[^42] the Art Promotion Act took effect on 26 July 2024 and a policy forum on its first plan was held on 10 April 2025.[^43][^44] The Copyright Act, amended 10 February 2026, now sets comprehensive measures and yearly action plans.[^45]
 
+### 2. Disclosure that varies with the deliberating body
+
 Confirming bodies differ: the Content Industry Promotion Committee,[^30] the Regional Culture Cooperation Committee,[^46] the Arts Education Support Committee,[^32] the National Library Committee,[^47] and Education and MCST ministers jointly for the humanities.[^48][^49] The industry laws demand separate plans for each field; the 2024 game plan absorbed the e-sports plan,[^50] and after the 2024 creation of the Cultural Heritage Administration heritage plans come under three acts, with Art. 8 of the Heritage Framework Act leaving type-specific plans to separate laws.[^51][^52] The more plans split, the harder execution and implementation are to add up by plan.
 
-## VII. Outlook: What Comes Next for the Thirteen
+
+
+## VII. What Comes Next for the Thirteen
 
 Bid notices show the next round starting: a second disability arts basic plan (2027–2031) research bid opened on 16 April 2026, a fourth periodicals five-year plan research followed on 30 April, and a notice for supporting the 2027 library plan was posted on 6 November.[^53] The third regional culture plan (2026–2030) was announced on 15 September 2026.[^35] No such notice is visible for the cultural properties, humanities, publishing, printing or world heritage successors due in 2026.
 
