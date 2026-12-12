@@ -469,3 +469,5 @@ sup.fn a[aria-expanded=true]{background:var(--a);color:#fff}
 
 .summary .sb .sp{display:block;margin:0 0 .8em}
 .summary .sb .sp:last-child{margin-bottom:0}
+
+#rnd{font-family:'MagPx','MagKR',sans-serif}
