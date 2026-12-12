@@ -111,7 +111,7 @@ date: 2026-12-12
 <p class="src">자료: 문화체육관광부·한국콘텐츠진흥원, 『2025 콘텐츠 이용행태 조사』(전국 10세 이상 6,554명, 면접 조사). 복수 응답이다. 막대 길이는 100%를 끝으로 한다.[^3][^4]</p>
 </figure>
 
-다른 조사도 같은 순서를 보인다. 컨슈머인사이트가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다.
+다른 조사도 같은 순서를 보인다. 소비자 조사 전문 업체 컨슈머인사이트가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다.
 
 이용자가 숏폼을 보는 이유는 짧아서 부담이 없다는 응답이 76.0%로 가장 많았고, 재미있는 부분만 보려고(51.4%), 추천 알고리즘 때문(47.0%)이 뒤를 이었다.[^4] 응답자의 거의 절반이 알고리즘을 이유로 들었으니, 이용자들이 피드가 가져다주는 것을 보는 방식에 익숙해진 듯하다.
 
@@ -161,7 +161,7 @@ date: 2026-12-12
 <p class="src">자료: 퓨리서치센터, 미국 13~17세 1,458명 조사(2025. 9. 25.~10. 9.). 유튜브는 원문이 '4분의 3 안팎', '5분의 1쯤'으로만 적어 근삿값(≈)으로 실었다. 막대 길이는 100%를 끝으로 한다.[^23]</p>
 </figure>
 
-규모를 가늠하게 하는 숫자는 유튜브에서 나왔다. 유튜브는 2025년 6월 칸 라이언즈에서 쇼츠가 하루 평균 2,000억 회 넘게 재생된다고 밝혔다. 유튜브는 쇼츠 피드에 노출된 것을 모두 조회로 센다고 보도되었으므로, 이 숫자는 다른 플랫폼의 조회수와 같은 잣대가 아니다.[^24] 그래도 한 플랫폼의 한 형식이 하루에 만드는 노출의 규모는 가늠할 수 있다.
+규모를 가늠하게 하는 숫자는 유튜브에서 나왔다. 유튜브는 2025년 6월 프랑스 칸에서 열린 세계 광고제 칸 라이언즈(Cannes Lions)에서 쇼츠가 하루 평균 2,000억 회 넘게 재생된다고 밝혔다. 유튜브는 쇼츠 피드에 노출된 것을 모두 조회로 센다고 보도되었으므로, 이 숫자는 다른 플랫폼의 조회수와 같은 잣대가 아니다.[^24] 그래도 한 플랫폼의 한 형식이 하루에 만드는 노출의 규모는 가늠할 수 있다.
 
 이 자료들을 이어 보면 숏폼의 유통은 두 겹으로 짜여 있다. 한 겹에서는 이용 시간이 가장 긴 소수의 플랫폼이 추천으로 영상을 나누어 준다. 다른 겹에서는 나라와 연령에 따라 쓰는 플랫폼이 갈린다. 같은 밈이 한국의 성인에게는 쇼츠로, 한국의 청소년에게는 릴스로 닿고, 미국 10대에게는 틱톡과 유튜브로 닿는다. 어느 플랫폼의 추천 방식이 바뀌느냐에 따라 영향받는 세대가 달라지는 구조다. 뒤에서 보는 규제가 플랫폼별로 갈리는 것도 이 때문이다.
 
@@ -273,7 +273,7 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아 두 플랫폼의 인기곡이 어떻게 다른지, 서로에게 어떤 영향을 주는지 분석했다. 메이저 음반사의 비중과 장르, 콘텐츠 특성이 두 플랫폼의 인기곡에서 뚜렷이 달랐고, 스포티파이의 인기가 틱톡보다 앞설 수 있다는 증거도 일부 있었다.[^43] 틱톡에서 뜬 곡이 스포티파이로 간다는 통념과 순서가 거꾸로인 경우가 있다는 뜻이다.
 
-어느 쪽이 먼저인지 가리려면 한쪽 플랫폼에서 곡이 갑자기 사라지는 상황이 필요한데, 그런 증거가 계약 분쟁에서 나왔다. 유니버설뮤직그룹(이하 UMG)이 틱톡에서 자사 음원을 모두 뺐던 일을 자연 실험으로 삼은 연구들이 틱톡이 스트리밍 수요를 늘리는지 잠식하는지를 두고 엇갈린 결론을 냈다. Winkler 등은 2026년 논문에서 그 차이가 분석 방식에서 나온다는 것을 보이고, 틱톡 접근을 막으면 스포티파이에서 UMG 곡의 수요가 전체적으로 줄고 그 손실이 바이럴 곡에 몰리며 긴 꼬리의 곡에서는 의미 있는 변화가 없다고 보았다. 2025년 미국의 틱톡 접속 장애에서도 같은 방향의 결과가 나왔고, 틱톡 노출을 잃으면 플레이리스트 편입이 줄어 수요 감소가 길어졌다. 연구진의 자료에서 상위 10% 곡이 틱톡 영상 제작의 96%와 스포티파이 재생의 76%를 차지했다.[^44]
+어느 쪽이 먼저인지 가리려면 한쪽 플랫폼에서 곡이 갑자기 사라지는 상황이 필요한데, 그런 증거가 계약 분쟁에서 나왔다. 유니버설뮤직그룹(이하 UMG)이 틱톡에서 자사 음원을 모두 뺐던 일을 자연 실험, 곧 우연한 사건 덕에 비교가 가능해진 상황으로 삼은 연구들이 틱톡이 스트리밍 수요를 늘리는지 잠식하는지를 두고 엇갈린 결론을 냈다. Winkler 등은 2026년 논문에서 그 차이가 분석 방식에서 나온다는 것을 보이고, 틱톡 접근을 막으면 스포티파이에서 UMG 곡의 수요가 전체적으로 줄고 그 손실이 바이럴 곡에 몰리며 긴 꼬리의 곡에서는 의미 있는 변화가 없다고 보았다. 2025년 미국의 틱톡 접속 장애에서도 같은 방향의 결과가 나왔고, 틱톡 노출을 잃으면 플레이리스트 편입이 줄어 수요 감소가 길어졌다. 연구진의 자료에서 상위 10% 곡이 틱톡 영상 제작의 96%와 스포티파이 재생의 76%를 차지했다.[^44]
 
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 틱톡 영상 제작과 스포티파이 재생에서 상위 10% 곡이 차지하는 몫 (%)</figcaption>
@@ -331,7 +331,7 @@ AI가 만든 영상만으로 채운 피드를 목표로 한 시도가 소라였�
 
 ### 5. 플랫폼의 대응
 
-틱톡은 2025년 11월 19일 '토픽 관리' 안에 AI 생성 콘텐츠를 늘리거나 줄이는 조절 기능을 넣겠다고 발표했다. 끌 수는 없고 줄이거나 늘릴 수만 있다. 함께 보이지 않는 워터마크를 시험한다고 했는데, 틱톡의 AI 제작 도구로 만든 영상과 콘텐츠 자격 증명을 붙여 올린 영상에 적용되며 다른 곳에 다시 올려도 AI 표시가 지워지지 않게 하려는 장치다.[^39] 틱톡이 고른 방식은 AI 생성물을 줄이는 선택지를 이용자에게 쥐여 주는 것이다.
+틱톡은 2025년 11월 19일 '토픽 관리' 안에 AI 생성 콘텐츠를 늘리거나 줄이는 조절 기능을 넣겠다고 발표했다. 끌 수는 없고 줄이거나 늘릴 수만 있다. 함께 보이지 않는 워터마크를 시험한다고 했는데, 틱톡의 AI 제작 도구로 만든 영상과 영상의 출처를 기록해 붙이는 표준인 콘텐츠 자격 증명(C2PA)을 붙여 올린 영상에 적용되며 다른 곳에 다시 올려도 AI 표시가 지워지지 않게 하려는 장치다.[^39] 틱톡이 고른 방식은 AI 생성물을 줄이는 선택지를 이용자에게 쥐여 주는 것이다.
 
 OpenAI가 지브리풍 유행 직후 생존 작가의 화풍을 요청하면 거절하도록 정한 것도 대응이다.[^36] 밈의 재료가 되는 화풍을 누가 쓸 수 있는지가 쟁점으로 떠올랐다.
 
@@ -374,7 +374,7 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 
 11월 8일 방미통위는 만 14세 미만 가입 제한과 연령 확인 의무화를 검토하며 부모 동의가 있으면 예외로 두는 방식을 생각하고 있다고 밝혔다. 맞춤형 추천과 무한 스크롤을 청소년 계정에 기본으로 제공하지 않는 방안도 포함되었으나 어떤 기능을 어디까지 제한할지는 정해지지 않았고, 대응 방안은 내년 상반기까지 마련한다고 했다. 8월에 '연내'라 했던 일정이 11월에는 '내년 상반기'가 되었다. 이때 국회에는 청소년 소셜미디어 이용 제한과 관련한 정보통신망법 개정안 9건이 계류 중이었다.[^49]
 
-일정이 미뤄지는 사이 국회 쪽에서 압박이 나왔다. 12월 2일에는 더불어민주당 김남국, 김태선, 백승아, 윤건영, 이연희 의원이 국회 소통관에서 기자회견을 열고 연령 확인 의무화, 맞춤형 추천 알고리즘과 심야 알림 제한, 국내외 대형 소셜미디어 기업에 보호 의무를 지우고 제재하는 내용을 담은 입법을 촉구했다. 기사는 쇼츠를 보는 아이들의 절반 이상이 유해 콘텐츠를 접했고 그 경로의 80%가 추천 알고리즘이라는 수치와, 전국지표조사(NBS)에서 만 14세 미만 가입 제한에 찬성한다는 응답이 57%, 반대가 35%였다는 수치를 소개했다. 한국에서는 2024년 7월 첫 법안이 발의된 뒤 약 9건이 제출됐으나 처리된 법안은 없다고 전했다.[^50] 이 수치들은 기사가 옮긴 것이다. 같은 기사는 호주가 지난해 12월 16세 미만의 계정 보유를 금지했고 영국이 내년 시행을 앞두고 있으며 프랑스는 위헌 결정 뒤 새 법안을 준비하고 있다고 전하면서, 청소년 소셜미디어 규제법을 처리한 나라가 20개를 넘는다고 소개했다.[^50]
+일정이 미뤄지는 사이 국회 쪽에서 압박이 나왔다. 12월 2일에는 더불어민주당 김남국, 김태선, 백승아, 윤건영, 이연희 의원이 국회 소통관에서 기자회견을 열고 연령 확인 의무화, 맞춤형 추천 알고리즘과 심야 알림 제한, 국내외 대형 소셜미디어 기업에 보호 의무를 지우고 제재하는 내용을 담은 입법을 촉구했다. 기사는 쇼츠를 보는 아이들의 절반 이상이 유해 콘텐츠를 접했고 그 경로의 80%가 추천 알고리즘이라는 수치와, 여론조사 기관들이 함께 하는 전국지표조사(NBS)에서 만 14세 미만 가입 제한에 찬성한다는 응답이 57%, 반대가 35%였다는 수치를 소개했다. 한국에서는 2024년 7월 첫 법안이 발의된 뒤 약 9건이 제출됐으나 처리된 법안은 없다고 전했다.[^50] 이 수치들은 기사가 옮긴 것이다. 같은 기사는 호주가 지난해 12월 16세 미만의 계정 보유를 금지했고 영국이 내년 시행을 앞두고 있으며 프랑스는 위헌 결정 뒤 새 법안을 준비하고 있다고 전하면서, 청소년 소셜미디어 규제법을 처리한 나라가 20개를 넘는다고 소개했다.[^50]
 
 논점은 두 가지로 모인다. 첫째, 적용 대상의 범위다. 8월 보도에서 방미통위 관계자는 유튜브, 인스타그램, 틱톡, 스레드, 페이스북처럼 계정이나 채널로 불특정 다수와 상호작용하는 서비스를 기준으로 삼겠다고 했다. 반면 국회에 발의된 법안 가운데에는 소셜미디어 정의가 넓어 이메일과 메신저까지 포함될 수 있는 것이 있고, 정의를 좁히면 유튜브 쇼츠가 빠질 수 있다는 지적도 있다.[^52] 한국 숏폼의 중심이 쇼츠인 만큼 정의가 어디에 선을 긋느냐가 규제의 범위를 좌우한다. 둘째, 사업자의 반발과 통상 문제다. 무한 스크롤과 자동 재생, 맞춤 추천은 체류 시간과 광고 수익에 직결되어 반발이 예상되고, 해외 사업자가 대부분이라 통상 갈등 가능성도 제기되었다. 방미통위는 국내외 사업자에게 똑같이 적용되고 미국과 유럽도 비슷한 입법을 하고 있다고 설명했다.[^52]
 
@@ -549,7 +549,7 @@ With the concepts in place, we can ask where memes actually travel. In the KOCCA
 <p class="src">Source: Ministry of Culture, Sports and Tourism and KOCCA, 2025 Content Usage Survey (6,554 people aged 10 and over, interviews). Multiple answers allowed. Bars end at 100%.[^3][^4]</p>
 </figure>
 
-Other surveys show the same order. In Consumer Insight's first-half 2025 survey of 3,151 people aged 14 and over, the platforms people mainly used for short-form video were YouTube Shorts at 75%, Instagram Reels at 43%, TikTok at 20% and Naver Clip at 17%, with up to three choices allowed. People who started short-form video watched 21 minutes on average at a sitting.[^21] Among teenagers the order changes. The Korea Press Foundation, commissioning Gallup Korea, surveyed 2,674 students from fourth grade to twelfth between June and September 2025. They watched online video 200.6 minutes a day, and the platform they used most was Instagram Reels at 37.2%, then YouTube at 35.8%, YouTube Shorts at 16.5% and TikTok at 8.0%.[^22] The two surveys differ in sample and wording and cannot be compared directly. Still, Shorts is named most by adults, Reels by teenagers, and TikTok's share is small in both.
+Other surveys show the same order. In a first-half 2025 survey by the consumer research firm Consumer Insight of 3,151 people aged 14 and over, the platforms people mainly used for short-form video were YouTube Shorts at 75%, Instagram Reels at 43%, TikTok at 20% and Naver Clip at 17%, with up to three choices allowed. People who started short-form video watched 21 minutes on average at a sitting.[^21] Among teenagers the order changes. The Korea Press Foundation, commissioning Gallup Korea, surveyed 2,674 students from fourth grade to twelfth between June and September 2025. They watched online video 200.6 minutes a day, and the platform they used most was Instagram Reels at 37.2%, then YouTube at 35.8%, YouTube Shorts at 16.5% and TikTok at 8.0%.[^22] The two surveys differ in sample and wording and cannot be compared directly. Still, Shorts is named most by adults, Reels by teenagers, and TikTok's share is small in both.
 
 Users said they watch short-form video because it is short enough to be no burden (76.0%), to see only the fun parts (51.4%), and because of the recommendation algorithm (47.0%).[^4] That nearly half name the algorithm deserves notice. It suggests that users have grown used to watching what the feed brings them.
 
@@ -599,7 +599,7 @@ Teenagers use these apps more often still. The Pew Research Center asked 1,458 U
 <p class="src">Source: Pew Research Center, survey of 1,458 US teens aged 13 to 17 (25 Sept. to 9 Oct. 2025). The report words YouTube only as "about three-quarters" and "about one in five," so approximate values (≈) are shown. Bars end at 100%.[^23]</p>
 </figure>
 
-A figure that conveys the scale came from YouTube. At the Cannes Lions festival in June 2025 YouTube said Shorts averages more than 200 billion views a day. YouTube reportedly counts every Shorts feed impression as a view, so the number is not measured the same way as views on other platforms.[^24] It still gives a sense of the exposure one format on one platform produces in a day.
+A figure that conveys the scale came from YouTube. At the Cannes Lions advertising festival in France in June 2025 YouTube said Shorts averages more than 200 billion views a day. YouTube reportedly counts every Shorts feed impression as a view, so the number is not measured the same way as views on other platforms.[^24] It still gives a sense of the exposure one format on one platform produces in a day.
 
 Read together, these figures describe two layers of short-form circulation. In one, a few platforms with the longest time spent distribute videos by recommendation. In the other, the platform people use varies by country and age. The same meme reaches a Korean adult through Shorts, a Korean teenager through Reels, and a US teenager through TikTok and YouTube. Which platform changes its recommender decides which generation is affected, and the regulation discussed later splits along platform lines for that reason.
 
@@ -711,7 +711,7 @@ Some memes move to another market before their short lives end. Music is where s
 
 Na Ta and colleagues collected two years of daily hit-song charts from TikTok and Spotify and analysed how the hits differ and how each platform influences the other. Major-label share, genre and content features differed clearly between the hits of the two platforms, and there was some evidence that popularity on Spotify can precede popularity on TikTok.[^43] In some cases the order runs opposite to the common belief that a song rises on TikTok and then moves to Spotify.
 
-To tell which comes first, one needs a case where songs suddenly vanish from one platform, and that evidence came from a contract dispute. Studies that used Universal Music Group's (hereafter UMG) withdrawal of its catalogue from TikTok as a natural experiment reached different conclusions on whether TikTok promotes or cannibalises streaming. Daniel Winkler and colleagues showed in 2026 that the difference arises from how the effect is specified. They found that removing TikTok access lowers aggregate Spotify demand for UMG titles, that the loss falls on viral songs, and that the long tail shows little meaningful change. The 2025 US TikTok outage gave the same result, and lost TikTok exposure cut playlist inclusion, stretching the fall in demand. In the authors' data the top 10% of songs accounted for 96% of TikTok creations and 76% of Spotify streams.[^44]
+To tell which comes first, one needs a case where songs suddenly vanish from one platform, and that evidence came from a contract dispute. Studies that used Universal Music Group's (hereafter UMG) withdrawal of its catalogue from TikTok as a natural experiment, a chance event that makes comparison possible, reached different conclusions on whether TikTok promotes or cannibalises streaming. Daniel Winkler and colleagues showed in 2026 that the difference arises from how the effect is specified. They found that removing TikTok access lowers aggregate Spotify demand for UMG titles, that the loss falls on viral songs, and that the long tail shows little meaningful change. The 2025 US TikTok outage gave the same result, and lost TikTok exposure cut playlist inclusion, stretching the fall in demand. In the authors' data the top 10% of songs accounted for 96% of TikTok creations and 76% of Spotify streams.[^44]
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Share held by the top 10% of songs (%)</figcaption>
@@ -769,7 +769,7 @@ Sora tried to set up a new feed from AI video alone and closed within half a yea
 
 ### 5. Platform responses
 
-On 19 November 2025 TikTok announced a control within "Manage topics" to see more or less AI-generated content. It cannot be switched off, only turned down or up. TikTok also said it was testing an invisible watermark, applied to videos made with its AI tools and those uploaded with Content Credentials, meant to keep an AI label from being stripped when a video is re-uploaded elsewhere.[^39] TikTok's choice is to give users an option to reduce AI content.
+On 19 November 2025 TikTok announced a control within "Manage topics" to see more or less AI-generated content. It cannot be switched off, only turned down or up. TikTok also said it was testing an invisible watermark, applied to videos made with its AI tools and those uploaded with Content Credentials (C2PA, a standard that records and attaches a video's origin), meant to keep an AI label from being stripped when a video is re-uploaded elsewhere.[^39] TikTok's choice is to give users an option to reduce AI content.
 
 OpenAI's refusal of living artists' styles right after the Ghibli fad is a response of the same kind.[^36] Who may use a style that serves as a meme's raw material has become an open question.
 
@@ -812,7 +812,7 @@ The Korean debate took off in July 2026. At a briefing on 15 July ahead of the p
 
 On 8 November the Media Commission said it was reviewing a bar on sign-up under 14 and mandatory age checks, with an exception where a parent consents. Not providing personalised recommendation and infinite scroll by default on teen accounts was also on the list, but which functions to limit and how far were undecided, and a response was promised by the first half of next year. A schedule that said "within the year" in August became "the first half of next year" in November. Nine bills amending the Information and Communications Network Act were pending in the National Assembly.[^49]
 
-While the timetable slipped, pressure came from the Assembly. On 2 December five Democratic Party lawmakers, Kim Nam-kuk, Kim Tae-sun, Baek Seung-a, Yoon Gun-young and Lee Yeon-hee, held a press conference at the National Assembly and called for legislation on mandatory age verification, limits on personalised recommendation and late-night notifications, and protective duties and sanctions for large domestic and foreign platforms. The report carried figures that more than half of children who watch Shorts had met harmful content and that 80% of the routes were recommendation, and that in the National Barometer Survey 57% backed an under-14 sign-up limit and 35% opposed. About nine bills had been filed since the first in July 2024 and none had passed. These figures are as the report gave them. The same report said Australia had banned accounts for under-16s, the UK was about to enforce its rule, France was preparing a new bill after a constitutional ruling, and more than 20 countries had passed youth social media laws.[^50]
+While the timetable slipped, pressure came from the Assembly. On 2 December five Democratic Party lawmakers, Kim Nam-kuk, Kim Tae-sun, Baek Seung-a, Yoon Gun-young and Lee Yeon-hee, held a press conference at the National Assembly and called for legislation on mandatory age verification, limits on personalised recommendation and late-night notifications, and protective duties and sanctions for large domestic and foreign platforms. The report carried figures that more than half of children who watch Shorts had met harmful content and that 80% of the routes were recommendation, and that in the National Barometer Survey (NBS), a joint poll by pollsters, 57% backed an under-14 sign-up limit and 35% opposed. About nine bills had been filed since the first in July 2024 and none had passed. These figures are as the report gave them. The same report said Australia had banned accounts for under-16s, the UK was about to enforce its rule, France was preparing a new bill after a constitutional ruling, and more than 20 countries had passed youth social media laws.[^50]
 
 The debate gathers around two points. The first is scope. In August a Media Commission official said the standard would be services such as YouTube, Instagram, TikTok, Threads and Facebook where accounts or channels interact with an unspecified public. But among the bills in the Assembly is one whose definition of social media is wide enough to include email and messaging, and there is a warning that narrowing the definition could leave YouTube Shorts out.[^52] With Shorts at the centre of Korean short-form use, where the definition draws the line decides the reach of the rule. The second is operators' resistance and trade friction. Infinite scroll, autoplay and personalised recommendation bear directly on time spent and ad revenue, so resistance is expected, and because most platforms are foreign, trade conflict has been raised. The Media Commission explained that the rules apply equally to domestic and foreign operators and that the US and Europe are legislating similarly.[^52]
 
