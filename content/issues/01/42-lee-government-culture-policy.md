@@ -37,9 +37,7 @@ date: 2026-12-12
 
 지금 이 글을 쓰는 이유는 판단 자료가 한꺼번에 나왔기 때문이다. 국회예산정책처는 2026년 7월에 2025회계연도 결산 분석을, 10월에 2027년도 예산안 분석을 냈다.[^5][^6] 9월 3일에는 문체부 소관 공공기관 8곳을 줄이는 기능개혁안이 나왔고, 12일 뒤에는 제3차 지역문화진흥기본계획이 나왔다.[^7][^8] 10월 28일에는 문화예술진흥법 전면개정안을 두고 토론회가 열렸다.[^9]
 
-### 2. 입장과 연구 질문
-
-이 글은 비평문이다. 이명박, 박근혜, 윤석열 정부의 문화정책에는 비판적인 자리에서 쓴다. 다만 비판의 근거는 전부 수치와 원문이고, 같은 잣대를 이재명 정부와 문재인 정부에도 댄다. 보수 정부를 비판하려면 그 정부가 무엇을 줄였는지 말해야 하는데, 줄인 것과 늘린 것이 생각과 다르게 섞여 있다. 그 섞임을 그대로 적는 것이 이 글의 방식이다.
+### 2. 연구 질문
 
 질문은 셋이다. 첫째, 정부가 바뀔 때마다 문화예산의 규모와 배분은 어떻게 달라졌는가. 둘째, 계획 문서가 말한 방향과 기관별 집행은 얼마나 맞았는가. 셋째, 2026~2027년의 증액은 앞선 정부들의 후퇴를 되돌리는 구조인가, 새로 만든 구조인가.
 
@@ -590,9 +588,7 @@ Three years earlier the numbers had moved the other way. The MCST budget fell fr
 
 The timing is practical. The National Assembly Budget Office (NABO) published its settlement analysis for fiscal 2025 in July and its 2027 budget analysis in October.[^5][^6] On 3 September the government announced a reform that would cut eight public bodies under the MCST, and twelve days later the ministry issued the Third Regional Culture Promotion Plan.[^7][^8] On 28 October a symposium discussed a full rewrite of the Culture and Arts Promotion Act.[^9]
 
-### 2. Position and questions
-
-This is a critique. It takes a critical stance toward the cultural policy of the Lee Myung-bak, Park Geun-hye and Yoon Suk Yeol governments, but every ground for criticism is a figure or a primary text, and the same test is applied to the Lee Jae-myung and Moon Jae-in governments. Criticising the conservative governments requires saying what they cut, and the cuts and increases turned out to be mixed in ways one would not expect. Recording that mixture as it is, is the method here.
+### 2. Research questions
 
 Three questions guide the study. How did the size and distribution of the culture budget change with each government? How closely did planning documents match institutional execution? And does the 2026–2027 increase reverse the earlier retreats, or build a new structure?
 
