@@ -335,7 +335,7 @@ date: 2026-12-12
 
 이 글의 중심 명제는 다음과 같다. 삶을 이야기로 요약해 주는 장치가 기본값이 된 환경에서, 이야기 없는 일상은 이야기가 행위를 평가하는 때를 따로 정해 두는 방식으로 마련된다. 행복은 그 일상에서 겨냥할 목표에서 빠지며, 행위가 이루어지는 동안 따라올 수도 있다.
 
-이 글에는 확인되지 않은 부분이 남는다. 연말 결산이 이용자의 청취 행동을 실제로 바꾸는지, 에피소딕한 사람과 통시적인 사람이 한국에서 어떻게 분포하는지, 행위적 승복을 재는 척도가 가능한지는 실험과 조사로 검증해야 한다. 서비스를 설계하는 쪽에서는 결산과 회고 기능을 기본으로 켜 둘지, 이용자가 선택해 받게 할지가 이 글의 논의와 직접 이어지는 설계상의 결정이다.
+앞으로 검증할 문제가 셋 있다. 연말 결산이 이용자의 청취 행동을 실제로 바꾸는지, 에피소딕한 사람과 통시적인 사람이 한국에서 어떻게 분포하는지, 행위적 승복을 재는 척도가 가능한지는 실험과 조사로 검증해야 한다. 서비스를 설계하는 쪽에서는 결산과 회고 기능을 기본으로 켜 둘지, 이용자가 선택해 받게 할지가 이 글의 논의와 직접 이어지는 설계상의 결정이다.
 
 ## 참고문헌
 
@@ -695,7 +695,7 @@ Third, what is acquiescence in action, and how is it practiced? The essay define
 
 The central proposition of this essay is as follows. In an environment where devices that summarize life as a story have become the default, an everyday life without narrativity is made by setting apart the times when a story may judge action. Happiness drops out of that life as a goal to aim at, and it may come along while the action is being done.
 
-Some things remain unconfirmed. Whether year-end recaps actually change users' listening behavior, how episodic and diachronic people are distributed in Korea, and whether a scale for measuring acquiescence in action is possible must be tested by experiments and surveys. For those who design services, whether to leave recap and reflection features on by default or let users opt in is a design decision that connects directly with the argument of this essay.
+Three questions remain for later testing. Whether year-end recaps actually change users' listening behavior, how episodic and diachronic people are distributed in Korea, and whether a scale for measuring acquiescence in action is possible must be tested by experiments and surveys. For those who design services, whether to leave recap and reflection features on by default or let users opt in is a design decision that connects directly with the argument of this essay.
 
 ## References
 
