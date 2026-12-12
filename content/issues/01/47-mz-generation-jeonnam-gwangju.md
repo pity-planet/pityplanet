@@ -75,7 +75,7 @@ date: 2026-12-12
 이름을 만든 쪽의 정의를 2026년 나이로 바꾸면 22세에서 46세까지다. 스물다섯 해에 걸친 출생연도를 한 세대로 본 셈이다. 퓨리서치의 구분을 그대로 합치면 14세에서 45세가 된다. 한국리서치가 2022년에 18세 이상 1,000명에게 물었을 때 사람들이 생각하는 MZ세대의 나이는 평균 16.1세에서 30.7세였다.[^4] 그림 1은 이 연구가 다루는 나이 구간을 한 축에 놓은 것이다.
 
 <figure class="chart" id="fig1">
-<figcaption><b>그림 1</b> 청년과 MZ의 나이 범위, 2026년 나이 (세)</figcaption>
+<figcaption><b>그림 1</b> 청년과 MZ의 나이 범위(2026년 기준, 세)</figcaption>
 <svg viewBox="0 0 640 297" role="img" aria-label="청년과 MZ세대의 나이 범위. 청년기본법 19~34세, MZ 22~46세, 밀레니얼과 Z 14~45세" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="hka" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#fff"/><rect width="2" height="5" fill="#000"/></pattern><pattern id="gka" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#fff"/><rect width="2" height="2" fill="#000"/></pattern></defs>
 <line x1="215.0" y1="14" x2="215.0" y2="271" stroke="#000" stroke-opacity=".18"/>
 <text x="215.0" y="287" font-size="11" text-anchor="middle" fill="#000">10</text>

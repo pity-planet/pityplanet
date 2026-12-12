@@ -35,7 +35,7 @@ date: 2026-12-12
 249건 가운데 대관이 138건(55.4%), 시립예술단이 78건(31.3%), 기획이 33건(13.3%)이다. 시립예술단 78건에는 병원 로비나 공원에서 연 찾아가는 공연 29건이 들어 있다. 이를 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 시립예술단이 22.5%, 기획이 14.2%다(그림 1). 객석이 1,517석인 대극장에서는 85건 중 54건이, 464석인 소극장에서는 133건 중 84건이 대관이었다.[^2]
 
 <figure class="chart" id="fig1">
-<figcaption><b>그림 1</b> 대극장과 소극장 안의 무대 218건, 구분별 비중 (%)</figcaption>
+<figcaption><b>그림 1</b> 대극장과 소극장에서 올린 무대 218건의 구분별 비중 (%)</figcaption>
 <div class="bars" role="img" aria-label="대관 63.3, 시립예술단 22.5, 기획 14.2">
 <div class="br hi"><span class="bl">대관 138건</span><span class="bt"><i style="width:63.3%" title="63.3%"></i></span><b>63.3</b></div>
 <div class="br"><span class="bl">시립예술단 49건</span><span class="bt"><i style="width:22.5%" title="22.5%"></i></span><b>22.5</b></div>
