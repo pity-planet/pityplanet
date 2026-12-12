@@ -61,9 +61,9 @@ date: 2026-12-12
 
 이 연구는 문헌 연구다. 이론적 틀은 세 갈래의 학술 문헌에서 가져온다. 라이브 음악을 장소와 주체가 서로 의존하는 생태계로 보는 연구, 문화 생산의 플랫폼화와 알고리즘 큐레이션을 다룬 연구, 홍대 인디 씬을 다룬 국내 연구다.[^11][^12][^13][^14][^15][^16][^17][^18]
 
-경험 자료는 현황 통계와 보도다. 공연예술통합전산망**(KOPIS) 결산, 예술인 실태조사, 한국콘텐츠진흥원의 이용자 조사, 문체부 예산안, 공연법 개정안과 지자체 문서의 보도를 썼다. 온스테이지의 운영은 종료와 10주년 보도로 확인했다. 해외 사례로는 NPR 타이니 데스크*, KEXP, 컬러스를 비교했다.
+경험 자료는 현황 통계와 보도다. 공연예술통합전산망**(KOPIS) 결산, 예술인 실태조사, 한국콘텐츠진흥원의 이용자 조사, 문체부 예산안, 공연법 개정안과 지자체 문서의 보도를 썼다. 온스테이지의 운영은 종료와 10주년 보도로 확인했다. 해외 사례로는 NPR 타이니 데스크*, KEXP, 오디오트리, 컬러스를 비교했다.
 
-[*] NPR 타이니 데스크는 미국 공영 라디오 NPR이 사무실 책상 앞에서 가수의 연주를 찍어 올리는 영상 시리즈이고, KEXP는 시애틀 라디오 방송국이다. 컬러스는 신진 아티스트의 세션 영상 채널이다. 자세한 내용은 Ⅵ에서 다룬다.
+[*] NPR 타이니 데스크는 미국 공영 라디오 NPR이 사무실 책상 앞에서 가수의 연주를 찍어 올리는 영상 시리즈이고, KEXP는 시애틀 라디오 방송국이다. 오디오트리와 컬러스는 세션 영상 채널이다. 자세한 내용은 Ⅵ에서 다룬다.
 
 [**] 예술경영지원센터가 운영하는 공연 통계 시스템이다.
 
@@ -350,9 +350,10 @@ date: 2026-12-12
 |---|---|---|---|
 | NPR 타이니 데스크 | 2008년 | 공영 방송 NPR. 출연자에게 보수가 없다는 설명이 일반적임 | 1,100회 이상, 월평균 4,500만 조회(2024년 8월) |
 | KEXP | 시애틀 방송국 | 비영리. 청취자, 기업, 재단, 정부 후원. 2019년 총수입 약 1,210만 달러 가운데 공영방송공사 지원은 6.3% | 유튜브 누적 10억 조회(2019년 보고서) |
+| 오디오트리 | 2011년 시카고 | 회사. 세션 영상 판매 수익을 아티스트와 나눈다고 위키백과에 소개됨 | 구독자 70만 명 이상, 조회 2억 8천만 회(2022년) |
 | 컬러스 | 2016년 베를린 | 두 명이 시작한 회사. 광고 수익이 기반으로 보임 | 월 4천만 조회, 주 2회 업로드(2019년) |
 
-타이니 데스크는 2008년 음악 축제의 시끄러운 술집에서 조용한 싱어송라이터의 노래가 들리지 않아 답답해한 NPR 직원 두 사람이 가수에게 사무실에서 공연하라고 농담한 일에서 시작했다. 가수가 정말 찾아왔고, 직원들은 책상 뒤에서 부른 공연을 찍어 올린 뒤 계속 이어 갔다.[^46] KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다.[^47] 컬러스는 회사이며, 2026년에는 리바이스와 신진 아티스트 프로그램을 시작했다.[^48] 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.[^49]
+타이니 데스크는 2008년 음악 축제의 시끄러운 술집에서 조용한 싱어송라이터의 노래가 들리지 않아 답답해한 NPR 직원 두 사람이 가수에게 사무실에서 공연하라고 농담한 일에서 시작했다. 가수가 정말 찾아왔고, 직원들은 책상 뒤에서 부른 공연을 찍어 올린 뒤 계속 이어 갔다.[^46] KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다.[^47] 오디오트리와 컬러스는 회사다. 오디오트리는 세션 영상 판매 수익을 아티스트와 나누는 것으로 위키백과에 소개되어 있다.[^48] 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.[^49]
 
 ### 2. 영상을 올리면 팔로어가 느나
 
@@ -575,7 +576,7 @@ date: 2026-12-12
 45. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
 46. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
 47. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-48. Business Wire. "Levi's and COLORSxSTUDIOS Launch EMERGENT, A Global Music Program Spotlighting Artists Shaping What's Next". 2026.4.7. https://www.businesswire.com/news/home/20260407996686/en/Levis-and-COLORSxSTUDIOS-Launch-EMERGENT-A-Global-Music-Program-Spotlighting-Artists-Shaping-Whats-Next
+48. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
 49. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
 50. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
 51. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
@@ -626,7 +627,7 @@ It divides into three sub-questions.
 
 This is a literature study. Its theoretical frame comes from three strands of academic work: studies that treat live music as an ecology of interdependent places and actors, studies of the platformization of cultural production and algorithmic curation, and Korean studies of the Hongdae indie scene.[^11][^12][^13][^14][^15][^16][^17][^18]
 
-The empirical material is current statistics and press reports: the KOPIS* year-end report from the Performing Arts Integrated Network, the Artists Survey, the Korea Creative Content Agency's user survey, the Ministry of Culture, Sports and Tourism's budget proposal, and reports on the Performance Act amendment and local-government documents. Onstage's operation was checked through reports on its closure and its tenth anniversary. For overseas cases the study compares the Tiny Desk of National Public Radio (NPR), KEXP, a Seattle public radio station, and COLORS.
+The empirical material is current statistics and press reports: the KOPIS* year-end report from the Performing Arts Integrated Network, the Artists Survey, the Korea Creative Content Agency's user survey, the Ministry of Culture, Sports and Tourism's budget proposal, and reports on the Performance Act amendment and local-government documents. Onstage's operation was checked through reports on its closure and its tenth anniversary. For overseas cases the study compares the Tiny Desk of National Public Radio (NPR), KEXP, a Seattle public radio station, Audiotree and COLORS.
 
 [*] A performance statistics system run by the Korea Arts Management Service.
 
@@ -909,9 +910,10 @@ Several overseas channels do the same job. Table 4 compares them from public sou
 |---|---|---|---|
 | NPR Tiny Desk | 2008 | Public broadcaster NPR. It is commonly said artists are unpaid | 1,100+ episodes, 45 million views a month on average, as of August 2024 |
 | KEXP | Seattle radio station | Nonprofit. Funded by listeners, businesses, foundations and government. Of about 12.1 million dollars in 2019 revenue, 6.3% came from the Corporation for Public Broadcasting | 1 billion cumulative YouTube views (2019 report) |
+| Audiotree | 2011, Chicago | Company. Described on Wikipedia as sharing session video sales revenue with artists | 700,000+ subscribers, 280 million views (2022) |
 | COLORS | 2016, Berlin | Company started by two people. Advertising appears to be the base | 40 million views a month, two uploads a week (2019) |
 
-Tiny Desk began in 2008, when two NPR staff members, frustrated that they could not hear a quiet singer-songwriter in a noisy bar at a music festival, joked that she should play a show in their office. She took them up on it, and they filmed her performing behind a desk, posted the video online and kept going.[^46] KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports.[^47] COLORS is a company, and in 2026 it launched a program for emerging artists with Levi's.[^48] COLORS' founder said he picks artists on the verge of a breakthrough.[^49]
+Tiny Desk began in 2008, when two NPR staff members, frustrated that they could not hear a quiet singer-songwriter in a noisy bar at a music festival, joked that she should play a show in their office. She took them up on it, and they filmed her performing behind a desk, posted the video online and kept going.[^46] KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports.[^47] Audiotree and COLORS are companies. Wikipedia describes Audiotree as sharing revenue from session video sales with the artist.[^48] COLORS' founder said he picks artists on the verge of a breakthrough.[^49]
 
 ### 2. Does posting a video raise followers?
 
@@ -1134,7 +1136,7 @@ This study has limits. Different surveys were read side by side, so causation ca
 45. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
 46. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
 47. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-48. Business Wire. "Levi's and COLORSxSTUDIOS Launch EMERGENT, A Global Music Program Spotlighting Artists Shaping What's Next". 2026.4.7. https://www.businesswire.com/news/home/20260407996686/en/Levis-and-COLORSxSTUDIOS-Launch-EMERGENT-A-Global-Music-Program-Spotlighting-Artists-Shaping-Whats-Next
+48. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
 49. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
 50. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
 51. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
