@@ -2,7 +2,7 @@
 title_en: Creative Grammar in the Age of AI
 title_ko: AI 시대의 창작 문법
 dek_en: When anyone can make things, who builds a language of their own?
-dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다
+dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
 cover_en: How SHAFT-style direction became convention
 cover_ko: 샤프트식 연출은 어떻게 관습이 되었나
 tag_en: Contribution

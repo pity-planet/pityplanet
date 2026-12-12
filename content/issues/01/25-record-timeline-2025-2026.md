@@ -2,7 +2,7 @@
 title_en: Timeline of Arts and Culture Issues, 2025–2026
 title_ko: 2025~2026 문화예술 쟁점 연표
 dek_en: Thirty-five changes in budgets, laws, the new special city, AI rules and platform policy, each checked against a primary source and set in date order
-dek_ko: 예산과 법, 통합특별시, 인공지능 규칙, 플랫폼 정책에서 일어난 35건을 공식 자료로 확인해 날짜순으로 적었다
+dek_ko: 예산과 법, 통합특별시, 인공지능 규칙, 플랫폼 정책에서 일어난 35건을 공식 자료로 확인해 날짜순으로 적었다.
 cover_en: Culture ministry budget, 7.9 to 9.6 trillion won
 cover_ko: 문화체육관광부 예산이 7.9조에서 9.6조로 늘었다
 tag_en: Record
