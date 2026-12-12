@@ -10,9 +10,9 @@ tag_ko: 연구
 section: 연구
 kind: article
 topic: 철학
-category_ko: 철학
-category_en: Philosophy
-category: think
+category_ko: 인터넷문화
+category_en: Internet Culture
+category: net
 order: 1
 author: 에디터 @yhk
 summary_en: In November 2025 Deezer reported more than 50,000 fully AI-generated tracks delivered each day, and in its test 97% of listeners could not tell them from human recordings. Korea's AI Basic Act took effect in January 2026. Against this background the paper reviews the literature on the object of feeling, the shift from reproduction to generation, the 2025–2026 disputes, the conditions under which a work survives, and the coming year. It reaches three conclusions. The problem of affect concerns how long feeling stays attached to one object. Authenticity does not rest on the creator's experience alone, and disclosing origin helps fix the object. A classic needs technical accessibility to remain one.
