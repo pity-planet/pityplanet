@@ -546,7 +546,9 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 > [Question] If Threads passed X in the app while X's web visits grew, did people really move?
 
-After Twitter changed owners on October 27, 2022, more than a million sign-ups poured into Mastodon.[^1] What stands out today is a different swap, between Meta's Threads and X (formerly Twitter). The market-research firm Similarweb estimated that Threads passed X in mobile daily users sometime between late October and early November 2025. On January 7, 2026, Threads had 141.5 million daily mobile users and X had 125 million (Figure 1).[^2] For the same firm's web numbers on January 13, 2026, X drew 145.4 million daily visitors and Threads 8.5 million.[^2] So Threads leads in the app and X leads on the web. Both figures are estimates counted separately for app and web, and one person can appear in both, so neither says how many people actually moved.
+After Twitter changed owners on October 27, 2022, more than a million sign-ups poured into Mastodon*.[^1] What stands out today is a different swap, between Meta's Threads and X (formerly Twitter). The market-research firm Similarweb estimated that Threads passed X in mobile daily users sometime between late October and early November 2025. On January 7, 2026, Threads had 141.5 million daily mobile users and X had 125 million (Figure 1).[^2] For the same firm's web numbers on January 13, 2026, X drew 145.4 million daily visitors and Threads 8.5 million.[^2] So Threads leads in the app and X leads on the web. Both figures are estimates counted separately for app and web, and one person can appear in both, so neither says how many people actually moved.
+
+[*] A decentralized social service in which anyone can run a server (instance). Users choose a server to join, so the rules differ from server to server.
 
 <figure class="chart" id="fig1">
 <figcaption><b>Figure 1</b> Estimated daily mobile users of Threads and X (millions)</figcaption>
@@ -563,7 +565,9 @@ Bluesky, a social service that began as a project inside Twitter and became a mu
 
 Korean numbers differ again. IGAWorks' Mobile Index, comparing January and November 2025, shows Threads' monthly users rising 22.3% from 4.80 million to 5.87 million, and X rising 7.8% from 6.67 million to 7.19 million.[^4] The global estimates and the Korean app statistics cover different periods and cannot be set side by side. Still, nothing in this data shows X shrinking in Korea. That is the first reason this study looks at Korea separately.
 
-Migration is not limited to social apps. On September 23, 2025, Kakao turned the friends tab of KakaoTalk into a feed, met with a backlash, said on September 29 that it would restore the friend list as the first screen, and made the list the default again in version 25.11.0 on December 16.[^5][^6] In February 2026 Discord announced that every account would be treated as a teen account until its owner verified their age as an adult, then on February 24 pushed the rollout to the second half of 2026 and began it on September 22.[^7] Among fandoms, HYBE's Weverse reached 13.4 million monthly users in the first quarter of 2026,[^8] and Kakao Entertainment's Berriz, which opened on March 25, 2025, advertised sign-ups from 202 countries and an 80% overseas share at its first anniversary.[^9] Digg, which reopened in January 2026, cut its staff to a small core team two months later, in March.[^10][^11]
+Migration is not limited to social apps. On September 23, 2025, Kakao turned the friends tab of KakaoTalk into a feed, met with a backlash, said on September 29 that it would restore the friend list as the first screen, and made the list the default again in version 25.11.0 on December 16.[^5][^6] In February 2026 Discord announced that every account would be treated as a teen account until its owner verified their age as an adult, then on February 24 pushed the rollout to the second half of 2026 and began it on September 22.[^7] Among fandoms, HYBE's Weverse reached 13.4 million monthly users in the first quarter of 2026,[^8] and Kakao Entertainment's Berriz, which opened on March 25, 2025, advertised sign-ups from 202 countries and an 80% overseas share at its first anniversary.[^9] Digg*, which reopened in January 2026, cut its staff to a small core team two months later, in March.[^10][^11]
+
+[*] A social news site where users vote popular links up. It was widely used in the 2000s.
 
 This study follows what pushes and pulls people to move, what a community loses and gains by moving, and how the same events looked in Korean portal cafes, anonymous boards, messengers and fan platforms. It first sets out what international research has found about migration (II and III). It then sorts cases by four triggers, which are how rules are enforced, a change of owner, a change in how the service earns money, and a redesign of screens and algorithms (IV). Next it gathers how large the resulting migration remained at the end of 2026 (V), and turns to the Korean community landscape (VI) and fan platforms (VII). Recent issues of 2025 and 2026 are gathered in VIII, regularities are drawn out in IX, and X looks ahead. The circulation of short-form video is covered by another piece in this issue, and disappearing web pages by issue piece 60, "Vanishing Web Pages and Those Who Keep Them." This study stays with the question of where people gather and why that place changes.
 
@@ -577,7 +581,9 @@ The numbers alone, though, do not say why people move or stay. The next chapter 
 
 ### 1. Why Moving Is Hard
 
-The most common reason people stay on a platform is that other people are there. Economists call this the network effect. In a 1985 paper, Michael Katz and Carl Shapiro analyzed products whose value grows with the number of people who use the same product.[^12]
+The most common reason people stay on a platform is that other people are there. Economists call this the network effect. In a 1985 paper, Michael Katz and Carl Shapiro* analyzed products whose value grows with the number of people who use the same product.[^12]
+
+[*] Katz and Shapiro are US economists.
 
 <aside class="term"><b>Network effect</b> The way a service becomes more useful as more people use it. People use a messenger because their friends are all there, and a community because there are many people to talk to. This study uses the idea to explain why people do not move at once when a better service appears.</aside>
 
@@ -585,11 +591,17 @@ When the network effect is strong, a better service still cannot pull people ove
 
 Switching costs on top of the network effect bind people more tightly. Joseph Farrell and Paul Klemperer, surveying competition in markets with both switching costs and network effects, saw the two working together to hold users to the product they already use.[^13] Platforms are also usually two-sided markets, which must bring together two different groups. In a 2003 paper Jean-Charles Rochet and Jean Tirole analyzed how platforms compete in a market where the price charged to one side is tied up with the number of users on the other.[^14] Chapter VII shows where fan platforms, which must gather fans and artists together, fit this frame.
 
-Moving also costs more than social ties. Posts, photos, follower lists and hard-won know-how do not follow you to the new place. Casey Fiesler and Brianna Dym, who studied fan communities, recorded people who gave up while learning a new platform. One respondent said that moving to Tumblr killed the fandoms they belonged to.[^15] Because moving is expensive, people put up with a good deal before they go.
+Moving also costs more than social ties. Posts, photos, follower lists and hard-won know-how do not follow you to the new place. Casey Fiesler and Brianna Dym, who studied fan communities, recorded people who gave up while learning a new platform. One respondent said that moving to Tumblr* killed the fandoms they belonged to.[^15] Because moving is expensive, people put up with a good deal before they go.
+
+[*] A blog-style social service for posting short texts and images.
 
 ### 2. Exit, Voice, Loyalty
 
-In his 1970 book *Exit, Voice, and Loyalty*, Albert Hirschman divided what members do when an organization declines into two paths. They leave (exit), or they stay and speak up (voice). Loyalty affects which of the two they choose.[^16] Applied to platforms, a move looks like the last choice, made when speaking up does not work. The protest of June 2023, when thousands of subreddits closed on Reddit, and the flood of one-star app store reviews of KakaoTalk in September 2025 are both voice. When voice is heard, moves do not happen or are put off. Kakao heard it and Reddit did not, and Chapter IV returns to that difference.
+In his 1970 book *Exit, Voice, and Loyalty*, Albert Hirschman* divided what members do when an organization declines into two paths. They leave (exit), or they stay and speak up (voice). Loyalty affects which of the two they choose.[^16] Applied to platforms, a move looks like the last choice, made when speaking up does not work. The protest of June 2023, when thousands of subreddits closed on Reddit**, and the flood of one-star app store reviews of KakaoTalk in September 2025 are both voice. When voice is heard, moves do not happen or are put off. Kakao heard it and Reddit did not, and Chapter IV returns to that difference.
+
+[*] An economist born in Germany who worked in the United States.
+
+[**] A US community site that gathers topic boards (subreddits).
 
 ### 3. Which Way the Forces Point
 
@@ -599,13 +611,17 @@ This study follows these works and sorts the causes of migration by direction. F
 
 ### 4. When One Person Moves, a Neighbor Follows
 
-The spread of migration is modeled as contagion. In simple contagion, a single neighbor's move is enough to raise the chance that you move too. In complex contagion, you move only after seeing several neighbors do so. Damon Centola and Michael Macy set out the idea of complex contagion in a 2007 paper on diffusion across social networks.[^19]
+The spread of migration is modeled as contagion. In simple contagion, a single neighbor's move is enough to raise the chance that you move too. In complex contagion, you move only after seeing several neighbors do so. Damon Centola and Michael Macy* set out the idea of complex contagion in a 2007 paper on diffusion across social networks.[^19]
+
+[*] Centola and Macy are US sociologists.
 
 <aside class="term"><b>Simple and complex contagion</b> Two ways in which news or behavior spreads. In simple contagion it spreads through a single contact, and in complex contagion people need to see several others do the same thing. This study uses the pair to look at which one platform migration resembles.</aside>
 
 Dorian Quelle and colleagues at the University of Zurich linked 276,431 academics with Twitter accounts to Bluesky accounts. They searched for these academics among Bluesky's 16.7 million accounts as of December 10, 2024, and about 18% of the academics had moved. Among 49,510 people whose route of migration they could classify, 63.6% were explained by simple contagion and 31.8% by the shock of an outside event. Complex contagion explained 3.6%, and people who moved on their own with no influence made up 1.1%.[^20]
 
-How far one person's move reaches a neighbor also depends on who the neighbors are. In a 1978 paper Mark Granovetter explained collective behavior with threshold models, in which each person needs a different number of others to act first before acting too,[^21] and Johan Ugander and colleagues reported from Facebook sign-up data that the chance of joining tracked the number of distinct social groups among a person's friends already on the site more closely than the number of those friends.[^22] Ten people from the same circle moving may therefore be a weaker signal than one person each moving from three groups that do not know each other. This gives one way to think about why a whole board's devoted users can move together while users elsewhere stay put, but that is the author's hypothesis.
+How far one person's move reaches a neighbor also depends on who the neighbors are. In a 1978 paper Mark Granovetter* explained collective behavior with threshold models, in which each person needs a different number of others to act first before acting too,[^21] and Johan Ugander and colleagues reported from Facebook sign-up data that the chance of joining tracked the number of distinct social groups among a person's friends already on the site more closely than the number of those friends.[^22] Ten people from the same circle moving may therefore be a weaker signal than one person each moving from three groups that do not know each other. This gives one way to think about why a whole board's devoted users can move together while users elsewhere stay put, but that is the author's hypothesis.
+
+[*] A US sociologist.
 
 With the frame in place, it is time to see what studies that tracked migration directly say about why and how people move.
 
@@ -635,7 +651,9 @@ Newell and colleagues examined the summer of 2015, when Reddit was in turmoil. T
 
 ### 2. Why People Move, and What Remains After
 
-Fiesler and Dym began their survey and interviews in 2018 and followed the migration of transformative fandom, meaning fan groups that reinterpret an original work to create new work. The reasons they list are design changes, policy changes, technical problems and the arrival of a better new platform. The most common stated reason for leaving was "the other site was better," but when they read the free-text answers, the bottom of that "better" often turned out to be a problem of design or policy. People left Yahoo Groups for its lack of archiving, and moved to the Archive of Our Own (AO3) for its search and tag features.[^15] LiveJournal was almost the only place where a majority of those who left cited policy. Respondents mentioned policy changes after its purchase by a Russian company, and one said they left during a recurring crisis in which works were deleted in bulk for "inappropriate content."[^15]
+Fiesler and Dym began their survey and interviews in 2018 and followed the migration of transformative fandom, meaning fan groups that reinterpret an original work to create new work. The reasons they list are design changes, policy changes, technical problems and the arrival of a better new platform. The most common stated reason for leaving was "the other site was better," but when they read the free-text answers, the bottom of that "better" often turned out to be a problem of design or policy. People left Yahoo Groups for its lack of archiving, and moved to the Archive of Our Own (AO3) for its search and tag features.[^15] LiveJournal* was almost the only place where a majority of those who left cited policy. Respondents mentioned policy changes after its purchase by a Russian company, and one said they left during a recurring crisis in which works were deleted in bulk for "inappropriate content."[^15]
+
+[*] A service for posting diary- and blog-style entries.
 
 What happens after a move is also part of the research. Most respondents who left a platform left their old posts where they were, and among those who left LiveJournal only 20% deleted their accounts. Of those who moved to another journal site, 20% posted the same material in both places. Of respondents who started using Dreamwidth, 60% imported their LiveJournal posts.[^15] Records remain in two places and overlap, and the fandom splits in two so that news no longer reaches across. Respondents called this "fragmentation."[^15]
 

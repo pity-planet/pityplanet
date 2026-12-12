@@ -183,7 +183,9 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 > [Question] Why did payout rules change all at once?
 
-The rules by which streaming services pay musicians began to change in several places at once in 2023. Spotify announced new rules in November 2023 and applied them from April 1, 2024. One of them withholds recorded-music royalties from tracks with fewer than 1,000 streams in the past 12 months.[^1][^2] In September 2023 Deezer launched an "artist-centric" model together with Universal Music Group.[^3] In Korea the Ministry of Culture, Sports and Tourism (hereafter the ministry) gave final approval in September 2023 to an amendment of the music royalty collection rules that added per-person settlement, which divides fees user by user, as an option.[^4]
+The rules by which streaming services pay musicians began to change in several places at once in 2023. Spotify announced new rules in November 2023 and applied them from April 1, 2024. One of them withholds recorded-music royalties from tracks with fewer than 1,000 streams in the past 12 months.[^1][^2] In September 2023 Deezer launched an "artist-centric" model together with Universal Music Group.[^3] In Korea the Ministry of Culture, Sports and Tourism (hereafter the ministry) gave final approval in September 2023 to an amendment of the music royalty collection rules* that added per-person settlement, which divides fees user by user, as an option.[^4]
+
+[*] The rules that set how music royalties are collected and divided. Amending them requires approval from the Ministry of Culture, Sports and Tourism.
 
 The three rules look different but answer the same question: whose share is a month of pooled fees?
 
@@ -248,7 +250,9 @@ The studies agree on one thing: the streams of heavy listeners reduce other trac
 
 One is the data. According to the CNM report, the studies that services and societies ran themselves reached different results: Deezer saw money trickling down to lower ranks, Spotify saw back catalogue and international artists rising while independent labels and French artists fell, Sacem, which looked at compositions, saw current top tracks favored, and Merlin saw tracks distributed by major labels favored. The report's diagnosis is that samples, periods, genre classes and treatment of contracts were not disclosed, so the studies cannot be compared.[^8] Another is time and country. In Pedersen's review the recent Finnish and French studies pointed to gains for creators outside the very top, and the earlier Norwegian and Danish studies to gains for the top and middle.[^10]
 
-The last is assumptions. A mathematical study reaches its conclusion inside its model. Alaei and colleagues weighed the interests of platform and artists together and found that pro-rata can be better,[^11] while Bergantiños and Moreno-Ternero set out axioms and came down on the side of UCPS.[^7]
+The last is assumptions. A mathematical study reaches its conclusion inside its model. Alaei and colleagues weighed the interests of platform and artists together and found that pro-rata can be better,[^11] while Bergantiños and Moreno-Ternero set out axioms* and came down on the side of UCPS.[^7]
+
+[*] Basic premises accepted without proof.
 
 Fraud follows the same pattern. Both bodies of work agree that UCPS resists click farms, but the CNM report added that fraud could move to low-activity accounts and family sub-accounts.[^8] So the direction, that lower-ranked musicians gain, mostly overlaps, while the size depends on the service, the country and the year.
 

@@ -653,7 +653,9 @@ In the survey, live performance accounted for 49% of a professional musician's a
 
 Curation is the work of choosing which of an overwhelming number of works to put in front of people. Broadcast producers, critics and foundation staff used to do it; now recommendation algorithms often do. Both studies deal with this shift.
 
-Nieborg of the University of Toronto and Poell of the University of Amsterdam analyze the platformization of cultural production in terms of market structure, governance and infrastructure.[^14] They call the growing dependence of cultural production on a few powerful platforms platform dependence, and the quality of cultural goods that are modular and continually revised according to user data contingency. When a platform suddenly changes its curation or pricing, producers must adapt, and their autonomy and economic sustainability are shaken.
+Nieborg of the University of Toronto and Poell of the University of Amsterdam analyze the platformization of cultural production in terms of market structure, governance* and infrastructure.[^14] They call the growing dependence of cultural production on a few powerful platforms platform dependence, and the quality of cultural goods that are modular and continually revised according to user data contingency. When a platform suddenly changes its curation or pricing, producers must adapt, and their autonomy and economic sustainability are shaken.
+
+[*] The way a platform sets and enforces the rules that apply to its users and producers.
 
 Morris argues that music recommendation algorithms change how cultural mediation works.[^15] He extends the cultural intermediary, a term the French sociologist Bourdieu used for occupations that spread tastes, to algorithmic tools and the companies that run them, calls these infomediaries, and discusses the computational power to read taste through data mining and to build audiences.
 

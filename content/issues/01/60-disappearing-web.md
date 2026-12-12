@@ -178,7 +178,9 @@ The organization has been in court twice. One case concerned books. The Archive 
 
 The other case concerned records. The Archive's Great 78 Project put digital copies of 78 rpm records online. Universal Music and Sony Music sued over 2,749 recordings, and the claim was later widened to 4,142. Statutory damages could have reached $150,000 per recording. On September 15, 2025 the parties told the court they had settled, and the terms were not disclosed. The recordings at issue appear to have been removed from the project.[^8]
 
-In October 2024 came a breach. Authentication data on 31 million users leaked and denial-of-service attacks took the site down. The Wayback Machine returned in read-only mode, and saving of new pages was stopped for the time being.[^9]
+In October 2024 came a breach. Authentication data on 31 million users leaked and denial-of-service attacks* took the site down. The Wayback Machine returned in read-only mode, and saving of new pages was stopped for the time being.[^9]
+
+[*] Attacks that flood a site with connections until it stops working.
 
 The three events are different matters, but they point to one place. The book case left a ruling that the lending was not fair use, the record case ended with the recordings at issue removed from the project, and the breach stopped both reading and new saving of the copies. Risks of law, of contract and of security all reach the servers and finances of a single nonprofit. The web's copies are gathered in one place to this degree, so one place's circumstances become the circumstances of many records.
 
@@ -186,7 +188,9 @@ The three events are different matters, but they point to one place. The book ca
 
 > [Question] How is the web collected in Korea?
 
-In Korea the body charged by law with preserving the web is the National Library of Korea. Article 20-2, paragraph 1 of the Library Act says the library must select online materials of high preservation value that are served in the Republic of Korea, and collect and preserve them.[^10] The library has run this work, called OASIS, since 2004.[^11] According to its guidelines of July 2022, the library takes the domains .kr, .com, .net and .org, picks out those that sit in domestic IP ranges by checking against a list held by the Korea Internet and Security Agency, downloads them every year with a crawler called Heritrix, and stores the result in WARC (Web ARChive), the international standard file format for web captures.[^10] The library's site says it began a pilot of this comprehensive collection in 2016.[^12] Individual sites judged to be of high value and sites about disasters are collected more deeply and more often.[^10]
+In Korea the body charged by law with preserving the web is the National Library of Korea. Article 20-2, paragraph 1 of the Library Act says the library must select online materials of high preservation value that are served in the Republic of Korea, and collect and preserve them.[^10] The library has run this work, called OASIS*, since 2004.[^11] According to its guidelines of July 2022, the library takes the domains .kr, .com, .net and .org, picks out those that sit in domestic IP ranges by checking against a list held by the Korea Internet and Security Agency, downloads them every year with a crawler called Heritrix, and stores the result in WARC (Web ARChive), the international standard file format for web captures.[^10] The library's site says it began a pilot of this comprehensive collection in 2016.[^12] Individual sites judged to be of high value and sites about disasters are collected more deeply and more often.[^10]
+
+[*] The name of the National Library of Korea's work of collecting online materials, and of its system.
 
 Collection runs along three lines. Legal deposit means that the person who publishes something must submit it to the library within 30 days of publication, and among online materials it covers those that have received an international standard number (the International Standard Book Number, ISBN, or the International Standard Serial Number, ISSN).[^10]
 

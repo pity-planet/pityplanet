@@ -475,7 +475,9 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 
 ### 1. The problem
 
-In June 2026 the Reuters Institute for the Study of Journalism (hereafter the Reuters Institute) published its *Digital News Report 2026*, and for the first time social media and video networks became the largest online gateway to news. Across 48 markets and 97,520 respondents, 54% used them for news, ahead of news sites and apps at 51%. Television stood at 52%.[^1] Seventy-seven percent watched online news video every week. The institute's 2025 report had already shown that the share watching news in social video each week rose from 52% in 2020 to 65% in 2025.[^2]
+In June 2026 the Reuters Institute for the Study of Journalism* (hereafter the Reuters Institute) published its *Digital News Report 2026*, and for the first time social media and video networks became the largest online gateway to news. Across 48 markets and 97,520 respondents, 54% used them for news, ahead of news sites and apps at 51%. Television stood at 52%.[^1] Seventy-seven percent watched online news video every week. The institute's 2025 report had already shown that the share watching news in social video each week rose from 52% in 2020 to 65% in 2025.[^2]
+
+[*] A journalism research institute at the University of Oxford that publishes a country-by-country survey of digital news use every year.
 
 Korea follows the same line. In the *2025 Content Usage Survey* of the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency (hereafter KOCCA), which interviewed 6,554 people aged 10 and over, 58.6% said they watched short-form video, and YouTube Shorts was the platform named most often, at 93.4%.[^3][^4] In this article short-form video means vertical video of about a minute or less.
 
@@ -503,7 +505,9 @@ Chapter II sets out concepts and Chapter III the state of use. Chapters IV to VI
 
 This is a literature study. Its frame draws on three bodies of work: humanities and social science research on memes and TikTok's culture of imitation,[^7][^8][^9] audit studies that probe recommendation algorithms with fake accounts,[^10][^11][^12] and studies that model meme lifespans and collective attention with data.[^13][^14][^15]
 
-The empirical material is official statistics, institutional reports, platforms' public documents, and press coverage of government and National Assembly records. Use comes from the Reuters Institute, the Pew Research Center and KOCCA; regulation comes from the Commission's press release and reports on Korean government and parliamentary announcements. Where a figure reached us only through press coverage, the note names the outlet.
+The empirical material is official statistics, institutional reports, platforms' public documents, and press coverage of government and National Assembly records. Use comes from the Reuters Institute, the Pew Research Center* and KOCCA; regulation comes from the Commission's press release and reports on Korean government and parliamentary announcements. Where a figure reached us only through press coverage, the note names the outlet.
+
+[*] A US nonprofit that conducts opinion polls and social research.
 
 The design has limits. Platforms do not release their viewing and recommendation logs, so how recommendation works is read through audit studies that observe from outside with created accounts. Definitions of short-form video and survey wording differ between institutions, so figures cannot be set side by side directly. Much of the academic work on TikTok studies US and English-language users and does not carry over to Korea without care. Where few studies measure a thing inside TikTok itself, as with meme lifespans, the article borrows the structure from research on Reddit and Twitter and says so in the text.
 
@@ -513,7 +517,9 @@ The design has limits. Platforms do not release their viewing and recommendation
 
 ### 1. Memes
 
-To answer the opening question, we first need the concepts that earlier research has used for memes, short video and feeds. Richard Dawkins coined "meme" in *The Selfish Gene* in 1976. Just as genes copy from body to body, he argued, a tune, a catchphrase or a way of dressing copies from mind to mind, and the unit deserved a name.[^16] The word later found a new use online. Limor Shifman proposed treating a digital meme as a group of similar variants, not a single video or picture, and offered a way to analyse the members of such a group along three dimensions: content, form and stance.[^7] Content is what is said, form is how it is made, and stance is the distance its maker keeps from the content. On this view whether a clip is a meme depends on its relation to the other clips made after it.
+To answer the opening question, we first need the concepts that earlier research has used for memes, short video and feeds. Richard Dawkins coined "meme" in *The Selfish Gene* in 1976. Just as genes copy from body to body, he argued, a tune, a catchphrase or a way of dressing copies from mind to mind, and the unit deserved a name.[^16] The word later found a new use online. Limor Shifman* proposed treating a digital meme as a group of similar variants, not a single video or picture, and offered a way to analyse the members of such a group along three dimensions: content, form and stance.[^7] Content is what is said, form is how it is made, and stance is the distance its maker keeps from the content. On this view whether a clip is a meme depends on its relation to the other clips made after it.
+
+[*] A media researcher at the Hebrew University of Jerusalem, known for her work on digital memes.
 
 <aside class="term"><b>Meme</b> A unit of culture that people copy, alter and pass on. It refers less to one video than to the stream of variants that resemble it: a challenge dance, a sound that catches on, a caption template in which only the words change.</aside>
 
@@ -523,7 +529,9 @@ Short-form video is video of under a minute.[^17] In a 2025 paper on the Korean 
 
 Korean scholarship has already linked short-form video and memes. Jo Se-Jin and Han Hye-Won defined short-form video in a 2024 paper as video that becomes a digital meme through imitating, copying and altering an original, and analysed hashtags as a self-production system that drives the process.[^18] A challenge is a format built to push that imitation. Someone sets a movement, caption or sound, and users film it again with their own faces and places.
 
-Diana Zulli and David James Zulli took the idea further. They argued that TikTok is designed to encourage imitation and replication in its sign-up and default pages, its icons and editing features, and its norms for making videos, and they called the resulting form of connection "imitation publics."[^8] An imitation public gathers through copying the same form, whereas a classic public gathers by exchanging views. This is the central concept of the article.
+Diana Zulli* and David James Zulli took the idea further. They argued that TikTok is designed to encourage imitation and replication in its sign-up and default pages, its icons and editing features, and its norms for making videos, and they called the resulting form of connection "imitation publics."[^8] An imitation public gathers through copying the same form, whereas a classic public gathers by exchanging views. This is the central concept of the article.
+
+[*] Both are US communication researchers.
 
 ### 3. The recommendation feed
 

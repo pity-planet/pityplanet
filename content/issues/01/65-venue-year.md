@@ -153,7 +153,11 @@ This issue's study, "The Korean Arts Market, 2025–2026," reports that Gwangju'
 
 > [Question] Who filled the stage?
 
-Of the 249 programs, rentals were 138 (55.4%), the municipal ensembles 78 (31.3%) and the venue's planned programs 33 (13.3%). The ensembles' 78 include 29 outreach performances in hospital lobbies and parks. Without them, the 218 stagings inside the main and small halls were 63.3% rentals, 22.5% ensemble programs and 14.2% planned programs (Figure 1). In the main hall, with 1,517 seats, 54 of 85 programs were rentals, and in the small hall, with 464 seats, 84 of 133.[^2]
+Of the 249 programs, rentals* were 138 (55.4%), the municipal ensembles** 78 (31.3%) and the venue's planned programs 33 (13.3%). The ensembles' 78 include 29 outreach performances in hospital lobbies and parks. Without them, the 218 stagings inside the main and small halls were 63.3% rentals, 22.5% ensemble programs and 14.2% planned programs (Figure 1). In the main hall, with 1,517 seats, 54 of 85 programs were rentals, and in the small hall, with 464 seats, 84 of 133.[^2]
+
+[*] Renting the venue to performers.
+
+[**] Resident ensembles run by the city.
 
 <figure class="chart" id="fig1">
 <figcaption><b>Figure 1</b> Share of the 218 stagings in the main and small halls, by category (%)</figcaption>
