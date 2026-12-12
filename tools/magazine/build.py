@@ -112,11 +112,34 @@ def glue(h):
     return re.sub(r'(<(?:p|li)(?: [^>]*)?>)(.*?)(</(?:p|li)>)', runt, h, flags=re.S)
 
 
+def space_cards(h):
+    """A term box that sits right after a figure, table, quote or another box moves below the next paragraph."""
+    card = r'(?:</figure>|</table></div>|</blockquote>|</aside>|<p class="src">.*?</p>)'
+    for _ in range(4):
+        h2 = re.sub(r'(' + card + r')\s*(<aside class="term">.*?</aside>)\s*(<p>.*?</p>)', r'\1\n\3\n\2', h, flags=re.S)
+        if h2 == h: break
+        h = h2
+    return h
+
+
+def major_chapters(h):
+    """Chapter-card rhythm: a full card only where the reading changes gear. The longest half of the chapters get one,
+    never chapter 1 (the opener has just been read) and never the closing chapter of 2 short paragraphs or less."""
+    parts = re.split(r'<h2>(.*?)</h2>', h)
+    lens = {}
+    for k in range(1, len(parts), 2):
+        rm = re.match(r'([\u2160-\u216B])\.', re.sub('<[^>]+>', '', parts[k]).strip())
+        if rm: lens[ord(rm.group(1)) - 0x215F] = len(re.sub(r'<[^>]+>|\s', '', parts[k + 1]))
+    cand = sorted((n for n in lens if n != 1), key=lambda n: -lens[n])
+    return set(cand[:max(1, len(lens) // 2)])
+
+
 def md(text, num):
     h = glue(markdown.markdown(text, extensions=['sane_lists','tables']))
     # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
     roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
     cnt = [0]
+    major = major_chapters(h)
     heads = re.findall(r'<h2>(.*?)</h2>', h)
     total = len(re.findall(r'<h2>[\u2160-\u216B]\.', h)) if roman else sum(1 for x in heads if not NOCARD.match(re.sub('<[^>]+>', '', x).strip()))
     def _ch(m):
@@ -130,9 +153,12 @@ def md(text, num):
             return m.group(0)
         else:
             cnt[0] += 1; n = cnt[0]
+        if roman and n not in major:  # small turn: numeral and title only, no card
+            return f'<h2 class="ch compact"><span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
         return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, plain)}<span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
     h = re.sub(r'<h2>(.*?)</h2>', _ch, h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
+    h = space_cards(h)
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
 

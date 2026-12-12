@@ -40,6 +40,7 @@ def article_chapters(a):
     # numbers are atomic: justification may not open gaps between their digits
     h = re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
+    h = B.space_cards(h)
     h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
     # images: use the full-resolution original from content/print-originals/<issue>/ when present,
     # otherwise the web file that sits next to the issue's markdown
@@ -143,12 +144,15 @@ def build_html(iss, pages):
 """
         sect = ''
         nrom = sum(1 for c in chs if c['roman'])
+        major = B.major_chapters(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])) if not os.environ.get('WW_ALLCARDS') else set(range(1, 13))
+        order = sorted(major)
         for k, c in enumerate(chs, 1):
             num_html = f'<span class="num">{c["roman"]}</span>' if c['roman'] else ''
             lab = f'{c["label"]} / {nrom:02d}' if c['roman'] else c['label']
-            strip = ascii_slice(a, c['n'], nrom, i) if c['roman'] else ''
+            big = c['roman'] and c['n'] in major
+            strip = ascii_slice(a, order.index(c['n']) + 1, len(order), i) if big else ''
             brk = ' brk' if (i, k) in BRK else ''
-            sect += f"""<h2 class="ch{'' if c['roman'] else ' plain'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{esc(c["name"])}</span>{strip}</h2>{c["html"]}"""
+            sect += f"""<h2 class="ch{'' if c['roman'] else ' plain'}{'' if big or not c['roman'] else ' compact'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{c["name"]}</span>{strip}</h2>{c["html"]}"""
         sect = sect.replace('<blockquote>', '<blockquote class="wide">', 1)  # one excerpt per article runs across both columns
         sect = f'<section class="abody" style="page:a{i}">{sect}<span class="mk">ENDART{i:02d}</span></section>'
         ql = re.search(r'<blockquote[^>]*>(.*?)</blockquote>', sect, re.S)
@@ -171,7 +175,7 @@ def build_html(iss, pages):
         if i in FILL:  # article would end on an even page: its drawing, whole, closes it on the odd page
             endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p>{ascii_print(104, 60, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}<p class="acap">{esc(ctx['cap'](a['slug']))}</p></div></section>"""
         units[i] = dict(html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
-        rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{esc(c["name"])}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
+        rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{c["name"]}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
         toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
 
     # ---- front matter (flat plan pages 1-12)

@@ -142,7 +142,7 @@ def spread_visual(slug, a, i, side, ctx):
                     '한국콘텐츠진흥원 조사, 보도 인용.</div>')
         return ('<svg style="left:0;top:0;width:216mm;height:281mm" viewBox="0 0 216 281"><line x1="0" y1="150" x2="64" y2="190" '
                 'stroke="#FF3D00" stroke-width="2.4"/><path d="M56 191 L70 194 L61 182 Z" fill="#FF3D00"/></svg>'
-                '<div class="big" style="left:72mm;top:184mm;font-size:96mm">15.4</div>'
+                '<div class="big" style="left:70mm;top:186mm;font-size:62mm">15.4</div>'
                 '<div class="ds-cap" style="left:74mm;top:176mm;font:700 11pt Px">2024</div>')
     if side == 'R':
         return ''
@@ -152,7 +152,7 @@ def spread_visual(slug, a, i, side, ctx):
                 f'<div class="orng" style="left:8mm;top:18mm;width:200mm">{ctx["ascii"](a, a["slug"], 60, 42, 3)}</div>'
                 f'<div class="ds-cap" style="left:15mm;bottom:15mm;color:{PAPER}">{esc(ctx["cap"](a["slug"]))}</div>')
     if slug == 'grammar-ai-creation':
-        names = [c['name'] for c in ctx['chs'](a) if c['roman']]
+        names = [re.sub('<[^>]+>', '', c['name']) for c in ctx['chs'](a) if c['roman']]
         cols = ''.join(f'<div class="vert" style="right:{18 + k * 17}mm;top:22mm;{"color:" + PAPER if k % 2 else ""}">{esc(n)}</div>' for k, n in enumerate(names[:10]))
         return f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>{cols}'
     if slug == 'ai-era-institutions':
@@ -207,4 +207,14 @@ CSS += r'''
    justification stays word-spaced (production rule); the wider measure keeps the gaps small */
 .abody{column-gap:7mm;word-break:keep-all;line-break:strict}
 .abody p,.abody li{font-size:8.9pt;letter-spacing:-.015em}
+'''
+CSS += r'''
+/* card rhythm: small chapter turns get a compact head, no strip, less air */
+.abody h2.ch.compact{display:block;min-height:0;margin:7mm 0 3mm;padding:2mm 0 0;border-top:.6pt solid #000;background:none;color:#000;column-span:none;break-after:avoid}
+.abody h2.ch.compact .cl{display:none}
+.abody h2.ch.compact .num{display:inline;width:auto;height:auto;margin:0 3mm 0 0;padding:0;background:none;color:#FF3D00;font:700 18pt/1 Px}
+.abody h2.ch.compact .cht{display:inline;font:700 15pt/1.3 Px}
+/* term box: low, inside the column, a thin orange rule instead of a box */
+aside.term{margin:2.4mm 0 3mm;padding:0 0 0 3mm;border:0;border-left:1.2pt solid #FF3D00;font:8.2pt/1.6 Mj}
+aside.term b{display:inline;font:700 8pt Px;margin:0 2mm 0 0}
 '''
