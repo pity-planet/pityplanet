@@ -65,7 +65,7 @@ date: 2026-12-12
 
 ### 1. 분류의 성격
 
-프랑스어권에서는 예술의 역사를 설명할 때 ‘제7예술(Septième art)’이라는 표현을 자주 사용한다. 이는 영화를 가리킨다. 영화가 단순한 기술적 오락이나 기록 수단이 아니라 독자적인 예술 형식이라는 사실을 주장하기 위해 만들어진 명칭이다.
+프랑스어권에서는 예술의 역사를 설명할 때 ‘제7예술(Septième art)’이라는 표현을 자주 사용한다. 이는 영화를 가리킨다. 영화가 독자적인 예술 형식임을 주장하려고 만든 명칭이다.
 
 이 표현의 역사에는 이탈리아 출신의 영화 이론가 리치오토 카누도(Ricciotto Canudo)가 있다. 그는 1911년 「영화라는 여섯 번째 예술의 탄생」이라는 글을 발표했고, 이후 영화가 공간예술과 시간예술을 결합하는 종합예술이라는 관점을 발전시켰다. 1923년에는 「제7예술 선언」을 발표하며 영화의 예술적 지위를 주장했다. 그의 생각은 1923년 「일곱 예술 선언」으로 정리되었다.[^4]
 
@@ -90,7 +90,7 @@ date: 2026-12-12
 
 다만 이 분류를 프랑스 정부가 법률이나 제도로 확정한 공식 분류라고 이해해서는 안 된다. 프랑스 리옹시립도서관의 지식 안내 서비스인 ‘Guichet du Savoir’는 예술 분류의 역사적 변화를 설명하면서, 제9예술까지는 비교적 널리 통용되지만 제10예술은 합의가 없었다고 밝힌다. 사진을 제8예술로 따로 분류하는 방식과 라디오·텔레비전·사진을 미디어예술로 묶는 방식도 함께 존재한다.[^5]
 
-따라서 이 글에서 사용하는 열 가지 예술은 고정된 예술의 위계가 아니라, 서로 다른 매체가 독자적인 표현 언어를 형성해 온 과정을 비교하기 위한 분석 틀이다.
+따라서 이 글의 열 가지 예술은 서로 다른 매체가 독자적인 표현 언어를 만들어 온 과정을 견주는 분석 틀로 쓰이며, 예술 사이의 위계는 전제하지 않는다.
 
 이 분류에서 중요한 것은 열 가지 예술의 순서가 아니다. 각각의 예술이 기존의 표현 수단으로는 충분히 다루기 어려웠던 경험을 어떻게 새로운 형식으로 조직했는가 하는 점이다.
 
@@ -140,13 +140,13 @@ date: 2026-12-12
 
 #### 1. 르 코르뷔지에
 
-프랑스 건축을 이야기할 때 르 코르뷔지에(Le Corbusier)를 빼놓을 수 없다. 그는 건축을 장식과 양식의 문제가 아니라 공간과 구조를 조직하는 문제로 전환했다.
+프랑스 건축을 이야기할 때 르 코르뷔지에(Le Corbusier)를 빼놓을 수 없다. 그는 건축을 공간과 구조를 조직하는 문제로 보았고 장식과 양식은 그 뒤로 밀어 냈다.
 
 그의 근대 건축 원칙은 기둥으로 바닥을 들어 올리는 필로티, 자유로운 평면, 자유로운 입면, 수평창, 옥상정원 등으로 요약된다. 이 요소들은 단순한 디자인 취향이 아니었다. 철근콘크리트 구조를 활용해 벽과 구조체의 역할을 분리하고, 건축의 내부 공간을 새로운 방식으로 구성하려는 시도였다.
 
 빌라 사보아는 이러한 문법을 보여주는 대표적인 사례다. 건물은 전통적인 주택의 외형을 벗어나 하나의 기계처럼 구성된다. 내부의 동선은 경사로와 계단으로 이어지고, 창과 벽은 자연광과 주변 풍경을 선택적으로 끌어들인다.
 
-르 코르뷔지에의 영향은 근대 건축 전반에 걸쳐 나타났다. 그러나 그의 문법이 세계적으로 확산되면서 지역의 기후와 생활 방식, 문화적 맥락을 무시한 국제주의 양식으로 반복되기도 했다. 새로운 문법이 보편적 규칙이 되는 순간, 그것이 처음에 비판했던 관습을 다시 만들어낼 수 있다는 사례다.
+르 코르뷔지에의 영향은 근대 건축 전반에 걸쳐 나타났다. 그러나 그의 문법이 세계적으로 확산되면서 지역의 기후와 생활 방식, 문화적 맥락을 무시한 국제주의 양식, 곧 장식을 걷어 낸 상자형 건물을 어디에나 짓는 표준으로 반복되기도 했다. 새로운 문법이 보편적 규칙이 되는 순간, 그것이 처음에 비판했던 관습을 다시 만들어낼 수 있다는 사례다.
 
 #### 2. 라카통과 바살
 
@@ -196,11 +196,11 @@ date: 2026-12-12
 
 #### 1. 마르셀 뒤샹
 
-마르셀 뒤샹(Marcel Duchamp)의 레디메이드는 조각의 문법을 근본적으로 흔들었다.
+마르셀 뒤샹(Marcel Duchamp)의 레디메이드는 조각의 문법을 근본적으로 흔들었다. 레디메이드는 공장에서 만든 기성품을 거의 손대지 않고 작품으로 내놓는 방식을 가리킨다.
 
 그는 직접 형태를 깎거나 주조하는 대신, 이미 만들어진 사물을 예술의 맥락으로 옮겼다. 1917년 발표한 《샘(Fountain)》은 변기라는 산업제품을 전시장에 놓음으로써 예술작품의 조건이 무엇인지 질문했다.
 
-뒤샹의 작업은 조각을 제작 기술이나 재료의 문제에서 선택과 맥락의 문제로 확장했다. 작품의 형태가 아니라 어떤 사물을 어떤 조건에서 예술로 제시하는가가 중요해졌다.
+뒤샹의 작업은 조각을 제작 기술이나 재료의 문제에서 선택과 맥락의 문제로 확장했다. 이제 중요한 것은 어떤 사물을 어떤 조건에서 예술로 내놓는가였다.
 
 이후 개념미술과 설치미술은 이러한 질문을 다양한 방식으로 이어받았다.
 
@@ -218,7 +218,7 @@ date: 2026-12-12
 
 그녀의 작업은 하나의 완성된 조각을 전시하는 방식과 다르다. 사물들이 서로 영향을 주고받으며 변화하는 시스템을 구성한다. 중력과 전기, 공기와 소리 같은 물리적 조건이 작품의 일부가 된다.
 
-이러한 작업에서 조각은 고정된 형태가 아니라 시간에 따라 달라지는 사건이다. 조각의 문법이 물질의 형태를 넘어 물질 사이의 관계와 작동 방식으로 이동한 것이다.
+이러한 작업에서 조각은 시간에 따라 달라지는 사건이다. 문법의 무게가 물질의 형태에서 물질 사이의 관계와 작동 방식으로 옮겨 갔다.
 
 #### 4. 한국의 권오상
 
@@ -253,7 +253,7 @@ date: 2026-12-12
 
 폴 세잔(Paul Cézanne)은 회화에서 사물을 하나의 고정된 시점으로 재현하는 방식에 의문을 제기했다.
 
-그의 정물화에서는 테이블의 모서리와 접시, 과일의 형태가 현실적인 원근법과 완전히 일치하지 않는다. 사물은 여러 시점에서 관찰된 듯한 형태로 화면에 배치된다. 그래서 회화는 현실을 그대로 옮기는 창이 아니라, 세계를 인식하고 구성하는 방식이 된다.
+그의 정물화에서는 테이블의 모서리와 접시, 과일의 형태가 현실적인 원근법과 완전히 일치하지 않는다. 사물은 여러 시점에서 관찰된 듯한 형태로 화면에 배치된다. 그래서 그림은 현실을 내다보는 창에서 세계를 인식하고 구성하는 방식으로 바뀐다.
 
 <figure class="chart pic" id="fig1">
 <figcaption><b>그림 1</b> 폴 세잔, 《사과 바구니》(1893년경), 캔버스에 유채, 65×80cm, 시카고미술관 소장.</figcaption>
@@ -269,7 +269,7 @@ date: 2026-12-12
 
 그의 사진 콜라주 작업은 여러 장의 사진을 이어 붙여 하나의 장면을 구성한다. 사진은 일반적으로 한순간의 시점을 고정하지만, 여러 장의 사진을 결합하면 시간과 시점이 중첩된 이미지가 만들어진다.
 
-호크니의 작업은 사진이 객관적인 기록이라는 믿음에 질문을 던진다. 사진은 현실을 있는 그대로 보여주는 것이 아니라, 촬영자가 선택한 시점과 시간의 조합이라는 점을 드러낸다.
+호크니의 작업은 사진이 객관적인 기록이라는 믿음에 질문을 던진다. 사진은 촬영자가 고른 시점과 시간을 조합한 결과라는 점이 드러난다.
 
 #### 3. 일본의 니시무라 유
 
@@ -323,13 +323,13 @@ date: 2026-12-12
 
 #### 2. 브라이언 이노
 
-영국의 브라이언 이노(Brian Eno)는 앰비언트 음악으로 음악의 기능과 청취 방식을 바꾸었다.
+영국의 브라이언 이노(Brian Eno)는 앰비언트 음악으로 음악의 기능과 청취 방식을 바꾸었다. 앰비언트 음악은 집중해서 듣지 않아도 공간에 스며드는 음악을 가리킨다.
 
 그는 음악이 반드시 청자의 주의를 집중시키고 감정의 흐름을 이끌어야 한다는 전통적인 관념에서 벗어났다. 음악이 공간의 일부가 되어도 좋고, 청자가 집중해서 듣지 않아도 성립할 수 있다고 보았다.
 
 《Music for Airports》(1978)는 이러한 접근을 보여주는 대표적인 작품이다. 이노는 음반 해설문에서 앰비언트 음악이 흥미로운 만큼 무시할 수도 있어야 한다고 썼다.[^24] 짧은 음형과 반복되는 소리, 서로 다른 길이의 패턴이 결합하면서 음악은 일정한 시작과 끝을 가진 서사보다 환경에 가까운 상태를 만든다.
 
-이노의 문법은 음악을 선형적인 시간의 흐름에서 해방시킨 데 있다. 음악은 반드시 앞에서 뒤로 진행하는 것이 아니라, 청자가 어느 순간에 들어와도 경험할 수 있는 환경이 된다.
+이노의 문법은 음악을 선형적인 시간의 흐름에서 해방시킨 데 있다. 앞에서 뒤로 흘러가는 서사 대신, 청자가 어느 순간에 들어와도 경험할 수 있는 환경이 된다.
 
 #### 3. 일본의 이케다 료지
 
@@ -343,7 +343,7 @@ date: 2026-12-12
 
 한국의 작곡가이자 사운드 아티스트 권병준은 음악과 연극, 미디어아트의 경계를 넘나든다. 그는 전자악기와 공간음향, 로봇 등을 활용해 소리가 발생하는 조건 자체를 작품으로 만든다.
 
-권병준은 네덜란드 STEIM에서 전자악기 개발을 연구했으며, 귀국 후 음악과 연극, 미술을 결합한 뉴미디어 공연과 앰비소닉(Ambisonics) 기반의 사운드 설치작업을 선보였다. 2023년에는 로봇을 활용한 작업으로 한국미술가상을 수상했다. 2025년 아이치 트리엔날레에서는 관객이 헤드폰을 착용하고 공간을 걸으며 가상적인 소리의 세계를 경험하는 설치작품을 선보였다.[^25]
+권병준은 네덜란드 STEIM에서 전자악기 개발을 연구했으며, 귀국 후 음악과 연극, 미술을 결합한 뉴미디어 공연과 소리를 사방에서 입체로 재생하는 앰비소닉(Ambisonics) 기반의 사운드 설치작업을 선보였다. 2023년에는 로봇을 활용한 작업으로 한국미술가상을 수상했다. 2025년 아이치 트리엔날레에서는 관객이 헤드폰을 착용하고 공간을 걸으며 가상적인 소리의 세계를 경험하는 설치작품을 선보였다.[^25]
 
 이 작업에서 음악은 더 이상 무대 위에서 연주되는 소리에 머물지 않는다. 관객의 이동과 공간의 구조가 음악적 경험을 구성한다.
 
@@ -353,7 +353,7 @@ date: 2026-12-12
 
 홀리 허든(Holly Herndon)은 인공지능과 음성 합성, 전자음악을 결합해 인간의 목소리와 기술의 관계를 탐구한다. 그녀의 작업은 AI를 단순한 음악 제작 도구로 사용하는 데서 나아가, 목소리와 저작권, 집단적 창작의 조건을 질문한다. 2021년에 내놓은 Holly+는 자신의 목소리 모델을 공동체가 관리하는 협동조합 방식의 실험으로, 허든은 목소리가 본래 모방과 언어로 배우는 공동의 것이라고 주장했다.[^26]
 
-이러한 작업은 음악의 문법이 악기나 음계의 문제가 아니라 소리의 생산과 소유, 청취 방식의 문제로 확장되고 있음을 보여준다.
+이러한 작업에서 음악의 문법은 악기와 음계를 넘어 소리를 만들고 소유하고 듣는 방식으로 넓어진다.
 
 #### 6. 제작 방식이 먼저인 음악가들
 
@@ -388,7 +388,7 @@ date: 2026-12-12
 
 그의 작품에서 중요한 사건은 종종 직접 설명되지 않는다. 인물의 대화와 사소한 행동, 일상적인 사물 사이에 놓인 긴장이 이야기를 구성한다. 독자는 작품에 명시되지 않은 관계와 감정을 스스로 읽어내야 한다.
 
-카버의 문법은 무엇을 말할 것인가보다 무엇을 말하지 않을 것인가에 있다. 생략은 정보의 부족이 아니라 의미를 발생시키는 적극적인 장치다.
+카버의 문법은 무엇을 말할 것인가보다 무엇을 말하지 않을 것인가에 있다. 생략은 독자가 의미를 만들어 내게 하는 장치로 쓰인다.
 
 #### 3. 프랑스의 우엘벡과 에두아르 루이
 
@@ -410,7 +410,7 @@ date: 2026-12-12
 
 한국문학에서는 장르적 관습과 서사 구조를 변형하는 작가들이 꾸준히 등장해 왔다.
 
-김보영은 과학소설의 장르적 틀을 활용하면서 인간과 비인간, 시간과 인식의 문제를 탐구한다. 그의 작품에서 과학적 설정은 단순한 배경이 아니라 세계를 바라보는 관점을 바꾸는 장치다.
+김보영은 과학소설의 장르적 틀을 활용하면서 인간과 비인간, 시간과 인식의 문제를 탐구한다. 그의 작품에서 과학적 설정은 배경에 머물지 않고 세계를 보는 관점을 바꾼다.
 
 배수아는 문장과 서사의 연결을 불안정하게 만들며 기억과 정체성, 현실과 환상의 경계를 탐색한다. 황정은은 일상적인 언어와 인물의 관계로 사회적 폭력과 불안을 드러낸다.
 
@@ -440,9 +440,9 @@ date: 2026-12-12
 
 독일의 안무가 피나 바우슈(Pina Bausch)는 현대무용의 문법을 크게 변화시킨 인물이다. 바우슈는 사람들이 어떻게 움직이는지보다 무엇이 그들을 움직이게 하는지에 관심이 있다고 말한 것으로 널리 인용된다.[^31]
 
-그녀의 탄츠테아터(Tanztheater)는 춤과 연극의 경계를 허문다. 무용수는 아름다운 동작을 수행하는 신체에 머물지 않는다. 말하고, 걷고, 넘어지고, 반복하고, 서로를 바라보는 행위가 안무의 일부가 된다.
+그녀의 탄츠테아터(Tanztheater, 독일어로 무용극)는 춤과 연극의 경계를 허문다. 무용수는 아름다운 동작을 수행하는 신체에 머물지 않는다. 말하고, 걷고, 넘어지고, 반복하고, 서로를 바라보는 행위가 안무의 일부가 된다.
 
-바우슈의 작품에서 반복은 단순한 동작의 재현이 아니다. 같은 행동이 계속될수록 인물 사이의 권력관계와 감정의 변화가 드러난다. 무대는 이야기를 설명하는 장소가 아니라 관계가 발생하는 공간이 된다.
+바우슈의 작품에서 반복은 단순한 동작의 재현이 아니다. 같은 행동이 계속될수록 인물 사이의 권력관계와 감정의 변화가 드러난다. 무대는 이야기를 설명하는 곳에서 관계가 생기는 곳으로 바뀐다.
 
 #### 2. 프랑스의 지젤 비엔
 
@@ -487,7 +487,7 @@ date: 2026-12-12
 
 #### 1. 세르게이 에이젠슈테인
 
-세르게이 에이젠슈테인(Sergei Eisenstein)은 몽타주 이론에서 영화의 의미가 개별 장면 자체가 아니라 장면 사이의 충돌에서 발생한다고 보았다. 이 생각은 논문 모음 『영화 형식』(Film Form, 1949년 영어판)에 정리되어 있다.[^37]
+세르게이 에이젠슈테인(Sergei Eisenstein)은 몽타주, 곧 따로 찍은 장면을 이어 붙여 새 의미를 만드는 편집 방식을 이론으로 세우며 영화의 의미가 개별 장면 자체가 아니라 장면 사이의 충돌에서 발생한다고 보았다. 이 생각은 논문 모음 『영화 형식』(Film Form, 1949년 영어판)에 정리되어 있다.[^37]
 
 그의 몽타주 이론에서 편집은 단순히 장면을 연결하는 기술이 아니다. 서로 다른 이미지가 충돌하면서 새로운 의미가 만들어지는 과정이다.
 
@@ -503,7 +503,7 @@ date: 2026-12-12
 
 프랑스 누벨바그의 대표적인 감독 장뤽 고다르(Jean-Luc Godard)는 영화의 연속성과 자연스러운 편집에 의문을 제기했다. 고다르가 연속 편집에서 왜 벗어났는지는 연구자마다 설명이 갈린다.[^38]
 
-《네 멋대로 해라(À bout de souffle)》(1960)의 점프컷은 장면의 연속성을 의도적으로 끊는다. 인물의 움직임과 시간의 흐름이 매끄럽게 연결되지 않으면서 관객은 영화가 현실을 자연스럽게 재현한다는 믿음을 다시 생각하게 된다.
+《네 멋대로 해라(À bout de souffle)》(1960)의 점프컷, 곧 같은 인물을 찍은 두 장면을 시간을 건너뛰어 곧바로 잇는 편집은 장면의 연속성을 의도적으로 끊는다. 인물의 움직임과 시간의 흐름이 매끄럽게 연결되지 않으면서 관객은 영화가 현실을 자연스럽게 재현한다는 믿음을 다시 생각하게 된다.
 
 고다르의 문법은 영화가 자신의 제작 방식과 표현 규칙을 작품 안에서 드러낼 수 있다는 가능성을 보여줬다.
 
@@ -513,7 +513,7 @@ date: 2026-12-12
 
 《퍼펙트 블루》에서는 현실과 환상, 촬영된 영상과 실제 사건의 경계가 계속 흔들린다. 장면과 장면이 자연스럽게 이어지는 것처럼 보이지만, 어느 순간 관객은 자신이 보고 있는 것이 현실인지 영상 속 장면인지 확신할 수 없게 된다.
 
-《파프리카》에서는 꿈과 현실의 이미지가 끊임없이 전환된다. 이 전환은 단순한 시각적 효과가 아니라 인물의 심리와 세계의 불안정성을 표현하는 서사적 장치다.
+《파프리카》에서는 꿈과 현실의 이미지가 끊임없이 전환된다. 이 전환은 시각 효과에 그치지 않고 인물의 심리와 세계의 불안정성을 전한다.
 
 사토시 곤의 문법은 편집을 시간의 연결 수단에서 관객의 인식 자체를 조작하는 장치로 확장했다.
 
@@ -535,7 +535,7 @@ date: 2026-12-12
 
 홍상수의 문법은 극적인 사건을 많이 배치하는 데 있지 않다. 사소한 행동과 대화의 차이로 관계의 구조를 드러내는 데 있다.
 
-박찬욱은 정교한 화면 구성과 색채, 미장센, 편집으로 장르적 긴장과 감각적 쾌감을 만든다. 칸 영화제는 그의 영화를 서사와 스타일, 도덕적 태도에서 대담한 특징을 보이는 작품으로 설명한다.[^42]
+박찬욱은 정교한 화면 구성과 색채, 미장센(화면 안에 무엇을 어떻게 놓는가), 편집으로 장르적 긴장과 감각적 쾌감을 만든다. 칸 영화제는 그의 영화를 서사와 스타일, 도덕적 태도에서 대담한 특징을 보이는 작품으로 설명한다.[^42]
 
 #### 6. 신예 허가영과 디에고 세스페데스
 
@@ -553,13 +553,13 @@ date: 2026-12-12
 
 미디어예술은 라디오와 텔레비전, 사진, 전자매체를 비롯해 디지털 기술을 활용하는 다양한 예술적 실천을 포함한다. 프랑스 문화부의 예술사 자료는 디지털예술을 컴퓨터 언어의 특성을 활용하는 다양한 창작 영역으로 설명한다. 동시에 그 범위가 명확히 고정되어 있지 않으며, 예술과 과학, 기술이 결합하는 과정에서 계속 변화한다고 밝힌다.[^45]
 
-미디어예술의 중요한 특징은 매체가 단순한 전달 수단이 아니라 작품의 일부가 된다는 점이다.
+미디어예술의 중요한 특징은 매체가 전달 수단을 넘어 작품의 일부가 된다는 점이다.
 
 #### 1. 니콜라스 쇠페르
 
 프랑스의 니콜라스 쇠페르(Nicolas Schöffer)는 1956년 사이버네틱 조각 《CYSP 1》을 제작했다.
 
-이 작품은 빛과 소리, 환경의 변화에 반응하는 움직이는 조각이다. 조각은 고정된 형태가 아니라 주변 환경과 상호작용하는 시스템으로 구성된다.
+이 작품은 빛과 소리, 환경의 변화에 반응하는 움직이는 조각이다. 이 조각은 고정된 형태 대신 주변 환경과 주고받는 시스템으로 짜여 있다.
 
 프랑스 문화부의 디지털예술 연표는 《CYSP 1》을 초기 인터랙티브 전자조각의 중요한 사례로 소개한다.[^45]
 
@@ -614,7 +614,7 @@ date: 2026-12-12
 
 만화는 그림과 글을 결합한 예술이지만, 두 요소를 단순히 나란히 놓는 형식은 아니다. 만화는 칸과 칸 사이의 공백, 페이지의 구성, 말풍선과 시선, 독자의 읽는 속도로 독자적인 문법을 만든다.
 
-프랑스어권에서 만화는 ‘제9예술(Neuvième art)’로 불린다. 이 명칭은 만화가 단순한 대중오락이 아니라 독자적인 예술 언어를 갖춘 매체라는 인식과 연결된다.
+프랑스어권에서 만화는 ‘제9예술(Neuvième art)’로 불린다. 이 명칭은 만화가 대중오락을 넘어 독자적인 예술 언어를 갖춘 매체라는 인식과 연결된다.
 
 프랑스 문화부의 만화 역사 자료는 19세기 로돌프 퇴프퍼(Rodolphe Töpffer)의 연속 그림과 서사 실험에서 만화의 초기 역사를 찾는다. 1845년 퇴프퍼가 발표한 《생리학적 연구(Essai de physiognomonie)》는 그래픽 서사의 표현 방식을 다룬 초기 저작으로 소개된다.[^50]
 
@@ -628,7 +628,7 @@ date: 2026-12-12
 
 미국의 만화가 윌 아이스너(Will Eisner)는 만화를 ‘순차예술(Sequential Art)’로 설명했다. ‘순차예술’이라는 말은 1985년 책 『Comics and Sequential Art』에서 나왔고, 아이스너는 칸을 연속된 동작의 한 토막을 붙잡는 장치로 보았다.[^51]
 
-그는 만화가 그림을 나열하는 방식이 아니라 이미지와 이미지 사이의 관계로 시간과 사건을 전한다고 보았다. 독자는 한 칸에서 다음 칸으로 이동하면서 생략된 시간과 움직임을 상상한다.
+그는 만화가 이미지와 이미지 사이의 관계로 시간과 사건을 전한다고 보았다. 독자는 한 칸에서 다음 칸으로 이동하면서 생략된 시간과 움직임을 상상한다.
 
 만화의 문법은 바로 이 생략에 있다. 만화가 모든 움직임을 보여주지 않기 때문에 독자는 이미지 사이의 공백을 스스로 채운다.
 
@@ -642,7 +642,7 @@ date: 2026-12-12
 
 일본의 만화가 마쓰모토 타이요(松本大洋)는 인물의 심리와 공간의 관계를 독특한 선과 구도로 표현한다.
 
-《철콘 근크리트》에서는 도시의 구조와 인물의 움직임이 밀접하게 연결된다. 배경은 단순한 무대가 아니라 인물의 심리와 사회적 관계를 구성하는 요소다.
+《철콘 근크리트》에서는 도시의 구조와 인물의 움직임이 밀접하게 연결된다. 배경은 무대에 머물지 않고 인물의 심리와 사회적 관계를 이룬다.
 
 그의 만화는 칸의 크기와 배치, 선의 밀도, 시선의 이동으로 영화적인 공간감을 만든다.
 
@@ -652,7 +652,7 @@ date: 2026-12-12
 
 우바포는 문학의 형식 실험 집단 울리포(OuLiPo)의 영향을 받아 만화의 형식적 제약과 규칙을 실험했다. 특정한 칸의 배열이나 반복 규칙, 이미지의 제한을 설정하고 그 안에서 새로운 만화적 가능성을 탐색했다.
 
-이는 창작의 자유가 반드시 제약이 없는 상태에서만 발생하는 것은 아니라는 점을 보여준다. 오히려 특정한 규칙을 설정하고 그 규칙을 변형하는 과정에서 새로운 표현이 나올 수 있다.
+규칙을 먼저 세우고 그것을 변형하는 과정에서 새로운 표현이 나올 수 있다는 점을 보여준다.
 
 #### 5. 한국의 웹툰
 
@@ -718,7 +718,7 @@ date: 2026-12-12
 
 게임의 시각적 스타일은 동양화와 전통적 문양의 요소를 활용하지만, 그것을 단순한 장식으로 사용하지 않는다. 전투 시스템과 공간, 서사적 설정이 함께 작동하면서 작품의 세계관을 구성한다.
 
-이러한 사례는 독자적인 게임 문법이 특정한 국가적 스타일을 반복하는 데서 만들어지는 것이 아니라, 기존 장르의 규칙과 문화적 참조를 새롭게 결합하는 과정에서 형성될 수 있음을 보여준다.
+독자적인 게임 문법은 기존 장르의 규칙과 문화적 참조를 새롭게 결합하는 과정에서 형성될 수 있다.
 
 #### 5. 영미권의 인디게임
 
@@ -745,7 +745,7 @@ date: 2026-12-12
 
 ### 1. 세잔의 시점에서 셰페르의 소리까지
 
-세잔은 회화에서 단일 시점의 재현을 흔들었다. 셰페르는 악보와 악기 중심의 음악에서 녹음된 소리를 독립적인 재료로 받아들였다. 아이스너는 만화를 이미지의 나열이 아니라 이미지 사이의 시간적 관계로 이해했다. 프롬소프트웨어는 게임의 서사를 대사와 영상에서 공간과 규칙으로 확장했다.
+세잔은 회화에서 단일 시점의 재현을 흔들었다. 셰페르는 악보와 악기 중심의 음악에서 녹음된 소리를 독립적인 재료로 받아들였다. 아이스너는 만화를 이미지 사이의 시간적 관계로 이해했다. 프롬소프트웨어는 게임의 서사를 대사와 영상에서 공간과 규칙으로 확장했다.
 
 이들은 기존의 표현 수단을 더 정교하게 사용하는 데 그치지 않았다. 무엇을 작품의 기본 단위로 볼 것인지부터 다시 정의했다.
 
@@ -813,7 +813,7 @@ date: 2026-12-12
 - 생성된 이미지가 작품 전체의 미학과 일치하는가?
 - 기술적으로 완성된 결과물을 작품에 포함할 것인가, 다시 생성할 것인가, 폐기할 것인가?
 
-이러한 질문은 단순한 프롬프트 작성과 다르다. 작품의 방향을 결정하는 편집과 연출의 문제다.
+이러한 질문은 AI에 문장으로 지시를 내리는 프롬프트 작성과 다르다. 작품의 방향을 결정하는 편집과 연출의 문제다.
 
 AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해야 한다. 따라서 창작자의 역할은 결과물을 직접 생산하는 기술자에서 결과물의 관계와 방향을 설계하는 사람으로 확장될 수 있다.
 
@@ -841,11 +841,11 @@ AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해�
 
 샤프트의 문법은 시각적 장치들이 작품의 감정과 서사, 리듬을 구성하는 방식에 있다. 어떤 장면에서는 인물의 얼굴을 보여주지 않는 것이 더 효과적일 수 있고, 어떤 장면에서는 과도한 컷 전환이 오히려 감정의 흐름을 방해할 수 있다.
 
-문법을 이해한다는 것은 표현 수단을 무조건 반복하는 것이 아니라, 그 수단이 필요한 상황과 필요하지 않은 상황을 구분할 수 있다는 뜻이다.
+문법을 이해한다는 것은 표현 수단이 필요한 상황과 필요하지 않은 상황을 구분할 수 있다는 뜻이다.
 
 신보 아키유키의 작업에서도 이러한 태도를 확인할 수 있다. 그는 작품마다 동일한 시각적 스타일을 고집하지 않았다. 《마법소녀 마도카☆마기카》에서는 기존 마법소녀 애니메이션의 변신 장면과 다른 표현을 요구했고, 제작진은 각 캐릭터의 변신 장면을 서로 다른 방식으로 구성했다. 신보는 기존 장르의 관습을 반복하지 않으려는 태도가 작품의 중요한 방향이었다고 설명했다.[^1]
 
-이 사례에서 중요한 것은 특정한 표현이 아니라, 기존의 규칙을 그대로 따르지 않으려는 판단이다.
+이 사례에서 눈여겨볼 곳은 특정한 표현보다 기존의 규칙을 그대로 따르지 않으려는 판단이다.
 
 ### 5. 지브리풍 그림이 번진 2025년 3월
 
@@ -951,7 +951,7 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 
 이 글의 가장 중요한 결론은 다음과 같다.
 
-> 창작 문법은 한 작가의 스타일을 설명하는 용어가 아니다. 매체의 표현 가능성을 새롭게 정의하고, 요소들을 관계 맺게 하며, 관객이 작품을 경험하는 방식을 바꾸는 체계다. 생성형 AI 시대에 주목해야 할 창작자는 AI를 가장 능숙하게 다루는 사람이 아니라, 새로운 도구로 기존의 표현 규칙을 다시 묻고 자기만의 체계를 만들어가는 사람이다.
+> 창작 문법은 매체의 표현 가능성을 새롭게 정의하고 요소들을 서로 관계 맺게 하며 관객이 작품을 경험하는 방식을 바꾸는 체계다. 생성형 AI 시대에 주목할 창작자는 새로운 도구로 기존의 표현 규칙을 다시 묻고 자기만의 체계를 세우는 사람이다.
 
 ## 참고문헌
 
@@ -1080,7 +1080,7 @@ To seek an answer, this essay takes as its starting point the classification of 
 
 ### 1. The nature of the classification
 
-In the French-speaking world, the phrase "the seventh art" (*septième art*) is often used to tell the history of art. It refers to film. The name was coined to claim that film is not merely technical entertainment or a means of recording but an art form in its own right.
+In the French-speaking world, the phrase "the seventh art" (*septième art*) is often used to tell the history of art. It refers to film. The name was coined to claim that film is an art form in its own right.
 
 The Italian-born film theorist Ricciotto Canudo stands in the history of the phrase. In 1911 he published "The Birth of the Sixth Art," and afterwards developed the view that film is a total art combining the arts of space and the arts of time. In 1923 he published "Manifesto of the Seven Arts" and argued for film's artistic status. His thinking was set out in the 1923 “Manifeste des sept arts”.[^4]
 
@@ -1105,7 +1105,7 @@ Later, the expressions eighth, ninth and tenth art came to be used in the French
 
 This classification should not be understood as an official one fixed by the French state in law or institution. Guichet du Savoir, the knowledge service of the Lyon municipal library, explains the historical change in classifying the arts. It says that the ninth art is fairly widely accepted while there has been no agreement on the tenth, and that two ways of counting exist side by side: treating photography as a separate eighth art, and grouping radio, television and photography as media art.[^5]
 
-The ten arts used in this essay are therefore not a fixed hierarchy of arts. They are an analytical frame for comparing how different media came to form languages of expression of their own.
+The ten arts in this essay therefore work as an analytical frame for comparing how different media came to form languages of expression of their own, and no hierarchy among the arts is assumed.
 
 What matters in this classification is not the order of the ten arts. It is how each art organised, in a new form, experience that the existing means of expression could hardly handle.
 
@@ -1160,7 +1160,7 @@ His principles of modern architecture are summed up as pilotis that lift the flo
 
 Villa Savoye is the representative example of this grammar. The building leaves the look of a traditional house and is composed like a machine. Interior circulation is linked by ramps and stairs, and windows and walls selectively draw in natural light and the surrounding landscape.
 
-Le Corbusier's influence ran through modern architecture as a whole. But as his grammar spread worldwide, it was at times repeated as an international style that ignored local climate, ways of living and cultural context. It is a case in which a new grammar, at the moment it becomes a universal rule, can recreate the very conventions it first criticised.
+Le Corbusier's influence ran through modern architecture as a whole. But as his grammar spread worldwide, it was at times repeated as an international style, a stripped-down box of a building put up anywhere as the standard, that ignored local climate, ways of living and cultural context. It is a case in which a new grammar, at the moment it becomes a universal rule, can recreate the very conventions it first criticised.
 
 #### 2. Lacaton and Vassal
 
@@ -1210,7 +1210,7 @@ Sculpture is the art of making form, but its form cannot be separated from its m
 
 #### 1. Marcel Duchamp
 
-Marcel Duchamp's readymades shook the grammar of sculpture at its root.
+Marcel Duchamp's readymades shook the grammar of sculpture at its root. A readymade is a factory-made object put forward as a work with almost no change.
 
 Instead of carving or casting form himself, he moved an already made object into the context of art. *Fountain*, presented in 1917, put an industrial product, a urinal, in an exhibition space and asked what the conditions of an artwork are.
 
@@ -1232,7 +1232,7 @@ The Japanese contemporary artist Yuko Mohri makes moving installations using eve
 
 Her work differs from displaying a single finished sculpture. It builds systems in which objects affect one another and change. Physical conditions such as gravity and electricity, air and sound become part of the work.
 
-In such work, sculpture is not a fixed form but an event that changes over time. The grammar of sculpture has moved beyond the form of matter to the relations among matter and how it operates.
+In such work, sculpture is an event that changes over time. The weight of grammar has moved from the form of matter to the relations among matter and how it operates.
 
 #### 4. Kwon Osang in Korea
 
@@ -1267,7 +1267,7 @@ Visual art covers image-centred creation such as painting, drawing, photography,
 
 Paul Cézanne questioned the way painting represents objects from a single fixed viewpoint.
 
-In his still lifes, the edge of the table, the plate and the shapes of the fruit do not fully agree with realistic perspective. Objects are placed on the canvas in forms that seem observed from several viewpoints. Painting thus becomes not a window that copies reality but a way of perceiving and composing the world.
+In his still lifes, the edge of the table, the plate and the shapes of the fruit do not fully agree with realistic perspective. Objects are placed on the canvas in forms that seem observed from several viewpoints. Painting thus changes from a window onto reality into a way of perceiving and composing the world.
 
 <figure class="chart pic" id="fig1">
 <figcaption><b>Figure 1</b> Paul Cézanne, <i>The Basket of Apples</i> (c. 1893), oil on canvas, 65 × 80 cm, Art Institute of Chicago.</figcaption>
@@ -1337,7 +1337,7 @@ This work can be seen as one of the historical foundations of today's sampling, 
 
 #### 2. Brian Eno
 
-The British musician Brian Eno changed the function of music and the way of listening through ambient music.
+The British musician Brian Eno changed the function of music and the way of listening through ambient music, music meant to sit in a room without demanding close attention.
 
 He moved away from the traditional idea that music must focus the listener's attention and lead the flow of emotion. He held that music may become part of a space, and may hold even if the listener does not listen attentively.
 
@@ -1357,7 +1357,7 @@ Listening to Ikeda's work differs from traditional music listening. The listener
 
 The Korean composer and sound artist Kwon Byungjun crosses the borders of music, theatre and media art. Using electronic instruments, spatial audio and robots, he makes the very conditions under which sound occurs into the work.
 
-Kwon studied the development of electronic instruments at STEIM in the Netherlands, and after returning to Korea presented new-media performances combining music, theatre and art, and sound installations based on Ambisonics. In 2023 he received the Korea Artist Prize for work using robots. At the Aichi Triennale 2025 he showed an installation in which visitors wear headphones and walk through a space to experience a virtual world of sound.[^25]
+Kwon studied the development of electronic instruments at STEIM in the Netherlands, and after returning to Korea presented new-media performances combining music, theatre and art, and sound installations based on Ambisonics, a way of playing sound in three dimensions from all around. In 2023 he received the Korea Artist Prize for work using robots. At the Aichi Triennale 2025 he showed an installation in which visitors wear headphones and walk through a space to experience a virtual world of sound.[^25]
 
 In this work music no longer stays with sound played on a stage. The movement of the audience and the structure of the space make up the musical experience.
 
@@ -1401,7 +1401,7 @@ Raymond Carver's short stories guide the reader's interpretation through restrai
 
 In his work the important event is often not explained directly. The story is built from the tension that lies among characters' talk, small actions and everyday objects. The reader must read for themselves the relations and feelings the work does not state.
 
-Carver's grammar lies in what is not said more than in what is said. Omission is not a lack of information but an active device that generates meaning.
+Carver's grammar lies in what is not said more than in what is said. Omission works as a device that makes the reader generate meaning.
 
 #### 3. Houellebecq and Édouard Louis in France
 
@@ -1453,9 +1453,9 @@ The grammar of performance varies with how movement and speech, the relation of 
 
 The German choreographer Pina Bausch greatly changed the grammar of contemporary dance. Bausch is widely quoted as saying she was less interested in how people move than in what moves them.[^31]
 
-Her Tanztheater breaks down the border between dance and theatre. A dancer does not stay a body performing beautiful movement. Speaking, walking, falling, repeating and looking at one another become part of the choreography.
+Her Tanztheater (German for dance theatre) breaks down the border between dance and theatre. A dancer does not stay a body performing beautiful movement. Speaking, walking, falling, repeating and looking at one another become part of the choreography.
 
-In Bausch's work repetition is not a mere reproduction of movement. The longer the same act continues, the more the power relations and changes of feeling among characters show. The stage becomes a space where relations arise, not a place that explains a story.
+In Bausch's work, the longer the same act continues, the more the power relations and changes of feeling among characters show. The stage turns from a place that explains a story into a place where relations arise.
 
 #### 2. Gisèle Vienne in France
 
@@ -1500,7 +1500,7 @@ Film combines elements of photography, theatre, literature and music, but it is 
 
 #### 1. Sergei Eisenstein
 
-Through his theory of montage, Sergei Eisenstein held that the meaning of film arises not in individual shots themselves but in the collision between shots. He set this out in the essay collection *Film Form* (English edition 1949).[^37]
+Through his theory of montage, the editing that joins separately shot scenes to make a new meaning, Sergei Eisenstein held that the meaning of film arises not in individual shots themselves but in the collision between shots. He set this out in the essay collection *Film Form* (English edition 1949).[^37]
 
 In his theory of montage, editing is not a mere technique for joining scenes. It is a process in which different images collide and new meaning is made.
 
@@ -1516,7 +1516,7 @@ This view is an important starting point for understanding the grammar of film. 
 
 Jean-Luc Godard, a leading director of the French New Wave, questioned the continuity and natural editing of film. Scholars differ on why Godard left continuity editing.[^38]
 
-The jump cuts of *À bout de souffle* (1960) cut the continuity of a scene on purpose. As the movement of characters and the flow of time are not joined smoothly, the audience is made to reconsider the belief that film naturally reproduces reality.
+The jump cuts of *À bout de souffle* (1960), which join two shots of the same person across a gap in time, cut the continuity of a scene on purpose. As the movement of characters and the flow of time are not joined smoothly, the audience is made to reconsider the belief that film naturally reproduces reality.
 
 Godard's grammar showed the possibility that film can reveal, within the work, its own way of being made and its rules of expression.
 
@@ -1526,7 +1526,7 @@ The Japanese animation director Satoshi Kon (今敏) connected reality and fanta
 
 In *Perfect Blue*, the borders between reality and fantasy, filmed footage and actual events keep wavering. Scenes seem to join naturally, but at some point the audience can no longer be sure whether what they are watching is reality or a scene within a film.
 
-In *Paprika*, images of dream and reality switch without pause. This switching is not a mere visual effect but a narrative device that expresses a character's psychology and the instability of the world.
+In *Paprika*, images of dream and reality switch without pause. This switching goes beyond visual effect and carries a character's psychology and the instability of the world.
 
 Kon's grammar extended editing from a means of linking time to a device that manipulates the audience's perception itself.
 
@@ -1548,7 +1548,7 @@ In his films similar situations repeat but are not reproduced exactly the same. 
 
 Hong's grammar does not lie in placing many dramatic events. It lies in revealing the structure of relations through small differences in trivial actions and conversation.
 
-Park Chan-wook composes generic tension and sensory pleasure through elaborate framing, colour, mise-en-scène and editing. The Cannes Film Festival describes his films as works that are bold in narrative, style and moral attitude.[^42]
+Park Chan-wook composes generic tension and sensory pleasure through elaborate framing, colour, mise-en-scène (what is placed in the frame and how) and editing. The Cannes Film Festival describes his films as works that are bold in narrative, style and moral attitude.[^42]
 
 #### 6. Newcomers Gayoung Heo and Diego Céspedes
 
@@ -1566,7 +1566,7 @@ The grammar of film is made in the relation between cuts, that is, in editing. I
 
 Media art includes radio and television, photography and many artistic practices that use electronic media and digital technology. The French Ministry of Culture's art-history material describes digital art as a range of creative fields that make use of the characteristics of computer language. At the same time it says that its range is not clearly fixed and keeps changing as art, science and technology combine.[^45]
 
-An important feature of media art is that the medium becomes part of the work, not a mere means of delivery.
+An important feature of media art is that the medium goes beyond delivery and becomes part of the work.
 
 #### 1. Nicolas Schöffer
 
@@ -1654,7 +1654,7 @@ In his work the page is not a vessel that holds a story. It is a structure in wh
 
 The Japanese cartoonist Taiyo Matsumoto (松本大洋) expresses the relation between a character's psychology and space through distinctive lines and composition.
 
-In *Tekkon Kinkreet*, the structure of the city and the movement of characters are closely linked. The background is not a mere stage but an element that makes up characters' psychology and social relations.
+In *Tekkon Kinkreet*, the structure of the city and the movement of characters are closely linked. The background does not stay a stage and makes up characters' psychology and social relations.
 
 His comics create a cinematic sense of space through the size and placement of panels, the density of lines and the movement of the eye.
 
@@ -1824,7 +1824,7 @@ Suppose, for example, one is making an animated film. AI can generate characters
 - Does the generated image match the aesthetic of the whole work?
 - Will a technically finished result be included in the work, generated again, or discarded?
 
-Such questions differ from simply writing a prompt. They are matters of editing and direction that decide the course of the work.
+Such questions differ from writing a prompt, the text instruction given to an AI. They are matters of editing and direction that decide the course of the work.
 
 The more results AI generates, the more choices the creator must make. The creator's role may therefore widen from a technician who produces results directly to someone who designs the relations and direction of results.
 
@@ -1856,7 +1856,7 @@ To understand a grammar is not to repeat its means unconditionally but to be abl
 
 This attitude can be seen in Akiyuki Shinbo's work as well. He did not insist on the same visual style from work to work. In *Puella Magi Madoka Magica* he asked for expression different from the transformation scenes of existing magical-girl animation, and the staff composed each character's transformation scene in a different way. Shinbo explained that the attitude of not repeating the conventions of an existing genre was an important direction for the work.[^1]
 
-What matters in this case is not a particular expression but the judgement not to follow existing rules as they are.
+What deserves notice in this case is the judgement not to follow existing rules as they are, more than any particular expression.
 
 ### 5. March 2025, when Ghibli-style pictures spread
 
@@ -1962,7 +1962,7 @@ The reference list holds the sources used directly in the text. Online material 
 
 The most important conclusion of this essay is as follows.
 
-> Creative grammar is not a term for explaining one artist's style. It is a system that newly defines the expressive possibilities of a medium, brings elements into relation and changes how an audience experiences a work. In the age of generative AI, the creators worth watching are not those who handle AI most skilfully but those who use new tools to question existing rules of expression again and build a system of their own.
+> Creative grammar is a system that newly defines the expressive possibilities of a medium, brings elements into relation and changes how an audience experiences a work. In the age of generative AI, the creators worth watching are those who use new tools to question existing rules of expression again and build a system of their own.
 
 ## References
 
