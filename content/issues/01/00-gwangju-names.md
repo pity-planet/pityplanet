@@ -23,7 +23,12 @@ date: 2026-12-12
 === ko
 <p class="kw"><span>주제어</span> 전남광주통합특별시, 행정통합, 이름, 흔적, 아카이브, 유령론, 자크 데리다, 5·18</p>
 
-<!-- 사진 자리 1 (도비라, 1쪽): 이름이 적힌 사물. 고문 사진이 오면 교체. 권리 확인 전에는 비워 둔다. -->
+<figure class="plate" id="ph1">
+<img src="img/00-cityhall-sign.jpg" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="광주광역시청 청사. 건물 옥상에 광주광역시청 글자가 보이고 앞 도로변에 현수막이 걸려 있다" loading="lazy">
+<figcaption><b>사진 1</b> 광주광역시청 청사. 옥상에 ‘광주광역시청’ 글자가 보인다.</figcaption>
+<p class="src">사진: Neoalpha, 2016년 12월 10일 촬영. 출처: Wikimedia Commons, ‘Gwangju Metropolitan City Hall.jpg’. CC0. 인쇄판은 흑백으로 처리했다.</p>
+</figure>
+
 
 ## Ⅰ. 현판이 내려간 날
 
@@ -82,7 +87,6 @@ date: 2026-12-12
 
 6월 30일 이후의 광주에서 이 열병이 보인 곳은 현판과 표지판이다. 내려온 '광주광역시' 현판이 어디에 놓였는지는 알려지지 않았다. 데리다의 조건대로라면 아카이브는 장소가 정해져야 생기고, 그 현판은 아직 장소를 얻지 못한 물건이다. 표지판은 반대로 숫자가 남아 있다. 전남광주는 이름을 바꿔야 하는 간판과 도로·관광·하천·공공시설 안내표지판을 2만5,276개로 파악했고, 6월에 교체를 시작해 7월 24일까지 1,640개(6.5%)를 정비했다.[^10] 남은 것은 2만3,636개이고 정비는 내년 6월까지 이어질 계획이다.[^10] 정비한 표지판에는 아직 통합시 공식 상징이 들어가지 않았다. 상징은 9월 중 확정될 예정이라 일부는 다시 바꿔야 할 수 있다.[^10] 10월 6일 보도에는 출범 석 달이 지난 나주시 남평읍 안내 표지판에 여전히 '전라남도'와 'Jeollanam-do'가 적혀 있다.[^11] 7월 1일에 법에서 없어진 이름이 길 위에는 몇 달 더 남아 있다.
 
-<!-- 사진 자리 2 (사진 2쪽 펼침): 이름이 적힌 사물(표지판, 간판). 고문 사진 우선, 없으면 공공누리 1유형이나 커먼즈에서 라이선스 확인한 것만. 확인 전에는 비워 둔다. -->
 
 ## Ⅳ. 5·18 법률의 문구
 
@@ -182,6 +186,12 @@ date: 2026-12-12
 === en
 <p class="kw"><span>Keywords</span> Jeonnam-Gwangju Special City, administrative merger, names, trace, archive, hauntology, Jacques Derrida, May 18</p>
 
+<figure class="plate" id="ph1">
+<img src="img/00-cityhall-sign.jpg" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="Gwangju City Hall. The words Gwangju Metropolitan City Hall are on the roof, and banners hang along the road in front" loading="lazy">
+<figcaption><b>Photo 1</b> Gwangju City Hall. The words “Gwangju Metropolitan City Hall” stand on the roof.</figcaption>
+<p class="src">Photo: Neoalpha, taken 10 December 2016. Source: Wikimedia Commons, “Gwangju Metropolitan City Hall.jpg”. CC0. The print edition is converted to black and white.</p>
+</figure>
+
 ## I. The day the signboard came down
 
 > [Question] Where, and how, did the name Gwangju Metropolitan City disappear on 30 June 2026?
@@ -237,7 +247,6 @@ The book's title comes from the French *mal d'archive*. The phrase *en mal de* c
 
 In Gwangju after 30 June the fever shows in the signboards. No one has said where the removed "Gwangju Metropolitan City" board was put. By Derrida's condition an archive exists only once it has a place, and that board has not yet been given one. For the signs there are numbers. The new city counted 25,276 signboards and road, tourism, river and public-facility signs that need a new name. It began replacing them in June and by 24 July had done 1,640, or 6.5%.[^10] The remaining 23,636 are to be finished by next June.[^10] The signs already replaced carry no official city symbol yet. The symbol was due to be fixed in September, so some may be replaced twice.[^10] A report of 6 October shows a sign for Namphyeong-eup in Naju, three months after the launch, still reading "Jeollanam-do".[^11] A name that ended in the statute on 1 July stayed on the road for months longer.
 
-<!-- Photo slot 2 (two-page photo spread): objects with names on them. The advisor's own photos first; otherwise only images whose licence was checked. Leave empty until checked. -->
 
 ## IV. One phrase in the May 18 laws
 

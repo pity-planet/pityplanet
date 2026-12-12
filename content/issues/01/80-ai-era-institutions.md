@@ -218,6 +218,12 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 > [질문] 전남광주의 이름은 무엇이 정해진 뒤에 정해져야 하는가?
 
+<figure class="plate" id="ph1">
+<img src="img/80-acc.jpg" data-print="photo/issue01/print/80-acc_print_gray.jpg" alt="광주 국립아시아문화전당 전경" loading="lazy">
+<figcaption><b>사진 1</b> 광주 국립아시아문화전당 전경. 2015년 4월.</figcaption>
+<p class="src">사진: Lain4lest, 2015년 4월 12일. 출처: Wikimedia Commons. CC BY-SA 3.0. 인쇄판은 흑백으로 처리했으며 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
+</figure>
+
 소임에서 출발해 이름을 정한다는 순서가 서면 남는 일은 그 순서를 사업으로 옮기는 것이다.
 
 ### 1. 700만 원짜리 임시 CI 공모
@@ -634,6 +640,12 @@ Even a settled mission does not reach citizens without a name to call it by. The
 ## Ⅵ. Branding Jeonnam-Gwangju
 
 > [Question] What must be settled before Jeonnam-Gwangju settles its name?
+
+<figure class="plate" id="ph1">
+<img src="img/80-acc.jpg" data-print="photo/issue01/print/80-acc_print_gray.jpg" alt="Panorama of the National Asian Culture Complex in Gwangju" loading="lazy">
+<figcaption><b>Photo 1</b> The Asia Culture Complex in Gwangju, April 2015.</figcaption>
+<p class="src">Photo: Lain4lest, 12 April 2015. Source: Wikimedia Commons. CC BY-SA 3.0. The print edition is converted to black and white and shared under the same licence.</p>
+</figure>
 
 Once the order is set, from mission to name, what remains is to turn it into projects.
 

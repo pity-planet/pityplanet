@@ -73,6 +73,12 @@ date: 2026-12-12
 
 > [질문] 문체부 예산의 규모는 정부마다 얼마나 달랐고, 2023년 감액은 무엇이었는가?
 
+<figure class="plate" id="ph1">
+<img src="img/42-mcst.jpg" data-print="photo/issue01/print/42-mcst_print_gray.jpg" alt="정부세종청사 15동 문화체육관광부 청사 전경" loading="lazy">
+<figcaption><b>사진 1</b> 문화체육관광부가 입주한 정부세종청사 15동. 2014년 12월.</figcaption>
+<p class="src">사진: Minseong Kim, 2014년 12월 5일. 출처: Wikimedia Commons. CC BY-SA 4.0. 인쇄판은 흑백으로 처리했으며 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
+</figure>
+
 ### 1. 정부별 흐름
 
 분석 틀의 첫 층인 규모부터 본다. 조은영은 문체부 예산이 정부 예산의 1% 이상을 꾸준히 차지하면서도 2%에는 미치지 못했다고 정리했다.[^15] 김영준은 역대 정부의 문화복지정책을 정리하며 문화재정이 국가 총예산의 1%에 이른 때를 김대중 정부로 짚고 문화재정 2% 확보를 제안했다.[^16] 표 1은 문체부 소관 총지출과 정부 총지출 대비 비중을 정리해 1%대 안의 편차를 정부별로 보인다.
@@ -632,6 +638,12 @@ Of the four layers, scale comes first: how much the MCST budget differed by gove
 ## III. The scale of the budget, 2009–2027
 
 > [Question] How much did the MCST budget differ by government, and what was the 2023 cut?
+
+<figure class="plate" id="ph1">
+<img src="img/42-mcst.jpg" data-print="photo/issue01/print/42-mcst_print_gray.jpg" alt="The Ministry of Culture, Sports and Tourism building, Government Complex Sejong" loading="lazy">
+<figcaption><b>Photo 1</b> Building 15 of the Government Complex Sejong, home of the Ministry of Culture, Sports and Tourism, December 2014.</figcaption>
+<p class="src">Photo: Minseong Kim, 5 December 2014. Source: Wikimedia Commons. CC BY-SA 4.0. The print edition is converted to black and white and shared under the same licence.</p>
+</figure>
 
 ### 1. Government by government
 

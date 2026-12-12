@@ -224,6 +224,12 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 시네마투데이의 작품 정보에 따르면 영화는 2001년 10월 6일 일본에서 개봉했고 상영 시간은 146분이다. 감독과 각본은 이와이 슌지, 음악은 고바야시 다케시, 촬영은 시노다 노보루, 배급은 록웰 아이즈다.[^2] 주연은 이치하라 하야토(유이치), 오시나리 슈고(슈스케), 이토 아유미(요코), 아오이 유(시오리)다. 릴리 슈슈의 노래는 가수 살류가 불렀다.[^2][^6]
 
+<figure class="plate" id="ph1">
+<img src="img/76-iwai.jpg" data-print="photo/issue01/print/76-iwai_print_gray.jpg" alt="검은 옷을 입은 이와이 슌지의 상반신 사진" loading="lazy">
+<figcaption><b>사진 1</b> 이와이 슌지. 2016년 도쿄국제영화제 개막식.</figcaption>
+<p class="src">사진: Dick Thomas Johnson, 2016년 10월 25일. 출처: Wikimedia Commons. CC BY 2.0. 인쇄판은 흑백으로 처리했다.</p>
+</figure>
+
 ## 참고문헌
 
 1. 작품 본편. 이와이 슌지, 「リリイ・シュシュのすべて」(2001). 줄거리와 장면 서술은 본편에 따랐다.
@@ -437,6 +443,12 @@ Finally there is the length, 146 minutes.[^2] Since scenes do not run in order a
 ## The makers and the film's place
 
 According to Cinema Today's film data, the film opened in Japan on 6 October 2001 and runs 146 minutes. Shunji Iwai wrote and directed, Takeshi Kobayashi composed the music, Noboru Shinoda was the cinematographer and Rockwell Eyes distributed.[^2] The leads are Hayato Ichihara (Yuichi), Shugo Oshinari (Shusuke), Ayumi Ito (Yoko) and Yu Aoi (Shiori). Lily Chou-Chou's songs were sung by the singer Salyu.[^2][^6]
+
+<figure class="plate" id="ph1">
+<img src="img/76-iwai.jpg" data-print="photo/issue01/print/76-iwai_print_gray.jpg" alt="Half-length photo of Shunji Iwai in black clothes" loading="lazy">
+<figcaption><b>Photo 1</b> Shunji Iwai at the opening ceremony of the Tokyo International Film Festival, 2016.</figcaption>
+<p class="src">Photo: Dick Thomas Johnson, 25 October 2016. Source: Wikimedia Commons. CC BY 2.0. The print edition is converted to black and white.</p>
+</figure>
 
 ## References
 
