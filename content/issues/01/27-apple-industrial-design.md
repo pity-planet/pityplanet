@@ -15,7 +15,7 @@ category_en: Culture
 category: culture
 order: 6
 author: 에디터 @yhk
-summary_ko: 애플의 산업디자인은 1977년 애플 II 케이스에서 출발해 1980년대 프로그디자인의 스노화이트, 1990년대 사내 팀, 1998년 아이맥으로 시작한 아이브 시기, 2019년 이후의 부서 체제, 2025년의 리퀴드 글래스와 아이폰 에어로 이어졌다. 이 글은 애플 발표문과 법원 문서, 당시 보도로 제품마다의 소재와 두께, 가격을 맞추고 디터 람스와의 계보, 삼성과의 디자인 특허 소송, 아이브 퇴사 뒤의 키보드 논란과 포트 복귀, LoveFrom과 OpenAI의 하드웨어까지 살핀다. 언어가 바뀐 시점마다 조직이 먼저 바뀌었고, 그 결정은 색과 소재가 구매 이유가 되고 얇음이 경쟁의 척도가 되며 디자인이 법적 자산이 되는 효과를 낳았다.
+summary_ko: 애플의 산업디자인은 1977년 애플 II의 케이스에서 출발하여, 1980년대 프로그디자인이 만든 스노화이트, 1990년대 사내 디자인 그룹, 1998년 아이맥으로 시작된 조너선 아이브의 시기, 2019년 아이브 퇴사 이후의 부서 체제를 거쳐 2025년 리퀴드 글래스와 아이폰 에어에 이르렀다. 이 글은 이 반세기를 시기별로 나누어, 각 시기의 디자인 언어와 그것을 이끈 조직을 함께 살핀다.\n제품 사실은 애플의 발표문과 법원 문서, 당시 보도로 소재, 두께, 가격을 맞추었고, 디터 람스와의 계보, 삼성과의 디자인 특허 소송, 아이브 퇴사 뒤의 키보드 논란과 포트 복귀, LoveFrom과 OpenAI의 하드웨어를 차례로 다룬다. 계보를 따질 때에는 닮음과 계승을 구분하여, 증언으로 뒷받침되는 것만 계승으로 적었다.\n결론적으로, 디자인 언어가 바뀐 시점마다 조직이 먼저 바뀌었고, 그 결정은 색과 소재가 구매의 이유가 되고 얇음이 경쟁의 척도가 되며 디자인이 법적 자산으로 다루어지는 결과를 낳았다. 2026년 10월까지의 흐름을 기준으로 다음 국면의 쟁점도 짚는다.
 summary_en: Apple's industrial design runs from the Apple II case of 1977 through frogdesign's Snow White in the 1980s, the in-house team of the 1990s, the Ive period that began with the iMac in 1998, the departmental structure after 2019, and Liquid Glass and the iPhone Air in 2025. Matching Apple's announcements, court documents and contemporary reporting, this piece checks the materials, thickness and prices of each product and examines the lineage from Dieter Rams, the Samsung design-patent litigation, the keyboard dispute and return of ports after Ive's exit, and the hardware of LoveFrom and OpenAI. The organization changed before the language did at each turn, and the decisions made color and material reasons to buy, made thinness a measure of competition and made design a legal asset.
 tags: 애플 / Apple / アップル / Apple / 산업디자인 / industrial design / 工業デザイン / design industriel / 조너선 아이브 / Jony Ive / ジョナサン・アイブ / Jony Ive / 디터 람스 / Dieter Rams / ディーター・ラムス / Dieter Rams / 스노화이트 / Snow White / 아이맥 / iMac / 리퀴드 글래스 / Liquid Glass
 date: 2026-11-10
@@ -442,7 +442,7 @@ LoveFrom은 OpenAI와 별개로 하드웨어 디자인을 제공하고 제작은
 29. 위키백과. 「iPhone 4」. https://en.wikipedia.org/wiki/IPhone_4 (2026년 12월 12일 열람)
 30. 위키백과. 「iPhone 6」. https://en.wikipedia.org/wiki/IPhone_6 (2026년 12월 12일 열람)
 31. Apple. 「Apple Announces iPhone 6 & iPhone 6 Plus」(보도자료), 2014년 9월 9일. https://www.apple.com/newsroom/2014/09/09Apple-Announces-iPhone-6-iPhone-6-Plus-The-Biggest-Advancements-in-iPhone-History/
-32. 위키백과. 「iPhone 5C」. https://en.wikipedia.org/wiki/IPhone_5C (2026년 12월 12일 열람)
+32. Apple. 「Apple Introduces iPhone 5c—The Most Colorful iPhone Yet」(보도자료), 2013년 9월 10일. https://www.apple.com/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/ (소재·색·출시일). 무게와 판매 결과는 위키백과. 「iPhone 5C」. https://en.wikipedia.org/wiki/IPhone_5C (2026년 12월 12일 열람)
 33. 위키백과. 「iOS 7」. https://en.wikipedia.org/wiki/IOS_7 (2026년 12월 12일 열람)
 34. Apple. 「Apple Unveils Apple Watch—Apple's Most Personal Device Ever」(보도자료), 2014년 9월 9일. https://www.apple.com/newsroom/2014/09/09Apple-Unveils-Apple-Watch-Apples-Most-Personal-Device-Ever/ ; 위키백과. 「Apple Watch」. https://en.wikipedia.org/wiki/Apple_Watch (2026년 12월 12일 열람)
 35. 위키백과. 「Apple Park」. https://en.wikipedia.org/wiki/Apple_Park (2026년 12월 12일 열람)
@@ -450,9 +450,9 @@ LoveFrom은 OpenAI와 별개로 하드웨어 디자인을 제공하고 제작은
 37. Apple. 「Apple Introduces 16-inch MacBook Pro」(보도자료), 2019년 11월 13일. https://www.apple.com/newsroom/2019/11/apple-introduces-16-inch-macbook-pro-the-worlds-best-pro-notebook/
 38. Apple. 「Apple Introduces iPhone 7 & iPhone 7 Plus」(보도자료), 2016년 9월 7일. https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/
 39. 위키백과. 「AirPods」. https://en.wikipedia.org/wiki/AirPods (2026년 12월 12일 열람)
-40. 위키백과. 「iPhone X」. https://en.wikipedia.org/wiki/IPhone_X (2026년 12월 12일 열람)
+40. Apple. 「The future is here: iPhone X」(보도자료), 2017년 9월 12일. https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/ (스테인리스 스틸·유리·IP67·5.8인치 OLED·페이스 ID·999달러·11월 3일 판매). 그 밖의 서술은 위키백과. 「iPhone X」. https://en.wikipedia.org/wiki/IPhone_X (2026년 12월 12일 열람)
 41. 위키백과. 「Apple Store」. https://en.wikipedia.org/wiki/Apple_Store (2026년 12월 12일 열람)
-42. 위키백과. 「Apple Card」. https://en.wikipedia.org/wiki/Apple_Card (2026년 12월 12일 열람)
+42. Apple. 「Introducing Apple Card, a new kind of credit card created by Apple」(보도자료), 2019년 3월 25일. https://www.apple.com/newsroom/2019/03/introducing-apple-card-a-new-kind-of-credit-card-created-by-apple/ (티타늄 카드·번호 미표기·골드만삭스·마스터카드). 그 밖의 서술은 위키백과. 「Apple Card」. https://en.wikipedia.org/wiki/Apple_Card (2026년 12월 12일 열람)
 43. 미국 연방대법원. Samsung Electronics Co. v. Apple Inc., No. 15-777 (2016년 12월 6일). https://www.supremecourt.gov/opinions/16pdf/15-777_7lho.pdf
 44. Forensis Group. 「Apple v. Samsung: 2018 $539 Million Patent Damages Verdict」. https://www.forensisgroup.com/resources/expert-legal-witness-blog/patent-infringement-in-focus-apple-s-539-m-infringement-lawsuit-against-samsung-electronics
 45. Apple. 「Jony Ive to form independent design company with Apple as a client」(보도자료), 2019년 6월 27일. https://www.apple.com/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/
@@ -463,9 +463,9 @@ LoveFrom은 OpenAI와 별개로 하드웨어 디자인을 제공하고 제작은
 50. 위키백과. 「Vision Pro」. https://en.wikipedia.org/wiki/Vision_Pro (2026년 12월 12일 열람)
 51. Apple. 「Apple Unveils Powerful All-New Mac Pro and Groundbreaking Pro Display XDR」(보도자료), 2019년 6월 3일. https://www.apple.com/newsroom/2019/06/apple-unveils-powerful-all-new-mac-pro-and-groundbreaking-pro-display-xdr/
 52. 위키백과. 「Mac Mini」. https://en.wikipedia.org/wiki/Mac_Mini (2026년 12월 12일 열람)
-53. 위키백과. 「Mac Studio」. https://en.wikipedia.org/wiki/Mac_Studio (2026년 12월 12일 열람)
+53. Apple. 「Apple unveils all-new Mac Studio and Studio Display」(보도자료), 2022년 3월 8일. https://www.apple.com/newsroom/2022/03/apple-unveils-all-new-mac-studio-and-studio-display/ (알루미늄 압출 케이스·가격·성능 주장·스튜디오 디스플레이 사양·배송일). 그 밖의 서술은 위키백과. 「Mac Studio」. https://en.wikipedia.org/wiki/Mac_Studio (2026년 12월 12일 열람)
 54. Apple. 「Apple introduces a delightful and elegant new software design」(보도자료), 2025년 6월 9일. https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
-55. 위키백과. 「iPhone 15 Pro」. https://en.wikipedia.org/wiki/IPhone_15_Pro (2026년 12월 12일 열람)
+55. Apple. 「Apple unveils iPhone 15 Pro and iPhone 15 Pro Max」(보도자료), 2023년 9월 12일. https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/ (티타늄·USB-C·액션 버튼). 무게와 테두리 수치는 위키백과. 「iPhone 15 Pro」. https://en.wikipedia.org/wiki/IPhone_15_Pro (2026년 12월 12일 열람)
 56. Apple. 「Introducing iPhone Air」(보도자료), 2025년 9월 9일. https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/
 57. MacRumors. 「Jony Ive's First OpenAI Device Will Be Smart Speaker With Camera, 2027 Launch Planned」. 2026년 2월 20일(The Information 보도 인용). https://www.macrumors.com/2026/02/20/jony-ive-openai-smart-speaker-2027/
 

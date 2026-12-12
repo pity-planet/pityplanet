@@ -61,6 +61,7 @@ def front(text):
         if ':' in ln and not ln.strip().startswith('#'):
             k, v = ln.split(':', 1)
             fm[k.strip()] = v.strip().strip('"')
+            if k.strip().startswith('summary'): fm[k.strip()] = fm[k.strip()].replace('\\n', '\n')  # \n in summary = paragraph break
     return fm, m.group(2)
 
 
@@ -756,7 +757,7 @@ def page_article(issue, i, B='../../../'):
     byline = catchip + '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
     sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
     if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
-    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se), esc(sk))}</p></aside>' if sk else ''
+    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se).replace(chr(10), '<br><br>'), esc(sk).replace(chr(10), '<br><br>'))}</p></aside>' if sk else ''
     # editor's pull quote (excerpt_*) with optional caption/source line (caption_*); empty fields print nothing
     xk, xe = fm.get('excerpt_ko', ''), fm.get('excerpt_en', '') or fm.get('excerpt_ko', '')
     ck, ce = fm.get('caption_ko', ''), fm.get('caption_en', '') or fm.get('caption_ko', '')
