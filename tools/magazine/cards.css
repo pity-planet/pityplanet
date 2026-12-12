@@ -1,0 +1,84 @@
+/* Chapter cards v3 (art direction 12/12). Loaded last. Six kinds, chosen per article and chapter in build.py
+   (card_plan), each carrying a piece of the article's own ASCII drawing. Colour = the issue's ink (--a).
+   Static: no animation, no reveal, nothing moves. The chapter title is always real text at reading size. */
+.art-text h2.ch.cc-h{display:block;margin:3.4em 0 1.3em;padding:0;border:0;max-width:none;font-size:inherit;line-height:1.2;grid-template-columns:none;clear:both}
+.art-text h2.cc-h .cc{display:block;position:relative;box-sizing:border-box;container-type:inline-size;color:var(--k,#0B0B0B)}
+.art-text h2.cc-h .cc .cht{display:block;color:inherit;grid-column:auto;grid-row:auto;align-self:auto;max-width:none;font-family:'MagKR','MagUnb',sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.18;word-break:keep-all;font-size:clamp(23px,2.6vw,32px);border:0;padding:0;margin:0}
+.art-text h2.cc-h .cc-n{display:block;font-family:'MagUnb',sans-serif;font-weight:700;letter-spacing:-.06em;line-height:.8}
+.art-text h2.cc-h .cc-c{display:block;font:700 11px/1 'MagPx',monospace;letter-spacing:.14em;-webkit-font-smoothing:none}
+.art-text h2.cc-h .cc-a{display:block;overflow:hidden}
+.art-text h2.cc-h .cc .cc-k{margin:0;white-space:pre;font-family:MagPxM,monospace;font-weight:400;letter-spacing:0;line-height:1.2;font-size:min(13px,calc(100cqw / 33));-webkit-font-smoothing:none}
+.art-text h2.cc-h .cc .cc-k i{font-style:normal}
+.art-text h2.cc-h .cc .cc-k .hi,.art-text h2.cc-h .cc .cc-k .cur{color:var(--a)}
+.art-text h2.cc-h .cc .cc-k.pcm{background:none;padding:0}
+
+/* field: the issue colour from edge to edge, the drawing in paper colour */
+.art-text h2.cc-h .cc-field{background:var(--a);color:#F7F6F3;padding:26px 28px 22px;min-height:340px;display:flex;flex-direction:column}
+.art-text h2.cc-h .cc-field .cc-n{position:absolute;top:18px;right:22px;font-size:clamp(84px,14cqw,168px);color:#0B0B0B}
+.art-text h2.cc-h .cc-field.fl .cc-n{right:auto;left:24px}.art-text h2.cc-h .cc-field.fl .cht,.art-text h2.cc-h .cc-field.fl .cc-c{margin-left:auto;text-align:right}
+.art-text h2.cc-h .cc-field .cc-c{margin-bottom:14px}
+.art-text h2.cc-h .cc-field .cht{max-width:68%;font-size:clamp(26px,3.4vw,42px)}
+.art-text h2.cc-h .cc-field .cc-a{margin-top:auto;padding-top:26px}
+.art-text h2.cc-h .cc-field .cc-k,.art-text h2.cc-h .cc-field .cc-k .hi,.art-text h2.cc-h .cc-field .cc-k .cur{color:#F7F6F3}
+.art-text h2.cc-h .cc-field .cc-k .hi{color:#0B0B0B}
+
+/* paper: framed drawing on top, numeral and title under it */
+.art-text h2.cc-h .cc-paper{border:2px solid #0B0B0B;padding:20px 24px 18px;display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:end}
+.art-text h2.cc-h .cc-paper .cc-a{grid-column:1/-1;padding-bottom:18px;margin-bottom:16px;border-bottom:1px solid #0B0B0B}
+.art-text h2.cc-h .cc-paper .cc-n{font-size:clamp(64px,10cqw,112px);color:var(--a)}
+.art-text h2.cc-h .cc-paper .cc-c{grid-column:1/-1;margin-top:14px}
+
+/* split: black panel with the heading, the drawing beside it on paper */
+.art-text h2.cc-h .cc-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-top:3px solid var(--a);border-bottom:1px solid #0B0B0B}
+.art-text h2.cc-h .cc-split .cc-s{background:#0B0B0B;color:#F7F6F3;padding:22px 22px 18px;display:flex;flex-direction:column;gap:14px}
+.art-text h2.cc-h .cc-split .cc-n{font-size:clamp(56px,9cqw,96px);color:var(--a)}
+.art-text h2.cc-h .cc-split .cc-c{margin-top:auto}
+.art-text h2.cc-h .cc-split .cc-a{padding:18px 0 14px 20px;align-self:center;container-type:inline-size}
+.art-text h2.cc-h .cc-split .cc-a .cc-k{font-size:min(12px,calc(100cqw / 31))}
+.art-text h2.cc-h .cc-split.fl{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.art-text h2.cc-h .cc-split.fl .cc-s{order:2}.art-text h2.cc-h .cc-split.fl .cc-a{padding:18px 20px 14px 0}
+
+/* band: one rule, numeral and title on one line, one row of the drawing under it */
+.art-text h2.cc-h .cc-band{border-top:3px solid var(--a);padding-top:12px;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:baseline}
+.art-text h2.cc-h .cc-band .cc-n{font-size:34px;color:var(--a);line-height:1}
+.art-text h2.cc-h .cc-band .cc-a{grid-column:1/-1;margin-top:10px}
+.art-text h2.cc-h .cc-band .cc-k{color:var(--a)}
+
+/* tab: a black numeral tab, the title beside it */
+.art-text h2.cc-h .cc-tab{display:flex;align-items:stretch;gap:0;border-bottom:1px solid #0B0B0B}
+.art-text h2.cc-h .cc-tab .cc-n{background:#0B0B0B;color:#F7F6F3;font-size:44px;padding:12px 14px 8px;line-height:.9;display:flex;align-items:flex-end}
+.art-text h2.cc-h .cc-tab .cht{padding:10px 0 10px 16px;align-self:flex-end}
+.art-text h2.cc-h .cc-tab.fl .cc-n{background:var(--a)}
+
+/* margin: an outlined numeral, title and four rows of the drawing beside it */
+.art-text h2.cc-h .cc-margin{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:20px;align-items:start}
+.art-text h2.cc-h .cc-margin .cc-n{font-size:clamp(76px,12cqw,124px);color:transparent;-webkit-text-stroke:2px var(--a);paint-order:stroke}
+.art-text h2.cc-h .cc-margin .cc-m{border-top:1px solid #0B0B0B;padding-top:12px}
+.art-text h2.cc-h .cc-margin .cc-a{margin-top:12px}
+
+/* stack: two rows of the drawing as a header strip, numeral over the title */
+.art-text h2.cc-h .cc-stack{border-bottom:2px solid #0B0B0B;padding-bottom:12px}
+.art-text h2.cc-h .cc-stack .cc-a{border-top:1px solid #0B0B0B;border-bottom:1px solid #0B0B0B;padding:6px 0;margin-bottom:14px}
+.art-text h2.cc-h .cc-stack .cc-k{color:#0B0B0B}
+.art-text h2.cc-h .cc-stack .cc-n{font-size:clamp(48px,7cqw,72px);color:var(--a);margin-bottom:8px}
+
+@media(min-width:1400px){
+ /* the big kinds reach into the left rail, like a spread */
+ .art-text h2.ch.cc-h{margin-left:0}
+ .art-text h2.ch.cv-field,.art-text h2.ch.cv-split{margin-left:-260px}
+ .art-text h2.ch.cv-margin .cc-margin{margin-left:-260px;grid-template-columns:220px minmax(0,1fr);column-gap:40px}
+ .art-text h2.ch.cv-margin .cc-n{text-align:right}
+ .art-text h2.ch.cv-paper,.art-text h2.ch.cv-band,.art-text h2.ch.cv-tab,.art-text h2.ch.cv-stack{max-width:780px}
+}
+@media(min-width:2400px){
+ .art-text h2.ch.cv-field,.art-text h2.ch.cv-split{margin-left:-300px}
+ .art-text h2.ch.cv-margin .cc-margin{margin-left:-300px;grid-template-columns:250px minmax(0,1fr)}
+ .art-text h2.ch.cv-paper,.art-text h2.ch.cv-band,.art-text h2.ch.cv-tab,.art-text h2.ch.cv-stack{max-width:900px}
+}
+@media(max-width:620px){
+ .art-text h2.cc-h .cc-field{padding:20px 18px 16px;min-height:0}
+ .art-text h2.cc-h .cc-field .cht{max-width:72%}
+ .art-text h2.cc-h .cc-split,.art-text h2.cc-h .cc-split.fl{grid-template-columns:1fr}.art-text h2.cc-h .cc-split.fl .cc-s{order:0}
+ .art-text h2.cc-h .cc-split .cc-a,.art-text h2.cc-h .cc-split.fl .cc-a{padding:14px 0 10px}
+ .art-text h2.cc-h .cc-paper{padding:16px 16px 14px}
+ .art-text h2.cc-h .cc-margin{column-gap:14px}
+}

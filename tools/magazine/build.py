@@ -124,6 +124,97 @@ def shaft_card(num, n, total, heading):
             + f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
 
 
+# ---------------------------------------------------------------- chapter cards, v3 (art direction 12/12)
+# Each article gets its own rhythm, decided here and not by CSS position, so no two articles repeat the same
+# sequence. Every card carries a piece of the article's own ASCII drawing (asciikit), so the card and the
+# header drawing read as one set. Static: no motion, no reveal.
+CUR_KIT = None  # (pre html, en, ko) of the current article's ASCII drawing
+
+
+def _kit_lines():
+    if not CUR_KIT: return []
+    m = re.match(r'(<pre[^>]*>)(.*)</pre>', CUR_KIT[0], re.S)
+    return m.group(2).split('\n') if m else []
+
+
+def _kit_cls():
+    m = re.match(r'<pre class="([^"]*)"', CUR_KIT[0]) if CUR_KIT else None
+    return m.group(1) if m else 'ak'
+
+
+def _balance(t):
+    """Rows cut out of a drawing can split an <i class="hi"> run; close or drop the loose halves."""
+    t = re.sub(r'^((?:(?!<i)[^<]|<(?!/i>))*?)</i>', r'\1', t, flags=re.S) if t.find('</i>') != -1 and (t.find('<i') == -1 or t.find('</i>') < t.find('<i')) else t
+    return t + '</i>' * max(0, len(re.findall(r'<i[ >]', t)) - t.count('</i>'))
+
+
+def kit_rows(n, k):
+    """k rows of the drawing, a different window for each chapter n; k=0 means the whole drawing."""
+    ls = [l for l in _kit_lines()]
+    while ls and not re.sub(r'<[^>]+>', '', ls[-1]).strip(): ls.pop()
+    if not ls: return ''
+    if k and len(ls) > k:  # the fullest windows, a different one per chapter
+        ink = lambda l: len(re.sub(r'<[^>]+>|[\s\u2500-\u257F|]', '', l))
+        wins = sorted(range(len(ls) - k + 1), key=lambda s: -sum(ink(l) for l in ls[s:s + k]))[:3]
+        st = wins[n % len(wins)]
+        ls = ls[st:st + k]
+    return f'<pre class="{_kit_cls()} cc-k" aria-hidden="true">{_balance(chr(10).join(ls))}</pre>'
+
+
+def kit_line(n):
+    """The densest row of the drawing, for a one-line band."""
+    ls = _kit_lines()
+    if not ls: return ''
+    dense = sorted(range(len(ls)), key=lambda i: -len(re.sub(r'<[^>]+>|[\s\u2500-\u257F|]', '', ls[i])))[:4]
+    i = dense[n % len(dense)]
+    return f'<pre class="{_kit_cls()} cc-k cc-k1" aria-hidden="true">{_balance(ls[i])}</pre>'
+
+
+CARD_KINDS = ('band', 'tab', 'margin', 'stack')  # small turns
+CARD_BIG = ('field', 'split', 'paper')  # chapters where the reading changes gear
+
+
+def card_plan(total, major, seed):
+    """Card kind for every chapter 1..total. Chapter 1 always small (the summary was just read); the big kinds go
+    to at most two of the long chapters and never sit next to each other; no small kind repeats back to back."""
+    rng = random.Random(seed)
+    big = sorted(n for n in major if n != 1)
+    keep = []
+    for n in sorted(big, key=lambda x: rng.random()):
+        if len(keep) < (3 if total >= 8 else 2) and all(abs(n - m) > 1 for m in keep): keep.append(n)
+    bigs = list(CARD_BIG); rng.shuffle(bigs)
+    plan, recent = {}, []
+    for n in range(1, total + 1):
+        if n in keep:
+            plan[n] = bigs.pop(0); continue
+        opts = [k for k in CARD_KINDS if k not in recent[-1:]]
+        plan[n] = rng.choice(opts); recent.append(plan[n])
+    return plan
+
+
+def chapter_card(kind, n, total, t, flip):
+    num = f'<span class="cc-n">{n:02d}</span>'
+    cnt = f'<span class="cc-c">{n:02d} / {total:02d}</span>'
+    tt = f'<span class="cht">{t}</span>'
+    if kind == 'field':
+        art = kit_rows(n, 0)
+        return f'<span class="cc cc-field{" fl" if flip else ""}">{num}{cnt}{tt}<span class="cc-a">{art}</span></span>'
+    if kind == 'paper':
+        art = kit_rows(n, 0)
+        return f'<span class="cc cc-paper"><span class="cc-a">{art}</span>{num}{tt}{cnt}</span>'
+    if kind == 'split':
+        art = kit_rows(n, 0)
+        return f'<span class="cc cc-split{" fl" if flip else ""}"><span class="cc-s">{num}{tt}{cnt}</span><span class="cc-a">{art}</span></span>'
+    if kind == 'band':
+        return f'<span class="cc cc-band">{num}{tt}<span class="cc-a">{kit_line(n)}</span></span>'
+    if kind == 'tab':
+        return f'<span class="cc cc-tab{" fl" if flip else ""}">{num}{tt}</span>'
+    if kind == 'stack':
+        return f'<span class="cc cc-stack"><span class="cc-a">{kit_rows(n + 3, 2)}</span>{num}{tt}</span>'
+    art = kit_rows(n, 5)
+    return f'<span class="cc cc-margin">{num}<span class="cc-m">{tt}<span class="cc-a">{art}</span></span></span>'
+
+
 NOCARD = re.compile(r'^(참고\s*문헌|참고|주석|각주|notes?|references?|bibliography|sources?|출처)$', re.I)
 
 
@@ -156,6 +247,7 @@ def space_cards(h):
     return h
 
 
+CARDS_V3 = True  # art direction 12/12: per-article card rhythm with the article's ASCII (cards.css)
 WEB_ALL_CARDS = True  # web: every chapter gets a small card (print keeps its own rhythm, WW_ALLCARDS=1 there for the same)
 
 
@@ -229,6 +321,7 @@ def md(text, num):
     major = major_chapters(h)
     heads = re.findall(r'<h2>(.*?)</h2>', h)
     total = len(re.findall(r'<h2>' + RN + r'\.\s', h)) if roman else sum(1 for x in heads if not NOCARD.match(re.sub('<[^>]+>', '', x).strip()))
+    plan = card_plan(total, major, sum(map(ord, CUR_SLUG or num)))
     def _ch(m):
         t = m.group(1)
         plain = re.sub('<[^>]+>', '', t).strip()
@@ -242,6 +335,9 @@ def md(text, num):
             return m.group(0)
         else:
             cnt[0] += 1; n = cnt[0]
+        if CARDS_V3:
+            kind = plan.get(n, 'band')
+            return f'<h2 class="ch cc-h cv-{kind}">{chapter_card(kind, n, total, t, n % 2 == 0)}</h2>'
         if roman and not WEB_ALL_CARDS and n not in major:  # small turn: numeral and title only, no card
             return f'<h2 class="ch compact"><span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
         return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, plain)}<span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
@@ -434,7 +530,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
 <link rel="icon" type="image/svg+xml" href="{B}mag/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="{B}mag/img/favicon_32.png"><link rel="apple-touch-icon" href="{B}mag/img/favicon_192.png">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"><link rel="stylesheet" href="{B}mag/grid.css"><link rel="stylesheet" href="{B}mag/responsive.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"><link rel="stylesheet" href="{B}mag/grid.css"><link rel="stylesheet" href="{B}mag/responsive.css"><link rel="stylesheet" href="{B}mag/cards.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
 
 
 def nav(B):
@@ -736,11 +832,12 @@ def idx(a):
 
 
 def page_article(issue, i, B='../../../'):
-    global CUR_TAGS, CUR_SLUG
+    global CUR_TAGS, CUR_SLUG, CUR_KIT
     a = issue['arts'][i]
     fm = a['fm']
     CUR_TAGS = fm.get('tags', '')
     CUR_SLUG = a['slug']
+    CUR_KIT = asciikit2.for_article(a['slug'], a) or asciikit.for_article(a['slug'], a)
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
     ccap = bi(esc(fm.get('image_credit_en', '')), esc(fm.get('image_credit_ko', ''))) if fm.get('image_credit_en') or fm.get('image_credit_ko') else ''
@@ -915,6 +1012,7 @@ def main():
     import webplates
     write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read() + webplates.CSS)
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
+    write('mag/cards.css', open(os.path.join(HERE, 'cards.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
     write('mag/tocrail.js', open(os.path.join(HERE, 'tocrail.js'), encoding='utf-8').read())
     write('mag/responsive.css', open(os.path.join(HERE, 'responsive.css'), encoding='utf-8').read())
