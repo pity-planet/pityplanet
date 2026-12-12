@@ -25,6 +25,8 @@ date: 2026-12-12
 
 ## 대상과 집계 기준
 
+> [질문] 무엇을 기준으로 극장의 한 해를 셌는가?
+
 공연 통계는 대개 전국이나 시도 단위로 나온다. 같은 숫자 안에 서울에서 내려온 전국투어와 동네 합창단의 정기연주회가 함께 들어 있다. 이 노트는 단위를 극장 하나로 줄여 보고자 한다. 대상은 광주 북구의 광주예술의전당이고, 2025년 1월부터 12월까지 누리집 공연일정에 오른 공연 249건을 하나씩 읽었다.[^1] 누리집은 지금 전남광주통합특별시(이하 통합특별시) 예술의전당이라는 이름을 쓰지만 이 글은 2025년의 이름 광주예술의전당을 쓴다. 극장이 직접 고른 공연과 빌려 준 무대가 각각 얼마인지 세고, 표값과 값을 받지 않은 공연의 건수도 센다.
 
 이 호의 연구 「한국 문화예술 시장 2025~2026」은 광주의 2025년 공연 티켓 판매액이 전국의 1.64%이고 그 가운데 70.8%가 대중음악이라고 밝혔다. 시 전체 통계로는 그 돈이 어떤 무대에서 나왔는지 알 수 없다. 한 극장의 목록으로 시 전체를 설명할 수는 없지만, 무대를 누가 채우는지는 볼 수 있다.
@@ -32,6 +34,8 @@ date: 2026-12-12
 <aside class="term"><b>대관공연</b> 극장이 날짜와 공간을 빌려 주고, 출연자와 표값과 판매는 빌린 쪽이 맡는 공연. 이 누리집은 대관공연의 문의와 예매를 각 공연의 기획사에 하라고 안내한다.[^1] 극장이 주최자로 이름을 올리고 직접 고른 공연은 기획공연이다. 광주광역시 소속 교향악단이나 합창단 같은 시립예술단의 공연은 따로 구분한다. 9월에 극장이 연 공연예술축제 그라제(GRAJE)의 7건은 누리집에서 축제공연으로 구분되지만 극장이 연 축제이므로 기획공연에 넣었다.</aside>
 
 ## 무대를 채운 쪽
+
+> [질문] 무대는 누가 채웠는가?
 
 249건 가운데 대관*이 138건(55.4%), 시립예술단**이 78건(31.3%), 기획이 33건(13.3%)이다. 시립예술단 78건에는 병원 로비나 공원에서 연 찾아가는 공연 29건이 들어 있다. 이를 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 시립예술단이 22.5%, 기획이 14.2%다(그림 1). 객석이 1,517석인 대극장에서는 85건 중 54건이, 464석인 소극장에서는 133건 중 84건이 대관이었다.[^2]
 
@@ -73,6 +77,8 @@ date: 2026-12-12
 
 ## 값을 받은 공연과 받지 않은 공연
 
+> [질문] 값을 받은 공연과 받지 않은 공연은 어떻게 갈리는가?
+
 값을 받지 않은 공연은 89건으로 전체의 35.7%다. 구분에 따라 차이가 크다(그림 2). 대관은 138건 중 68건(49.3%)이 값을 받지 않았고 그 가운데 40건은 전석 초대였다. 시립예술단은 78건 중 18건(23.1%)인데, 16건이 극장 밖 찾아가는 공연이다. 기획은 33건 중 3건(9.1%)으로 그라제 야외 콘서트와 키즈 디제잉 파티, 12월의 여객기 참사 추모연주회다.
 
 <figure class="chart" id="fig2">
@@ -101,6 +107,8 @@ date: 2026-12-12
 
 ## 대관이 많은 까닭과 시 전체 통계
 
+> [질문] 대관이 많은 까닭은 무엇이고 시 전체 통계와는 어떻게 이어지는가?
+
 극장의 안내로 확인되는 것은 대관의 문턱이다. 대관은 4월과 9월의 정기 공고와 수시 공고로 신청을 받고, 극장이 심의해 허가한다.[^3] 사용료는 하루를 오전, 오후, 야간으로 나눈 한 번에 대극장은 공연 기준 13만~21만 원, 소극장은 5만~9만 원이다.[^3] 야간 사용료를 객석으로 나누면 대극장은 한 석에 약 138원, 소극장은 약 194원이다. 안내에는 감면 규정이 없고, 극장 자체 프로그램에 날짜를 먼저 배정하는지도 적혀 있지 않다. 이 요금이면 입장료를 받지 않는 발표회도 극장을 쓸 수 있다. 무료 대관 68건 중 40건이 전석 초대인 것은 이 구조와 맞는다. 다만 초대 공연의 주최자가 수익보다 발표나 행사를 목적으로 했다는 점은 목록에서 확인되지 않으므로 가설로 둔다. 같은 요금으로 최고가 10만 원 이상의 표를 파는 쪽도 있다. 대극장 야간 사용료 21만 원은 이문세 콘서트의 최고가 표(17만 원) 두 장 값에 못 미친다.
 
 이 호의 연구는 광주의 2025년 대중음악 판매액이 200억 9,267만 원이고 1매당 평균이 약 13만 1,600원이라고 밝혔다. 대극장 한 회차가 모두 팔려도 1,517석에 13만 1,600원을 곱하면 약 2억 원이므로, 200억 원은 그런 회차 100번쯤의 매출이다. 이 극장의 대극장 대관 중 대중가수의 콘서트와 투어는 12건이어서 시 전체 판매액의 일부만 설명한다. 나머지가 다른 어떤 무대에서 나왔는지는 이 목록으로 알 수 없다. 대관이 시 통계의 쏠림에 얼마나 기여하는지는 다른 공연장의 목록을 같은 방식으로 세어 보아야 말할 수 있다.
@@ -108,6 +116,8 @@ date: 2026-12-12
 대관이 극장 운영의 큰 몫이라는 점은 광주만의 일이 아니다. 2023년 기준 전국 문예회관 271곳의 수입 가운데 티켓 판매액과 출연료를 뺀 시설 수입은 892억 원이고, 그중 공연장 대관수입이 515억 원(57.8%)이었다.[^4]
 
 ## 2026년의 약속과 2025년의 목록
+
+> [질문] 2026년의 약속과 2025년의 목록은 얼마나 닿아 있는가?
 
 극장은 2025년 2월에 상반기 기획공연을 알리면서 오케스트라 초청 특별기획, 포시즌, 포커스, 11시 음악산책, 아트위크를 축으로 꼽았다.[^5] 목록에서 센 기획 33건은 11시 음악산책 8건, 포시즌 6건, 포커스 5건, 특별기획 3건, 아트위크 1건, 그라제 7건, 외부 기관과 함께 만든 공연 3건이다. 11시 음악산책 8건은 2월 보도가 예고한 횟수와 같다.
 
@@ -131,6 +141,8 @@ date: 2026-12-12
 
 ## Subject and counting basis
 
+> [Question] By what standard was the theatre's year counted?
+
 Performance statistics usually come at the national or provincial level. The same figure holds a national tour from Seoul and the regular concert of a neighborhood choir. This note shrinks the unit to one venue. It reads, one by one, the 249 programs that Gwangju Arts Center in Buk District listed on the schedule of its website from January to December 2025.[^1] The website is now named Jeonnam-Gwangju Special City Arts Center, and this note uses the name of 2025. It counts how many programs the venue chose itself and how many it lent its stage for, and also checks ticket prices and the number of programs that charged nothing.
 
 This issue's study, "The Korean Arts Market, 2025–2026," reports that Gwangju's 2025 performance ticket sales were 1.64% of the national total and that 70.8% of them came from popular music. Citywide statistics cannot tell which stages that money came from. One venue's list cannot explain the whole city, but it can show who fills a stage.
@@ -138,6 +150,8 @@ This issue's study, "The Korean Arts Market, 2025–2026," reports that Gwangju'
 <aside class="term"><b>Rental</b> A program for which the venue lends dates and space, and the borrower handles performers, ticket prices and sales. The website tells readers to ask the organizer of each rental program about inquiries and booking.[^1] A program the venue lists itself as host and has chosen is a planned program. Programs by the resident ensembles of Gwangju Metropolitan City, such as the orchestra and the choir, form a separate category. The 7 programs of the GRAJE performing-arts festival, which the venue ran in September, are labeled festival programs on the website, but because the venue ran the festival they are counted as planned programs.</aside>
 
 ## Who filled the stages
+
+> [Question] Who filled the stage?
 
 Of the 249 programs, rentals were 138 (55.4%), the municipal ensembles 78 (31.3%) and the venue's planned programs 33 (13.3%). The ensembles' 78 include 29 outreach performances in hospital lobbies and parks. Without them, the 218 stagings inside the main and small halls were 63.3% rentals, 22.5% ensemble programs and 14.2% planned programs (Figure 1). In the main hall, with 1,517 seats, 54 of 85 programs were rentals, and in the small hall, with 464 seats, 84 of 133.[^2]
 
@@ -175,6 +189,8 @@ From April to December the list carries 21 to 33 programs a month. September's 1
 
 ## Programs that charged and programs that did not
 
+> [Question] How do ticketed and free performances divide?
+
 Programs that charged nothing number 89, or 35.7% of all. The share differs a great deal by category (Figure 2). Of the 138 rentals, 68 (49.3%) were free, and 40 of those were by invitation only. Of the 78 ensemble programs, 18 (23.1%) were free, and 16 of those were outreach performances outside the venue. Of the 33 planned programs, 3 (9.1%) were free: the outdoor concert and the kids' DJ party of GRAJE, and a December memorial concert for the air disaster.
 
 <figure class="chart" id="fig2">
@@ -203,6 +219,8 @@ Looking at the 54 rentals in the main hall alone, 22 had a top ticket of 100,000
 
 ## Why rentals are many, and the citywide statistics
 
+> [Question] Why are rentals so many, and how does this connect to the citywide statistics?
+
 The venue's own guide shows how low the threshold for renting is. Requests are taken in regular calls in April and September and in ad hoc calls, and the venue reviews and permits them.[^3] The fee for one block of the day, morning, afternoon or evening, is 130,000 to 210,000 won for the main hall and 50,000 to 90,000 won for the small hall, on the performance rate.[^3] Divided by seats, the evening fee comes to about 138 won a seat in the main hall and about 194 won in the small hall. The guide lists no discount rule, and it does not say whether the venue's own programs get dates first. At these rates even a recital that charges no admission can use the venue, which fits the 40 invitation-only programs among the 68 free rentals. Whether those hosts sought a showcase rather than income is not shown in the list, so it stays a hypothesis. At the same rate, other hosts sell tickets of 100,000 won or more. The evening fee of 210,000 won for the main hall is less than the price of two top tickets (170,000 won each) for the Lee Moon-sae concert.
 
 This issue's study reports that Gwangju's popular-music ticket sales in 2025 were 20.09 billion won, at an average of about 131,600 won a ticket. Even if one main-hall performance sold out, 1,517 seats at 131,600 won come to about 200 million won, so 20 billion won equals about a hundred such nights. The venue's main hall had 12 rentals by popular singers, which explains only part of the citywide figure. Which other stages produced the rest cannot be told from this list. How much rentals contribute to the citywide concentration can be said only after other venues' lists are counted the same way.
@@ -210,6 +228,8 @@ This issue's study reports that Gwangju's popular-music ticket sales in 2025 wer
 That rentals are a large share of a venue's operation is not special to Gwangju. In 2023 the 271 public arts centers nationwide had 89.2 billion won of income other than ticket sales and performer fees, and 51.5 billion won of it, 57.8%, was rental income.[^4]
 
 ## The 2026 promise and the 2025 list
+
+> [Question] How close are the promises for 2026 to the list of 2025?
 
 When it announced its first-half planned programs in February 2025, the venue named five pillars: special orchestra invitations, For Season, Focus, the 11 a.m. Music Walk, and Art Week.[^5] The 33 planned programs on the list are 8 of the Music Walk, 6 of For Season, 5 of Focus, 3 special programs, 1 of Art Week, 7 of GRAJE and 3 made with outside bodies. The 8 Music Walk programs match the number the February press report announced.
 

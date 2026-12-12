@@ -25,6 +25,8 @@ date: 2026-12-12
 
 ## 이 앨범의 자리
 
+> [질문] 이 앨범은 어떤 자리에서 나왔는가?
+
 〈A Great Day in Newcastle〉은 영국 뉴캐슬 어폰 타인의 재즈 팀 냇츠(Knats)가 2026년 5월 1일에 낸 두 번째 앨범이다. 수록곡은 아홉 곡이고, 프로듀서는 블랙 미디(black midi)\*에서 노래하고 기타를 친 게오르디 그립(Geordie Greep)이다.[^1] 앨범은 처음에 3월 6일 게어박스 레코즈(Gearbox Records)에서 나올 예정이었으나 폰태나(Fontana)로 옮기면서 5월 1일로 미뤄졌다.[^2][^3] 같은 해 7월에 발표된 머큐리 프라이즈\* 최종 후보 열두 장에 이 앨범이 들어갔고, 10월 22일 뉴캐슬의 유틸리타 아레나에서 열린 시상식에서는 레이(RAYE)가 상을 받았다.[^4][^5]
 
 [\*] 블랙 미디: 영국의 록 밴드다. 게오르디 그립은 이 밴드에서 노래와 기타를 맡았다. 이 앨범에서도 일렉트릭 기타로 참여한 것으로 크레디트에 올라 있다.[^1]
@@ -35,6 +37,8 @@ date: 2026-12-12
 
 ## 두 사람과 이름
 
+> [질문] 냇츠는 누구이고 이름은 어디에서 왔는가?
+
 냇츠는 베이시스트 스탠 우드워드(Stan Woodward)와 드러머 킹 데이비드 아이크 엘레치(King David-Ike Elechi)가 중심이다. 두 사람은 방과 후 동아리에서 만나 아크틱 몽키스와 메탈리카를 연주하다가 팀을 꾸렸고, 이후 런던의 트리니티에서 공부했다.[^9] 팀 이름은 스탠을 거꾸로 읽은 냇스(Nats)에 킹의 첫 글자 K를 붙인 것이다. (이름을 짓는 데 든 재료는 한 사람의 이름 하나와 알파벳 한 자였다.) 트럼펫 연주자 퍼그 킬즈비(Ferg Kilsby)는 같은 뉴캐슬 출신으로 인스타그램 영상에서 눈에 띈 연주자였고, 우드워드는 그를 잃어버린 고리(missing link)라고 불렀다.[^9] 2020년에 두 사람은 스튜디오를 빌려 곡을 쓰는 프로덕션 듀오로 시작했으며, 킬즈비는 그로부터 2년쯤 뒤에 들어왔다.[^10]
 
 2025년의 첫 앨범 〈Knats〉는 게어박스에서 나왔다. 데이미언 앨번(Damon Albarn)의 개인 스튜디오 스튜디오 13에서 녹음했고, 믹스는 휴 패드검(Hugh Padgham)이 맡았다.[^9] 우드워드는 그 시기의 인터뷰에서 영국 재즈 신의 일부이긴 하지만 런던 재즈를 하는 것은 아니라고 했다.[^9] 팀은 자기 음악을 게오르디 재즈(Geordie jazz)\*라고 부르는데, 첫 앨범에는 드럼 앤 베이스풍의 춤추기 좋은 그루브와 공격적인 선율이 있다고 소개되었다.[^9] 두 번째 앨범의 보도자료는 이 팀이 그립과 에디 차콘(Eddie Chacon)의 라이브 밴드로 순회했고, 첫 앨범이 의회 재즈 어워드의 최우수 신인 부문 후보에 올랐다고 적었다.[^11]
@@ -42,6 +46,8 @@ date: 2026-12-12
 [\*] 게오르디: 뉴캐슬 어폰 타인 사람이나 그 지역의 말씨를 가리키는 말이다.
 
 ## 계보: 어디에서 이어졌나
+
+> [질문] 이 소리는 어디에서 이어졌는가?
 
 우드워드와 엘레치가 직접 밝힌 영향원은 재즈 바깥에서 시작한다. 우드워드의 아버지는 디제이 세븐(Se7en)이라는 이름으로 드럼 앤 베이스를 틀었고, 옛 드럼 앤 베이스 음반 가운데 상당수가 훌륭한 재즈 샘플에서 나왔기 때문에 아버지가 그 길로 재즈에 들어왔다고 우드워드는 말했다.[^9] 우드워드 자신은 밍거스와 허비 행콕을 들으며 자랐고, 마일스 데이비스의 〈Seven Steps to Heaven〉을 영향원으로 들었다.[^9] 엘레치는 교회에서 부르던 노래와 어머니가 듣던 데이비드 샌본, 브라이언 컬버슨 같은 스무스 재즈, 90년대 힙합의 샘플, 세네갈을 비롯한 서아프리카 음악을 이야기했다.[^9] 킬즈비에게는 재즈 팬인 아버지와 재즈 드러머인 형이 있었다.[^9]
 
@@ -53,6 +59,8 @@ date: 2026-12-12
 
 ## 시가 들어온 뒤
 
+> [질문] 낭독 시는 앨범을 어떻게 바꾸었는가?
+
 쿠퍼 롭슨(Cooper Robson)은 낭독 시인이고, 본업은 영국 국민보건서비스(NHS)의 데이터 분석가다.[^14] 롭슨은 스스로를 침실에서 글을 쓰는 시인일 뿐이라고 소개했다.[^14] (본업이 데이터를 읽는 일인 사람이 앨범의 첫 곡을 연다.) 우드워드는 롭슨이 참여하고 나서 모든 것이 바뀌었다고 말했다.[^2] 여러 소개글은 우드워드가 오래 써 온 연주곡들에 이때 비로소 주제와 이야기가 생겼다고 설명한다.[^2][^11] 롭슨은 앨범의 구조를 한 문장으로 말했다. 인사로 시작해 작별로 끝나고, 그 사이의 모든 것이 게오르디라는 것이다.[^14]
 
 이 설계가 곡 배치에 그대로 드러난다. 첫 곡 〈7 Bridges to Burn〉은 롭슨의 낭독이 이끄는 2분 44초짜리 소품이다.[^17] 클래시는 이 곡에서 롭슨이 성미가 급한 인물 하나를 그린다고 썼고, 호른과 현이 쌓이고 피아노가 받치는 연주는 달콤한 감상에 가깝다고 했다.[^6] 팔 아웃은 같은 곡을 어느 동네 청년을 다룬 우스운 일화로 읽었으며, 플루트 선율이 호른과 피아노 모티프로 넘어간다고 적었다.[^7] 마셜 구(Marshall Gu)는 롭슨이 아서(Arthur), 스트라바(Strava), 차바(charva), 발라클라바(ballet-clava) 같은 말로 운을 맞춘다고 옮겼고, 우드워드가 이 도입부를 라흐마니노프풍의 낭만적인 발상으로 설명했다고 전했다.[^16]
@@ -61,11 +69,15 @@ date: 2026-12-12
 
 ## 제목과 표지
 
+> [질문] 제목과 표지는 어떤 사진을 불러오는가?
+
 앨범 제목과 표지는 아트 케인(Art Kane)\*이 1958년에 찍은 사진 〈A Great Day in Harlem〉을 가져온다. 이 사진은 1958년 8월 12일 뉴욕 할렘의 이스트 126번가 17번지 앞에 재즈 연주자 57명이 모여 찍은 단체 사진이고, 《에스콰이어》 1959년 1월호 가운데 면에 실렸다.[^18] 냇츠의 표지에는 연주자 대신 밴드와 가족, 간호사, 화가, 개를 산책시키는 사람들이 타인 다리 벽화 앞에 서 있다.[^14] 우드워드는 표지가 모든 것을 한 꾸러미로 묶어 준다고 말했다.[^14] 재즈 역사에서 한 세대의 연주자를 한 장면에 모은 사진의 형식을 빌려 한 동네의 사람들을 모은 것이므로, 이 표지는 앨범이 연주자의 이름보다 지역 공동체를 앞세우려 한다는 신호로 읽을 수 있다. 우드워드가 최근 인터뷰에서 커뮤니티가 매우 단단하다고 말한 것과도 맞는다.[^14]
 
 [\*] 아트 케인: 미국의 사진작가다. 〈A Great Day in Harlem〉은 그의 대표작으로, 사진 속 연주자는 57명이다.[^18]
 
 ## 앞의 세 곡
+
+> [질문] 앨범은 첫머리에서 무엇을 보여 주는가?
 
 두 번째 곡 〈Gainsborough Grove〉는 1분 50초이고, 한 서평은 이 곡을 2분이 채 안 되는 호른 중심의 곡이라고 적었다.[^17][^8] 마셜 구는 엘레치의 드럼 위로 극적인 호른이 나오고 곡 중간에 하드 밥으로 바뀐다고 쓰면서, 선율이 영화 〈위플래시〉의 〈Caravan〉 마지막 장면을 닮았다고 했다.[^16] 클래시는 이 곡이 첫 앨범과 닮았지만 더 크고 웅장하다고 했고, 팔 아웃은 어두운 누 재즈로 시작해 점점 느슨하고 흥겨워져 뉴캐슬의 경기날 분위기를 떠올리게 한다고 썼다.[^6][^7] 같은 곡에 하드 밥이라는 이름과 누 재즈라는 이름, 첫 앨범의 연장이라는 평이 함께 붙었다는 사실은 1분 50초 안에 장르의 경계가 여러 번 지나간다는 뜻으로 읽힌다.
 
@@ -85,6 +97,8 @@ date: 2026-12-12
 
 ## 가운데 세 곡
 
+> [질문] 가운데 세 곡은 앨범에서 어떤 구실을 하는가?
+
 네 번째 곡 〈Messy-In〉은 5분 41초이고, 제목은 메시앙(Messiaen)의 이름을 비튼 말장난으로 읽힌다고 마셜 구가 썼다.[^17][^16] 같은 평자는 크레디트에 그립의 기타가 올라 있는데도 이 곡에서 그의 연주를 가려내기 어렵다고 적었다. 컬트 팔로잉은 이 곡을 앨범에서 비교적 부드러운 대목으로, 릴 리뷰스(Reel Reviews)는 으스대는 맛과 날카로운 연주와 뜻밖의 전개가 한꺼번에 있는 곡으로 읽었다.[^15][^23] 두 평은 같은 곡을 서로 다른 온도로 묘사하는데, 곡이 5분 41초로 길어 한 곡 안에 부드러운 대목과 힘을 쓰는 대목이 함께 들어갈 수 있었기 때문으로 보인다.
 
 다섯 번째 곡 〈Azure Blues〉는 5분 9초다.[^17] 컬트 팔로잉은 이 곡을 놀랍다고 썼고, 자신이 들어 본 현대 재즈 가운데 가장 훌륭한 곡의 하나라고까지 했다.[^15] 이 평은 앨범에 별 다섯 개를 준 평이고, 평자가 이 곡을 앨범의 중심으로 삼았다는 점이 눈에 띈다. 한편 클래시와 팔 아웃은 다음 곡을 앨범에서 가장 뛰어난 곡으로 꼽았다.[^6][^7]
@@ -92,6 +106,8 @@ date: 2026-12-12
 여섯 번째 곡 〈Bigg Market Scrappa〉는 첫 곡과 같은 2분 44초로 앨범에서 둘째로 짧다.[^17] 빅 마켓(Bigg Market)은 뉴캐슬 도심의 옛 시장 거리이고 술집이 몰린 밤 문화로 알려진 곳이다. 클래시는 이 곡을 유독하게 남성성을 다룬 이야기로 읽었으며, 구슬픈 호른 아래로 박력 있고 거친 베이스 라인이 뛴다고 적었다.[^6] 컬트 팔로잉은 어수선한 밤과 구슬픈 아침이 떠오른다고 했다.[^15] 이 곡이 가운데에 놓인 배치가 눈에 띈다. 길이가 5분을 넘는 〈Wor Jackie〉, 〈Messy-In〉, 〈Azure Blues〉 세 곡 뒤에 3분 안쪽의 곡이 오고, 다시 5분에 가까운 〈Carpet Doctor〉가 이어진다. 앨범에는 3분 아래의 곡이 세 곡 있으며 첫 곡, 둘째 곡, 여섯째 곡이다. 이 짧은 곡들은 긴 곡들 사이의 경첩 구실을 한다고 볼 수 있지만, 이것은 곡 길이에서 나온 추측이고 팀이 그렇게 설계했다고 밝힌 자료는 없다.
 
 ## 뒤의 세 곡
+
+> [질문] 뒤의 세 곡은 앨범을 어떻게 닫는가?
 
 일곱 번째 곡 〈Carpet Doctor〉는 그립이 참여한 곡으로 표기되며 길이는 4분 54초다.[^1][^17] 팔 아웃은 이 곡이 출소 이후의 삶을 다루고 우드워드의 가족에게서 영감을 얻었다고 썼다.[^7] 마셜 구는 이 곡이 앨범에서 가장 노골적으로 록에 가까우며 그립의 기타로 열린다고 했고, 컬트 팔로잉은 위협적인 분위기의 연주곡으로 들으면서도 재즈의 기본에서 벗어나지 않는다고 평했다.[^16][^15] 크레디트에서 그립의 이름이 곡 제목 옆에 직접 붙은 곡은 이 곡 하나이고, 앞서 본 대로 〈Messy-In〉에서는 한 평자가 그의 연주를 가려내기 어렵다고 썼다.[^16]
 
@@ -103,17 +119,23 @@ date: 2026-12-12
 
 ## 도시와 동네
 
+> [질문] 앨범은 뉴캐슬을 어떻게 담았는가?
+
 앨범은 뉴캐슬의 구체적인 장소와 사물로 가득하다. 뉴캐슬 유나이티드의 구단 매체에 실린 인터뷰는 이 앨범이 구단과 탄광, 스토티(stottie)라 불리는 빵, 빅 마켓을 언급한다고 적었다.[^14] 우드워드는 세인트 제임스 파크 근처에서 자랐고, 밴드는 구단의 새 아디다스 오리지널스 제품군의 모델로 서기도 했다.[^14] 앨범 제목과 표지, 첫 곡의 낭독과 마지막 곡의 광부 노래는 모두 같은 도시를 가리키지만, 지역을 칭송하는 방식은 한결같지 않다. 〈Bigg Market Scrappa〉와 〈Never Gonna Be A Boxer〉는 이 도시의 폭력과 남성성을 다루고, 〈Carpet Doctor〉는 출소 이후의 삶을 다룬다.[^6][^7][^24]
 
 지역 음악계에 관한 멤버들의 말은 신중하다. 킬즈비는 자신이 운이 좋았다고 하면서 예술 부문이 천천히 깎여 나가고 있다고 말했고, 머큐리 프라이즈 후보가 사업에는 도움이 되어도 풀뿌리 음악계에는 실제로 도움이 되지 않는다고 했다.[^10] 엘레치는 다음 작업에서는 아직 가 보지 않은 영역으로 얼마나 멀리 갈 수 있는지 보겠다고 했다.[^10] 앨범은 미국 SXSW 데뷔 직후에 나왔고, 팀은 첫 단독 투어와 영국 밖 공연을 이 시기에 처음 했다.[^1][^10]
 
 ## 편성과 만든 방식
 
+> [질문] 스무 명 안팎의 연주자는 어떻게 이 앨범을 만들었는가?
+
 크레디트에는 연주자가 스무 명 안팎으로 올라 있다. 베이스와 신스 베이스는 우드워드, 드럼과 타악은 엘레치, 트럼펫과 플루겔혼은 킬즈비, 테너 색소폰은 존슨, 건반은 샌드로 샤고로드스키(Sandro Shargorodsky)다. 여기에 트럼펫, 트롬본 둘, 프렌치 호른, 클라리넷, 플루트와 알토 플루트, 알토 색소폰, 바이올린 둘, 비올라, 첼로, 일렉트릭 기타가 더해지고, 알토 색소폰 연주자 오토 캄파(Otto Kampa)는 지휘도 맡았다.[^1] 중심 편성은 베이스, 드럼, 트럼펫, 색소폰, 건반이라는 작은 재즈 팀이지만 앨범의 소리는 목관, 금관, 현이 층을 이루는 편성으로 짜여 있다.
 
 만든 방식은 연주자들이 직접 설명했다. 엘레치는 그립의 스튜디오에서 모든 데모를 녹음했고 대부분의 곡이 크게 바뀌었으며, 녹음에 들어갈 즈음에는 곡들이 완전히 굳어 있었다고 했다.[^10] 같은 인터뷰에서 그는 록의 영향이 앨범에 훨씬 더 많은 것을 더해 준다고 말했다.[^10] 녹음은 시모네 갈리초(Simone Gallizio)가 피시 팩토리 스튜디오에서 맡았고, 믹스는 첫 앨범과 같은 휴 패드검이 크리스 웹(Chris Webb)과 프라이어리 스튜디오에서 했다.[^1][^11] 이 증언대로라면 앨범은 작곡과 편곡을 먼저 굳힌 뒤에 녹음한 작품이다.
 
 ## 이 계보에 더한 것
+
+> [질문] 이 앨범은 계보에 무엇을 더했는가?
 
 이 절은 필자의 해석이다. 앞에서 확인한 영향원은 하나씩 보면 모두 선례가 있다. 드럼 앤 베이스와 재즈 샘플의 관계, 밍거스와 행콕 이후의 재즈, 메시앙의 선법, 록 쪽 프로듀서의 참여가 그렇다. 이 앨범에서 새로 읽히는 것은 이 재료들이 뉴캐슬이라는 한 도시의 이야기 안에 함께 들어 있다는 점이다.
 
@@ -122,6 +144,8 @@ date: 2026-12-12
 이 해석에는 한계가 있다. 낭독의 내용을 따라가지 못하는 필자가 서사의 짜임을 온전히 판단하기는 어렵고, 선법이 곡의 실제 화성에서 어떻게 작동하는지는 연주자의 악보와 해설이 공개되어야 확인된다.
 
 ## 엇갈린 평가와 남는 질문
+
+> [질문] 평가는 어디에서 엇갈렸는가?
 
 평가는 대체로 호의적이었다. 피치포크의 아치 포드(Archie Forde)는 7.7점을 주면서 이 팀이 연주자로서도, 영국 재즈의 범위를 넘는 작곡을 하는 집단으로서도 뛰어나다고 평했다.[^1] 가디언의 올리브 포메시(Olive Pometsey)는 재즈가 넓고 다채롭다고 했고, 모조(Mojo)는 별 다섯 중 넷을 주었다.[^1] 라인 오브 베스트 핏은 연말 결산에서 이 앨범을 39위에 올리며, 펑크라는 이름표는 이 음악의 사려 깊고 영혼이 깃든 면을 가린다고 지적했다.[^25] 반면 앞서 말한 뉴스레터는 다운비트 평자의 별 두 개가 유럽의 평가가 대체로 별 넷 안팎이라는 것과 갈린다고 전한다.[^8] 다운비트 평은 이 뉴스레터를 거친 전언이어서 근거가 약하므로 평가가 엇갈렸다는 사실만 적어 둔다.
 
@@ -164,6 +188,8 @@ date: 2026-12-12
 
 ## Where the album stands
 
+> [Question] Where does this album stand?
+
 A Great Day in Newcastle is the second album by Knats, a jazz group from Newcastle upon Tyne, released on 1 May 2026. It has nine tracks and was produced by Geordie Greep, who sang and played guitar in black midi\*.[^1] It was first due on 6 March from Gearbox Records, and moved to Fontana and to 1 May.[^2][^3] It made the twelve-album shortlist for the 2026 Mercury Prize\*, and at the ceremony at Newcastle's Utilita Arena on 22 October, RAYE took the award.[^4][^5]
 
 [\*] black midi: a British rock band. Geordie Greep sang and played guitar in it, and he is credited here on electric guitar.[^1]
@@ -174,6 +200,8 @@ Reviews came earlier. Pitchfork gave it 7.7 out of 10, Clash gave 8, and Far Out
 
 ## Two players and a name
 
+> [Question] Who are Knats, and where does the name come from?
+
 Knats centres on the bassist Stan Woodward and the drummer King David-Ike Elechi. They met in an after-school club, played Arctic Monkeys and Metallica covers, formed a band, and later studied in London at Trinity.[^9] The name is Stan reversed, Nats, with a K for King. They found the trumpeter Ferg Kilsby, another Geordie, in an Instagram video, and Woodward called him the missing link.[^9] In 2020 the two began as a production duo who rented a studio to write, and Kilsby joined about two years later.[^10]
 
 The first album, Knats (2025), came out on Gearbox. It was recorded at Studio 13, Damon Albarn's private studio, and mixed by Hugh Padgham.[^9] Woodward said at the time that they belong to the British jazz scene but do not play London jazz.[^9] The group calls its music Geordie jazz\*. The press release for the second album says the group had toured as the live band for Greep and for Eddie Chacon, and that the debut was nominated for Best Breakthrough Artist at the Parliamentary Jazz Awards.[^11]
@@ -181,6 +209,8 @@ The first album, Knats (2025), came out on Gearbox. It was recorded at Studio 13
 [\*] Geordie: a person from Newcastle upon Tyne, or the speech of that area.
 
 ## Lineage: where it comes from
+
+> [Question] From where does this sound descend?
 
 The influences that Woodward and Elechi name themselves start outside jazz. Woodward's father played drum and bass as DJ Se7en, and since many old drum and bass records came from great jazz samples, his father came into jazz that way, Woodward said.[^9] Woodward grew up listening to Mingus and Herbie Hancock and named Miles Davis's Seven Steps to Heaven.[^9] Elechi spoke of church singing, the smooth jazz his mother played (David Sanborn, Brian Culbertson), 90s hip-hop samples and West African music, Senegal's in particular.[^9] Kilsby had a jazz-fan father and an older brother who was a jazz drummer.[^9]
 
@@ -192,6 +222,8 @@ The clearest classical reference is Messiaen. Noisemelt writes that Woodward has
 
 ## After the poet came
 
+> [Question] How did the spoken poetry change the album?
+
 Cooper Robson is a spoken-word poet who works as a data analyst for the NHS.[^14] Woodward said that when Robson got involved, everything changed.[^2] Several introductions describe instrumentals written earlier that now had stories attached.[^2][^11] Robson summed up the structure himself: it says hello, it says goodbye, and everything in the middle is Geordie.[^14]
 
 The sequencing shows that design. The first track, 7 Bridges to Burn, is a 2:44 piece led by Robson's recitation.[^17] Clash heard him sketching a short-tempered character over horns, strings and piano; Far Out read it as a funny vignette about a local lad, with a flute line leading into a horn and piano motif.[^6][^7] Marshall Gu notes Robson rhyming Arthur, Strava, charva and ballet-clava, and reports Woodward calling the opening a Rachmaninoff-style romantic idea.[^16]
@@ -200,11 +232,15 @@ The recitation is a double threshold for listeners outside Newcastle, since its 
 
 ## Title and cover
 
+> [Question] Which photograph do the title and cover call up?
+
 The title and cover borrow from Art Kane\*'s 1958 photograph A Great Day in Harlem, a group portrait of 57 jazz musicians taken on 12 August 1958 in front of 17 East 126th Street in Harlem and run as the centrefold of Esquire's January 1959 issue.[^18] On the Knats cover, in place of the musicians stand the band with family, nurses, artists and dog walkers in front of a Tyne Bridge mural.[^14] Woodward said the cover wraps it all up in one package.[^14] Taking the form of a picture that gathered a generation of players and filling it with a neighbourhood's people reads as a sign that the album puts local community ahead of individual names, and it matches Woodward's remark in a recent interview that the community is so strong.[^14]
 
 [\*] Art Kane: an American photographer. A Great Day in Harlem is his best-known work, and it shows 57 musicians.[^14]
 
 ## The first three tracks
+
+> [Question] What does the album show in its opening?
 
 Track two, Gainsborough Grove, runs 1:50, and one review calls it a horn-driven piece under two minutes.[^17][^8] Gu hears dramatic horns over Elechi's drums and a switch to hard bop halfway, with a melody that recalls the Caravan finale of Whiplash.[^16] Clash found it close to the debut but bigger; Far Out heard dark nu-jazz loosening into something joyful, like a match day.[^6][^7] Critics gave one short piece three genre names, which says something about it.
 
@@ -218,6 +254,8 @@ One listener charted its course: drums under a short spoken intro, bass forward 
 
 ## The middle three
 
+> [Question] What role do the middle three tracks play on the album?
+
 Track four, Messy-In (5:41), carries a title Gu reads as a play on Messiaen's name; he adds that Greep is credited with guitar here yet hard to pick out.[^17][^16] Cult Following hears a softer stretch; Reel Reviews hears swagger, sharp playing and surprises.[^15][^23] The long form lets one track hold both.
 
 Track five, Azure Blues (5:09), moved Cult Following to call it among the finest modern jazz the reviewer had heard, in a five-star review whose enthusiasm should be weighed accordingly.[^17][^15] Clash and Far Out chose the next track instead.[^6][^7]
@@ -225,6 +263,8 @@ Track five, Azure Blues (5:09), moved Cult Following to call it among the finest
 Track six, Bigg Market Scrappa (2:44), is named for a street in central Newcastle known for night-time drinking. Clash reads it as a story of toxic masculinity, with mournful horns over a throbbing, lairy bass line; Cult Following hears messy nights and mournful mornings.[^6][^15] Its placement is notable. After three tracks over five minutes comes one under three, then the nearly five-minute Carpet Doctor. Three tracks fall under three minutes, the first, second and sixth, and they may work as hinges between longer pieces. That is an inference from lengths, not something the group has said.
 
 ## The last three
+
+> [Question] How do the last three tracks close the album?
 
 Track seven, Carpet Doctor (4:54), credits Greep as a featured player.[^1][^17] Far Out says it deals with life after prison and drew on Woodward's family; Gu calls it the most openly rock track, opened by Greep's guitar; Cult Following hears a menacing instrumental that stays within jazz fundamentals.[^7][^16][^15] That the producer steps forward on one track only is telling.
 
@@ -236,17 +276,23 @@ Track nine, Farewell Johnny Miner (5:41), reworks Ed Pickford's folk song agains
 
 ## City and neighbourhood
 
+> [Question] How does the album hold Newcastle?
+
 The album is full of specific Newcastle places and things. An interview on Newcastle United's club site says the record refers to the club, the coal mines, the bread known as the stottie, and the Bigg Market.[^14] Woodward grew up near St James' Park, and the band also modelled the club's new adidas Originals range.[^14] The title and cover, the recitation on the first track and the miners' song on the last all point to the same city, but the way the region is praised is not uniform. Bigg Market Scrappa and Never Gonna Be A Boxer deal with the city's violence and masculinity, and Carpet Doctor with life after prison.[^6][^7][^24]
 
 The members' remarks about the local music scene are cautious. Kilsby said he was lucky and that the arts have been slowly eroding, and that a Mercury nomination brings more business but does not actually help the grassroots scene.[^10] Elechi said that next they have a completely different uncharted territory to see how far they can go.[^10] The album came out right after the group's US debut at SXSW, and the first headline tour and first gigs outside the UK came in this period.[^1][^10]
 
 ## Instrumentation and method
 
+> [Question] How did some twenty players make this album?
+
 More than twenty players are credited: Woodward on bass and synth bass, Elechi on drums and percussion, Kilsby on trumpet and flugelhorn, Johnson on tenor saxophone, Sandro Shargorodsky on keyboards, plus trumpet, two trombones, French horn, clarinet, flute and alto flute, alto saxophone, two violins, viola, cello and electric guitar. Otto Kampa also conducts.[^1] The core is a small jazz group, but the record is scored as layered woodwind, brass and strings.
 
 Elechi said they recorded all the demos at Greep's studio, most tunes changed hugely, and by recording time everything was solid; he added that the rock influence adds much more.[^10] Simone Gallizio engineered at Fish Factory Studios; Padgham, who mixed the debut, mixed this with Chris Webb at Friary Studios.[^1][^11] On that account the record was composed and arranged first and recorded afterwards.
 
 ## What it adds to the lineage
+
+> [Question] What does the album add to its lineage?
 
 This section is the writer's interpretation. Each influence confirmed above has precedents: the link between drum and bass and jazz samples, jazz after Mingus and Hancock, Messiaen's modes, a rock-side producer. What reads as new on this album is that these materials sit together inside the story of one city.
 
@@ -255,6 +301,8 @@ The modes connect directly with the idea of a miners' march in Wor Jackie, which
 The interpretation has limits. A writer who cannot follow the recitation can hardly judge the narrative's design in full, and how the modes work in the actual harmony can be confirmed only once players' scores and commentary are public.
 
 ## Divided reception and an open question
+
+> [Question] Where did the reviews diverge?
 
 Reception was mostly warm. Archie Forde of Pitchfork praised the players and compositions that reach beyond UK jazz; The Guardian's Olive Pometsey called the jazz sprawling and eclectic; Mojo gave four of five.[^1] The Line of Best Fit placed it 39th in its year-end list and said "punk" misses the record's thoughtful, soulful side.[^25] The two-star DownBeat verdict is known only second-hand, so only the disagreement is recorded here.[^8]
 

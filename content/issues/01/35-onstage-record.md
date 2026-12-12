@@ -23,6 +23,8 @@ date: 2026-12-12
 === ko
 ## Ⅰ. 무엇을 세었나
 
+> [질문] 이 기록은 무엇을 어떤 기준으로 세었는가?
+
 온스테이지의 마지막 영상은 2023년 11월 16일에 올라간 페퍼톤스 편이다.[^1] 같은 날 서비스가 끝났고, 네이버문화재단(이하 재단)은 13년 동안 650여 팀을 소개했으며 영상은 2,700여 편이라고 밝혔다.[^2] 이 두 숫자는 보도마다 되풀이되지만 해마다 몇 회가 올라갔는지, 어느 해에 무엇이 새로 생겼는지를 한 장에 모은 표는 없었다. 이 기록은 공개된 자료로 그 표를 만들고자 한다.
 
 바탕은 두 가지다. 하나는 공식 유튜브 채널의 영상 탭이다. 2026년 12월 12일 기준 영상 2,690개가 올라 있고, 제목에 회차 번호와 팀 이름이 적혀 있다.[^3] 다른 하나는 이 제목들을 정리한 공개 목록 「온스테이지 출연 음악가 목록」이다. 항목마다 유튜브 게시일이 있고, 표 여섯 개(본편, 2.0, 플러스, 라이브, 그 밖의 기획, 회차 미상)에 모두 783건이 실려 있다.[^1] 한 건은 한 회차, 곧 한 팀이나 한 기획을 가리키며 영상 한 편과는 단위가 다르다. 연도별 집계는 이 목록을 세었고, 번호와 영상 수는 채널 제목과 맞춰 보았다.
@@ -32,6 +34,8 @@ date: 2026-12-12
 범위는 2010년 11월부터 2023년 11월까지 공개된 회차다. 장르와 지역은 아래 Ⅶ장에서 자료가 허용하는 만큼만 다룬다.
 
 ## Ⅱ. 13년의 연표
+
+> [질문] 13년 동안 시리즈는 어떤 구간을 거쳤는가?
 
 표 1은 날짜가 확인되는 주요 지점을 모았다. 날짜는 따로 적지 않는 한 목록의 유튜브 게시일이다.
 
@@ -57,6 +61,8 @@ date: 2026-12-12
 2.0은 번호가 없다. 2018년 8월 9일부터 2023년 3월 30일까지 236건이 이어진다.[^1] 이 구간이 끝나고 69일 동안 목록에는 정규 회차가 없다. 그 사이에는 기획 영상 4개(4월 23일, 27일, 5월 11일, 28일)만 올라 있다.[^1] 6월 7일에 다시 시작한 24회분을 목록은 '회차 미상'에 넣었다.
 
 ## Ⅲ. 해마다 몇 회가 올라갔나
+
+> [질문] 해마다 몇 회가 올라갔는가?
 
 그림 1은 번호 있는 본편, 2.0, 번호 없는 정규 회차를 합쳐 연도별로 센 것이다. 이 셋을 이 기록에서는 정규 회차라 부른다. 매주 한 팀을 소개하던 본 시리즈에 해당한다.
 
@@ -113,6 +119,8 @@ date: 2026-12-12
 
 ## Ⅳ. 정규 회차 바깥의 무대들
 
+> [질문] 정규 회차 바깥의 무대는 얼마나 있었는가?
+
 정규 회차 말고도 표에는 세 시리즈가 더 있다. 온스테이지 플러스는 2013년 12월 19일부터 2018년 2월 12일까지 44건이다. 번호는 48번까지 있고, 목록에는 37개 번호에 44건이 적혀 있다. 번호 11개는 비고 일부 번호에는 팀이 둘 이상 붙었다. 이승환으로 시작해 자우림, 시나위, 장기하와 얼굴들, 국카스텐, 다이나믹 듀오가 올랐다.[^1] 온스테이지 라이브는 2017년 7월 3일부터 2023년 1월 9일까지 41건이다. 그 밖의 기획은 2017년 10월 16일부터 2023년 5월 28일까지 51건이고, 여러 팀이 한꺼번에 나오는 영상과 주제가 붙은 영상이 섞여 있어 한 건이 곧 한 팀은 아니다.[^1]
 
 <figure class="chart" id="fig2">
@@ -140,6 +148,8 @@ date: 2026-12-12
 2022년 8월부터 2023년 1월까지의 라이브 9건은 온스테이지 로컬 라이브 보드다. 채널 제목에 지역이 적힌 7팀은 광주(퍼플웨일, 우물안 개구리), 대구(이글루, 혼즈), 인천(Hammering, BADLAMB), 부산(하퍼스)이고, 더 바스타즈와 더 튜나스에는 지역 표기가 없다.[^3][^1] 로컬은 종료 발표 때 함께 끝났다.[^5]
 
 ## Ⅴ. 보도의 숫자와 맞춰 보기
+
+> [질문] 재단과 보도가 밝힌 숫자는 목록과 맞는가?
 
 정규 회차의 이름 644건을 겹치지 않게 세면 636개다.[^1] 두 번 이상 오른 이름은 8개로, 황보령, 이장혁, 윤영배, 잠비나이, 이승열, 빈지노, 두번째달, 블루터틀랜드다. 빈지노는 2012년 11월과 2023년 10월에, 잠비나이는 2011년 7월과 2013년 12월에 올랐다. 이름은 괄호 안 표기와 띄어쓰기를 지우고 영문 대소문자를 맞춘 뒤 같은 글자끼리 묶었다. 팀명이 바뀐 경우는 가려내지 못했다.
 
@@ -170,6 +180,8 @@ date: 2026-12-12
 
 ## Ⅵ. 자료가 말하는 것과 말하지 않는 것
 
+> [질문] 이 자료가 말해 주는 것과 말해 주지 못하는 것은 무엇인가?
+
 장르와 지역은 공개 회차 정보에서 일부만 읽힌다. 영상 설명란은 출연자 소개문이고 장르 항목이 따로 없다. 보도는 장르가 국악부터 블루스, 월드 뮤직, 힙합까지 수십 가지라고만 썼다.[^4] 그래서 이 기록은 장르별 집계를 싣지 않는다. 지역은 2022~2023년 로컬 라이브 보드의 광주, 대구, 인천, 부산 7팀만 제목에서 확인된다.
 
 <p class="tcap" id="tab3"><b>표 3</b> 자료로 확인되는 값과 자료에 없는 항목</p>
@@ -188,6 +200,8 @@ date: 2026-12-12
 <p class="src">자료: 공식 채널(영상 탭, 소개 페이지), 위키백과 목록, 비즈니스코리아(2020.9.24), 데일리안(2023.10.17), 뉴시스(2023.11.16).</p>
 
 ## Ⅶ. 향후 전망과 제언
+
+> [질문] 이 기록에서 읽히는 흐름은 앞으로 무엇을 요구하는가?
 
 ### 1. 기록에서 읽히는 흐름
 
@@ -230,6 +244,8 @@ date: 2026-12-12
 === en
 ## I. What Was Counted
 
+> [Question] What does this record count, and by what standard?
+
 The last Onstage video went up on 16 November 2023: Peppertones.[^1] The service ended that day. The Naver Cultural Foundation (the foundation below) said it had presented more than 650 acts over thirteen years, with more than 2,700 videos.[^2] Press reports repeat those two figures, but no table showed how many episodes went up each year or which year brought a new series. This record builds one from public material.
 
 It rests on two sources. The first is the Videos tab of the official YouTube channel, which on 12 December 2026 held 2,690 videos, each titled with an episode number and an act.[^3] The second is a Korean Wikipedia list of performers, compiled from those titles, with a YouTube posting date on every row and 783 rows across six tables (main series, 2.0, Plus, Live, other specials, and unknown number).[^1] A row stands for one episode, meaning one act or one special, so its unit differs from a video. Yearly counts come from the list, and numbers and video counts were checked against the channel's titles.
@@ -239,6 +255,8 @@ Posting dates are not original release dates. Episode 1, La Ventana, went up on 
 The scope is the episodes published between November 2010 and November 2023. Part VII covers genre and region as far as the sources allow.
 
 ## II. Timeline
+
+> [Question] Through which stretches did the series pass over thirteen years?
 
 Table 1 gathers the main dated points. Dates are YouTube posting dates from the list unless stated otherwise.
 
@@ -264,6 +282,8 @@ The numbered main series runs from episode 1 to 394. Channel titles show 382 of 
 Onstage 2.0 has no numbers. Its 236 rows run from 9 August 2018 to 30 March 2023.[^1] After that, 69 days pass with no regular episode in the list. Four special videos fill the gap (23 and 27 April, 11 and 28 May).[^1]  The 24 episodes that began on 7 June sit under "unknown number" in the list.
 
 ## III. Episodes per Year
+
+> [Question] How many episodes went up each year?
 
 Figure 1 adds the numbered main series, 2.0 and the unnumbered regular episodes. This record calls the three together regular episodes. They correspond to the weekly series.
 
@@ -320,6 +340,8 @@ Regular episodes number 38 in 2018: 23 of the main series up to 1 August, and 15
 
 ## IV. What Grew Outside the Regular Series
 
+> [Question] How much of the stage lay outside the regular episodes?
+
 Three more series sit in the list. Onstage Plus has 44 rows from 19 December 2013 to 12 February 2018. Its numbers reach 48, and the list holds 44 rows under 37 of them: eleven numbers are empty and some carry more than one act. It opens with Lee Seung-hwan and goes on to Jaurim, Sinawe, Jang Kiha and the Faces, Guckkasten and Dynamic Duo.[^1] Onstage Live has 41 rows from 3 July 2017 to 9 January 2023. The other specials have 51 rows from 16 October 2017 to 28 May 2023. They mix multi-act videos with themed ones, so a row is not always an act.[^1]
 
 <figure class="chart" id="fig2">
@@ -347,6 +369,8 @@ The peaks are 2017 and 2018, with 30 and 42 rows. In 2018 that outweighs the 38 
 The nine Live rows from August 2022 to January 2023 belong to Onstage Local Live Board. Channel titles name the city for seven acts: Gwangju (Purple Whale, Well Frog), Daegu (igloo, Hon'z), Incheon (Hammering, BADLAMB) and Busan (Hoppers). The Vastards and The Tunas carry no city.[^3][^1] Onstage Local ended together with the main programme.[^5]
 
 ## V. Set Against the Press Figures
+
+> [Question] Do the figures given by the foundation and the press match the list?
 
 Counting the 644 regular rows without repeats gives 636 names.[^1] Eight names appear twice: Hwangbo Ryeong (황보령), Lee Jang-hyuk (이장혁), Yun Yeong-bae (윤영배), Jambinai, Lee Seung-yeol (이승열), Beenzino, Second Moon (두번째달) and Blue Turtleland (블루터틀랜드). Beenzino went up in November 2012 and October 2023, Jambinai in July 2011 and December 2013. Names were matched after stripping bracketed text and spaces and ignoring Latin case. Acts that changed their name were not detected.
 
@@ -377,6 +401,8 @@ For views, the 2020 report says "well over 200 million", and the channel alone s
 
 ## VI. What the Sources Say and Do Not Say
 
+> [Question] What can these sources say, and what can they not?
+
 Genre and region show only in part. Video descriptions are performer biographies with no genre field, and the press wrote only that genres ran from gugak to blues, world music and hip-hop, "dozens" in all.[^4] This record therefore carries no genre tally. Region is visible only for the seven acts of the 2022–2023 Local Live Board in Gwangju, Daegu, Incheon and Busan.
 
 <p class="tcap" id="tab3"><b>Table 3</b> Values the sources give and items they lack</p>
@@ -395,6 +421,8 @@ Genre and region show only in part. Video descriptions are performer biographies
 <p class="src">Source: the official channel (Videos tab, About page), the Korean Wikipedia list, Businesskorea (24 Sep 2020), Dailian (17 Oct 2023), Newsis (16 Nov 2023).</p>
 
 ## VII. Outlook and Recommendations
+
+> [Question] What does the pattern in this record ask for from here on?
 
 ### 1. What the Record Shows
 

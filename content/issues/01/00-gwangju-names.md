@@ -27,6 +27,8 @@ date: 2026-12-12
 
 ## Ⅰ. 현판이 내려간 날
 
+> [질문] 2026년 6월 30일에 광주광역시라는 이름은 어디에서 어떻게 사라졌는가?
+
 2026년 6월 30일 광주광역시청에서 현판을 떼는 작업이 있었다. 서구 치평동 청사 18층 외벽과 1층 정문에 걸려 있던 '광주광역시' 글자가 내려왔다.[^1] 이튿날인 7월 1일 특별법이 시행되어 전라남도와 광주광역시가 폐지되고 전남광주통합특별시가 문을 열었다.[^2]
 
 광주광역시라는 이름은 1995년 1월 1일에 시작됐다. 법률 제4789호가 행정구역을 그대로 둔 채 광주직할시를 광주광역시로 고쳤다.[^3] 그 앞의 직할시는 1986년 11월 1일에 생겼고, 그때 광주는 전라남도에서 갈라졌다.[^1][^3] 직할시 이전의 광주는 시였다. 이름이 바뀐 것은 이번이 처음이 아니다.
@@ -34,6 +36,8 @@ date: 2026-12-12
 이 글은 6월 30일 이후 그 이름이 어디서 어떻게 됐는지를 따라가고자 한다. 자료는 특별법 원문과 보도, 정부 기록을 보존하는 국가기록원의 기관 연혁이다. 읽는 도구로는 자크 데리다(1930~2004)의 개념 몇 개를 빌렸다. 데리다는 없어진 것이 깨끗이 없어지지 않고 자국을 남긴다는 생각을 오래 붙들고 글을 쓴 철학자다. 개념은 쓰는 자리에서 하나씩 풀어 둔다.
 
 ## Ⅱ. 지운 것과 남긴 것
+
+> [질문] 폐지된 이름과 남은 이름은 표기에서 어떻게 갈렸는가?
 
 특별법 제7조는 전라남도와 광주광역시를 각각 폐지하고 정부 직할로 전남광주통합특별시를 설치한다고 정한다. 약칭은 광주특별시다.[^2] 폐지되는 것은 광역 단위의 이름 둘이다. 제9조 ②는 통합특별시에 두는 시·군·구의 명칭과 관할구역이 폐지되는 두 광역 자치단체의 시·군·구와 같다고 정한다.[^2] 동구는 동구로, 화순군은 화순군으로 남는다.
 
@@ -62,6 +66,8 @@ date: 2026-12-12
 
 ## Ⅲ. 서류를 '본다'는 규정
 
+> [질문] 법은 옛 이름으로 쓴 서류를 어떻게 다루는가?
+
 부칙* 제7조 ②는 통합특별시를 설치할 때 등기부나 그 밖의 공부에 적힌 종전의 전라남도와 광주광역시 명의를 통합특별시의 명의로 본다고 정한다.[^2] ③은 설치 뒤 60일이 지날 때까지 옛 도지사, 광주광역시장, 교육감, 그리고 시장·군수·구청장 명의로 나가는 공문서와 민원문서와 납세고지서를 새 명의로 발급된 것으로 본다고 정한다.[^2] 조례와 규칙은 새것이 만들어질 때까지 종전 지역에만 적용된다(제10조 ①). 옛 법정계획과 행정서비스도 새 계획이 나올 때까지 효력을 유지한다(제14조).[^2]
 
 [*] 부칙: 법의 끝에 붙어 시행일과 경과 규정을 적는 부분이다.
@@ -79,6 +85,8 @@ date: 2026-12-12
 <!-- 사진 자리 2 (사진 2쪽 펼침): 이름이 적힌 사물(표지판, 간판). 고문 사진 우선, 없으면 공공누리 1유형이나 커먼즈에서 라이선스 확인한 것만. 확인 전에는 비워 둔다. -->
 
 ## Ⅳ. 5·18 법률의 문구
+
+> [질문] 5·18 관련 조문에서 폐지되는 이름과 이어야 할 가치는 어떻게 한 문서에 놓였는가?
 
 특별법 부칙 제16조는 다른 법률 열다섯 건을 고친다. 12·29여객기참사 피해구제 특별법, 세월호 관련 법률 셋, 주택법, 상호저축은행법, 한센인피해사건 법률까지 들어 있다.[^2] 그중 5·18 관련은 두 건이다. 「5·18민주유공자예우 및 단체설립에 관한 법률」 제61조 ②에서 “광주광역시에”가 “전남광주통합특별시에”로 바뀐다. 「5·18민주화운동 관련자 보상 등에 관한 법률」은 제4조 ①의 “광주광역시에”와 ③의 “광주광역시장”을 각각 “전남광주통합특별시에”와 “전남광주통합특별시장”으로 바꾼다.[^2] 달빛철도 건설을 위한 특별법, 광주 군 공항 이전 및 종전부지 개발 등에 관한 특별법, 아시아문화중심도시 조성에 관한 특별법도 같은 방식으로 고쳐 쓴다. 영산강·섬진강수계법에서는 “광주광역시·전북특별자치도·전라남도”가 “전남광주통합특별시·전북특별자치도”로 줄어든다.[^2]
 
@@ -176,6 +184,8 @@ date: 2026-12-12
 
 ## I. The day the signboard came down
 
+> [Question] Where, and how, did the name Gwangju Metropolitan City disappear on 30 June 2026?
+
 On 30 June 2026 workers took the signboard off Gwangju City Hall. The words "Gwangju Metropolitan City" came down from the outer wall of the 18th floor and from the front entrance of the building in Chipyeong-dong, Seo District.[^1] The next day, 1 July, the special act took effect, Jeollanam-do and Gwangju Metropolitan City were abolished, and the Jeonnam-Gwangju Special City opened.[^2]
 
 The name Gwangju Metropolitan City began on 1 January 1995, when Act No. 4789 renamed Gwangju Directly Governed City without changing its boundaries.[^3] The directly governed city dated from 1 November 1986, and with it Gwangju split from Jeollanam-do.[^1][^3] Before that Gwangju was an ordinary city. This is not the first time the name has changed.
@@ -183,6 +193,8 @@ The name Gwangju Metropolitan City began on 1 January 1995, when Act No. 4789 re
 The essay follows what happened to the name after 30 June. The sources are the text of the act, news reports and the institutional history kept by the National Archives. For reading them we borrow a few concepts from Jacques Derrida (1930–2004), who spent much of his career on the idea that what disappears rarely disappears cleanly and leaves a mark. Each concept is explained where it is used.
 
 ## II. What was erased, what was left
+
+> [Question] How did the erased names and the surviving names part ways in everyday notation?
 
 Article 7 of the act abolishes Jeollanam-do and Gwangju Metropolitan City and creates the Jeonnam-Gwangju Special City under the central government. Its short name is Gwangju Special City.[^2] Two names at the provincial level are abolished. Article 9, paragraph 2 says the names and boundaries of the cities, counties and districts inside the new city are the same as those of the two abolished governments.[^2] Dong-gu stays Dong-gu and Hwasun County stays Hwasun County.
 
@@ -211,6 +223,8 @@ The short name shows the same thing. The formal name is Jeonnam-Gwangju Special 
 
 ## III. The rule that says "deemed"
 
+> [Question] How does the law treat documents written under the old names?
+
 Addenda Article 7(2) says the names of the former Jeollanam-do and Gwangju Metropolitan City written in property registers and other public records are deemed to be the name of the special city.[^2] Paragraph 3 says that for 60 days after the city is established, official, civil-service and tax documents issued in the names of the old governor, the Gwangju mayor, the superintendents and the mayors, county heads and district heads are deemed issued in the new names.[^2] Ordinances and rules apply only to their former areas until new ones are made (Art. 10(1)). Old statutory plans and administrative services stay in force until new plans appear (Art. 14).[^2]
 
 The law did not change the names all at once. It left the paper written in the old names where it was and said how that paper is to be read as paper in the new name.
@@ -226,6 +240,8 @@ In Gwangju after 30 June the fever shows in the signboards. No one has said wher
 <!-- Photo slot 2 (two-page photo spread): objects with names on them. The advisor's own photos first; otherwise only images whose licence was checked. Leave empty until checked. -->
 
 ## IV. One phrase in the May 18 laws
+
+> [Question] How do the names being abolished and the value that must be carried on sit together in the May 18 provisions?
 
 Addenda Article 16 amends fifteen other laws, among them the 12.29 airliner disaster act, three Sewol laws, the Housing Act, the Mutual Savings Banks Act and a leprosy-victims act.[^2] Two concern May 18. In the Act on Honorable Treatment of May 18 Democratic Merit Persons, Article 61(2), "Gwangju Metropolitan City" becomes "Jeonnam-Gwangju Special City". In the Act on Compensation for Persons Related to the May 18 Democratization Movement, "Gwangju Metropolitan City" in Article 4(1) and "mayor of Gwangju Metropolitan City" in Article 4(3) become "Jeonnam-Gwangju Special City" and "mayor of the Jeonnam-Gwangju Special City".[^2] The Moonlight Railway act, the Gwangju military airport relocation act and the act on the Asian culture hub city are rewritten the same way. In the Yeongsan and Seomjin river basin act, "Gwangju Metropolitan City, North Jeolla Special Self-Governing Province and Jeollanam-do" shrinks to "Jeonnam-Gwangju Special City and North Jeolla Special Self-Governing Province".[^2]
 

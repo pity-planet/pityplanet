@@ -23,11 +23,15 @@ date: 2026-12-12
 === ko
 ## 왜 지금 읽는가
 
+> [질문] 디저의 표시 하나를 왜 길게 읽는가?
+
 2026년 10월 13일 디저(Deezer)는 완전히 AI가 만든 곡과 앨범, 그런 곡을 낸 아티스트를 검색 결과에서 숨기는 기능을 연말까지 전 세계에 내놓겠다고 발표했다. 이용자가 켜고 끌 수 있고, 사람이 만든 음악에 AI가 일부 쓰인 곡은 대상이 아니다.[^1] 같은 발표문에 따르면 디저가 2025년 1월부터 2026년 8월까지 탐지해 추천에서 뺀 AI 곡은 4,200만 곡이 넘고, 표시를 붙인 앨범은 1,400만 장이 넘는다. 하루에 들어오는 완전 AI 곡은 9만 곡에 가깝고 많은 날에는 전체 유입의 절반을 넘는다. (참고로 하루치 9만 곡을 곡당 3분씩 쉬지 않고 들으면 반년이 넘게 걸린다. 사람이 하는 심사는 이틀 치부터 밀린다.) 그러나 이 곡들이 전체 재생에서 차지하는 몫은 1~3%다.[^1] 모두 디저가 직접 세어 발표한 수치라서 독립된 검증은 거치지 않았다.
 
 디저의 표시 하나를 길게 읽는 데는 까닭이 있다. 2025년 가을부터 2026년 가을 사이에 스포티파이, 유튜브 뮤직, 애플뮤직, 밴드캠프가 제각기 AI 곡을 어떻게 다룰지 방침을 내놓았고, 국내 서비스는 아직 표시를 도입하지 않았다.[^2] 다들 'AI 표시'라고 부르지만 붙이는 대상과 판정하는 주체, 표시가 없을 때의 뜻이 서비스마다 다르다. 이 글은 디저가 공개한 자료를 기준으로 다른 서비스의 방침을 견주어, 그 표시가 청취자와 음악가에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 보고자 한다. 자료는 회사 발표문과 도움말, 논문, 보도다.
 
 ## 표시가 붙는 방식
+
+> [질문] 디저의 표시는 어떤 절차로 붙는가?
 
 디저의 표시는 먼저 곡 단위의 탐지에서 시작한다. 탐지기는 음악 생성 모델이 곡을 만들며 남기는 흔적을 찾는데, 디저는 이를 사람 귀에는 들리지 않아도 소프트웨어는 읽어 낼 수 있는 패턴이라고 설명한다. 대상으로 밝힌 생성 서비스는 수노, 유디오, 리퓨전이다.[^3] 판정이 곡마다 나와도 표시는 앨범에 붙는다. 앨범에서 완전 AI 곡이 탐지되면 앨범에 표시가 붙지만 모든 곡이 AI라는 뜻은 아니라고 디저는 적었다.[^4] 한 곡만 걸린 앨범의 처리 방식은 디저의 문서에 명시되어 있지 않다.
 
@@ -39,6 +43,8 @@ date: 2026-12-12
 
 ## 탐지기가 잡는 것과 놓치는 것
 
+> [질문] 탐지기는 얼마나 정확하며 그 수치는 어디까지 믿을 수 있는가?
+
 디저는 탐지기가 AI 곡의 99.8%를 잡고 사람이 만든 곡을 AI로 잘못 보는 경우는 1만 곡에 한 곡이 안 된다고 밝힌다. 놓치는 AI 곡은 1천 곡에 두 곡 안팎이다.[^3] 사람을 AI로 잘못 보는 것을 오탐, AI를 놓치는 것을 미탐이라 부른다. 이 비율을 하루 유입량에 대 보면 규모가 잡힌다. 완전 AI 곡이 절반을 넘는 날에 사람이 만든 곡이 8만 곡, AI 곡이 9만 곡 들어온다고 하면 오탐은 80,000 × (1/10,000) = 8곡 아래이고 미탐은 90,000 × 0.002 = 180곡이다. 오탐으로 표시를 받은 앨범은 추천에서 빠지므로 그 음악가는 이유를 모른 채 노출을 잃을 수 있다. 디저의 공개 문서에는 이의 신청 절차가 명시되어 있지 않다.
 
 탐지기의 한계는 디저 연구진이 먼저 썼다. 디저 연구진은 2025년 국제 음향·음성·신호처리 학술대회(International Conference on Acoustics, Speech and Signal Processing, ICASSP)에 낸 논문에서 연구용 탐지기가 99.8%의 정확도를 냈다고 쓰면서 곧바로 점수만으로는 충분하지 않다고 경고했다. 실험에서 음높이를 바꾸거나 잡음을 얹거나 압축 형식으로 다시 저장하면 성능이 크게 떨어졌고, 학습하지 않은 다른 생성 모델의 곡에는 잘 통하지 않았다. 저자들은 모델이 특정 생성 방식의 흔적을 찾고 흔적이 없으면 사람의 곡으로 분류하는 쪽으로 기운다고 해석했다. 일부러 피하려는 사용자가 있을 것이고 새 모델이 계속 나오므로 탐지기를 백신처럼 꾸준히 고쳐야 한다고도 썼다. 상용 탐지기 대부분이 소스를 공개하지 않고 논문도 없어서 엄밀한 검증이 어렵다는 지적이 같은 글에 있다.[^6]
@@ -46,6 +52,8 @@ date: 2026-12-12
 이 논문의 모델은 연구용이고 디저가 서비스에 쓰는 탐지기와 같다고 볼 근거는 없다. 디저의 탐지기는 2026년 1월부터 기관에 유료로 제공되며 프랑스 음악저작권협회 사콤이 시험했고 빌보드가 차트 확인에 쓴다고 디저는 밝혔다.[^3] 다만 탐지기가 잡아낸 것은 알려 주어도 놓친 것은 알려 주지 못한다는 한계는 방식이 비슷하면 비슷하게 남는다. 디저에서 표시가 없는 곡은 탐지기가 걸러 내지 못한 곡이어서 사람이 만들었다는 보증이 되지 못한다.
 
 ## 서비스마다 다른 '없음'
+
+> [질문] 표시가 없다는 말은 서비스마다 무엇을 뜻하는가?
 
 서비스마다 방식이 갈리는 까닭은 곡이 어떻게 만들어졌는지 아는 정보가 누구 손에 있느냐로 풀어 볼 수 있다. 서비스는 완성된 음원 파일을 받을 뿐 제작 과정을 보지 못하고, 그 과정을 아는 쪽은 아티스트와 음반사, 유통사다. 스포티파이는 자신이 음악을 만들거나 소유하지 않는다고 밝혔고,[^7] 이 정보를 유통사가 업계 공통 형식으로 올리게 하는 길을 골랐다. 애플뮤직도 같은 공급 경로에 표시를 맡겼다. 유튜브는 영상을 올리는 사람에게 직접 묻고, 디저는 정보가 오지 않는 곡이 많다는 전제에서 음원 자체를 분석했으며, 밴드캠프는 신고와 삭제 권한으로 허용 여부를 정했다. 신고에 기대는 방식은 모으는 비용이 낮은 대신 신고가 빠지면 비어 있고, 탐지에 기대는 방식은 올라온 곡을 빠짐없이 훑을 수 있는 대신 탐지기가 아는 범위로 한정된다. 아래 문단들의 '없음'이 서로 다른 뜻이 되는 것은 이 차이에서 나온다.
 
@@ -73,6 +81,8 @@ date: 2026-12-12
 
 ## 표시가 듣는 사람에게 하는 일
 
+> [질문] 표시는 듣는 사람의 감상에 어떤 영향을 주는가?
+
 표시가 필요하다는 청취자의 목소리는 크다. 디저가 입소스에 의뢰해 2025년 10월 6~10일에 8개국 성인 9,000명을 조사한 결과 80%는 완전 AI 음악에 분명한 표시가 있어야 한다고 답했고, 45%는 걸러 내고 싶고 40%는 만나면 건너뛰겠다고 했다. 같은 조사에서 AI 곡 둘과 사람 곡 하나를 들려주는 맹검 시험을 했을 때 97%가 AI로 만든 곡을 가려내지 못했다.[^16] 백분율의 기준은 항목에 따라 전체 응답자이거나 스트리밍 이용자다. 그래도 방향은 읽히는데, 귀로 구별하기 어렵다면 청취자가 기댈 단서는 표시 말고는 많지 않다. (서른 명 가운데 한 명꼴로만 귀가 맞았으니, 자기 귀가 좋다는 말은 이 조사 앞에서 접어 두기를 권한다.)
 
 그러나 표시는 읽는 순간 듣는 방식을 바꾼다. 알테이와 길라르디는 미국과 영국의 4,976명을 대상으로 한 두 실험에서, 같은 헤드라인에 AI가 만들었다는 표시를 붙이자 참이든 거짓이든 사람이 썼든 AI가 썼든 정확하다고 느끼는 정도와 공유하려는 뜻이 함께 내려갔다고 보고했다. 내려간 폭은 2.66%포인트로, '거짓'이라는 표시가 낳은 9.33%포인트보다 훨씬 작았다. 연구진은 독자가 AI 표시를 보면 주제를 고르고 글을 쓰는 일을 AI가 전부 했다고 받아들이기 때문이라고 풀이했고, AI가 가볍게 고쳤을 뿐이라는 정의를 함께 주자 표시가 불신을 낳지 않았다.[^17] 이 연구가 다룬 것은 뉴스 헤드라인이다. 그래도 표시 하나에 무엇이 담겼는지를 읽는 사람이 스스로 채운다는 결과는 음악 표시에도 비춰 볼 만하다.
@@ -92,6 +102,8 @@ date: 2026-12-12
 
 ## 표시가 알려 주지 않는 것
 
+> [질문] 표시가 알려 주지 못하는 것은 무엇인가?
+
 표시는 곡이 좋은지 나쁜지를 말해 주지 않는다. 디저가 판정하는 것은 만든 방식이고 청취자 조사에서 드러난 불편함도 대부분 만든 방식을 향한다. 돈의 흐름도 마찬가지다. 디저 발표문은 수익 제외 같은 다음 조치는 신중히 검토해야 한다고 적었고,[^1] 최고경영자는 청취자가 직접 고른 완전 AI 곡의 재생은 수익을 받아야 한다고 본다고 로이터에 말했다.[^5] 지금 수익에서 빠지는 것은 부정 재생으로 판단된 재생뿐이어서, 표시가 붙었다고 정산이 달라지지는 않는다.
 
 학습 자료로 쓰인 음악에 대한 동의 여부도 표시로는 알 수 없다. 같은 입소스 조사에서 65%가 저작권이 있는 음악을 AI 학습에 쓰면 안 된다고 답했고 69%는 AI 곡의 수익 배분이 사람의 곡보다 낮아야 한다고 답했다.[^16] 완전 AI라는 표시는 곡이 누구의 음악으로 학습했는지와 그 음악가가 동의했는지를 알리지 않는다.
@@ -101,6 +113,8 @@ date: 2026-12-12
 유럽연합 AI법은 표시를 법으로 요구한다. 제50조는 음성·이미지·영상·글을 만드는 AI 시스템의 제공자가 결과물에 기계가 읽을 수 있는 표시를 해서 인공적으로 만들어졌음을 탐지할 수 있게 하라고 요구하고, 딥페이크를 만드는 이용자에게는 그 사실의 공개를 요구한다. 분명히 예술적이거나 창작적인 작품이면 공개 의무가 작품의 감상을 해치지 않는 적절한 방식으로 존재를 알리는 데 그친다.[^19] 표시의 책임은 생성 도구를 만든 쪽에 있고 재생 서비스에는 없다. 서비스가 나중에 탐지기로 잡아내는 지금의 방식과는 출발점이 다르고, 생성 단계에 넣는 워터마크도 완전하지 않다고 앞서 본 논문은 적었다.[^6]
 
 ## 표시를 읽는 법
+
+> [질문] 표시를 읽는 사람은 무엇을 물어야 하는가?
 
 이 글의 판단은 이렇다. 완전 AI 곡을 알려 주는 표시는 필요하고, 디저가 먼저 내놓은 것에는 값어치가 있다. 다만 지금의 표시는 청취자가 기대하는 만큼을 말하지 못한다. 표시는 판정자가 자기 능력의 범위 안에서 하는 주장이다. 디저의 표시는 디저의 탐지기가 잡은 것을 말하고, 스포티파이의 크레딧은 유통사를 거쳐 들어온 신고를 전한다. 그래서 표시를 읽는 사람은 네 가지를 물어야 한다. 누가 판정했는지, 무엇을 대상으로 했는지, 없으면 무슨 뜻인지, 틀렸을 때 누가 어떻게 바로잡는지다.
 
@@ -137,11 +151,15 @@ date: 2026-12-12
 === en
 ## Why read it now
 
+> [Question] Why read a single Deezer label at length?
+
 On October 13, 2026, Deezer announced a switch, due worldwide before the end of the year, that hides fully AI-generated tracks, albums and the artists behind them from search results. Listeners can turn it on and off, and tracks made by people with some help from AI fall outside it.[^1] According to the same release, Deezer detected and removed more than 42 million AI tracks from recommendations between January 2025 and August 2026, and tagged more than 14 million albums. It receives close to 90,000 fully AI-generated tracks a day, more than half of all deliveries on peak days. Those tracks make up only 1 to 3% of total streams.[^1] All of these figures were counted and published by Deezer itself, and none has been independently checked.
 
 There is a separate reason to read one service's feature at length. Between the autumn of 2025 and the autumn of 2026, Spotify, YouTube Music, Apple Music and Bandcamp each set out a policy for AI tracks, and Korean services have not yet introduced a label.[^2] Everyone calls it an "AI label," but what gets labeled, who decides, and what the absence of a label means differ from service to service. This note takes Deezer's public documents as the reference point, sets the others beside them, and asks what a label settles for listeners and for musicians, and what it leaves open. The sources are company announcements and help pages, papers and press reports.
 
 ## How the label gets attached
+
+> [Question] By what procedure is the Deezer label attached?
 
 Deezer's label starts with detection at the level of the single track. The detector looks for traces that music generation models leave in the process of making a song. Deezer describes them as patterns that people cannot hear but software can read. The generators it names are Suno, Udio and Riffusion.[^3] Detection is decided track by track, but the label goes on the album. If a fully AI-generated track is detected on an album, the album is tagged, and Deezer wrote that this does not mean every track is AI.[^4] How an album with only one flagged track is handled is not spelled out in Deezer's documents.
 
@@ -153,6 +171,8 @@ The order of the design is worth noticing. The June 2025 release that introduced
 
 ## What the detector catches and what it misses
 
+> [Question] How accurate is the detector, and how far can the figure be trusted?
+
 Deezer states that the detector catches 99.8% of AI tracks and wrongly flags fewer than one human-made track in 10,000. It misses about two AI tracks in 1,000.[^3] Wrongly flagging a human track is called a false positive, and missing an AI track a false negative. Applying the rates to a day's intake gives a sense of scale. On a day when AI tracks are more than half of the intake, with 80,000 human-made tracks and 90,000 AI tracks arriving, false positives come to 80,000 × (1/10,000) = 8 at most and false negatives to 90,000 × 0.002 = 180. An album flagged by mistake falls out of recommendations, so its musician can lose exposure without knowing why. Deezer's public documents spell out no appeals procedure.
 
 Deezer's own researchers wrote about the limits first. In a paper at the 2025 ICASSP signal-processing conference, they reported that a research detector reached 99.8% accuracy and warned in the same breath that a score is not enough. In their experiments performance dropped sharply when pitch was shifted, noise was added or the audio was re-saved in a compressed format, and it did not carry over to tracks from generators it had not been trained on. The authors read this as a model that looks for the traces of a particular generation method and falls back on "real" when it finds none. They wrote that some users will try to evade detection and that new models keep appearing, so a detector has to be patched continually, like antivirus software. They also noted that most commercial detectors are closed-source and unpublished, which makes rigorous checking difficult.[^6]
@@ -160,6 +180,8 @@ Deezer's own researchers wrote about the limits first. In a paper at the 2025 IC
 The model in that paper is a research model, and nothing shows it is the same as the detector Deezer runs in production. Deezer says its detector has been licensed to organizations since January 2026, that the French music rights society Sacem has tested it and that Billboard uses it to check its charts.[^3] Still, a limit that tells you what a detector caught but not what it missed tends to remain wherever the method is similar. On Deezer, a track without a label is one the detector did not flag, which is no guarantee that a person made it.
 
 ## The same "nothing" means different things
+
+> [Question] What does the absence of a label mean on each service?
 
 The differences between services can be traced to who holds the information about how a track was made. A service receives a finished audio file and does not see the process, which is known to the artist, the label and the distributor. Spotify has said that it does not create or own music,[^7] and it chose to have distributors pass this information along in the industry's common format. Apple Music likewise left the labeling to the same supply route. YouTube asks the uploader directly, Deezer analyzes the audio itself on the premise that many tracks arrive without such information, and Bandcamp settled what is allowed through reports and the right to remove. Methods that rely on reports are cheap to gather but empty wherever a report is missing, and methods that rely on detection can sweep every upload but are limited to what the detector knows. The paragraphs below show how this difference turns the same "nothing" into different meanings.
 
@@ -187,6 +209,8 @@ In the table, different claims sit under the one phrase "AI label." Deezer repor
 
 ## What a label does to the listener
 
+> [Question] What does a label do to the way a listener hears?
+
 Listeners say loudly that they want labels. In a survey that Deezer commissioned from Ipsos, run October 6 to 10, 2025, among 9,000 adults in eight countries, 80% said fully AI music should be clearly labeled, 45% wanted to filter it out and 40% said they would skip it. In a blind test with two AI songs and one human song, 97% could not pick out an AI-made one.[^16] Deezer commissioned the survey, and the base for the percentages is all respondents or streaming users depending on the item. The direction is still plain. If the ear cannot tell, the label is the only cue a listener has.
 
 But a label changes how one listens the moment it is read. Altay and Gilardi ran two experiments with 4,976 people in the United States and the United Kingdom. When the same headline carried an AI-generated label, people rated it as less accurate and were less willing to share it, whether it was true or false and whether a person or an AI wrote it. The drop was 2.66 percentage points, much smaller than the 9.33 points for a "false" label. The authors explained that readers take the label to mean that AI chose the topic and wrote everything, and when a definition said AI had only lightly edited, the label stopped producing distrust.[^17] That study dealt with news headlines. Still, its finding that readers fill in for themselves what a label contains is worth holding up against music labels.
@@ -206,6 +230,8 @@ Taken together, the two studies say that where tracks are hard to tell apart, th
 
 ## What a label does not settle
 
+> [Question] What does a label leave untold?
+
 A label does not settle whether a track is good. What Deezer judges is how it was made, and most of the discomfort in the listener survey points at how it was made. The flow of money is the same. Deezer's release says further steps such as demonetization need careful consideration,[^1] and its chief executive told Reuters he believes streams of fully AI tracks that listeners choose to play should earn royalties.[^5] What is cut from payment today is only the streams judged fraudulent, not every labeled track.
 
 Whether musicians consented to the use of their music as training material cannot be told from a label either. In the same Ipsos survey 65% said copyrighted music should not be used to train AI, and 69% said payouts for AI tracks should be lower than for human ones.[^16] "Fully AI" does not say whose music the system learned from or whether those musicians agreed.
@@ -215,6 +241,8 @@ In Korea the questions around labels are still at an earlier stage. According to
 The EU AI Act makes labeling a legal requirement. Article 50 requires providers of AI systems that generate audio, images, video or text to mark outputs in a machine-readable way so that they can be detected as artificially generated, and requires those who make deepfakes to disclose it. For an evidently artistic or creative work, the duty is limited to disclosing the existence of such content in a manner that does not hamper enjoyment of the work.[^19] The responsibility for marking lies with the makers of generation tools and not with the playback service. That differs from the present practice of services catching tracks afterward with a detector, and the paper discussed above wrote that watermarks inserted at generation are not flawless either.[^6]
 
 ## How to read a label
+
+> [Question] What should a person reading a label ask?
 
 This note's judgment is as follows. A label that tells listeners about fully AI tracks is needed, and what Deezer put out first has value. But today's labels do not say as much as listeners expect. A label is a claim a judge makes within the limits of its ability. Deezer's label is about what Deezer's detector caught, and Spotify's credit passes on a report that came through a distributor. So whoever reads a label should ask four things: who decided, what was the object, what does the absence mean, and who corrects it, and how, when it is wrong.
 

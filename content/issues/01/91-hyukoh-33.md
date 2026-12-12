@@ -25,11 +25,15 @@ date: 2026-12-12
 
 ## 앨범의 자리
 
+> [질문] 〈33〉은 어떤 자리에서 나왔는가?
+
 〈33〉은 혁오가 2026년 11월 25일 오후 6시에 낸 앨범이다. 2020년의 〈사랑으로(through love)〉 이후 6년 만의 단독 정규작이라고 기사들은 소개하고, 수록곡은 14곡, 러닝타임은 73분이다.[^1][^2] 소속사는 두루두루 아티스트 컴퍼니다.[^3] 애플 뮤직에 올라 있는 곡 길이를 모두 더하면 73분 22초가 된다.[^4] 오마이스타는 이 앨범이 혁오가 낸 앨범 가운데 가장 길다고 적었다.[^5]
 
 앨범이 나오기 전에 이미 2027년 1월 서울 올림픽홀에서 시작하는 단독 월드 투어 〈HYUKOH [33] TOUR〉가 발표되었고, 서울, 뉴욕, 타이베이, 도쿄 공연은 전석 매진되었다고 보도되었다.[^2] 발매 시점에 이미 공연이 팔려 있었다는 뜻이고, 앨범이 나올 때 기대는 이미 쌓여 있었다. 이 글은 그 기대를 접어 두고, 열네 곡이 어떤 순서와 어떤 협업으로 짜였는지를 먼저 보고, 곡별로 알려진 소리를 따라간 뒤, 가사의 말씨와 김민기의 곡을 끌어온 대목을 읽고자 한다.
 
 ## 숫자 제목의 계보
+
+> [질문] 숫자 제목은 무엇을 이어 오는가?
 
 혁오는 앨범 제목에 멤버들의 나이를 붙여 왔다. 2014년 9월 18일의 EP 〈20〉, 2015년 5월 28일의 EP 〈22〉, 2017년 4월 24일의 첫 정규작 〈23〉, 2018년 5월 31일의 EP 〈24: How to find true love and happiness〉가 그렇다.[^6] 〈33〉은 이 계보로 돌아온 앨범이다. 〈사랑으로〉와 2024년 7월 10일에 대만 밴드 선셋 롤러코스터(Sunset Rollercoaster)\*와 함께 낸 〈AAA〉는 숫자 제목이 아니었으므로, 숫자 제목의 앨범은 〈24〉 이후 8년 반 만에 나왔다.[^6]
 
@@ -41,6 +45,8 @@ date: 2026-12-12
 
 ## 세 도시와 여섯 해
 
+> [질문] 앨범은 어디에서 어떻게 만들어졌는가?
+
 밴드가 오래 쥐고 있던 앨범이다. 위더랜드(Wonderland) 인터뷰에 따르면 오혁은 6년쯤 전에 초기 데모를 쓰기 시작했고, 본격적인 작업은 2년 반쯤 전에 들어갔다.[^10] 녹음은 영국 바스 근처의 리얼 월드 스튜디오(Real World Studios)에서 시작했고, 베를린에서 녹음과 믹스를 이어 갔으며, 마지막 믹스를 한국에서 했다고 위더랜드는 적었다.[^10] 오마이스타는 후반 작업을 베를린에서, 믹싱과 마스터링을 서울에서 했다고 전하고, 전체 작업 기간을 3년으로 적었다.[^5] 두 기사가 순서를 조금 다르게 쓰지만 서울, 바스 인근, 베를린 세 곳이 모두 들어간다는 점은 같다.
 
 기타에 임현제, 베이스에 임동건, 드럼에 이인우가 있고, 프로듀서 정크야드(JNKYRD)\*는 2020년부터 비공식 다섯 번째 멤버로 불린다.[^6][^7] 이 앨범에서 정크야드의 이름은 크레디트 전체에 걸쳐 있다. 벅스에 올라 있는 14곡의 편곡 크레디트 가운데 정크야드가 빠진 곡은 하나도 없다.[^1] 작곡 크레디트는 대부분 오혁, 임현제, 임동건, 이인우 네 사람이 같이 올라 있고, 7번 〈Loading...〉만 오혁과 임현제 두 사람이다.[^1] 가사는 대체로 오혁이 쓰고, 1번 〈Godspeed!〉, 10번 〈Urn〉, 13번 〈Fragment of Flashbacks〉에는 정크야드가 작사에 함께 올랐다.[^1] 밴드의 곡을 밴드가 쓰고 정크야드가 모든 곡의 편곡에 손을 댔다는 것이 크레디트로 확인되는 작업 방식이다.
@@ -51,17 +57,23 @@ date: 2026-12-12
 
 ## 열네 곡의 배치
 
+> [질문] 열네 곡은 어떤 순서로 놓였는가?
+
 곡 길이를 늘어놓으면 배치가 보인다.[^4] 1번 〈Godspeed!〉가 4분 47초, 2번 〈losing day〉(지는 날)가 6분 22초, 3번 〈ICICIC〉가 4분 35초, 4번 〈KoK〉가 8분 27초, 5번 〈Weight of Denial〉(아님의 무게)이 4분 38초, 6번 〈wet book〉(젖은책)이 4분 40초, 7번 〈Loading...〉이 2분 20초, 8번 〈so long〉이 6분 19초, 9번 〈Janga〉가 4분 13초, 10번 〈Urn〉이 4분 3초, 11번 〈big nothing〉이 8분 23초, 12번 〈monoamine〉이 4분 53초, 13번 〈Fragment of Flashbacks〉가 5분 38초, 14번 〈Fighting!Durian〉(이겨라!두리안)이 4분 5초다. 6분을 넘는 곡이 네 곡이고 그중 두 곡은 8분을 넘으며, 3분 아래의 곡은 7번 하나뿐이다.
 
 외부 참여자의 위치도 눈에 띈다. 애플 뮤직은 2번에 궈궈(Tseng Kuo Hung), 3번에 예지(Yaeji), 4번에 유수(Yu Su), 7번에 후지와라 히로시(Hiroshi Fujiwara), 8번에 궈궈, 9번에 리아 도우(Leah Dou), 13번에 궈궈를 혁오와 함께 표기한다.[^4] 열네 곡 가운데 일곱 곡이 외부 이름을 달고 있고, 그 가운데 세 곡이 연달아 2번에서 4번에 몰려 있다. 반대로 1번, 5번, 6번, 10번, 11번, 12번, 14번은 혁오 이름만 있다. 타이틀곡인 5번과 8분이 넘는 11번이 모두 밴드 단독 곡이고, 앨범은 2번에서 4번까지 협업이 이어진 뒤 5번부터 밴드 단독 곡과 협업 곡이 섞여 나온다. 이것은 곡 순서와 표기에서 읽어 낸 구도이며, 밴드가 이렇게 설계했다고 밝힌 자료는 없다.
 
 ## 함께한 사람들
 
+> [질문] 누가 함께했는가?
+
 외부 참여자의 활동 무대는 서울에 한정되지 않는다. 궈궈는 대만 밴드 선셋 롤러코스터의 프론트맨이고, 유수는 중국의 DJ, 리아 도우는 홍콩 출신 싱어송라이터이며, 예지는 일렉트로닉 음악가로 소개된다.[^5][^10] 혁오는 2023년에 선셋 롤러코스터와 〈AAA〉 프로젝트를 시작했고, 이 만남이 2024년 앨범과 공동 투어로 이어졌다.[^7] 〈33〉에 궈궈가 세 곡에 걸쳐 참여한 것은 그 협업이 앨범 한 장으로 끝나지 않았다는 사실이다.
 
 해외 무대에 대한 오혁의 말은 이 협업의 동기를 짐작하게 한다. 페이더에서 오혁은 해외의 큰 페스티벌에 나가 보면 해마다 같은 무리를 마주치고, 매우 특정한 틀에 맞는 밴드만 뚫고 올라온다고 말했다. 이어서 믿는 것을 지금처럼 꾸준히 해 나가면 그것을 알아보는 관객이 늘어날 것이라고 했다.[^7] 협업자의 이름이 서울과 타이베이, 중국, 홍콩으로 퍼져 있다는 점은 이 발언과 같은 방향에 있다. 위더랜드의 인터뷰에서 임현제는 변화를 받아들이는 일이 중요하고, 무엇이 오든 흐름에 맡긴다고 했으며, 오혁은 경험이 쌓일수록 같은 상황을 더 적은 에너지로 다룰 수 있다고 했다.[^10] 이 발언들은 앨범이 급하게 만들어지지 않았다는 사실과 어울린다.
 
 ## 계보와 레퍼런스
+
+> [질문] 이 소리는 어떤 계보 위에 있는가?
 
 혁오의 출발점은 한국 인디 신의 선배다. 영어 위키백과는 오혁이 2014년 인터뷰에서 검정치마(The Black Skirts)와 비교되는 것이 큰 자부심이라고 했고, 처음에는 검정치마에서 영감을 받은 1인 밴드로 혁오를 시작했다고 정리한다. 같은 항목은 오혁이 주요 영향원으로 비틀즈, 더 화이티스트 보이 얼라이브(The Whitest Boy Alive), 검정치마를 꼽았다고 적는다.[^11] 위키백과는 2차 자료이므로 이 대목은 그렇게 읽어야 한다. NME는 2015년 여름 〈Comes and Goes〉로 터진 혁오가 이후 몇 해 동안 소프트 록, 얼터너티브 록, 사이키델릭 록을 섞어 서울에서 특정한 나이로 산다는 느낌을 기록했다고 요약한다.[^12]
 
@@ -73,6 +85,8 @@ date: 2026-12-12
 
 ## 앞의 네 곡
 
+> [질문] 앞의 네 곡은 무엇을 보여 주는가?
+
 첫 곡 〈Godspeed!〉를 두고 오마이스타는 일상의 순간들을 나열하며 극도의 무기력과 공허함을 고백하는 곡이라고 적었다.[^5] 떠나는 사람에게 건네는 말인 제목이 앨범 첫머리에 놓였다. 정크야드가 작사에 참여한 곡이다.[^1]
 
 두 번째 곡 〈losing day〉는 궈궈가 참여했고, 오마이스타는 거울 속 자신을 자조하며 떠난 사람들을 그리워하는 직설적인 곡으로 읽었다.[^5] 6분 22초의 길이는 앨범에서 세 번째로 길다.[^4] 궈궈가 참여한 세 곡은 2번, 8번, 13번에 놓여 있다. 오혁은 궈궈와 작업하면 말 한마디 하지 않아도 많은 것이 저절로 흘러간다고 했다.[^10] 작곡과 작사 크레디트에 궈궈가 오른 곡은 2번과 8번과 13번이며, 가사에는 2번에만 그의 이름이 있다.[^1]
@@ -82,6 +96,8 @@ date: 2026-12-12
 네 번째 곡 〈KoK〉는 8분 27초로 앨범에서 가장 길다.[^4] 중국의 DJ 유수가 아날로그 장비로 한 대목을 빚었고, 오마이스타는 베이스 위에 여러 소리가 층을 쌓는다고 적었다.[^5][^10] 위더랜드에 따르면 밴드는 대충 만든 데모를 두고 합주를 하다가 짧은 버전도 만들어 보았지만 곡의 강약을 위해 긴 길이를 남겼다.[^10] 주제는 기다림과 성공과 외로움이며, 페이더 기사의 한 대목은 평생 빚을 지고 사는 삶에서 언제 놓여날 수 있느냐는 물음을 이 곡에서 읽었다.[^7][^10] 오혁은 이 곡의 가사가 다루는 것들을 신기루 같은 관념들이라고 불렀다.[^10]
 
 ## 타이틀곡과 가운데
+
+> [질문] 타이틀곡과 가운데 곡들은 어떻게 이어지는가?
 
 다섯 번째 곡 〈아님의 무게〉는 타이틀곡이다. 화를 내고 뉘우치고 기도하고 용서받는 감정의 순환을 한 걸음 떨어져 바라보는 곡이고, 혁오의 곡으로는 드물게 가사가 전부 한국어다.[^2][^14] 오마이스타는 목가적인 사운드 위에 주술처럼 반복되는 보컬이 얹힌다고 적었다.[^5] 뮤직비디오는 독일 감독 폴 헤르만(Paul Herrmann)이 16mm 필름으로 찍었다.[^2]
 
@@ -97,6 +113,8 @@ date: 2026-12-12
 
 ## 김민기와 마지막 곡
 
+> [질문] 앨범은 누구의 노래를 불러들이고 어떻게 끝나는가?
+
 열한 번째 곡 〈big nothing〉은 8분 23초이고, 고 김민기의 〈새벽길〉을 오마주한 곡이다.[^2][^4] 벅스의 크레디트에는 김민기가 작곡과 작사에 함께 올라 있고 〈새벽길〉이 보간(interpolation)*으로 들어갔다고 표기되어 있다.[^1] 오마이스타는 이 곡을 웅장한 포스트 록 사운드로 묘사했다.[^5] 김민기는 2024년 7월 21일에 세상을 떠났다.[^13]
 
 [\*] 보간: 이미 있는 곡의 선율이나 가사 일부를 새 곡 안에 다시 넣는 작법이다. 새 곡의 저작자 표기에 원곡 작가가 함께 오른다.
@@ -107,11 +125,15 @@ date: 2026-12-12
 
 ## 네 가지 말씨
 
+> [질문] 가사는 어떤 말씨로 쓰였는가?
+
 가사는 한국어, 영어, 중국어가 섞여 있고, 페이더는 이를 오혁이 중국 북부에서 자란 성장 배경과 이어서 설명했다.[^7] 이번 앨범에서 말씨는 곡마다 나뉘어 있다. 타이틀곡은 전부 한국어이고, 〈Janga〉에는 중국어가 들어가며, 마지막 곡에는 경상도 사투리가 들어간다.[^2] 곡 제목은 열네 개 가운데 〈지는 날〉, 〈아님의 무게〉, 〈젖은책〉, 〈이겨라!두리안〉 네 곡만 한글이고, 나머지 열 곡은 로마자로 적었다.[^1]
 
 오마이스타는 20대에 〈위잉위잉〉으로 청년의 권태를 노래하던 밴드가 이제 30대의 권태를 노래한다고 이 앨범을 읽었다.[^5] 이 읽기를 따르면 가사의 변화는 소재에서 먼저 보인다. 첫 곡은 무기력과 공허를 고백하고 둘째 곡은 떠난 사람을 그리워한다.[^5]
 
 ## 이 계보에 더한 것
+
+> [질문] 이 앨범은 계보에 무엇을 더했는가?
 
 이 절은 필자의 해석이다. 참조 목록만 보면 혁오는 새 장르를 만들었다고 하기 어렵다. 브라질 음악과 하우스, 정글, 디안젤로의 보컬 쌓기는 모두 앞선 레퍼런스가 있고, 혁오가 더한 것은 이 재료를 서울의 서른셋이라는 한 가지 화자 아래 길게 늘어놓은 방식에 있다.
 
@@ -121,11 +143,15 @@ date: 2026-12-12
 
 ## 표지와 소개글
 
+> [질문] 표지와 소개글은 앨범을 어떻게 소개하는가?
+
 앨범의 시각 작업은 여러 사람이 나눠 맡았다. 표지는 안민정 작가의 작품이고, 오마이스타는 안 작가를 뉴욕현대미술관이 영구 소장한 작가로 소개했다.[^2][^5] 크리에이티브 디렉션은 오혁과 한다솜이 맡았고, 로고는 유진 황(Eugene Whang)과 퍼거스 퍼셀(Fergus Purcell)이, 기록 사진과 영상은 정다운(DQM)이 맡았다.[^2] 이 구성은 음악 작업과 같은 방식으로 외부 작가의 이름을 앞세운다.
 
 벅스의 앨범 소개글은 소설가 정세랑이 썼다. 요지는 잃은 것을 자꾸 세어 가며 기억하는 사람들에게 이 앨범이 필요하다는 것이고, 앨범은 잃은 것을 억지로 되찾거나 메우지 않은 채 부서진 것을 그대로 끌어안을 수 있느냐고 묻는다는 것이다. 돌아올 자리를 남겨 두는 침묵의 뜻도 이 글이 짚는다.[^1] 이 문제의식은 앞서 본 오혁의 발언, 곧 일어나는 일을 어떻게 소화하고 받아들이느냐는 물음과 맞닿아 있다.
 
 ## 소리와 평가
+
+> [질문] 소리는 어떻게 만들어졌고 어떻게 평가되었는가?
 
 소리의 방향은 위의 계보에서 다뤘고, 여기서는 만듦새에 관한 오혁의 말만 보탠다. 오혁은 킥과 베이스를 더 크게, 저음이 빽빽하게 만들고 싶었다고 했고,[^10] NME에는 소리가 클수록 더 좋게 들리는 앨범이라고 말했다.[^12] 오마이스타는 혁오 특유의 네오 사이키델리아와 슈게이즈\* 요소가 곳곳에 나온다고 적었다.[^5]
 
@@ -160,11 +186,15 @@ date: 2026-12-12
 
 ## Where the album stands
 
+> [Question] Where does 33 stand?
+
 33 is the album Hyukoh released at 6 p.m. on 25 November 2026. Korean articles describe it as the band's first full-length record in six years, since through love (2020), with 14 tracks and a running time of 73 minutes.[^1][^2] The label is DooRooDooRoo Artist Company.[^3] The track lengths listed on Apple Music add up to 73:22.[^4] OhmyStar calls it the longest of the band's albums.[^5]
 
 A world tour, HYUKOH [33] TOUR, starting at Seoul's Olympic Hall in January 2027, was announced before release, and Seoul, New York, Taipei and Tokyo shows were reported sold out as soon as tickets opened.[^2] The album arrived with expectations already built. This article sets that aside to look at how the 14 songs are ordered and which collaborations shape them, then follows what is known of each song's sound, and finally reads the lyrics' speech and the passage drawn from Kim Min-ki.
 
 ## The lineage of number titles
+
+> [Question] What does the numbered title carry on?
 
 Hyukoh has named records after the members' ages: the EP 20 (18 September 2014), the EP 22 (28 May 2015), the first studio album 23 (24 April 2017) and the EP 24: How to find true love and happiness (31 May 2018).[^6] 33 returns to that line. Because through love and AAA, made with the Taiwanese band Sunset Rollercoaster* and released on 10 July 2024, did not use numbers, the last number-titled record before this was 24, eight and a half years earlier.[^6]
 
@@ -174,6 +204,8 @@ The 2018 subtitle asks how to find true love and happiness. Interviewed about th
 
 ## Three cities and six years
 
+> [Question] Where and how was the album made?
+
 The band held this album for a long time. Oh Hyuk told Wonderland that he began early demos about six years ago, and that formal work started about two and a half years ago.[^10] Recording began at Real World Studios near Bath, continued with recording and mixing in Berlin, and was finished in a final mix in Korea, Wonderland wrote.[^10] OhmyStar says post-production was in Berlin and mixing and mastering in Seoul, and gives three years as the working period.[^5] The two accounts order the stages slightly differently, but both include Seoul, near Bath and Berlin.
 
 Im Hyun-jae plays guitar, Im Dong-geon bass and Lee In-woo drums, and the producer JNKYRD (Kwon Seong-cheol) has been called an unofficial fifth member since 2020.[^6][^7] On this album his name runs through the credits: of the 14 tracks on Bugs, none lacks JNKYRD in the arrangement credit.[^1] Composition credits mostly list all four members, except track 7, Loading..., credited to Oh Hyuk and Im Hyun-jae only.[^1] Lyrics are mostly Oh Hyuk's, with JNKYRD co-writing on track 1, Godspeed!, track 10, Urn, and track 13, Fragment of Flashbacks.[^1] The credits show a band writing its own songs with JNKYRD touching the arrangement of every one.
@@ -182,17 +214,23 @@ Oh Hyuk said the album was made in full battle mode overlaid with excitement.[^1
 
 ## The order of fourteen songs
 
+> [Question] In what order are the fourteen tracks laid out?
+
 Track lengths show the sequence.[^4] Track 1 Godspeed! runs 4:47; 2 losing day 6:22; 3 ICICIC 4:35; 4 KoK 8:27; 5 Weight of Denial 4:38; 6 wet book 4:40; 7 Loading... 2:20; 8 so long 6:19; 9 Janga 4:13; 10 Urn 4:03; 11 big nothing 8:23; 12 monoamine 4:53; 13 Fragment of Flashbacks 5:38; 14 Fighting!Durian 4:05. Four songs pass six minutes, two of them pass eight, and only track 7 is under three.
 
 The placement of outside names stands out. Apple Music lists Tseng Kuo Hung on 2, Yaeji on 3, Yu Su on 4, Hiroshi Fujiwara on 7, Kuo again on 8, Leah Dou on 9 and Kuo on 13.[^4] Seven of fourteen songs carry an outside name, and three of those sit consecutively at 2 to 4. Tracks 1, 5, 6, 10, 11, 12 and 14 are Hyukoh alone. The title track at 5 and the eight-minute big nothing at 11 are both band-only; collaborations run unbroken from 2 to 4, and from 5 on band-only and collaborative songs alternate. This is a pattern read from order and credits, and no source says the band designed it so.
 
 ## The people alongside
 
+> [Question] Who took part?
+
 The outside names are not confined to Seoul. Kuo is the frontman of the Taiwanese band Sunset Rollercoaster, Yu Su is a Chinese DJ, Leah Dou is a singer-songwriter from Hong Kong, and Yaeji is introduced as an electronic musician.[^5][^10] Hyukoh began the AAA project with Sunset Rollercoaster in 2023, and it led to a 2024 album and a joint tour.[^7] Kuo's presence on three tracks of 33 shows that the collaboration did not end with one record.
 
 Oh Hyuk's remarks about overseas stages hint at the motive. In The FADER he said that at big festivals abroad you meet the same cohort year after year and only bands that fit a very specific mould break through, and that if they keep doing what they believe in, as they are doing now, the audience that appreciates it will grow.[^7] Collaborators spread across Seoul, Taipei, China and Hong Kong point the same way. In Wonderland, Im Hyun-jae said accepting change is what matters and that he goes with the flow whatever comes, while Oh Hyuk said that with more experience he can handle the same situations with less energy.[^10] These remarks fit a record that was not made in a hurry.
 
 ## Lineage and references
+
+> [Question] On what lineage does this sound rest?
 
 Hyukoh's starting point is a senior act of Korea's indie scene. English Wikipedia says Oh Hyuk said in a 2014 interview that being compared to The Black Skirts was a significant point of pride, and that he first began Hyukoh as a one-man band inspired by them; the same entry lists the Beatles, The Whitest Boy Alive and The Black Skirts among his major influences.[^11] Wikipedia is a secondary source, and that passage should be read as such. NME sums up the years after the breakthrough of Comes and Goes in summer 2015 as blends of soft, alternative and psychedelic rock documenting what it felt like to be a particular age in Seoul.[^12]
 
@@ -204,6 +242,8 @@ The clearest Korean line is Kim Min-ki. According to English Wikipedia he blende
 
 ## The first four songs
 
+> [Question] What do the first four tracks show?
+
 On the opener Godspeed!, OhmyStar writes that it lists everyday moments and confesses extreme lethargy and emptiness.[^5] A title used to send someone off opens the record. JNKYRD co-wrote its lyrics.[^1]
 
 The second song, losing day, features Kuo; OhmyStar reads it as a direct song of mocking oneself in the mirror and missing those who left.[^5] At 6:22 it is the third longest.[^4] Kuo's three tracks sit at 2, 8 and 13. Oh Hyuk said that with Kuo much flows without a word being said.[^10] Kuo is credited in composition on 2, 8 and 13, and in lyrics only on 2.[^1]
@@ -213,6 +253,8 @@ On the third, ICICIC, Yaeji appears. OhmyStar points to the quickly chopped beat
 The fourth, KoK, at 8:27 is the album's longest.[^4] The Chinese DJ Yu Su shaped one section with analogue gear, and OhmyStar writes that layers of sound pile on a bass line.[^5][^10] According to Wonderland the band jammed on a rough demo, tried shorter versions, and kept the long one for its dynamics.[^10] Its themes are waiting, success and loneliness, and the FADER piece reads in it a question of when a lifetime of debt will let up.[^7][^10] Oh Hyuk called the notions it handles mirage-like.[^10]
 
 ## The title song and the middle
+
+> [Question] How do the title track and the middle tracks connect?
 
 The fifth song, Weight of Denial, is the title track. It watches from a step away the cycle of anger, repentance, prayer and forgiveness, and unusually for Hyukoh its lyrics are entirely Korean.[^2][^14] OhmyStar describes a pastoral sound with a chant-like repeating vocal.[^5] Paul Herrmann, a German director, shot the video on 16mm film.[^2]
 
@@ -228,6 +270,8 @@ The tenth, Urn (4:03), has JNKYRD as co-lyricist, and the twelfth, monoamine (4:
 
 ## Kim Min-ki and the last song
 
+> [Question] Whose song does the album call in, and how does it end?
+
 The eleventh song, big nothing (8:23), pays homage to the late Kim Min-ki's Saebyeokgil.[^2][^4] Bugs lists Kim Min-ki as co-composer and co-lyricist and notes an interpolation*.[^1] OhmyStar describes a grand post-rock sound.[^5] Kim Min-ki died on 21 July 2024.[^13]
 
 [\*] Interpolation: reusing part of an existing song's melody or lyrics inside a new song, with the original writer credited.
@@ -238,11 +282,15 @@ The last song, Fighting!Durian, runs 4:05, has Gyeongsang dialect lyrics, and on
 
 ## Four kinds of speech
 
+> [Question] In what speech is the lyric written?
+
 Lyrics mix Korean, English and Chinese, and The FADER ties this to Oh Hyuk's upbringing in northern China.[^7] On this album speech is divided by song. The title track is all Korean, Janga has Chinese, and the last song has Gyeongsang dialect.[^2] Of the 14 song titles, only four are written in Hangul (지는 날, 아님의 무게, 젖은책, 이겨라!두리안), and the other ten are in Roman letters.[^1]
 
 OhmyStar reads the album as a band that sang youthful boredom in "Wi Ing Wi Ing" in their twenties now singing the boredom of their thirties.[^5] If that is accepted, the clearest change in lyrics is in subject matter: the first song deals with lethargy and emptiness, the second with missing people who left.[^5]
 
 ## What it adds to the lineage
+
+> [Question] What does this album add to the lineage?
 
 This section is the writer's interpretation. Judged by the reference list alone, Hyukoh can hardly be said to have made a new genre. Brazilian music, house, jungle and D'Angelo's vocal stacking all have earlier references, and what Hyukoh adds is a way of laying these materials out at length under one speaker, a thirty-three-year-old in Seoul.
 
@@ -252,11 +300,15 @@ The map of collaborators can be read as part of the novelty. Participants linkin
 
 ## Cover and liner text
 
+> [Question] How do the cover and the liner text introduce the album?
+
 The visual work was shared among several people. The cover is by the artist An Min-jung, whom OhmyStar introduces as an artist held in the permanent collection of New York's Museum of Modern Art.[^2][^5] Oh Hyuk and Han Da-som directed creatively, Eugene Whang and Fergus Purcell made the logo, and Jeong Da-un (DQM) documented the project in photographs and film.[^2] The structure puts outside creators' names forward in the same way the music does.
 
 The liner text on Bugs was written by the novelist Jeong Se-rang. In outline, it says the album is needed by people who keep counting what they lost, and that it asks whether one can hold what is broken as it is, without forcing the lost thing back or filling the gap. It also touches on the meaning of a silence that leaves room for return.[^1] That concern sits close to Oh Hyuk's earlier remark about how to digest and accept what happens.
 
 ## Sound and judgment
+
+> [Question] How was the sound made, and how was it judged?
 
 The direction of the sound is covered in the lineage above; here only Oh Hyuk's remarks on craft are added. He wanted a bigger kick and bass and a dense low end,[^10] and told NME it is an album that sounds better the louder you play it.[^12] OhmyStar notes Hyukoh's usual neo-psychedelia and shoegaze* touches here and there.[^5]
 

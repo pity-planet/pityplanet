@@ -25,6 +25,8 @@ date: 2026-12-12
 
 ## 야유와 감독상
 
+> [질문] 같은 영화에 야유와 상이 함께 붙은 까닭은 무엇인가?
+
 「퍼스널 쇼퍼」는 2016년 5월 칸 영화제 경쟁 부문에 올랐다.[^2] 첫 상영에서는 일부 관객이 야유를 보냈고, 〈SBS〉의 피오나 윌리엄스(Fiona Williams)는 이를 관습적인 결말을 기대한 관객의 반응으로 읽었다.[^11] 올리비에 아사야스*의 영화는 그럼에도 감독상을 받았다. 칸 영화제 공식 페이지에는 공동 수상(ex aequo)으로 올라 있고, 수상 소식은 5월 22일자로 실려 있다.[^2] 공동 수상작은 크리스티안 문주의 「졸업」이다.
 
 [*] 올리비에 아사야스(Olivier Assayas)는 프랑스의 영화감독이다. 「클라우즈 오브 실스 마리아」(2014)로 크리스틴 스튜어트와 처음 작업했고, 이 영화의 각본도 직접 썼다. 크리스티안 문주(Cristian Mungiu)는 루마니아의 영화감독이다.
@@ -48,6 +50,8 @@ date: 2026-12-12
 
 ## 쇼핑하는 사람과 기다리는 사람
 
+> [질문] 모린의 두 가지 일은 영화에서 어떻게 놓이는가?
+
 영화는 파리에 사는 미국인 모린(크리스틴 스튜어트)을 따라간다. 모린은 슈퍼모델 키라(노라 폰 발트슈테텐)의 퍼스널 쇼퍼다. 키라 대신 옷과 보석을 사서 그의 집에 가져다 놓는 일을 하는데, 키라는 화면에 거의 나타나지 않고 지시도 쪽지와 현금으로 전한다. 모린에게는 다른 일이 하나 더 있다. 얼마 전 죽은 쌍둥이 오빠 루이스가 먼저 죽는 쪽이 신호를 보내자고 약속했고, 모린은 그 신호를 기다린다. 두 사람은 같은 유전성 심장 질환을 가졌고 둘 다 영매*였다.[^1][^3] 칸 영화제 공식 소개문은 모린을 '미디어 유명인의 옷장을 관리하는 20대 중반의 개인 비서'로 적고, 돈 때문에 파리에 남아 죽은 쌍둥이의 신호를 기다린다고 요약한다.[^2]
 
 [*] 영매(靈媒)는 죽은 사람의 영혼과 산 사람 사이를 잇는다고 자처하는 사람이다. 19세기 중반 유럽과 미국에서 유행한 심령술(스피리티슴)이 이 직업을 널리 알렸다.
@@ -68,6 +72,8 @@ date: 2026-12-12
 
 ## 열차 안의 문자
 
+> [질문] 발신자를 모르는 문자는 어떻게 영화의 중심이 되는가?
+
 문자는 모린이 저택에서 첫 밤을 보낸 뒤 오기 시작한다. 발신자는 '알 수 없음'으로 뜨고, 모린은 처음에 이 상대가 루이스일지 모른다고 의심한다. 상대는 모린이 하면 안 된다고 여겨 온 일, 가령 키라의 옷을 입어 보는 일을 부추긴다.[^1] 모린은 그만하라고 답하다가 점점 대화를 이어 가고, 영화에서 이 대화가 가장 길게 펼쳐지는 곳이 런던을 오가는 유로스타 안이다.[^3][^6]
 
 이 구간의 연출은 단순하다. 카메라는 모린의 얼굴과 손에 붙어 있고, 상대는 글자로만 존재한다. 화면에는 말풍선과 입력 중 표시가 번갈아 뜬다. 점이 나타났다가 사라지고 아무것도 오지 않는 몇 초 동안 모린은 기다리고, 관객도 같이 기다린다. 이 박자가 곧 장면의 리듬이다. 〈리버스 샷〉의 비스니예프스키는 진동하는 휴대전화와 달리는 열차와 뛰어난 배우 한 사람으로 만든 서스펜스라고 불렀다.[^5] 블리즈데일은 처음에는 스토킹 같던 문자가 위험한 추측 게임으로 바뀐다고 썼고, 정신을 흩어 놓는 것들이 화난 영혼만큼 우리를 따라다닌다는 암시로 읽었다.[^6]
@@ -80,6 +86,8 @@ date: 2026-12-12
 
 ## 호텔과 시신
 
+> [질문] 스릴러의 사건은 어떻게 풀리며, 영화는 그 풀이를 어떻게 다루는가?
+
 문자의 다음 지시는 호텔이다. 모린은 객실 열쇠를 받고, 키라의 새 드레스를 입고 그 방에 가지만 방은 비어 있다. 프런트에 물으니 방값은 현금으로 치러졌다.[^1] 며칠 뒤 모린은 키라의 집에 보석을 갖다 놓으러 갔다가 피가 번진 침대와 욕실 바닥의 시신을 본다. 영화는 여기서 살인 사건 스릴러가 된다. 모린은 모터사이클로 달아났다가 돌아와 경찰에 신고하고, 심문을 받고 풀려난다. 그 사이에도 문자는 경찰에게 무엇을 말했느냐고 캐묻는다. 경찰에게 키라의 집에 두고 왔다고 말한 보석이 모린의 집에서 나오는 것도 이때다.[^1]
 
 모린은 보석을 들고 다시 호텔로 간다. 객실에서 누군가가 들어오는 것을 알아보는 듯한 순간이 지나가고, 호텔의 엘리베이터와 문이 아무도 없는 곳을 향해 열리고 닫힌다. 뒤이어 잉고가 호텔을 나서다 경찰에게 붙잡혀 맞는다. 모린은 나중에 라라에게 잉고가 키라 살해를 자백했다고 전한다.[^1]
@@ -89,6 +97,8 @@ date: 2026-12-12
 텅 빈 곳으로 열리는 엘리베이터 문은 이 영화에서 가장 정확한 연출로 꼽을 만하다. 누가 있는지 보여 주지 않고 문이 열리고 닫히는 장치에 존재를 맡긴다. 대니얼 카스먼(Daniel Kasman)은 〈MUBI 노트북〉에서 영화가 초자연을 시각화하는 방식보다 아무것도 따르지 않는 카메라가 엘리베이터와 자동문을 열게 하는 장면이 더 우아하다고 썼다.[^9]
 
 ## 오만의 마지막 질문
+
+> [질문] 마지막 장면은 어떤 질문으로 끝나는가?
 
 사건이 정리된 뒤 모린은 오만으로 가서 남자친구 게리와 산속 숙소에서 지낸다. 앞서 라라의 집에서 유리잔이 공중에 떠올랐다가 바닥에서 깨지는 장면이 한 번 나왔는데, 오만에서 같은 일이 한 번 더 일어난다. 모린은 소리로 답해 달라고 하고, 한 번이 '예', 두 번이 '아니요'다. 루이스에게 너냐고 묻자 아무 대답이 없다. 모린은 다시 묻는다. 그저 나냐고. 소리가 한 번 난다.[^1]
 
@@ -102,11 +112,15 @@ date: 2026-12-12
 
 ## 애도와 대리 존재
 
+> [질문] 애도와 대리 존재는 어떻게 한 구도로 묶이는가?
+
 아사야스는 인터뷰에서 영화의 진짜 이야기가 자기 반쪽을 잃은 사람에 관한 것이라고 말했다.[^8] 이 말을 영화의 구성에 대 보면 모린의 일이 왜 쇼핑이어야 했는지 짐작할 수 있다. 반쪽을 잃은 사람은 자기가 누구인지 모르게 되고, 그 상태에서 남의 취향과 몸을 맞추는 일은 오히려 쉽다. 퍼스널 쇼퍼는 자기 취향을 지우고 타인의 취향을 읽는 직업이다. 모린은 이 직업 때문에 자기를 비워 둔 채 지내는 법에 익숙하다.
 
 마지막 질문이 '나냐'로 바뀌는 순간이 이 구도에서 의미를 얻는다. 모린이 물어볼 수 있는 상대는 이제 자기 자신뿐이다. 대리로 살던 사람이 처음으로 대리 없이 묻는 것이다. 한 번의 두드림이 어떤 뜻인지 영화는 알려 주지 않지만, 그 질문이 자기 쪽으로 돌아왔다는 사실은 화면에 남는다.
 
 ## 평단의 읽기
+
+> [질문] 비평은 이 영화를 어떻게 읽었는가?
 
 비평은 호의와 유보로 갈렸다. 스테퍼니 재커렉(Stephanie Zacharek)은 〈타임〉에서 이 영화를 이상하고 아름답게 만든 작품이며 배우와 감독이 모두 두 가지 임무에 힘을 얻었다고 평했다.[^10] 존 블리즈데일은 〈시네뷰〉에서 별 다섯 중 셋을 주면서 예측 가능한 반전이 흥미를 깎는다고 아쉬워했다.[^6] 피오나 윌리엄스는 〈SBS〉에서 영화가 쉬운 답을 하나도 주지 않으며 야유는 관습적인 결말을 기대한 관객에게서 나왔다고 보았다.[^11] 
 
@@ -115,6 +129,8 @@ date: 2026-12-12
 카스먼은 영화가 무엇을 하려는지 아직 가늠하는 중이라고 쓰면서 글을 맺었다.[^9]
 
 ## 문자가 유령이 되는 조건
+
+> [질문] 문자는 어떤 조건에서 유령이 되는가?
 
 이제 웹 문화의 눈으로 문자 장면을 다시 본다. 이 장면에서 발신자의 정체는 영화 끝까지 화면으로 확정되지 않는다. 잉고가 범인이라는 정보는 모린의 전언으로만 주어지고, 모린이 호텔 객실에서 누구를 알아보았는지도 화면에 나오지 않는다. 정체를 모르는 상대와 오가는 대화는 익명 게시판과 메신저, 소셜 미디어의 낯선 계정에서 지금도 흔하다. 영화는 이 경험의 불안을 영혼 이야기와 겹쳐 놓았다.
 
@@ -147,6 +163,8 @@ date: 2026-12-12
 
 ## Boos and a directing prize
 
+> [Question] Why did boos and a prize attach to the same film?
+
 Personal Shopper was in the Cannes competition in May 2016.[^2] Some viewers booed at its first screening, and Fiona Williams of SBS read this as the reaction of an audience expecting a conventional ending.[^11] The film by Olivier Assayas* nevertheless won the directing prize. The festival's official page lists it as a shared award (ex aequo), with the news dated 22 May.[^2] The other winner was Cristian Mungiu's Graduation.
 
 [*] Olivier Assayas is a French film director. He first worked with Kristen Stewart on Clouds of Sils Maria (2014) and wrote Personal Shopper himself. Cristian Mungiu is a Romanian director.
@@ -170,6 +188,8 @@ Three themes are aimed at by this offset. The first is mourning. Maureen's mourn
 
 ## One who shops, one who waits
 
+> [Question] How are Maureen's two jobs set against each other in the film?
+
 The film follows Maureen (Kristen Stewart), an American in Paris who works as a personal shopper for the supermodel Kyra (Nora von Waldstätten). She buys clothes and jewelry for Kyra and leaves them at her flat. Kyra almost never appears on screen and gives instructions in notes and cash. Maureen has another job. Her twin brother Lewis died recently, and the two had agreed that whoever died first would send a sign. Maureen waits for it. Both share a hereditary heart condition and both are mediums*.[^1][^3]
 
 [*] A medium is a person who claims to link the souls of the dead with the living. Spiritism, popular in Europe and the United States from the mid-nineteenth century, made the profession widely known.
@@ -190,6 +210,8 @@ Maureen rides a motorbike through Paris, going from shop to shop and leaving goo
 
 ## Texts on a train
 
+> [Question] How do texts from an unknown sender become the centre of the film?
+
 The texts begin after Maureen's first night in the house. The sender shows as "Unknown," and at first Maureen suspects it may be Lewis. The sender urges her toward things she has held back from, such as trying on Kyra's clothes.[^1] She tells it to stop, then goes on answering, and the longest stretch of the exchange runs on the Eurostar to London and back.[^3][^6]
 
 The staging is plain. The camera stays on Maureen's face and hands, and the other party exists only as text. Message bubbles and the typing indicator alternate on the screen. In the seconds when the dots appear, vanish and nothing arrives, Maureen waits and the audience waits with her, and that beat is the rhythm of the scene. Wisniewski called it suspense built from a buzzing phone, a moving train and one gifted actress.[^5] Bleasdale wrote that what first looks like stalking turns into a dangerous guessing game, and read it as a hint that distractions can haunt us as much as angry spirits.[^6]
@@ -202,6 +224,8 @@ Jonathan Romney noted in Film Comment that the film treats digital communication
 
 ## The hotel and the body
 
+> [Question] How is the thriller plot resolved, and how does the film treat the solution?
+
 The next instruction from the texts is a hotel. Maureen gets a room key, puts on one of Kyra's new dresses and goes, but the room is empty. At the desk she learns it was paid for in cash.[^1] Days later she goes to leave jewelry at Kyra's flat and finds a bed soaked in blood and a body on the bathroom floor. Here the film turns into a murder thriller. Maureen flees on a motorbike, returns to call the police, is questioned and released. The texts keep asking what she told the police. The jewelry she told them she left at Kyra's turns up in her own flat.[^1]
 
 She takes the jewelry back to the hotel. In the room there is a moment in which she seems to recognize someone entering, and then the hotel's elevators and doors open and close toward nobody. Ingo is then seized by police as he leaves the hotel and beaten. Maureen later tells Lara that Ingo confessed to killing Kyra.[^1]
@@ -211,6 +235,8 @@ The puzzle of the thriller is solved here, yet the film has no affection for the
 The elevator door opening onto empty space is among the most exact pieces of direction in the film. It does not show who is there and leaves the presence to a mechanism that opens and closes. Daniel Kasman wrote in MUBI Notebook that the camera that follows nothing while an elevator and automatic doors open is more elegant than the film's way of visualizing the otherworldly.[^9]
 
 ## The last question, in Oman
+
+> [Question] With what question does the last scene end?
 
 After the case is settled Maureen flies to Oman and stays with her boyfriend Gary in a mountain lodge. Earlier a glass had risen in the air in Lara's house and broken on the floor; in Oman the same thing happens once more. Maureen asks for answers in sounds, one knock for yes and two for no. She asks Lewis if it is him, and nothing answers. She asks again, is it just me? One knock.[^1]
 
@@ -224,11 +250,15 @@ The question has also moved one step. What Maureen first wanted to know was whet
 
 ## Mourning and standing in
 
+> [Question] How are mourning and standing in for another bound into one scheme?
+
 Assayas said in an interview that the film's real story is about someone who lost half of herself.[^8] Set against the structure of the film, this suggests why Maureen's job had to be shopping. A person who has lost half herself loses track of who she is, and in that state matching another person's taste and body is easy. A personal shopper is someone who erases her own taste to read another's. Because of the job, Maureen is used to living with herself emptied out.
 
 The moment the last question turns into "is it just me" gains meaning in this frame. The party Maureen can ask is no longer her brother but herself. Someone who lived by proxy asks, for the first time, without one. The film does not say what the single knock means, but that the question has turned back toward her stays on the screen.
 
 ## How critics read it
+
+> [Question] How did critics read this film?
 
 The critics split between warmth and reserve. Stephanie Zacharek wrote in Time that it is a strange and beautifully made film and that star and director are energized by a dual mission.[^10] John Bleasdale gave three stars out of five in CineVue and regretted the predictable twists.[^6] Fiona Williams wrote for SBS that the film gives no easy answers and that the boos came from viewers expecting a conventional ending.[^11] 
 
@@ -237,6 +267,8 @@ Opinions about the performance are nearly uniform. Zacharek found Stewart both l
 Kasman ended by saying he was still working out what the film is attempting.[^9]
 
 ## What makes a text message a ghost
+
+> [Question] Under what conditions does a text message become a ghost?
 
 Now the text sequence through the eyes of web culture. The sender's identity is never settled on screen. That Ingo is the culprit comes only through Maureen's report, and whom she recognized in the hotel room is not shown. Conversations with an unidentified party are still common on anonymous boards, in messengers and with unknown accounts on social media. The film overlays the unease of that experience on a story about spirits.
 

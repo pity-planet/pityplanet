@@ -31,6 +31,8 @@ date: 2026-12-12
 
 ## 2025년
 
+> [질문] 2025년에 문화예술과 음악 유통의 규칙은 어떤 순서로 바뀌었는가?
+
 | 날짜 | 분야 | 내용 |
 |---|---|---|
 | 2025.1.21 | 법·제도 | 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(이하 인공지능기본법)이 제정되었다(법률 제20676호). 시행일은 2026년 1월 22일이다.[^1] |
@@ -48,6 +50,8 @@ date: 2026-12-12
 | 2025.12.3 | 예산 | 문체부 2026년 예산이 7조 8,555억 원으로 확정되었다.[^12] 청년문화예술패스 예산은 361억 원이다.[^13] |
 
 ## 2026년
+
+> [질문] 2026년에는 무엇이 달라졌는가?
 
 | 날짜 | 분야 | 내용 |
 |---|---|---|
@@ -120,6 +124,8 @@ A date is the day a public document or official announcement appeared, which can
 
 ## 2025
 
+> [Question] In what order did the rules of culture, the arts and music distribution change in 2025?
+
 | Date | Field | Entry |
 |---|---|---|
 | 2025.1.21 | Law | The AI Framework Act was enacted (Act No. 20676). It takes effect on 22 January 2026.[^1] |
@@ -137,6 +143,8 @@ A date is the day a public document or official announcement appeared, which can
 | 2025.12.3 | Budget | The culture ministry's 2026 budget was fixed at 7.8555 trillion won.[^12] The youth culture and arts pass has 36.1 billion won.[^13] |
 
 ## 2026
+
+> [Question] What changed in 2026?
 
 | Date | Field | Entry |
 |---|---|---|

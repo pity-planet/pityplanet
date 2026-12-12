@@ -25,6 +25,8 @@ date: 2026-12-12
 
 ## 열리지 않는 주소
 
+> [질문] 웹의 주소는 얼마나 열리지 않게 되었는가?
+
 웹 페이지의 주소를 누르면 "페이지를 찾을 수 없다"는 안내가 뜨는 일을 링크 부패(link rot)라고 한다. 주소는 남아 있는데 가리키던 내용이 없어진 상태다. 주소가 열려도 내용이 인용한 때와 달라졌다면 하버드대 연구자들은 이를 참조 부패(reference rot)라 부르고 링크 부패와 구별한다.[^1] 인용한 사람이 본 글과 독자가 보는 글이 다르면 인용으로서 쓸모가 없어지기 때문이다.
 
 얼마나 많은 쪽이 사라지는지는 퓨 리서치 센터가 2024년 5월에 낸 보고서가 가장 가까이 보여 준다. 퓨는 커먼 크롤*(Common Crawl)이 2013년부터 2023년까지 해마다 모은 쪽에서 표본을 뽑았다. 연도마다 약 9만 쪽, 모두 100만 쪽에 가까운 규모였고, 이 쪽들을 2023년 10월에 다시 열어 보았다.[^2]
@@ -45,6 +47,8 @@ date: 2026-12-12
 
 ## 사본을 쥔 곳
 
+> [질문] 사라지기 전의 모습은 누가 쥐고 있는가?
+
 웹 페이지가 사라지기 전의 모습을 남기는 일은 크롤러(crawler)가 한다. 크롤러는 사이트를 돌아다니며 쪽을 내려받는 프로그램이다. 내려받은 시점의 모습을 나중에 보여 주는 서비스가 웹 아카이브이고, 가장 큰 곳이 미국의 비영리 단체 인터넷 아카이브(Internet Archive)가 운영하는 웨이백 머신(Wayback Machine)이다. 
 
 웨이백 머신은 1996년부터 웹을 저장해 왔고 2025년 10월에 저장한 쪽이 1조 개를 넘었다. 같은 해 인터넷 아카이브는 위키백과의 깨진 링크 2,800만 개 이상을 보관본으로 이어 놓았고 책과 논문으로 가는 링크 420만 개 이상을 보탰다고 밝혔다. 2024년 가을 이후로는 미국 정부 웹 페이지 4억 개 이상과 영상 200만 개, 데이터셋 수십만 건도 저장했다.[^5] 후원한 개인 기부자는 약 20만 명이다.[^5] (저장한 쪽을 기부자 수로 나누면 한 사람 앞에 500만 쪽이 돌아간다. 읽을 시간은 아무도 후원하지 않았다.) 링크가 끊긴 글을 확인해야 하는 기자와 위키백과 편집자가 이 사본에 기대고 있다.
@@ -64,6 +68,8 @@ date: 2026-12-12
 세 사건은 서로 다른 일이지만 한곳을 가리킨다. 책 소송은 대출 사업이 공정이용이 아니라는 판결을 남겼고, 음원 소송은 문제가 된 녹음을 프로젝트에서 빼는 결과로 이어졌고, 해킹은 사본을 읽는 일과 새로 저장하는 일을 함께 멈추게 했다. 법과 계약과 보안이라는 위험이 모두 한 비영리 단체의 서버와 재정에 닿는다. 웹의 사본이 이만큼 한곳에 모여 있어서 한 곳의 사정이 곧 많은 기록의 사정이 된다.
 
 ## 한국의 보관
+
+> [질문] 한국에서는 웹을 어떻게 모으고 있는가?
 
 한국에서 웹 보존을 법으로 맡은 곳은 국립중앙도서관이다. 도서관법 제20조의2 제1항은 도서관이 대한민국에서 서비스되는 온라인 자료 가운데 보존 가치가 높은 것을 골라 수집하고 보존해야 한다고 정한다.[^10] 이 업무를 오아시스*(OASIS)라 부르고 2004년부터 해 왔다.[^11] 2022년 7월의 도서관 지침을 보면 방식은 이렇다. 한국인터넷진흥원이 가진 국내 IP 대역 목록과 대조해 .kr, .com, .net, .org 가운데 국내 도메인을 가려내고, 헤리트릭스(Heritrix)라는 크롤러로 해마다 내려받아 웹 수집물의 국제 표준 파일 형식인 WARC(Web ARChive)로 저장한다.[^10] 도서관 누리집에는 이 포괄 수집을 2016년부터 시범으로 실시했다는 안내가 있다.[^12] 보존 가치가 높다고 본 개별 사이트와 재난 관련 사이트는 더 깊이, 더 자주 수집한다.[^10]
 
@@ -100,6 +106,8 @@ date: 2026-12-12
 두 사건을 겹쳐 놓으면 기록의 운명을 가른 것은 법 조문보다 사업의 상태였다. 다음 영화는 계획된 종료였다. 공지에서 종료까지 15일의 기간이 있었고 이용자는 종료 다음 날부터 자기 댓글을 받을 수 있었다. 싸이월드는 경영이 무너진 경우였다. 직원이 대부분 떠나고 임금이 밀렸다는 말이 돌았고 접속은 예고 없이 끊겼으며, 이용자는 사진을 미리 받아 두지 못한 채 회사의 복구를 기다려야 했다.[^16] 전기통신사업법에는 사업을 접기 30일 전에 신고하라는 규정이 있었는데도 그랬다.[^17] 기사가 든 정보통신망법 제29조는 폐업한 사업자에게 이용자 정보를 파기하라고 요구한다.[^18] 이 글이 본 조항은 신고와 파기를 다루고 기록을 남기라고 요구하지는 않는다. 기록이 남았는지는 국립중앙도서관이나 인터넷 아카이브가 사본을 떠 두었는지에 달려 있었다. 온스테이지가 닫힌 일은 이 호 03에서 다룬다.
 
 ## 문화 기록이 걸린 자리
+
+> [질문] 문화 기록은 이 구조의 어디에 걸려 있는가?
 
 퓨의 수치에서 16%와 9%의 차이를 다시 본다. 사이트가 열려 있는 채로 쪽이 빠지는 일이 더 많다면, 문화 기록은 작은 삭제로 사라진다. 한 팀의 공연 영상이나 팬이 모은 목록이 그런 단위다. 한국의 포괄 수집은 해마다 도메인 전체를 돌며 내려받으므로 이론상 이런 쪽도 한 번쯤은 들른다. 지침은 개인 홈페이지와 블로그, 트위터, 토론 사이트, 웹진 같은 플랫폼도 선별 수집 대상으로 두되, 인지도나 영향력이 있는 인물의 사이트, 다른 곳에서는 볼 수 없는 연구 가치가 있는 정보를 가진 사이트라는 조건을 붙인다.[^10] 수집분은 도서관 안에서만 열린다.
 
@@ -144,6 +152,8 @@ date: 2026-12-12
 
 ## Addresses that no longer open
 
+> [Question] How many web addresses have stopped opening?
+
 Clicking a web address and getting a "page not found" message is called link rot. The address survives and what it pointed to is gone. When the address still opens but shows something other than what the author cited, researchers at Harvard call it reference rot and keep it apart from link rot.[^1] A citation is of little use if the reader sees a different text from the one the author saw.
 
 The Pew Research Center's report of May 2024 gives the closest look at how many pages vanish. Pew drew a sample from the pages that Common Crawl collected every year from 2013 to 2023. It was about 90,000 pages a year, close to one million in all, and Pew tried to open them again in October 2023.[^2]
@@ -160,6 +170,8 @@ Scholars measured this much earlier. In 2003 Diomidis Spinellis checked 4,224 ad
 
 ## Who holds the copies
 
+> [Question] Who holds the copies of pages from before they vanished?
+
 What a page looked like before it vanished is kept by a crawler, a program that visits sites and downloads their pages. A web archive is a service that shows the page as it was on the day it was downloaded, and the largest is the Wayback Machine, run by the American nonprofit Internet Archive. It has saved the web since 1996 and passed one trillion saved pages in October 2025. In the same year the Archive said it had pointed more than 28 million broken Wikipedia links to saved copies and added more than 4.2 million links to books and papers. Since the autumn of 2024 it has also saved more than 400 million United States government web pages, 2 million videos and hundreds of thousands of datasets.[^5] About 200,000 individual donors support it.[^5] Reporters and Wikipedia editors who need to check a broken link rely on these copies.
 
 The organization has been in court twice. One case concerned books. The Archive scanned paper books and lent each digital copy to one reader at a time, a practice called controlled digital lending. In early 2020, during the first months of COVID-19, it lifted the one-to-one limit for about three months and restored it in June. That month Hachette, HarperCollins, Penguin Random House and Wiley sued over 127 books. On September 4, 2024 the United States Court of Appeals for the Second Circuit ruled unanimously that the lending was not fair use, the legal exception that lets a work be used without the owner's permission. Fair use is an exception set out in section 107 of the American Copyright Act, judged by the purpose and character of the use, the nature of the work, the amount used and the effect on the market. The court concentrated on the purpose and character of the use and on the market effect. It held that changing the medium from paper to digital is a derivative use that cannot count as transformative, and that the digital copies served the same purpose as the originals and took their place. It acknowledged short-term benefits to libraries and consumers but called the long-term harm to publishers and authors self-evident.[^6] In December the Archive said it would not ask the Supreme Court to review the decision.[^7] The case concerned the book lending service and not the Wayback Machine's saving of web pages. 
@@ -171,6 +183,8 @@ In October 2024 came a breach. Authentication data on 31 million users leaked an
 The three events are different matters, but they point to one place. The book case left a ruling that the lending was not fair use, the record case ended with the recordings at issue removed from the project, and the breach stopped both reading and new saving of the copies. Risks of law, of contract and of security all reach the servers and finances of a single nonprofit. The web's copies are gathered in one place to this degree, so one place's circumstances become the circumstances of many records.
 
 ## Keeping in Korea
+
+> [Question] How is the web collected in Korea?
 
 In Korea the body charged by law with preserving the web is the National Library of Korea. Article 20-2, paragraph 1 of the Library Act says the library must select online materials of high preservation value that are served in the Republic of Korea, and collect and preserve them.[^10] The library has run this work, called OASIS, since 2004.[^11] According to its guidelines of July 2022, the library takes the domains .kr, .com, .net and .org, picks out those that sit in domestic IP ranges by checking against a list held by the Korea Internet and Security Agency, downloads them every year with a crawler called Heritrix, and stores the result in WARC (Web ARChive), the international standard file format for web captures.[^10] The library's site says it began a pilot of this comprehensive collection in 2016.[^12] Individual sites judged to be of high value and sites about disasters are collected more deeply and more often.[^10]
 
@@ -197,6 +211,8 @@ Daum Movie began in 2000 and ran for nearly 24 years. Daum announced its end in 
 Put side by side, the two cases show that what decided the fate of the records was the state of the business and not the text of a statute. Daum Movie was a planned closing. Fifteen days lay between the notice and the end, and users could take their own comments from the day after. Cyworld was a business that had collapsed. Word went round that most staff had left and wages were unpaid, access was cut without notice, and users who had not saved their photos in advance had to wait for the company's recovery work.[^16] This was so although the Telecommunications Business Act has a rule that a business must report 30 days before it stops.[^17] The Information and Communications Network Act provision cited in the article requires a closed operator to destroy user information.[^18] The provisions this note looked at deal with reporting and destruction and do not require anyone to keep the record. Whether a record survived depended on whether the National Library or the Internet Archive had taken a copy. The closing of Onstage is treated in piece 03 of this issue.
 
 ## Where cultural records sit
+
+> [Question] Where do cultural records hang within this structure?
 
 Look again at the gap between 16% and 9% in Pew's figures. If pages more often drop out of a site that stays open, cultural records disappear through small deletions. A video of one act's performance or a list compiled by fans is the kind of unit involved. Korea's comprehensive collection goes through the whole domain every year, so in principle it should pass by such pages at least once. The guidelines also place personal homepages and platforms such as blogs, Twitter, discussion sites and webzines among the sites collected selectively, on the condition that the site belongs to a person with recognition or influence or holds information of research value found nowhere else.[^10] What is collected opens only inside the library.
 
