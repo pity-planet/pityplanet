@@ -668,7 +668,7 @@ date: 2026-12-12
 
 아시아문화중심도시 조성에 관한 특별법은 문체부 장관의 종합계획에 맞추어 광주광역시장이 연차별 실시계획을 세우게 한다.[^67] 실적을 올려 보내게 한 법은 많지만 그 결과를 시·도가 밖에 알리게 한 법은 드물어서, 이행 관리가 보이는 정도는 시·도의 선택에 달려 있다.
 
-### 2. 광주: 계획은 한 곳에서 선명하고 나머지는 시정백서에 나오지 않는다
+### 2. 광주: 계획이 선명한 곳과 보이지 않는 곳
 
 광주에서 시행계획의 모양이 가장 뚜렷한 것은 아시아문화중심도시 연차별 실시계획이다. 광주시장은 사업 연도보다 2년 앞서 실시계획을 만들어 문체부에 낸다. 2022년 11월 29일 제출한 2024년도 계획은 신규 18건과 계속 53건, 총 2조 1,861억 원이었고, 2024년 11월 27일 제출한 2026년도 계획은 신규 7건과 계속 57건, 총 1조 9,428억 원이었다.[^67] 두 계획 사이에 사업 수는 71건에서 64건으로, 총사업비는 2,433억 원(11.1%) 줄었다. 시정백서는 추진일정을 날짜까지 적어 계획이 어떤 절차로 만들어졌는지 보여 주지만, 이 총사업비 가운데 실제로 쓴 돈의 비율은 싣지 않는다.
 
@@ -682,11 +682,11 @@ date: 2026-12-12
 
 도서관과 독서는 광주가 시행계획을 조례에 직접 적어 둔 분야다. 「광주광역시 도서관 및 독서문화 진흥 조례」는 시장이 도서관발전기본계획을 5년마다 세우고 이에 기초해 연도별 시행계획을 수립·추진하게 하며(제4조), 다음 해 시행계획을 해마다 10월 이전에 광역도서관위원회에 심의 요청하도록 한다(제6조). 시행계획에는 해당 연도 지역 도서관 정책의 추진 현황과 성과, 이용자 만족도 조사 결과, 다음 해 사업 방향이 들어간다. 독서문화진흥법 제6조에 따른 연도별 시행계획도 같은 조례 제26조가 따로 정해 두었다.[^72] 조례가 현황과 성과를 시행계획의 내용으로 못박은 점은 문화유산법 다음으로 이행 관리의 틀이 선명한 경우지만, 이 시행계획과 위원회 심의 결과가 시정백서에 실려 있지 않아 실제 집행 정도는 조례 조문으로만 읽을 수 있다.
 
-### 3. 전남: 연차 시행계획과 실적을 한 문서에 담은 문화재
+### 3. 전남: 계획과 실적이 한 문서에 있는 문화재
 
 전라남도는 문화재 분야에서 법이 요구한 구조를 문서로 보여 준다. 「2021년도 문화재 보존 시행계획」은 문화재보호법 제7조와 무형문화재법 제8조, 전라남도 문화재 보호 조례 제23조를 근거로 들고, 도 문화재 담당 2개 팀 10명, 2021년 사업 47개 113,229백만 원(국비 50,305, 도비 28,655, 시군비 32,818, 자부담 1,451)을 적었다.[^73] 이 문서에는 2020년 추진사업의 대상 수와 사업예산 표 뒤에 주요 성과내역이 이어져, 계획과 결과를 나란히 읽을 수 있다.
 
-두 표를 맞대면 건수와 금액이 계획대로 간 정도가 사업마다 크게 다르다. 국가지정문화재 보수정비는 321건 655억 원이 계획되어 279건 581억 원이 되었으니 건수의 86.9%, 금액의 88.7%였다. 전통사찰 보수정비는 15개소 38억 원에서 13건 27억 원으로 건수 86.7%, 금액 71.0%에 그쳤다. 문화재 돌봄은 819개소 29억 원에서 769개소 26억 원으로 93.9%와 89.9%, 안전경비인력 배치는 19개소 16억 원에서 18개소 14억 원으로 94.7%와 85.5%였다.
+두 표를 맞대면 건수와 금액이 계획대로 간 정도가 사업마다 크게 다르다. 국가지정문화재 보수정비는 321건 655억 원이 계획되어 279건 581억 원이 되었으니 건수의 86.9%, 금액의 88.7%였다. 전통사찰 보수정비는 15개소 38억 원에서 13건 27억 원으로 건수 86.7%, 금액 71.0%에 그쳤다. 문화재 돌봄은 819개소 28.9억 원에서 769개소 26억 원으로 93.9%와 89.9%, 안전경비인력 배치는 19개소 16.4억 원에서 18개소 14억 원으로 94.7%와 85.5%였다.
 
 반대로 도지정문화재 보수정비는 125건 124억 원이 166건 124억 원으로 건수가 132.8% 늘었고, 전통문화유산 보존정비는 20개소 53억 원이 35건 105억 원으로 175%와 198.1%에 이르렀다.[^73] 성과 표의 금액이 연초 사업예산과 같은 기준인지는 문서에 적혀 있지 않아 이 비율은 대략의 방향을 보여 주는 값으로 읽어야 하지만, 이런 대조가 가능한 시·도 문서는 이 글이 다룬 범위에서 문화재 시행계획뿐이다.
 
@@ -694,11 +694,11 @@ date: 2026-12-12
 
 ### 4. 2025년의 빈 해와 통합 후 첫 계획
 
-두 곳의 제2차 지역문화진흥 시행계획은 2024년에 끝났다. 시행계획은 법에 따라 기본계획을 반영해 세우는데, 제3차 지역문화진흥 기본계획은 제2차가 끝난 지 한참 지난 2026년 9월 15일에야 발표되었다.[^27] 문화오늘은 2025년 6월에 기본계획의 미수립 문제를 지적하면서 지자체가 추진전략을 바탕으로 시행계획을 내라는 요구를 받았으나 기준이 없어 불안정하다고 보도했다.[^75] 통합 전남광주특별시는 2026년 12월 11일부터 17일까지 광주권, 서부권, 동부권 간담회와 설명회를 열어 제3차 시행계획(2026~2030)을 준비하고 있으며, 12월 말 지역문화협력위원회 심의를 거쳐 확정할 예정이다.[^76]
+두 곳의 제2차 지역문화진흥 시행계획은 2024년에 끝났다. 시행계획은 법에 따라 기본계획을 반영해 세우는데, 제3차 지역문화진흥 기본계획은 제2차가 끝난 지 1년 8개월 뒤인 2026년 9월 15일에야 발표되었다.[^27] 문화오늘은 2025년 6월에 기본계획의 미수립 문제를 지적하면서 지자체가 추진전략을 바탕으로 시행계획을 내라는 요구를 받았으나 기준이 없어 불안정하다고 보도했다.[^75] 전남광주통합특별시는 2026년 12월 11일부터 17일까지 광주권, 서부권, 동부권 간담회와 설명회를 열어 제3차 시행계획(2026~2030)을 준비하고 있으며, 12월 말 지역문화협력위원회 심의를 거쳐 확정할 예정이다.[^76]
 
 이대로 확정되면 두 지역의 시행계획은 2025년 1월부터 2026년 12월까지 24개월 동안 새 문서가 없는 채로 지나간 뒤 통합 후 첫 계획으로 이어진다. 보도된 중점 과제는 생활권 문화 접근성 확대, 대형 공연·전시의 지역 향유 여건 개선, 예술인 창작과 콘텐츠 생태계 조성이고, 제2차 시행계획의 평가나 예산은 보도에 나오지 않는다.[^76]
 
-이 장의 사례를 모으면 광주와 전남에서 법정계획의 이행 관리는 세 층으로 나뉜다. 광주의 아시아문화중심도시 실시계획과 전남의 문화재 시행계획은 사업 수와 금액이 문서에 나오는 층이고, 광주의 체육진흥 5개년 계획은 공약 관리표에서만 진행 상황이 보이는 층이며, 두 곳의 지역문화진흥 시행계획은 계획이 있었다는 사실과 과제 수만 알려진 층이다. 통합 후 첫 시행계획이 이 세 번째 층에 평가 지표와 예산을 붙이는지가 다음 장에서 볼 후속 계획 전체의 관리 수준을 가늠하는 시험대가 된다.
+이 장의 사례를 모으면 광주와 전남에서 법정계획의 이행 관리는 세 층으로 나뉜다. 광주의 아시아문화중심도시 실시계획과 전남의 문화재 시행계획은 사업 수와 금액이 문서에 나오는 층이고, 광주의 체육진흥 5개년 계획은 공약 관리표에서만 진행 상황이 보이는 층이며, 두 곳의 지역문화진흥 시행계획은 계획이 있었다는 사실과 과제 수만 알려진 층이다. 통합 후 첫 시행계획이 이 세 번째 층에 평가 지표와 예산을 붙이는지가 다음 장에서 볼 후속 계획 전체의 관리 수준을 가늠하는 수준을 가늠할 수 있다.
 
 ## Ⅷ. 30개 계획의 다음 순서
 
@@ -1890,7 +1890,7 @@ The provisions that directly require a provincial plan number 15 among those thi
 
 The rest split between plans only and plans with reported results. The sign language, humanities, leisure and performing arts acts have provinces draw up plans every year and report results to the minister or a council, and the Museum and Art Museum Act has the minister evaluate submitted results.[^63] The arts education act requires a five-year regional plan, the reading and literature acts annual plans, and the national sports, lifestyle sports and sports club acts a sports promotion plan and an implementation plan.[^63] The Asian Culture City Act has the mayor of Gwangju draw up annual implementation plans to match the minister's master plan.[^64] Many laws send results upward but few make the province tell the public, so how visible delivery is depends on the province.
 
-### 2. Gwangju: sharp in one place, absent from the city's white paper elsewhere
+### 2. Gwangju: where plans are visible and where they are not
 
 The clearest implementation plan in Gwangju is the Asian Culture City annual implementation plan. The mayor prepares it two years ahead of the project year and submits it to the ministry. The 2024 plan, submitted on 29 November 2022, covered 18 new and 53 continuing projects worth 2.1861 trillion won, and the 2026 plan, submitted on 27 November 2024, 7 new and 57 continuing projects worth 1.9428 trillion won.[^64] Between the two, projects fell from 71 to 64 and total cost by 243.3 billion won (11.1%). The white paper gives the schedule to the day, which shows how the plan was made, but not what share of the total was spent.
 
@@ -1902,19 +1902,19 @@ Sports shows how a plan slips, because the record survives. In the mayor's pledg
 
 Libraries and reading are the field where Gwangju wrote the implementation plan into its own ordinance. The Gwangju Ordinance on Libraries and Reading Culture has the mayor draw up a basic library development plan every five years and an annual implementation plan on that basis (Article 4), and submit the next year's plan to the metropolitan library committee for deliberation before October each year (Article 6). The plan must include the year's progress and results in local library policy, user satisfaction survey results and next year's direction, and Article 26 separately sets the annual reading culture plan required by Article 6 of the Reading Culture Promotion Act.[^69] Writing results into the plan's content gives this the clearest management frame after heritage, but neither the plan nor the committee's decision appears in the white paper, so actual delivery can be read only from the ordinance text.
 
-### 3. Jeonnam: heritage plan and results in one document
+### 3. Jeonnam: the heritage plan with its results
 
 In heritage, Jeonnam shows the structure the law asks for. The 2021 Cultural Property Preservation Implementation Plan cites the heritage acts and a provincial ordinance, lists a 10-person, two-team heritage office and 47 projects worth 113.229 billion won for 2021 (national 50.305, provincial 28.655, municipal 32.818, self-funded 1.451).[^70] After the 2020 table of target projects and budgets comes a list of main results, so plan and outcome can be read side by side.
 
-Set against each other, delivery differs widely by project. National heritage repair was planned at 321 cases and 65.5 billion won and ended at 279 cases and 58.1 billion, 86.9% and 88.7%. Temple repair fell from 15 sites and 3.8 billion to 13 and 2.7 billion, 86.7% and 71.0%. Heritage care went from 819 sites and 2.9 billion to 769 and 2.6 billion (93.9% and 89.9%), and security staffing from 19 sites and 1.6 billion to 18 and 1.4 billion (94.7% and 85.5%). Provincial heritage repair went the other way, from 125 cases and 12.4 billion to 166 cases and 12.4 billion (132.8% by count), and traditional heritage conservation from 20 sites and 5.3 billion to 35 and 10.5 billion (175% and 198.1%).[^70] The document does not say whether the result amounts use the same basis as the initial budget, so the ratios show direction only, but within the scope of this article this is the only provincial document that allows such a comparison.
+Set against each other, delivery differs widely by project. National heritage repair was planned at 321 cases and 65.5 billion won and ended at 279 cases and 58.1 billion, 86.9% and 88.7%. Temple repair fell from 15 sites and 3.8 billion to 13 and 2.7 billion, 86.7% and 71.0%. Heritage care went from 819 sites and 2.89 billion to 769 and 2.6 billion (93.9% and 89.9%), and security staffing from 19 sites and 1.64 billion to 18 and 1.4 billion (94.7% and 85.5%). Provincial heritage repair went the other way, from 125 cases and 12.4 billion to 166 cases and 12.4 billion (132.8% by count), and traditional heritage conservation from 20 sites and 5.3 billion to 35 and 10.5 billion (175% and 198.1%).[^70] The document does not say whether the result amounts use the same basis as the initial budget, so the ratios show direction only, but within the scope of this article this is the only provincial document that allows such a comparison.
 
 Jeonnam's second regional culture implementation plan also covers 2020–2024. Run by the culture and arts division, it set three goals, four strategies and 15 tasks under the vision of a self-reliant, innovative Jeonnam.[^65] The Korea Culture and Tourism Institute's comparison of January 2021 analysed the plans of the 17 provinces and says it does not evaluate individual plans.[^71] A study comparing contents leaves checking delivery outside its scope.
 
 ### 4. The empty year of 2025 and the first plan after the merger
 
-The second regional culture plans of both ended in 2024. An implementation plan is drawn up reflecting the basic plan, and the third national basic plan was announced only on 15 September 2026, long after the second ended.[^27] In June 2025 Culture Now reported the missing basic plan and said local governments were told to submit plans based on a promotion strategy, without clear standards.[^72] The merged Jeonnam-Gwangju special city held forums and briefings from 11 to 17 December 2026 for the third plan (2026–2030) and expects to finalise it after the regional culture council in late December.[^73] If it does, the two areas passed 24 months, from January 2025 to December 2026, without a new document before the first post-merger plan. The reported priorities are wider access to culture in daily life, better local access to large performances and exhibitions, and an ecosystem for artists and content; the reports do not mention an evaluation or budget for the second plan.[^73]
+The second regional culture plans of both ended in 2024. An implementation plan is drawn up reflecting the basic plan, and the third national basic plan was announced only on 15 September 2026, one year and eight months after the second ended.[^27] In June 2025 Culture Now reported the missing basic plan and said local governments were told to submit plans based on a promotion strategy, without clear standards.[^72] The merged Jeonnam-Gwangju special city held forums and briefings from 11 to 17 December 2026 for the third plan (2026–2030) and expects to finalise it after the regional culture council in late December.[^73] If it does, the two areas passed 24 months, from January 2025 to December 2026, without a new document before the first post-merger plan. The reported priorities are wider access to culture in daily life, better local access to large performances and exhibitions, and an ecosystem for artists and content; the reports do not mention an evaluation or budget for the second plan.[^73]
 
-Gathering the cases, delivery management in Gwangju and Jeonnam falls in three layers. Gwangju's Asian Culture City plan and Jeonnam's heritage plan show project counts and amounts in the document. Gwangju's sports plan shows progress only on a pledge sheet. The regional culture plans of both are known only by their existence and number of tasks. Whether the first post-merger plan attaches indicators and a budget to that third layer will be a test of how well the successors discussed in the next chapter are managed.
+Gathering the cases, delivery management in Gwangju and Jeonnam falls in three layers. Gwangju's Asian Culture City plan and Jeonnam's heritage plan show project counts and amounts in the document. Gwangju's sports plan shows progress only on a pledge sheet. The regional culture plans of both are known only by their existence and number of tasks. Whether the first post-merger plan attaches indicators and a budget to that third layer indicates how well the successors discussed in the next chapter will be managed.
 
 ## VIII. What Comes Next for the Thirty
 
@@ -2069,7 +2069,7 @@ Art. 6 of the Framework Act on the Korean Language requires the Minister to draw
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 1st, 2007–2011 | Ministry of Culture and Tourism, National Institute of Korean Language | Announced 30 March 2007, 20 months after the Act took effect; press reported a budget of 97.9 billion won.[^87][^88] |
+| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 1st, 2007–2011 | Ministry of Culture and Tourism, National Institute of Korean Language | Announced 30 March 2007, one year and eight months after the Act took effect; press reported a budget of 97.9 billion won.[^87][^88] |
 | Korean Language Development Basic Plan | Art. 6, every 5 yrs | 3rd, 2017–2021 | MCST | The fourth plan follows it.[^35] |
 | Korean Language Development Basic Plan | Art. 6, every 5 yrs | 4th, 2022–2026 | MCST | Plan published May 2022; targets of 270 King Sejong Institutes in 2022, 330 in 2025 and 350 in 2026, and a 10-million-word learner corpus.[^35] |
 | Korean Language Development Basic Plan | Art. 6, every 5 yrs | 2nd, 2012–2016 | MCST | Announced 22 February 2012; vision "Korean language policy leading creation, coexistence and leap".[^89] |
