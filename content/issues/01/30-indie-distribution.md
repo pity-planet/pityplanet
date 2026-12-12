@@ -65,7 +65,7 @@ date: 2026-12-12
 
 [*] NPR 타이니 데스크는 미국 공영 라디오 NPR이 사무실 책상 앞에서 가수의 연주를 찍어 올리는 영상 시리즈이고, KEXP는 시애틀 라디오 방송국이다. 오디오트리와 컬러스는 세션 영상 채널이다. 자세한 내용은 Ⅵ에서 다룬다.
 
-한계가 있다. 통계는 한국콘텐츠진흥원과 한국예술인복지재단 조사를 다룬 보도에서 가져왔으므로 표본 설계와 문항의 세부는 이 연구의 범위 밖이다. 온스테이지의 제작비와 출연료, 선정 기준, 인디만의 공연 매출, 전국 라이브 클럽의 수는 공개된 자료에 없어 다루지 않는다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 얻은 사실에는 출처를 달고, 그것을 이은 추론과 반대 해석은 추정이라고 밝힌다.
+한계가 있다. 통계는 한국콘텐츠진흥원과 한국예술인복지재단 조사를 다룬 보도에서 가져왔으므로 표본 설계와 문항의 세부는 이 연구의 범위 밖이다. 온스테이지의 제작비와 출연료, 선정 기준, 인디만의 공연 매출, 전국 라이브 클럽의 수는 공개된 자료에 없어 다루지 않는다. 해석에는 근거와 필자의 추정을 구분해 적는다. 보도에서 얻은 사실에는 출처를 달고, 그것을 이은 추론과 반대 해석은 추정이라고 밝힌다. 이 질문을 풀 도구가 어떤 것인지 먼저 이론의 쪽에서 살핀다.
 
 ## Ⅱ. 이론적 배경
 
@@ -273,7 +273,7 @@ date: 2026-12-12
 
 ### 6. 통계의 빈칸
 
-현황을 정리하며 가장 먼저 드러난 것은 빈칸이다. 전국과 홍대의 라이브 클럽 수, 연도별 개업과 폐업 건수, 소규모 공연장의 평균 대관료와 티켓 가격, 인디 공연만의 매출과 관객 수는 공개된 통계에 없다. KOPIS는 공연 건수와 판매액을 장르별로 집계하지만 인디나 소규모 공연장은 구분하지 않는다. (이 절의 제목이 '빈칸'인 것은 필자가 채우지 못한 칸이 있어서이기도 하다. 다만 채울 숫자가 애초에 없었다고 변명해 두겠다.) 영국은 2017년에 센서스를 실시해 공연장 수와 위협 요인, 뮤지션의 수입 구조를 숫자로 내놓았다.[^13] 한국에서는 법적 지위 논쟁이 격해지는 지금까지도 논쟁의 대상이 되는 공연장이 몇 곳인지 알 수 없다. 공연장 통계가 있기는 하다. 2023년 9월 기준 KOPIS(공연예술통합전산망)의 등록 공연장은 1,528곳이고 그중 1,054곳이 대학로에 있다.[^42] 다만 이 숫자는 공연법에 따라 등록한 시설만 센다. 라이브 클럽 다수는 음식점으로 등록해 영업하므로[^27] 이 집계에 들어 있지 않을 것으로 보이며, 그렇다면 공연장 통계가 소극장 중심으로 읽힌다는 점이 오히려 빈칸의 크기를 알려 준다.
+현황을 정리하며 가장 먼저 드러난 것은 빈칸이다. 전국과 홍대의 라이브 클럽 수, 연도별 개업과 폐업 건수, 소규모 공연장의 평균 대관료와 티켓 가격, 인디 공연만의 매출과 관객 수는 공개된 통계에 없다. KOPIS는 공연 건수와 판매액을 장르별로 집계하지만 인디나 소규모 공연장은 구분하지 않는다. 영국은 2017년에 센서스를 실시해 공연장 수와 위협 요인, 뮤지션의 수입 구조를 숫자로 내놓았다.[^13] 한국에서는 법적 지위 논쟁이 격해지는 지금까지도 논쟁의 대상이 되는 공연장이 몇 곳인지 알 수 없다. 공연장 통계가 있기는 하다. 2023년 9월 기준 KOPIS(공연예술통합전산망)의 등록 공연장은 1,528곳이고 그중 1,054곳이 대학로에 있다.[^42] 다만 이 숫자는 공연법에 따라 등록한 시설만 센다. 라이브 클럽 다수는 음식점으로 등록해 영업하므로[^27] 이 집계에 들어 있지 않을 것으로 보이며, 그렇다면 공연장 통계가 소극장 중심으로 읽힌다는 점이 오히려 빈칸의 크기를 알려 준다. 이 빈칸 가운데 신인을 영상으로 알리던 구간은 온스테이지가 맡았다. 그 일이 무엇이었는지 다음 장에서 본다.
 
 ## Ⅴ. 온스테이지
 
@@ -330,7 +330,7 @@ date: 2026-12-12
 
 비영리 재단 사업이어서 수익 없이도 13년을 이어 갔을 것으로 추정한다. 플랫폼화 이론의 말로 하면 온스테이지는 플랫폼 의존에서 비교적 자유로운 창구였다. 대신 한 재단의 결정에 의존했다. 재단의 방침이 바뀌면 끝나는 구조였고 실제로 그렇게 끝났다.
 
-재단의 설명대로 영상을 만들기는 쉬워졌다. 그러나 이 설명은 제작 쪽 이야기다. 누가 만든 영상을 누가 보게 되는지는 다른 문제다. 영상이 많아질수록 어떤 영상을 믿고 볼지 고르기 어려워진다. 이 점에서 큐레이션의 수요는 오히려 커졌을 수 있다. 반대로 읽는 사람도 있다. 추천 알고리즘이 개인에게 맞는 영상을 찾아 주니 사람의 큐레이션이 필요 없어졌다는 해석이다. 두 해석 모두 가능하다. 가리려면 신인이 어떤 경로로 발견되는지 따로 조사해야 한다.
+재단의 설명대로 영상을 만들기는 쉬워졌다. 그러나 이 설명은 제작 쪽 이야기다. 누가 만든 영상을 누가 보게 되는지는 다른 문제다. 영상이 많아질수록 어떤 영상을 믿고 볼지 고르기 어려워진다. 이 점에서 큐레이션의 수요는 오히려 커졌을 수 있다. 반대로 읽는 사람도 있다. 추천 알고리즘이 개인에게 맞는 영상을 찾아 주니 사람의 큐레이션이 필요 없어졌다는 해석이다. 두 해석 모두 가능하다. 가리려면 신인이 어떤 경로로 발견되는지 따로 조사해야 한다. 온스테이지가 비운 자리를 해외 채널은 어떤 재원과 형식으로 채우고 있는지 다음 장에서 견준다.
 
 ## Ⅵ. 해외 사례
 
@@ -361,7 +361,7 @@ date: 2026-12-12
 
 이 채널들은 한 공간과 한 형식을 되풀이한다. 타이니 데스크는 사무실 책상 앞을, 컬러스는 단출한 방을, 온스테이지는 한 번에 찍는 원테이크를 택했고, 되풀이되는 형식이 채널의 얼굴이 되었다. 돈의 출처는 다르다. 공영 방송, 청취자 후원, 광고와 판매가 각각 재원이며 온스테이지는 기업 재단이었다. 기업 재단의 후원은 그 기업의 결정에 좌우되고 청취자 후원이나 공영 구조에는 또 다른 위험이 따른다. 효과도 팀마다 달랐다. 차트메트릭의 결과를 보면 같은 형식의 채널이라도 영향이 크게 갈렸다.
 
-이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다.[^53] 다만 이 한 가지 자료로 단정하기는 어렵다.
+이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다.[^53] 다만 이 한 가지 자료로 단정하기는 어렵다. 이 차이가 최근 쟁점에서 어떻게 드러나는지 다음 장에서 이어 본다.
 
 ## Ⅶ. 최근 쟁점
 
@@ -424,7 +424,7 @@ date: 2026-12-12
 
 팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다.[^58] 인디 뮤지션이 이 플랫폼을 얼마나 쓰는지는 알려져 있지 않다. 팬과 직접 만나는 수익 경로가 대형 기획사에 쏠려 있을 가능성이 있다.
 
-페스티벌은 가격 정보가 확인되었다. 예매 안내 기준으로 대형 페스티벌의 1일권은 10만 원대 초중반이었다. 한 페스티벌은 개최 열흘 전에 취소되었다. 라인업의 쏠림과 인디 팀의 출연료는 후속 조사의 몫이다.
+페스티벌은 가격 정보가 확인되었다. 예매 안내 기준으로 대형 페스티벌의 1일권은 10만 원대 초중반이었다. 한 페스티벌은 개최 열흘 전에 취소되었다. 라인업의 쏠림과 인디 팀의 출연료는 후속 조사의 몫이다. 쟁점들이 함께 가리키는 것은 온스테이지가 맡던 기능의 주인이 정해지지 않았다는 점이다. 그 기능을 지금 누가 맡는지 다음 장에서 따진다.
 
 ## Ⅷ. 논의와 제안
 
@@ -483,7 +483,7 @@ date: 2026-12-12
 
 다섯째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 한 기업의 서비스에 기록을 맡기면 그 서비스가 닫힐 때 불안하다. 온스테이지의 종료가 그 예다. 예상되는 반론은 보관과 저작권 정리에 비용이 든다는 것이다. 그러나 영상 제작 단계에서 보관 조건을 계약에 넣으면 나중의 비용이 줄어든다.
 
-여섯째, 발견의 창구를 다시 만든다. 사람이 고른 한 팀을 매주 소개하는 일은 비용이 크지 않다. 새로 짓는다는 인디음악 허브가 이 일을 맡을 수 있다. 허브의 역할은 아직 정해지지 않았다. 예상되는 반론은 한 기관의 취향이 인디 지형을 좁힐 수 있다는 것이다. 편집 위원을 돌려 가며 맡게 하고 선정 기준을 공개하면 줄일 수 있다. 온스테이지가 선정 기준을 공개하지 않은 점은 이 구조에서 가장 먼저 고칠 부분이다.
+여섯째, 발견의 창구를 다시 만든다. 사람이 고른 한 팀을 매주 소개하는 일은 비용이 크지 않다. 새로 짓는다는 인디음악 허브가 이 일을 맡을 수 있다. 허브의 역할은 아직 정해지지 않았다. 예상되는 반론은 한 기관의 취향이 인디 지형을 좁힐 수 있다는 것이다. 편집 위원을 돌려 가며 맡게 하고 선정 기준을 공개하면 줄일 수 있다. 온스테이지가 선정 기준을 공개하지 않은 점은 이 구조에서 가장 먼저 고칠 부분이다. 제안이 실제로 움직일지는 앞으로 한두 해의 흐름에 달려 있다. 그 갈래를 다음 장에서 본다.
 
 ## Ⅸ. 전망
 
@@ -505,11 +505,13 @@ date: 2026-12-12
 
 ### 4. 다음에 볼 숫자
 
-이 연구의 추정은 몇 가지 숫자로 시험할 수 있다. 다음 음악 이용자 조사에서 인디 공연 관람 비율이 어떻게 나오는지, 공연장의 등록과 영업 현황이 처음으로 집계되는지, 영상과 예매를 잇는 시범에서 클릭이 예매로 이어지는 비율이 얼마인지다. 세 숫자 모두 앞으로 한 해 안에 생길 수 있다.
+이 연구의 추정은 몇 가지 숫자로 시험할 수 있다. 다음 음악 이용자 조사에서 인디 공연 관람 비율이 어떻게 나오는지, 공연장의 등록과 영업 현황이 처음으로 집계되는지, 영상과 예매를 잇는 시범에서 클릭이 예매로 이어지는 비율이 얼마인지다. 세 숫자 모두 앞으로 한 해 안에 생길 수 있다. 이 숫자들이 나오기 전까지 이 연구가 말할 수 있는 범위를 결론에서 정리한다.
 
 ## Ⅹ. 결론
 
 이 연구는 온스테이지를 인디 음악 유통의 한 기능 묶음으로 보고, 종료 뒤 그 기능이 누구에게 옮겨 갔는지, 그리고 최근의 쟁점이 그 구조를 어떻게 바꾸는지 검토했다. 결과는 다섯 가지로 정리된다.
+
+> [질문] 이 연구는 처음의 질문에 무엇을 답했고 무엇을 남겼는가?
 
 첫째, 온스테이지는 발견, 검증, 제작, 배포, 기록을 한 곳에서 맡았다. 650여 팀과 2,700여 편의 영상, 2020년 기준 2억 회가 넘는 누적 조회가 그 규모다. 이 다섯 기능은 지금 여러 곳이 나누어 맡는다.
 
@@ -625,7 +627,7 @@ This is a literature study. Its theoretical frame comes from three strands of ac
 
 The empirical material is current statistics and press reports: the KOPIS year-end report from the Performing Arts Integrated Network, the Artists Survey, the Korea Creative Content Agency's user survey, the Ministry of Culture, Sports and Tourism's budget proposal, and reports on the Performance Act amendment and local-government documents. Onstage's operation was checked through reports on its closure and its tenth anniversary. For overseas cases the study compares the Tiny Desk of National Public Radio (NPR), KEXP, a Seattle public radio station, Audiotree and COLORS.
 
-There are limits. The statistics come from press coverage of the Korea Creative Content Agency and Korea Artists Welfare Foundation surveys, so the survey design and question wording lie outside this study. Onstage's production cost, appearance fees and selection criteria, revenue from indie shows alone, and the number of live clubs nationwide are not in public sources and are not treated. Interpretation is marked apart from evidence: facts taken from reports carry a source, and inference or counter-readings built on them are labelled as estimates.
+There are limits. The statistics come from press coverage of the Korea Creative Content Agency and Korea Artists Welfare Foundation surveys, so the survey design and question wording lie outside this study. Onstage's production cost, appearance fees and selection criteria, revenue from indie shows alone, and the number of live clubs nationwide are not in public sources and are not treated. Interpretation is marked apart from evidence: facts taken from reports carry a source, and inference or counter-readings built on them are labelled as estimates. To see what tools can answer that question, we turn first to theory.
 
 ## Ⅱ. Theoretical background
 
@@ -829,7 +831,7 @@ Local-government and foundation programs continue. The Mapo Foundation for Arts 
 
 ### 6. Gaps in the statistics
 
-The first thing the survey of the present shows is blanks. The number of live clubs nationwide and in Hongdae, openings and closures by year, average rental and ticket prices at small venues, and revenue and attendance for indie shows alone are not in public statistics. KOPIS tallies shows and sales by genre, but it does not separate indie or small venues. In 2017 the UK ran a census that produced numbers for venue counts, threats and musicians' income structure.[^13] In Korea, even now that the dispute over legal status has grown fierce, nobody knows how many venues are at issue. Venue statistics do exist. As of September 2023, KOPIS (the Korea Performing Arts Box Office Information System) listed 1,528 registered venues, of which 1,054 were in Daehangno.[^42] But the count includes only facilities registered under the Performance Act. Many live clubs register as restaurants,[^27] so they probably do not appear in it, and the fact that the venue statistics read as a small-theatre count says how large the blank is.
+The first thing the survey of the present shows is blanks. The number of live clubs nationwide and in Hongdae, openings and closures by year, average rental and ticket prices at small venues, and revenue and attendance for indie shows alone are not in public statistics. KOPIS tallies shows and sales by genre, but it does not separate indie or small venues. In 2017 the UK ran a census that produced numbers for venue counts, threats and musicians' income structure.[^13] In Korea, even now that the dispute over legal status has grown fierce, nobody knows how many venues are at issue. Venue statistics do exist. As of September 2023, KOPIS (the Korea Performing Arts Box Office Information System) listed 1,528 registered venues, of which 1,054 were in Daehangno.[^42] But the count includes only facilities registered under the Performance Act. Many live clubs register as restaurants,[^27] so they probably do not appear in it, and the fact that the venue statistics read as a small-theatre count says how large the blank is. Of these blanks, the stretch of introducing new acts through video was held by Onstage. The next chapter looks at what that work was.
 
 ## Ⅴ. Onstage
 
@@ -886,7 +888,7 @@ The author sees Onstage's strength as coming from regularity. How much of indie 
 
 As a nonprofit foundation program it probably ran for thirteen years without revenue. In the vocabulary of platformization theory, Onstage was a window comparatively free of platform dependence. In exchange it depended on the decision of one foundation. It was a structure that would end when the foundation's policy changed, and it did end. Whether the reason was internal to the foundation cannot be confirmed.
 
-As the foundation said, making video has become easy. But that explanation concerns production. Who ends up watching whose video is a different matter. The more video there is, the harder it is to choose which to trust. In this respect the demand for curation may even have grown. Others read it the other way: recommendation algorithms find the video that suits each person, so human curation is no longer needed. Both readings are possible. To decide between them one would need a separate survey of how new acts get discovered.
+As the foundation said, making video has become easy. But that explanation concerns production. Who ends up watching whose video is a different matter. The more video there is, the harder it is to choose which to trust. In this respect the demand for curation may even have grown. Others read it the other way: recommendation algorithms find the video that suits each person, so human curation is no longer needed. Both readings are possible. To decide between them one would need a separate survey of how new acts get discovered. The next chapter compares how overseas channels fill the place Onstage left, and on what funding and formats.
 
 ## Ⅵ. Overseas cases
 
@@ -917,7 +919,7 @@ Academic work on Tiny Desk looks at form and taste more than at effect. Powell's
 
 Three points can be read. First, these channels repeat one space and one format. Tiny Desk chose the front of an office desk, COLORS a plain room, Onstage a single continuous take. The repeated format becomes the channel's face. Second, the sources of money differ: public broadcasting, listener donations, and advertising and sales. Onstage's funding was a corporate foundation, whose sponsorship depends on the decisions of that company. Listener funding and public structures carry other risks. Third, effects differ by act. Chartmetric's results show that even channels with the same format had very different impact.
 
-The comparison has limits. Market sizes differ. English-language channels meet the whole English-speaking audience, while Korean-language indie music faces a language barrier when it goes abroad. That Spotify's 2025 year-end report showed overseas streams of Korean indie up 68% may be a sign that the barrier is lowering.[^53] Still, this one source is hard to rely on alone.
+The comparison has limits. Market sizes differ. English-language channels meet the whole English-speaking audience, while Korean-language indie music faces a language barrier when it goes abroad. That Spotify's 2025 year-end report showed overseas streams of Korean indie up 68% may be a sign that the barrier is lowering.[^53] Still, this one source is hard to rely on alone. The next chapter follows how this difference shows up in recent issues.
 
 ## Ⅶ. Recent issues
 
@@ -980,7 +982,7 @@ There is a hypothesis that this issue could raise the value of live performance.
 
 The range checked for fan platforms and festivals is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit.[^58] How much indie musicians use the platform is not known. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
 
-For festivals, price information was confirmed. According to ticketing notices, one-day passes at large festivals were in the low-to-mid 100,000-won range. One festival was canceled ten days before opening. Lineup concentration and indie acts' fees are left to follow-up research. These two issues need follow-up research.
+For festivals, price information was confirmed. According to ticketing notices, one-day passes at large festivals were in the low-to-mid 100,000-won range. One festival was canceled ten days before opening. Lineup concentration and indie acts' fees are left to follow-up research. These two issues need follow-up research. What the issues point to together is that the function Onstage held has no settled owner. The next chapter asks who holds it now.
 
 ## Ⅷ. Discussion and proposals
 
@@ -1039,7 +1041,7 @@ Fourth, publish settlement standards. A counting show is one where performance f
 
 Fifth, entrust publicly funded video to a public archive. Leaving records to one company's service is risky when that service closes; Onstage's closing is the example. The expected objection is that storage and copyright clearance cost money. But writing storage conditions into the contract at the production stage reduces later cost.
 
-Sixth, rebuild a window for discovery. Introducing one human-picked act a week is not costly. The planned indie music hub could take on this job. The hub's role has not yet been disclosed. The expected objection is that one body's taste could narrow the indie landscape. Rotating the editors and publishing the selection criteria could reduce that. That Onstage did not publish its criteria is the first thing to fix in this structure.
+Sixth, rebuild a window for discovery. Introducing one human-picked act a week is not costly. The planned indie music hub could take on this job. The hub's role has not yet been disclosed. The expected objection is that one body's taste could narrow the indie landscape. Rotating the editors and publishing the selection criteria could reduce that. That Onstage did not publish its criteria is the first thing to fix in this structure. Whether the proposals move depends on the next year or two. The next chapter looks at the paths ahead.
 
 ## Ⅸ. Outlook
 
@@ -1061,11 +1063,13 @@ If this study analyzed the functions Onstage held and what changed after its clo
 
 ### 4. Numbers to watch
 
-A few numbers can test this study's estimates: how the share seeing indie shows comes out in the next music user survey, whether venue registration and operating status are counted for the first time, and what share of clicks turn into bookings in a pilot linking video and ticketing. All three could appear within the coming year.
+A few numbers can test this study's estimates: how the share seeing indie shows comes out in the next music user survey, whether venue registration and operating status are counted for the first time, and what share of clicks turn into bookings in a pilot linking video and ticketing. All three could appear within the coming year. The conclusion sets out what this study can say until those numbers arrive.
 
 ## Ⅹ. Conclusion
 
 This study treated Onstage as a bundle of functions in indie music distribution and examined who took them over after the closing and how recent issues change that structure. The results come to five points.
+
+> [Question] What did this study answer of its first question, and what did it leave open?
 
 First, Onstage held discovery, vetting, production, distribution and record in one place. More than 650 acts, more than 2,700 videos and, as of 2020, over 200 million cumulative views are its scale. These five functions are now divided among several hands.
 
