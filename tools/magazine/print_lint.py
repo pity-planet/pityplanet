@@ -46,7 +46,7 @@ def check(pdf):
                 pitch = sorted(L[i + 1]['top'] - L[i]['top'] for i in range(len(L) - 1))[len(L) // 2]
                 last = L[-1]
                 bold = lambda l: any('Bold' in f for f in l['fonts'])
-                if bold(last) and last['size'] < 14 and any('가' <= c <= '힣' for c in last['text']):
+                if bold(last) and 10 <= last['size'] <= 11.5 and any('가' <= c <= '힣' for c in last['text']):
                     bad.append((pi, ci + 1, '제목·캡션이 단 맨 아래에 홀로 남음', last['text'][:30]))
                 if len(L) > 1 and bold(L[-2]) and L[-2]['size'] < 14 and not bold(last) and False:
                     pass

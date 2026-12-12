@@ -36,6 +36,8 @@ BREAK_H3 = set()  # headings the lint found stranded at a column end; they get a
 def article_chapters(a):
     """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
     h = B.notes(glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])), 'ko')
+    # numbers are atomic: justification may not open gaps between their digits
+    h = re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
     # images: use the full-resolution original from content/print-originals/<issue>/ when present,
@@ -219,7 +221,7 @@ CSS = r'''
 /*ARTPAGES*/
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{margin:0;color:#000;font:9.4pt/1.75 Ser,Mj,serif}
+body{margin:0;color:#000;font:9.2pt/1.78 Ser,Mj,serif}
 section{display:block}
 i{font-style:normal}
 .o{color:#FF3D00}
@@ -285,7 +287,7 @@ i{font-style:normal}
 
 /* ---- body */
 .abody{break-before:page;columns:2;column-gap:9mm;orphans:3;widows:3;word-break:keep-all;line-break:strict;overflow-wrap:break-word;text-justify:inter-word}
-.abody p{margin:0 0 .55em;text-align:justify;text-align-last:left;hyphens:manual;text-wrap:pretty;orphans:3;widows:3}
+.abody p{margin:0 0 .55em;text-align:left;hyphens:manual;text-wrap:pretty;orphans:3;widows:3}
 .abody li{orphans:3;widows:3;text-wrap:pretty}
 .abody h3,.abody h4,.tcap,figure.chart figcaption{break-after:avoid;break-inside:avoid;text-wrap:balance}
 .abody h3+p,.abody h4+p,.abody h3+ul,.abody h3+ol{break-before:avoid}
@@ -315,7 +317,7 @@ i{font-style:normal}
 .abody strong,.abody b{font-weight:700}
 .abody em{font-style:italic}
 .abody ul,.abody ol{margin:0 0 .6em;padding-left:1.4em}
-.abody li{margin:0 0 .25em;text-align:justify}
+.abody li{margin:0 0 .25em;text-align:left}
 .abody blockquote{margin:1em 0;padding:.2em 0 .2em 3.5mm;border-left:2.4pt solid #000;font:10.2pt/1.75 Mj;break-inside:avoid}
 .abody blockquote p{margin:0;text-align:left}
 .abody a{color:#000;text-decoration:none}
@@ -327,6 +329,7 @@ i{font-style:normal}
 .refs ol>li{counter-increment:r}
 .refs ol>li:before{content:counter(r) '.';display:inline-block;width:1.6em;margin-left:-1.6em;font:700 7.2pt Px;color:#FF3D00}
 .refs ol>li{padding-left:1.6em;text-indent:0}
+.nb{white-space:nowrap}
 .fnb{display:none}
 sup.fn{font:700 6.4pt/0 Px;vertical-align:super;color:#FF3D00}
 sup.fn a{color:#FF3D00;text-decoration:none}

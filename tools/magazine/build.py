@@ -107,7 +107,7 @@ def glue(h):
     # keep the last two words of a paragraph together so the last line is never a lone word
     def runt(m):
         body = m.group(2)
-        t = re.sub(r'(\S+)[ ]+(\S{1,8}[.?!」”’)\]]*)(\s*)$', '\\1\u00a0\\2\\3', body) if not re.search(r'<[^>]+>\s*$', body) else body
+        t = re.sub(r'(\S+)[ ]+(\S{1,8}[.?!」”’)\]]*(?:\[\^\d+\])*)(\s*)$', '\\1\u00a0\\2\\3', body) if not re.search(r'<[^>]+>\s*$', body) else body
         return m.group(1) + t + m.group(3)
     return re.sub(r'(<(?:p|li)(?: [^>]*)?>)(.*?)(</(?:p|li)>)', runt, h, flags=re.S)
 
