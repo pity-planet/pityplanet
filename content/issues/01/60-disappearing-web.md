@@ -86,7 +86,7 @@ date: 2026-12-12
 | 국립중앙도서관 | 도서관법 제20조의2 | 원칙적으로 도서관 안 | 저작권자가 동의해야 밖에서 열람, 수집 기준에 따라 제외되는 사이트가 있음 |
 | 서비스 기업 | 해당 서비스의 운영 | 서비스가 열려 있는 동안 | 싸이월드의 접속 중단과 폐업 처리(2019~2020), 다음 영화 종료(2024) |
 
-세 곳의 사정이 다르므로 어떤 기록이 어디에 사본을 남겼는지는 기록마다 따로 확인해야 한다. 이 호 01은 플래시 작품이 파일은 남았는데 열 환경이 사라진 경우를 다루었다. 퓨가 센 쪽은 파일 자체가 열리지 않는 경우이고, 사본이 남았는지는 위 세 곳 가운데 어디에 들어 있는지에 달려 있다. 다음 영화의 이용자는 종료 다음 날부터 자기 댓글을 백업할 수 있었고, 이 방법으로 개인이 자기 기록을 지킬 수 있었다. 국립중앙도서관의 지침은 일반 이용자가 추천하는 사이트를 수집 후보로 꼽는다. 지키고 싶은 주소가 있는 사람에게 지침이 열어 둔 길은 이 추천이다.
+세 곳의 사정이 다르므로 어떤 기록이 어디에 사본을 남겼는지는 기록마다 따로 확인해야 한다. 이 호 01은 플래시 작품이 파일은 남았는데 열 환경이 사라진 경우를 다루었다. 퓨가 센 쪽은 파일 자체가 열리지 않는 경우이고, 사본이 남았는지는 위 세 곳 가운데 어디에 들어 있는지에 달려 있다. 다음 영화의 이용자는 종료 다음 날부터 자기 댓글을 백업할 수 있었다. 국립중앙도서관의 지침은 일반 이용자가 추천하는 사이트를 수집 후보로 꼽으므로, 지키고 싶은 주소가 있는 사람은 그 사이트를 추천할 수 있다.
 
 
 ## 참고문헌
@@ -178,7 +178,7 @@ Setting the three kinds of holder side by side, with only what this note confirm
 | National Library of Korea | Library Act Art. 20-2 | In principle inside the library | Viewing from outside requires the rights holder's consent, and some sites are excluded by the selection criteria |
 | Service companies | Operation of the service | While the service is open | Cyworld's outage and closure procedures (2019–2020), Daum Movie's closing (2024) |
 
-The three differ, so for each record one has to check separately where it left a copy. Piece 01 of this issue treats the Flash works whose files survived but no longer opened. What Pew counted is pages whose file itself no longer opens, and whether a copy remains depends on which of the three holders has it. Users of Daum Movie could back up their own comments from the day after the closing, and that was a way for individuals to keep their own record. The National Library's guidelines list sites recommended by ordinary users as candidates for collection. For someone who wants to protect a particular address, recommendation is the route the guidelines leave open.
+The three differ, so for each record one has to check separately where it left a copy. Piece 01 of this issue treats the Flash works whose files survived but no longer opened. What Pew counted is pages whose file itself no longer opens, and whether a copy remains depends on which of the three holders has it. Users of Daum Movie could back up their own comments from the day after the closing. The National Library's guidelines list sites recommended by ordinary users as candidates for collection, so someone who wants to protect a particular address can recommend that site.
 
 
 ## References

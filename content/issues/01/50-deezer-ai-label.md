@@ -34,7 +34,7 @@ date: 2026-12-12
 
 <aside class="term"><b>부정 재생</b> 사람이 듣지 않는데 재생 수만 늘리는 행위. 스트리밍 수익은 재생 수에 따라 나뉘므로 가짜 재생이 늘면 다른 음악가의 몫이 줄어든다. 디저는 2025년 6월 발표에서 완전 AI 곡 재생의 최대 70%가, 2026년 발표에서는 2025년 재생의 최대 85%가 부정 재생이었다고 밝혔다.[^4][^1]</aside>
 
-설계의 순서를 눈여겨볼 만하다. 2025년 6월 표시를 처음 내놓은 발표문은 청취자 안내보다 부정 재생 문제와 추천 제외를 앞세웠다. 표시와 추천 제외, 수익 제외가 한 묶음이었고, 청취자가 AI 곡을 직접 피할 수 있는 기능은 2026년 10월에야 따로 예고되었다.[^4][^1] 표시는 서비스가 카탈로그를 정리하려고 먼저 만들었고, 청취자에게 건네는 정보라는 성격은 뒤에 붙었다고 읽힌다.
+설계의 순서를 눈여겨볼 만하다. 2025년 6월 표시를 처음 내놓은 발표문은 청취자 안내보다 부정 재생 문제와 추천 제외를 앞세웠다. 표시와 추천 제외, 수익 제외가 한 묶음이었고, 청취자가 AI 곡을 직접 피할 수 있는 기능은 2026년 10월에야 따로 예고되었다.[^4][^1] 표시는 서비스가 카탈로그를 정리하려고 먼저 만들었고, 청취자에게 건네는 정보라는 성격은 나중에 붙은 셈이다.
 
 ## 탐지기가 잡는 것과 놓치는 것
 
@@ -76,23 +76,23 @@ date: 2026-12-12
 
 음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI(Musical Instrument Digital Interface, 연주 정보를 기호로 담은 파일 형식, 이하 MIDI) 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA(Artificial Intelligence Virtual Artist)로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱 .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 표시가 곡에 전달 의도가 없다는 추론을 불러일으킨 것으로 보았고, 실제 AI 곡에서 효과가 명목상 더 컸다는 점에서 소리의 단서도 작용했을 가능성을 적었다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았다.
 
-두 연구를 합치면, 구별이 어려운 환경에서 표시는 청취자의 거의 유일한 단서가 되고 그 단서는 곡의 값을 깎는 쪽으로 작용하기 쉽다. 표시가 정확하다면 정당한 정보 전달이고, 오탐이거나 판정 범위를 모르는 채 읽히면 부당한 감점이다.
+두 연구를 합치면, 구별이 어려운 환경에서 표시는 청취자의 거의 유일한 단서가 되고 그 단서는 곡의 값을 깎는 쪽으로 작용하기 쉽다. 표시가 맞으면 정보가 전달되지만, 오탐이거나 판정 범위를 모른 채 읽히면 곡이 까닭 없이 깎인다.
 
 ## 표시가 정하지 않는 것
 
-표시는 곡이 좋은지 나쁜지를 정하지 않는다. 디저가 판정하는 것은 만든 방식이고 청취자 조사에서 드러난 불편함도 대부분 만든 방식을 향한다. 돈의 흐름도 표시가 정하지 않는다. 디저 발표문은 수익 제외 같은 다음 조치는 신중히 검토해야 한다고 적었고,[^1] 최고경영자는 청취자가 직접 고른 완전 AI 곡의 재생은 수익을 받아야 한다고 본다고 로이터에 말했다.[^5] 지금 수익에서 빠지는 것은 표시가 붙은 곡 전부가 아니라 부정 재생으로 판단된 재생이어서, 표시가 붙었다고 정산이 달라지는 것은 아니다.
+표시는 곡이 좋은지 나쁜지를 정하지 않는다. 디저가 판정하는 것은 만든 방식이고 청취자 조사에서 드러난 불편함도 대부분 만든 방식을 향한다. 돈의 흐름도 마찬가지다. 디저 발표문은 수익 제외 같은 다음 조치는 신중히 검토해야 한다고 적었고,[^1] 최고경영자는 청취자가 직접 고른 완전 AI 곡의 재생은 수익을 받아야 한다고 본다고 로이터에 말했다.[^5] 지금 수익에서 빠지는 것은 부정 재생으로 판단된 재생뿐이어서, 표시가 붙었다고 정산이 달라지지는 않는다.
 
 학습 자료로 쓰인 음악에 대한 동의 여부도 표시로는 알 수 없다. 같은 입소스 조사에서 65%가 저작권이 있는 음악을 AI 학습에 쓰면 안 된다고 답했고 69%는 AI 곡의 수익 배분이 사람의 곡보다 낮아야 한다고 답했다.[^16] 완전 AI라는 표시는 곡이 누구의 음악으로 학습했는지와 그 음악가가 동의했는지를 알리지 않는다.
 
 한국에서는 표시를 둘러싼 질문이 아직 앞 단계에 있다. 2026년 10월 보도에 따르면 멜론과 플로, 벅스는 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2]
 
-유럽연합 AI법은 표시를 법으로 요구한다. 제50조는 음성·이미지·영상·글을 만드는 AI 시스템의 제공자가 결과물에 기계가 읽을 수 있는 표시를 해서 인공적으로 만들어졌음을 탐지할 수 있게 하라고 요구하고, 딥페이크를 만드는 이용자에게는 그 사실의 공개를 요구한다. 분명히 예술적이거나 창작적인 작품이면 공개 의무가 작품의 감상을 해치지 않는 적절한 방식으로 존재를 알리는 데 그친다.[^19] 표시의 책임이 재생 서비스가 아니라 생성 도구를 만든 쪽에 놓인다. 서비스가 나중에 탐지기로 잡아내는 지금의 방식과는 출발점이 다르고, 생성 단계에 넣는 워터마크도 완전하지 않다고 앞서 본 논문은 적었다.[^6]
+유럽연합 AI법은 표시를 법으로 요구한다. 제50조는 음성·이미지·영상·글을 만드는 AI 시스템의 제공자가 결과물에 기계가 읽을 수 있는 표시를 해서 인공적으로 만들어졌음을 탐지할 수 있게 하라고 요구하고, 딥페이크를 만드는 이용자에게는 그 사실의 공개를 요구한다. 분명히 예술적이거나 창작적인 작품이면 공개 의무가 작품의 감상을 해치지 않는 적절한 방식으로 존재를 알리는 데 그친다.[^19] 표시의 책임은 생성 도구를 만든 쪽에 있고 재생 서비스에는 없다. 서비스가 나중에 탐지기로 잡아내는 지금의 방식과는 출발점이 다르고, 생성 단계에 넣는 워터마크도 완전하지 않다고 앞서 본 논문은 적었다.[^6]
 
 ## 표시를 읽는 법
 
 이 글의 판단은 이렇다. 완전 AI 곡을 알려 주는 표시는 필요하고, 디저가 먼저 내놓은 것에는 값어치가 있다. 다만 지금의 표시는 청취자가 기대하는 만큼을 말하지 못한다. 표시는 판정자가 자기 능력의 범위 안에서 하는 주장이다. 디저의 표시는 디저의 탐지기가 잡은 것을 말하고, 스포티파이의 크레딧은 유통사를 거쳐 들어온 신고를 전한다. 그래서 표시를 읽는 사람은 네 가지를 물어야 한다. 누가 판정했는지, 무엇을 대상으로 했는지, 없으면 무슨 뜻인지, 틀렸을 때 누가 어떻게 바로잡는지다.
 
-이 네 가지 가운데 서비스가 오늘 공개하는 것은 앞의 둘 정도다. 뒤의 둘이 비어 있다. 서비스가 표시 옆에 이 내용을 적고 오탐과 미탐 비율을 독립된 기관에 검증받으며 표시를 받은 음악가의 이의 제기 경로를 공개하면 같은 표시가 훨씬 쓸모 있어진다. 스포티파이가 AI 페르소나 배지에 이의 절차를 붙인 것은 그 방향의 한 사례다. 표시가 정한 선이 음악가의 생계에 닿는 만큼 정확도와 구제 절차는 청취자 안내와 같은 무게로 다뤄야 한다.
+이 네 가지 가운데 서비스가 오늘 공개하는 것은 앞의 둘 정도이고 뒤의 둘은 비어 있다. 서비스가 표시 옆에 이 내용을 적고 오탐과 미탐 비율을 독립된 기관에 검증받으며 표시를 받은 음악가의 이의 제기 경로를 공개하면 같은 표시가 훨씬 쓸모 있어진다. 스포티파이가 AI 페르소나 배지에 이의 절차를 붙인 것은 그 방향의 한 사례다. 표시가 정한 선이 음악가의 생계에 닿는 만큼 정확도와 구제 절차는 청취자 안내와 같은 무게로 다뤄야 한다.
 
 연말에 디저의 스위치가 열리면 볼 것이 있다. 검색에서 감춰지는 곡의 범위가 표시를 받은 앨범과 같은지, 앨범에 곡 하나가 걸렸을 때 같은 앨범의 사람이 만든 곡도 함께 숨겨지는지, 이의를 제기한 음악가에게 어떤 답이 가는지다. 디저 최고경영자는 로이터 인터뷰에서 출시 시점을 12월로 밝혔다.[^5]
 
@@ -179,23 +179,23 @@ But a label changes how one listens the moment it is read. Altay and Gilardi ran
 
 Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford and Kevin Holmes of Reed College reported two preregistered experiments with 399 US adults. In the first (99 analyzed), people heard unlabeled MIDI performances of human-composed pieces, and the more strongly they believed a piece was computer-made, the fewer stories they imagined and the less engaging those stories were. In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18] The differences are small. The effect size for engagement was a partial eta squared of .01, and the interaction between label and actual composer fell short of significance. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there.
 
-Taken together, the two studies say that where tracks are hard to tell apart, the label becomes nearly the only cue for the listener, and that cue tends to work by lowering the value of the track. A label that is accurate is legitimate information; a false positive, or a label read without knowing what it covers, is an unjust penalty.
+Taken together, the two studies say that where tracks are hard to tell apart, the label becomes nearly the only cue for the listener, and that cue tends to work by lowering the value of the track. When the label is right it carries information; when it is a false positive, or is read without knowing what it covers, the track is marked down for no reason.
 
 ## What a label does not settle
 
-A label does not settle whether a track is good. What Deezer judges is how it was made, and most of the discomfort in the listener survey points at how it was made. A label does not settle the flow of money either. Deezer's release says further steps such as demonetization need careful consideration,[^1] and its chief executive told Reuters he believes streams of fully AI tracks that listeners choose to play should earn royalties.[^5] What is cut from payment today is not every labeled track but the streams judged fraudulent.
+A label does not settle whether a track is good. What Deezer judges is how it was made, and most of the discomfort in the listener survey points at how it was made. The flow of money is the same. Deezer's release says further steps such as demonetization need careful consideration,[^1] and its chief executive told Reuters he believes streams of fully AI tracks that listeners choose to play should earn royalties.[^5] What is cut from payment today is only the streams judged fraudulent, not every labeled track.
 
 Whether musicians consented to the use of their music as training material cannot be told from a label either. In the same Ipsos survey 65% said copyrighted music should not be used to train AI, and 69% said payouts for AI tracks should be lower than for human ones.[^16] "Fully AI" does not say whose music the system learned from or whether those musicians agreed.
 
 In Korea the questions around labels are still at an earlier stage. According to an October 2026 report, Melon, Flo and Bugs have not introduced AI labels, and the industry gives unclear classification criteria and an unclear scope of copyright recognition as reasons. Applications to the Korea Music Copyright Association to register generative-AI songs rose from 133 in 2025 to 759 through September 2026. In August the association allowed trust registration of the human-made parts of AI works and withdrew the policy after 22 days.[^2]
 
-The EU AI Act makes labeling a legal requirement. Article 50 requires providers of AI systems that generate audio, images, video or text to mark outputs in a machine-readable way so that they can be detected as artificially generated, and requires those who make deepfakes to disclose it. For an evidently artistic or creative work, the duty is limited to disclosing the existence of such content in a manner that does not hamper enjoyment of the work.[^19] The responsibility for marking lies with those who build generation tools, not with the playback service. That differs from the present practice of services catching tracks afterward with a detector, and the paper discussed above wrote that watermarks inserted at generation are not flawless either.[^6]
+The EU AI Act makes labeling a legal requirement. Article 50 requires providers of AI systems that generate audio, images, video or text to mark outputs in a machine-readable way so that they can be detected as artificially generated, and requires those who make deepfakes to disclose it. For an evidently artistic or creative work, the duty is limited to disclosing the existence of such content in a manner that does not hamper enjoyment of the work.[^19] The responsibility for marking lies with the makers of generation tools and not with the playback service. That differs from the present practice of services catching tracks afterward with a detector, and the paper discussed above wrote that watermarks inserted at generation are not flawless either.[^6]
 
 ## How to read a label
 
 This note's judgment is as follows. A label that tells listeners about fully AI tracks is needed, and what Deezer put out first has value. But today's labels do not say as much as listeners expect. A label is a claim a judge makes within the limits of its ability. Deezer's label is about what Deezer's detector caught, and Spotify's credit passes on a report that came through a distributor. So whoever reads a label should ask four things: who decided, what was the object, what does the absence mean, and who corrects it, and how, when it is wrong.
 
-Of the four, services today disclose perhaps the first two. The last two are empty. The same label would become far more useful if services wrote these things beside it, had an independent body verify false-positive and false-negative rates, and published a route by which a labeled musician can object. Spotify attaching an appeal procedure to the persona badge is one example of that direction. Because the line a label draws reaches musicians' livelihoods, accuracy and remedies deserve the same weight as the notice to listeners.
+Of the four, services today disclose perhaps the first two, and the last two are empty. The same label would become far more useful if services wrote these things beside it, had an independent body verify false-positive and false-negative rates, and published a route by which a labeled musician can object. Spotify attaching an appeal procedure to the persona badge is one example of that direction. Because the line a label draws reaches musicians' livelihoods, accuracy and remedies deserve the same weight as the notice to listeners.
 
 When Deezer's switch opens at year's end there are things to watch: whether the range of tracks hidden from search is the same as the range of tagged albums, whether a human-made track on the same album is hidden when one track is flagged, and what answer an objecting musician receives. Deezer's chief executive gave December as the launch timing in a Reuters interview.[^5]
 
