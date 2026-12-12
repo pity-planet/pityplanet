@@ -16,7 +16,7 @@ date: 2026-12-12
 === ko
 ## Ⅰ. 무엇을 세었나
 
-온스테이지의 마지막 영상은 2023년 11월 16일에 올라간 페퍼톤스 편이다.[^1] 같은 날 서비스가 끝났고, 네이버문화재단은 13년 동안 650여 팀을 소개했으며 영상은 2,700여 편이라고 밝혔다.[^2] 이 두 숫자는 보도마다 되풀이되지만 해마다 몇 회가 올라갔는지, 어느 해에 무엇이 새로 생겼는지를 한 장에 모은 표는 없었다. 이 기록은 공개된 자료로 그 표를 만든 것이다.
+온스테이지의 마지막 영상은 2023년 11월 16일에 올라간 페퍼톤스 편이다.[^1] 같은 날 서비스가 끝났고, 네이버문화재단(이하 재단)은 13년 동안 650여 팀을 소개했으며 영상은 2,700여 편이라고 밝혔다.[^2] 이 두 숫자는 보도마다 되풀이되지만 해마다 몇 회가 올라갔는지, 어느 해에 무엇이 새로 생겼는지를 한 장에 모은 표는 없었다. 이 기록은 공개된 자료로 그 표를 만든 것이다.
 
 바탕은 두 가지다. 하나는 공식 유튜브 채널의 영상 탭이다. 2026년 12월 12일 기준 영상 2,690개가 올라 있고, 제목에 회차 번호와 팀 이름이 적혀 있다.[^3] 다른 하나는 이 제목들을 정리한 위키백과의 「온스테이지 출연 음악가 목록」이다. 행마다 유튜브 게시일이 있고, 표 여섯 개(본편, 2.0, 플러스, 라이브, 그 밖의 기획, 회차 미상)에 모두 783행이 실려 있다.[^1] 한 행은 한 회차, 곧 한 팀이나 한 기획을 가리키며 영상 한 편과는 단위가 다르다. 연도별 집계는 이 목록을 세었고, 번호와 영상 수는 채널 제목과 맞춰 보았다.
 
@@ -210,7 +210,7 @@ date: 2026-12-12
 === en
 ## I. What Was Counted
 
-The last Onstage video went up on 16 November 2023: Peppertones.[^1] The service ended that day. The Naver Cultural Foundation said it had presented more than 650 acts over thirteen years, with more than 2,700 videos.[^2] Press reports repeat those two figures, but no table showed how many episodes went up each year or which year brought a new series. This record builds one from public material.
+The last Onstage video went up on 16 November 2023: Peppertones.[^1] The service ended that day. The Naver Cultural Foundation (the foundation below) said it had presented more than 650 acts over thirteen years, with more than 2,700 videos.[^2] Press reports repeat those two figures, but no table showed how many episodes went up each year or which year brought a new series. This record builds one from public material.
 
 It rests on two sources. The first is the Videos tab of the official YouTube channel, which on 12 December 2026 held 2,690 videos, each titled with an episode number and an act.[^3] The second is a Korean Wikipedia list of performers, compiled from those titles, with a YouTube posting date on every row and 783 rows across six tables (main series, 2.0, Plus, Live, other specials, and unknown number).[^1] A row stands for one episode, meaning one act or one special, so its unit differs from a video. Yearly counts come from the list, and numbers and video counts were checked against the channel's titles.
 
