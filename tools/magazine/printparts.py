@@ -218,3 +218,30 @@ CSS += r'''
 aside.term{margin:2.4mm 0 3mm;padding:0 0 0 3mm;border:0;border-left:1.2pt solid #FF3D00;font:8.2pt/1.6 Mj}
 aside.term b{display:inline;font:700 8pt Px;margin:0 2mm 0 0}
 '''
+CSS += r'''
+/* notes: short pieces, no opener spread; the head opens the first even page */
+.nhead{column-span:all;margin:0 0 8mm;padding-bottom:5mm;border-bottom:2pt solid #000}
+.nhead .otop{margin-bottom:10mm}
+.nhead h1{font:700 26pt/1.2 Px;margin:0 0 4mm;word-break:keep-all}
+.nhead .odek{font:11pt/1.6 Mj;margin:0 0 3mm}
+.nhead .osum{margin-top:5mm;border-bottom:0;padding-bottom:0}
+'''
+CSS += r'''
+/* record and interview: no divider, no opener spread; an orange band head takes the top half of the first page */
+.bhead{column-span:all;width:100%;box-sizing:border-box;margin:0 0 8mm;background:#FF3D00;color:#000;min-height:118mm;padding:6mm 7mm 6mm;display:flex;flex-direction:column;box-decoration-break:clone}
+.bhead .bh-lab{font:700 8.25pt Px;letter-spacing:.1em;color:#fff}
+.bhead .bh-mid{margin-top:auto}
+.bhead h1{font:700 30pt/1.15 Px;margin:0 0 4mm;word-break:keep-all;text-wrap:balance}
+.bhead .odek{font:11pt/1.6 Mj;margin:0 0 3mm}
+.bhead .oby{font:8pt Px;margin:0}
+.bhead .osum{margin-top:5mm;border-top:1.2pt solid #000;border-bottom:0;padding-bottom:0}
+.k-record table,.k-interview table{font-size:8pt}
+/* interview: questions in bold sans, answers in the body serif */
+.k-interview p strong:first-child{font:700 9pt/1.6 Px}
+/* the closing column on the spot colour: one wide column, larger type */
+.k-column{columns:1}
+.k-column p{font-size:11pt;line-height:1.85;max-width:140mm}
+.bhead.column{background:none;min-height:80mm;padding:0;border-bottom:2pt solid #000}
+.bhead.column .bh-lab{color:#000}
+'''
+CSS += '.abody .mk.mki{display:inline;position:static;height:auto;font-size:1pt;color:#fff}\n'

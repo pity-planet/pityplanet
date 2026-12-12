@@ -124,7 +124,11 @@ def build_html(iss, pages):
     ctx = dict(ascii=lambda a, motif, cols, rows, seed: ascii_fixed(a, motif, cols, rows, seed),
                cap=lambda slug: B.asciiart.CAPTIONS.get(slug, ('', ''))[1], chs=article_chapters)
     # sections in order of first appearance (front matter section_ko, else tag_ko)
-    sec_of = lambda a: (a['fm'].get('section_ko') or B.g(a['fm'], 'tag', 'ko'), a['fm'].get('section_en') or B.g(a['fm'], 'tag', 'en'))
+    SEC_EN = {'특집': 'Feature', '연구': 'Research', '노트': 'Notes', '기고': 'Contribution', '제안': 'Proposal', '색인': 'Index', '기록': 'Record'}
+    kind_of = lambda a: a['fm'].get('kind') or {'기록': 'record', '노트': 'note', '특집': 'feature', '대화': 'interview', '인터뷰': 'interview', '헛소리': 'column'}.get(B.g(a['fm'], 'tag', 'ko'), '')
+    def sec_of(a):
+        k = a['fm'].get('section') or a['fm'].get('section_ko') or ('연구' if kind_of(a) == 'record' else B.g(a['fm'], 'tag', 'ko'))
+        return (k, SEC_EN.get(k, B.g(a['fm'], 'tag', 'en')))
     sections = []
     for i, a in enumerate(arts, 1):
         k = sec_of(a)
@@ -138,9 +142,17 @@ def build_html(iss, pages):
         summ = f.get('summary_ko', '')
         chs = article_chapters(a)
         short = esc(title).replace('"', '')
+        kind = kind_of(a)
+        rec_l = rec_r = ''
+        if kind in ('record', 'interview'):  # pages inside 연구 without a divider: tinted paper, an orange band at the outer edge
+            lab_ = '기록 · RECORD' if kind == 'record' else '대화 · CONVERSATION'
+            rec_l = f'background:#FFF0EA;@left-middle{{content:"{lab_}";writing-mode:vertical-rl;text-align:center;background:#FF3D00;color:#fff;font:700 8pt Px;width:8mm;margin-left:0}}'
+            rec_r = f'background:#FFF0EA;@right-middle{{content:"{lab_}";writing-mode:vertical-rl;text-align:center;background:#FF3D00;color:#fff;font:700 8pt Px;width:8mm}}'
+        if kind == 'column':  # the closing column: light writing on the spot colour
+            rec_l = rec_r = 'background:#FF3D00;'
         css_pages += f"""
-@page a{i}:left{{margin:26mm 22mm 30mm 30mm;@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
-@page a{i}:right{{margin:26mm 30mm 30mm 22mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+@page a{i}:left{{margin:26mm 22mm 30mm 30mm;{rec_l}@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+@page a{i}:right{{margin:26mm 30mm 30mm 22mm;{rec_r}@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
 """
         sect = ''
         nrom = sum(1 for c in chs if c['roman'])
@@ -154,7 +166,17 @@ def build_html(iss, pages):
             brk = ' brk' if (i, k) in BRK else ''
             sect += f"""<h2 class="ch{'' if c['roman'] else ' plain'}{'' if big or not c['roman'] else ' compact'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{c["name"]}</span>{strip}</h2>{c["html"]}"""
         sect = sect.replace('<blockquote>', '<blockquote class="wide">', 1)  # one excerpt per article runs across both columns
-        sect = f'<section class="abody" style="page:a{i}">{sect}<span class="mk">ENDART{i:02d}</span></section>'
+        nhead = ''
+        if kind in ('record', 'interview', 'column'):
+            lab_ = {'record': '기록 · RECORD', 'interview': '대화 · CONVERSATION', 'column': esc(tag)}[kind]
+            nhead = (f'<header class="bhead {kind}"><div class="bh-lab">{lab_}</div><div class="bh-mid"><h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>'
+                     f'<p class="oby">{num}호 · {esc(author)} · ARTICLE {i:02d}</p></div>'
+                     f'<div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div></header>')
+        if kind == 'note':
+            nhead = (f'<header class="nhead"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>'
+                     f'<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>'
+                     f'<div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div></header>')
+        sect = f'<section class="abody{" L note" if kind in ("note", "record", "interview", "column") else ""}{" k-" + kind if kind else ""}" style="page:a{i}"{f' data-fill="{i - 1}"' if kind in ("note", "record", "interview", "column") else ""}>{nhead}{endmark(sect, i)}</section>'
         ql = re.search(r'<blockquote[^>]*>(.*?)</blockquote>', sect, re.S)
         quote = re.sub(r'<[^>]+>', '', ql.group(1)).strip() if ql else B.g(f, 'cover', 'ko')
         q_r = ''
@@ -173,7 +195,8 @@ def build_html(iss, pages):
 <section class="full opener-r">{vis_r}<div class="dr{' top' if a['slug'] == 'indie-distribution' else ''}"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>{mid}</div></section>"""
         endp = ''
         if i in FILL:  # article would end on an even page: its drawing, whole, closes it on the odd page
-            endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p>{ascii_print(104, 60, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}<p class="acap">{esc(ctx['cap'](a['slug']))}</p></div></section>"""
+            endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p>{ascii_print(104, 60, 40 + i, a['slug'] if B.asciiart.has(a['slug']) else 'flow', B.asciiart.words(f.get('tags', '')) or FLOW)}<p class="acap">{esc(ctx['cap'](a['slug'] if B.asciiart.has(a['slug']) else 'flow'))}</p></div></section>"""
+        if kind in ('note', 'record', 'interview', 'column'): dob = ''
         units[i] = dict(html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
         rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{c["name"]}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
         toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
@@ -241,7 +264,7 @@ def build_html(iss, pages):
         mf = re.search(r'data-fill="(\d+)"', m.group(0)); MARKS[n] = int(mf.group(1)) if mf else 0
         pre = '<section class="full blank"></section>' if n in BLANKS else ''
         return f'{pre}{m.group(0)}<span class="mk">PG{n:03d}{side}</span>'
-    doc = re.sub(r'<section class="(full|bmf|toc)[^"]*?\b([LR])\b[^"]*"[^>]*>', _mark, doc)
+    doc = re.sub(r'<section class="(full|bmf|toc|abody)[^"]*?\b([LR])\b[^"]*"[^>]*>', _mark, doc)
     # full-bleed pages are rendered in a document of their own (Chrome shrinks them when they share a document with
     # pages of other margins); the main document keeps a placeholder page with the same text for page finding
     FULLS[:] = []
@@ -643,6 +666,13 @@ INDEX = []     # [(keyword, [pages])], from the previous pass
 RIGHTS = [os.path.join(ROOT, 'content', 'issues', '01', 'rights.csv'), '/mnt/project-files/wobble/rights/issue01_rights.csv']
 
 
+def endmark(sect, i):
+    """End marker inline in the last paragraph or list item, so it never opens a page of its own."""
+    k = max(sect.rfind('</p>'), sect.rfind('</li>'))
+    m = f'<span class="mk mki">ENDART{i:02d}</span>'
+    return sect[:k] + m + sect[k:] if k >= 0 else sect + m
+
+
 def ascii_fixed(a, motif, cols, rows, seed):
     fs = 200 / (cols * .5)
     blk = B.asciiart.art(motif if B.asciiart.has(motif) else 'flow', cols, rows, B.asciiart.words(a['fm'].get('tags', '')), seed)
@@ -899,7 +929,9 @@ def main():
         num = iss['num']
         body = []
         for i in range(1, len(iss['arts']) + 1):
-            if (i, 0) in pages: body += list(range(pages[(i, 0)] + 1, pages.get(('end', i), pages[(i, 0)]) + 1))
+            if (i, 0) in pages:
+                note = re.search(r'class="abody L note[^"]*" style="page:a%d"' % i, h) is not None
+                body += list(range(pages[(i, 0)] + (0 if note else 1), pages.get(('end', i), pages[(i, 0)]) + 1))
         lp = os.path.join(work, 'logo_head.pdf')
         open(os.path.join(work, 'logo_head.html'), 'w').write('<style>@page{size:34mm 5mm;margin:0}body{margin:0}img{display:block;width:34mm}</style><img src="logo_color.svg">')
         render_file(work, 'logo_head.html', lp)
