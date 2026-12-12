@@ -22,7 +22,7 @@ date: 2026-12-12
 
 ### 1. 왜 지금 계획을 세어 보는가
 
-법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 6개, 2027년에 3개, 2028년에 4개가 끝난다. 3년 사이에 13개가 한꺼번에 다음 계획을 내야 한다는 뜻이다(그림 1). 2026년에 끝나는 것은 문화재, 인문학, 출판, 인쇄, 장애예술인, 세계유산 계획이다. 이 계획들은 대개 2022년에 시작했고, 시작한 해에 이미 발표가 늦었던 것도 있다.
+법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 6개, 2027년에 3개, 2028년에 4개가 끝난다. 3년 사이에 13개가 한꺼번에 다음 계획을 내야 한다는 뜻이다(그림 1). 2026년에 끝나는 것은 문화재, 인문학, 출판, 인쇄, 장애예술인, 세계유산 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성 계획이 끝난다. 이 계획들은 대개 2022년에 시작했고, 시작한 해에 이미 발표가 늦었던 것도 있다.
 
 이 글은 법정계획을 한 줄로 늘어놓는 대신 열거한 자료에서 몇 가지를 계산해 읽는다. 법이 늘어난 시기, 법에서 첫 계획까지 걸린 시간, 계획 사이의 공백, 조항만 있는 법, 숫자로 적은 목표와 확인되는 이행, 흩어진 수립 주체를 차례로 보고, 되풀이되는 것과 앞으로 일을 정리한다. 열거한 표 전체는 뒤의 부록에 있다.
 
@@ -712,7 +712,7 @@ date: 2026-12-12
 
 ### 1. Why count the plans now
 
-Counting the statutory culture plans whose periods are known by the year they end gives 6 in 2026, 3 in 2027 and 4 in 2028: thirteen successors due within three years (Figure 1). The 2026 group is the cultural properties, humanities, publishing, printing, disability arts and world heritage plans, mostly begun in 2022, some of them announced late in their first year. This article computes a few things from the enumerated data: when the laws were passed, how long the first plan took, the gaps between rounds, clauses without plans, stated targets against verifiable implementation, and the scatter of issuing bodies. The full tables are in the appendix.
+Counting the statutory culture plans whose periods are known by the year they end gives 6 in 2026, 3 in 2027 and 4 in 2028: thirteen successors due within three years (Figure 1). The 2026 group is the cultural properties, humanities, publishing, printing, disability arts and world heritage plans (2027: culture promotion, arts education, artists' welfare; 2028: reading, library, museum and cultural diversity plans), mostly begun in 2022, some of them announced late in their first year. This article computes a few things from the enumerated data: when the laws were passed, how long the first plan took, the gaps between rounds, clauses without plans, stated targets against verifiable implementation, and the scatter of issuing bodies. The full tables are in the appendix.
 
 <figure class="chart" id="figX">
 <figcaption><b>Figure 1</b> Statutory plans by year their period ends, 2025–2030</figcaption>
