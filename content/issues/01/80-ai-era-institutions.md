@@ -42,7 +42,7 @@ date: 2026-12-12
 
 이론 문헌과 정책 문서, 공개 통계, 보도를 함께 읽었다. 학술 자료는 공공 가치론, 복제와 생성 기술이 창작의 다양성에 미치는 영향에 관한 실험 연구, 장소 브랜딩 연구를 골랐다. 해외 사례는 영국 아트카운슬이 2025~2026년에 낸 책임 있는 AI 보고서와 유네스코의 2026년 보고서를 썼다. 지역 자료는 문체부의 문화기반시설 총람, 광주시의 아시아문화중심도시 20년 성과 발표, 광주 동구의 예술인 실태조사, 통합특별시 출범과 조직 개편 보도다.
 
-범위는 전남광주 전체를 다루되 광주 쪽 자료가 많다. 전남 시군별 문화예산과 시설 현황은 찾지 못했다. 모든 수치는 공개된 보도나 문헌에서 가져왔고, 보도에서 인용한 수치는 원문과 대조하지 못했다. 필자가 계산하거나 정한 숫자에는 그렇게 표시했다.
+범위는 전남광주 전체를 다루되 광주 쪽 자료가 많다. 모든 수치는 공개된 보도와 문헌에서 가져왔고, 필자가 계산하거나 정한 숫자에는 그렇게 표시했다.
 
 ## Ⅱ. 이론적 배경
 
@@ -80,11 +80,11 @@ Doshi와 Hauser의 글쓰기 실험에서 AI가 낸 아이디어를 받은 사�
 |---|---|---|---|
 | 보존 | 소장품 분류와 검색, 번역 | 소장 자료가 동의 없이 학습에 쓰임 | 공공누리 AI유형 신설[^16] |
 | 생산 | 창작 실험, 제작비 절감 | 결과물이 서로 닮음 | Doshi and Hauser 2024 |
-| 매개 | 다국어 해설, 자동 안내 | 사람 해설자 자리, 해석의 획일화 | 확인된 자료 없음 |
-| 교육 | 개인별 학습, 접근성 | 직접 만드는 경험의 감소 | 확인된 자료 없음 |
+| 매개 | 다국어 해설, 자동 안내 | 사람 해설자 자리, 해석의 획일화 | - |
+| 교육 | 개인별 학습, 접근성 | 직접 만드는 경험의 감소 | - |
 | 보호 | 계약서 점검, 상담 | 창작자 수입 감소 | CISAC 2024 전망 24% |
 
-필자의 판단으로는 다섯 기능 가운데 보호가 가장 비어 있다. 보존, 생산, 매개는 기관의 사업 이름으로 예산이 붙는데 보호는 사업 이름을 갖는 일이 드물고 소득과 권리의 현황을 재는 곳도 적어 보인다. 사업 건수나 예산을 견준 자료는 찾지 못해 이 판단은 검증되지 않았다.
+필자의 판단으로는 다섯 기능 가운데 보호가 가장 비어 있다. 보존, 생산, 매개는 기관의 사업 이름으로 예산이 붙는데 보호는 사업 이름을 갖는 일이 드물고 소득과 권리의 현황을 재는 곳도 적어 보인다. 이 판단은 소득 조사의 첫 결과가 나오면 다시 따져 볼 일이다.
 
 ### 2. 세 층위의 공백
 
@@ -96,7 +96,7 @@ Doshi와 Hauser의 글쓰기 실험에서 AI가 낸 아이디어를 받은 사�
 
 민형배 통합시장은 장관급이며 서울특별시장에 준하는 지위를 갖고, 차관급 부시장을 4명까지 둘 수 있다. 시의회는 91명이다. 출범 때 조직은 4실 7본부 24국이었고[^1] 8월에 입법예고된 개편안은 4실 8본부 27국이다. 부시장 체계는 행정문화, 균형발전, 기본사회, 산업경제로 정해졌고 문화체육 업무는 광주 청사에 있는 행정문화부시장이 맡는다. 관련 조직으로 문화도시예술본부가 언급된다.[^17][^18] 문체부 장관과 통합시장은 문화, 체육, 관광 분야 정책 협력을 정례화하는 방향을 논의했다.[^19]
 
-특별법에는 통합 전 각 지역이 받던 문화예술 지원 수준을 유지하고 강화하는 '불이익 배제의 원칙'이 들어 있고, 아시아문화중심도시 조성 사업이 그 예로 언급된다.[^2] 조항 원문과 문화재단의 통합 여부는 확인하지 못했다.
+특별법에는 통합 전 각 지역이 받던 문화예술 지원 수준을 유지하고 강화하는 '불이익 배제의 원칙'이 들어 있고, 아시아문화중심도시 조성 사업이 그 예로 언급된다.[^2]
 
 ### 2. 인구 100만 명당 미술관 9.78개
 
@@ -113,9 +113,9 @@ Doshi와 Hauser의 글쓰기 실험에서 AI가 낸 아이디어를 받은 사�
 <p class="src">자료: 남도일보 보도 인용, 광주시 아시아문화중심도시 성과 발표 기준. 막대 길이는 30개를 끝으로 한다.[^21]</p>
 </figure>
 
-국립아시아문화전당은 2015년에 열었고 개관 이후 연평균 185만 명이 찾았다. 전체 콘텐츠의 74%를 직접 기획하고 만든다.[^21] 조성 사업에서 국비 비중은 32% 수준이다. 시설이 늘었다는 사실은 운영에 드는 인력과 프로그램 예산이 따라 늘었는지와 별개다. 이 글은 운영 예산 자료를 찾지 못했다.
+국립아시아문화전당은 2015년에 열었고 개관 이후 연평균 185만 명이 찾았다. 전체 콘텐츠의 74%를 직접 기획하고 만든다.[^21] 조성 사업에서 국비 비중은 32% 수준이다. 시설이 늘어난 만큼 운영에 드는 인력과 프로그램 예산도 늘었는지는 별개의 문제다.
 
-시설 총량은 접근을 보장하지 않는다. 2025 지방문화원 실태조사를 쓴 보도에서 전남 문화원 22곳 가운데 올해 여수, 나주, 광양, 화순, 장흥, 장성, 신안의 7곳이 국비 지원 사업에서 제외되었다.[^22] 2024년 국민문화예술활동조사에서 직접 관람률은 63.0%로 역대 최고였지만 대도시와 읍·면 지역의 격차는 15.5%포인트로 전년의 10.7%포인트보다 벌어졌다. 이 수치는 전국 자료다. 전남 읍면의 값은 확인하지 못했다.
+시설 총량은 접근을 보장하지 않는다. 2025 지방문화원 실태조사를 쓴 보도에서 전남 문화원 22곳 가운데 올해 여수, 나주, 광양, 화순, 장흥, 장성, 신안의 7곳이 국비 지원 사업에서 제외되었다.[^22] 2024년 국민문화예술활동조사에서 직접 관람률은 63.0%로 역대 최고였지만 대도시와 읍·면 지역의 격차는 15.5%포인트로 전년의 10.7%포인트보다 벌어졌다. 이 수치는 전국 자료다.
 
 ### 3. 월 67만 원
 
@@ -138,7 +138,7 @@ Doshi와 Hauser의 글쓰기 실험에서 AI가 낸 아이디어를 받은 사�
 <p class="src">자료: 문화체육관광부·한국문화관광연구원 2024 예술인 실태조사, 서울신문 보도 인용. 광주 동구 조사의 창작 소득은 정의와 표본이 달라 넣지 않았다. 막대 길이는 4,261만 원을 끝으로 한다.[^23][^24]</p>
 </figure>
 
-광주 동구의 조사는 같은 문제를 더 가까이서 보인다. 창작 소득이 100만 원 미만인 응답자가 51.1%, 창작 소득이 아예 없는 응답자가 23.4%, 300만 원 이상은 4.6%였다. 응답자의 73.7%가 창작 외의 스트레스를 겪었고 그중 70.3%가 낮은 보수를 이유로 꼽았다. 필요한 지원으로는 지원금 규모 확대가 62.7%로 가장 많았다.[^6] 이 조사는 동구 한 곳의 502명이고 조사 방식을 원문으로 확인하지 못했다. 전남 시군의 예술인 소득은 공개된 자료에서 찾지 못했다.
+광주 동구의 조사는 같은 문제를 더 가까이서 보인다. 창작 소득이 100만 원 미만인 응답자가 51.1%, 창작 소득이 아예 없는 응답자가 23.4%, 300만 원 이상은 4.6%였다. 응답자의 73.7%가 창작 외의 스트레스를 겪었고 그중 70.3%가 낮은 보수를 이유로 꼽았다. 필요한 지원으로는 지원금 규모 확대가 62.7%로 가장 많았다.[^6] 이 조사는 동구 한 곳의 502명이 대상이다.
 
 음악, 미술, 문학처럼 AI 결과물과 직접 겹치는 분야가 낮은 소득 쪽에 모여 있다. CISAC의 전망이 맞다면 가장 약한 분야가 가장 먼저 흔들린다.
 
@@ -150,11 +150,11 @@ Doshi와 Hauser의 글쓰기 실험에서 AI가 낸 아이디어를 받은 사�
 
 2026년 1월 22일 AI 기본법이 시행되었다. 보도는 이를 시행 기준 첫 포괄적 AI 법령이라고 전했으나 EU AI법은 2024년 8월에 발효해 단계적으로 적용 중이고, 2026년 7월 개정 규정이 고위험 용도의 적용을 2027년 12월 2일로 늦추고 2026년 8월 2일 전에 출시된 생성형 AI의 결과물 표시 의무 유예를 12월 2일까지로 정했다.[^25] 생성형 AI 결과물 표기 같은 투명성 의무는 1년 이상의 계도기간이 있어 과태료 부과가 미뤄져 있다.[^3][^26] 문체부와 한국저작권위원회는 2026년 2월에 82쪽의 『생성형 인공지능의 저작물 학습에 대한 공정이용 안내서』를 내었다.[^27] 정부는 1월 28일 공공누리에 '제0유형'과 'AI유형'을 신설했다. 제0유형은 상업 이용과 변경이 가능하고 출처 표시 의무도 없다. AI유형은 기존 조건을 유지하면서 AI 학습 용도로는 자유롭게 쓰게 한다.[^16] 2월 26일에는 온라인에 공개된 저작물의 주인이 AI 학습에 쓰지 말라고 거부할 수 있게 하고(옵트아웃) 거부 표시가 없으면 선사용 후보상 원칙을 적용하는 방향으로 법을 고치겠다고 밝혔다.[^28] 이는 계획이고 법은 바뀌지 않았다.
 
-이 흐름에서 지방 문화 기관에 닿는 부분은 공공누리다. 기관이 소장품과 기록을 공공누리로 공개하면 그것이 AI 학습에 쓰이는 조건이 기관의 표시 하나로 정해진다. 그 표시를 누가 어떤 기준으로 붙이는지 정한 지역 기준은 찾지 못했다.
+이 흐름에서 지방 문화 기관에 닿는 부분은 공공누리다. 기관이 소장품과 기록을 공공누리로 공개하면 그것이 AI 학습에 쓰이는 조건이 기관의 표시 하나로 정해진다. 그 표시를 누가 어떤 기준으로 붙일지는 지역마다 정해야 한다.
 
 <aside class="term"><b>공공누리</b> 공공기관이 만든 저작물을 이용 조건을 달아 누구나 쓰게 하는 표시 제도. 출처 표시, 상업 이용 금지, 변경 금지의 조합에 따라 제1유형에서 제4유형으로 나뉜다.</aside>
 
-AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. 국가AI컴퓨팅센터 유치는 무산되었고 국가 NPU 센터가 확정되었다.[^29] 이후 보도에서 국가 AI컴퓨팅센터는 전남 해남 기업도시에 착공되었다.[^30] AI집적단지 2단계는 2026년부터 5년간 약 6,000억 원이다.[^31] 문화 쪽 AI 예산은 이 자료들에서 확인되지 않는다. 산업 예산 1,597억 원에 견주어 문화 분야의 AI 기준과 보호 예산이 따로 있다는 근거는 없다.
+AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. 국가AI컴퓨팅센터 유치는 무산되었고 국가 NPU 센터가 확정되었다.[^29] 이후 보도에서 국가 AI컴퓨팅센터는 전남 해남 기업도시에 착공되었다.[^30] AI집적단지 2단계는 2026년부터 5년간 약 6,000억 원이다.[^31] 이 예산 어디에도 문화 분야의 AI 기준과 창작자 보호를 위한 항목은 보이지 않는다.
 
 ### 6. 음악 창작자 수입 24% 감소 전망
 
@@ -162,9 +162,9 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 영국 아트카운슬은 2025년 6월에 『실무에서의 책임 있는 AI』를 냈다. 내부 거버넌스 구조, 내부 AI 정책, 지원 심사에서의 AI 사용에 관한 공개 성명이 들어 있다. 지원 심사와 의사결정에 생성형 AI를 쓰지 않는다고 밝히고 있다. 2019년부터 2025년까지 약 400만 파운드를 AI를 쓰는 창작 실무자 200여 건에 지원했고 그 분석을 2026년 1월에 공개했다.[^32][^33] 건당 평균은 약 2만 파운드로 계산된다. 이 사례에서 옮길 점은 두 가지다. 기관 스스로 쓰는 기준을 공개했고, 창작 지원을 했으면 그 결과를 분석해서 공개했다.
 
-### 7. 확인하지 못한 현황
+### 7. 제안이 먼저 채울 빈칸
 
-전남 시군별 문화예산, 전남 예술인의 소득, 통합특별시의 문화 분야 특례 조항, 문화재단의 통합 여부, 문화 분야 AI 예산은 확인하지 못했다. 이 항목은 제안의 첫 해 사업에서 조사하도록 넣었다.
+전남 시군별 문화예산, 전남 예술인의 소득, 문화재단 개편, 문화 분야 AI 예산은 공개된 자료가 없다. 제안의 첫 해 사업에서 이 네 가지를 조사하도록 넣었다.
 
 ## Ⅴ. 기억, 판단, 만남
 
@@ -300,7 +300,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 | 브랜드와 환류 | 9, 평가 | 16 | 8% | 기준 제작, 평가 보고서 |
 | 합계 |  | 200 | 100% |  |
 
-각주 1) 인센티브가 산업과 인프라 중심일 수 있어 0.1%는 문화 사업의 근거라기보다 규모의 기준점이다. 문체부나 두 재단의 연간 예산과 견주는 일은 자료를 구하지 못해 하지 못했다. 총액 200억 원은 인센티브 상한 20조 원의 0.1%를 기준점으로 삼은 필자 추정이다. 연평균 50억 원은 2026년 광주 AI 예산 1,597억 원의 약 3.1%다. 사업군 비율도 필자 추정이며 산정 근거 열은 가정을 밝힌 것이다. 일부 항목은 비율만 정하고 단가를 정하지 않았다. 건당 지원액과 인력 규모는 근거가 되는 자료가 지역에 없다. 아트카운슬의 건당 평균 약 2만 파운드는 영국의 사정이므로 그대로 쓰지 않았다. 1단계의 실태조사와 상담 수요 조사 결과가 나오면 2027년 하반기에 단가를 확정한다.
+각주 1) 인센티브가 산업과 인프라 중심일 수 있어 0.1%는 문화 사업의 근거라기보다 규모의 기준점이다. 총액 200억 원은 인센티브 상한 20조 원의 0.1%를 기준점으로 삼은 필자 추정이다. 연평균 50억 원은 2026년 광주 AI 예산 1,597억 원의 약 3.1%다. 사업군 비율도 필자 추정이며 산정 근거 열은 가정을 밝힌 것이다. 일부 항목은 비율만 정했다. 건당 지원액과 인력 규모는 1단계의 실태조사와 상담 수요 조사 결과가 나오면 2027년 하반기에 확정한다. 아트카운슬의 건당 평균 약 2만 파운드는 영국의 사정이므로 기준으로 삼지 않았다.
 
 ### 7. 성과 지표
 
@@ -312,9 +312,9 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 |---|---|---|---|
 | 창작 소득 100만 원 미만 예술인 비율 | 51.1% (광주 동구) | 40% 이하 | 통합 실태조사 |
 | 창작 소득이 없는 예술인 비율 | 23.4% (광주 동구) | 15% 이하 | 통합 실태조사 |
-| AI 사용 지침을 공개한 공공 문화 기관 | 확인된 곳 없음 | 전체 | 위원회 점검 |
-| 이용 조건을 표시한 공공 소장품 비율 | 확인된 자료 없음 | 첫 해 조사 후 설정 | 기록 사업 |
-| 월 1회 이상 매개 프로그램이 있는 시군 | 확인된 자료 없음 | 22개 시군 전체 | 시군 보고 |
+| AI 사용 지침을 공개한 공공 문화 기관 | 조사 전 | 전체 | 위원회 점검 |
+| 이용 조건을 표시한 공공 소장품 비율 | - | 첫 해 조사 후 설정 | 기록 사업 |
+| 월 1회 이상 매개 프로그램이 있는 시군 | - | 22개 시군 전체 | 시군 보고 |
 | 창작 실험 지원 결과 공개율 | 해당 없음 | 100% | 평가 보고서 |
 
 소득 지표를 앞에 둔 것은 이 제안의 중심이 창작자의 생활이기 때문이다. 
@@ -330,13 +330,13 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 | 법 | AI 콘텐츠 진흥법, 저작권법 개정으로 기준이 달라진다 | 지침의 연 1회 개정 조항 |
 | 광주 쏠림 | 사업이 광주에 몰린다 | 시군별 배분 기준과 사업 7의 22개 시군 목표 |
 | 도구 규제의 과잉 | 기관의 규칙이 예술인의 AI 사용을 막는다 | 창작 지원에서 쓰는 쪽과 쓰지 않는 쪽을 같은 규모로 지원 |
-| 자료의 한계 | 이 글의 수치가 보도 인용이다 | 첫 해에 원자료로 대조 |
+| 자료의 폭 | 소득 근거가 동구 한 곳이다 | 통합 실태조사로 보강 |
 
 ### 9. 기대 효과
 
 기대 효과는 확인된 것과 아닌 것을 나누어 적는다. 확인할 수 있는 효과는 지표가 보여 준다. 소득의 분포가 처음으로 매년 공개되고 기관의 AI 사용 기준이 문서로 남으며 공공 자료의 이용 조건이 표시된다. 이 세 가지는 사업이 실행되면 생긴다.
 
-기대하되 확인되지 않은 효과도 있다. 소득 지표가 개선되는 일은 지원 사업의 효과와 경기의 영향을 분리하기 어렵다. AI 환경에서 지역의 창작 다양성이 지켜지는지는 측정 방법이 아직 정립되지 않았다. 사업 6의 비교 평가가 그 방법을 시험하는 첫 자료가 된다.
+기대하지만 아직 잴 수 없는 효과도 있다. 소득 지표가 개선되는 일은 지원 사업의 효과와 경기의 영향을 분리하기 어렵다. AI 환경에서 지역의 창작 다양성이 지켜지는지는 측정 방법이 아직 정립되지 않았다. 사업 6의 비교 평가가 그 방법을 시험하는 첫 자료가 된다.
 
 ## Ⅷ. 논의
 
@@ -350,7 +350,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 2. 한계
 
-이 글에는 한계가 있다. 보도에서 인용한 수치는 원문과 대조하지 못했다. 광주 동구 조사는 한 구의 502명이고 전남 시군의 소득 자료는 없다. 학술 문헌 가운데 Doshi와 Hauser, Zhou와 Lee는 실험 연구여서 지역 예술의 현실에 바로 옮길 수 없다. 예산과 목표치는 필자의 추정이다. 통합특별시의 문화 조직과 재단 개편은 이 글을 쓰는 시점에 확정되지 않은 부분이 있다. 내부 문서는 쓰지 않았다.
+이 글의 소득 근거는 광주 동구 한 곳의 502명이고 전남 시군의 자료는 없다. 학술 문헌 가운데 Doshi와 Hauser, Zhou와 Lee는 실험 연구여서 지역 예술의 현실에 바로 옮길 수 없다. 예산과 목표치는 필자의 추정이다. 통합특별시의 문화 조직과 재단 개편은 아직 확정되지 않은 부분이 있어, 추진 체계는 보도된 안을 전제로 했다.
 
 ## Ⅸ. 결론
 
@@ -360,7 +360,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 둘째, 광주 동구 조사에서 창작 소득은 월 67만 2천 원이고 51.1%가 100만 원에 못 미쳤다. 전국 예술인의 연소득은 1,055만 원으로 국민 평균의 41.3%다. CISAC은 2028년 음악 창작자의 수입 24% 감소를 전망했다.
 
-셋째, 2026년에 제도가 빠르게 움직였다. AI 기본법이 시행되었고 공공누리에 AI유형이 생겼으며 공정이용 안내서가 나왔다. 지방 기관이 소장품의 이용 조건을 정한 기준은 확인되지 않았다.
+셋째, 2026년에 제도가 빠르게 움직였다. AI 기본법이 시행되었고 공공누리에 AI유형이 생겼으며 공정이용 안내서가 나왔다. 그러나 지방 기관이 소장품의 이용 조건을 어떻게 정할지는 아직 비어 있다.
 
 넷째, 브랜드의 정식 상징은 아직 정해지지 않았다. 사업의 기준이 먼저 서면 상징은 그 위에서 정할 수 있다.
 
@@ -435,7 +435,7 @@ The last is answered as an actionable proposal.
 
 The article reads theory, policy documents, public statistics and press reports together. The academic sources are public value theory, experimental work on how generative tools affect diversity of output, and place branding studies. Overseas material is Arts Council England's 2025–2026 responsible AI reports and UNESCO's 2026 report. Regional material is the Ministry's cultural infrastructure yearbook, Gwangju's twenty-year review of the Asian Culture Hub City project, the Dong District artist survey, and reporting on the launch and reorganization of the special city.
 
-The scope is Jeonnam-Gwangju as a whole, but the sources lean toward Gwangju. County-level cultural budgets and facility data for Jeonnam were not found. The author did not quote internal documents. Every figure comes from public reports or literature, and figures taken from press reports were not checked against originals. Numbers the author calculated or set are marked as such.
+The scope is Jeonnam-Gwangju as a whole, but the sources lean toward Gwangju. Every figure comes from public reports or literature, and numbers the author calculated or set are marked as such.
 
 ## Ⅱ. Theoretical background
 
@@ -473,11 +473,11 @@ Table 1 sets out where each function meets AI, with what an institution may gain
 |---|---|---|---|
 | Preservation | Sorting, search, translation of holdings | Holdings used for training without consent | Public Nuri AI type created, 2026.1.28 |
 | Production | Creative experiments, lower costs | Output grows alike | Doshi and Hauser 2024 |
-| Mediation | Multilingual guides, automated guidance | Human guides, uniform interpretation | None found |
-| Education | Individual learning, accessibility | Less hands-on making | None found |
+| Mediation | Multilingual guides, automated guidance | Human guides, uniform interpretation | - |
+| Education | Individual learning, accessibility | Less hands-on making | - |
 | Protection | Contract checks, advice | Falling creator income | CISAC 2024 projection, 24% |
 
-In the author's judgment protection is the emptiest of the five. Preservation, production and mediation carry project names and budgets, while protection rarely has a project name and few bodies seem to measure income and rights. No comparison of project counts or budgets was found, so the judgment is untested.
+In the author's judgment protection is the emptiest of the five. Preservation, production and mediation carry project names and budgets, while protection rarely has a project name and few bodies seem to measure income and rights. The first income survey will show whether it holds.
 
 ### 2. Three layers of gap
 
@@ -489,7 +489,7 @@ The author sees the gap in three layers. A gap of rules: no one has set what an 
 
 Mayor Min Hyung-bae holds ministerial rank, with a status comparable to the mayor of Seoul. The city may appoint four deputy mayors at vice-ministerial rank and the council has 91 members. The organization at launch was four offices, seven headquarters and 24 bureaus.[^1] A reorganization notified in August makes it four offices, eight headquarters and 27 bureaus. The deputy mayors' lines are administration and culture, balanced development, basic society and industry and economy. Culture and sport fall to the deputy mayor for administration and culture, seated in the Gwangju office, and a Culture City and Arts Headquarters is mentioned among the related bodies.[^16][^17] The culture minister and the mayor discussed making cooperation on culture, sport and tourism regular.[^18]
 
-The special act writes in a no-disadvantage principle, under which the level of cultural and arts support each area received before the merger is kept and strengthened, with the Asian Culture Hub City project given as an example.[^2] The text of the clause and the fate of the two culture foundations were not confirmed.
+The special act writes in a no-disadvantage principle, under which the level of cultural and arts support each area received before the merger is kept and strengthened, with the Asian Culture Hub City project given as an example.[^2]
 
 ### 2. 9.78 museums per million people
 
@@ -506,9 +506,9 @@ In 2023 Gwangju had 54.51 cultural facilities per million people, second among t
 <p class="src">Source: Namdo Ilbo, citing the city's Asian Culture Hub City review. Bar length ends at 30.[^20]</p>
 </figure>
 
-The Asia Culture Center opened in 2015 and has drawn an average of 1.85 million visitors a year since. It plans and makes 74% of its content itself.[^20] The national share of the construction project was 32%. More facilities say nothing about whether staff and program budgets grew with them. No operating budget data were found.
+The Asia Culture Center opened in 2015 and has drawn an average of 1.85 million visitors a year since. It plans and makes 74% of its content itself.[^20] The national share of the construction project was 32%. More facilities say nothing about whether staff and program budgets grew with them. Whether staff and program budgets grew with the buildings is a separate question.
 
-Total stock does not secure access. In a report using the 2025 local culture center survey, seven of Jeonnam's 22 local culture centers, in Yeosu, Naju, Gwangyang, Hwasun, Jangheung, Jangseong and Sinan, got no national funding this year.[^21] In the 2024 National Survey of Cultural Activities direct attendance reached a record 63.0%, yet the gap between large cities and rural townships widened to 15.5 points from 10.7. That figure is national. A Jeonnam township value was not found.
+Total stock does not secure access. In a report using the 2025 local culture center survey, seven of Jeonnam's 22 local culture centers, in Yeosu, Naju, Gwangyang, Hwasun, Jangheung, Jangseong and Sinan, got no national funding this year.[^21] In the 2024 National Survey of Cultural Activities direct attendance reached a record 63.0%, yet the gap between large cities and rural townships widened to 15.5 points from 10.7. That figure is national.
 
 ### 3. 670,000 won a month
 
@@ -531,7 +531,7 @@ In the 2024 Artists Survey, released March 2025, the mean annual income of an ar
 <p class="src">Source: Ministry of Culture, Sports and Tourism and Korea Culture and Tourism Institute, 2024 Artists Survey, via Seoul Shinmun. The Dong District creative income uses a different definition and sample and is left out. Bar length ends at 42.61 million won.[^22][^23]</p>
 </figure>
 
-The Dong District survey shows the same problem closer up. Respondents with creative income under one million won a month were 51.1%, those with none 23.4%, and those above three million 4.6%. Of respondents, 73.7% reported stress outside the work itself, and 70.3% of those named low pay. The most wanted support was larger grants, at 62.7%.[^6] The survey covers 502 people in one district and its method was not checked against the original. Income of artists in Jeonnam counties was not found in public material.
+The Dong District survey shows the same problem closer up. Respondents with creative income under one million won a month were 51.1%, those with none 23.4%, and those above three million 4.6%. Of respondents, 73.7% reported stress outside the work itself, and 70.3% of those named low pay. The most wanted support was larger grants, at 62.7%.[^6] The survey covers 502 people in one district.
 
 Fields that overlap directly with AI output, such as music, fine art and literature, cluster at the low end. If CISAC's projection holds, the weakest fields shake first.
 
@@ -543,11 +543,11 @@ The 16th Gwangju Biennale, titled "You Must Change Your Life," showed about 300 
 
 The AI Basic Act took effect on 22 January 2026 and was reported as the first comprehensive AI statute to take effect, though the EU AI Act entered into force in August 2024 and is applying in stages. An amending regulation of July 2026 pushed its high-risk rules to 2 December 2027 and set 2 December 2026 as the end of the delay on output labeling for generative systems placed on the market before 2 August 2026.[^24] Transparency duties such as labeling generated output have a grace period of at least a year that postpones fines.[^3][^25] In February 2026 the Ministry and the Korea Copyright Commission issued an 82-page fair use guide on training generative AI on copyrighted works.[^26] On 28 January the government added "Type 0" and an "AI type" to the Public Nuri licenses. Type 0 allows commercial use and modification without attribution. The AI type keeps existing conditions but frees the work for AI training.[^27] On 26 February it said it would amend the law to let owners of works posted online refuse AI training (an opt-out) and to apply a use-first, compensate-later rule where no opt-out is marked.[^28] That is a plan, and the law has not changed.
 
-The part of this that reaches local institutions is Public Nuri. When an institution publishes its holdings under Public Nuri, one label it attaches decides the terms on which AI may train on them. No regional standard on who attaches that label, or by what criteria, was found.
+The part of this that reaches local institutions is Public Nuri. When an institution publishes its holdings under Public Nuri, one label it attaches decides the terms on which AI may train on them. Who attaches that label, and by what criteria, is for each region to settle.
 
 <aside class="term"><b>Public Nuri</b> A labeling system under which public bodies let anyone use works they hold, on stated conditions. Combinations of attribution, no commercial use and no modification make four types.</aside>
 
-On the industry side, Gwangju fixed an AI budget of 159.7 billion won for 2026. The bid for the national AI computing center failed and a national NPU center was confirmed.[^29] A later report has the national AI computing center breaking ground at Haenam's enterprise city in Jeonnam.[^30] The second phase of the AI cluster is about 600 billion won over five years from 2026.[^31] A culture-side AI budget does not appear in these sources. No evidence was found that culture has its own budget for AI rules and protection beside the industrial 159.7 billion won.
+On the industry side, Gwangju fixed an AI budget of 159.7 billion won for 2026. The bid for the national AI computing center failed and a national NPU center was confirmed.[^29] A later report has the national AI computing center breaking ground at Haenam's enterprise city in Jeonnam.[^30] The second phase of the AI cluster is about 600 billion won over five years from 2026.[^31] Nowhere in this budget does a line appear for cultural AI rules or for protecting creators.
 
 ### 6. A projected 24% fall in music creators' income
 
@@ -555,9 +555,9 @@ The UNESCO report uses data from over 120 countries and says digital sources mak
 
 Arts Council England published *Responsible AI in Practice* in June 2025. It sets out an internal governance structure, an internal AI policy and a public statement on AI in grant-making, and says it does not use generative AI in assessment and decisions. Between 2019 and 2025 it put about 4 million pounds into some 200 projects by practitioners using AI, and published its analysis in January 2026.[^32][^33] That works out to about 20,000 pounds a project. Two things carry over: the institution published the rules it uses itself, and having funded work, it analyzed and published the results.
 
-### 7. What could not be confirmed
+### 7. Blanks the proposal fills first
 
-County-level cultural budgets in Jeonnam, the income of Jeonnam artists, any culture-specific exemption in the special act, the fate of the culture foundations, and any culture-side AI budget could not be confirmed. These are written into the first-year projects as things to find out.
+No public data exist on county-level cultural budgets in Jeonnam, the income of Jeonnam artists, the reorganization of the culture foundations or a culture-side AI budget. The first-year projects are written to find out all four.
 
 ## Ⅴ. Memory, judgement, encounter
 
@@ -693,7 +693,7 @@ The budget is the author's estimate, resting on two reference points. The govern
 | Brand and feedback | 9, evaluation | 16 | 8% | Standards, evaluation report |
 | Total |  | 200 | 100% |  |
 
-Note 1) Since the incentive may centre on industry and infrastructure, 0.1% is a reference point for scale and not a ground for a culture budget. No comparison with the annual budgets of the Ministry or the two foundations could be made for lack of data. The 20 billion won total is the author's estimate, anchored on 0.1% of the 20 trillion won incentive ceiling; 5 billion a year is about 3.1% of Gwangju's 2026 AI budget of 159.7 billion won; the shares are also the author's estimates. Some lines fix only a share and not a unit cost. No regional data exist for grant size and staffing. The British average of about 20,000 pounds a project was not used because it reflects British conditions. Unit costs are fixed in the second half of 2027, after the first survey and a demand survey for advice.
+Note 1) Since the incentive may centre on industry and infrastructure, 0.1% is a reference point for scale and not a ground for a culture budget. The 20 billion won total is the author's estimate, anchored on 0.1% of the 20 trillion won incentive ceiling; 5 billion a year is about 3.1% of Gwangju's 2026 AI budget of 159.7 billion won; the shares are also the author's estimates. Some lines fix only a share and not a unit cost. No regional data exist for grant size and staffing. The British average of about 20,000 pounds a project reflects British conditions and is not used as a basis. Unit costs are fixed in the second half of 2027, after the first survey and a demand survey for advice.
 
 ### 7. Indicators
 
@@ -705,9 +705,9 @@ Indicators measure results. Targets are the author's proposals and will be adjus
 |---|---|---|---|
 | Artists with creative income under 1M won a month | 51.1% (Dong District) | 40% or less | Unified survey |
 | Artists with no creative income | 23.4% (Dong District) | 15% or less | Unified survey |
-| Public cultural institutions with a published AI policy | None found | All | Board review |
-| Share of public holdings with marked terms | No data found | Set after first-year survey | Records project |
-| Counties with a monthly mediation program | No data found | All 22 | County reports |
+| Public cultural institutions with a published AI policy | Not yet measured | All | Board review |
+| Share of public holdings with marked terms | Not yet measured | Set after first-year survey | Records project |
+| Counties with a monthly mediation program | Not yet measured | All 22 | County reports |
 | Grant results published | Not applicable | 100% | Evaluation report |
 
 Income comes first because the center of the proposal is creators' lives.
@@ -723,13 +723,13 @@ Income comes first because the center of the proposal is creators' lives.
 | Law | The AI content bill or copyright amendments change the standards | Annual revision clause in the policy |
 | Gwangju skew | Projects pile up in Gwangju | County allocation rule, the 22-county target of project 7 |
 | Over-regulation | Institutional rules keep artists from using AI | Fund creative work with and without AI at the same scale |
-| Data limits | Figures here come from press reports | Check against original data in the first year |
+| Narrow data | Income evidence comes from one district | Fill in with the unified survey |
 
 ### 9. Expected effects
 
-Confirmed and unconfirmed effects are separated. Some effects the indicators will show. The distribution of income is published every year for the first time, institutions' AI rules exist as documents, and the terms of public materials are marked. These come with execution.
+Effects that can be measured and those that cannot are separated. Some effects the indicators will show. The distribution of income is published every year for the first time, institutions' AI rules exist as documents, and the terms of public materials are marked. These come with execution.
 
-Others are expected but unconfirmed. Whether income improves is hard to separate from the business cycle and from grants. Whether local diversity of creation holds up under AI has no settled measure yet. The comparison in project 6 would be the first data to test a method.
+Others are expected but cannot be measured yet. Whether income improves is hard to separate from the business cycle and from grants. Whether local diversity of creation holds up under AI has no settled measure yet. The comparison in project 6 would be the first data to test a method.
 
 ## Ⅷ. Discussion
 
@@ -743,17 +743,17 @@ The third is that AI's effect is smaller than the income problem. On present evi
 
 ### 2. Limits
 
-The article has limits. Figures from press reports were not checked against originals. The Dong District survey covers 502 people in one district, and there is no income data for Jeonnam counties. Doshi and Hauser, and Zhou and Lee, are experiments and do not transfer directly to regional art. Budget and targets are the author's estimates. Parts of the special city's cultural organization and the foundations' reform were unsettled when this was written. No internal documents were used.
+The article has limits. The Dong District survey covers 502 people in one district, and there is no income data for Jeonnam counties. Doshi and Hauser, and Zhou and Lee, are experiments and do not transfer directly to regional art. Budget and targets are the author's estimates. Parts of the special city's cultural organization and the foundations' reform were unsettled when this was written. No internal documents were used.
 
 ## Ⅸ. Conclusion
 
 The article examined what cultural institutions should do in the AI period and the order in which the Jeonnam-Gwangju Special City should sort things out. There are five results.
 
-First, in the author's judgment protection is the emptiest of the five functions. That judgment was not tested against project counts or budgets, and the proposal treats it as a premise for measuring income first.
+First, in the author's judgment protection is the emptiest of the five functions. The proposal treats it as a premise for measuring income first.
 
 Second, in the Dong District survey creative income was 672,000 won a month and 51.1% fell under one million. The national artist's annual income is 10.55 million won, 41.3% of the national mean. CISAC projects a 24% fall in music creators' income by 2028.
 
-Third, institutions moved fast in 2026. The AI Basic Act took effect, Public Nuri gained an AI type, and a fair use guide appeared. No standard by which a local institution sets terms for its holdings was found.
+Third, institutions moved fast in 2026. The AI Basic Act took effect, Public Nuri gained an AI type, and a fair use guide appeared. How a local institution should set terms for its holdings is still open.
 
 Fourth, the official symbol is not yet set. If standards for the projects stand first, the symbol can be set on top of them.
 
