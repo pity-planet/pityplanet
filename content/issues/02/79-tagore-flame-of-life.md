@@ -27,6 +27,12 @@ date: 2026-12-21
 
 > [질문] 『삶의 불꽃을 위하여』는 어떤 책이고, 이 글은 그 책의 무엇을 읽는가?
 
+<figure class="plate" id="ph1">
+<img src="img/79a_gitanjali.jpg" data-print="photo/issue01/print/79a_gitanjali_print_gray.jpg" alt="『기탄잘리』 영역본의 속표지" loading="lazy">
+<figcaption><b>사진 1</b> 『기탄잘리(Song Offerings)』 영역본 속표지. 1913년 런던 맥밀런판이다.</figcaption>
+<p class="src">출처: Wikimedia Commons, ‘Gitanjali title page Rabindranath Tagore.jpg’. 퍼블릭 도메인(1913년 간행물).</p>
+</figure>
+
 『삶의 불꽃을 위하여』는 1982년 청하에서 나온 책이다. 표지에는 '라빈드라나드 타고르 수상록*'이라는 부제가 붙어 있고 옮긴이는 김경화다.[^1] 국립중앙도서관 목록에는 같은 해의 기록이 두 건 올라 있고 청구기호는 094-3이다.[^1] 예스24의 중고 목록에는 1982년 11월과 12월, 1983년 4월, 1987년 1월, 1990년 10월, 1998년 4월로 표기된 여덟 권이 나와 있으며, 부르는 값은 7,000원에서 25,000원까지 벌어진다.[^2] 표기된 해가 열여섯 해에 걸쳐 있으니 쇄를 거듭한 책이라고 볼 수 있다.
 
 [*] 수상록: 형식을 따지지 않고 그때그때 생각을 적은 글을 모은 책. 수필, 단상, 편지글이 한 권에 섞인다.
@@ -54,6 +60,12 @@ date: 2026-12-21
 ## 등불로 읽힌 시인
 
 > [질문] 한국에서 타고르는 어떤 이름으로 읽혀 왔는가?
+
+<figure class="plate" id="ph2">
+<img src="img/79b_tagore.jpg" data-print="photo/issue01/print/79b_tagore_print_gray.jpg" alt="흰 수염의 라빈드라나트 타고르가 어두운 옷을 입고 앉아 있다" loading="lazy">
+<figcaption><b>사진 2</b> 라빈드라나트 타고르. 1926년.</figcaption>
+<p class="src">사진: Georges Chevalier, 1926년. 출처: Wikimedia Commons, ‘1926 Rabindrath Tagore.jpg’. CC BY 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY 4.0)으로 공개한다.</p>
+</figure>
 
 한국에서 타고르의 이름은 먼저 「동방의 등불」에 걸려 있다. 김우조는 이 시가 1929년의 짧은 송시로, 식민지 조선인의 마음을 사로잡아 외국 시인으로는 드물게 독특한 자리를 얻었다고 정리한다.[^5] 같은 논문은 1916년의 「패자의 노래」도 함께 다루고, 1920년대 초에 타고르의 작품이 많이 번역되어 그가 가장 이름난 외국 시인이었다고 적는다. 그러면서도 한국 문학에 준 영향은 제한적이었다고 본다. 한용운이 1926년에 쓴 「타골의 시(Gardenisto)를 읽고」는 이 시들에 침략에 맞서는 투쟁의 기운이 모자란다는 시각과 이어져 있다.[^5]
 
@@ -189,6 +201,12 @@ date: 2026-12-21
 
 > [Question] What kind of book is *For the Flame of Life*, and what does this review read in it?
 
+<figure class="plate" id="ph1">
+<img src="img/79a_gitanjali.jpg" data-print="photo/issue01/print/79a_gitanjali_print_gray.jpg" alt="The title page of the English Gitanjali" loading="lazy">
+<figcaption><b>Photo 1</b> Title page of the English Gitanjali (Song Offerings), Macmillan, London, 1913.</figcaption>
+<p class="src">Source: Wikimedia Commons, “Gitanjali title page Rabindranath Tagore.jpg”. Public domain (1913 publication).</p>
+</figure>
+
 *For the Flame of Life* (『삶의 불꽃을 위하여』) was published by Cheongha in 1982. The cover carries the subtitle "Rabindranath Tagore, Collected Essays*" and the translator is Kim Gyeong-hwa.[^1] The National Library of Korea lists two records for that year under call number 094-3.[^1] Yes24's used-book listing shows eight copies dated November and December 1982, April 1983, January 1987, October 1990 and April 1998, with asking prices from 7,000 to 25,000 won.[^2] The dates span sixteen years, so the book evidently went through several printings.
 
 [*] Essays (수상록): a book gathering thoughts as they came, without a fixed form. Essays, fragments and letters can sit in one volume.
@@ -216,6 +234,12 @@ The 1982 book already holds both directions in one volume. Part Two takes up sch
 ## The poet who was read as a lamp
 
 > [Question] Under what name has Tagore been read in Korea?
+
+<figure class="plate" id="ph2">
+<img src="img/79b_tagore.jpg" data-print="photo/issue01/print/79b_tagore_print_gray.jpg" alt="Rabindranath Tagore with a white beard, seated in dark robes" loading="lazy">
+<figcaption><b>Photo 2</b> Rabindranath Tagore, 1926.</figcaption>
+<p class="src">Photo: Georges Chevalier, 1926. Source: Wikimedia Commons, “1926 Rabindrath Tagore.jpg”. CC BY 4.0. The black-and-white version is shared under the same licence (CC BY 4.0).</p>
+</figure>
 
 In Korea Tagore's name hangs first on "The Lamp of the East." Kim U-jo describes it as a short ode of 1929 that captured the hearts of colonized Koreans and won a rare place for a foreign poet.[^5] The same paper also treats "The Song of the Defeated" of 1916, and records that many of his works were translated in the early 1920s, when he was the most famous foreign poet. It judges his influence on Korean literature to have been limited. Han Yong-un's 1926 piece "On Reading Tagore's Poems (Gardenisto)" is linked to the view that these poems lack the spirit of resistance to invasion.[^5]
 

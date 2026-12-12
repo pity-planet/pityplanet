@@ -46,6 +46,12 @@ draft: true
 
 > [질문] 애플은 언제부터 컴퓨터의 겉모양을 하나의 언어로 관리하기 시작했는가?
 
+<figure class="plate" id="ph1">
+<img src="img/27a_mac.jpg" data-print="photo/issue01/print/27a_mac_print_gray.jpg" alt="모니터와 본체가 한 몸인 베이지색 컴퓨터와 키보드, 마우스" loading="lazy">
+<figcaption><b>사진 1</b> 매킨토시 128K. 모니터와 본체를 한 상자에 담은 1984년의 구성이다.</figcaption>
+<p class="src">사진: Sailko. 출처: Wikimedia Commons, ‘Computer macintosh 128k, 1984 (all about Apple onlus).jpg’. CC BY 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY 3.0)으로 공개한다.</p>
+</figure>
+
 애플의 산업디자인 조직은 1977년 4월, 스티브 잡스가 제리 매녹(Jerry Manock)을 고용해 애플 II의 하우징을 맡기면서 시작된 것으로 정리된다.[^4] 애플 II는 스스로 하나의 제품이었지만, 그 케이스를 이후 제품들과 묶어 주는 공통 문법은 아직 없었다. 문법이 생긴 것은 1982년이다. 애플은 그해 외부 디자이너를 구하는 경쟁을 열었고, 독일 출신 디자이너 하르트무트 에슬링거(Hartmut Esslinger)의 회사가 이를 따내 연 100만 달러 규모로 애플의 디자인 전략을 맡게 되었다고 알려져 있다. 그가 캘리포니아로 옮기면서 회사 이름은 프로그디자인으로 바뀌었다.[^5]
 
 에슬링거가 만든 언어는 훗날 스노화이트(Snow White)로 불렸다. 위키백과가 에슬링거의 2013년 회고와 케이니의 저서, 쿤켈(Paul Kunkel)의 『AppleDesign』을 근거로 정리한 특징은 구체적이다. 가로와 세로로 새긴 얕은 홈은 폭과 깊이가 약 2밀리미터이고 간격이 10밀리미터이며, 일부는 환기구를 겸했다. 케이스 벽은 빼기 경사 없이 수직으로 서고, 모서리의 반지름은 뒷면 3밀리미터와 앞면 2밀리미터다. 색은 오프화이트 계열의 포그(Fog)에서 시작해 1987년 무렵 밝은 회색의 플래티넘(Platinum)으로 바뀌었다.[^6] 이 홈들은 장식이면서 케이스를 실제보다 작고 얇아 보이게 하는 장치였다고 위키백과는 서술한다. 에슬링거는 애플의 기존 베이지색을 싫어해, 스노화이트 제품은 모두 애플 IIc와 같은 오프화이트로 맞추려 했다고 한다.[^6]
@@ -69,6 +75,12 @@ draft: true
 ## 반투명 플라스틱의 아이맥, 1998~2001
 
 > [질문] 아이맥은 컴퓨터의 겉모양과 구매 이유를 어떻게 바꾸었는가?
+
+<figure class="plate" id="ph2">
+<img src="img/27b_imac.jpg" data-print="photo/issue01/print/27b_imac_print_gray.jpg" alt="반투명한 청록색 껍데기를 두른 아이맥 G3의 옆모습" loading="lazy">
+<figcaption><b>사진 2</b> 본다이 블루 아이맥 G3의 옆모습.</figcaption>
+<p class="src">사진: Stephen Hackett, 2016년 5월 16일. 출처: Wikimedia Commons, ‘Imac G3 Bondi Blue side.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
+</figure>
 
 1998년 5월 6일 애플은 아이맥(iMac)을 공개했다. 당시 임시 CEO였던 잡스는 발표문에서 소비자가 가장 중요하게 여기는 것을 위해 아이맥을 설계했다고 말했고, 15인치 화면에 1024×768 해상도, 12Mbps USB 포트 둘, 가격 1,299달러를 내걸었다. 발표문은 반투명 케이스를 산업디자인의 새 영역을 여는 것으로 소개했다.[^9] 출하는 8월 15일이었다.[^10]
 
@@ -151,6 +163,12 @@ draft: true
 ## 람스와 아이브, 이어진 계보와 갈린 지점
 
 > [질문] 애플은 람스의 원칙을 어디까지 받아들였고, 어디에서 달라졌는가?
+
+<figure class="plate" id="ph3">
+<img src="img/27c_braun.jpg" data-print="photo/issue01/print/27c_braun_print_gray.jpg" alt="스피커 구멍이 뚫린 크림색 직사각형 트랜지스터 라디오" loading="lazy">
+<figcaption><b>사진 3</b> 디터 람스가 설계한 브라운 T4 트랜지스터 라디오.</figcaption>
+<p class="src">사진: Filip Triner. 출처: Wikimedia Commons, ‘Braun-t4-transistor-radio-design-dieter-rams-only-once-shop-4.jpg’. CC BY 4.0.</p>
+</figure>
 
 디터 람스는 1932년 5월 20일 비스바덴에서 태어나 건축과 실내 디자인을 공부했고, 1955년 브라운에 건축가이자 실내 디자이너로 들어갔다. 6년 뒤 디자인 총괄이 되어 1997년 예순다섯에 은퇴할 때까지 그 자리를 지켰다. 대표작으로는 1956년의 SK 4, 1968년의 T2 라이터와 T 1000 단파 라디오, 1987년의 ET 66 계산기, 비초에(Vitsœ)의 606 유니버설 선반 시스템과 620 의자 프로그램이 꼽힌다.[^7]
 
@@ -418,6 +436,12 @@ There are four figures. Figure 1 is a timeline of design languages, Figure 2 the
 
 > [Question] When did Apple begin managing the look of its computers as a single language?
 
+<figure class="plate" id="ph1">
+<img src="img/27a_mac.jpg" data-print="photo/issue01/print/27a_mac_print_gray.jpg" alt="A beige all-in-one computer with keyboard and mouse" loading="lazy">
+<figcaption><b>Photo 1</b> The Macintosh 128K, a 1984 design that puts monitor and computer in one box.</figcaption>
+<p class="src">Photo: Sailko. Source: Wikimedia Commons, “Computer macintosh 128k, 1984 (all about Apple onlus).jpg”. CC BY 3.0. The black-and-white version is shared under the same licence (CC BY 3.0).</p>
+</figure>
+
 Apple's industrial design organization is traced to April 1977, when Steve Jobs hired Jerry Manock to design the housing of the Apple II.[^4] The Apple II was a product in its own right, but no shared grammar yet tied its case to later machines. That grammar arrived in 1982. Apple held a competition for an outside designer that year, and the firm of the German designer Hartmut Esslinger won it, reportedly taking on Apple's design strategy under a contract of about one million dollars a year. When he moved to California the firm became frogdesign.[^5]
 
 The language Esslinger built came to be called Snow White. Wikipedia, drawing on Esslinger's 2013 recollection, Kahney's book and Paul Kunkel's *AppleDesign*, lists concrete traits. Shallow horizontal and vertical grooves ran about 2 millimeters wide and deep, spaced 10 millimeters apart, and some doubled as vents. Case walls stood vertical with no draft, with corner radii of 3 millimeters at the back and 2 at the front. The color began as an off-white called Fog and changed around 1987 to a light gray called Platinum.[^6] The grooves were ornament, and by the account of Wikipedia they also made a case look smaller and thinner than it was. Esslinger is said to have disliked Apple's earlier beige and to have wanted every Snow White product to share the off-white of the Apple IIc.[^6]
@@ -441,6 +465,12 @@ One distinction should be made here. The literature often compresses what Ive di
 ## The translucent iMac, 1998 to 2001
 
 > [Question] How did the iMac change the look of the computer and the reasons for buying one?
+
+<figure class="plate" id="ph2">
+<img src="img/27b_imac.jpg" data-print="photo/issue01/print/27b_imac_print_gray.jpg" alt="Side view of an iMac G3 with a translucent blue-green shell" loading="lazy">
+<figcaption><b>Photo 2</b> An iMac G3 in Bondi Blue, seen from the side.</figcaption>
+<p class="src">Photo: Stephen Hackett, 16 May 2016. Source: Wikimedia Commons, “Imac G3 Bondi Blue side.jpg”. CC BY-SA 4.0. The black-and-white version is shared under the same licence (CC BY-SA 4.0).</p>
+</figure>
 
 Apple unveiled the iMac on May 6, 1998. Jobs, then interim CEO, said in the announcement that Apple had designed the iMac to deliver the things consumers care about most, and the release listed a 15-inch display at 1024 by 768, two 12 Mbps USB ports and a price of $1,299. It introduced the translucent enclosure as breaking new ground in industrial design.[^9] Shipping began on August 15.[^10]
 
@@ -473,6 +503,12 @@ If one word has to cover these years, it is thinness. Figure 2 gathers the thick
 ## Rams and Ive, a lineage and where it parts
 
 > [Question] How far did Apple take up Rams's principles, and where did it differ?
+
+<figure class="plate" id="ph3">
+<img src="img/27c_braun.jpg" data-print="photo/issue01/print/27c_braun_print_gray.jpg" alt="A cream-coloured rectangular transistor radio with a perforated speaker grille" loading="lazy">
+<figcaption><b>Photo 3</b> The Braun T4 transistor radio, designed by Dieter Rams.</figcaption>
+<p class="src">Photo: Filip Triner. Source: Wikimedia Commons, “Braun-t4-transistor-radio-design-dieter-rams-only-once-shop-4.jpg”. CC BY 4.0.</p>
+</figure>
 
 Dieter Rams was born in Wiesbaden on May 20, 1932, studied architecture and interior design, and joined Braun in 1955 as an architect and interior designer. Six years later he became head of design and held the post until he retired at sixty-five in 1997. His best-known works include the SK 4 of 1956, the T2 lighter and the T 1000 shortwave radio of 1968, the ET 66 calculator of 1987, and for Vitsœ the 606 Universal Shelving System and the 620 chair programme.[^7]
 
