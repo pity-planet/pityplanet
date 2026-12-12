@@ -484,7 +484,7 @@ date: 2026-12-12
 
 ### 2. 두 갈래의 시나리오
 
-아래 시나리오는 예측이 아니라 앞의 분석에서 끌어낸 조건부 추정이다. 법적 지위가 정리되고 허브가 발견 창구의 구실을 맡게 되면 공연장은 촬영 설비와 서서 보는 공연에 투자할 여지가 생겨, 발견과 현장이 처음으로 한 장치로 이어질 수 있다. 반대로 예산만 늘고 허브의 역할과 공연장의 지위가 미정으로 남으면 기능은 계속 흩어지고, 신청한 팀만 지원받는 공모의 한계와 영상은 쌓이는데 객석은 비는 간격이 이어질 가능성이 크다. 두 경우의 차이는 설계가 예산보다 먼저 정해지는지에서 나온다.
+아래 시나리오는 앞의 분석에서 끌어낸 조건부 추정이다. 법적 지위가 정리되고 허브가 발견 창구의 구실을 맡게 되면 공연장은 촬영 설비와 서서 보는 공연에 투자할 여지가 생겨, 발견과 현장이 처음으로 한 장치로 이어질 수 있다. 반대로 예산만 늘고 허브의 역할과 공연장의 지위가 미정으로 남으면 기능은 계속 흩어지고, 신청한 팀만 지원받는 공모의 한계와 영상은 쌓이는데 객석은 비는 간격이 이어질 가능성이 크다. 두 경우의 차이는 설계가 예산보다 먼저 정해지는지에서 나온다.
 
 ### 3. 함께 읽을 글
 
@@ -1029,7 +1029,7 @@ Decisions are waiting on budget, law and settlement. The 80.2 billion won propos
 
 ### 2. Two scenarios
 
-The scenarios below are conditional estimates drawn from the preceding analysis, not forecasts. If the legal status of live clubs is settled and the hub takes on the role of a discovery window, venues gain room to invest in filming gear and standing shows, and discovery and the live show could be joined by one device for the first time. If instead only the budget grows while the hub's role and the venues' status stay undecided, the functions keep scattering, and the limits of calls for entries that see only applicants, and the gap of more video but emptier houses, are likely to continue. The difference between the two comes from whether the design is settled before the budget.
+The scenarios below are conditional estimates drawn from the preceding analysis. If the legal status of live clubs is settled and the hub takes on the role of a discovery window, venues gain room to invest in filming gear and standing shows, and discovery and the live show could be joined by one device for the first time. If instead only the budget grows while the hub's role and the venues' status stay undecided, the functions keep scattering, and the limits of calls for entries that see only applicants, and the gap of more video but emptier houses, are likely to continue. The difference between the two comes from whether the design is settled before the budget.
 
 ### 3. A companion piece
 
