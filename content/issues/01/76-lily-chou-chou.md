@@ -227,7 +227,7 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 <figure class="plate" id="ph1">
 <img src="img/76-iwai.jpg" data-print="photo/issue01/print/76-iwai_print_gray.jpg" alt="검은 옷을 입은 이와이 슌지의 상반신 사진" loading="lazy">
 <figcaption><b>사진 1</b> 이와이 슌지. 2016년 도쿄국제영화제 개막식.</figcaption>
-<p class="src">사진: Dick Thomas Johnson, 2016년 10월 25일. 출처: Wikimedia Commons. CC BY 2.0. 인쇄판은 흑백으로 처리했다.</p>
+<p class="src">사진: Dick Thomas Johnson, 2016년 10월 25일. 출처: Wikimedia Commons, ‘Iwai Shunji from "Director in Focus- Shunji Iwai" at Opening Ceremony of the Tokyo International Film Festival 2016 (32828530253).jpg’. CC BY 2.0. 인쇄판은 흑백으로 처리했다.</p>
 </figure>
 
 ## 참고문헌
@@ -447,7 +447,7 @@ According to Cinema Today's film data, the film opened in Japan on 6 October 200
 <figure class="plate" id="ph1">
 <img src="img/76-iwai.jpg" data-print="photo/issue01/print/76-iwai_print_gray.jpg" alt="Half-length photo of Shunji Iwai in black clothes" loading="lazy">
 <figcaption><b>Photo 1</b> Shunji Iwai at the opening ceremony of the Tokyo International Film Festival, 2016.</figcaption>
-<p class="src">Photo: Dick Thomas Johnson, 25 October 2016. Source: Wikimedia Commons. CC BY 2.0. The print edition is converted to black and white.</p>
+<p class="src">Photo: Dick Thomas Johnson, 25 October 2016. Source: Wikimedia Commons, “Iwai Shunji from "Director in Focus- Shunji Iwai" at Opening Ceremony of the Tokyo International Film Festival 2016 (32828530253).jpg”. CC BY 2.0. The print edition is converted to black and white.</p>
 </figure>
 
 ## References

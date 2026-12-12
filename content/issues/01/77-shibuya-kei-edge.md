@@ -30,7 +30,7 @@ date: 2026-12-12
 <figure class="plate" id="ph1">
 <img src="img/77-shibuya.jpg" data-print="photo/issue01/print/77-shibuya_print_gray.jpg" alt="밤의 시부야 스크램블 교차로와 횡단하는 사람들" loading="lazy">
 <figcaption><b>사진 1</b> 밤의 시부야 스크램블 교차로. 2023년 9월.</figcaption>
-<p class="src">사진: Syced, 2023년 9월 2일. 출처: Wikimedia Commons. CC0. 인쇄판은 흑백으로 처리했다.</p>
+<p class="src">사진: Syced, 2023년 9월 2일. 출처: Wikimedia Commons, ‘Shibuya Scramble crossing.jpg’. CC0. 인쇄판은 흑백으로 처리했다.</p>
 </figure>
 
 시부야계(渋谷系)는 1990년대 초 도쿄에서 나온 일본 대중음악의 한 갈래를 가리킨다. 미국의 필자 데이비드 마르크스(W. David Marx)는 2004년 연재에서 이 이름이 생긴 과정을 판매 기록으로 설명한다. 플리퍼스 기타(Flipper's Guitar)와 샤다라 파(Scha Dara Parr), 피치카토 파이브(Pizzicato Five), 러브 탬버린스(Love Tambourines)가 시부야의 HMV와 타워레코드, 웨이브(WAVE)에서 잘 팔려 오리콘* 차트에 올랐고, 매체가 그 현상에 이름을 붙였다는 것이다.[^1] 음악가들이 따로 조직을 만든 일은 없었고, 모두에게 공통된 소리를 찾기도 어려웠다. 마르크스는 이들이 나눠 가진 것을 1988년부터 일본을 휩쓴 남성적인 '밴드 붐'에 맞서는 태도라고 본다.[^1]
@@ -612,7 +612,7 @@ SNC 시리즈에서 피쉬만즈의 이름이 붙은 회차는 2010년 SNC.10 �
 <figure class="plate" id="ph1">
 <img src="img/77-shibuya.jpg" data-print="photo/issue01/print/77-shibuya_print_gray.jpg" alt="Shibuya Scramble crossing at night with people crossing" loading="lazy">
 <figcaption><b>Photo 1</b> The Shibuya Scramble crossing at night, September 2023.</figcaption>
-<p class="src">Photo: Syced, 2 September 2023. Source: Wikimedia Commons. CC0. The print edition is converted to black and white.</p>
+<p class="src">Photo: Syced, 2 September 2023. Source: Wikimedia Commons, “Shibuya Scramble crossing.jpg”. CC0. The print edition is converted to black and white.</p>
 </figure>
 
 Shibuya-kei (渋谷系) refers to a strand of Japanese popular music that came out of Tokyo in the early 1990s. In a 2004 series the American writer W. David Marx explains how the name arose through sales records. Flipper's Guitar, Scha Dara Parr, Pizzicato Five and Love Tambourines sold well at the Shibuya stores HMV, Tower Records and WAVE and reached the Oricon* charts, and the media christened the phenomenon.[^1] The musicians never formed an organization of their own, and a sound common to all of them is hard to find. Marx sees what they shared as an attitude set against the masculine "band boom" that had gripped Japan since 1988.[^1]

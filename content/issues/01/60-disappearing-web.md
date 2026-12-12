@@ -49,6 +49,12 @@ date: 2026-12-12
 
 > [질문] 사라지기 전의 모습은 누가 쥐고 있는가?
 
+<figure class="plate" id="ph1">
+<img src="img/60-internet-archive.jpg" data-print="photo/issue01/print/60-internet-archive_print_gray.jpg" alt="샌프란시스코 인터넷 아카이브 본부 건물의 외관" loading="lazy">
+<figcaption><b>사진 1</b> 샌프란시스코의 인터넷 아카이브 본부 건물. 2015년 4월.</figcaption>
+<p class="src">사진: netpreserve.org, 2015년 4월 29일. 출처: Flickr, 사진 번호 20302995792, 위키미디어 커먼즈 ‘Internet Archive headquarters - 20302995792.jpg’. CC0. 인쇄판은 흑백으로 처리했다.</p>
+</figure>
+
 웹 페이지가 사라지기 전의 모습을 남기는 일은 크롤러(crawler)가 한다. 크롤러는 사이트를 돌아다니며 쪽을 내려받는 프로그램이다. 내려받은 시점의 모습을 나중에 보여 주는 서비스가 웹 아카이브이고, 가장 큰 곳이 미국의 비영리 단체 인터넷 아카이브(Internet Archive)가 운영하는 웨이백 머신(Wayback Machine)이다. 
 
 웨이백 머신은 1996년부터 웹을 저장해 왔고 2025년 10월에 저장한 쪽이 1조 개를 넘었다. 같은 해 인터넷 아카이브는 위키백과의 깨진 링크 2,800만 개 이상을 보관본으로 이어 놓았고 책과 논문으로 가는 링크 420만 개 이상을 보탰다고 밝혔다. 2024년 가을 이후로는 미국 정부 웹 페이지 4억 개 이상과 영상 200만 개, 데이터셋 수십만 건도 저장했다.[^5] 후원한 개인 기부자는 약 20만 명이다.[^5] (저장한 쪽을 기부자 수로 나누면 한 사람 앞에 500만 쪽이 돌아간다. 읽을 시간은 아무도 후원하지 않았다.) 링크가 끊긴 글을 확인해야 하는 기자와 위키백과 편집자가 이 사본에 기대고 있다.
@@ -171,6 +177,12 @@ Scholars measured this much earlier. In 2003 Diomidis Spinellis checked 4,224 ad
 ## Who holds the copies
 
 > [Question] Who holds the copies of pages from before they vanished?
+
+<figure class="plate" id="ph1">
+<img src="img/60-internet-archive.jpg" data-print="photo/issue01/print/60-internet-archive_print_gray.jpg" alt="Exterior of the Internet Archive headquarters building in San Francisco" loading="lazy">
+<figcaption><b>Photo 1</b> The Internet Archive headquarters building in San Francisco, April 2015.</figcaption>
+<p class="src">Photo: netpreserve.org, 29 April 2015. Source: Flickr photo 20302995792, Wikimedia Commons “Internet Archive headquarters - 20302995792.jpg”. CC0. The print edition is converted to black and white.</p>
+</figure>
 
 What a page looked like before it vanished is kept by a crawler, a program that visits sites and downloads their pages. A web archive is a service that shows the page as it was on the day it was downloaded, and the largest is the Wayback Machine, run by the American nonprofit Internet Archive. It has saved the web since 1996 and passed one trillion saved pages in October 2025. In the same year the Archive said it had pointed more than 28 million broken Wikipedia links to saved copies and added more than 4.2 million links to books and papers. Since the autumn of 2024 it has also saved more than 400 million United States government web pages, 2 million videos and hundreds of thousands of datasets.[^5] About 200,000 individual donors support it.[^5] Reporters and Wikipedia editors who need to check a broken link rely on these copies.
 
