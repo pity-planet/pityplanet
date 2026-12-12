@@ -612,7 +612,7 @@ def page_about(B='../'):
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About .webwobble', '.webwobble 소개')}</h1></div></section>
 <section class="sec"><div class="in prose">
 <p class="first">{bi(DESC_EN, DESC_KO)}</p>
-<p>{bi('The web changed how work gets made, found, paid for and kept. Platforms, distribution, taste and the lifespan of a record are all unsteady now. That is the name: .web, plus wobble, the motion of something that has not fallen and has not settled.', '웹은 일이 만들어지고, 발견되고, 정산되고, 보존되는 방식을 바꿨다. 플랫폼, 유통, 취향, 기록의 수명이 지금 다 흔들린다. 이름이 거기서 왔다. .web에 wobble을 붙였다. 쓰러지지도 자리를 잡지도 않은 움직임이다.')}</p>
+<p>{bi('The web changed how work is made, found, paid for and kept, and platforms, distribution, taste and the lifespan of a record are still moving. The name puts wobble, the shake of a spinning top that has not yet fallen, after .web.', '웹이 일을 만들고, 찾고, 값을 치르고, 보관하는 방식을 바꿔 놓았고 플랫폼과 유통, 취향, 기록의 수명은 아직 움직이고 있다. 이름은 .web 뒤에 wobble을 붙인 것이다. wobble은 돌다가 아직 쓰러지지 않은 팽이가 떠는 모양을 가리킨다.')}</p>
 <h2 class="hdf">{hd('What it covers', '다루는 것')}</h2>
 <p>{bi('Distribution, discovery, settlement, preservation and attention. Creation and taste after the tools changed. The slow way markets and institutions adjust. Every piece rests on figures and primary sources, mostly academic, with press reports as support.', '유통, 발견, 정산, 보존, 주의. 도구가 바뀐 뒤의 창작과 취향. 시장과 제도가 늦게 맞추는 과정. 모든 글은 수치와 1차 자료에 기대고, 자료는 학술 문헌이 중심이며 보도는 보조한다.')}</p>
 <h2 class="hdf">{hd('What it does not', '다루지 않는 것')}</h2>

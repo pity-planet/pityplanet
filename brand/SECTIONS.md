@@ -4,15 +4,15 @@
 
 | 순서 | 한국어 | English | 간지 문구 KO | 간지 문구 EN |
 |---|---|---|---|---|
-| 1 | 특집 | Feature | 이 호에서 가장 먼저 읽는 글. 한 주제를 길게 따라간다. | The first piece of the issue. One subject, followed at length. |
+| 1 | 특집 | Feature | 이 호에서 가장 먼저 읽는, 한 주제를 길게 따라간 글. | The opening piece of the issue, following one subject at length. |
 | 2 | 연구 | Research | 1차 자료와 학술 문헌을 읽고 수치로 따진 긴 글. | Long pieces built on primary sources and academic work. |
-| 2a | 기록 | Record | 연표와 수치를 한자리에 모은 지면. 연구 사이에 들어간다. | Dates and figures in one place. Sits between research pieces. |
+| 2a | 기록 | Record | 연구 사이에 들어가는, 연표와 수치를 한자리에 모은 지면. | Dates and figures gathered in one place, set between research pieces. |
 | 3 | 노트 | Note | 한 가지 사실을 짧게 읽는 글. | One fact, read briefly. |
 | 4 | 기고 | Contribution | 투고로 들어온 글. | Pieces sent in by contributors. |
 | 5 | 제안 | Proposal | 읽은 것을 바탕으로 앞으로 할 일을 적은 글. | What to do next, based on what was read. |
 | 6 | 자료 | Sourcebook | 한 주제의 공식 자료를 항목별로 모은 자료집. | Official documents on one subject, listed item by item. |
 | 7 | 색인 | Index | 숫자로 본 호, 용어 사전, 읽을거리, 출처. | The issue in numbers, glossary, further reading, sources. |
-| 8 | 헛소리 | Nonsense | 정기 연재. 매 호 맨 끝에 실린다. | A regular column, last in every issue. |
+| 8 | 헛소리 | Nonsense | 매 호 맨 끝에 실리는 정기 연재. | A regular column that closes every issue. |
 
 ## 헛소리
 - 이름은 고문이 정한 「헛소리」를 그대로 쓴다. 영문은 Nonsense를 제안한다. 평범한 단어라 번역 같지 않고, 제호의 흔들림과 결이 맞는다. 대안은 Hot Air(허풍 쪽으로 기운다), Bunk(미국 속어 느낌이 강하다).
