@@ -3,8 +3,8 @@ title_en: "Tagore, For the Flame of Life: Essays Made of Letters and Lectures"
 title_ko: 타고르 『삶의 불꽃을 위하여』, 편지와 강연으로 쓴 수상록
 dek_en: A 1982 Korean translation of Tagore's essays, read against its English originals. Seventy-five letters from river villages and two lectures on school and art, with the Korean reception history behind them.
 dek_ko: 1982년 청하에서 나온 타고르 수상록을 영문 원전과 맞춰 읽는다. 강가 마을의 편지 75편과 학교·예술 강연 두 편, 그 뒤에 놓인 한국 수용사를 살핀다.
-cover_en: Seventy-eight letters from the rivers of Bengal
-cover_ko: 벵갈 강가에서 보낸 편지 78통
+cover_en: Seventy-five letters from the rivers of Bengal
+cover_ko: 벵갈 강가에서 보낸 편지 75통
 tag_en: Book Review
 tag_ko: 서평
 section: 소개
