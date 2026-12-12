@@ -21,4 +21,37 @@ r.addEventListener('mousemove',function(e){var x=Math.min(e.clientX+28,innerWidt
 
 (function(){try{if(!localStorage.getItem('ww_admin_token'))return}catch(e){return}var a=document.querySelector('article[data-edit]'),b=document.querySelector('.byline');if(!a||!b)return;var l=document.createElement('a');l.className='editlink';l.href=a.getAttribute('data-admin')+'#edit='+a.getAttribute('data-edit');l.textContent=document.documentElement.lang==='en'?'Edit':'수정';b.appendChild(document.createTextNode(' '));var i=document.createElement('i');i.textContent='\u00b7';b.appendChild(i);b.appendChild(l)})();
 
-(function(){var g=document.querySelector('.fsz');if(!g)return;var r=document.documentElement;function cur(){return r.getAttribute('data-fs')||'m'}function mark(){var c=cur();g.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-fs')===c?'true':'false')})}g.addEventListener('click',function(e){var b=e.target.closest('button[data-fs]');if(!b)return;var v=b.getAttribute('data-fs');if(v==='m')r.removeAttribute('data-fs');else r.setAttribute('data-fs',v);try{if(v==='m')localStorage.removeItem('ww_fs');else localStorage.setItem('ww_fs',v)}catch(x){}mark()});mark()})();
+(function(){var g=document.querySelector('.fsz');if(!g)return;var r=document.documentElement;function cur(){return r.getAttribute('data-fs')||'2'}function mark(){var c=cur();g.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-fs')===c?'true':'false')})}g.addEventListener('click',function(e){var b=e.target.closest('button[data-fs]');if(!b)return;var v=b.getAttribute('data-fs');if(v==='2')r.removeAttribute('data-fs');else r.setAttribute('data-fs',v);try{if(v==='2')localStorage.removeItem('ww_fs');else localStorage.setItem('ww_fs',v)}catch(x){}mark()});mark()})();
+
+/* footnote popup: first press shows the entry in place, second press (or the link inside) goes to the reference list */
+(function(){
+  var pop=null,cur=null,pinned=false,hideT=null;
+  function entry(a){var id=a.getAttribute('href').slice(1);var li=document.getElementById(id);return li}
+  function close(){if(pop){pop.remove();pop=null}if(cur){cur.removeAttribute('aria-describedby');cur.setAttribute('aria-expanded','false')}cur=null;pinned=false}
+  function place(){if(!pop||!cur)return;var r=cur.getBoundingClientRect(),w=pop.offsetWidth,h=pop.offsetHeight,vw=document.documentElement.clientWidth,vh=window.innerHeight;
+    var x=Math.min(Math.max(8,r.left+r.width/2-w/2),vw-w-8);var y=r.bottom+8;if(y+h>vh-8&&r.top-h-8>8)y=r.top-h-8;
+    pop.style.left=x+'px';pop.style.top=Math.max(8,y)+'px'}
+  function open(a,pin){var li=entry(a);if(!li)return false;if(cur===a&&pop){if(pin)pinned=true;return true}close();cur=a;pinned=!!pin;
+    var c=li.cloneNode(true);c.querySelectorAll('.fnb').forEach(function(x){x.remove()});c.removeAttribute('id');
+    pop=document.createElement('div');pop.className='fnpop';pop.id='fnpop';pop.setAttribute('role','tooltip');
+    var n=a.textContent;pop.innerHTML='<span class="fnn">'+n+'</span><div class="fnt"></div><a class="fngo" href="#'+li.id+'">참고문헌으로 ↓</a>';
+    pop.querySelector('.fnt').innerHTML=c.innerHTML;document.body.appendChild(pop);a.setAttribute('aria-describedby','fnpop');a.setAttribute('aria-expanded','true');place();
+    pop.addEventListener('mouseenter',function(){clearTimeout(hideT)});pop.addEventListener('mouseleave',function(){if(!pinned)hideT=setTimeout(close,200)});return true}
+  document.addEventListener('click',function(e){var a=e.target.closest('sup.fn a');
+    if(a){if(cur===a&&pop&&pinned){close();return}e.preventDefault();open(a,true);return}
+    if(e.target.closest('.fnpop .fngo')){setTimeout(close,0);return}
+    if(pop&&!e.target.closest('.fnpop'))close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&pop){var a=cur;close();if(a)a.focus()}});
+  var fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)');
+  document.addEventListener('mouseover',function(e){if(!fine||!fine.matches)return;var a=e.target.closest&&e.target.closest('sup.fn a');if(a&&!pinned){clearTimeout(hideT);open(a,false)}});
+  document.addEventListener('mouseout',function(e){if(!fine||!fine.matches||pinned)return;var a=e.target.closest&&e.target.closest('sup.fn a');if(a)hideT=setTimeout(close,250)});
+  window.addEventListener('scroll',function(){if(pop)place()},{passive:true});window.addEventListener('resize',function(){if(pop)place()});
+  document.querySelectorAll('sup.fn a').forEach(function(a){a.setAttribute('aria-haspopup','true');a.setAttribute('aria-expanded','false')});
+})();
+
+/* comments (giscus), loaded only when the reader asks */
+(function(){var c=document.querySelector('.comments');if(!c)return;var b=c.querySelector('.cmt-open');if(!b)return;
+  b.addEventListener('click',function(){var d=c.dataset,s=document.createElement('script');s.src='https://giscus.app/client.js';s.async=true;s.crossOrigin='anonymous';
+    var map={repo:'data-repo',repoId:'data-repo-id',category:'data-category',categoryId:'data-category-id',mapping:'data-mapping',strict:'data-strict',reactionsEnabled:'data-reactions-enabled',emitMetadata:'data-emit-metadata',inputPosition:'data-input-position',theme:'data-theme'};
+    Object.keys(map).forEach(function(k){if(d[k]!==undefined)s.setAttribute(map[k],d[k])});
+    s.setAttribute('data-lang',document.documentElement.lang==='ko'?'ko':'en');c.querySelector('.cmt-slot').appendChild(s);b.remove();c.querySelector('.cmt-note').remove()})})();
