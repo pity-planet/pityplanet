@@ -26,7 +26,7 @@ date: 2026-12-12
 
 ### 1. 문제 제기
 
-2026년 6월에 나온 로이터저널리즘연구소(Reuters Institute for the Study of Journalism, 이하 로이터연구소)의 『디지털 뉴스 리포트 2026』에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었다. 48개 시장 9만 7,520명을 조사했더니 뉴스를 얻는 길로 이 네트워크를 꼽은 사람이 54%로, 뉴스 사이트·앱(51%)을 앞섰다. TV는 52%였다.[^1] 온라인 뉴스 영상을 매주 보는 사람은 77%였다. 같은 연구소의 2025년 보고서에서는 소셜 영상으로 뉴스를 매주 본다는 비율이 2020년 52%에서 65%로 올라 있었다.[^2] 세로로 세운 짧은 영상이 뉴스까지 실어 나르는 시대가 된 것이다.
+2026년 6월에 나온 로이터저널리즘연구소(Reuters Institute for the Study of Journalism, 이하 로이터연구소)의 『디지털 뉴스 리포트 2026』에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었다. 48개 시장 9만 7,520명을 조사했더니 뉴스를 얻는 길로 이 네트워크를 꼽은 사람이 54%로, 뉴스 사이트·앱(51%)을 앞섰다. TV는 52%였다.[^1] 온라인 뉴스 영상을 매주 보는 사람은 77%였다. 같은 연구소의 2025년 보고서에서는 소셜 영상으로 뉴스를 매주 본다는 비율이 2020년 52%에서 65%로 올라 있었다.[^2]
 
 한국도 다르지 않다. 문화체육관광부와 한국콘텐츠진흥원(이하 콘진원)이 전국 10세 이상 6,554명을 면접 조사한 『2025 콘텐츠 이용행태 조사』에서 숏폼을 본다는 응답은 58.6%였고, 이용 플랫폼으로는 유튜브 쇼츠가 93.4%로 가장 많이 꼽혔다.[^3][^4] 이 글에서 숏폼은 길이가 1분 안팎인 세로형 영상을 말한다.
 
@@ -99,7 +99,7 @@ date: 2026-12-12
 <p class="src">자료: 문화체육관광부·한국콘텐츠진흥원, 『2025 콘텐츠 이용행태 조사』(전국 10세 이상 6,554명, 면접 조사). 복수 응답이다. 막대 길이는 100%를 끝으로 한다.[^3][^4]</p>
 </figure>
 
-다른 조사도 같은 순서를 보인다. 컨슈머인사이트가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다. 한국에서 밈이 퍼지는 길은 연령에 따라 달라진다.
+다른 조사도 같은 순서를 보인다. 컨슈머인사이트가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다.
 
 이용자가 숏폼을 보는 이유는 짧아서 부담이 없다는 응답이 76.0%로 가장 많았고, 재미있는 부분만 보려고(51.4%), 추천 알고리즘 때문(47.0%)이 뒤를 이었다.[^4] 응답자의 거의 절반이 알고리즘을 이유로 들었으니, 이용자가 피드가 가져다주는 것을 보는 방식에 익숙해졌다고 읽을 수 있다.
 
@@ -113,13 +113,13 @@ date: 2026-12-12
 <p class="src">자료: 문화체육관광부·한국콘텐츠진흥원, 『2025 콘텐츠 이용행태 조사』. 상위 세 응답만 실었다. 막대 길이는 100%를 끝으로 한다.[^4]</p>
 </figure>
 
-즐겨 보는 숏폼의 종류도 밈의 성격을 알려 준다. 예능·오락 편집본이 62.1%로 가장 많았고, 드라마 편집본(38.1%), 생활·정보(36.9%), 뉴스·시사(31.8%), 영화 편집본(29.3%)이 뒤따랐다.[^4] 상위 두 항목과 다섯째 항목이 모두 이미 있는 방송과 영화를 잘라 다시 엮은 영상이다. 한국의 숏폼에서는 새로 찍은 영상만큼이나 원본에서 떼어 낸 장면이 밈의 재료로 돈다.
+즐겨 보는 숏폼은 예능·오락 편집본이 62.1%로 가장 많았고, 드라마 편집본(38.1%), 생활·정보(36.9%), 뉴스·시사(31.8%), 영화 편집본(29.3%)이 뒤따랐다.[^4] 상위 두 항목과 다섯째 항목이 모두 이미 있는 방송과 영화를 잘라 다시 엮은 영상이다. 한국의 숏폼에서는 새로 찍은 영상만큼이나 원본에서 떼어 낸 장면이 밈의 재료로 돈다.
 
 쇼핑 링크를 눌러 본 숏폼 이용자는 33.3%였고, 그중 31.4%가 실제로 샀다.[^4] 숏폼은 구매 통로로도 쓰인다. 원작 시청으로 이어지는 정도는 이보다 낮다. 콘진원이 정리한 자료에서 원작 콘텐츠 시청으로 이어진 비율은 11.3%에 그쳤다.[^3]
 
 ### 2. 해외
 
-해외 자료도 같은 방향이다. 로이터연구소의 2025년 보고서에서 소셜 영상으로 뉴스를 보는 비율은 2020년 52%에서 2025년 65%로 올랐고, 어떤 형태든 영상으로 뉴스를 본다는 비율은 67%에서 75%로 올랐다.[^2] 2026년 보고서는 뉴스에 쓰는 플랫폼으로 페이스북 43%, 유튜브 34%, 인스타그램 26%, 틱톡 20%를 꼽았다. 틱톡의 뉴스 이용은 미국 10%, 영국 7%인 반면 태국과 케냐에서는 절반을 넘었다.[^1] 같은 틱톡이라도 나라마다 쓰이는 자리가 이만큼 다르다.
+해외 자료도 같은 방향이다. 로이터연구소의 2025년 보고서에서 소셜 영상으로 뉴스를 보는 비율은 2020년 52%에서 2025년 65%로 올랐고, 어떤 형태든 영상으로 뉴스를 본다는 비율은 67%에서 75%로 올랐다.[^2] 2026년 보고서는 뉴스에 쓰는 플랫폼으로 페이스북 43%, 유튜브 34%, 인스타그램 26%, 틱톡 20%를 꼽았다. 틱톡의 뉴스 이용은 미국 10%, 영국 7%인 반면 태국과 케냐에서는 절반을 넘었다.[^1]
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 영상으로 뉴스를 매주 보는 비율, 2020년과 2025년 (48개 시장 평균, %)</figcaption>
@@ -149,9 +149,9 @@ date: 2026-12-12
 <p class="src">자료: 퓨리서치센터, 미국 13~17세 1,458명 조사(2025. 9. 25.~10. 9.). 유튜브는 원문이 '4분의 3 안팎', '5분의 1쯤'으로만 적어 근삿값(≈)으로 실었다. 막대 길이는 100%를 끝으로 한다.[^23]</p>
 </figure>
 
-유튜브는 2025년 6월 칸 라이언즈에서 쇼츠가 하루 평균 2,000억 회 넘게 재생된다고 밝혔다. 유튜브는 쇼츠 피드에 노출된 것을 모두 조회로 센다고 보도되었으므로, 이 숫자는 다른 플랫폼의 조회수와 같은 잣대가 아니다.[^24] 그래도 한 플랫폼의 한 형식이 하루에 이만한 노출을 만든다는 규모는 알려 준다.
+유튜브는 2025년 6월 칸 라이언즈에서 쇼츠가 하루 평균 2,000억 회 넘게 재생된다고 밝혔다. 유튜브는 쇼츠 피드에 노출된 것을 모두 조회로 센다고 보도되었으므로, 이 숫자는 다른 플랫폼의 조회수와 같은 잣대가 아니다.[^24] 그래도 한 플랫폼의 한 형식이 하루에 만드는 노출의 규모는 가늠할 수 있다.
 
-이 자료들을 이어 보면 숏폼의 유통이 두 겹으로 짜여 있다는 점이 드러난다. 한 겹에서는 이용 시간이 가장 긴 소수의 플랫폼이 추천으로 영상을 나누어 준다. 다른 겹에서는 나라와 연령에 따라 쓰는 플랫폼이 갈린다. 같은 밈이 한국의 성인에게는 쇼츠로, 한국의 청소년에게는 릴스로 닿고, 미국 10대에게는 틱톡과 유튜브로 닿는다. 어느 플랫폼의 추천 방식이 바뀌느냐에 따라 영향받는 세대가 달라지는 구조다. 뒤에서 보는 규제가 플랫폼별로 갈리는 까닭도 여기서 나온다.
+이 자료들을 이어 보면 숏폼의 유통은 두 겹으로 짜여 있다. 한 겹에서는 이용 시간이 가장 긴 소수의 플랫폼이 추천으로 영상을 나누어 준다. 다른 겹에서는 나라와 연령에 따라 쓰는 플랫폼이 갈린다. 같은 밈이 한국의 성인에게는 쇼츠로, 한국의 청소년에게는 릴스로 닿고, 미국 10대에게는 틱톡과 유튜브로 닿는다. 어느 플랫폼의 추천 방식이 바뀌느냐에 따라 영향받는 세대가 달라지는 구조다. 뒤에서 보는 규제가 플랫폼별로 갈리는 까닭도 여기서 나온다.
 
 ## Ⅳ. 유통 구조
 
@@ -165,7 +165,7 @@ Boeker와 Urman은 2022년 감사 연구에서 접속 언어와 위치, 팔로�
 
 Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖의 발견을 함께 엮은 데 있다고 보았다.[^25] 피드가 이용자가 좋아할 것을 맞히면서 가끔 빗나가게 한다는 말이다. 필자의 해석으로는 이 빗나감이 밈의 입구가 된다. 이용자는 찾아본 적 없는 영상을 우연히 만나고, 그 영상의 형식을 따라 하는 쪽으로 넘어갈 수 있다.
 
-피드가 이용자의 선택을 거의 대신한다는 사실은 정치 콘텐츠에서 드러났다. Ibrahim 등은 2026년 『네이처(Nature)』 논문에서 2024년 미국 대선 기간 27주 동안 틱톡에서 민주당 또는 공화당 영상을 먼저 본 가짜 계정으로 323번의 감사 실험을 하고 28만 건이 넘는 추천을 모았다. 공화당 쪽으로 시작한 계정은 같은 쪽 콘텐츠를 민주당 쪽 계정보다 약 11.5% 더 받았고, 민주당 쪽 계정은 상대 당 쪽 콘텐츠에 약 7.5% 더 노출되었다.[^12] 연구진은 '포유' 피드가 거의 전적으로 알고리즘 추천으로 채워져 이용자가 개입할 여지가 좁다는 점에서 틱톡을 실험 대상으로 골랐다. 밈 같은 정치 밖의 콘텐츠도 같은 추천 구조를 지난다.
+정치 콘텐츠를 보면 피드가 이용자의 선택을 거의 대신한다. Ibrahim 등은 2026년 『네이처(Nature)』 논문에서 2024년 미국 대선 기간 27주 동안 틱톡에서 민주당 또는 공화당 영상을 먼저 본 가짜 계정으로 323번의 감사 실험을 하고 28만 건이 넘는 추천을 모았다. 공화당 쪽으로 시작한 계정은 같은 쪽 콘텐츠를 민주당 쪽 계정보다 약 11.5% 더 받았고, 민주당 쪽 계정은 상대 당 쪽 콘텐츠에 약 7.5% 더 노출되었다.[^12] 연구진은 '포유' 피드가 거의 전적으로 알고리즘 추천으로 채워져 이용자가 개입할 여지가 좁다는 점에서 틱톡을 실험 대상으로 골랐다. 밈 같은 정치 밖의 콘텐츠도 같은 추천 구조를 지난다.
 
 ### 2. 모방을 쉽게 만드는 설계
 
@@ -200,7 +200,7 @@ Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖
 
 한국의 숏폼에서는 이미 있는 방송과 영화를 잘라 다시 엮은 영상이 많다. 앞서 본 대로 예능·오락 편집본이 62.1%, 드라마 편집본이 38.1%였다.[^4] 이런 재가공 영상이 원본과 어떤 관계인지를 다룬 연구가 두 편 있다.
 
-Lee와 Kim은 2025년 논문에서 원본과 재가공 영상을 모두 본 경험이 있는 이용자를 조사했다. 재가공 영상이 원본을 대체하거나 보완한다는 인식, 비용 면의 이점, 주변 사람들의 규범이 원본을 거부하려는 의도에 유의하게 영향을 주었고, 설명력이 가장 큰 변수는 집단 규범이었다.[^33] Baek과 Kim은 2026년 연구에서 재가공형 숏폼 드라마에 만족할수록 본편을 보려는 의향이 달라진다고 보고하며 두 콘텐츠를 서로 보완해 쓸 가능성을 짚었다.[^34] 두 연구는 대상과 문항이 달라 결과를 곧바로 견줄 수 없다. 다만 재가공이 원본을 밀어낼 수도, 본편으로 끌어올 수도 있다는 점을 함께 알려 준다.
+Lee와 Kim은 2025년 논문에서 원본과 재가공 영상을 모두 본 경험이 있는 이용자를 조사했다. 재가공 영상이 원본을 대체하거나 보완한다는 인식, 비용 면의 이점, 주변 사람들의 규범이 원본을 거부하려는 의도에 유의하게 영향을 주었고, 설명력이 가장 큰 변수는 집단 규범이었다.[^33] Baek과 Kim은 2026년 연구에서 재가공형 숏폼 드라마에 만족할수록 본편을 보려는 의향이 달라진다고 보고하며 두 콘텐츠를 서로 보완해 쓸 가능성을 짚었다.[^34] 두 연구는 대상과 문항이 달라 결과를 곧바로 견줄 수 없다. 두 연구를 함께 보면 재가공은 원본을 밀어낼 수도, 본편으로 끌어올 수도 있다.
 
 ## Ⅴ. 밈의 수명
 
@@ -212,7 +212,7 @@ Weng 등은 2012년 『사이언티픽 리포트(Scientific Reports)』 논문�
 
 Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 여러 영역의 수십 년치 자료를 모아, 문화 항목이 집단의 주의를 받는 곡선이 가팔라지고 기간은 짧아졌다는 것을 보였다. 모형은 콘텐츠의 생산과 소비가 늘어 주의가 더 빨리 소진되기 때문이라고 설명했다.[^14] Ford 등은 2023년 레딧의 밈을 생태계에 견주어 분석했다. 밈의 개체 수는 10년 동안 전체 콘텐츠 생산량과 거의 같은 비율로 늘었고, 밈의 다양성은 공동체 수준에서 조금 줄었으며, 밈의 평균 수명은 크게 짧아졌다. 연구진은 이를 한정된 주의를 두고 벌어지는 경쟁이 심해진 증거로 읽었다.[^15] Coscia는 이보다 앞서 2013년 밈 사이트 퀵밈(Quickmeme)의 수백 개 밈과 수천 개 구현 자료로 밈이 성공하는 데 영향을 주는 특성을 통계로 서술했다.[^35]
 
-앞의 두 연구를 이으면 한 줄이 그려진다. 콘텐츠가 늘수록 주의는 빨리 소진되고, 밈은 난립하다 일찍 사라진다. 숏폼은 올리는 문턱이 낮고 피드가 끊임없이 새것을 내보내므로, 이 압력이 가장 세게 걸리는 곳이라고 짐작할 수 있다. 다만 이 연구들은 틱톡의 소리 한 건이나 챌린지 하나의 수명을 직접 재지 않았다. 숏폼에서 밈의 수명이 얼마나 줄었는지는 같은 방법을 틱톡 자료에 적용한 연구가 나와야 숫자로 말할 수 있다.
+앞의 두 연구를 이으면 이렇게 된다. 콘텐츠가 늘수록 주의는 빨리 소진되고, 밈은 난립하다 일찍 사라진다. 숏폼은 올리는 문턱이 낮고 피드가 끊임없이 새것을 내보내므로, 이 압력이 가장 세게 걸리는 곳이라고 짐작할 수 있다. 다만 이 연구들은 틱톡의 소리 한 건이나 챌린지 하나의 수명을 직접 재지 않았다. 숏폼에서 밈의 수명이 얼마나 줄었는지는 같은 방법을 틱톡 자료에 적용한 연구가 나와야 숫자로 말할 수 있다.
 
 숏폼 피드의 구조는 이 가정과 닮았다. 화면에는 한 번에 영상 한 편이 뜨고, 넘기면 다음 영상이 오며, 이용자가 하루에 쓸 수 있는 시간은 정해져 있다. 새로 올라온 영상은 그 시간을 두고 앞서 퍼진 영상과 다툰다. 이 조건에서는 밈이 하나 터질 때마다 다른 밈이 밀려난다.
 
@@ -251,7 +251,7 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 ### 1. 상위 10% 곡이 틱톡 영상 제작의 96%를 차지한다
 
-숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다. 소리가 곧 밈의 틀이 되는 곳이다.[^9]
+숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다.[^9]
 
 Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아 두 플랫폼의 인기곡이 어떻게 다른지, 서로에게 어떤 영향을 주는지 분석했다. 메이저 음반사의 비중과 장르, 콘텐츠 특성이 두 플랫폼의 인기곡에서 뚜렷이 달랐고, 스포티파이의 인기가 틱톡보다 앞설 수 있다는 증거도 일부 있었다.[^43] 틱톡에서 뜬 곡이 스포티파이로 간다는 통념과 순서가 거꾸로인 경우가 있다는 뜻이다.
 
@@ -272,7 +272,7 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 
 한국에서는 틱톡과 음악 앱을 직접 잇는 장치가 있다. 2024년 11월 보도에 따르면 틱톡은 매주 인기 음원 30곡을 멜론DJ 서비스의 틱톡 계정으로 '틱톡 주간차트' 플레이리스트에 올리고, 멜론과 제휴해 틱톡에서 찾은 노래를 멜론 앱에 저장하는 기능을 도입했다. 그해 10월 넷째 주 주간차트 1위는 블랙핑크 로제의 「APT.」였고, 마리탱의 「가장 예쁜 별을 너에게」는 숏폼 200만 개 이상에, 오데타리(Odetari)의 「KEEP UP」은 140만 개 이상에 쓰였다.[^45] 「APT.」는 틱톡의 '2025 올해의 음악'에서 국내 1위, 글로벌 6위에 올랐다고 소속사가 밝혔다.[^46]
 
-이런 사례는 한국에서 숏폼의 유행과 음원 소비가 닿는 경로가 제도처럼 갖춰졌음을 보여 준다. 콘진원의 11.3%는 영상 콘텐츠의 원작 시청에 대한 값이어서 음원에 그대로 대입할 수 없다. 음원에서는 Winkler 등의 결과처럼 틱톡 노출이 스트리밍 수요를 지탱한다는 증거가 있고, 그 효과는 바이럴 곡에 몰려 있다.
+이런 사례로 보면 한국에서는 숏폼의 유행과 음원 소비가 닿는 경로가 제도처럼 갖춰져 있다. 콘진원의 11.3%는 영상 콘텐츠의 원작 시청에 대한 값이어서 음원에 그대로 대입할 수 없다. 음원에서는 Winkler 등의 결과처럼 틱톡 노출이 스트리밍 수요를 지탱한다는 증거가 있고, 그 효과는 바이럴 곡에 몰려 있다.
 
 ### 3. 상품으로의 전이
 
@@ -282,7 +282,7 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 
 ### 1. 올해의 단어가 브레인 롯에서 슬롭으로 옮겨 갔다
 
-옥스퍼드가 2024년 '브레인 롯'을 고르고 이듬해 메리엄웹스터가 '슬롭'을 골랐다는 사실은 위에서 보았다. 메리엄웹스터는 슬롭을 AI로 대량 생산하는 저품질 디지털 콘텐츠로 정의하고, 한 해 동안 쏟아진 터무니없는 영상과 쓸모없는 AI 글을 이유로 들었다. 두려움보다 조롱의 어조로 AI를 대하는 말이라고도 설명했다.[^6] 어휘의 변화는 이용자의 감각이 달라졌다는 뜻이고, 이 감각은 수치로도 나타났다.
+옥스퍼드가 2024년 '브레인 롯'을 고르고 이듬해 메리엄웹스터가 '슬롭'을 골랐다는 사실은 위에서 보았다. 메리엄웹스터는 슬롭을 AI로 대량 생산하는 저품질 디지털 콘텐츠로 정의하고, 한 해 동안 쏟아진 터무니없는 영상과 쓸모없는 AI 글을 이유로 들었다. 두려움보다 조롱의 어조로 AI를 대하는 말이라고도 설명했다.[^6]
 
 ### 2. 규모
 
@@ -297,7 +297,7 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 <p class="src">자료: 카피잉 분석(2025. 10. 자료), 데일리 닷 보도. 두 범주가 겹치는지는 보도에 나와 있지 않다. 막대 길이는 100%를 끝으로 한다.[^47]</p>
 </figure>
 
-500개 표본은 새 계정 하나가 받은 추천이어서 이용자 전체의 노출 비율로 읽을 수 없다. 채널 조사는 인기 채널 목록 안에서 AI 슬롭으로 분류된 채널의 규모를 보여 준다. 한국 채널의 조회수가 큰 나라로 꼽혔다는 점은 한국 이용자에게 같은 채널이 얼마나 노출되는지 따로 살펴야 할 이유가 된다.
+500개 표본은 새 계정 하나가 받은 추천이어서 이용자 전체의 노출 비율로 읽을 수 없다. 채널 조사로는 인기 채널 목록 안에서 AI 슬롭으로 분류된 채널의 규모를 알 수 있다. 한국 채널의 조회수가 큰 나라로 꼽혔다는 점은 한국 이용자에게 같은 채널이 얼마나 노출되는지 따로 살펴야 할 이유가 된다.
 
 ### 3. 정치와 밈
 
@@ -319,7 +319,7 @@ OpenAI가 지브리풍 유행 직후 생존 작가의 화풍을 요청하면 거
 
 AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱톡 이용자 인터뷰에서 AI가 콘텐츠 제작과 네트워킹을 돕는다고 보았다.[^32] AI가 영상을 직접 만들면 모방의 대상은 사람의 몸짓에서 모델이 내놓는 장면으로 옮겨 간다. 같은 틀을 따라 찍는 일이 같은 요청문을 따라 입력하는 일로 바뀌는 것이다. 지브리풍 변환이 그랬다.
 
-찾는 쪽에서도 변화가 시작되었다. 로이터연구소의 2026년 보고서에서 AI 챗봇으로 뉴스를 매주 본다는 사람은 10%로 전해의 7%에서 늘었고, 35세 미만에서는 16%였다. 한국은 14%로 1년 사이 두 배가 된 시장으로 꼽혔다. 챗봇 답변을 믿는다는 사람은 20%에 그쳤으며, 온라인에서 무엇이 진짜이고 가짜인지 걱정한다는 응답은 62%로 4%포인트 늘었다.[^1] 피드가 아닌 질문창이 정보를 건네는 길이 열리고 있고, 그 길을 믿는 정도는 아직 낮다.
+찾는 쪽에서도 변화가 시작되었다. 로이터연구소의 2026년 보고서에서 AI 챗봇으로 뉴스를 매주 본다는 사람은 10%로 전해의 7%에서 늘었고, 35세 미만에서는 16%였다. 한국은 14%로 1년 사이 두 배가 된 시장으로 꼽혔다. 챗봇 답변을 믿는다는 사람은 20%에 그쳤으며, 온라인에서 무엇이 진짜이고 가짜인지 걱정한다는 응답은 62%로 4%포인트 늘었다.[^1]
 
 ## Ⅷ. 최근 쟁점
 
@@ -344,7 +344,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 ### 2. 알고리즘을 누가 쥐는가
 
-2026년 1월 23일 틱톡이 발표한 미국 합작법인은 미국과 해외 투자자들이 지분 80.1%를, 바이트댄스가 19.9%를 갖는다. 추천 알고리즘은 미국 이용자 자료로만 다시 학습시키고 오라클의 클라우드 안에서 운영한다.[^41] 재학습 이후 미국 앱의 추천은 다른 자료에 기대게 된다. 이 변화가 밈이 퍼지는 모양에 미칠 영향은 아직 측정되지 않았다. 추천의 입력이 노출의 차이로 이어진다는 감사 연구의 결과를 감안하면, 재학습 이후의 추천을 같은 방법으로 감사하는 일이 연구 과제로 남는다.
+2026년 1월 23일 틱톡이 발표한 미국 합작법인은 미국과 해외 투자자들이 지분 80.1%를, 바이트댄스가 19.9%를 갖는다. 추천 알고리즘은 미국 이용자 자료로만 다시 학습시키고 오라클의 클라우드 안에서 운영한다.[^41] 재학습 이후 미국 앱의 추천은 다른 자료에 기대게 된다. 이 변화가 밈이 퍼지는 모양에 미칠 영향은 아직 측정되지 않았다. 추천의 입력이 노출의 차이로 이어진다는 감사 연구의 결과를 감안하면, 지켜볼 일은 재학습 이후의 추천을 같은 방법으로 감사하는 것이다.
 
 ### 3. 한국의 청소년 소셜미디어 규제 논의
 
@@ -362,7 +362,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 ### 5. 저작권과 재가공
 
-재가공 숏폼은 원본의 권리자와 부딪친다. Lee와 Kim의 연구는 재가공 영상이 원본을 무단으로 쓰면서 저작권 침해 같은 법적 문제를 낳기도 한다는 점을 출발점으로 삼았다.[^33] 한국에서 예능·오락 편집본이 숏폼 종류 가운데 가장 많이 시청된다는 점은 앞서 보았다. 챌린지의 소리와 편집본의 장면은 대개 누군가의 저작물이다. 밈의 재료가 되는 소리와 장면의 권리를 둘러싼 협상이 계속된다는 것을, UMG가 틱톡에서 음원을 뺀 일이 보여 주었다.[^44] Chung은 한국 숏폼 산업의 지속 가능성을 가로막는 문제로 수익의 불안정, 콘텐츠 품질 관리, 저작권과 윤리의 위험을 들고, 이를 풀 길로 여러 이해관계자가 함께하는 거버넌스와 투명한 알고리즘, 공정한 수익 배분 틀, 규제의 틀을 제시했다.[^17]
+재가공 숏폼은 원본의 권리자와 부딪친다. Lee와 Kim의 연구는 재가공 영상이 원본을 무단으로 쓰면서 저작권 침해 같은 법적 문제를 낳기도 한다는 점을 출발점으로 삼았다.[^33] 한국에서 예능·오락 편집본이 숏폼 종류 가운데 가장 많이 시청된다는 점은 앞서 보았다. 챌린지의 소리와 편집본의 장면은 대개 누군가의 저작물이다. UMG가 틱톡에서 음원을 뺀 일은 밈의 재료가 되는 소리와 장면의 권리를 둘러싼 협상이 계속된다는 사례다.[^44] Chung은 한국 숏폼 산업의 지속 가능성을 가로막는 문제로 수익의 불안정, 콘텐츠 품질 관리, 저작권과 윤리의 위험을 들고, 이를 풀 길로 여러 이해관계자가 함께하는 거버넌스와 투명한 알고리즘, 공정한 수익 배분 틀, 규제의 틀을 제시했다.[^17]
 
 ## Ⅸ. 전망
 
@@ -372,7 +372,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 둘째, 한국의 추천 기본값이 바뀔 수 있다. 청소년 계정에 맞춤형 추천과 무한 스크롤을 기본으로 제공하지 않는 안이 입법되면, 이 연령대에서 밈이 퍼지는 길이 추천에서 검색과 지인 공유로 옮겨 갈 수 있다. 밈은 같은 형식을 많은 사람이 동시에 보아야 크게 퍼지는데, 개인화가 줄면 같은 영상을 한꺼번에 보는 일이 늘 수도 줄 수도 있다. 이 방향은 정해진 것이 없고, 입법 결과가 나와야 판단할 수 있다. 국회가 계류 중인 9건을 병합 심사한 결과와 방미통위가 내년 상반기까지 내놓을 대응 방안이 첫 확인 지점이다.
 
-셋째, 음원으로의 전이는 소수의 곡에 계속 몰릴 가능성이 크다. 상위 10% 곡이 영상 제작의 96%를 차지하는 쏠림이 있고,[^44] 이 쏠림이 플랫폼 설계에서 나온 것이라면 설계가 바뀌지 않는 한 유지된다. 한국 곡을 대상으로 같은 분석을 해 보는 일이 남아 있다.
+셋째, 음원으로의 전이는 소수의 곡에 계속 몰릴 가능성이 크다. 상위 10% 곡이 영상 제작의 96%를 차지하는 쏠림이 있고,[^44] 이 쏠림이 플랫폼 설계에서 나온 것이라면 설계가 바뀌지 않는 한 유지된다. 지켜볼 지표는 한국 곡을 대상으로 한 같은 분석이다.
 
 넷째, 표시와 선택권이 쟁점이 된다. 틱톡이 AI 노출을 줄이는 조절 기능을 넣고 유럽 규제기관이 설계를 겨냥하는 흐름은 이용자에게 무엇이 어떤 이유로 보이는지를 알려 주는 쪽으로 이어진다. 이용자가 자기 피드를 조정할 수 있게 되면 밈의 확산 모양도 이용자 설정에 따라 갈라질 것이다. 집행위의 최종 결정과 틱톡 미국 합작법인의 재학습 이후 추천을 따로 살피는 감사가 이 방향을 확인할 자료가 된다.
 
@@ -380,7 +380,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 구조를 여섯 대목으로 나누어 읽었다. 추천은 이용자의 행동에 반응하면서도 낯선 영상을 일부러 섞는다. 설계는 같은 소리와 형식으로 따라 하기 쉽게 만들고, 따라 한 영상들이 모여 밈이 된다. 한국에서는 방송과 영화의 편집본이 큰 몫을 차지하며, 그 시청이 원작으로 이어지는 비율은 11.3%다. 밈의 수명은 한정된 주의를 두고 벌이는 경쟁 때문에 짧아지는 쪽으로 연구들이 가리키고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠려 있다.
 
-2025~2026년에는 두 가지가 겹쳤다. AI가 밈의 생산 비용을 없애면서 슬롭이라는 말이 올해의 단어가 되었고, 각국이 추천 시스템과 무한 스크롤을 규제 대상으로 올려놓았다. 한국의 입법 논의는 2026년 12월 현재 국회에 9건이 계류한 단계다. 이 글의 한계는 틱톡 안에서 밈의 수명을 직접 잰 연구가 아직 드물다는 점이다. 한국 이용자를 대상으로 추천의 작동을 감사한 연구와 숏폼 밈의 수명 측정이 다음 과제다.
+2025~2026년에는 두 가지가 겹쳤다. AI가 밈의 생산 비용을 없애면서 슬롭이라는 말이 올해의 단어가 되었고, 각국이 추천 시스템과 무한 스크롤을 규제 대상으로 올려놓았다. 한국의 입법 논의는 2026년 12월 현재 국회에 9건이 계류한 단계다. 이 글의 한계는 틱톡 안에서 밈의 수명을 직접 잰 연구가 아직 드물다는 점이다.
 
 ## 참고문헌
 
@@ -446,7 +446,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 ### 1. The problem
 
-In June 2026 the Reuters Institute for the Study of Journalism (hereafter the Reuters Institute) published its *Digital News Report 2026*, and for the first time social media and video networks became the largest online gateway to news. Across 48 markets and 97,520 respondents, 54% used them for news, ahead of news sites and apps at 51%. Television stood at 52%.[^1] Seventy-seven percent watched online news video every week. The institute's 2025 report had already shown that the share watching news in social video each week rose from 52% in 2020 to 65% in 2025.[^2] Short vertical video now carries the news as well.
+In June 2026 the Reuters Institute for the Study of Journalism (hereafter the Reuters Institute) published its *Digital News Report 2026*, and for the first time social media and video networks became the largest online gateway to news. Across 48 markets and 97,520 respondents, 54% used them for news, ahead of news sites and apps at 51%. Television stood at 52%.[^1] Seventy-seven percent watched online news video every week. The institute's 2025 report had already shown that the share watching news in social video each week rose from 52% in 2020 to 65% in 2025.[^2]
 
 Korea follows the same line. In the *2025 Content Usage Survey* of the Ministry of Culture, Sports and Tourism and the Korea Creative Content Agency (hereafter KOCCA), which interviewed 6,554 people aged 10 and over, 58.6% said they watched short-form video, and YouTube Shorts was the platform named most often, at 93.4%.[^3][^4] In this article short-form video means vertical video of about a minute or less.
 
@@ -519,7 +519,7 @@ In the KOCCA survey, YouTube Shorts is the platform short-form users reach for m
 <p class="src">Source: Ministry of Culture, Sports and Tourism and KOCCA, 2025 Content Usage Survey (6,554 people aged 10 and over, interviews). Multiple answers allowed. Bars end at 100%.[^3][^4]</p>
 </figure>
 
-Other surveys show the same order. In Consumer Insight's first-half 2025 survey of 3,151 people aged 14 and over, the platforms people mainly used for short-form video were YouTube Shorts at 75%, Instagram Reels at 43%, TikTok at 20% and Naver Clip at 17%, with up to three choices allowed. People who started short-form video watched 21 minutes on average at a sitting.[^21] Among teenagers the order changes. The Korea Press Foundation, commissioning Gallup Korea, surveyed 2,674 students from fourth grade to twelfth between June and September 2025. They watched online video 200.6 minutes a day, and the platform they used most was Instagram Reels at 37.2%, then YouTube at 35.8%, YouTube Shorts at 16.5% and TikTok at 8.0%.[^22] The two surveys differ in sample and wording and cannot be compared directly. Still, Shorts is named most by adults, Reels by teenagers, and TikTok's share is small in both. The route by which memes spread in Korea differs by age.
+Other surveys show the same order. In Consumer Insight's first-half 2025 survey of 3,151 people aged 14 and over, the platforms people mainly used for short-form video were YouTube Shorts at 75%, Instagram Reels at 43%, TikTok at 20% and Naver Clip at 17%, with up to three choices allowed. People who started short-form video watched 21 minutes on average at a sitting.[^21] Among teenagers the order changes. The Korea Press Foundation, commissioning Gallup Korea, surveyed 2,674 students from fourth grade to twelfth between June and September 2025. They watched online video 200.6 minutes a day, and the platform they used most was Instagram Reels at 37.2%, then YouTube at 35.8%, YouTube Shorts at 16.5% and TikTok at 8.0%.[^22] The two surveys differ in sample and wording and cannot be compared directly. Still, Shorts is named most by adults, Reels by teenagers, and TikTok's share is small in both.
 
 Users said they watch short-form video because it is short enough to be no burden (76.0%), to see only the fun parts (51.4%), and because of the recommendation algorithm (47.0%).[^4] That nearly half name the algorithm deserves notice. It suggests that users have grown used to watching what the feed brings them.
 
@@ -533,13 +533,13 @@ Users said they watch short-form video because it is short enough to be no burde
 <p class="src">Source: Ministry of Culture, Sports and Tourism and KOCCA, 2025 Content Usage Survey. The top three answers only. Bars end at 100%.[^4]</p>
 </figure>
 
-The kinds of short-form video people watch also say something about memes. Edited cuts of variety shows came first at 62.1%, followed by drama cuts (38.1%), life and information (36.9%), news and current affairs (31.8%) and film cuts (29.3%).[^4] The first, second and fifth items are all clips cut from existing broadcasts and films and put back together. In Korea, scenes lifted from the original circulate as raw material for memes almost as much as newly filmed video does.
+Edited cuts of variety shows came first at 62.1%, followed by drama cuts (38.1%), life and information (36.9%), news and current affairs (31.8%) and film cuts (29.3%).[^4] The first, second and fifth items are all clips cut from existing broadcasts and films and put back together. In Korea, scenes lifted from the original circulate as raw material for memes almost as much as newly filmed video does.
 
 Of short-form users, 33.3% opened a shopping link in a video, and 31.4% of them bought.[^4] That shows short video also works as a channel to purchase. Continuing to the original is rarer. In material KOCCA compiled, the share that went on to watch the original content was only 11.3%.[^3]
 
 ### 2. Abroad
 
-Overseas data point the same way. In the Reuters Institute's 2025 report the share watching news in social video each week rose from 52% in 2020 to 65% in 2025, and the share watching news in video of any kind rose from 67% to 75%.[^2] The 2026 report listed the platforms used for news as Facebook 43%, YouTube 34%, Instagram 26% and TikTok 20%. TikTok's use for news was 10% in the US and 7% in the UK, while in Thailand and Kenya it passed half.[^1] The same app takes a very different place in different countries. Set beside the Korean ranking, the format is shared but the central platform varies from country to country.
+Overseas data point the same way. In the Reuters Institute's 2025 report the share watching news in social video each week rose from 52% in 2020 to 65% in 2025, and the share watching news in video of any kind rose from 67% to 75%.[^2] The 2026 report listed the platforms used for news as Facebook 43%, YouTube 34%, Instagram 26% and TikTok 20%. TikTok's use for news was 10% in the US and 7% in the UK, while in Thailand and Kenya it passed half.[^1] Set beside the Korean ranking, the format is shared but the central platform varies from country to country.
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Share watching news video each week, 2020 and 2025 (average of 48 markets, %)</figcaption>
@@ -571,7 +571,7 @@ Teenagers use these apps more often still. The Pew Research Center asked 1,458 U
 
 At the Cannes Lions festival in June 2025 YouTube said Shorts averages more than 200 billion views a day. YouTube reportedly counts every Shorts feed impression as a view, so the number is not measured the same way as views on other platforms.[^24] It still gives a sense of the exposure one format on one platform produces in a day.
 
-Taken together, these figures show that short-form circulation has two layers. In one, a few platforms with the longest time spent distribute videos by recommendation. In the other, the platform people use varies by country and age. The same meme reaches a Korean adult through Shorts, a Korean teenager through Reels, and a US teenager through TikTok and YouTube. Which platform changes its recommender decides which generation is affected, and the regulation discussed later splits along platform lines for that reason.
+Read together, these figures describe two layers of short-form circulation. In one, a few platforms with the longest time spent distribute videos by recommendation. In the other, the platform people use varies by country and age. The same meme reaches a Korean adult through Shorts, a Korean teenager through Reels, and a US teenager through TikTok and YouTube. Which platform changes its recommender decides which generation is affected, and the regulation discussed later splits along platform lines for that reason.
 
 ## IV. How circulation is built
 
@@ -585,7 +585,7 @@ In a 2022 audit, Maximilian Boeker and Aleksandra Urman showed that the access l
 
 Julia Salles argued in 2025 that TikTok's success lies in joining predictive accuracy with serendipitous discovery.[^25] A feed guesses what a user will like and misses on purpose now and then. In my reading, the miss is an entry point for memes. Users meet a video they never looked for and may move on to copying its form.
 
-How far the feed stands in for the user's choice showed up in political content. In a 2026 paper in *Nature*, Hazem Ibrahim and colleagues ran 323 audit experiments on TikTok with fake accounts that first watched Democratic or Republican videos during 27 weeks of the 2024 US campaign and gathered more than 280,000 recommendations. Accounts seeded with Republican content received about 11.5% more co-partisan content than Democratic-seeded accounts, and Democratic-seeded accounts saw about 7.5% more cross-partisan content.[^12] The authors chose TikTok because its For You feed is filled almost entirely by algorithmic recommendation, leaving users little room to intervene. Non-political content such as memes passes through the same recommender.
+In political content, the feed nearly stands in for the user's choice. In a 2026 paper in *Nature*, Hazem Ibrahim and colleagues ran 323 audit experiments on TikTok with fake accounts that first watched Democratic or Republican videos during 27 weeks of the 2024 US campaign and gathered more than 280,000 recommendations. Accounts seeded with Republican content received about 11.5% more co-partisan content than Democratic-seeded accounts, and Democratic-seeded accounts saw about 7.5% more cross-partisan content.[^12] The authors chose TikTok because its For You feed is filled almost entirely by algorithmic recommendation, leaving users little room to intervene. Non-political content such as memes passes through the same recommender.
 
 ### 2. Design that makes copying easy
 
@@ -634,7 +634,7 @@ The structure of a short-form feed resembles this assumption. One video fills th
 
 Philipp Lorenz-Spreen and colleagues showed in 2019 in *Nature Communications*, using decades of data from many domains, that the rise in collective attention to cultural items has steepened and its duration has shortened. Their model attributes this to rising production and consumption, which exhaust attention faster.[^14] In 2023 Trenton Ford and colleagues analysed Reddit memes as an ecosystem. The number of memes over a decade scaled almost exactly with the total content created, meme diversity fell slightly at the community level, and the average meme lifespan decreased dramatically. They read this as evidence of fiercer competition for limited attention.[^15] Earlier, in 2013, Michele Coscia described statistically the traits that make a meme succeed, using hundreds of memes and thousands of their implementations from the Quickmeme site.[^35]
 
-Linking the last two studies gives one line: as content grows, attention is spent faster and memes multiply faster and vanish faster. Short-form video, with its low bar to posting and a feed that keeps serving new items, is presumably where this pressure is strongest. These studies did not, however, measure the lifespan of one TikTok sound or one challenge. How much meme lifespans in short video have shortened can be stated in numbers only when the same methods are applied to TikTok data.
+Linking the last two studies gives this: as content grows, attention is spent faster and memes multiply faster and vanish faster. Short-form video, with its low bar to posting and a feed that keeps serving new items, is presumably where this pressure is strongest. These studies did not, however, measure the lifespan of one TikTok sound or one challenge. How much meme lifespans in short video have shortened can be stated in numbers only when the same methods are applied to TikTok data.
 
 ### 2. Memes and events, 2024 to 2026
 
@@ -671,7 +671,7 @@ Variation changes how a life runs. The dictionary site listed "six-sendy" and "4
 
 ### 1. The top 10% of songs take 96% of TikTok creations
 
-Music is where short video's popularity most clearly moves into another market. As Harper notes, TikTok is a platform with music at the centre of its corporate promotion and its screen. When videos using the same sound pile up, the play of unnamed users lifts a song's recognition. She finds that among such collective creations, odd novelty pieces often gain great emotional resonance. The sound becomes the template of the meme.[^9]
+Music is where short video's popularity most clearly moves into another market. As Harper notes, TikTok is a platform with music at the centre of its corporate promotion and its screen. When videos using the same sound pile up, the play of unnamed users lifts a song's recognition. She finds that among such collective creations, odd novelty pieces often gain great emotional resonance.[^9]
 
 Na Ta and colleagues collected two years of daily hit-song charts from TikTok and Spotify and analysed how the hits differ and how each platform influences the other. Major-label share, genre and content features differed clearly between the hits of the two platforms, and there was some evidence that popularity on Spotify can precede popularity on TikTok.[^43] In some cases the order runs opposite to the common belief that a song rises on TikTok and then moves to Spotify.
 
@@ -702,7 +702,7 @@ What moves out of short video is not only songs. In the KOCCA survey above, 33.3
 
 ### 1. The word of the year moved from brain rot to slop
 
-Oxford picked "brain rot" in 2024 and Merriam-Webster picked "slop" the next year. Merriam-Webster defined slop as low-quality digital content produced in quantity with AI, citing the absurd videos and junk AI writing of the year, and said the word takes a mocking tone toward AI more than a fearful one.[^6] The shift in vocabulary shows that the public's sense of things has changed, and that sense appears in numbers too.
+Oxford picked "brain rot" in 2024 and Merriam-Webster picked "slop" the next year. Merriam-Webster defined slop as low-quality digital content produced in quantity with AI, citing the absurd videos and junk AI writing of the year, and said the word takes a mocking tone toward AI more than a fearful one.[^6]
 
 ### 2. Scale
 
@@ -717,7 +717,7 @@ Kapwing, an online video editing service, studied YouTube Shorts with data from 
 <p class="src">Source: Kapwing analysis (October 2025 data), as reported by the Daily Dot. The report does not say whether the two categories overlap. Bars end at 100%.[^47]</p>
 </figure>
 
-The 500-video sample is what a single new account was served, so it cannot be read as the exposure rate of all users. The channel survey shows the scale of channels classed as AI slop within lists of popular channels. That Korean channels rank high on views is a reason to examine how much of this reaches Korean viewers.
+The 500-video sample is what a single new account was served, so it cannot be read as the exposure rate of all users. The channel survey gives the scale of channels classed as AI slop within lists of popular channels. That Korean channels rank high on views is a reason to examine how much of this reaches Korean viewers.
 
 ### 3. Politics and memes
 
@@ -764,7 +764,7 @@ Australia banned accounts for under-16s from 10 December 2025. About a month aft
 
 ### 2. Who holds the algorithm
 
-In the TikTok US joint venture announced on 23 January 2026, US and global investors hold 80.1% and ByteDance 19.9%. The recommendation algorithm is to be retrained on US user data only and run inside Oracle's cloud.[^41] After retraining, the American app's recommendations will rest on different data. The effect on how memes spread has not been measured. Given audit findings that differences in recommender inputs become differences in exposure, auditing recommendation after retraining with the same methods remains a research task.
+In the TikTok US joint venture announced on 23 January 2026, US and global investors hold 80.1% and ByteDance 19.9%. The recommendation algorithm is to be retrained on US user data only and run inside Oracle's cloud.[^41] After retraining, the American app's recommendations will rest on different data. The effect on how memes spread has not been measured. Given audit findings that differences in recommender inputs become differences in exposure, what to watch is an audit of recommendation after retraining with the same methods.
 
 ### 3. Korea's debate on youth social media rules
 
@@ -782,7 +782,7 @@ Regulation needs a way to check how algorithms behave. In a 2026 paper Sara Sola
 
 ### 5. Copyright and re-editing
 
-Re-edited short-form video collides with the rights of the original's owner. Lee and Kim begin from the point that re-edits use originals without authorisation and can raise legal problems such as copyright infringement.[^33] Variety-show cuts are, as noted, the most watched kind of short-form video in Korea. The sounds of a challenge and the scenes of an edit usually belong to someone. UMG's removal of its music from TikTok showed that negotiation over rights to the sounds and scenes that serve as raw material for memes goes on.[^44] Chung names unstable revenue, quality control, and copyright and ethical risks as obstacles to the sustainability of Korean short-form content, and proposes governance among many stakeholders, transparent algorithms, a fair revenue-sharing framework and regulatory frameworks.[^17]
+Re-edited short-form video collides with the rights of the original's owner. Lee and Kim begin from the point that re-edits use originals without authorisation and can raise legal problems such as copyright infringement.[^33] Variety-show cuts are, as noted, the most watched kind of short-form video in Korea. The sounds of a challenge and the scenes of an edit usually belong to someone. UMG's removal of its music from TikTok is a case of continuing negotiation over rights to the sounds and scenes that serve as raw material for memes.[^44] Chung names unstable revenue, quality control, and copyright and ethical risks as obstacles to the sustainability of Korean short-form content, and proposes governance among many stakeholders, transparent algorithms, a fair revenue-sharing framework and regulatory frameworks.[^17]
 
 ## IX. Outlook
 
@@ -792,7 +792,7 @@ First, meme lifespans are likely to keep moving toward shorter spans. Studies fi
 
 Second, the default for recommendation in Korea may change. If the proposal not to provide personalised recommendation and infinite scroll by default on teen accounts becomes law, the route by which memes reach that age group may shift from recommendation to search and sharing among acquaintances. A meme grows when many people see the same format at the same time, and with less personalisation, seeing the same video together may become more or less common. The direction is not settled and depends on how the legislation ends. The first checkpoints are the merged review of the nine pending bills and the response the Media Commission will present by the first half of next year.
 
-Third, the move into music is likely to stay concentrated in a few songs. The top 10% of songs made 96% of video creations,[^44] and if that concentration comes from platform design, it holds as long as the design does. The same analysis on Korean songs remains to be done.
+Third, the move into music is likely to stay concentrated in a few songs. The top 10% of songs made 96% of video creations,[^44] and if that concentration comes from platform design, it holds as long as the design does. The indicator to watch is the same analysis on Korean songs.
 
 Fourth, labelling and user choice will be at issue. TikTok's control for reducing AI content, and European regulators aiming at design, lead toward telling users what they see and why. Once users can adjust their own feeds, the shape of meme spread may divide by user setting. The Commission's final decision and audits of recommendation after the US joint venture's retraining will be the data to check this direction.
 
@@ -800,7 +800,7 @@ Fourth, labelling and user choice will be at issue. TikTok's control for reducin
 
 This study divided the structure by which memes spread and vanish in short-form feeds into six parts. Recommendation responds to user behaviour and still mixes in unfamiliar videos on purpose. Design makes the same sound and format easy to copy, and copies add up to a meme. In Korea cuts of broadcasts and films hold a large share, and the share of viewers who go on to the original is 11.3%. Studies point toward meme lifespans shortening under competition for limited attention, and the spillover from short video to a song is concentrated in a few songs.
 
-In 2025 and 2026 two things coincided. AI removed the cost of making memes and "slop" became a word of the year, while governments put recommender systems and infinite scroll on the list of regulated design. In Korea the debate stood, in December 2026, at nine bills pending in the National Assembly. A limit of this study is that few studies measure meme lifespans inside TikTok itself, and audits of recommendation for Korean users and measurement of short-form meme lifespans are the next tasks.
+In 2025 and 2026 two things coincided. AI removed the cost of making memes and "slop" became a word of the year, while governments put recommender systems and infinite scroll on the list of regulated design. In Korea the debate stood, in December 2026, at nine bills pending in the National Assembly. A limit of this study is that few studies measure meme lifespans inside TikTok itself.
 
 ## References
 
