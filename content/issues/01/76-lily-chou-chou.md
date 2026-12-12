@@ -85,7 +85,7 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 콘서트 장면은 영화가 쌓아 온 두 세계가 처음으로 같은 공간에서 부딪히는 자리다. 팬들이 릴리를 만나려고 모인 곳에서 가장 어두운 일이 벌어진다는 점에서, 이 장면은 음악 공동체가 오프라인에서 만들어 내는 열기와 그 열기가 감추는 폭력을 한꺼번에 보여 준다.
 
-복수극의 관습으로 보면 이 결말은 어긋나 있다. 괴롭힘을 당하던 소년이 가해자를 처치하는 이야기는 대개 카타르시스로 끝난다. 이 영화에서는 유이치가 슈스케를 찌르는 장면 뒤에 아무 해방도 오지 않는다. 에필로그의 유이치는 경찰에 붙잡히지 않고 학교로 돌아가 머리를 염색하고, 선생에게 성적 문제로 지도를 받으며, 음악실에서 혼자 피아노를 치는 요코를 뒤에서 바라본다.[^1] 사건은 해결되지 않은 채 일상 속으로 흡수된다. 장르가 약속하는 응징의 보상을 주지 않고 사건 뒤의 평범한 하루를 길게 보여 주는 이 선택은, 영화가 처음부터 폭력을 사건이 아니라 상태로 다루었다는 점을 마지막에 확인시켜 준다.
+복수극의 관습으로 보면 이 결말은 어긋나 있다. 괴롭힘을 당하던 소년이 가해자를 처치하는 이야기는 대개 카타르시스로 끝난다. 이 영화에서는 유이치가 슈스케를 찌르는 장면 뒤에 아무 해방도 오지 않는다. 에필로그의 유이치는 경찰에 붙잡히지 않고 학교로 돌아가 머리를 염색하고, 선생에게 성적 문제로 지도를 받으며, 음악실에서 혼자 피아노를 치는 요코를 뒤에서 바라본다.[^1] 사건은 해결되지 않은 채 일상 속으로 흡수된다. 장르가 약속하는 응징의 보상을 주지 않고 사건 뒤의 평범한 하루를 길게 보여 주는 이 선택은, 영화가 처음부터 폭력을 상태로 다루었다는 점을 마지막에 확인시켜 준다.
 
 영화가 시간을 다루는 방식도 이 상태의 감각과 이어진다. 이야기는 순서대로 가지 않고, 게시판 글이 장면 사이로 끼어들며, 중요한 사건은 관객의 추론에 맡겨진다.[^3] 이 구성을 읽는 경험은 한 가닥의 이야기를 따라가기보다 서로 다른 시간대의 글이 섞여 있는 게시판의 스레드를 훑는 경험에 가깝다. 어느 글이 먼저 쓰였는지 불분명한 채 문맥이 쌓이고, 독자가 빈틈을 스스로 메운다. 영화가 인터넷 소설에서 태어났다는 사실을 형식이 그대로 간직하고 있다.
 
@@ -181,7 +181,7 @@ Yuichi goes to Tokyo for a Lily Chou-Chou concert, because he has arranged to me
 
 The concert is where the two worlds the film has built meet for the first time in one space. In a place where fans gather to meet Lily, the darkest thing happens. The scene shows together the heat a music community produces offline and the violence that heat hides.
 
-By the conventions of a revenge story the ending is out of joint. A story in which a bullied boy deals with his tormentor usually ends in catharsis. After Yuichi stabs Shusuke no release comes. The epilogue shows him not caught, back at school, dyeing his hair, getting guidance from a teacher about his grades and watching from behind as Yoko plays alone in the music room.[^1] The incident is absorbed into daily life without resolution. By withholding the reward of retribution that the genre promises and dwelling on an ordinary day afterward, the film confirms at the end that it treated violence from the start as a condition and not an event.
+By the conventions of a revenge story the ending is out of joint. A story in which a bullied boy deals with his tormentor usually ends in catharsis. After Yuichi stabs Shusuke no release comes. The epilogue shows him not caught, back at school, dyeing his hair, getting guidance from a teacher about his grades and watching from behind as Yoko plays alone in the music room.[^1] The incident is absorbed into daily life without resolution. By withholding the reward of retribution that the genre promises and dwelling on an ordinary day afterward, the film confirms at the end that it treated violence from the start as a condition.
 
 The way the film handles time connects to that sense of condition. The story does not run in order, board posts cut between scenes, and important events are left to the viewer's inference.[^3] Reading it is closer to skimming a thread on a board, with posts from different times mixed together, than to following one strand. Context builds while it stays unclear which post came first, and the reader fills the gaps. The form keeps the fact that the film was born from an internet novel.
 

@@ -113,7 +113,7 @@ draft: true
 
 배우에 대한 평가는 거의 일치한다. 재커렉은 스튜어트가 느긋하면서도 타오른다고 썼고, 카스먼은 스튜어트의 연기가 영화를 하나로 묶는다고 했으며, 롬니는 극도로 절제된 연기라고 적었다.[^10][^9][^3] 스튜어트는 아사야스와 함께한 앞선 영화 「클라우즈 오브 실스 마리아」로 세자르상을 받았다.[^10]
 
-카스먼은 영화가 무엇을 하려는지 아직 가늠하는 중이라고 쓰면서 글을 맺었다.[^9] 이 유보가 「퍼스널 쇼퍼」 비평의 정직한 모습이다. 이 영화는 읽는 사람이 어느 층을 따라가느냐에 따라 다른 영화가 된다.
+카스먼은 영화가 무엇을 하려는지 아직 가늠하는 중이라고 쓰면서 글을 맺었다.[^9]
 
 ## 문자가 유령이 되는 조건
 
@@ -121,7 +121,7 @@ draft: true
 
 문자가 만드는 현전(現前)의 감각이 여기서 중요하다. 문자는 상대의 몸 없이도 상대가 지금 여기 있다는 느낌을 만든다. 입력 중 표시와 읽음 표시가 그 느낌을 떠받치는 장치다. 상대가 쓰고 있다는 사실과 읽었다는 사실은 상대가 실재한다는 증거가 되지만, 상대가 누구인지는 알려 주지 않는다. 아사야스가 읽음 표시를 유령과 연결한 것은 이 어긋남을 짚은 말로 들린다.[^7] 교령회에서 탁자 두드리는 소리가 영혼의 존재를 입증하듯 입력 중 점도 상대의 존재를 입증한다. 마지막 장면의 두드림이 같은 규칙으로 쓰이는 것도 우연으로 보기 어렵다. 한 번은 '예'이고, 소리가 났다는 사실만으로는 누가 낸 소리인지 모른다.
 
-다만 영화를 지금의 웹 담론에 억지로 끼워 맞추지 않는 편이 낫다. 영화 속 문자는 스마트폰 안에서만 오가고, 소셜 미디어의 추천 알고리듬이나 공개 계정의 확산은 나오지 않는다. 영화가 붙드는 것은 한 사람이 화면을 들여다보며 기다리는 동안 몸에 생기는 일이다. 그래서 이 영화는 웹이 사회를 바꾸는 방식보다 웹에서 쓰는 기기가 기다림에 주는 모양을 보여 준다. 흐름이 바뀐 뒤의 감각이 이 영화에서 가장 직접 만져지는 곳은 바로 그 모양이다.
+다만 영화를 지금의 웹 담론에 억지로 끼워 맞추지 않는 편이 낫다. 영화 속 문자는 스마트폰 안에서만 오가고, 소셜 미디어의 추천 알고리듬이나 공개 계정의 확산은 나오지 않는다. 영화가 붙드는 것은 한 사람이 화면을 들여다보며 기다리는 동안 몸에 생기는 일이다. 그래서 이 영화는 웹이 사회를 바꾸는 방식보다 웹에서 쓰는 기기가 기다림에 주는 모양을 보여 준다.
 
 ## 만든 이들과 영화의 위치
 
@@ -235,7 +235,7 @@ The critics split between warmth and reserve. Stephanie Zacharek wrote in Time t
 
 Opinions about the performance are nearly uniform. Zacharek found Stewart both laid back and ablaze, Kasman said her acting holds the film together, and Romney called it extremely restrained.[^10][^9][^3] Stewart had won a César for Clouds of Sils Maria, her earlier film with Assayas.[^10]
 
-Kasman ended by saying he was still working out what the film is attempting.[^9] That reserve is an honest picture of the criticism. The film becomes a different film depending on which layer one follows.
+Kasman ended by saying he was still working out what the film is attempting.[^9]
 
 ## What makes a text message a ghost
 
@@ -243,7 +243,7 @@ Now the text sequence through the eyes of web culture. The sender's identity is 
 
 What matters here is the sense of presence that a text creates. A text produces the feeling that someone is here now without that someone's body. The typing indicator and the read receipt hold that feeling up. That the other is typing and that the other has read are proof the other exists, but they do not say who the other is. Assayas's link between the read receipt and the ghost seems to point at that gap.[^7] As a knock on the table proves a spirit at a séance, the typing dots prove a presence. That the knock at the end works by the same rule is hard to take as chance. One knock is yes, and the fact that a sound was made does not tell who made it.
 
-Still, it is better not to force the film into today's web discourse. The texts in the film pass only inside a smartphone, and neither recommendation algorithms nor the spread of public accounts appears. What the film holds on to is what happens in a body while a person looks at a screen and waits. It shows less how the web changes society than the shape that a device used on the web gives to waiting. That shape is where the sense of a time after the flow changed is most directly felt in this film.
+Still, it is better not to force the film into today's web discourse. The texts in the film pass only inside a smartphone, and neither recommendation algorithms nor the spread of public accounts appears. What the film holds on to is what happens in a body while a person looks at a screen and waits. It shows less how the web changes society than the shape that a device used on the web gives to waiting.
 
 ## The makers and the film's place
 
