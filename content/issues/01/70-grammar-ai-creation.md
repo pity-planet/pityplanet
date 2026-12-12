@@ -876,18 +876,7 @@ AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해�
 
 2025년 발표된 생성형 AI의 창작 맥락에 관한 체계적 문헌 검토는 AI가 창작의 생산성을 높일 수 있지만, 창작 과정이 자동화되고 표준화될수록 결과물의 새로움이 감소할 수 있다는 연구들을 정리한다. 또한 창작자들이 최종 결과물을 편집하고 통제할 권한을 중요하게 생각한다는 점을 소개한다.[^70]
 
-실험 연구는 이 가능성을 구체적으로 보여 준다. Doshi와 Hauser의 온라인 실험에서는 작가 293명이 쓴 짧은 이야기를 평가자 600명이 읽었다. AI 아이디어를 하나 받은 조건에서 개인 단위의 새로움과 유용성 평가는 각각 5.4%, 3.7% 올랐지만 이야기들은 서로 더 닮아 갔다.[^71] Padmakumar와 He는 에세이 쓰기에서 사람의 피드백으로 조정한 모델을 쓸 때 다양성이 줄고 조정하지 않은 모델에서는 줄지 않았다고 보고했다.[^72] 개별 작품은 나아지는데 작품 전체의 폭은 좁아지는 구조다. Kobak 연구진은 2010년부터 2024년까지 생의학 초록 1,500만 건 이상에서 쓰임이 급증한 낱말을 찾아, 2024년 초록의 최소 13.5%가 언어 모델의 손을 거쳤다고 추정했다.[^73] Liang 연구진도 논문과 프리프린트 1,121,912편을 분석해 분야에 따라 큰 비중을 추정했다.[^74] 이 두 추정은 창작물이 아닌 학술 글의 낱말 빈도에 근거한 흔적이므로 예술에 그대로 옮길 수는 없다. 이 호의 「AI 시대의 원형과 시대정신」이 이 연구들을 자세히 다룬다.
-
-<figure class="chart" id="fig4">
-<figcaption><b>그림 4</b> AI 아이디어를 받은 작가의 이야기가 AI 없이 쓴 이야기보다 높게 평가받은 정도(%)</figcaption>
-<div class="bars" role="img" aria-label="한 개 받은 조건 새로움 5.4, 유용성 3.7. 다섯 개까지 받은 조건 새로움 8.1, 유용성 9.0">
-<div class="br"><span class="bl">1개 · 새로움</span><span class="bt"><i style="width:54%" title="5.4%"></i></span><b>5.4</b></div>
-<div class="br"><span class="bl">1개 · 유용성</span><span class="bt"><i style="width:37%" title="3.7%"></i></span><b>3.7</b></div>
-<div class="br hi"><span class="bl">5개까지 · 새로움</span><span class="bt"><i style="width:81%" title="8.1%"></i></span><b>8.1</b></div>
-<div class="br hi"><span class="bl">5개까지 · 유용성</span><span class="bt"><i style="width:90%" title="9.0%"></i></span><b>9.0</b></div>
-</div>
-<p class="src">자료: Doshi·Hauser, Science Advances 10(28), eadn5290 (2024). 막대 길이는 10을 끝으로 한다. 평가자 600명이 이야기 293편을 평가했다.[^71]</p>
-</figure>
+실험 연구는 이 가능성을 구체적으로 보여 준다. Doshi와 Hauser의 온라인 실험에서는 작가 293명이 쓴 짧은 이야기를 평가자 600명이 읽었다. AI 아이디어를 하나 받은 조건에서 개인 단위의 새로움과 유용성 평가는 각각 5.4%, 3.7% 올랐지만 이야기들은 서로 더 닮아 갔다.[^71] Padmakumar와 He는 에세이 쓰기에서 사람의 피드백으로 조정한 모델을 쓸 때 다양성이 줄고 조정하지 않은 모델에서는 줄지 않았다고 보고했다.[^72] 개별 작품은 나아지는데 작품 전체의 폭은 좁아지는 구조다. Kobak 연구진은 2010년부터 2024년까지 생의학 초록 1,500만 건 이상에서 쓰임이 급증한 낱말을 찾아, 2024년 초록의 최소 13.5%가 언어 모델의 손을 거쳤다고 추정했다.[^73] Liang 연구진도 논문과 프리프린트 1,121,912편을 분석해 분야에 따라 큰 비중을 추정했다.[^74] 이 두 추정은 창작물이 아닌 학술 글의 낱말 빈도에 근거한 흔적이므로 예술에 그대로 옮길 수는 없다. 이 호의 「AI 시대의 원형과 시대정신」이 이 연구들을 자세히 다루고, 위 수치는 그 글의 그림 3에 막대로 나와 있다.
 
 Ⅷ장에서 본 관습화와 같은 방향의 힘이지만 속도가 다르다. 샤프트식 연출이 관습이 되는 데에는 십수 년이 걸렸고 그동안 비평과 팬덤이 이름을 붙였다. 도구를 함께 쓰는 환경에서는 같은 기본값이 처음부터 모두에게 적용된다. Elgammal 연구진은 2017년 기존 화풍을 학습하면서도 그 규범에서 멀어지도록 조정한 생성 신경망을 내놓았다.[^75] 새로움을 설계 목표로 삼을 수 있다는 뜻이지만, 그 새로움이 어디까지 창작자의 판단인지는 따로 물어야 한다.
 
@@ -1954,18 +1943,7 @@ When generative AI is widely used, similar styles and compositions may repeat. A
 
 A systematic literature review on generative AI in creative contexts, published in 2025, collects studies finding that AI can raise creative productivity but that, as the creative process becomes automated and standardised, the novelty of results may decrease. It also reports that creators value editorial authority and control over the final output.[^70]
 
-Experiments show this possibility concretely. In the online experiment of Doshi and Hauser, 600 evaluators read short stories written by 293 writers. With one AI idea, individual ratings of novelty and usefulness rose by 5.4% and 3.7%, but the stories grew more alike.[^71] Padmakumar and He reported that in essay writing, diversity fell with a model tuned on human feedback and did not fall with an untuned one.[^72] Each piece improves while the range of all pieces narrows. Kobak and colleagues searched more than 15 million biomedical abstracts from 2010 to 2024 for words whose use jumped, and estimated that at least 13.5% of 2024 abstracts had passed through a language model.[^73] Liang and colleagues also analyzed 1,121,912 papers and preprints and estimated large shares in some fields.[^74] Both estimates are traces drawn from word frequencies in scholarly writing, not creative work, so they cannot be carried over to art as they are. Issue 01's “Archetypes and the Zeitgeist in the Age of Generative AI” treats these studies in detail.
-
-<figure class="chart" id="fig4">
-<figcaption><b>Figure 4</b> Rise in story ratings with AI ideas, against writers without AI (%)</figcaption>
-<div class="bars" role="img" aria-label="One AI idea: novelty 5.4, usefulness 3.7. Up to five AI ideas: novelty 8.1, usefulness 9.0">
-<div class="br"><span class="bl">1 idea · novelty</span><span class="bt"><i style="width:54%" title="5.4%"></i></span><b>5.4</b></div>
-<div class="br"><span class="bl">1 idea · usefulness</span><span class="bt"><i style="width:37%" title="3.7%"></i></span><b>3.7</b></div>
-<div class="br hi"><span class="bl">Up to 5 · novelty</span><span class="bt"><i style="width:81%" title="8.1%"></i></span><b>8.1</b></div>
-<div class="br hi"><span class="bl">Up to 5 · usefulness</span><span class="bt"><i style="width:90%" title="9.0%"></i></span><b>9.0</b></div>
-</div>
-<p class="src">Source: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). Bars end at 10. Ratings by 600 evaluators of 293 stories.[^71]</p>
-</figure>
+Experiments show this possibility concretely. In the online experiment of Doshi and Hauser, 600 evaluators read short stories written by 293 writers. With one AI idea, individual ratings of novelty and usefulness rose by 5.4% and 3.7%, but the stories grew more alike.[^71] Padmakumar and He reported that in essay writing, diversity fell with a model tuned on human feedback and did not fall with an untuned one.[^72] Each piece improves while the range of all pieces narrows. Kobak and colleagues searched more than 15 million biomedical abstracts from 2010 to 2024 for words whose use jumped, and estimated that at least 13.5% of 2024 abstracts had passed through a language model.[^73] Liang and colleagues also analyzed 1,121,912 papers and preprints and estimated large shares in some fields.[^74] Both estimates are traces drawn from word frequencies in scholarly writing, not creative work, so they cannot be carried over to art as they are. Issue 01's “Archetypes and the Zeitgeist in the Age of Generative AI” treats these studies in detail, and the figures above appear as bars in its Figure 3.
 
 The force points the same way as the conventionalization seen in Chapter VIII, but the speed differs. SHAFT-style direction took more than a decade to become convention, and critics and fans named it along the way. Where a tool is shared, the same defaults apply to everyone from the start. In 2017 Elgammal and colleagues presented a generative network that learns existing styles yet is tuned to move away from their norms.[^75] Novelty can thus be set as a design goal, but how far that novelty is the creator's judgement has to be asked separately.
 
