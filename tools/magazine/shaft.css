@@ -41,3 +41,15 @@ body{overflow-x:clip}
 
 .sh-hud{position:fixed;left:max(14px,2vw);bottom:46px;z-index:30;font:700 11px/1 'MagUnb',sans-serif;letter-spacing:.14em;background:#0B0B0B;color:#F7F6F3;padding:6px 8px;visibility:hidden;pointer-events:none}
 .sh-hud.show{visibility:visible}
+
+/* webgen look: pixel display type, multilingual slash block, ASCII fill */
+.shaft{display:flex;flex-direction:column}
+.shaft .sh-g{display:block;position:relative;font:400 11px/17px 'MagPx','MagKR',sans-serif;text-align:justify;text-justify:inter-character;overflow-wrap:anywhere;margin:0 0 22px;max-width:46em;-webkit-font-smoothing:none}
+.shaft .sh-g i{font-style:normal;opacity:.55}
+.shaft .sh-t{font-family:'MagPx','MagKR',sans-serif;font-weight:700;letter-spacing:-.04em;line-height:1.02;-webkit-font-smoothing:none;font-size:clamp(46px,14vw,190px)}
+.shaft .sh-n{font-family:'MagPx','MagUnb',sans-serif;font-weight:700;letter-spacing:-.04em;-webkit-font-smoothing:none}
+.shaft .sh-a{display:block;position:relative;margin-top:auto;padding-top:28px;color:var(--fg)}
+.shaft .sh-a .ascw{margin:0}
+.shaft .sh-a .ascw pre{color:var(--fg)}
+.shaft .sh-a .ascw svg{stroke:var(--fg)}
+.shaft .sh-f{font-family:'MagPx',sans-serif;-webkit-font-smoothing:none}

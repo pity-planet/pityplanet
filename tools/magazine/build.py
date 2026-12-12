@@ -56,6 +56,7 @@ def split_lang(body):
 SHAFT = {('01', 1): '경험 구조의 변화다', ('01', 2): '감정과 대상', ('01', 3): '복제에서 생성으로',
          ('01', 4): '무엇이 지속되는가', ('01', 5): '존재 조건'}
 SHAFT_COL = ['red', 'black', 'white']
+CUR_TAGS = ''
 
 
 def shaft_phrase(heading):
@@ -73,8 +74,16 @@ def shaft_card(num, n, total, heading):
     elif ph not in heading:
         ph = shaft_phrase(heading)
     words = ''.join(f'<span class="w" style="--i:{i}">{esc(w)}</span>' for i, w in enumerate(ph.split()))
+    items = [t.strip() for t in CUR_TAGS.split('/') if t.strip()]
+    grp = [items[i:i + 4] for i in range(0, len(items), 4)]
+    pick = []
+    if grp:
+        for k in (n * 2, n * 2 + 1, n * 2 + 2): pick += grp[k % len(grp)]
+    tg = ' <i>/</i> '.join(esc(t) for t in pick)
+    tags = f'<span class="sh-g" lang="und">{tg}</span>' if tg else ''
     return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}" aria-hidden="true">'
-            f'<span class="sh-n">{n:02d}</span><span class="sh-t">{words}</span>'
+            f'<span class="sh-n">{n:02d}</span>{tags}<span class="sh-t">{words}</span>'
+            f'<span class="sh-a">{asc_html(40 + n * 7 + len(num))}</span>'
             f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
 
 
@@ -410,8 +419,10 @@ def idx(a):
 
 
 def page_article(issue, i, B='../../../'):
+    global CUR_TAGS
     a = issue['arts'][i]
     fm = a['fm']
+    CUR_TAGS = fm.get('tags', '')
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
     cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt=""></figure>' if fm.get('image') else ''
