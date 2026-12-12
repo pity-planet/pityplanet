@@ -68,7 +68,7 @@ date: 2026-12-12
 
 그런데 표시는 읽는 순간 듣는 방식을 바꾼다. 알테이와 길라르디는 미국과 영국의 4,976명을 대상으로 한 두 실험에서, 같은 헤드라인에 AI가 만들었다는 표시를 붙이자 참이든 거짓이든, 사람이 썼든 AI가 썼든 정확하다고 느끼는 정도와 공유하려는 뜻이 함께 내려갔다고 보고했다. 내려간 폭은 2.66%포인트로, '거짓'이라는 표시가 낳은 9.33%포인트보다 훨씬 작았다. 연구진은 독자가 AI 표시를 보면 주제를 고르고 글을 쓰는 일을 AI가 전부 했다고 받아들이기 때문이라고 풀이했고, AI가 가볍게 고쳤을 뿐이라는 정의를 함께 주자 표시가 불신을 낳지 않았다.[^17] 이 연구가 다룬 것은 뉴스 헤드라인이다. 그래도 표시 하나에 무엇이 담겼는지를 읽는 사람이 스스로 채운다는 결과는 음악 표시에도 비춰 볼 만하다.
 
-음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 우와 리드칼리지의 홈스는 미국 참가자 399명으로 사전 등록한 실험 두 건을 하고 2026년 3월 논문을 냈다. 사람이 쓴 곡이든 AI 작곡 소프트웨어의 곡이든 'AI 작곡'이라는 표시가 붙으면 듣는 사람이 떠올리는 이야기가 적고 덜 몰입적이었다. 연구진은 AI 표시가 전달 의도를 덜 읽게 만든 것이라 풀이했다.[^18] 이 글은 이 논문을 보도로 읽었고 효과의 크기와 통계 검정은 확인하지 못했다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 심사를 거친 논문에서 찾지 못했다.
+음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱 .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 표시가 곡에 전달 의도가 없다는 추론을 불러일으킨 것으로 보았고, 실제 AI 곡에서 효과가 명목상 더 컸다는 점에서 소리의 단서도 작용했을 가능성을 적었다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았고, 심사를 거친 다른 논문에서도 찾지 못했다.
 
 두 연구를 합치면 이렇다. 구별이 어려운 환경에서 표시는 청취자의 거의 유일한 단서가 되고, 그 단서는 곡의 값을 깎는 쪽으로 작용하기 쉽다. 표시가 정확하다면 그 작용은 정당한 정보 전달이다. 오탐이거나, 판정 범위를 모르는 채 읽히면 부당한 감점이 된다.
 
@@ -92,7 +92,7 @@ date: 2026-12-12
 
 ## 이 글의 한계
 
-회사 수치는 모두 회사가 직접 집계해 발표한 것이고 독립 검증을 찾지 못했다. 디저 탐지기의 정확도 99.8%는 서비스 FAQ에 실린 값이며 평가 방법과 표본은 공개되어 있지 않다. 디저 연구진의 논문은 원문을 읽었으나 그 실험은 연구용 모델의 것이다. 우와 홈스의 연구는 보도로만 읽었다. 애플, 스포티파이 크레딧, 유튜브 뮤직은 회사 안내문과 보도로 확인했고 각 서비스 앱에서 표시가 실제로 어떻게 보이는지는 직접 확인하지 못했다. 표의 마지막 두 줄에서 표시가 없을 때의 뜻은 공개 문서에서 명시를 찾지 못해 정리한 것이다. 미국 음반산업협회 등의 성명은 한 매체가 전재한 기사로 확인했다. 한국 서비스의 현황은 2026년 10월 보도 한 건에 기댔고 이후의 변화는 확인하지 못했다.
+회사 수치는 모두 회사가 직접 집계해 발표한 것이고 독립 검증을 찾지 못했다. 디저 탐지기의 정확도 99.8%는 서비스 FAQ에 실린 값이며 평가 방법과 표본은 공개되어 있지 않다. 디저 연구진의 논문은 원문을 읽었으나 그 실험은 연구용 모델의 것이다. 우와 홈스의 연구는 원문을 읽고 수치를 대조했으나 보충 자료는 보지 못했다. 애플, 스포티파이 크레딧, 유튜브 뮤직은 회사 안내문과 보도로 확인했고 각 서비스 앱에서 표시가 실제로 어떻게 보이는지는 직접 확인하지 못했다. 표의 마지막 두 줄에서 표시가 없을 때의 뜻은 공개 문서에서 명시를 찾지 못해 정리한 것이다. 미국 음반산업협회 등의 성명은 한 매체가 전재한 기사로 확인했다. 한국 서비스의 현황은 2026년 10월 보도 한 건에 기댔고 이후의 변화는 확인하지 못했다.
 
 ## 참고문헌
 
@@ -113,7 +113,7 @@ date: 2026-12-12
 15. "Spotify to slap 'AI Persona' badges on AI-generated artist profiles." 로이터 보도, *The Star*(말레이시아), 2026. 8. 12.
 16. Deezer·Ipsos. AI 음악 인식 조사 발표문, 2025. 11. (조사 2025. 10. 6~10., 8개국 성인 9,000명). newsroom-deezer.com/2025/11/deezer-ipsos-survey-ai-music/
 17. Altay, Sacha, and Fabrizio Gilardi. "People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume full AI automation." *PNAS Nexus* 3(10), 2024, pgae403. doi:10.1093/pnasnexus/pgae403
-18. Wu, Sarah H., and Kevin J. Holmes. AI 표시가 음악 감상의 서사 몰입에 미치는 영향 연구. *Cognitive Research: Principles and Implications*, 2026. 3. *Music Business Worldwide* 2026. 5. 13. 보도로 확인.
+18. Wu, Sarah H., and Kevin J. Holmes. "Is there a 'mind' behind the music? Attributing music to AI can suppress narrative meaning-making." *Cognitive Research: Principles and Implications* 11, 2026, article 19. doi:10.1186/s41235-026-00715-z
 19. Regulation (EU) 2024/1689 (AI Act), Article 50. artificialintelligenceact.eu/article/50/
 
 === en
@@ -171,7 +171,7 @@ Listeners say loudly that they want labels. In a survey that Deezer commissioned
 
 But a label changes how one listens the moment it is read. Altay and Gilardi ran two experiments with 4,976 people in the United States and the United Kingdom. When the same headline carried an AI-generated label, people rated it as less accurate and were less willing to share it, whether it was true or false and whether a person or an AI wrote it. The drop was 2.66 percentage points, much smaller than the 9.33 points for a "false" label. The authors explained that readers take the label to mean that AI chose the topic and wrote everything, and when a definition said AI had only lightly edited, the label stopped producing distrust.[^17] That study dealt with news headlines. Still, its finding that readers fill in for themselves what a label contains is worth holding up against music labels.
 
-Music has now been studied directly. Sarah Wu of Stanford and Kevin Holmes of Reed College ran two preregistered experiments with 399 US participants and published in March 2026. Whether the piece was by a person or by AI composition software, a "Composer: AI" label led listeners to imagine fewer stories and less engaging ones. The authors explained this as listeners reading less communicative intent into AI-labeled music.[^18] This note read the paper through press coverage and could not check the effect sizes or statistical tests. this note did not find a peer-reviewed paper on whether a label for a human track with some AI help has the same effect.
+Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford and Kevin Holmes of Reed College reported two preregistered experiments with 399 US adults. In the first (99 analyzed), people heard unlabeled MIDI performances of human-composed pieces, and the more strongly they believed a piece was computer-made, the fewer stories they imagined and the less engaging those stories were. In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18] The differences are small. The effect size for engagement was a partial eta squared of .01, and the interaction between label and actual composer fell short of significance. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there, and this note found no other peer-reviewed paper on it.
 
 Together the two studies say this. Where tracks are hard to tell apart, the label becomes nearly the only cue for the listener, and that cue tends to work by lowering the value of the track. If the label is accurate, that is legitimate information. If it is a false positive, or is read without knowing what it covers, it becomes an unjust penalty.
 
@@ -195,7 +195,7 @@ When Deezer's switch opens at year's end there are things to watch: whether the 
 
 ## Limits of this note
 
-Every company figure was counted and published by the company, and this note found no independent check. The 99.8% accuracy of Deezer's detector is a value on a service FAQ, and its evaluation method and sample are not public. this note read the Deezer researchers' paper in full, but its experiments belong to a research model. Wu and Holmes was read through press coverage only. Apple, Spotify credits and YouTube Music were confirmed through company notices and reports, and this note did not check how labels actually look in each app. The meaning of "no label" in the last two rows of the table is this note's summary where no explicit statement was found. The industry statement of the RIAA and others was confirmed through an article that one outlet republished. The Korean picture rests on a single October 2026 report, and this note could not check later changes.
+Every company figure was counted and published by the company, and this note found no independent check. The 99.8% accuracy of Deezer's detector is a value on a service FAQ, and its evaluation method and sample are not public. this note read the Deezer researchers' paper in full, but its experiments belong to a research model. Wu and Holmes was read in full and its figures were checked, though the supplementary material was not. Apple, Spotify credits and YouTube Music were confirmed through company notices and reports, and this note did not check how labels actually look in each app. The meaning of "no label" in the last two rows of the table is this note's summary where no explicit statement was found. The industry statement of the RIAA and others was confirmed through an article that one outlet republished. The Korean picture rests on a single October 2026 report, and this note could not check later changes.
 
 ## References
 
@@ -216,5 +216,5 @@ Every company figure was counted and published by the company, and this note fou
 15. "Spotify to slap 'AI Persona' badges on AI-generated artist profiles." Reuters, as published by *The Star* (Malaysia), Aug. 12, 2026.
 16. Deezer and Ipsos. Survey release on perceptions of AI music, Nov. 2025 (fielded Oct. 6–10, 2025; 9,000 adults in eight countries). newsroom-deezer.com/2025/11/deezer-ipsos-survey-ai-music/
 17. Altay, Sacha, and Fabrizio Gilardi. "People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume full AI automation." *PNAS Nexus* 3(10), 2024, pgae403. doi:10.1093/pnasnexus/pgae403
-18. Wu, Sarah H., and Kevin J. Holmes. Study of how AI labels affect narrative engagement in music listening. *Cognitive Research: Principles and Implications*, Mar. 2026. Confirmed through *Music Business Worldwide*, May 13, 2026.
+18. Wu, Sarah H., and Kevin J. Holmes. "Is there a 'mind' behind the music? Attributing music to AI can suppress narrative meaning-making." *Cognitive Research: Principles and Implications* 11, 2026, article 19. doi:10.1186/s41235-026-00715-z
 19. Regulation (EU) 2024/1689 (AI Act), Article 50. artificialintelligenceact.eu/article/50/
