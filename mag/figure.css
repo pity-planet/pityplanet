@@ -58,3 +58,10 @@
 .art-text .chart .wwc [fill="#fff"]{fill:var(--p)}
 .art-text .chart .wwc [stroke="#fff"]{stroke:var(--p)}
 .art-text .chart .wwc pattern rect{fill:var(--p)}
+
+/* feature header: Gwangju drawn in x, its years inside */
+.xmapw{margin:28px 0 0;overflow:hidden}
+.xmapw .xmap{margin:0;font:calc(min(100vw - 48px, 1040px) / 50)/.917 MagPxM,monospace;white-space:pre;color:var(--ink,#000)}
+.xmapw .xmap i{font-style:normal}.xmapw .xmap .xb{opacity:.45}.xmapw .xmap .xz{color:#FF3D00}
+.xmapw figcaption{font-size:12px;margin-top:10px;opacity:.75}
+.xmapw .ridge{margin:0;font:calc(min(100vw - 48px, 1040px) / 60)/.917 MagPxM,monospace;white-space:pre;color:var(--ink,#000)}
