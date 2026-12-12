@@ -294,6 +294,7 @@ i{font-style:normal}
 .ch .cha pre{margin:0;font-family:PxM;font-size:1em;line-height:.917;white-space:pre;color:#000}
 .abody h3{font:700 10.4pt/1.45 Px;margin:1.5em 0 .55em;padding-top:1.8mm;border-top:.7pt solid #000;break-after:avoid;break-inside:avoid;page-break-after:avoid}
 .abody h3:first-of-type{margin-top:.2em}
+.abody h4{font:700 9.2pt/1.5 Px;margin:1.3em 0 .4em;break-after:avoid;break-inside:avoid;page-break-after:avoid}
 .opull{margin:0;border:0;padding:3mm 0 3mm 0;font:700 15pt/1.5 Px;text-wrap:balance}
 .ocap{margin:0;font:8.25pt Px}
 .omid{margin-bottom:2mm}

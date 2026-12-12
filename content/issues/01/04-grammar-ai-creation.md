@@ -140,7 +140,7 @@ date: 2026-12-12
 
 건축의 문법은 형태의 독창성만으로 만들어지지 않는다. 구조와 재료, 빛과 동선, 주변 환경, 사용자의 행동이 어떤 관계를 맺는가에 의해 형성된다.
 
-### 1. 르 코르뷔지에: 근대 건축의 문법을 만든 사람
+#### 1. 르 코르뷔지에: 근대 건축의 문법을 만든 사람
 
 프랑스 건축을 이야기할 때 르 코르뷔지에(Le Corbusier)를 빼놓을 수 없다. 그는 건축을 장식과 양식의 문제가 아니라 공간과 구조를 조직하는 문제로 전환했다.
 
@@ -150,7 +150,7 @@ date: 2026-12-12
 
 르 코르뷔지에의 영향은 근대 건축 전반에 걸쳐 나타났다. 그러나 그의 문법이 세계적으로 확산되면서 지역의 기후와 생활 방식, 문화적 맥락을 무시한 국제주의 양식으로 반복되기도 했다. 새로운 문법이 보편적 규칙이 되는 순간, 그것이 처음에 비판했던 관습을 다시 만들어낼 수 있다는 사례다.
 
-### 2. 안 라카통과 장필리프 바살: 철거 대신 기존 공간의 확장
+#### 2. 안 라카통과 장필리프 바살: 철거 대신 기존 공간의 확장
 
 프랑스 건축가 안 라카통(Anne Lacaton)과 장필리프 바살(Jean-Philippe Vassal)은 건축의 독창성을 새로운 건물을 만드는 데서 찾지 않았다.
 
@@ -160,7 +160,7 @@ date: 2026-12-12
 
 이들의 문법은 ‘새로운 것을 만드는 것’보다 ‘이미 존재하는 것을 어떻게 다르게 사용할 것인가’에 가깝다. 건축의 가치를 완성된 형태보다 사용과 시간의 변화에서 찾는 것이다.
 
-### 3. 일본: 리켄 야마모토와 공동체의 경계를 설계하는 건축
+#### 3. 일본: 리켄 야마모토와 공동체의 경계를 설계하는 건축
 
 일본의 건축가 리켄 야마모토(Riken Yamamoto)는 2024년 프리츠커 건축상을 수상했다. 그는 건축에서 사적인 영역과 공적인 영역의 경계를 중요한 문제로 다룬다.
 
@@ -170,7 +170,7 @@ date: 2026-12-12
 
 야마모토의 사례에서 주목할 점은 독자적인 건축 문법이 특정한 외형으로 환원되지 않는다는 사실이다. 그의 건축을 알아보게 만드는 것은 하나의 반복되는 형태라기보다, 공간을 통해 사람들의 관계를 어떻게 조정할 것인가에 관한 일관된 질문이다.
 
-### 4. 한국: 용주 이건축사사무소와 계산된 형태의 생태적 확장
+#### 4. 한국: 용주 이건축사사무소와 계산된 형태의 생태적 확장
 
 한국의 젊은 건축가 가운데 주목할 만한 사례로 용주 이건축사사무소(Yong Ju Lee Architecture)를 들 수 있다.
 
@@ -178,7 +178,7 @@ date: 2026-12-12
 
 이들의 문법은 디지털 기술을 건축의 외형을 복잡하게 만드는 수단으로만 사용하지 않는다는 데 있다. 계산을 통해 재료와 구조, 생태적 조건을 새롭게 연결한다.<sup>[7, 8]</sup>
 
-### 5. 영미권과 신예: Assemble과 새로운 건축 실천
+#### 5. 영미권과 신예: Assemble과 새로운 건축 실천
 
 영국의 건축·디자인 집단 어셈블(Assemble)은 건축가가 완성된 형태를 설계하는 전문가라는 통념을 확장했다. 이들은 지역 주민과 함께 공간을 만들고, 건축의 제작과 사용 과정에 참여하는 방식을 실험해 왔다.
 
@@ -194,7 +194,7 @@ date: 2026-12-12
 
 조각은 형태를 만드는 예술이지만, 그 형태는 재료와 분리될 수 없다. 돌과 나무, 금속, 섬유, 플라스틱은 서로 다른 무게와 강도, 표면과 시간성을 갖는다. 조각가의 문법은 재료를 어떻게 다루고, 어떤 물성을 드러내거나 감추는가에서 출발한다.
 
-### 1. 마르셀 뒤샹: 무엇이 조각인가라는 질문
+#### 1. 마르셀 뒤샹: 무엇이 조각인가라는 질문
 
 마르셀 뒤샹(Marcel Duchamp)의 레디메이드는 조각의 문법을 근본적으로 흔들었다.
 
@@ -210,7 +210,7 @@ date: 2026-12-12
 
 이후 개념미술과 설치미술은 이러한 질문을 다양한 방식으로 이어받았다.
 
-### 2. 루이즈 부르주아: 재료에 새긴 기억
+#### 2. 루이즈 부르주아: 재료에 새긴 기억
 
 루이즈 부르주아(Louise Bourgeois)는 조각을 개인의 기억과 감정이 물질적 형태로 드러나는 공간으로 만들었다.
 
@@ -218,7 +218,7 @@ date: 2026-12-12
 
 부르주아의 문법은 재료와 형태를 심리적 경험에 연결하는 방식에서 만들어진다. 추상적인 감정을 설명하는 대신 관객이 그 감정을 신체적으로 경험하게 하는 것이다.
 
-### 3. 일본: 유코 모리와 물질의 우연성
+#### 3. 일본: 유코 모리와 물질의 우연성
 
 일본의 현대미술가 유코 모리(Yuko Mohri)는 일상적인 사물과 전자 부품, 자석, 모터, 소리 등을 활용해 움직이는 설치작품을 만든다.
 
@@ -226,7 +226,7 @@ date: 2026-12-12
 
 이러한 작업에서 조각은 고정된 형태가 아니라 시간에 따라 달라지는 사건이다. 조각의 문법이 물질의 형태를 넘어 물질 사이의 관계와 작동 방식으로 이동한 것이다.
 
-### 4. 한국: 권오상과 조각의 표면
+#### 4. 한국: 권오상과 조각의 표면
 
 한국 조각가 권오상은 사진과 조각의 관계를 새롭게 구성한 작가다.
 
@@ -234,7 +234,7 @@ date: 2026-12-12
 
 이 과정에서 조각의 무게와 물질성은 사진 이미지의 표면성과 충돌한다. 관객은 입체적인 대상을 보고 있지만, 그 표면은 사진으로 구성되어 있다. 조각이 실재하는 물질인가, 이미지의 집합인가라는 질문이 발생한다.
 
-### 5. 주목할 만한 한국·영미권 신예
+#### 5. 주목할 만한 한국·영미권 신예
 
 한국 출신으로 런던과 서울을 오가며 활동하는 이성은(Seongeun Lee)은 설치와 영상, 건축적인 공간 구성을 통해 이주와 이동, 소속감의 문제를 다룬다. 관객이 작품 안에서 길을 찾고 이동하도록 구성하는 방식은 조각을 단일한 물체에서 경험의 공간으로 확장한다. 영국 왕립조각가협회가 소개한 작가 정보에 따르면 그는 1994년생으로, 2025년 서울에서 개인전을 개최했다.<sup>[12]</sup>
 
@@ -253,7 +253,7 @@ date: 2026-12-12
 
 시각예술은 회화와 드로잉, 사진, 판화, 그래픽 디자인 등 이미지 중심의 창작을 포괄한다. 시각예술의 문법은 무엇을 그리는가뿐 아니라 무엇을 보게 만들고, 어떤 방식으로 시선을 움직이게 하는가에 의해 형성된다.
 
-### 1. 폴 세잔: 보는 방식의 전환
+#### 1. 폴 세잔: 보는 방식의 전환
 
 폴 세잔(Paul Cézanne)은 회화에서 사물을 하나의 고정된 시점으로 재현하는 방식에 의문을 제기했다.
 
@@ -267,7 +267,7 @@ date: 2026-12-12
 
 세잔의 시각적 실험은 입체주의로 이어지는 중요한 계기가 되었다. 하나의 시점으로 세계를 재현하는 규칙이 흔들리면서 화면은 복수의 시점과 구조를 받아들이기 시작했다.
 
-### 2. 데이비드 호크니: 이미지의 시간과 공간
+#### 2. 데이비드 호크니: 이미지의 시간과 공간
 
 영국의 데이비드 호크니(David Hockney)는 사진과 회화의 관계를 실험한 작가다.
 
@@ -275,7 +275,7 @@ date: 2026-12-12
 
 호크니의 작업은 사진이 객관적인 기록이라는 믿음에 질문을 던진다. 사진은 현실을 있는 그대로 보여주는 것이 아니라, 촬영자가 선택한 시점과 시간의 조합이라는 점을 드러낸다.
 
-### 3. 일본: 니시무라 유와 흐릿한 초점의 회화
+#### 3. 일본: 니시무라 유와 흐릿한 초점의 회화
 
 일본의 화가 니시무라 유(Yu Nishimura)는 사진과 회화의 경계를 탐색한다. 그의 회화는 사진처럼 보이는 장면을 다루면서도 초점이 흐려지고 이미지가 겹치는 듯한 효과를 만든다.
 
@@ -283,13 +283,13 @@ date: 2026-12-12
 
 아트넷은 그의 작업을 사진과 회화 사이의 관계, 중첩된 이미지와 흐릿한 초점이라는 관점에서 소개했다.<sup>[14]</sup>
 
-### 4. 한국: 이미지의 감시와 시선에 대한 질문
+#### 4. 한국: 이미지의 감시와 시선에 대한 질문
 
 한국 작가 정유진(Yujin Jung)은 위성사진과 디지털 이미지, 회화의 관계를 탐구한다. 작가의 작업 설명에 따르면 그는 위성 이미지에서 발견한 질감과 화면 위에 배치한 인물 형상을 결합해 보는 사람과 관찰당하는 사람의 관계를 다룬다.
 
 그의 회화는 관찰자의 시점을 높은 곳에 위치시킨다. 관객은 풍경을 내려다보는 동시에 그 풍경 안의 인물들이 감시와 노출의 조건에 놓여 있다는 사실을 인식하게 된다. 이미지를 그리는 행위가 세계를 바라보는 권력의 문제로 이어지는 것이다.
 
-### 5. 영미권: 이미지의 과잉과 불안정한 시각 언어
+#### 5. 영미권: 이미지의 과잉과 불안정한 시각 언어
 
 영국 작가 이시 우드(Issy Wood)는 회화와 사진, 대중문화 이미지를 결합해 소비와 욕망, 관계의 불안을 다룬다. 익숙한 이미지가 낯설게 보이도록 만드는 방식은 시각적 친숙함과 심리적 불편함 사이의 간격을 이용한다.
 
@@ -297,7 +297,7 @@ date: 2026-12-12
 
 두 작가는 서로 다른 방식으로 이미지의 안정성을 흔든다. 전자는 익숙한 이미지의 의미를 불안정하게 만들고, 후자는 형상과 색채의 관계를 통해 감정의 움직임을 시각화한다.
 
-### 6. 주목할 만한 신예: 이미지가 이미지를 바라보는 시대
+#### 6. 주목할 만한 신예: 이미지가 이미지를 바라보는 시대
 
 2025년과 2026년의 신진 작가를 살펴보면 이미지 자체보다 이미지가 생산되고 유통되는 구조에 관심을 갖는 작가들이 눈에 띈다.
 
@@ -311,7 +311,7 @@ date: 2026-12-12
 
 음악은 시간의 예술이다. 소리는 발생하고 사라지며, 그 사이에 리듬과 반복, 긴장과 해소가 만들어진다. 음악의 문법은 음높이와 화성, 박자뿐 아니라 소리의 질감과 공간, 침묵을 어떻게 구성하는가에 따라 달라진다.
 
-### 1. 피에르 셰페르: 악기에서 소리로 넓어진 음악의 재료
+#### 1. 피에르 셰페르: 악기에서 소리로 넓어진 음악의 재료
 
 프랑스의 작곡가 피에르 셰페르(Pierre Schaeffer)는 구체음악(musique concrète)의 창시자로 알려져 있다.
 
@@ -323,7 +323,7 @@ date: 2026-12-12
 
 이 작업은 오늘날 샘플링과 전자음악, 사운드 디자인의 역사적 토대 가운데 하나로 볼 수 있다.
 
-### 2. 브라이언 이노: 환경이 된 음악
+#### 2. 브라이언 이노: 환경이 된 음악
 
 영국의 브라이언 이노(Brian Eno)는 앰비언트 음악을 통해 음악의 기능과 청취 방식을 바꾸었다.
 
@@ -333,7 +333,7 @@ date: 2026-12-12
 
 이노의 문법은 음악을 선형적인 시간의 흐름에서 해방시킨 데 있다. 음악은 반드시 앞에서 뒤로 진행하는 것이 아니라, 청자가 어느 순간에 들어와도 경험할 수 있는 환경이 된다.
 
-### 3. 일본: 이케다 료지와 소리의 물리적 구조
+#### 3. 일본: 이케다 료지와 소리의 물리적 구조
 
 일본의 작곡가이자 미디어 아티스트 이케다 료지(Ryoji Ikeda)는 소리를 데이터와 수학적 구조, 극단적인 주파수의 경험으로 확장했다.
 
@@ -341,7 +341,7 @@ date: 2026-12-12
 
 이케다의 작품을 듣는 경험은 전통적인 음악 감상과 다르다. 청자는 멜로디를 따라가기보다 소리의 밀도와 강도, 주파수의 변화를 신체적으로 경험한다.
 
-### 4. 한국: 권병준과 소리의 공간화
+#### 4. 한국: 권병준과 소리의 공간화
 
 한국의 작곡가이자 사운드 아티스트 권병준은 음악과 연극, 미디어아트의 경계를 넘나든다. 그는 전자악기와 공간음향, 로봇 등을 활용해 소리가 발생하는 조건 자체를 작품으로 만든다.
 
@@ -349,7 +349,7 @@ date: 2026-12-12
 
 이 작업에서 음악은 더 이상 무대 위에서 연주되는 소리에 머물지 않는다. 관객의 이동과 공간의 구조가 음악적 경험을 구성한다.
 
-### 5. 영미권의 새로운 소리: 미카 레비와 홀리 허든
+#### 5. 영미권의 새로운 소리: 미카 레비와 홀리 허든
 
 영국의 작곡가 미카 레비(Mica Levi)는 영화음악과 실험음악을 넘나들며 소리의 질감을 독특하게 구성한다. 영화 《언더 더 스킨(Under the Skin)》의 음악은 현악기의 불안정한 음색과 반복적인 패턴을 활용해 인물의 정체성과 낯선 세계의 감각을 표현했다.
 
@@ -357,7 +357,7 @@ date: 2026-12-12
 
 이러한 작업은 음악의 문법이 악기나 음계의 문제가 아니라 소리의 생산과 소유, 청취 방식의 문제로 확장되고 있음을 보여준다.
 
-### 6. 주목할 만한 신예: 장르보다 제작 방식이 앞서는 음악가들
+#### 6. 주목할 만한 신예: 장르보다 제작 방식이 앞서는 음악가들
 
 최근 영미권 실험음악에서는 장르의 경계보다 제작 과정과 음향의 질감을 중심으로 활동하는 창작자들이 주목받는다. 알파 메이드(Alpha Maid)는 로파이한 제작 질감과 덥, 산업적인 음향, 불분명한 보컬을 결합해 독자적인 음악적 어휘를 형성한다. 2025년 발표작 《Is This a Queue》는 거친 사운드와 보다 독립적인 작곡 방식이 결합된 사례로 소개됐다.<sup>[20]</sup>
 
@@ -372,7 +372,7 @@ date: 2026-12-12
 
 문학은 언어를 재료로 삼는다. 그러나 문학의 문법은 단어와 문장을 배열하는 기술에만 머물지 않는다. 누가 이야기하는지, 어떤 정보를 숨기는지, 시간의 순서를 어떻게 바꾸는지, 독자가 무엇을 상상하도록 남겨두는지에 따라 작품의 경험이 달라진다.
 
-### 1. 제임스 조이스: 언어 규칙의 해체
+#### 1. 제임스 조이스: 언어 규칙의 해체
 
 제임스 조이스(James Joyce)의 《율리시스》는 문학의 문법을 바꾼 대표적인 작품이다.
 
@@ -382,7 +382,7 @@ date: 2026-12-12
 
 조이스의 문법은 이야기를 전달하는 수단으로서 언어를 사용하는 데서 벗어나, 언어 자체를 작품의 사건으로 만든다.
 
-### 2. 레이먼드 카버: 생략이 만드는 서사
+#### 2. 레이먼드 카버: 생략이 만드는 서사
 
 레이먼드 카버(Raymond Carver)의 단편소설은 절제된 문장과 생략을 통해 독자의 해석을 유도한다.
 
@@ -390,7 +390,7 @@ date: 2026-12-12
 
 카버의 문법은 무엇을 말할 것인가보다 무엇을 말하지 않을 것인가에 있다. 생략은 정보의 부족이 아니라 의미를 발생시키는 적극적인 장치다.
 
-### 3. 프랑스: 우엘벡과 에두아르 루이의 서로 다른 문법
+#### 3. 프랑스: 우엘벡과 에두아르 루이의 서로 다른 문법
 
 프랑스 현대문학에서 미셸 우엘벡(Michel Houellebecq)은 현대사회의 고립과 욕망, 소비문화의 문제를 건조한 문체와 냉소적인 시선으로 다룬다. 인물의 감정과 사회적 분석이 뒤섞이며 소설은 개인의 이야기인 동시에 사회에 대한 관찰이 된다.
 
@@ -398,7 +398,7 @@ date: 2026-12-12
 
 두 작가는 서로 다른 방식으로 문학의 경계를 확장한다. 우엘벡이 냉소적인 관찰을 통해 사회의 모순을 드러낸다면, 루이는 개인의 경험을 사회적 구조를 읽는 방법으로 활용한다.
 
-### 4. 일본: 리에 쿠단과 생성형 AI의 저작권 문제
+#### 4. 일본: 리에 쿠단과 생성형 AI의 저작권 문제
 
 일본의 작가 구단 리에(九段理江)는 2024년 아쿠타가와상을 수상한 작가다. 수상작 《도쿄도 동정탑(東京都同情塔)》은 AI가 일상에 들어온 사회를 배경으로 인간의 언어와 건축, 윤리의 문제를 다룬다.
 
@@ -406,7 +406,7 @@ date: 2026-12-12
 
 이 사례는 AI 시대의 문학적 창작을 이해하는 데 중요하다. AI를 사용했다는 사실만으로 작품의 창작성이 사라지는 것은 아니다. 오히려 작품의 내용과 창작 과정, 언어의 선택을 함께 검토해야 한다.
 
-### 5. 한국: 장르와 형식의 경계를 넘는 작가들
+#### 5. 한국: 장르와 형식의 경계를 넘는 작가들
 
 한국문학에서는 장르적 관습과 서사 구조를 변형하는 작가들이 꾸준히 등장해 왔다.
 
@@ -416,7 +416,7 @@ date: 2026-12-12
 
 이들의 공통점은 특정한 문체를 반복하는 데 있지 않다. 독자가 익숙하게 받아들이는 이야기의 질서를 흔들고, 언어와 서사의 관계를 새롭게 구성한다는 데 있다.
 
-### 6. 영미권의 신진 작가: 서사의 구조를 다시 조립하다
+#### 6. 영미권의 신진 작가: 서사의 구조를 다시 조립하다
 
 영국의 신진 작가 가운데 주목할 만한 사례로 누사이바 유니스(Nussaibah Younis)를 들 수 있다. 그의 데뷔작 《Fundamentally》(2025)는 국제개발과 정치, 종교, 성별의 문제를 블랙코미디의 형식으로 다룬다. 사회적이고 정치적인 주제를 무거운 논설문처럼 전달하는 대신, 풍자와 유머를 통해 독자의 기대를 뒤집는다.
 
@@ -434,7 +434,7 @@ date: 2026-12-12
 
 공연예술의 문법은 움직임과 대사, 무대와 관객의 관계, 반복과 즉흥성, 신체의 물리적 한계를 어떻게 다루는가에 따라 달라진다.
 
-### 1. 피나 바우슈: 감정과 관계의 언어가 된 춤
+#### 1. 피나 바우슈: 감정과 관계의 언어가 된 춤
 
 독일의 안무가 피나 바우슈(Pina Bausch)는 현대무용의 문법을 크게 변화시킨 인물이다.
 
@@ -442,13 +442,13 @@ date: 2026-12-12
 
 바우슈의 작품에서 반복은 단순한 동작의 재현이 아니다. 같은 행동이 계속될수록 인물 사이의 권력관계와 감정의 변화가 드러난다. 무대는 이야기를 설명하는 장소가 아니라 관계가 발생하는 공간이 된다.
 
-### 2. 프랑스: 지젤 비엔과 신체의 불안정성
+#### 2. 프랑스: 지젤 비엔과 신체의 불안정성
 
 프랑스의 연출가이자 안무가 지젤 비엔(Gisèle Vienne)은 인형과 실제 배우, 조명과 음악을 결합해 현실과 허구의 경계를 흔드는 작품을 만든다.
 
 그의 작업에서 인형은 단순한 소품이 아니다. 인간의 신체와 비슷하지만 인간이 아닌 존재로서 관객의 시선을 불안하게 만든다. 실제 배우의 움직임과 인형의 정지된 자세가 결합하면서 무대는 현실적인 시간과 비현실적인 시간이 공존하는 공간이 된다.
 
-### 3. 일본: 오카다 도시키와 일상의 어긋남
+#### 3. 일본: 오카다 도시키와 일상의 어긋남
 
 일본의 연출가 오카다 도시키(岡田利規)는 극단 첼핏슈(Chelfitsch)를 통해 독자적인 연극 언어를 발전시켰다.
 
@@ -456,7 +456,7 @@ date: 2026-12-12
 
 오카다의 문법은 대사와 몸짓을 일치시키는 전통적인 연극 연기의 규칙을 해체한다. 말과 몸 사이의 틈이 작품의 의미를 만든다.
 
-### 4. 한국: 정금형과 신체의 경계
+#### 4. 한국: 정금형과 신체의 경계
 
 한국의 퍼포먼스 아티스트 정금형은 신체와 사물, 기계의 관계를 탐구한다. 그는 인형과 기계 장치, 일상적인 물건을 사용해 신체의 욕망과 통제, 인간과 비인간의 경계를 다룬다.
 
@@ -464,13 +464,13 @@ date: 2026-12-12
 
 자하 쿠(Jaha Koo)는 연극과 영상, 음악, 기술을 결합해 한국의 역사와 사회적 기억을 다룬다. 그의 작업에서는 실제 인물의 목소리와 영상, 전자 장치가 무대 위에서 서로 다른 시간의 층위를 만든다.
 
-### 5. 영미권: 신체와 기술의 결합
+#### 5. 영미권: 신체와 기술의 결합
 
 영국의 안무가 웨인 맥그리거(Wayne McGregor)는 움직임과 인지과학, 기술을 결합한 작업을 지속해 왔다. 그는 신체의 움직임을 고정된 안무의 반복으로만 보지 않고, 새로운 움직임을 생성하는 시스템으로 탐구한다.
 
 이러한 작업은 공연예술이 인간의 신체만을 표현 수단으로 삼는다는 전통적인 생각을 확장한다. 기술은 무용수의 움직임을 기록하고 분석하며, 새로운 움직임의 가능성을 제안하는 요소가 된다.
 
-### 6. 공연예술에서 문법의 핵심
+#### 6. 공연예술에서 문법의 핵심
 
 공연예술의 문법은 작품을 기록한 영상만으로 완전히 설명하기 어렵다. 같은 동작이라도 실제 무대에서 어떤 거리와 속도로 수행되는지, 관객이 어느 위치에서 바라보는지, 공연자와 관객 사이에 어떤 긴장이 발생하는지에 따라 경험이 달라진다.
 
@@ -485,7 +485,7 @@ date: 2026-12-12
 
 영화는 사진과 연극, 문학, 음악의 요소를 결합하지만, 그것들을 단순히 합산한 예술은 아니다. 영화는 카메라의 시점과 편집, 시간의 압축과 확장, 소리와 이미지의 관계를 통해 독자적인 문법을 형성했다.
 
-### 1. 세르게이 에이젠슈테인: 충돌하는 이미지와 의미
+#### 1. 세르게이 에이젠슈테인: 충돌하는 이미지와 의미
 
 세르게이 에이젠슈테인(Sergei Eisenstein)은 몽타주 이론을 통해 영화의 의미가 개별 장면 자체가 아니라 장면 사이의 충돌에서 발생한다고 보았다.
 
@@ -499,7 +499,7 @@ date: 2026-12-12
 <p class="src">출처: 미국 의회도서관 소장 포토크롬 엽서(디트로이트 퍼블리싱 컴퍼니, 1905년 발행, 사진은 1890~1900년경). 영화의 한 장면이 아니라 영화 이전의 계단 사진이다. 1931년 이전에 발표된 사진으로 퍼블릭 도메인이다.</p>
 </figure>
 
-### 2. 장뤽 고다르: 영화 안에서 영화의 규칙 묻기
+#### 2. 장뤽 고다르: 영화 안에서 영화의 규칙 묻기
 
 프랑스 누벨바그의 대표적인 감독 장뤽 고다르(Jean-Luc Godard)는 영화의 연속성과 자연스러운 편집에 의문을 제기했다.
 
@@ -507,7 +507,7 @@ date: 2026-12-12
 
 고다르의 문법은 영화가 자신의 제작 방식과 표현 규칙을 작품 안에서 드러낼 수 있다는 가능성을 보여줬다.
 
-### 3. 일본: 사토시 곤과 편집의 심리학
+#### 3. 일본: 사토시 곤과 편집의 심리학
 
 일본의 애니메이션 감독 사토시 곤(今敏)은 현실과 환상, 기억과 현재를 편집의 방식으로 연결한 작가다.
 
@@ -517,7 +517,7 @@ date: 2026-12-12
 
 사토시 곤의 문법은 편집을 시간의 연결 수단에서 관객의 인식 자체를 조작하는 장치로 확장했다.
 
-### 4. 신보 아키유키와 애니메이션의 영화적 문법
+#### 4. 신보 아키유키와 애니메이션의 영화적 문법
 
 신보 아키유키의 사례는 영화와 애니메이션을 비교할 때도 중요하다.
 
@@ -527,7 +527,7 @@ date: 2026-12-12
 
 이것은 애니메이션의 제작 조건을 미학적 문법으로 전환한 사례다. 인력과 시간의 제약은 표현의 결핍으로만 남지 않고, 화면의 구성과 편집을 통해 새로운 방식으로 활용된다.
 
-### 5. 한국: 홍상수와 반복의 변주
+#### 5. 한국: 홍상수와 반복의 변주
 
 홍상수 감독의 영화는 제한된 공간과 인물, 일상적인 대화, 반복되는 상황을 통해 관계의 미묘한 변화를 다룬다.
 
@@ -537,7 +537,7 @@ date: 2026-12-12
 
 박찬욱은 정교한 화면 구성과 색채, 미장센, 편집을 통해 장르적 긴장과 감각적 쾌감을 구성한다. 칸 영화제는 그의 영화를 서사와 스타일, 도덕적 태도에서 대담한 특징을 보이는 작품으로 설명한다.<sup>[26]</sup>
 
-### 6. 주목할 만한 신예: 허가영과 디에고 세스페데스
+#### 6. 주목할 만한 신예: 허가영과 디에고 세스페데스
 
 2025년 칸 영화제 라 시네프 부문에서 1등상을 받은 한국 감독 허가영의 단편 《첫여름(First Summer)》은 주목할 만한 신진 감독의 사례다. 작품은 손녀의 결혼식보다 세상을 떠난 친구의 49재에 참석하고 싶어 하는 노년 여성의 이야기를 다룬다. 가족과 죽음, 애도의 문제를 일상적인 선택의 장면으로 구성한다.<sup>[24]</sup>
 
@@ -553,7 +553,7 @@ date: 2026-12-12
 
 미디어예술의 중요한 특징은 매체가 단순한 전달 수단이 아니라 작품의 일부가 된다는 점이다.
 
-### 1. 니콜라스 쇠페르: 반응하는 조각
+#### 1. 니콜라스 쇠페르: 반응하는 조각
 
 프랑스의 니콜라스 쇠페르(Nicolas Schöffer)는 1956년 사이버네틱 조각 《CYSP 1》을 제작했다.
 
@@ -561,7 +561,7 @@ date: 2026-12-12
 
 프랑스 문화부의 디지털예술 연표는 《CYSP 1》을 초기 인터랙티브 전자조각의 중요한 사례로 소개한다.<sup>[2]</sup>
 
-### 2. 모리스 베나윤: 관객의 행동으로 완성되는 작품
+#### 2. 모리스 베나윤: 관객의 행동으로 완성되는 작품
 
 프랑스의 미디어 아티스트 모리스 베나윤(Maurice Benayoun)은 가상현실과 인터랙티브 설치를 통해 관객의 행동이 작품의 구성 요소가 되는 방식을 실험했다.
 
@@ -569,7 +569,7 @@ date: 2026-12-12
 
 작품은 관객이 이미지를 소비하는 방식 자체를 질문한다. 사진을 찍는 행위가 기억을 보존하는 것인지, 현실을 대상화하는 것인지, 폭력의 이미지를 다시 소비하는 것인지 생각하게 한다.
 
-### 3. 일본: 다이토 마나베와 신체의 데이터화
+#### 3. 일본: 다이토 마나베와 신체의 데이터화
 
 일본의 미디어 아티스트 다이토 마나베(Daito Manabe)는 신체와 전자신호, 알고리즘, 영상기술을 결합한다.
 
@@ -577,7 +577,7 @@ date: 2026-12-12
 
 이 작업에서 신체는 감정을 표현하는 자연적인 존재인 동시에 데이터로 변환될 수 있는 시스템이다. 인간의 몸과 기계의 관계를 시각적으로 드러낸다는 점에서 미디어예술의 중요한 사례다.
 
-### 4. 한국과 영국: 김치앤칩스
+#### 4. 한국과 영국: 김치앤칩스
 
 한국의 미미 손(Mimi Son)과 영국의 엘리엇 우즈(Elliot Woods)가 결성한 김치앤칩스(Kimchi and Chips)는 한국과 영국의 창작자가 협업해 만든 미디어아트 스튜디오다.
 
@@ -587,13 +587,13 @@ date: 2026-12-12
 
 이 사례는 미디어예술에서 독자적인 문법이 개인의 스타일만으로 만들어지지 않는다는 사실을 보여준다. 예술가와 엔지니어, 공간과 기술이 함께 작품의 표현 체계를 구성한다.
 
-### 5. 한국: 권병준과 김치앤칩스 이후의 미디어예술
+#### 5. 한국: 권병준과 김치앤칩스 이후의 미디어예술
 
 권병준의 사운드 설치작업은 미디어예술과 음악, 공연예술의 경계를 넘나든다. 관객이 이동하면서 소리를 경험하는 방식은 작품의 의미가 고정된 화면이나 오브제에만 존재하지 않는다는 사실을 보여준다.
 
 또한 한국의 미디어아트는 데이터 시각화와 인공지능, 생태환경, 로봇, 가상현실 등으로 확장되고 있다. 다만 기술을 활용했다는 사실만으로 독자적인 미디어예술 문법이 만들어지는 것은 아니다. 기술의 작동 방식이 어떤 감각적·사회적 경험으로 연결되는지 검토해야 한다.
 
-### 6. 영미권: 로런 리 매카시와 감시의 일상화
+#### 6. 영미권: 로런 리 매카시와 감시의 일상화
 
 미국의 작가 로런 리 매카시(Lauren Lee McCarthy)는 감시와 자동화, 인간관계의 기술적 매개를 탐구한다.
 
@@ -620,7 +620,7 @@ date: 2026-12-12
 <p class="src">출처: 인터넷 아카이브, 게티연구소 소장본 「Histoire de Mr. Jabot」. 1833년에 나온 책으로 퍼블릭 도메인이다.</p>
 </figure>
 
-### 1. 윌 아이스너: 연속 이미지의 서사 구조
+#### 1. 윌 아이스너: 연속 이미지의 서사 구조
 
 미국의 만화가 윌 아이스너(Will Eisner)는 만화를 ‘순차예술(Sequential Art)’로 설명했다.
 
@@ -628,13 +628,13 @@ date: 2026-12-12
 
 만화의 문법은 바로 이 생략에 있다. 만화가 모든 움직임을 보여주지 않기 때문에 독자는 이미지 사이의 공백을 스스로 채운다.
 
-### 2. 크리스 웨어: 하나의 구조가 된 페이지
+#### 2. 크리스 웨어: 하나의 구조가 된 페이지
 
 미국의 만화가 크리스 웨어(Chris Ware)는 페이지의 구성과 반복적인 도형, 시간의 분절을 활용해 독특한 그래픽 서사를 만든다.
 
 그의 작품에서 페이지는 이야기를 담는 그릇이 아니다. 독자가 시선을 이동하고 정보를 연결하는 하나의 구조다. 작은 칸과 반복되는 이미지, 서로 다른 시간의 층위가 결합하면서 독자는 페이지를 읽는 동시에 해석하게 된다.
 
-### 3. 일본: 마쓰모토 타이요와 만화의 공간감
+#### 3. 일본: 마쓰모토 타이요와 만화의 공간감
 
 일본의 만화가 마쓰모토 타이요(松本大洋)는 인물의 심리와 공간의 관계를 독특한 선과 구도로 표현한다.
 
@@ -642,7 +642,7 @@ date: 2026-12-12
 
 그의 만화는 칸의 크기와 배치, 선의 밀도, 시선의 이동을 통해 영화적인 공간감을 만들어낸다.
 
-### 4. 프랑스: 루이스 트롱댕과 우바포
+#### 4. 프랑스: 루이스 트롱댕과 우바포
 
 프랑스 만화가 루이스 트롱댕(Lewis Trondheim)은 만화의 규칙을 실험하는 집단 우바포(OuBaPo, Ouvroir de Bande Dessinée Potentielle)의 활동과도 연결된다.
 
@@ -650,7 +650,7 @@ date: 2026-12-12
 
 이는 창작의 자유가 반드시 제약이 없는 상태에서만 발생하는 것은 아니라는 점을 보여준다. 오히려 특정한 규칙을 설정하고 그 규칙을 변형하는 과정에서 새로운 표현이 나올 수 있다.
 
-### 5. 한국: 웹툰의 스크롤 문법
+#### 5. 한국: 웹툰의 스크롤 문법
 
 한국의 웹툰은 만화의 문법을 디지털 환경에 맞게 바꾼 중요한 사례다.
 
@@ -660,7 +660,7 @@ date: 2026-12-12
 
 프랑스 문화부의 만화 연표는 2014년 한국 웹툰 플랫폼의 확산을 디지털 만화의 새로운 형식이 널리 퍼진 계기로 기록한다.<sup>[3]</sup>
 
-### 6. 영미권: 틸리 월든과 자전적 그래픽 서사
+#### 6. 영미권: 틸리 월든과 자전적 그래픽 서사
 
 미국의 만화가 틸리 월든(Tillie Walden)은 자전적 경험과 정체성, 관계를 그래픽 노블의 형식으로 다룬다.
 
@@ -678,7 +678,7 @@ date: 2026-12-12
 
 게임은 대사나 이미지로만 주장하지 않는다. 이용자가 어떤 행동을 할 수 있고, 어떤 행동이 금지되며, 어떤 결과가 발생하는지를 통해 세계에 대한 관점을 전달한다.
 
-### 1. 프롬소프트웨어: 공간과 규칙으로 짠 서사
+#### 1. 프롬소프트웨어: 공간과 규칙으로 짠 서사
 
 일본의 게임 개발사 프롬소프트웨어(FromSoftware)는 《다크 소울》과 《블러드본》, 《엘든 링》 등을 통해 독자적인 게임 문법을 발전시켰다.
 
@@ -688,7 +688,7 @@ date: 2026-12-12
 
 게임에서 공간은 단순히 이동하는 배경이 아니다. 이용자가 세계를 이해하는 방식 자체를 결정한다.
 
-### 2. 코지마 히데오: 서사적 경험이 된 게임 규칙
+#### 2. 코지마 히데오: 서사적 경험이 된 게임 규칙
 
 코지마 히데오(Hideo Kojima)는 게임의 서사와 시스템, 영화적 연출을 결합해 온 창작자다.
 
@@ -696,7 +696,7 @@ date: 2026-12-12
 
 《데스 스트랜딩》은 이동과 연결을 게임의 핵심 행위로 삼는다. 이용자는 물건을 운반하고 지형을 통과하며 다른 이용자가 남긴 구조물을 활용한다. 연결이라는 주제는 이야기의 소재에 머무르지 않고 게임의 규칙으로 구현된다.
 
-### 3. 한국: 소미와 서사의 재구성
+#### 3. 한국: 소미와 서사의 재구성
 
 한국의 독립 게임 개발자 소미(Somi)는 《노 케이스 슈드 리메인 언솔브드(No Case Should Remain Unsolved)》를 통해 기억과 진술, 추론의 관계를 게임의 규칙으로 구성했다.
 
@@ -706,7 +706,7 @@ date: 2026-12-12
 
 소미의 작업은 게임의 서사적 의미가 텍스트만으로 구성되지 않는다는 점을 보여준다. 플레이어가 정보를 배열하고 추론하는 행위 자체가 서사의 일부다.
 
-### 4. 한국의 독립 게임: 규칙과 감각의 실험
+#### 4. 한국의 독립 게임: 규칙과 감각의 실험
 
 한국의 독립 게임 개발사 레드캔들게임즈(RedCandleGames)는 《나인 솔즈(Nine Sols)》를 통해 동양적 신화와 사이버펑크적 세계관, 정교한 액션 시스템을 결합했다.
 
@@ -714,7 +714,7 @@ date: 2026-12-12
 
 이러한 사례는 한국 게임의 고유한 문법이 특정한 국가적 스타일을 반복하는 데서 만들어지는 것이 아니라, 기존 장르의 규칙과 문화적 참조를 새롭게 결합하는 과정에서 형성될 수 있음을 보여준다.
 
-### 5. 영미권: 인디게임의 문법적 실험
+#### 5. 영미권: 인디게임의 문법적 실험
 
 미국의 게임 개발자 토비 폭스(Toby Fox)는 《언더테일(Undertale)》에서 전투와 대화, 선택의 관계를 새롭게 구성했다.
 
@@ -724,7 +724,7 @@ date: 2026-12-12
 
 2025년 IGF는 《Consume Me》를 최고상과 누오보상을 수상한 작품으로 선정했다. 이 작품은 게임의 규칙이 개인적 경험과 사회적 압력을 표현하는 방식으로 활용될 수 있음을 보여준다.<sup>[30]</sup>
 
-### 6. 제10예술에서 문법의 핵심
+#### 6. 제10예술에서 문법의 핵심
 
 게임은 다른 예술보다 문법의 개념을 구체적으로 드러낸다. 이용자가 할 수 있는 행동과 할 수 없는 행동, 행동에 따른 보상과 처벌, 정보가 제공되는 방식이 모두 작품의 구성 요소이기 때문이다.
 
@@ -1099,7 +1099,7 @@ Architecture is the most material and social of the ten arts. An architect desig
 
 The grammar of architecture does not come from originality of form alone. It is shaped by how structure and material, light and circulation, surroundings and the behaviour of users relate to one another.
 
-### 1. Le Corbusier: The grammar of modern architecture
+#### 1. Le Corbusier: The grammar of modern architecture
 
 One cannot talk about French architecture without Le Corbusier. He turned architecture from a matter of ornament and style into a matter of organising space and structure.
 
@@ -1109,7 +1109,7 @@ Villa Savoye is the representative example of this grammar. The building leaves 
 
 Le Corbusier's influence ran through modern architecture as a whole. But as his grammar spread worldwide, it was at times repeated as an international style that ignored local climate, ways of living and cultural context. It is a case in which a new grammar, at the moment it becomes a universal rule, can recreate the very conventions it first criticised.
 
-### 2. Anne Lacaton and Jean-Philippe Vassal: Expanding existing space instead of demolishing it
+#### 2. Anne Lacaton and Jean-Philippe Vassal: Expanding existing space instead of demolishing it
 
 The French architects Anne Lacaton and Jean-Philippe Vassal did not look for originality in making new buildings.
 
@@ -1119,7 +1119,7 @@ A representative case is the renovation of housing estates in Bordeaux, France. 
 
 Their grammar is closer to "how to use what already exists differently" than to "making something new." It finds the value of architecture in use and change over time rather than in completed form.
 
-### 3. Japan: Riken Yamamoto and architecture that designs the boundary of community
+#### 3. Japan: Riken Yamamoto and architecture that designs the boundary of community
 
 The Japanese architect Riken Yamamoto won the Pritzker Architecture Prize in 2024. He treats the boundary between the private and the public as an important problem in architecture.
 
@@ -1129,7 +1129,7 @@ The Pritzker jury stressed that his architecture reconfigures the boundary betwe
 
 What deserves attention in Yamamoto's case is that an original architectural grammar cannot be reduced to a particular look. What makes his buildings recognisable is less a repeated form than a consistent question: how to adjust relations among people through space.
 
-### 4. Korea: Yong Ju Lee Architecture and the ecological extension of computed form
+#### 4. Korea: Yong Ju Lee Architecture and the ecological extension of computed form
 
 Among young Korean architects, Yong Ju Lee Architecture is a notable example.
 
@@ -1137,7 +1137,7 @@ Their work combines computation-based design, material experiment and ecological
 
 Their grammar lies in not using digital technology only as a means of making the outer form of a building complex. Through computation, they link material, structure and ecological conditions in a new way.<sup>[7, 8]</sup>
 
-### 5. The English-speaking world and newcomers: Assemble and new architectural practice
+#### 5. The English-speaking world and newcomers: Assemble and new architectural practice
 
 The British architecture and design collective Assemble widened the common view that an architect is a professional who designs a finished form. They have experimented with making spaces together with local residents and taking part in the process of building and using.
 
@@ -1153,7 +1153,7 @@ In architecture, the core of creative grammar lies not in how unique a new form 
 
 Sculpture is the art of making form, but its form cannot be separated from its material. Stone and wood, metal, fibre and plastic each have different weight and strength, different surfaces and temporality. A sculptor's grammar starts from how the material is handled and which of its properties are revealed or hidden.
 
-### 1. Marcel Duchamp: The question of what counts as sculpture
+#### 1. Marcel Duchamp: The question of what counts as sculpture
 
 Marcel Duchamp's readymades shook the grammar of sculpture at its root.
 
@@ -1169,7 +1169,7 @@ Duchamp's work widened sculpture from a matter of production technique and mater
 
 Conceptual art and installation art later took up this question in various ways.
 
-### 2. Louise Bourgeois: Memory carved into material
+#### 2. Louise Bourgeois: Memory carved into material
 
 Louise Bourgeois made sculpture a space where personal memory and emotion take material form.
 
@@ -1177,7 +1177,7 @@ In her work, the body and the house, the spider and the prison are not mere figu
 
 Bourgeois's grammar comes from linking material and form to psychological experience. Instead of explaining an abstract feeling, she lets the viewer experience that feeling bodily.
 
-### 3. Japan: Yuko Mohri and the contingency of matter
+#### 3. Japan: Yuko Mohri and the contingency of matter
 
 The Japanese contemporary artist Yuko Mohri makes moving installations using everyday objects, electronic parts, magnets, motors and sound.
 
@@ -1185,7 +1185,7 @@ Her work differs from displaying a single finished sculpture. It builds systems 
 
 In such work, sculpture is not a fixed form but an event that changes over time. The grammar of sculpture has moved beyond the form of matter to the relations among matter and how it operates.
 
-### 4. Korea: Kwon Osang and the surface of sculpture
+#### 4. Korea: Kwon Osang and the surface of sculpture
 
 The Korean sculptor Kwon Osang is an artist who newly composed the relation between photography and sculpture.
 
@@ -1193,7 +1193,7 @@ His early representative series, *Deodorant Type*, makes three-dimensional forms
 
 In the process the weight and materiality of sculpture collide with the surface quality of the photographic image. The viewer sees a three-dimensional object, but its surface is made of photographs. The question arises: is the sculpture a real material or a collection of images?
 
-### 5. Newcomers from Korea and the English-speaking world
+#### 5. Newcomers from Korea and the English-speaking world
 
 Seongeun Lee, a Korean-born artist who works between London and Seoul, deals with migration, movement and belonging through installation, video and architectural composition. Her way of making viewers find their way and move inside a work extends sculpture from a single object to a space of experience. According to the artist information presented by the Royal Society of Sculptors, she was born in 1994 and held a solo exhibition in Seoul in 2025.<sup>[12]</sup>
 
@@ -1212,7 +1212,7 @@ The notable shift in sculpture is that the centre of the work moves from object 
 
 Visual art covers image-centred creation such as painting, drawing, photography, printmaking and graphic design. Its grammar is shaped not only by what is drawn but by what viewers are made to see and how their gaze is made to move.
 
-### 1. Paul Cézanne: Changing the way of seeing itself
+#### 1. Paul Cézanne: Changing the way of seeing itself
 
 Paul Cézanne questioned the way painting represents objects from a single fixed viewpoint.
 
@@ -1226,7 +1226,7 @@ In his still lifes, the edge of the table, the plate and the shapes of the fruit
 
 Cézanne's visual experiments became an important opening toward Cubism. As the rule of representing the world from one viewpoint wavered, the picture plane began to accept plural viewpoints and structures.
 
-### 2. David Hockney: Recomposing the time and space of the image
+#### 2. David Hockney: Recomposing the time and space of the image
 
 The British artist David Hockney experimented with the relation between photography and painting.
 
@@ -1234,7 +1234,7 @@ His photo-collage work builds a single scene by joining many photographs. A phot
 
 Hockney's work questions the belief that photography is an objective record. It reveals that a photograph is not reality as it is but a combination of viewpoint and time chosen by the photographer.
 
-### 3. Japan: Yu Nishimura and painting of blurred focus
+#### 3. Japan: Yu Nishimura and painting of blurred focus
 
 The Japanese painter Yu Nishimura explores the border between photography and painting. His paintings deal with scenes that look like photographs, yet create the effect of blurred focus and overlapping images.
 
@@ -1242,13 +1242,13 @@ Painting landscapes and figures, cars and animals, he carries into painting the 
 
 Artnet presented his work in terms of the relation between photography and painting, overlapping images and blurred focus.<sup>[14]</sup>
 
-### 4. Korea: Questions of surveillance and the gaze in images
+#### 4. Korea: Questions of surveillance and the gaze in images
 
 The Korean artist Yujin Jung explores the relation among satellite photographs, digital images and painting. According to the artist's description of her work, she combines textures found in satellite images with human figures placed on the canvas to deal with the relation between the one who sees and the one who is watched.
 
 Her paintings place the observer's viewpoint high up. Viewers look down on a landscape and at the same time realise that the figures in it are under conditions of surveillance and exposure. The act of drawing an image leads to the question of the power of looking at the world.
 
-### 5. The English-speaking world: Excess of images and an unstable visual language
+#### 5. The English-speaking world: Excess of images and an unstable visual language
 
 The British artist Issy Wood combines painting, photography and popular-culture images to deal with consumption, desire and anxiety in relationships. Making familiar images look strange, she uses the gap between visual familiarity and psychological discomfort.
 
@@ -1256,7 +1256,7 @@ Jadé Fadojutimi composes the movement of feeling in paint through intense colou
 
 The two artists unsettle the stability of the image in different ways. The former destabilises the meaning of familiar images, and the latter visualises the movement of feeling through the relation of form and colour.
 
-### 6. Newcomers: An age when images look at images
+#### 6. Newcomers: An age when images look at images
 
 Looking at emerging artists of 2025 and 2026, one notices those interested less in the image itself than in the structure in which images are produced and circulated.
 
@@ -1270,7 +1270,7 @@ The important change in visual art is that the ability to make good images has b
 
 Music is an art of time. Sound arises and disappears, and between the two rhythm and repetition, tension and release are made. The grammar of music depends not only on pitch, harmony and metre but on how the texture and space of sound, and silence, are composed.
 
-### 1. Pierre Schaeffer: Widening the material of music from instruments to sound
+#### 1. Pierre Schaeffer: Widening the material of music from instruments to sound
 
 The French composer Pierre Schaeffer is known as the founder of *musique concrète*.
 
@@ -1282,7 +1282,7 @@ The Bibliothèque nationale de France (BnF) presents *Symphonie pour un homme se
 
 This work can be seen as one of the historical foundations of today's sampling, electronic music and sound design.
 
-### 2. Brian Eno: Making music an environment, not a finished work
+#### 2. Brian Eno: Making music an environment, not a finished work
 
 The British musician Brian Eno changed the function of music and the way of listening through ambient music.
 
@@ -1292,7 +1292,7 @@ He moved away from the traditional idea that music must focus the listener's att
 
 Eno's grammar lies in freeing music from linear time. Music does not necessarily proceed from front to back; it becomes an environment that a listener can enter at any moment.
 
-### 3. Japan: Ryoji Ikeda and the physical structure of sound
+#### 3. Japan: Ryoji Ikeda and the physical structure of sound
 
 The Japanese composer and media artist Ryoji Ikeda extended sound to data, mathematical structure and the experience of extreme frequencies.
 
@@ -1300,7 +1300,7 @@ His work combines very precise electronic tones, repeating patterns and visualis
 
 Listening to Ikeda's work differs from traditional music listening. The listener experiences the density and intensity of sound and changes of frequency bodily, rather than following a melody.
 
-### 4. Korea: Kwon Byungjun and the spatialisation of sound
+#### 4. Korea: Kwon Byungjun and the spatialisation of sound
 
 The Korean composer and sound artist Kwon Byungjun crosses the borders of music, theatre and media art. Using electronic instruments, spatial audio and robots, he makes the very conditions under which sound occurs into the work.
 
@@ -1308,7 +1308,7 @@ Kwon studied the development of electronic instruments at STEIM in the Netherlan
 
 In this work music no longer stays with sound played on a stage. The movement of the audience and the structure of the space make up the musical experience.
 
-### 5. New sounds from the English-speaking world: Mica Levi and Holly Herndon
+#### 5. New sounds from the English-speaking world: Mica Levi and Holly Herndon
 
 The British composer Mica Levi moves between film music and experimental music and composes the texture of sound in a distinctive way. The music for the film *Under the Skin* used the unstable timbre of strings and repeating patterns to express a character's identity and the sensation of a strange world.
 
@@ -1316,7 +1316,7 @@ Holly Herndon combines artificial intelligence, voice synthesis and electronic m
 
 Such work shows that the grammar of music is widening from a matter of instruments and scales to a matter of how sound is produced, owned and heard.
 
-### 6. Newcomers: Musicians whose way of making comes before genre
+#### 6. Newcomers: Musicians whose way of making comes before genre
 
 In recent English-language experimental music, attention goes to creators who work around process and the texture of sound more than the borders of genre. Alpha Maid forms a vocabulary of its own by combining lo-fi production texture, dub, industrial sound and indistinct vocals. The 2025 release *Is This a Queue* was presented as a case in which rough sound meets a more independent way of composing.<sup>[20]</sup>
 
@@ -1330,7 +1330,7 @@ In music, creative grammar does not end with choosing a genre. The core is what 
 
 Literature takes language as its material. But the grammar of literature does not stay with the craft of arranging words and sentences. The experience of a work changes with who is telling, what information is withheld, how the order of time is altered and what the reader is left to imagine.
 
-### 1. James Joyce: Dismantling the rules of language
+#### 1. James Joyce: Dismantling the rules of language
 
 James Joyce's *Ulysses* is a representative work that changed the grammar of literature.
 
@@ -1340,7 +1340,7 @@ In *Finnegans Wake*, language itself is transformed still more intricately. Seve
 
 Joyce's grammar leaves the use of language as a means of conveying a story and makes language itself the event of the work.
 
-### 2. Raymond Carver: Narrative made by omission
+#### 2. Raymond Carver: Narrative made by omission
 
 Raymond Carver's short stories guide the reader's interpretation through restrained sentences and omission.
 
@@ -1348,7 +1348,7 @@ In his work the important event is often not explained directly. The story is bu
 
 Carver's grammar lies in what is not said more than in what is said. Omission is not a lack of information but an active device that generates meaning.
 
-### 3. France: The different grammars of Houellebecq and Édouard Louis
+#### 3. France: The different grammars of Houellebecq and Édouard Louis
 
 In contemporary French literature, Michel Houellebecq treats isolation, desire and consumer culture in modern society in a dry style with a cynical gaze. Characters' feelings and social analysis mix, and the novel becomes at once an individual's story and an observation of society.
 
@@ -1356,7 +1356,7 @@ In contemporary French literature, Michel Houellebecq treats isolation, desire a
 
 The two writers widen the borders of literature in different ways. Where Houellebecq reveals the contradictions of society through cynical observation, Louis uses personal experience as a way of reading social structure.
 
-### 4. Japan: Rie Kudan and the copyright question of generative AI
+#### 4. Japan: Rie Kudan and the copyright question of generative AI
 
 The Japanese writer Rie Kudan (九段理江) won the Akutagawa Prize in 2024. Her winning work, *Tokyo-to Dojo-to* (東京都同情塔), deals with human language, architecture and ethics in a society where AI has entered daily life.
 
@@ -1364,7 +1364,7 @@ One reason the work drew attention was that the author said she used generative 
 
 This case matters for understanding literary creation in the age of AI. The fact of having used AI does not by itself erase a work's creativity. Rather, the content of the work, the process of creation and the choice of language have to be examined together.
 
-### 5. Korea: Writers who cross the borders of genre and form
+#### 5. Korea: Writers who cross the borders of genre and form
 
 In Korean literature, writers who vary genre convention and narrative structure have appeared steadily.
 
@@ -1374,7 +1374,7 @@ Bae Suah makes the links between sentences and narrative unstable and explores t
 
 What they share does not lie in repeating a particular style. It lies in unsettling the order of story that readers take for granted and newly composing the relation between language and narrative.
 
-### 6. New writers of the English-speaking world: Reassembling the structure of narrative
+#### 6. New writers of the English-speaking world: Reassembling the structure of narrative
 
 A notable case among new British writers is Nussaibah Younis. Her debut, *Fundamentally* (2025), treats international development, politics, religion and gender in the form of black comedy. Rather than delivering social and political themes like a heavy essay, it overturns the reader's expectations through satire and humour.
 
@@ -1392,7 +1392,7 @@ The performing arts include theatre, dance, performance and circus. Performance 
 
 The grammar of performance varies with how movement and speech, the relation of stage and audience, repetition and improvisation, and the physical limits of the body are handled.
 
-### 1. Pina Bausch: Making dance a language of feeling and relation
+#### 1. Pina Bausch: Making dance a language of feeling and relation
 
 The German choreographer Pina Bausch greatly changed the grammar of contemporary dance.
 
@@ -1400,13 +1400,13 @@ Her Tanztheater breaks down the border between dance and theatre. A dancer does 
 
 In Bausch's work repetition is not a mere reproduction of movement. The longer the same act continues, the more the power relations and changes of feeling among characters show. The stage becomes a space where relations arise, not a place that explains a story.
 
-### 2. France: Gisèle Vienne and the instability of the body
+#### 2. France: Gisèle Vienne and the instability of the body
 
 The French director and choreographer Gisèle Vienne makes works that shake the border between reality and fiction by combining puppets, live performers, lighting and music.
 
 In her work the puppet is not a mere prop. As a being that resembles a human body but is not human, it unsettles the viewer's gaze. As the movement of live performers combines with the frozen postures of puppets, the stage becomes a space where real time and unreal time coexist.
 
-### 3. Japan: Toshiki Okada and the gap in everyday life
+#### 3. Japan: Toshiki Okada and the gap in everyday life
 
 The Japanese director Toshiki Okada (岡田利規) developed a theatrical language of his own through the company Chelfitsch.
 
@@ -1414,7 +1414,7 @@ In his work, characters' words and bodily movements do not coincide naturally. L
 
 Okada's grammar dismantles the rule of traditional stage acting that matches speech and gesture. The gap between word and body makes the meaning of the work.
 
-### 4. Korea: Geumhyung Jeong and the boundaries of the body
+#### 4. Korea: Geumhyung Jeong and the boundaries of the body
 
 The Korean performance artist Geumhyung Jeong explores the relation among body, objects and machines. Using puppets, mechanical devices and everyday objects, she deals with the desire and control of the body and the boundary between human and non-human.
 
@@ -1422,13 +1422,13 @@ In her work the body is not a mere tool of expression. It is a being that enters
 
 Jaha Koo combines theatre, video, music and technology to deal with Korean history and social memory. In his work real people's voices, video and electronic devices make layers of different times on the stage.
 
-### 5. The English-speaking world: Joining body and technology
+#### 5. The English-speaking world: Joining body and technology
 
 The British choreographer Wayne McGregor has kept up work that combines movement, cognitive science and technology. He explores the movement of the body not only as the repetition of fixed choreography but as a system that generates new movement.
 
 Such work widens the traditional idea that the performing arts use only the human body as a means of expression. Technology becomes an element that records and analyses a dancer's movement and suggests possibilities for new movement.
 
-### 6. The core of grammar in the performing arts
+#### 6. The core of grammar in the performing arts
 
 The grammar of performance is hard to explain fully through video that records a work. Even the same movement changes in experience depending on the distance and speed at which it is performed on a real stage, from what position the audience sees it, and what tension arises between performer and audience.
 
@@ -1443,7 +1443,7 @@ In this respect the performing arts become an important counterexample when thin
 
 Film combines elements of photography, theatre, literature and music, but it is not simply their sum. Film formed a grammar of its own through the viewpoint of the camera and editing, the compression and expansion of time, and the relation between sound and image.
 
-### 1. Sergei Eisenstein: Colliding images make meaning
+#### 1. Sergei Eisenstein: Colliding images make meaning
 
 Through his theory of montage, Sergei Eisenstein held that the meaning of film arises not in individual shots themselves but in the collision between shots.
 
@@ -1457,7 +1457,7 @@ This view is an important starting point for understanding the grammar of film. 
 <p class="src">Source: photochrom postcard, Library of Congress (Detroit Publishing Company, issued 1905; photograph made c. 1890–1900). It shows the stairs before the film, not a frame from it. Published before 1931, public domain.</p>
 </figure>
 
-### 2. Jean-Luc Godard: Questioning the rules of film inside film
+#### 2. Jean-Luc Godard: Questioning the rules of film inside film
 
 Jean-Luc Godard, a leading director of the French New Wave, questioned the continuity and natural editing of film.
 
@@ -1465,7 +1465,7 @@ The jump cuts of *À bout de souffle* (1960) cut the continuity of a scene on pu
 
 Godard's grammar showed the possibility that film can reveal, within the work, its own way of being made and its rules of expression.
 
-### 3. Japan: Satoshi Kon and the psychology of editing
+#### 3. Japan: Satoshi Kon and the psychology of editing
 
 The Japanese animation director Satoshi Kon (今敏) connected reality and fantasy, memory and the present through editing.
 
@@ -1475,7 +1475,7 @@ In *Paprika*, images of dream and reality switch without pause. This switching i
 
 Kon's grammar extended editing from a means of linking time to a device that manipulates the audience's perception itself.
 
-### 4. Akiyuki Shinbo and the cinematic grammar of animation
+#### 4. Akiyuki Shinbo and the cinematic grammar of animation
 
 Akiyuki Shinbo's case is also important when comparing film and animation.
 
@@ -1485,7 +1485,7 @@ In a 2019 interview with Naoyuki Tatsuwa, Shinbo explains why the number of cuts
 
 This is a case of turning the production conditions of animation into an aesthetic grammar. The limits of manpower and time did not remain only a lack of expression; they were used in a new way through the composition and editing of the screen.
 
-### 5. Korea: Hong Sang-soo and variations of repetition
+#### 5. Korea: Hong Sang-soo and variations of repetition
 
 Hong Sang-soo's films deal with subtle changes in relations through limited spaces and characters, everyday conversation and repeated situations.
 
@@ -1495,7 +1495,7 @@ Hong's grammar does not lie in placing many dramatic events. It lies in revealin
 
 Park Chan-wook composes generic tension and sensory pleasure through elaborate framing, colour, mise-en-scène and editing. The Cannes Film Festival describes his films as works that are bold in narrative, style and moral attitude.<sup>[26]</sup>
 
-### 6. Newcomers: Gayoung Heo and Diego Céspedes
+#### 6. Newcomers: Gayoung Heo and Diego Céspedes
 
 *First Summer*, a short by the Korean director Gayoung Heo that won first prize in the La Cinef section of the 2025 Cannes Film Festival, is an example of a notable new director. The film tells of an elderly woman who would rather attend the forty-ninth-day memorial rite of a friend who has died than her granddaughter's wedding. It composes questions of family, death and mourning as scenes of everyday choice.<sup>[24]</sup>
 
@@ -1511,7 +1511,7 @@ Media art includes radio and television, photography and many artistic practices
 
 An important feature of media art is that the medium becomes part of the work, not a mere means of delivery.
 
-### 1. Nicolas Schöffer: Sculpture that responds
+#### 1. Nicolas Schöffer: Sculpture that responds
 
 The Frenchman Nicolas Schöffer made the cybernetic sculpture *CYSP 1* in 1956.
 
@@ -1519,7 +1519,7 @@ The work is a moving sculpture that responds to light, sound and changes in its 
 
 The French Ministry of Culture's timeline of digital art presents *CYSP 1* as an important example of early interactive electronic sculpture.<sup>[2]</sup>
 
-### 2. Maurice Benayoun: The audience's action completes the work
+#### 2. Maurice Benayoun: The audience's action completes the work
 
 The French media artist Maurice Benayoun experimented with how the audience's actions become components of a work through virtual reality and interactive installation.
 
@@ -1527,7 +1527,7 @@ The French media artist Maurice Benayoun experimented with how the audience's ac
 
 The work questions the way the audience consumes images. It prompts thought about whether taking a photograph preserves memory, turns reality into an object, or consumes images of violence again.
 
-### 3. Japan: Daito Manabe and the datafication of the body
+#### 3. Japan: Daito Manabe and the datafication of the body
 
 The Japanese media artist Daito Manabe combines the body, electrical signals, algorithms and imaging technology.
 
@@ -1535,7 +1535,7 @@ His work converts the movement of facial muscles and electrical signals into vis
 
 In this work the body is a natural being that expresses feeling and also a system that can be converted into data. It is an important case of media art in that it shows the relation between the human body and machines visually.
 
-### 4. Korea and Britain: Kimchi and Chips
+#### 4. Korea and Britain: Kimchi and Chips
 
 Kimchi and Chips, formed by Mimi Son of Korea and Elliot Woods of Britain, is a media art studio made by creators of the two countries working together.
 
@@ -1545,13 +1545,13 @@ There is a version made in 2016 on commission from the Asia Culture Center in Gw
 
 This case shows that an original grammar in media art is not made by an individual's style alone. Artists and engineers, space and technology together make up the work's system of expression.
 
-### 5. Korea: Kwon Byungjun and media art after Kimchi and Chips
+#### 5. Korea: Kwon Byungjun and media art after Kimchi and Chips
 
 Kwon Byungjun's sound installations cross the borders of media art, music and the performing arts. The way visitors experience sound as they move shows that the meaning of a work does not exist only in a fixed screen or object.
 
 Korean media art is also expanding into data visualisation, artificial intelligence, ecology, robots and virtual reality. But using technology does not by itself produce an original grammar of media art. One has to examine what sensory and social experience the way the technology works leads to.
 
-### 6. The English-speaking world: Lauren Lee McCarthy and everyday surveillance
+#### 6. The English-speaking world: Lauren Lee McCarthy and everyday surveillance
 
 The American artist Lauren Lee McCarthy explores surveillance, automation and the technological mediation of human relations.
 
@@ -1577,7 +1577,7 @@ The French Ministry of Culture's material on the history of comics traces their 
 <p class="src">Source: Internet Archive, copy held by the Getty Research Institute, “Histoire de Mr. Jabot.” A book of 1833, public domain.</p>
 </figure>
 
-### 1. Will Eisner: The narrative structure of sequential images
+#### 1. Will Eisner: The narrative structure of sequential images
 
 The American cartoonist Will Eisner described comics as "sequential art."
 
@@ -1585,13 +1585,13 @@ He held that comics convey time and events not by lining up pictures but through
 
 The grammar of comics lies in precisely this omission. Because comics do not show every movement, readers fill the gaps between images themselves.
 
-### 2. Chris Ware: Making the page itself a structure
+#### 2. Chris Ware: Making the page itself a structure
 
 The American cartoonist Chris Ware makes a distinctive graphic narrative using the composition of the page, repeated shapes and the segmenting of time.
 
 In his work the page is not a vessel that holds a story. It is a structure in which the reader moves the eye and connects information. As small panels, repeated images and layers of different times combine, the reader reads and interprets the page at once.
 
-### 3. Japan: Taiyo Matsumoto and the sense of space in comics
+#### 3. Japan: Taiyo Matsumoto and the sense of space in comics
 
 The Japanese cartoonist Taiyo Matsumoto (松本大洋) expresses the relation between a character's psychology and space through distinctive lines and composition.
 
@@ -1599,7 +1599,7 @@ In *Tekkon Kinkreet*, the structure of the city and the movement of characters a
 
 His comics create a cinematic sense of space through the size and placement of panels, the density of lines and the movement of the eye.
 
-### 4. France: Lewis Trondheim and OuBaPo
+#### 4. France: Lewis Trondheim and OuBaPo
 
 The French cartoonist Lewis Trondheim is also connected with the activity of OuBaPo (Ouvroir de Bande Dessinée Potentielle), a group that experiments with the rules of comics.
 
@@ -1607,7 +1607,7 @@ Influenced by OuLiPo, the group of formal literary experiment, OuBaPo tried out 
 
 This shows that creative freedom does not arise only where there is no constraint. New expression can come from setting a particular rule and varying it.
 
-### 5. Korea: The scroll grammar of webtoons
+#### 5. Korea: The scroll grammar of webtoons
 
 Korean webtoons are an important case of adapting the grammar of comics to a digital environment.
 
@@ -1617,7 +1617,7 @@ This makes new use of the gaps between scenes and intervals of time. A long blan
 
 The French Ministry of Culture's timeline of comics records the spread of Korean webtoon platforms in 2014 as an occasion when a new form of digital comics became widely known.<sup>[3]</sup>
 
-### 6. The English-speaking world: Tillie Walden and autobiographical graphic narrative
+#### 6. The English-speaking world: Tillie Walden and autobiographical graphic narrative
 
 The American cartoonist Tillie Walden deals with autobiographical experience, identity and relationships in the form of the graphic novel.
 
@@ -1635,7 +1635,7 @@ One of the important concepts for understanding games is procedural rhetoric. Th
 
 A game does not argue only through dialogue or images. It conveys a view of the world through what the user can do, what is forbidden, and what results follow.
 
-### 1. FromSoftware: Composing narrative through space and rules
+#### 1. FromSoftware: Composing narrative through space and rules
 
 The Japanese game developer FromSoftware developed a game grammar of its own through *Dark Souls*, *Bloodborne*, *Elden Ring* and others.
 
@@ -1645,7 +1645,7 @@ The narrative of a game does not exist only in dialogue and cutscenes. The place
 
 In a game, space is not simply a background to move through. It decides how the user understands the world.
 
-### 2. Hideo Kojima: Making the rules of a game a narrative experience
+#### 2. Hideo Kojima: Making the rules of a game a narrative experience
 
 Hideo Kojima is a creator who has combined a game's narrative, system and cinematic direction.
 
@@ -1653,7 +1653,7 @@ The *Metal Gear* series offered an experience different from combat-centred acti
 
 *Death Stranding* makes movement and connection the core act of the game. Users carry goods, cross terrain and use structures left by other users. The theme of connection does not remain a subject of the story but is realised as a rule of the game.
 
-### 3. Korea: Somi and the recomposition of narrative
+#### 3. Korea: Somi and the recomposition of narrative
 
 The Korean independent developer Somi composed the relation among memory, testimony and inference as the rules of a game in *No Case Should Remain Unsolved*.
 
@@ -1663,7 +1663,7 @@ Materials from the 2025 Independent Games Festival (IGF) introduced the work as 
 
 Somi's work shows that the narrative meaning of a game is not made of text alone. The very act of arranging information and inferring is part of the narrative.
 
-### 4. Korean independent games: Experiments in rules and sensation
+#### 4. Korean independent games: Experiments in rules and sensation
 
 The Korean independent studio RedCandleGames combined Eastern myth, a cyberpunk worldview and a refined action system in *Nine Sols*.
 
@@ -1671,7 +1671,7 @@ The game's visual style draws on elements of East Asian painting and traditional
 
 Such cases show that a distinctive grammar of Korean games may be formed not by repeating a particular national style but through newly combining the rules of existing genres with cultural references.
 
-### 5. The English-speaking world: Grammatical experiments in indie games
+#### 5. The English-speaking world: Grammatical experiments in indie games
 
 The American developer Toby Fox newly composed the relation among combat, dialogue and choice in *Undertale*.
 
@@ -1681,7 +1681,7 @@ Jenny Jiao Hsia's *Consume Me* is a case of turning personal experience into a g
 
 The 2025 IGF chose *Consume Me* as a winner of the top prize and the Nuovo Award. The work shows that the rules of a game can be used to express personal experience and social pressure.<sup>[30]</sup>
 
-### 6. The core of grammar in the tenth art
+#### 6. The core of grammar in the tenth art
 
 Games reveal the concept of grammar more concretely than other arts. What the user can and cannot do, the reward and punishment that follow an action, and the way information is provided are all components of the work.
 
