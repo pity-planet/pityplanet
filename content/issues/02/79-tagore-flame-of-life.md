@@ -41,7 +41,7 @@ date: 2026-12-12
 <p class="src">자료: 국립중앙도서관 목차 정보(1982년 청하 판). 쪽수는 인쇄 쪽 기준.</p>
 </figure>
 
-이 글은 1982년 판의 서지와 목차를 영문 원전과 맞춰 읽는다. 제1장은 영역 편지집 『Glimpses of Bengal』과 꼭지의 순서까지 겹치고, 제3장과 제4장은 1917년에 나온 강연집 『Personality』의 「My School」과 「What Is Art?」에 제목과 분량이 대응한다.[^3][^4] 제2장과 제5장은 대응하는 영문 글을 이 글에서 특정하지 않는다. 번역 문장의 우열은 다루지 않으며, 한국어판의 꼭지 제목은 영역본에 없는 것이므로 대응을 말할 때는 제목이 가리키는 장면이 같은 곳만 짚는다.
+이 글은 서지와 목차를 영문 원전과 맞춰 읽는다. 제1장은 영역 편지집 『Glimpses of Bengal』과 꼭지의 순서까지 겹치고, 제3장과 제4장은 1917년에 나온 강연집 『Personality』의 「My School」과 「What Is Art?」에 제목과 분량이 대응한다.[^3][^4] 제2장과 제5장은 대응하는 영문 글을 이 글에서 특정하지 않는다. 번역 문장의 우열은 다루지 않으며, 한국어판의 꼭지 제목은 영역본에 없는 것이므로 대응을 말할 때는 제목이 가리키는 장면이 같은 곳만 짚는다.
 
 ## 왜 지금 이 책인가
 
@@ -49,7 +49,7 @@ date: 2026-12-12
 
 타고르는 1861년 5월 7일에 태어났으니 올해로 165년이 된다.[^7] 기념할 만한 숫자지만 이 책을 고른 까닭은 서가 쪽에 더 가깝다. 국립중앙도서관 목록에서 최근 몇 해의 타고르 책을 보면, 2025년 8월에 하진희의 평전 『표현되었을 뿐 설명할 수 없습니다』가 나왔고, 같은 해에 최은주의 『인도 시인 R. 타고르, 미술교육의 개척자 되다』가 나왔으며, 박정선의 비평집 『타고르의 문학과 사상 그리고 혁명성』은 2020년 판에 이어 2025년에 큰글씨책으로 다시 찍혔다.[^9] 시인으로만 알려진 사람을 학교와 미술교육, 정치사상 쪽에서 다시 읽는 책이 잇따르는 것이다.
 
-1982년의 이 책은 그 두 방향을 이미 한 권에 담고 있다. 제2부의 제목이 「나의 학교」와 「예술이란 무엇인가」이고, 제1부는 시인이 지주로서 강가의 마을을 돌며 쓴 편지다. 영어 원전 두 권은 저작권이 풀려 누구나 내려받아 읽을 수 있지만, 편지와 강연을 한 권으로 엮어 읽는 일은 따로 판본이 있어야 가능하다. 이 글은 그 판본을 지금 시점에서 점검하는 서평이다.
+1982년의 이 책은 그 두 방향을 이미 한 권에 담고 있다. 제2부는 학교와 예술을 다루고, 제1부는 시인이 지주로서 강가 마을을 돌며 쓴 편지다.
 
 ## 등불로 읽힌 시인
 
@@ -67,7 +67,7 @@ date: 2026-12-12
 <p class="src">자료: 국립중앙도서관 소장자료 검색(2026.12.12 조회, 277건 가운데 1962~1989년 대표 기록). 분류는 제목 기준의 필자 판단.</p>
 </figure>
 
-그림 2의 분류는 제목만 기준으로 한 것이어서 거칠다. 그래도 한 가지는 말할 수 있다. 이 책은 '삶의'라는 말머리 때문에 인생론 서가에 꽂히기 쉬운 제목을 달고 있으나, 목차에 오른 것은 날짜와 장소가 있는 편지와 학교와 예술을 다룬 강연이다. 제목은 지혜의 말씀을 약속하는데 내용은 한 시인의 1890년대 강가 생활과 1910년대 미국 강연이라는 점이 이 책을 읽을 때 처음 걸리는 지점이다. 이 어긋남이 독자를 속이는지 넓히는지는 뒤에서 따진다.
+그림 2의 분류는 제목만 기준으로 한 것이어서 거칠다. 이 책은 인생론 서가에 꽂히기 쉬운 제목을 달고 있으나 목차는 편지와 강연으로 채워져 있다. 이 어긋남은 마지막 장에서 따진다.
 
 ## 78통의 편지
 
@@ -203,7 +203,7 @@ The table of contents has two parts and five chapters. Part One, "Golden Bengal,
 <p class="src">Source: National Library of Korea contents record (Cheongha, 1982). Printed page numbers.</p>
 </figure>
 
-This review reads the 1982 edition's bibliography and contents against the English originals. Chapter 1 follows the order of the letters in *Glimpses of Bengal*, and Chapters 3 and 4 match, by title and length, "My School" and "What Is Art?" in the 1917 lecture collection *Personality*.[^3][^4] This review does not identify an English text for Chapters 2 and 5. It does not judge the quality of the Korean sentences. The Korean piece titles do not exist in the English edition, so a correspondence is claimed only where the scene the title points to is the same.
+This review reads them against the English originals. Chapter 1 follows the order of the letters in *Glimpses of Bengal*, and Chapters 3 and 4 match, by title and length, "My School" and "What Is Art?" in the 1917 lecture collection *Personality*.[^3][^4] This review does not identify an English text for Chapters 2 and 5. It does not judge the quality of the Korean sentences. The Korean piece titles do not exist in the English edition, so a correspondence is claimed only where the scene the title points to is the same.
 
 ## Why this book now
 
@@ -211,7 +211,7 @@ This review reads the 1982 edition's bibliography and contents against the Engli
 
 Tagore was born on 7 May 1861, so this year marks 165 years.[^7] That is a respectable number, but the reason for choosing this book lies closer to the bookshelf. The National Library's list of recent Tagore titles includes Ha Jin-hui's biography, published in August 2025; Choi Eun-ju's book on Tagore as a pioneer of art education, from the same year; and Park Jeong-seon's critical study of his literature, thought and revolutionary side, which was reprinted in large type in 2025 after its 2020 edition.[^9] Books keep appearing that reread the man known only as a poet through his school, his art education and his political thought.
 
-The 1982 book already holds both directions in one volume. Part Two is titled for "My School" and "What Is Art?", and Part One is the poet's letters, written as a landlord moving among river villages. The two English originals are out of copyright and anyone can download them, but reading letters and lectures bound together requires a particular edition. This review checks that edition from where we stand now.
+The 1982 book already holds both directions in one volume. Part Two takes up school and art, and Part One is the poet's letters, written as a landlord moving among river villages.
 
 ## The poet who was read as a lamp
 
@@ -229,7 +229,7 @@ The bookshelf has a similar shape. If the titles by Tagore in the National Libra
 <p class="src">Source: National Library of Korea collection search (queried 12 Dec 2026; representative records for 1962 to 1989 out of 277). Classification by title, the writer's judgment.</p>
 </figure>
 
-The classification in Figure 2 is crude because it rests on titles only. One thing can still be said. The title's opening, "For the Flame of Life," invites shelving among books on how to live, yet what the contents list shows is dated letters with places, and lectures on schools and art. The title promises words of wisdom, while the content is one poet's life on the rivers in the 1890s and his lectures in America in the 1910s. That mismatch is the first thing a reader meets. Whether it deceives the reader or widens the book is taken up below.
+The classification in Figure 2 is crude because it rests on titles only. The book carries a title that invites shelving among books on how to live, yet its contents are letters and lectures. That mismatch is taken up in the last chapter.
 
 ## Seventy-eight letters
 
