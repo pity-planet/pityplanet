@@ -254,13 +254,13 @@ draft: true
 
 ### 3. 계획은 섰는데 예산이 따라오지 않은 경우
 
-수립이 끊기지 않았는데도 같은 기간 예산이 계획과 어긋난 사례가 있다. 모두 윤석열 정부 시기다.
+수립이 끊기지 않았는데도 같은 기간 예산이 계획과 어긋난 사례가 있다. 아시아문화중심도시 계획을 빼면 모두 윤석열 정부 시기에 세워졌다.
 
 문화예술교육 종합계획 2차(2023~2027)는 2023년 2월 27일 발표되었고 국민 문화예술교육 참여율을 2021년 11.4%에서 2027년 25%로 높이는 것을 목표로 삼았다.[^48] 그런데 학교에 예술강사를 보내는 사업의 국고는 같은 기간 574.7억 원에서 130.2억 원으로 77.4% 줄었고 수업시수는 55.6% 줄었다.[^6] 계획 첫 3년에 참여율을 떠받치는 가장 큰 현장 사업이 줄어든 것이다.
 
 영상산업 도약전략(2023.11)은 2027년까지 영상콘텐츠 산업 규모를 28조 원에서 40조 원으로, 수출을 9.2억 달러에서 18억 달러로 키우겠다고 했다.[^24] 이 계획의 재원이 되는 영화발전기금의 당초 예산은 2023년 2,300억 원, 2024년 1,378억 원, 2025년 937억 원이었다. 2023년에서 2025년까지 59.3% 줄었다.[^24]
 
-콘텐츠산업 진흥 기본계획 3차(2024~)는 2027년까지 정책금융 5조 원대, 그 가운데 정책펀드 3.4조 원을 목표로 한다.[^37] 계획의 재원에서 가장 빠르게 커진 것이 K-콘텐츠 펀드다. 문화계정의 정부 신규 출자는 2020년 1,130억 원에서 2025년 2,600억 원이 되었다. 그런데 자펀드가 결성된 첫 해에 실제로 투자된 비율은 2020년 22.8%에서 2025년 6.3%로 내려갔다.[^49] 국회예산정책처는 성과계획서가 자펀드 결성액을 성과로 삼아 정부 출자가 결성과 투자 속도보다 빨리 늘었다고 지적했다.[^49] 2027년 예산에서는 이 출자가 5,795억 원으로 더 커진다.
+콘텐츠산업 진흥 기본계획 3차(2024~)는 2027년까지 정책금융 5조 원대, 그 가운데 정책펀드 3.4조 원을 목표로 한다.[^37] 계획의 재원에서 가장 빠르게 커진 것이 K-콘텐츠 펀드다. 문화계정의 정부 신규 출자는 2020년 1,130억 원에서 2025년 2,600억 원이 되었다. 하지만 자펀드가 결성된 첫 해에 실제로 투자된 비율은 2020년 22.8%에서 2025년 6.3%로 내려갔다.[^49] 국회예산정책처는 성과계획서가 자펀드 결성액을 성과로 삼아 정부 출자가 결성과 투자 속도보다 빨리 늘었다고 지적했다.[^49] 2027년 예산에서는 이 출자가 5,795억 원으로 더 커진다.
 
 예술인 복지정책 기본계획 1차(2023~2027)의 핵심 사업인 창작준비금은 2023년 사업 예산 674.5억 원(일반 2만 명 600억, 신진 3천 명 60억, 운영 14.5억)이었는데 2025년 결산 분석에는 예술활동준비금 600억 원으로 나온다.[^29][^5] 같은 시기 예술활동증명 승인률은 2025년 31.0%였다.
 
@@ -738,7 +738,7 @@ From the second plan to the third the strategies stayed at four and the tasks ro
 
 ### 3. Plans that stood while the budget did not follow
 
-Some plans were adopted without a break and still diverged from the budget of the same years. All fall in the Yoon period.
+Some plans were adopted without a break and still diverged from the budget of the same years. All but the Asian Culture Hub plan were adopted in the Yoon period.
 
 The Second Arts and Culture Education Plan (2023–2027) was announced on 27 February 2023 and set a goal of raising participation from 11.4% in 2021 to 25% in 2027.[^48] Yet national funding for the programme that sends arts instructors into schools fell 77.4% in the same years, from 57.47 billion to 13.02 billion won, and teaching hours fell 55.6%.[^6] The largest field programme holding up participation shrank in the plan's first three years.
 
