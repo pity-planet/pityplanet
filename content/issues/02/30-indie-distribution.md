@@ -314,7 +314,60 @@ date: 2026-12-12
 
 매주 한 편씩 올렸다면 3년에 150편 남짓이지만 실제 증가분은 그 일곱 배가 넘는다. 종료 보도가 기획 프로젝트 영상도 함께 보관한다고 적은 것을 보면 정규 회차 밖의 영상이 많았던 듯하다. 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 2020년 기준으로 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자에는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 백예린, 박문치가 들어 있고, 국악과 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
 
-### 3. 한 곳이 맡던 다섯 가지 일
+### 3. 13년의 기록
+
+해마다 몇 회가 올라갔는지는 공식 유튜브 채널의 영상 제목과, 이를 정리한 위키백과의 「온스테이지 출연 음악가 목록」으로 다시 셀 수 있다.[^45][^46] 목록에는 783건이 실려 있고 한 건은 한 회차를 뜻하므로 영상 한 편과는 단위가 다르다. 이 절의 숫자는 모두 유튜브 게시일을 기준으로 했다. 1회 라 벤타나 편은 2010년 11월 18일에 네이버에서 먼저 공개되었지만 유튜브에는 2011년 1월 2일에 올라가 2011년으로 잡힌다.[^46]
+
+번호가 붙은 본편은 1회부터 2018년 8월 1일의 394회까지 이어졌다. 8월 9일부터는 원테이크의 2.0이 2023년 3월 30일까지 236건 올라갔다. 그 뒤 두 달 남짓 정규 회차가 없다가 6월 7일에 번호 없는 정규 회차가 다시 시작되어 11월 16일 페퍼톤스 편까지 24팀이 나왔다.[^46] 종료는 10월 16일에 발표되었고 지역 프로그램 온스테이지 로컬도 함께 끝났다.[^47] 2026년 12월 12일 현재 채널에는 영상 2,702개가 올라 있고 구독자는 68.8만 명, 조회는 4억 1,663만 회다.[^45]
+
+정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개 사이였다. 일 년이 52주이니 매주 한 팀을 올린 셈이다. 2018년의 38개는 본편 23개와 2.0 15개이고, 2023년의 37개에는 3월 30일부터 6월 7일까지의 공백이 들어 있다.[^46]
+
+<figure class="chart" id="fig8">
+<figcaption><b>그림 8</b> 연도별 정규 회차 건수 (게시일 기준)</figcaption>
+<div class="bars" role="img" aria-label="연도별 정규 회차 건수. 2011 57, 2012 51, 2013 50, 2014 52, 2015 48, 2016 51, 2017 52, 2018 38, 2019 56, 2020 54, 2021 51, 2022 47, 2023 37">
+<div class="br"><span class="bl">2011</span><span class="bt"><i style="width:95.0%" title="57"></i></span><b>57</b></div>
+<div class="br"><span class="bl">2012</span><span class="bt"><i style="width:85.0%" title="51"></i></span><b>51</b></div>
+<div class="br"><span class="bl">2013</span><span class="bt"><i style="width:83.3%" title="50"></i></span><b>50</b></div>
+<div class="br"><span class="bl">2014</span><span class="bt"><i style="width:86.7%" title="52"></i></span><b>52</b></div>
+<div class="br"><span class="bl">2015</span><span class="bt"><i style="width:80.0%" title="48"></i></span><b>48</b></div>
+<div class="br"><span class="bl">2016</span><span class="bt"><i style="width:85.0%" title="51"></i></span><b>51</b></div>
+<div class="br"><span class="bl">2017</span><span class="bt"><i style="width:86.7%" title="52"></i></span><b>52</b></div>
+<div class="br hi"><span class="bl">2018</span><span class="bt"><i style="width:63.3%" title="38"></i></span><b>38</b></div>
+<div class="br"><span class="bl">2019</span><span class="bt"><i style="width:93.3%" title="56"></i></span><b>56</b></div>
+<div class="br"><span class="bl">2020</span><span class="bt"><i style="width:90.0%" title="54"></i></span><b>54</b></div>
+<div class="br"><span class="bl">2021</span><span class="bt"><i style="width:85.0%" title="51"></i></span><b>51</b></div>
+<div class="br"><span class="bl">2022</span><span class="bt"><i style="width:78.3%" title="47"></i></span><b>47</b></div>
+<div class="br hi"><span class="bl">2023</span><span class="bt"><i style="width:61.7%" title="37"></i></span><b>37</b></div>
+</div>
+<p class="src">자료: 위키백과 「온스테이지 출연 음악가 목록」을 필자가 연도별로 센 값이며, 번호와 영상 수는 공식 채널 제목과 대조했다.[^46][^45] 연도별 게시일은 목록 기준이며 일부 날짜는 실제 공개일과 하루 이상 어긋날 수 있다. 막대 길이는 60을 끝으로 한다. 강조한 막대는 시리즈가 바뀌거나 공백이 낀 2018년과 2023년이다.</p>
+</figure>
+
+표 4는 같은 숫자를 시리즈별로 나눈 것이다.
+
+<p class="tcap" id="tab4"><b>표 4</b> 연도별 목록 건수 (게시일 기준)</p>
+
+| 연도 | 본편 | 2.0 | 번호 없는 정규 | 정규 합계 | 정규 외 | 전체 |
+|---|---|---|---|---|---|---|
+| 2011 | 57 | – | – | 57 | – | 57 |
+| 2012 | 51 | – | – | 51 | – | 51 |
+| 2013 | 50 | – | – | 50 | 10 | 60 |
+| 2014 | 52 | – | – | 52 | 6 | 58 |
+| 2015 | 48 | – | – | 48 | 8 | 56 |
+| 2016 | 51 | – | – | 51 | 7 | 58 |
+| 2017 | 52 | – | – | 52 | 30 | 82 |
+| 2018 | 23 | 15 | – | 38 | 42 | 80 |
+| 2019 | – | 56 | – | 56 | 10 | 66 |
+| 2020 | – | 54 | – | 54 | 2 | 56 |
+| 2021 | – | 51 | – | 51 | 1 | 52 |
+| 2022 | – | 47 | – | 47 | 18 | 65 |
+| 2023 | – | 13 | 24 | 37 | 5 | 42 |
+| 합계 | 384 | 236 | 24 | 644 | 139 | 783 |
+
+<p class="src">자료: 위키백과 「온스테이지 출연 음악가 목록」을 필자가 연도별로 센 값이며, 번호와 영상 수는 공식 채널 제목과 맞춰 보았다.[^46][^45] –는 그 해에 해당 시리즈의 건이 없다는 뜻이다. '정규 외'는 온스테이지 플러스, 라이브, 그 밖의 기획, 회차 미상 가운데 정규에 넣지 않은 3건이다.</p>
+
+정규 바깥에도 무대가 있었다. 온스테이지 플러스가 44건, 온스테이지 라이브가 41건, 그 밖의 기획이 51건이다.[^46] 이 건수는 2017년에 30건, 2018년에 42건으로 몰렸다가 2019년에 10건으로 줄었다. 2022년 8월부터 2023년 1월까지는 로컬 라이브 보드가 광주, 대구, 인천, 부산의 7팀을 소개하고 본 시리즈와 함께 끝났다.[^45][^46] 정규 회차의 이름을 겹치지 않게 세면 636개로, 재단이 밝힌 650여 팀과 비슷한 규모다.[^24][^46]
+
+### 4. 한 곳이 맡던 다섯 가지 일
 
 온스테이지는 한 곳에서 다섯 가지 일을 했다. 이것은 공개된 운영 방식에서 끌어낸 필자의 분석이며 재단이 밝힌 내용은 아니다.
 
@@ -322,11 +375,11 @@ date: 2026-12-12
 
 이 다섯 기능은 앞 장의 네 단계 가운데 발견, 검증, 기록과 확산에 걸친다. 현장 단계에는 직접 닿지 않았다.
 
-### 4. 왜 끝냈나
+### 5. 왜 끝냈나
 
-재단은 13년 사이 라이브 영상 플랫폼이 여럿 생겼고 누구나 쉽게 영상을 만들어 팬과 직접 만날 수 있게 되었다고 밝혔다.[^24] 다른 보도는 유튜브의 성장을 이유로 들며 재단이 숨은 음악을 지원하는 소임을 다했다고 설명했다고 전한다.[^45] 같은 보도는 재단이 새 사업을 검토 중이라고 적었다.
+재단은 13년 사이 라이브 영상 플랫폼이 여럿 생겼고 누구나 쉽게 영상을 만들어 팬과 직접 만날 수 있게 되었다고 밝혔다.[^24] 다른 보도는 유튜브의 성장을 이유로 들며 재단이 숨은 음악을 지원하는 소임을 다했다고 설명했다고 전한다.[^47] 같은 보도는 재단이 새 사업을 검토 중이라고 적었다.
 
-### 5. 매주 한 팀의 힘과 한계
+### 6. 매주 한 팀의 힘과 한계
 
 온스테이지는 인디를 얼마나 비췄는가? 힘은 규칙성에서 나왔다고 필자는 본다. 매주 한 팀이라는 약속은 팬이 습관으로 찾아올 이유가 되었다. 출연하는 팀에게는 선택받았다는 신호가 되었다. 13년 동안 약속이 지켜졌고 650여 팀이라는 수는 그 결과다. 규칙성에는 한계도 있다. 650팀을 13년으로 나누면 한 해 50팀 안팎이다. 인디 뮤지션이 3,168팀이라는 집계와 견주면 선택에서 빠진 팀이 훨씬 많다.[^8] 온스테이지는 재단이 고른 일부를 비추는 창이었다. 인디 전체를 비춘 것으로 보기는 어렵다.
 
@@ -342,9 +395,9 @@ date: 2026-12-12
 
 ### 1. 채널 비교
 
-해외에는 같은 일을 하는 채널이 여럿 있다. 표 4는 공개 자료로 비교한 것이다.
+해외에는 같은 일을 하는 채널이 여럿 있다. 표 5는 공개 자료로 비교한 것이다.
 
-<p class="tcap" id="tab4"><b>표 4</b> 해외 세션 채널 비교</p>
+<p class="tcap" id="tab5"><b>표 5</b> 해외 세션 채널 비교</p>
 
 | 채널 | 시작 | 운영 주체와 재원 | 규모(확인된 시점) |
 |---|---|---|---|
@@ -353,17 +406,17 @@ date: 2026-12-12
 | 오디오트리 | 2011년 시카고 | 회사. 세션 영상 판매 수익을 아티스트와 나눈다고 위키백과에 소개됨 | 구독자 70만 명 이상, 조회 2억 8천만 회(2022년) |
 | 컬러스 | 2016년 베를린 | 두 명이 시작한 회사. 광고 수익이 기반으로 보임 | 월 4천만 조회, 주 2회 업로드(2019년) |
 
-타이니 데스크는 2008년 음악 축제의 시끄러운 술집에서 조용한 싱어송라이터의 노래가 들리지 않아 답답해한 NPR 직원 두 사람이 가수에게 사무실에서 공연하라고 농담한 일에서 시작했다. 가수가 정말 찾아왔고, 직원들은 책상 뒤에서 부른 공연을 찍어 올린 뒤 계속 이어 갔다.[^46] KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다.[^47] 오디오트리와 컬러스는 회사다. 오디오트리는 세션 영상 판매 수익을 아티스트와 나누는 것으로 위키백과에 소개되어 있다.[^48] 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.[^49]
+타이니 데스크는 2008년 음악 축제의 시끄러운 술집에서 조용한 싱어송라이터의 노래가 들리지 않아 답답해한 NPR 직원 두 사람이 가수에게 사무실에서 공연하라고 농담한 일에서 시작했다. 가수가 정말 찾아왔고, 직원들은 책상 뒤에서 부른 공연을 찍어 올린 뒤 계속 이어 갔다.[^48] KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다.[^49] 오디오트리와 컬러스는 회사다. 오디오트리는 세션 영상 판매 수익을 아티스트와 나누는 것으로 위키백과에 소개되어 있다.[^50] 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.[^51]
 
 ### 2. 영상을 올리면 팔로어가 느나
 
-타이니 데스크를 다룬 학술 연구는 영상의 효과보다 형식과 취향을 본다. 파월의 학위논문은 이 시리즈가 NPR 뮤직의 가치를 드러내며 출연자가 그것을 따르기도 하고 비틀기도 한다고 분석했고,[^50] 박예울은 2008년 이후의 성공 사례에서 월드 뮤직의 특징과 전략을 분석해 한국 전통음악의 세계화에 적용할 방안을 찾았다.[^51] 영상이 아티스트에게 도움이 되는지는 학술적으로 거의 다뤄지지 않아 이 장은 비교의 참고로만 쓰고, 효과를 본 자료도 업계 분석에 그친다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다.[^52] 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다.
+타이니 데스크를 다룬 학술 연구는 영상의 효과보다 형식과 취향을 본다. 파월의 학위논문은 이 시리즈가 NPR 뮤직의 가치를 드러내며 출연자가 그것을 따르기도 하고 비틀기도 한다고 분석했고,[^52] 박예울은 2008년 이후의 성공 사례에서 월드 뮤직의 특징과 전략을 분석해 한국 전통음악의 세계화에 적용할 방안을 찾았다.[^53] 영상이 아티스트에게 도움이 되는지는 학술적으로 거의 다뤄지지 않아 이 장은 비교의 참고로만 쓰고, 효과를 본 자료도 업계 분석에 그친다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다.[^54] 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다.
 
 ### 3. 세 가지 공통점
 
 이 채널들은 한 공간과 한 형식을 되풀이한다. 타이니 데스크는 사무실 책상 앞을, 컬러스는 단출한 방을, 온스테이지는 한 번에 찍는 원테이크를 택했고, 되풀이되는 형식이 채널의 얼굴이 되었다. 돈의 출처는 다르다. 공영 방송, 청취자 후원, 광고와 판매가 각각 재원이며 온스테이지는 기업 재단이었다. 기업 재단의 후원은 그 기업의 결정에 좌우되고 청취자 후원이나 공영 구조에는 또 다른 위험이 따른다. 효과도 팀마다 달랐다. 차트메트릭의 결과를 보면 같은 형식의 채널이라도 영향이 크게 갈렸다.
 
-이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다.[^53] 다만 이 한 가지 자료로 단정하기는 어렵다. 이 차이가 최근 쟁점에서 어떻게 드러나는지 다음 장에서 이어 본다.
+이 비교에는 한계가 있다. 시장의 크기가 다르다. 영어권 채널은 영어를 쓰는 청중 전체를 만난다. 한국어 인디 음악이 해외 청중에게 가려면 언어의 벽이 있다. 스포티파이 2025년 결산에서 한국 인디의 해외 스트리밍이 68% 늘었다는 점은 그 벽이 낮아지는 신호일 수 있다.[^55] 다만 이 한 가지 자료로 단정하기는 어렵다. 이 차이가 최근 쟁점에서 어떻게 드러나는지 다음 장에서 이어 본다.
 
 ## Ⅶ. 최근 쟁점
 
@@ -381,7 +434,7 @@ date: 2026-12-12
 
 ### 2. 세션 채널로 옮겨 간 영상 제작
 
-종료 뒤 인디 세션 영상을 만드는 곳은 여럿으로 갈라졌다. 허밋 라이브세션은 숨은 인디 뮤지션을 찾아 합정 인근에서 촬영해 매주 공개한다고 채널 소개에 적었다.[^54] 2026년 11월에는 AoB와 KT&G 상상마당 춘천이 만든 라이브 시리즈 사운드그리드에서 한 밴드의 세션이 공개되었다.[^55] 딩고의 킬링보이스는 같은 형식이지만 출연자가 대부분 이름이 알려진 가수다.
+종료 뒤 인디 세션 영상을 만드는 곳은 여럿으로 갈라졌다. 허밋 라이브세션은 숨은 인디 뮤지션을 찾아 합정 인근에서 촬영해 매주 공개한다고 채널 소개에 적었다.[^56] 2026년 11월에는 AoB와 KT&G 상상마당 춘천이 만든 라이브 시리즈 사운드그리드에서 한 밴드의 세션이 공개되었다.[^57] 딩고의 킬링보이스는 같은 형식이지만 출연자가 대부분 이름이 알려진 가수다.
 
 인디 세션 채널이 늘고 있다는 인상은 있으나 규모를 보여 주는 집계는 아직 없다. 어떤 채널이 인디 팀을 소개하고 그 영상이 얼마나 보이는지를 세는 일이 이 쟁점의 첫 과제다.
 
@@ -391,7 +444,7 @@ date: 2026-12-12
 
 국내 스트리밍 정산은 대부분 비례배분이다. 전체 이용료와 전체 재생 수를 하나의 풀로 모은 뒤 곡마다 재생 비중대로 나눈다. 수익의 약 65%는 권리자 쪽에, 약 35%는 플랫폼에 돌아간다고 한 보도는 설명한다.[^7] 권리자 몫은 음반 제작자 48.25%, 저작자 10.5%, 실연자 6.25%로 나뉜다.
 
-<p class="tcap" id="tab5"><b>표 5</b> 스트리밍 수익 배분 구조</p>
+<p class="tcap" id="tab6"><b>표 6</b> 스트리밍 수익 배분 구조</p>
 
 | 구분 | 비율 |
 |---|---|
@@ -404,13 +457,13 @@ date: 2026-12-12
 
 대안으로 이용자 중심 정산이 논의된다. 각 이용자의 구독료를 그 이용자가 들은 곡에만 나누는 방식이다. 같은 기사는 디저가 2023년에 도입했고 국내에서도 2020년에 한 플랫폼이 시도했다고 적는다. 업계 전반으로 퍼지지는 않았다.
 
-학술 논의도 한쪽으로 모이지 않는다. Hesmondhalgh는 스트리밍 비판이 곡당 단가에 쏠려 있고 체계 전체를 보지 못한다고 짚으면서, 이용자 중심 정산으로 바꾸는 방안을 따졌다. 그는 지금의 체계가 이전의 음반 체계처럼 불평등과 열악한 노동 조건을 이어 간다고 보고, 더 나은 논의를 위해 서비스와 음악 사업자가 이용과 지급을 투명하게 밝혀야 한다고 제안했다.[^56] Lei는 슈퍼스타의 한계비용이 가장 낮을 때 비례배분이 이용자 중심보다 효율과 공정성에서 앞서며 전환이 오히려 수익 격차를 키울 수 있다는 모형 결과를 냈다.[^57] 어느 방식이 인디 뮤지션에게 낫다고 단정하기 어렵고, 두 연구가 함께 가리키는 것은 이용과 지급을 공개하는 일이다.
+학술 논의도 한쪽으로 모이지 않는다. Hesmondhalgh는 스트리밍 비판이 곡당 단가에 쏠려 있고 체계 전체를 보지 못한다고 짚으면서, 이용자 중심 정산으로 바꾸는 방안을 따졌다. 그는 지금의 체계가 이전의 음반 체계처럼 불평등과 열악한 노동 조건을 이어 간다고 보고, 더 나은 논의를 위해 서비스와 음악 사업자가 이용과 지급을 투명하게 밝혀야 한다고 제안했다.[^58] Lei는 슈퍼스타의 한계비용이 가장 낮을 때 비례배분이 이용자 중심보다 효율과 공정성에서 앞서며 전환이 오히려 수익 격차를 키울 수 있다는 모형 결과를 냈다.[^59] 어느 방식이 인디 뮤지션에게 낫다고 단정하기 어렵고, 두 연구가 함께 가리키는 것은 이용과 지급을 공개하는 일이다.
 
 이 쟁점은 인디 뮤지션의 소득 구조와 이어진다. 영국 연구에서 전문 뮤지션의 연간 수입 가운데 녹음은 3%에 그쳤다.[^13] 한국에서도 스트리밍이 수입의 중심이 되기 어렵다면 공연이 더 중요해진다. 다만 한국에는 수입 구성 자료가 없어 추정에 그친다.
 
 ### 4. 숏폼과 알고리즘 발견
 
-숏폼은 발견의 힘이 크다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다.[^53] 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
+숏폼은 발견의 힘이 크다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다.[^55] 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
 
 한계도 있다. 차트 상위의 이름은 활동 기간이 긴 팀으로 보인다. 신인이 처음 발견되는 경로는 따로 봐야 하며 이는 확인하지 않은 추정이다. 숏폼에는 곡이 짧아지고 서사가 줄어든다는 비판이 따라붙는다. 모리스의 논의를 따르면 추천 체계는 취향을 읽는 중개자이며, 팀을 고르는 기준이 사람의 안목에서 데이터로 옮겨 간다.[^15] 이 경우 온스테이지가 하던 공개적인 선택과 달리 선택의 기준이 외부에 보이지 않는다. 플랫폼이 사람 편집자와 알고리즘을 섞어 운영한다는 보니니와 간디니의 분석을 따르면, 온스테이지처럼 이름을 걸고 고르는 선택은 플랫폼 안에서 사람의 몫과 데이터의 몫이 가려지지 않는 선택으로 바뀔 수 있다고 추정한다.
 
@@ -424,7 +477,7 @@ date: 2026-12-12
 
 ### 6. 팬 플랫폼과 페스티벌
 
-팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다.[^58] 인디 뮤지션이 이 플랫폼을 얼마나 쓰는지는 알려져 있지 않다. 팬과 직접 만나는 수익 경로가 대형 기획사에 쏠려 있을 가능성이 있다.
+팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다.[^60] 인디 뮤지션이 이 플랫폼을 얼마나 쓰는지는 알려져 있지 않다. 팬과 직접 만나는 수익 경로가 대형 기획사에 쏠려 있을 가능성이 있다.
 
 페스티벌은 가격 정보가 확인되었다. 예매 안내 기준으로 대형 페스티벌의 1일권은 10만 원대 초중반이었다. 한 페스티벌은 개최 열흘 전에 취소되었다. 라인업의 쏠림과 인디 팀의 출연료는 후속 조사의 몫이다. 쟁점들이 함께 가리키는 것은 온스테이지가 맡던 기능의 주인이 정해지지 않았다는 점이다. 그 기능을 지금 누가 맡는지 다음 장에서 따진다.
 
@@ -436,13 +489,13 @@ date: 2026-12-12
 
 ### 1. 기능은 누가 맡고 있는가
 
-표 6은 온스테이지가 맡던 기능을 지금 누가 어떻게 맡는지 필자가 정리한 것이다.
+표 7은 온스테이지가 맡던 기능을 지금 누가 어떻게 맡는지 필자가 정리한 것이다.
 
-<p class="tcap" id="tab6"><b>표 6</b> 온스테이지의 기능과 종료 뒤 채우는 곳</p>
+<p class="tcap" id="tab7"><b>표 7</b> 온스테이지의 기능과 종료 뒤 채우는 곳</p>
 
 | 기능 | 지금 맡는 곳 | 남은 틈 |
 |---|---|---|
-| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | EBS(한국교육방송공사)가 스페이스 공감 라이브와 헬로루키를 재개한다고 밝혔으나 매주 한 팀을 골라 이름을 거는 방식을 이어받은 곳은 뚜렷하지 않음[^59] |
+| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | EBS(한국교육방송공사)가 스페이스 공감 라이브와 헬로루키를 재개한다고 밝혔으나 매주 한 팀을 골라 이름을 거는 방식을 이어받은 곳은 뚜렷하지 않음[^61] |
 | 검증 | 공모 상금, 차트, 페스티벌 출연 | 한 곳의 이력으로 모이지 않음 |
 | 제작 | 세션 채널, 재단 지원 | 인디 대상 상설 제작은 허밋과 사운드그리드 등으로 확인되며 |
 | 배포 | 유튜브, 스트리밍 | 영상과 예매가 이어지는 곳은 라이브클럽데이와 멜론 트랙제로 사례 정도 |
@@ -481,9 +534,9 @@ date: 2026-12-12
 
 셋째, 영상 제작을 공연장에 둔다. 온스테이지는 한 스튜디오에서 만들었다. 소극장에 간단한 촬영 설비를 두고 공연을 그대로 담으면 공연장이 영상 자산을 갖게 된다. 근거는 앞 절의 구조 진단이다. 2027년 안에서 지역 공연 지원은 70곳으로 늘어나므로 그 예산의 일부를 설비와 촬영에 쓸 수 있는지 검토할 만하다. 예상되는 반론은 소극장이 촬영과 편집 인력을 감당하기 어렵다는 것이다. 설비를 지원하고 편집을 공동 작업으로 돌리는 방법을 생각할 수 있다. 예산 판단은 소관 부처의 몫이다.
 
-넷째, 정산 기준을 공개한다. 카운팅 공연은 관객이 응원하는 팀을 지목한 횟수에 따라 공연비를 나누는 공연이다. 공연장 쪽은 개별 정산을 유지하되 섭외 때 이를 더 분명히 알리겠다고 했고, 카운팅 공연이 무급 노동으로 이어진다는 지적에는 공연을 열어도 손해인 '마이너스 노동'이 현실이라고 답했다.[^60] 쟁점은 방식보다 고지에 있다고 본다. 사전 고지와 최소 출연료를 공적 지원의 조건에 넣을 수 있다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 받치면 줄일 수 있으나 지원 규모가 정해지지 않은 지금은 이 반론이 풀리지 않는다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
+넷째, 정산 기준을 공개한다. 카운팅 공연은 관객이 응원하는 팀을 지목한 횟수에 따라 공연비를 나누는 공연이다. 공연장 쪽은 개별 정산을 유지하되 섭외 때 이를 더 분명히 알리겠다고 했고, 카운팅 공연이 무급 노동으로 이어진다는 지적에는 공연을 열어도 손해인 '마이너스 노동'이 현실이라고 답했다.[^62] 쟁점은 방식보다 고지에 있다고 본다. 사전 고지와 최소 출연료를 공적 지원의 조건에 넣을 수 있다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 받치면 줄일 수 있으나 지원 규모가 정해지지 않은 지금은 이 반론이 풀리지 않는다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
 
-다섯째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 한 기업의 서비스에 기록을 맡기면 그 서비스가 닫힐 때 불안하다. 온스테이지의 종료가 그 예다. 예상되는 반론은 보관과 저작권 정리에 비용이 든다는 것이다. 그러나 영상 제작 단계에서 보관 조건을 계약에 넣으면 나중의 비용이 줄어든다.
+다섯째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 한 기업의 서비스에 기록을 맡기면 그 서비스가 닫힐 때 불안하다. 온스테이지의 종료가 그 예다. 공개 목록에는 회차 번호, 게시일, 팀 이름, 장르, 지역을 같은 날 함께 적는다. 온스테이지는 본편 번호 열두 개가 채널에도 목록에도 남지 않았고 장르 항목이 없다.[^45][^46] 예상되는 반론은 보관과 저작권 정리에 비용이 든다는 것이다. 그러나 영상 제작 단계에서 보관 조건을 계약에 넣으면 나중의 비용이 줄어든다.
 
 여섯째, 발견의 창구를 다시 만든다. 사람이 고른 한 팀을 매주 소개하는 일은 비용이 크지 않다. 새로 짓는다는 인디음악 허브가 이 일을 맡을 수 있다. 허브의 역할은 아직 정해지지 않았다. 예상되는 반론은 한 기관의 취향이 인디 지형을 좁힐 수 있다는 것이다. 편집 위원을 돌려 가며 맡게 하고 선정 기준을 공개하면 줄일 수 있다. 온스테이지가 선정 기준을 공개하지 않은 점은 이 구조에서 가장 먼저 고칠 부분이다. 제안이 실제로 움직일지는 앞으로 한두 해의 흐름에 달려 있다. 그 갈래를 다음 장에서 본다.
 
@@ -501,11 +554,7 @@ date: 2026-12-12
 
 아래 시나리오는 앞의 분석에서 끌어낸 조건부 추정이다. 법적 지위가 정리되고 허브가 발견 창구의 구실을 맡게 되면 공연장은 촬영 설비와 서서 보는 공연에 투자할 여지가 생겨, 발견과 현장이 처음으로 한 장치로 이어질 수 있다. 반대로 예산만 늘고 허브의 역할과 공연장의 지위가 미정으로 남으면 기능은 계속 흩어지고, 신청한 팀만 지원받는 공모의 한계와 영상은 쌓이는데 객석은 비는 간격이 이어질 가능성이 크다. 두 경우의 차이는 설계가 예산보다 먼저 정해지는지에서 나온다.
 
-### 3. 함께 읽을 글
-
-이 글이 온스테이지가 맡은 기능과 종료 뒤의 변화를 분석했다면, 같은 호의 「온스테이지 13년 기록」은 공개 목록으로 정규 회차 644개를 세어 그 규모를 다시 적었다. 두 글이 쓴 숫자는 기준이 달라 직접 견줄 수 없지만, 이 글이 말한 발견과 기록의 구간이 실제로 얼마나 쌓였는지는 그 글의 연표로 볼 수 있다.
-
-### 4. 다음에 볼 숫자
+### 3. 다음에 볼 숫자
 
 이 연구의 추정은 몇 가지 숫자로 시험할 수 있다. 다음 음악 이용자 조사에서 인디 공연 관람 비율이 어떻게 나오는지, 공연장의 등록과 영업 현황이 처음으로 집계되는지, 영상과 예매를 잇는 시범에서 클릭이 예매로 이어지는 비율이 얼마인지다. 세 숫자 모두 앞으로 한 해 안에 생길 수 있다. 이 숫자들이 나오기 전까지 이 연구가 말할 수 있는 범위를 결론에서 정리한다.
 
@@ -573,22 +622,24 @@ date: 2026-12-12
 42. 이정희·김규원·임재선. 『장르 전용 공연장 현황 및 조성 방안 연구』. 한국문화관광연구원 정책연구 2023-02, 2023, 연구 개요 v쪽 각주 1과 vi쪽 표 2. https://doi.org/10.16937/kcti.rep.2023.e4
 43. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
 44. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
-45. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
-46. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
-47. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-48. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
-49. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
-50. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
-51. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
-52. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
-53. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
-54. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
-55. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
-56. Hesmondhalgh, David. "Is Music Streaming Bad for Musicians? Problems of Evidence and Argument." *New Media & Society* 23(12), 2021, pp. 3593–3615. doi:10.1177/1461444820953541
-57. Lei, Xiaochang. "Pro-rata vs User-centric in the Music Streaming Industry." *Economics Letters* 226, 2023, 111111. doi:10.1016/j.econlet.2023.111111
-58. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
-59. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
-60. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
+45. 온스테이지ONSTAGE 공식 유튜브 채널 소개 페이지(@official.onstage). 소개 페이지 기준 영상 2,702개, 구독자 68.8만 명, 조회 416,634,817회, 개설일 2011.1.2. 영상 탭 2,690개의 제목 확인. 2026.12.12. https://www.youtube.com/@official.onstage/about
+46. 위키백과, 「온스테이지 출연 음악가 목록」. 공식 유튜브 채널 영상 2,686편의 제목을 바탕으로 한 사용자 편집 문서. 2026.12.12 확인. https://ko.wikipedia.org/wiki/온스테이지_출연_음악가_목록
+47. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
+48. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
+49. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
+50. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
+51. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
+52. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
+53. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
+54. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
+55. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
+56. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
+57. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
+58. Hesmondhalgh, David. "Is Music Streaming Bad for Musicians? Problems of Evidence and Argument." *New Media & Society* 23(12), 2021, pp. 3593–3615. doi:10.1177/1461444820953541
+59. Lei, Xiaochang. "Pro-rata vs User-centric in the Music Streaming Industry." *Economics Letters* 226, 2023, 111111. doi:10.1016/j.econlet.2023.111111
+60. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
+61. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
+62. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
 
 === en
 <p class="kw"><span>Keywords</span> Onstage, indie music, live clubs, live music ecology, platformization, session channels, streaming payouts, live-music subsidies, archives</p>
@@ -874,7 +925,60 @@ At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 
 
 One video a week would be a little over 150 in three years. The actual increase is more than seven times that. The closing report said project videos were archived with the rest, which means many videos fell outside the regular episodes. According to a 2020 report, the video with Leenalchi and the Ambiguous Dance Company passed 4.08 million views. The representative guests named in the closing report were Leenalchi, Jambinai, Hyukoh, Jannabi, Se So Neon, Beenzino, Kang Asol, Baek Yerin and Park Moonchi. Gugak, blues, world music and hip-hop were gathered in one program.
 
-### 3. Five jobs in one place
+### 3. Thirteen years on record
+
+How many episodes went up each year can be recounted from the video titles on the official YouTube channel and the Korean Wikipedia list of Onstage performers that organizes them.[^45][^46] The list has 783 rows, and one row is one episode, so the unit differs from a single video. All figures in this section follow the YouTube posting date. Episode 1, La Ventana, was released first on Naver on 18 November 2010 but reached YouTube on 2 January 2011, so it counts as 2011.[^46]
+
+The numbered main series ran from episode 1 to no. 394 on 1 August 2018. From 9 August the one-take Onstage 2.0 posted 236 rows until 30 March 2023. After that there was no regular episode for a little over two months, and unnumbered regular episodes resumed on 7 June and ran to the Peppertones episode on 16 November, 24 acts in all.[^46] The closure was announced on 16 October, and the regional programme Onstage Local ended with it.[^47] As of 12 December 2026 the channel shows 2,702 videos, 688K subscribers and 416.63 million views.[^45]
+
+In the eleven years other than 2018 and 2023, regular episodes numbered between 47 and 57. With 52 weeks in a year, that is one act a week. The 38 of 2018 are 23 main-series and 15 Onstage 2.0 rows, and the 37 of 2023 include the gap from 30 March to 7 June.[^46]
+
+<figure class="chart" id="fig8">
+<figcaption><b>Figure 8</b> Regular-episode rows per year, by posting date</figcaption>
+<div class="bars" role="img" aria-label="Regular-episode rows per year. 2011 57, 2012 51, 2013 50, 2014 52, 2015 48, 2016 51, 2017 52, 2018 38, 2019 56, 2020 54, 2021 51, 2022 47, 2023 37">
+<div class="br"><span class="bl">2011</span><span class="bt"><i style="width:95.0%" title="57"></i></span><b>57</b></div>
+<div class="br"><span class="bl">2012</span><span class="bt"><i style="width:85.0%" title="51"></i></span><b>51</b></div>
+<div class="br"><span class="bl">2013</span><span class="bt"><i style="width:83.3%" title="50"></i></span><b>50</b></div>
+<div class="br"><span class="bl">2014</span><span class="bt"><i style="width:86.7%" title="52"></i></span><b>52</b></div>
+<div class="br"><span class="bl">2015</span><span class="bt"><i style="width:80.0%" title="48"></i></span><b>48</b></div>
+<div class="br"><span class="bl">2016</span><span class="bt"><i style="width:85.0%" title="51"></i></span><b>51</b></div>
+<div class="br"><span class="bl">2017</span><span class="bt"><i style="width:86.7%" title="52"></i></span><b>52</b></div>
+<div class="br hi"><span class="bl">2018</span><span class="bt"><i style="width:63.3%" title="38"></i></span><b>38</b></div>
+<div class="br"><span class="bl">2019</span><span class="bt"><i style="width:93.3%" title="56"></i></span><b>56</b></div>
+<div class="br"><span class="bl">2020</span><span class="bt"><i style="width:90.0%" title="54"></i></span><b>54</b></div>
+<div class="br"><span class="bl">2021</span><span class="bt"><i style="width:85.0%" title="51"></i></span><b>51</b></div>
+<div class="br"><span class="bl">2022</span><span class="bt"><i style="width:78.3%" title="47"></i></span><b>47</b></div>
+<div class="br hi"><span class="bl">2023</span><span class="bt"><i style="width:61.7%" title="37"></i></span><b>37</b></div>
+</div>
+<p class="src">Source: author's yearly count of the Korean Wikipedia list of Onstage performers; numbers and video counts were checked against official channel titles.[^46][^45] Yearly posting dates follow the list, and some may differ from actual release dates by a day or more. Bars end at 60. The highlighted bars are 2018 and 2023, when a series changed or a gap fell in the year.</p>
+</figure>
+
+Table 4 splits the same numbers by series.
+
+<p class="tcap" id="tab4"><b>Table 4</b> Rows on the list per year, by posting date</p>
+
+| Year | Main | 2.0 | Unnumbered | Regular total | Other | All |
+|---|---|---|---|---|---|---|
+| 2011 | 57 | – | – | 57 | – | 57 |
+| 2012 | 51 | – | – | 51 | – | 51 |
+| 2013 | 50 | – | – | 50 | 10 | 60 |
+| 2014 | 52 | – | – | 52 | 6 | 58 |
+| 2015 | 48 | – | – | 48 | 8 | 56 |
+| 2016 | 51 | – | – | 51 | 7 | 58 |
+| 2017 | 52 | – | – | 52 | 30 | 82 |
+| 2018 | 23 | 15 | – | 38 | 42 | 80 |
+| 2019 | – | 56 | – | 56 | 10 | 66 |
+| 2020 | – | 54 | – | 54 | 2 | 56 |
+| 2021 | – | 51 | – | 51 | 1 | 52 |
+| 2022 | – | 47 | – | 47 | 18 | 65 |
+| 2023 | – | 13 | 24 | 37 | 5 | 42 |
+| Total | 384 | 236 | 24 | 644 | 139 | 783 |
+
+<p class="src">Source: the author's per-year count of the Korean Wikipedia list of Onstage performers, with numbers and video counts checked against the official channel's titles.[^46][^45] A dash means the series had no row that year. "Other" is the three rows among Plus, Live, other specials and unplaced episodes that are not counted as regular.</p>
+
+There were also stages outside the regular series: 44 rows for Onstage Plus, 41 for Onstage Live and 51 for other specials.[^46] These rows bunched up at 30 in 2017 and 42 in 2018, then fell to 10 in 2019. From August 2022 to January 2023 the Local Live Board introduced seven acts from Gwangju, Daegu, Incheon and Busan, and it ended with the main series.[^45][^46] Counting the names of regular episodes without repeats gives 636, close to the foundation's figure of more than 650 acts.[^24][^46]
+
+### 4. Five jobs in one place
 
 Onstage did five jobs in one place. This is the author's analysis drawn from its public operation, not something the foundation stated.
 
@@ -882,11 +986,11 @@ First, discovery. The foundation picked one act a week and that choice was the i
 
 Of the four stages in the previous chapter these five span discovery, vetting, and record and spread. Onstage did not touch the live stage directly.
 
-### 4. Why it closed
+### 5. Why it closed
 
-The foundation said that over thirteen years several live-video platforms had appeared and anyone could easily make video and meet fans directly.[^24] Another report cites the growth of YouTube and says the foundation described its mission of supporting hidden music as fulfilled.[^45] The same report said the foundation was considering a new program.
+The foundation said that over thirteen years several live-video platforms had appeared and anyone could easily make video and meet fans directly.[^24] Another report cites the growth of YouTube and says the foundation described its mission of supporting hidden music as fulfilled.[^47] The same report said the foundation was considering a new program.
 
-### 5. One act a week: strength and limit
+### 6. One act a week: strength and limit
 
 The author sees Onstage's strength as coming from regularity. How much of indie did it actually light up? The promise of one act a week gave fans a reason to return as a habit and gave the acts a signal that they had been chosen. The promise held for thirteen years, and the count of more than 650 acts is its result. Regularity has limits too. Dividing 650 acts by thirteen years gives about 50 a year. Against a count of 3,168 indie musician teams, far more were left out.[^8] Onstage was a window onto a selection made by the foundation. It is hard to regard it as a view of the whole of indie.
 
@@ -902,9 +1006,9 @@ If Onstage's role rested on the choices of one institution, similar overseas win
 
 ### 1. Comparing channels
 
-Several overseas channels do the same job. Table 4 compares them from public sources.
+Several overseas channels do the same job. Table 5 compares them from public sources.
 
-<p class="tcap" id="tab4"><b>Table 4</b> Comparison of overseas session channels</p>
+<p class="tcap" id="tab5"><b>Table 5</b> Comparison of overseas session channels</p>
 
 | Channel | Start | Operator and funding | Scale (as of date confirmed) |
 |---|---|---|---|
@@ -913,17 +1017,17 @@ Several overseas channels do the same job. Table 4 compares them from public sou
 | Audiotree | 2011, Chicago | Company. Described on Wikipedia as sharing session video sales revenue with artists | 700,000+ subscribers, 280 million views (2022) |
 | COLORS | 2016, Berlin | Company started by two people. Advertising appears to be the base | 40 million views a month, two uploads a week (2019) |
 
-Tiny Desk began in 2008, when two NPR staff members, frustrated that they could not hear a quiet singer-songwriter in a noisy bar at a music festival, joked that she should play a show in their office. She took them up on it, and they filmed her performing behind a desk, posted the video online and kept going.[^46] KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports.[^47] Audiotree and COLORS are companies. Wikipedia describes Audiotree as sharing revenue from session video sales with the artist.[^48] COLORS' founder said he picks artists on the verge of a breakthrough.[^49]
+Tiny Desk began in 2008, when two NPR staff members, frustrated that they could not hear a quiet singer-songwriter in a noisy bar at a music festival, joked that she should play a show in their office. She took them up on it, and they filmed her performing behind a desk, posted the video online and kept going.[^48] KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports.[^49] Audiotree and COLORS are companies. Wikipedia describes Audiotree as sharing revenue from session video sales with the artist.[^50] COLORS' founder said he picks artists on the verge of a breakthrough.[^51]
 
 ### 2. Does posting a video raise followers?
 
-Academic work on Tiny Desk looks at form and taste more than at effect. Powell's thesis analyzes how the series reveals the values of NPR Music and how performers both follow and bend them,[^50] and Park analyzes the success cases of world music since 2008 to find ways to apply them to the globalization of Korean traditional music.[^51] Whether session video helps the artist has hardly been studied academically, so this chapter is used only as a reference for comparison, and the effect data below are industry analysis. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change.[^52] The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
+Academic work on Tiny Desk looks at form and taste more than at effect. Powell's thesis analyzes how the series reveals the values of NPR Music and how performers both follow and bend them,[^52] and Park analyzes the success cases of world music since 2008 to find ways to apply them to the globalization of Korean traditional music.[^53] Whether session video helps the artist has hardly been studied academically, so this chapter is used only as a reference for comparison, and the effect data below are industry analysis. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change.[^54] The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
 
 ### 3. Three things in common
 
 Three points can be read. First, these channels repeat one space and one format. Tiny Desk chose the front of an office desk, COLORS a plain room, Onstage a single continuous take. The repeated format becomes the channel's face. Second, the sources of money differ: public broadcasting, listener donations, and advertising and sales. Onstage's funding was a corporate foundation, whose sponsorship depends on the decisions of that company. Listener funding and public structures carry other risks. Third, effects differ by act. Chartmetric's results show that even channels with the same format had very different impact.
 
-The comparison has limits. Market sizes differ. English-language channels meet the whole English-speaking audience, while Korean-language indie music faces a language barrier when it goes abroad. That Spotify's 2025 year-end report showed overseas streams of Korean indie up 68% may be a sign that the barrier is lowering.[^53] Still, this one source is hard to rely on alone. The next chapter follows how this difference shows up in recent issues.
+The comparison has limits. Market sizes differ. English-language channels meet the whole English-speaking audience, while Korean-language indie music faces a language barrier when it goes abroad. That Spotify's 2025 year-end report showed overseas streams of Korean indie up 68% may be a sign that the barrier is lowering.[^55] Still, this one source is hard to rely on alone. The next chapter follows how this difference shows up in recent issues.
 
 ## Ⅶ. Recent issues
 
@@ -941,7 +1045,7 @@ The move to seated shows displays the first link of this chain. The same report 
 
 ### 2. Video production moves to session channels
 
-After the closing, places making indie session video split into several. Hermit Live Session says in its channel introduction that it finds hidden indie musicians, films near Hapjeong and releases weekly.[^54] In November 2026 a band's session was released on Soundgrid, a live series made by AoB and KT&G Sangsangmadang Chuncheon.[^55] Dingo's Killing Voice has the same format, but most of its guests are well-known singers.
+After the closing, places making indie session video split into several. Hermit Live Session says in its channel introduction that it finds hidden indie musicians, films near Hapjeong and releases weekly.[^56] In November 2026 a band's session was released on Soundgrid, a live series made by AoB and KT&G Sangsangmadang Chuncheon.[^57] Dingo's Killing Voice has the same format, but most of its guests are well-known singers.
 
 There is an impression that indie session channels are growing, but no count shows their scale. No material compiles channel subscribers and views, and whether the channels are still operating was confirmed for only some. There is an impression of a rise, but its scale is unproven. That is the first task of this issue: counting which channels introduce indie acts and how much their videos are seen.
 
@@ -951,7 +1055,7 @@ Platformization theory asks one thing here. When session video goes onto a singl
 
 Most domestic streaming settlement is pro rata. All fees and all plays go into one pool, and each song is paid by its share of plays. According to one report, about 65% of revenue goes to rights holders and about 35% to the platform.[^7] The rights-holder share divides into 48.25% for record producers, 10.5% for authors and 6.25% for performers.
 
-<p class="tcap" id="tab5"><b>Table 5</b> Streaming revenue split</p>
+<p class="tcap" id="tab6"><b>Table 6</b> Streaming revenue split</p>
 
 | Party | Share |
 |---|---|
@@ -964,13 +1068,13 @@ The same article made a simple calculation of about 7 won per play of one song. 
 
 User-centric settlement is discussed as an alternative: each user's fee is divided only among the songs that user listened to. The article says Deezer adopted it in 2023 and a domestic platform tried it in 2020. It has not spread across the industry.
 
-The academic debate does not converge either. Hesmondhalgh points out that criticism of streaming fixes on per-stream rates and fails to see the whole system, and weighs a switch to user-centric payment. He judges that the present system keeps the inequality and poor working conditions of its predecessors, and proposes that services and music businesses be transparent about usage and payment.[^56] Lei's model finds that when the superstar's marginal cost is lowest, pro-rata beats user-centric on efficiency and fairness and a switch could widen the royalty gap.[^57] It is hard to say which method serves indie musicians better, and what the two studies point to together is disclosure of usage and payment.
+The academic debate does not converge either. Hesmondhalgh points out that criticism of streaming fixes on per-stream rates and fails to see the whole system, and weighs a switch to user-centric payment. He judges that the present system keeps the inequality and poor working conditions of its predecessors, and proposes that services and music businesses be transparent about usage and payment.[^58] Lei's model finds that when the superstar's marginal cost is lowest, pro-rata beats user-centric on efficiency and fairness and a switch could widen the royalty gap.[^59] It is hard to say which method serves indie musicians better, and what the two studies point to together is disclosure of usage and payment.
 
 This issue connects to the income structure of indie musicians. In the UK study, recording made up only 3% of a professional musician's annual income.[^13] If streaming is also unlikely to be the center of income in Korea, performance matters more. But Korea has no data on income composition, so this remains an estimate.
 
 ### 4. Short video and algorithmic discovery
 
-Short video has great power of discovery. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth.[^53] Such cases show that indie music can meet overseas audiences.
+Short video has great power of discovery. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth.[^55] Such cases show that indie music can meet overseas audiences.
 
 There are limits. The names at the top of the chart seem to be acts with long careers. How a newcomer is first discovered must be looked at separately, and this is an estimate. Short video draws the criticism that songs get shorter and narrative thins out. Following Morris, a recommendation system is an intermediary that reads taste, and the criterion for picking acts moves from human judgment to data.[^15] Unlike the public choosing Onstage did, the criterion of choice is then not visible from outside. If, as Bonini and Gandini analyze, platforms run on a mix of human editors and algorithms, a choice made under a name, as at Onstage, may become a choice in which the human share and the data share cannot be told apart; this is an estimate.
 
@@ -984,7 +1088,7 @@ There is a hypothesis that this issue could raise the value of live performance.
 
 ### 6. Fan platforms and festivals
 
-The range checked for fan platforms and festivals is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit.[^58] How much indie musicians use the platform is not known. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
+The range checked for fan platforms and festivals is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit.[^60] How much indie musicians use the platform is not known. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
 
 For festivals, price information was confirmed. According to ticketing notices, one-day passes at large festivals were in the low-to-mid 100,000-won range. One festival was canceled ten days before opening. Lineup concentration and indie acts' fees are left to follow-up research. These two issues need follow-up research. What the issues point to together is that the function Onstage held has no settled owner. The next chapter asks who holds it now.
 
@@ -996,13 +1100,13 @@ Reorganized by function, the gaps those issues exposed show what has been filled
 
 ### 1. Who holds the functions now
 
-Table 6 is the author's arrangement of who now holds the functions Onstage held, and how.
+Table 7 is the author's arrangement of who now holds the functions Onstage held, and how.
 
-<p class="tcap" id="tab6"><b>Table 6</b> Onstage's functions and who fills them since closing</p>
+<p class="tcap" id="tab7"><b>Table 7</b> Onstage's functions and who fills them since closing</p>
 
 | Function | Who holds it now | Remaining gap |
 |---|---|---|
-| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS (Korea Educational Broadcasting System) said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but no one has clearly taken over choosing one act a week[^59] |
+| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS (Korea Educational Broadcasting System) said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but no one has clearly taken over choosing one act a week[^61] |
 | Vetting | Prize money from contests, charts, festival slots | Not gathered into one record |
 | Production | Session channels, foundation support | Permanent production for indie is confirmed at Hermit, Soundgrid and a few others |
 | Distribution | YouTube, streaming | Places linking video to ticketing are limited to cases such as Live Club Day and Melon's Track Zero |
@@ -1041,9 +1145,9 @@ Second, link video to ticketing. Put a booking link for a nearby show under sess
 
 Third, put video production in venues. Onstage worked from one studio. If small theaters had simple filming gear and recorded shows as they are, venues would hold video assets. The ground is the structural diagnosis in the previous section. Since regional performance support rises to 70 sites in the 2027 proposal, it is worth examining whether part of that budget can go to gear and filming. The expected objection is that small theaters cannot manage filming and editing staff. Supporting the gear and sharing the editing work is one way. Budget decisions belong to the responsible ministry.
 
-Fourth, publish settlement standards. A counting show is one where performance fees are divided according to how many times the audience names an act as the one it is cheering for. In one report the venue side said it would keep individual settlement but state it more clearly when booking, and answered the charge that counting shows amount to unpaid labor by saying that 'negative labor', where holding a show loses money, is the reality.[^60] The point of dispute seems to lie in notice more than in method. Prior notice and a minimum fee could be made conditions of public support. The expected objection is that a minimum fee raises clubs' burden. Subsidy could back it, but with the scale of support undecided this objection is not resolved. The Live Club Day case, where fees rose by more than 50%, shows fees can be raised with support money.
+Fourth, publish settlement standards. A counting show is one where performance fees are divided according to how many times the audience names an act as the one it is cheering for. In one report the venue side said it would keep individual settlement but state it more clearly when booking, and answered the charge that counting shows amount to unpaid labor by saying that 'negative labor', where holding a show loses money, is the reality.[^62] The point of dispute seems to lie in notice more than in method. Prior notice and a minimum fee could be made conditions of public support. The expected objection is that a minimum fee raises clubs' burden. Subsidy could back it, but with the scale of support undecided this objection is not resolved. The Live Club Day case, where fees rose by more than 50%, shows fees can be raised with support money.
 
-Fifth, entrust publicly funded video to a public archive. Leaving records to one company's service is risky when that service closes; Onstage's closing is the example. The expected objection is that storage and copyright clearance cost money. But writing storage conditions into the contract at the production stage reduces later cost.
+Fifth, entrust publicly funded video to a public archive. Leaving records to one company's service is risky when that service closes; Onstage's closing is the example. The public list should give each episode's number, posting date, act name, genre and region on the same day. Twelve numbers of Onstage's main series survive neither on the channel nor on the list, and it has no genre field.[^45][^46] The expected objection is that storage and copyright clearance cost money. But writing storage conditions into the contract at the production stage reduces later cost.
 
 Sixth, rebuild a window for discovery. Introducing one human-picked act a week is not costly. The planned indie music hub could take on this job. The hub's role has not yet been disclosed. The expected objection is that one body's taste could narrow the indie landscape. Rotating the editors and publishing the selection criteria could reduce that. That Onstage did not publish its criteria is the first thing to fix in this structure. Whether the proposals move depends on the next year or two. The next chapter looks at the paths ahead.
 
@@ -1061,11 +1165,7 @@ Decisions are waiting on budget, law and settlement. The 80.2 billion won propos
 
 The scenarios below are conditional estimates drawn from the preceding analysis. If the legal status of live clubs is settled and the hub takes on the role of a discovery window, venues gain room to invest in filming gear and standing shows, and discovery and the live show could be joined by one device for the first time. If instead only the budget grows while the hub's role and the venues' status stay undecided, the functions keep scattering, and the limits of calls for entries that see only applicants, and the gap of more video but emptier houses, are likely to continue. The difference between the two comes from whether the design is settled before the budget.
 
-### 3. A companion piece
-
-If this study analyzed the functions Onstage held and what changed after its closing, "Onstage, Thirteen Years on Record" in the same issue counted 644 regular episodes from public lists and restated the scale. The numbers in the two pieces use different bases and cannot be compared directly, but how much the stretch of discovery and record actually accumulated can be seen in that piece's timeline.
-
-### 4. Numbers to watch
+### 3. Numbers to watch
 
 A few numbers can test this study's estimates: how the share seeing indie shows comes out in the next music user survey, whether venue registration and operating status are counted for the first time, and what share of clicks turn into bookings in a pilot linking video and ticketing. All three could appear within the coming year. The conclusion sets out what this study can say until those numbers arrive.
 
@@ -1133,19 +1233,21 @@ This study has limits. Different surveys were read side by side, so causation ca
 42. Lee Jeong-hee, Kim Gyu-won and Im Jae-seon. Genre-Specific Performance Venues: Current Status and Plans for Their Development (in Korean). Korea Culture and Tourism Institute Policy Research 2023-02, 2023, summary pp. v–vi (footnote 1, Table 2). https://doi.org/10.16937/kcti.rep.2023.e4
 43. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
 44. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
-45. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
-46. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
-47. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-48. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
-49. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
-50. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
-51. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
-52. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
-53. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
-54. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
-55. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
-56. Hesmondhalgh, David. "Is Music Streaming Bad for Musicians? Problems of Evidence and Argument." *New Media & Society* 23(12), 2021, pp. 3593–3615. doi:10.1177/1461444820953541
-57. Lei, Xiaochang. "Pro-rata vs User-centric in the Music Streaming Industry." *Economics Letters* 226, 2023, 111111. doi:10.1016/j.econlet.2023.111111
-58. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
-59. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
-60. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
+45. 온스테이지ONSTAGE 공식 유튜브 채널 소개 페이지(@official.onstage). 소개 페이지 기준 영상 2,702개, 구독자 68.8만 명, 조회 416,634,817회, 개설일 2011.1.2. 영상 탭 2,690개의 제목 확인. 2026.12.12. https://www.youtube.com/@official.onstage/about
+46. 위키백과, 「온스테이지 출연 음악가 목록」. 공식 유튜브 채널 영상 2,686편의 제목을 바탕으로 한 사용자 편집 문서. 2026.12.12 확인. https://ko.wikipedia.org/wiki/온스테이지_출연_음악가_목록
+47. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
+48. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
+49. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
+50. Wikipedia. "Audiotree". https://en.wikipedia.org/wiki/Audiotree
+51. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
+52. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
+53. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
+54. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
+55. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
+56. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
+57. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
+58. Hesmondhalgh, David. "Is Music Streaming Bad for Musicians? Problems of Evidence and Argument." *New Media & Society* 23(12), 2021, pp. 3593–3615. doi:10.1177/1461444820953541
+59. Lei, Xiaochang. "Pro-rata vs User-centric in the Music Streaming Industry." *Economics Letters* 226, 2023, 111111. doi:10.1016/j.econlet.2023.111111
+60. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
+61. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
+62. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
