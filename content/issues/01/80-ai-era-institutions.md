@@ -133,13 +133,13 @@ Anantrasirichai와 Bull의 문헌 검토는 창의 산업의 AI 응용을 콘텐
 <p class="src">자료: 남도일보 보도 인용, 광주시 아시아문화중심도시 성과 발표 기준. 막대 길이는 30개를 끝으로 한다.[^25]</p>
 </figure>
 
-국립아시아문화전당은 2015년에 열었고 개관 이후 연평균 185만 명이 찾았다. 전체 콘텐츠의 74%를 직접 기획하고 만든다.[^25] 조성 사업에서 국비 비중은 32% 수준이다. 시설이 늘어난 만큼 운영에 드는 인력과 프로그램 예산도 늘었는지는 별개의 문제다. 아시아문화중심도시 사업은 학계에서도 갈등과 시민의 인식을 중심으로 연구되어 왔다. 서준교는 국립아시아문화전당 건립을 중심으로 지방 국책사업의 갈등을 분석했고,[^26] 안혜진과 이승하는 광주 시민 심층 인터뷰로 전당이 지역문화 활성화에 끼치는 영향을 살폈다.[^27] 노영은과 류웅재는 광주와 대전의 도시 정책 담론에서 로컬 문화산업과 관리되는 도시공간의 관계를 비판적으로 분석했다.[^28] 이 연구들은 시설의 수보다 갈등과 시민의 경험을 묻는다.
+국립아시아문화전당은 2015년에 열었고 개관 이후 연평균 185만 명이 찾았다. 전체 콘텐츠의 74%를 직접 기획하고 만든다.[^25] 조성 사업에서 국비 비중은 32% 수준이다. 시설이 늘어난 만큼 운영에 드는 인력과 프로그램 예산도 늘었는지는 별개의 문제다. 한국지역문화학회의 『지역과 문화』에 실린 안혜진과 이승하의 연구는 광주 시민 심층 인터뷰로 국립아시아문화전당이 지역문화 활성화에 끼치는 영향을 살폈다.[^26] 시설의 수와 별개로 시민이 그 시설을 어떻게 경험하는지를 묻는 연구다.
 
-시설 총량은 접근을 보장하지 않는다. 2025 지방문화원 실태조사를 쓴 보도에서 전남 지방문화원 22곳 가운데 올해 여수, 나주, 광양, 화순, 장흥, 장성, 신안의 7곳이 국비 지원 사업에서 제외되었다.[^29] 2024년 국민문화예술활동조사에서 직접 관람률은 63.0%로 역대 최고였지만 대도시와 읍·면 지역의 격차는 15.5%포인트로 전년의 10.7%포인트보다 벌어졌다. 이 수치는 전국 자료다.
+시설 총량은 접근을 보장하지 않는다. 2025 지방문화원 실태조사를 쓴 보도에서 전남 지방문화원 22곳 가운데 올해 여수, 나주, 광양, 화순, 장흥, 장성, 신안의 7곳이 국비 지원 사업에서 제외되었다.[^27] 2024년 국민문화예술활동조사에서 직접 관람률은 63.0%로 역대 최고였지만 대도시와 읍·면 지역의 격차는 15.5%포인트로 전년의 10.7%포인트보다 벌어졌다. 이 수치는 전국 자료다.
 
 ### 3. 월 67만 원
 
-2024년 예술인 실태조사(2025년 3월 발표)에서 2023년 예술인 1인당 평균 연소득은 1,055만 원이었고 국민 평균 2,554만 원의 41.3%였다. 분야별로 건축은 4,261만 원, 만화는 2,684만 원, 방송·연예는 2,485만 원이었고 음악은 901만 원, 무용 802만 원, 미술 603만 원, 문학 454만 원, 사진 334만 원이었다. 예술 경력 단절의 주된 이유는 수입 부족으로 65.5%였다.[^30][^31]
+2024년 예술인 실태조사(2025년 3월 발표)에서 2023년 예술인 1인당 평균 연소득은 1,055만 원이었고 국민 평균 2,554만 원의 41.3%였다. 분야별로 건축은 4,261만 원, 만화는 2,684만 원, 방송·연예는 2,485만 원이었고 음악은 901만 원, 무용 802만 원, 미술 603만 원, 문학 454만 원, 사진 334만 원이었다. 예술 경력 단절의 주된 이유는 수입 부족으로 65.5%였다.[^28][^29]
 
 분야별 소득을 그린 도표는 같은 호의 「한국 문화예술 시장 2025~2026」에 실려 있다.
 
@@ -153,19 +153,19 @@ Anantrasirichai와 Bull의 문헌 검토는 창의 산업의 AI 응용을 콘텐
 
 ### 5. AI 기본법이 시행된 뒤
 
-2026년 1월 22일 AI 기본법이 시행되었다. 보도는 이를 시행 기준 첫 포괄적 AI 법령이라고 전했으나 EU AI법은 2024년 8월에 발효해 단계적으로 적용 중이고, 2026년 7월 개정 규정이 고위험 용도의 적용을 2027년 12월 2일로 늦추고 2026년 8월 2일 전에 출시된 생성형 AI의 결과물 표시 의무 유예를 12월 2일까지로 정했다.[^32] 생성형 AI 결과물 표기 같은 투명성 의무는 1년 이상의 계도기간이 있어 과태료 부과가 미뤄져 있다.[^3][^33] 문체부와 한국저작권위원회(이하 저작권위원회)는 2026년 2월에 82쪽의 『생성형 인공지능의 저작물 학습에 대한 공정이용 안내서』를 내었다.[^34] 정부는 1월 28일 공공누리에 '제0유형'과 'AI유형'을 신설했다. 제0유형은 상업 이용과 변경이 가능하고 출처 표시 의무도 없다. AI유형은 기존 조건을 유지하면서 AI 학습 용도로는 자유롭게 쓰게 한다.[^20] 2월 26일에는 온라인에 공개된 저작물의 주인이 AI 학습에 쓰지 말라고 거부할 수 있게 하고(옵트아웃) 거부 표시가 없으면 선사용 후보상 원칙을 적용하는 방향으로 법을 고치겠다고 밝혔다.[^35] 이는 계획이고 법은 바뀌지 않았다. 생성형 AI의 저작권 침해 문제를 일본의 논의를 중심으로 검토한 국내 연구도 나와 있다.[^36]
+2026년 1월 22일 AI 기본법이 시행되었다. 보도는 이를 시행 기준 첫 포괄적 AI 법령이라고 전했으나 EU AI법은 2024년 8월에 발효해 단계적으로 적용 중이고, 2026년 7월 개정 규정이 고위험 용도의 적용을 2027년 12월 2일로 늦추고 2026년 8월 2일 전에 출시된 생성형 AI의 결과물 표시 의무 유예를 12월 2일까지로 정했다.[^30] 생성형 AI 결과물 표기 같은 투명성 의무는 1년 이상의 계도기간이 있어 과태료 부과가 미뤄져 있다.[^3][^31] 문체부와 한국저작권위원회(이하 저작권위원회)는 2026년 2월에 82쪽의 『생성형 인공지능의 저작물 학습에 대한 공정이용 안내서』를 내었다.[^32] 정부는 1월 28일 공공누리에 '제0유형'과 'AI유형'을 신설했다. 제0유형은 상업 이용과 변경이 가능하고 출처 표시 의무도 없다. AI유형은 기존 조건을 유지하면서 AI 학습 용도로는 자유롭게 쓰게 한다.[^20] 2월 26일에는 온라인에 공개된 저작물의 주인이 AI 학습에 쓰지 말라고 거부할 수 있게 하고(옵트아웃) 거부 표시가 없으면 선사용 후보상 원칙을 적용하는 방향으로 법을 고치겠다고 밝혔다.[^33] 이는 계획이고 법은 바뀌지 않았다.
 
 이 흐름에서 지방 문화 기관에 닿는 부분은 공공누리다. 기관이 소장품과 기록을 공공누리로 공개하면 그것이 AI 학습에 쓰이는 조건이 기관의 표시 하나로 정해진다. 그 표시를 누가 어떤 기준으로 붙일지는 지역마다 정해야 한다.
 
 <aside class="term"><b>공공누리</b> 공공기관이 만든 저작물을 이용 조건을 달아 누구나 쓰게 하는 표시 제도. 출처 표시, 상업 이용 금지, 변경 금지의 조합에 따라 제1유형에서 제4유형으로 나뉜다.</aside>
 
-AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. 국가AI컴퓨팅센터 유치는 무산되었고 국가 신경망처리장치(NPU) 센터가 확정되었다.[^37] 이후 보도에서 국가 AI컴퓨팅센터는 전남 해남 기업도시에 착공되었다.[^38] AI집적단지 2단계는 2026년부터 5년간 약 6,000억 원이다.[^39] 이 예산 어디에도 문화 분야의 AI 기준과 창작자 보호를 위한 항목은 보이지 않는다.
+AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. 국가AI컴퓨팅센터 유치는 무산되었고 국가 신경망처리장치(NPU) 센터가 확정되었다.[^34] 이후 보도에서 국가 AI컴퓨팅센터는 전남 해남 기업도시에 착공되었다.[^35] AI집적단지 2단계는 2026년부터 5년간 약 6,000억 원이다.[^36] 이 예산 어디에도 문화 분야의 AI 기준과 창작자 보호를 위한 항목은 보이지 않는다.
 
 ### 6. 음악 창작자 수입 24% 감소 전망
 
 유네스코 보고서는 120여 개국의 자료를 쓰며 창작자 수입의 35%가 디지털에서 나온다고 했다. 2018년의 17%에서 두 배가 된 수치다. 문화에 대한 직접 공공 재정은 세계 평균 GDP의 0.6% 아래이고 줄고 있다.[^5] 24%와 21%는 CISAC이 컨설팅사 PMP Strategy에 맡긴 2024년 연구에서 나온 수치다. 이 연구는 5년 누적 손실을 약 220억 유로로 추정하고, AI 관련 음악과 영상 수익이 약 30억 유로에서 640억 유로로 늘 수 있다고 보았다.[^4] 전망치이고 실제 손실이 아니다. 유네스코 보고서는 이 전망을 인용해 실었다.
 
-영국 아트카운슬은 2025년 6월에 『실무에서의 책임 있는 AI』를 냈다. 내부 거버넌스 구조, 내부 AI 정책, 지원 심사에서의 AI 사용에 관한 공개 성명이 들어 있다. 지원 심사와 의사결정에 생성형 AI를 쓰지 않는다고 밝히고 있다. 2019년부터 2025년까지 약 400만 파운드를 AI를 쓰는 창작 실무자 200여 건에 지원했고 그 분석을 2026년 1월에 공개했다.[^40][^41] 건당 평균은 약 2만 파운드로 계산된다. 이 사례에서 옮길 점은 두 가지다. 기관 스스로 쓰는 기준을 공개했고, 창작 지원을 했으면 그 결과를 분석해서 공개했다.
+영국 아트카운슬은 2025년 6월에 『실무에서의 책임 있는 AI』를 냈다. 내부 거버넌스 구조, 내부 AI 정책, 지원 심사에서의 AI 사용에 관한 공개 성명이 들어 있다. 지원 심사와 의사결정에 생성형 AI를 쓰지 않는다고 밝히고 있다. 2019년부터 2025년까지 약 400만 파운드를 AI를 쓰는 창작 실무자 200여 건에 지원했고 그 분석을 2026년 1월에 공개했다.[^37][^38] 건당 평균은 약 2만 파운드로 계산된다. 이 사례에서 옮길 점은 두 가지다. 기관 스스로 쓰는 기준을 공개했고, 창작 지원을 했으면 그 결과를 분석해서 공개했다.
 
 ### 7. 제안이 먼저 채울 빈칸
 
@@ -217,9 +217,9 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 1. 700만 원짜리 임시 CI 공모
 
-통합특별시는 2026년 4월 21일부터 5월 17일까지 28일 동안 임시 CI를 전국에서 공모했다. CI는 도시를 알리는 상징과 로고의 체계를 가리킨다. 총상금은 700만 원이었고 응모작에는 전라도 천년의 역사와 통합의 의미를 담아야 했으며, 5·18 민주화운동과 광주정신, 대동정신도 반영해야 했다. 여기에 첨단 산업과 농어업의 비전, 아시아문화중심도시의 정체성이 더해졌다.[^42][^43] 정식 CI는 조례 제정을 포함해 최소 6개월이 걸린다는 전망이었다. 광주관광공사는 6월 11일부터 24일까지 광주·전남 통합 관광 브랜드 슬로건을 공모했다.
+통합특별시는 2026년 4월 21일부터 5월 17일까지 28일 동안 임시 CI를 전국에서 공모했다. CI는 도시를 알리는 상징과 로고의 체계를 가리킨다. 총상금은 700만 원이었고 응모작에는 전라도 천년의 역사와 통합의 의미를 담아야 했으며, 5·18 민주화운동과 광주정신, 대동정신도 반영해야 했다. 여기에 첨단 산업과 농어업의 비전, 아시아문화중심도시의 정체성이 더해졌다.[^39][^40] 정식 CI는 조례 제정을 포함해 최소 6개월이 걸린다는 전망이었다. 광주관광공사는 6월 11일부터 24일까지 광주·전남 통합 관광 브랜드 슬로건을 공모했다.
 
-공모 요건에 든 요소는 일곱 가지가 넘어서 한 상징에 모든 것을 넣으라는 요구에 가깝다. 광주에는 2005년에 정한 공식 슬로건이 담당 부서 직원에게도 시정구호와 헷갈릴 만큼 잊힌 전례가 있다.[^44]
+공모 요건에 든 요소는 일곱 가지가 넘어서 한 상징에 모든 것을 넣으라는 요구에 가깝다. 광주에는 2005년에 정한 공식 슬로건이 담당 부서 직원에게도 시정구호와 헷갈릴 만큼 잊힌 전례가 있다.[^41]
 
 ### 2. 상징이 먼저인가, 사업이 먼저인가
 
@@ -302,7 +302,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 6. 소요 예산
 
-예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 지원은 4년간 최대 20조 원이고 그 0.1%가 200억 원이다. 2026년 광주의 AI 예산은 1,597억 원이며, 이 제안의 연평균 50억 원은 그 약 3.1%다. 두 계산은 필자가 했다. 재정 지원은 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어[^45] 확정된 재원이 아니다. 따라서 표 5의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
+예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 지원은 4년간 최대 20조 원이고 그 0.1%가 200억 원이다. 2026년 광주의 AI 예산은 1,597억 원이며, 이 제안의 연평균 50억 원은 그 약 3.1%다. 두 계산은 필자가 했다. 재정 지원은 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어[^42] 확정된 재원이 아니다. 따라서 표 5의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
 
 <p class="tcap" id="tab5"><b>표 5</b> 소요 예산 개요, 4년 합계 (필자 추정)</p>
 
@@ -418,26 +418,23 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 23. 글로벌뉴스통신, 「문체부와 전남광주통합특별시, 문화·체육·관광 정책 협력 방안 논의」, 2026.
 24. 남도일보, 「문화수도 광주, 문화기반시설 특·광역시 2위」, 2024.10.21.
 25. 남도일보, 「광주 문화수도 20년, 문화시설 3배 늘고 이용객 733만 돌파」, 2026.4.29.
-26. 서준교, 「지방 국책사업의 갈등에 관한 연구: 광주 아시아문화중심도시 조성사업의 국립아시아문화전당 건립을 중심으로」, 『한국거버넌스학회보』 16(3), 2009.
-27. 안혜진·이승하, 「국립아시아문화전당이 광주 지역문화 활성화에 끼치는 영향: 광주시민 심층인터뷰를 중심으로」, 『지역과문화』 7(1), 2020.
-28. 노영은·류웅재, 「로컬 문화산업과 관리되는 도시공간: 광주와 대전의 도시 정책에 대한 비판적 담론분석」, 『사회과학연구논총』 39(1), 2023.
-29. 남도일보, 「전남 문화원 7곳 국비 지원 ‘0원’」, 2026.10.19.
-30. 문화체육관광부·한국문화관광연구원. 『2024 예술인 실태조사』. 2025.3.
-31. 서울신문, 「예술인 1인당 연소득 1055만원」, 2025.3.7.
-32. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689. 관보 2026.7.24.
-33. 법무법인 신김, 「AI 기본법 시행과 그 시사점」, 2026.2.11.
-34. 김·장 법률사무소, 「문화체육관광부, 생성형 인공지능 공정이용 안내서 발간」, 2026.
-35. 머니투데이, 「‘국대 AI’ 형사책임 면제…정부, 저작물 AI 학습 확대」, 2026.2.26.
-36. 이재민, 「생성형 AI의 저작권 침해에 대한 검토: 일본에서의 논의를 중심으로」, 『문화예술과 법』 4(2), 2024, 79–108쪽.
-37. KBC광주방송, 「광주 AI 예산 1,597억 원 확보」, 2025.12.3.
-38. 네이트뉴스, 「전남광주특별시 기업도시에 ‘국가 AI컴퓨팅센터’ 착공」, 2026.8.3.
-39. 전자신문, 「AI 중심도시 광주 5년」, 2025.11.24.
-40. Arts Council England. *Responsible AI in Practice: The Journey of Arts Council England.* 2025.6.
-41. Arts Council England. *AI Technologies and Emerging Forms of Creative Practice: An Analysis of Investment in AI and Creative Practice by Arts Council England from 2019–2025.* 2026.1.
-42. 경향신문, 「전남광주특별시의 첫 번째 얼굴, ‘임시 CI’ 찾습니다」, 2026.4.21.
-43. 서울신문, 「전남광주통합특별시 심벌마크, 국민 손으로 그린다」, 2026.4.21.
-44. 무등일보, 「공무원도 모르는 광주 브랜드 슬로건」, 2021.4.22.
-45. 농민신문, 「‘전남광주통합법’ 국회 통과」, 2026.3.4.
+26. 안혜진·이승하, 「국립아시아문화전당이 광주 지역문화 활성화에 끼치는 영향: 광주시민 심층인터뷰를 중심으로」, 『지역과 문화』 7(1), 한국지역문화학회, 2020, 99–126쪽.
+27. 남도일보, 「전남 문화원 7곳 국비 지원 ‘0원’」, 2026.10.19.
+28. 문화체육관광부·한국문화관광연구원. 『2024 예술인 실태조사』. 2025.3.
+29. 서울신문, 「예술인 1인당 연소득 1055만원」, 2025.3.7.
+30. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689. 관보 2026.7.24.
+31. 법무법인 신김, 「AI 기본법 시행과 그 시사점」, 2026.2.11.
+32. 김·장 법률사무소, 「문화체육관광부, 생성형 인공지능 공정이용 안내서 발간」, 2026.
+33. 머니투데이, 「‘국대 AI’ 형사책임 면제…정부, 저작물 AI 학습 확대」, 2026.2.26.
+34. KBC광주방송, 「광주 AI 예산 1,597억 원 확보」, 2025.12.3.
+35. 네이트뉴스, 「전남광주특별시 기업도시에 ‘국가 AI컴퓨팅센터’ 착공」, 2026.8.3.
+36. 전자신문, 「AI 중심도시 광주 5년」, 2025.11.24.
+37. Arts Council England. *Responsible AI in Practice: The Journey of Arts Council England.* 2025.6.
+38. Arts Council England. *AI Technologies and Emerging Forms of Creative Practice: An Analysis of Investment in AI and Creative Practice by Arts Council England from 2019–2025.* 2026.1.
+39. 경향신문, 「전남광주특별시의 첫 번째 얼굴, ‘임시 CI’ 찾습니다」, 2026.4.21.
+40. 서울신문, 「전남광주통합특별시 심벌마크, 국민 손으로 그린다」, 2026.4.21.
+41. 무등일보, 「공무원도 모르는 광주 브랜드 슬로건」, 2021.4.22.
+42. 농민신문, 「‘전남광주통합법’ 국회 통과」, 2026.3.4.
 
 === en
 <p class="kw"><span>Keywords</span> cultural institutions, artificial intelligence, Jeonnam-Gwangju special city, city branding, artists' income, public archives, fair use, cultural governance</p>
@@ -553,13 +550,13 @@ In 2023 Gwangju had 54.51 cultural facilities per million people, second among t
 <p class="src">Source: Namdo Ilbo, citing the city's Asian Culture Hub City review. Bar length ends at 30.[^24]</p>
 </figure>
 
-The Asia Culture Center opened in 2015 and has drawn an average of 1.85 million visitors a year since. It plans and makes 74% of its content itself.[^24] The national share of the construction project was 32%. More facilities say nothing about whether staff and program budgets grew with them. Whether staff and program budgets grew with the buildings is a separate question. Scholarship on the Asian Culture Hub City project has centered on conflict and on citizens' perceptions. Seo Jun-gyo analyzed conflict in local national projects with the building of the Asia Culture Center at its center,[^25] and An Hye-jin and Lee Seung-ha examined, through in-depth interviews with Gwangju citizens, the center's effect on local cultural activation.[^26] Roh Young-eun and Ryu Woong-jae made a critical discourse analysis of Gwangju and Daejeon urban policy on the relation between local cultural industry and managed urban space.[^27] These studies ask about conflict and citizens' experience more than about the number of facilities.
+The Asia Culture Center opened in 2015 and has drawn an average of 1.85 million visitors a year since. It plans and makes 74% of its content itself.[^24] The national share of the construction project was 32%. More facilities say nothing about whether staff and program budgets grew with them. Whether staff and program budgets grew with the buildings is a separate question. An Hye-jin and Lee Seung-ha, in Region and Culture, the journal of the Korean Association of Regional Culture, examined through in-depth interviews with Gwangju citizens the effect of the Asia Culture Center on local cultural activation.[^25] The study asks how citizens experience a facility, apart from how many facilities there are.
 
-Total stock does not secure access. In a report using the 2025 local culture center survey, seven of Jeonnam's 22 local culture centers, in Yeosu, Naju, Gwangyang, Hwasun, Jangheung, Jangseong and Sinan, got no national funding this year.[^28] In the 2024 National Survey of Cultural Activities direct attendance reached a record 63.0%, yet the gap between large cities and rural townships widened to 15.5 points from 10.7. That figure is national.
+Total stock does not secure access. In a report using the 2025 local culture center survey, seven of Jeonnam's 22 local culture centers, in Yeosu, Naju, Gwangyang, Hwasun, Jangheung, Jangseong and Sinan, got no national funding this year.[^26] In the 2024 National Survey of Cultural Activities direct attendance reached a record 63.0%, yet the gap between large cities and rural townships widened to 15.5 points from 10.7. That figure is national.
 
 ### 3. 670,000 won a month
 
-In the 2024 Artists Survey, released March 2025, the mean annual income of an artist in 2023 was 10.55 million won, or 41.3% of the national mean of 25.54 million. By field, architecture earned 42.61 million, comics 26.84 million and broadcasting and entertainment 24.85 million, while music earned 9.01 million, dance 8.02 million, fine art 6.03 million, literature 4.54 million and photography 3.34 million. Lack of income was the main reason for career breaks at 65.5%.[^29][^30]
+In the 2024 Artists Survey, released March 2025, the mean annual income of an artist in 2023 was 10.55 million won, or 41.3% of the national mean of 25.54 million. By field, architecture earned 42.61 million, comics 26.84 million and broadcasting and entertainment 24.85 million, while music earned 9.01 million, dance 8.02 million, fine art 6.03 million, literature 4.54 million and photography 3.34 million. Lack of income was the main reason for career breaks at 65.5%.[^27][^28]
 
 A chart of income by field appears in "The Korean Arts Market, 2025–2026" in the same issue.
 
@@ -573,19 +570,19 @@ The 16th Gwangju Biennale, titled "You Must Change Your Life," showed about 300 
 
 ### 5. After the AI Basic Act
 
-The AI Basic Act took effect on 22 January 2026 and was reported as the first comprehensive AI statute to take effect, though the EU AI Act entered into force in August 2024 and is applying in stages. An amending regulation of July 2026 pushed its high-risk rules to 2 December 2027 and set 2 December 2026 as the end of the delay on output labeling for generative systems placed on the market before 2 August 2026.[^31] Transparency duties such as labeling generated output have a grace period of at least a year that postpones fines.[^3][^32] In February 2026 the Ministry and the Korea Copyright Commission issued an 82-page fair use guide on training generative AI on copyrighted works.[^33] On 28 January the government added "Type 0" and an "AI type" to the Public Nuri licenses. Type 0 allows commercial use and modification without attribution. The AI type keeps existing conditions but frees the work for AI training.[^34] On 26 February it said it would amend the law to let owners of works posted online refuse AI training (an opt-out) and to apply a use-first, compensate-later rule where no opt-out is marked.[^35] That is a plan, and the law has not changed. A Korean study has also examined copyright infringement by generative AI, centered on the debate in Japan.[^36]
+The AI Basic Act took effect on 22 January 2026 and was reported as the first comprehensive AI statute to take effect, though the EU AI Act entered into force in August 2024 and is applying in stages. An amending regulation of July 2026 pushed its high-risk rules to 2 December 2027 and set 2 December 2026 as the end of the delay on output labeling for generative systems placed on the market before 2 August 2026.[^29] Transparency duties such as labeling generated output have a grace period of at least a year that postpones fines.[^3][^30] In February 2026 the Ministry and the Korea Copyright Commission issued an 82-page fair use guide on training generative AI on copyrighted works.[^31] On 28 January the government added "Type 0" and an "AI type" to the Public Nuri licenses. Type 0 allows commercial use and modification without attribution. The AI type keeps existing conditions but frees the work for AI training.[^32] On 26 February it said it would amend the law to let owners of works posted online refuse AI training (an opt-out) and to apply a use-first, compensate-later rule where no opt-out is marked.[^33] That is a plan, and the law has not changed.
 
 The part of this that reaches local institutions is Public Nuri. When an institution publishes its holdings under Public Nuri, one label it attaches decides the terms on which AI may train on them. Who attaches that label, and by what criteria, is for each region to settle.
 
 <aside class="term"><b>Public Nuri</b> A labeling system under which public bodies let anyone use works they hold, on stated conditions. Combinations of attribution, no commercial use and no modification make four types.</aside>
 
-On the industry side, Gwangju fixed an AI budget of 159.7 billion won for 2026. The bid for the national AI computing center failed and a national neural processing unit (NPU) center was confirmed.[^37] A later report has the national AI computing center breaking ground at Haenam's enterprise city in Jeonnam.[^38] The second phase of the AI cluster is about 600 billion won over five years from 2026.[^39] Nowhere in this budget does a line appear for cultural AI rules or for protecting creators.
+On the industry side, Gwangju fixed an AI budget of 159.7 billion won for 2026. The bid for the national AI computing center failed and a national neural processing unit (NPU) center was confirmed.[^34] A later report has the national AI computing center breaking ground at Haenam's enterprise city in Jeonnam.[^35] The second phase of the AI cluster is about 600 billion won over five years from 2026.[^36] Nowhere in this budget does a line appear for cultural AI rules or for protecting creators.
 
 ### 6. A projected 24% fall in music creators' income
 
 The UNESCO report uses data from over 120 countries and says digital sources make up 35% of creators' income, double the 17% of 2018. Direct public funding for culture is under 0.6% of GDP worldwide and falling.[^5] The 24% for music and 21% for audiovisual come from the 2024 study that CISAC commissioned from the consultancy PMP Strategy. It estimated cumulative losses of about 22 billion euros over five years, and saw AI-related music and audiovisual revenue rising from about 3 billion to 64 billion euros.[^4] These are projections, not measured losses. UNESCO's report cites the projection.
 
-Arts Council England published *Responsible AI in Practice* in June 2025. It sets out an internal governance structure, an internal AI policy and a public statement on AI in grant-making, and says it does not use generative AI in assessment and decisions. Between 2019 and 2025 it put about 4 million pounds into some 200 projects by practitioners using AI, and published its analysis in January 2026.[^40][^41] That works out to about 20,000 pounds a project. Two things carry over: the institution published the rules it uses itself, and having funded work, it analyzed and published the results.
+Arts Council England published *Responsible AI in Practice* in June 2025. It sets out an internal governance structure, an internal AI policy and a public statement on AI in grant-making, and says it does not use generative AI in assessment and decisions. Between 2019 and 2025 it put about 4 million pounds into some 200 projects by practitioners using AI, and published its analysis in January 2026.[^37][^38] That works out to about 20,000 pounds a project. Two things carry over: the institution published the rules it uses itself, and having funded work, it analyzed and published the results.
 
 ### 7. Blanks the proposal fills first
 
@@ -637,9 +634,9 @@ Once the order is set, from mission to name, what remains is to turn it into pro
 
 ### 1. A 7 million won call for a temporary CI
 
-From 21 April to 17 May 2026, 28 days, the city invited the public to submit a temporary CI, meaning the system of symbol and logo that stands for the city, with a total prize of 7 million won. Entries had to carry a thousand years of Jeolla history and the meaning of union, and also reflect the May 18 uprising and the Gwangju spirit. Vision for AI, energy, semiconductors and farming and fishing, and the identity of an Asian culture hub, were added on top.[^42][^43] The official logo was expected to take at least six months including an ordinance. The Gwangju tourism organization ran a slogan call for a joint tourism brand from 11 to 24 June.
+From 21 April to 17 May 2026, 28 days, the city invited the public to submit a temporary CI, meaning the system of symbol and logo that stands for the city, with a total prize of 7 million won. Entries had to carry a thousand years of Jeolla history and the meaning of union, and also reflect the May 18 uprising and the Gwangju spirit. Vision for AI, energy, semiconductors and farming and fishing, and the identity of an Asian culture hub, were added on top.[^39][^40] The official logo was expected to take at least six months including an ordinance. The Gwangju tourism organization ran a slogan call for a joint tourism brand from 11 to 24 June.
 
-The brief lists more than seven elements and asks one symbol to hold them all. Gwangju has a precedent of forgetting: its official slogan, chosen in 2005, was found nowhere, and the officer in charge confused it with the mayor's motto.[^44]
+The brief lists more than seven elements and asks one symbol to hold them all. Gwangju has a precedent of forgetting: its official slogan, chosen in 2005, was found nowhere, and the officer in charge confused it with the mayor's motto.[^41]
 
 ### 2. Symbol first, or projects first
 
@@ -722,7 +719,7 @@ The schedule runs four years, 2027 to 2030. Four years is the author's choice, m
 
 ### 6. Budget
 
-The budget is the author's estimate, resting on two reference points. The government has spoken of fiscal incentives of up to 20 trillion won over four years, and 0.1% of that is 20 billion won. Gwangju's 2026 AI budget is 159.7 billion won, and the proposal's 5 billion a year is about 3.1% of it. Both calculations are the author's own. Because the incentive's binding clauses were reported to have become optional,[^45] it is not secured funding. The total in Table 5 therefore does not mean funding is settled. It gives a sense of scale.
+The budget is the author's estimate, resting on two reference points. The government has spoken of fiscal incentives of up to 20 trillion won over four years, and 0.1% of that is 20 billion won. Gwangju's 2026 AI budget is 159.7 billion won, and the proposal's 5 billion a year is about 3.1% of it. Both calculations are the author's own. Because the incentive's binding clauses were reported to have become optional,[^42] it is not secured funding. The total in Table 5 therefore does not mean funding is settled. It gives a sense of scale.
 
 <p class="tcap" id="tab5"><b>Table 5</b> Budget overview, four-year total (author's estimate)</p>
 
@@ -837,24 +834,21 @@ Fifth, the article proposed ten projects and a scale of about 20 billion won for
 22. Global News Agency, report on the Ministry and special city cooperation talks, 2026.
 23. Namdo Ilbo, report on cultural facility density in Gwangju, 21 October 2024.
 24. Namdo Ilbo, report on twenty years of the Asian Culture Hub City project, 29 April 2026.
-25. Seo Jun-gyo. "A Study on Conflict in Local National Projects: Focusing on the Construction of the National Asia Culture Center in the Gwangju Asian Culture Hub City Project." *Korean Governance Review* 16(3), 2009.
-26. An Hye-jin and Lee Seung-ha. "The Effect of the Asia Culture Center on Cultural Revitalization in Gwangju: Focusing on In-depth Interviews with Gwangju Citizens." *Region and Culture* 7(1), 2020.
-27. Roh Young-eun and Ryu Woong-jae. "Local Cultural Industry and Managed Urban Space: A Critical Discourse Analysis of Urban Policies in Gwangju and Daejeon." *Social Science Research Review* 39(1), 2023.
-28. Namdo Ilbo, report on local culture centers without national funds, 19 October 2026.
-29. Ministry of Culture, Sports and Tourism and Korea Culture and Tourism Institute. *2024 Artists Survey* (Korean). March 2025.
-30. Seoul Shinmun, report on artists' annual income, 7 March 2025.
-31. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689. Official Journal, 24 July 2026.
-32. Shin & Kim, newsletter on the AI Basic Act, 11 February 2026.
-33. Kim & Chang, note on the fair use guide for generative AI, 2026.
-34. Money Today, report on the Public Nuri Type 0 and AI type, 28 January 2026.
-35. Money Today, report on training AI on copyrighted works, 26 February 2026.
-36. Lee Jae-min. "A Review of Copyright Infringement by Generative AI: Focusing on the Discussion in Japan." *Culture, Arts and Law* 4(2), 2024, pp. 79–108.
-37. KBC, report on Gwangju's AI budget, 3 December 2025.
-38. Nate News, report on the national AI computing center groundbreaking, 3 August 2026.
-39. Electronic Times, "Five Years of AI City Gwangju," 24 November 2025.
-40. Arts Council England. *Responsible AI in Practice: The Journey of Arts Council England.* 2025.6.
-41. Arts Council England. *AI Technologies and Emerging Forms of Creative Practice: An Analysis of Investment in AI and Creative Practice by Arts Council England from 2019–2025.* 2026.1.
-42. Kyunghyang Shinmun, report on the call for a temporary logo, 21 April 2026.
-43. Seoul Shinmun, report on the call for a special city symbol, 21 April 2026.
-44. Mudeung Ilbo, report on the Gwangju brand slogan, 22 April 2021.
-45. Nongmin Shinmun, report on the special act passing, 4 March 2026.
+25. An Hye-jin and Lee Seung-ha. "The Effect of the Asia Culture Center on Cultural Revitalization in Gwangju: Focusing on In-depth Interviews with Gwangju Citizens." *Region and Culture* 7(1), 2020, pp. 99–126.
+26. Namdo Ilbo, report on local culture centers without national funds, 19 October 2026.
+27. Ministry of Culture, Sports and Tourism and Korea Culture and Tourism Institute. *2024 Artists Survey* (Korean). March 2025.
+28. Seoul Shinmun, report on artists' annual income, 7 March 2025.
+29. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689. Official Journal, 24 July 2026.
+30. Shin & Kim, newsletter on the AI Basic Act, 11 February 2026.
+31. Kim & Chang, note on the fair use guide for generative AI, 2026.
+32. Money Today, report on the Public Nuri Type 0 and AI type, 28 January 2026.
+33. Money Today, report on training AI on copyrighted works, 26 February 2026.
+34. KBC, report on Gwangju's AI budget, 3 December 2025.
+35. Nate News, report on the national AI computing center groundbreaking, 3 August 2026.
+36. Electronic Times, "Five Years of AI City Gwangju," 24 November 2025.
+37. Arts Council England. *Responsible AI in Practice: The Journey of Arts Council England.* 2025.6.
+38. Arts Council England. *AI Technologies and Emerging Forms of Creative Practice: An Analysis of Investment in AI and Creative Practice by Arts Council England from 2019–2025.* 2026.1.
+39. Kyunghyang Shinmun, report on the call for a temporary logo, 21 April 2026.
+40. Seoul Shinmun, report on the call for a special city symbol, 21 April 2026.
+41. Mudeung Ilbo, report on the Gwangju brand slogan, 22 April 2021.
+42. Nongmin Shinmun, report on the special act passing, 4 March 2026.
