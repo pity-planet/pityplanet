@@ -20,11 +20,11 @@ date: 2026-12-12
 
 ### 1. 문제 제기
 
-2026년 7월 1일 0시를 기해 전라남도와 광주광역시가 폐지되고 전남광주통합특별시가 출범했다. 전남 22개 시군과 광주 5개 구가 한 행정 체계로 묶였고 인구는 약 320만 명, 지역내총생산은 159조 원이다. 출범 당일 시의회는 필수 자치법규 330건을 의결했다(경향신문 2026.7.1). 정부는 4년간 최대 20조 원의 재정 지원을 밝혔으나(경향신문 2026.3.2) 초기 법안에 있던 의무 조항 일부가 임의 규정으로 바뀌었다는 보도도 있다(농민신문 2026.3.4). 행정 구조가 바뀐 지 다섯 달이 지났고 정식 상징은 아직 정해지지 않았다. 4~5월에 임시 CI 공모가 있었고 정식 상징의 확정과 조례 제정에는 최소 6개월이 걸릴 것이라는 전망이 나왔다(경향신문 2026.4.21).
+2026년 7월 1일 0시를 기해 전라남도와 광주광역시가 폐지되고 전남광주통합특별시가 출범했다. 전남 22개 시군과 광주 5개 구가 한 행정 체계로 묶였고 인구는 약 320만 명, 지역내총생산은 159조 원이다.(경향신문 2026.7.1). 정부는 4년간 최대 20조 원의 재정 지원을 밝혔다(경향신문 2026.3.2). 다섯 달이 지난 지금 정식 상징은 아직 정해지지 않았다.
 
-같은 해 인공지능을 둘러싼 환경도 달라졌다. 1월 22일 AI 기본법이 시행되었다(코리아넷뉴스 2026). 2월에 유네스코는 『창의성을 위한 정책 재편』 4판에서 생성형 AI 때문에 2028년까지 음악 창작자는 수입의 24%를, 영상 창작자는 21%를 잃을 수 있다고 전망했다(UNESCO 2026).
+같은 해 인공지능을 둘러싼 환경도 달라졌다. 1월 22일 AI 기본법이 시행되었고(코리아넷뉴스 2026) 2월에 유네스코는 『창의성을 위한 정책 재편』 4판에서 생성형 AI 때문에 2028년까지 음악 창작자는 수입의 24%를, 영상 창작자는 21%를 잃을 수 있다고 전망했다(UNESCO 2026).
 
-이 변화가 지역 예술인에게 닿는 모양은 숫자로 보인다. 광주 동구가 2026년 1~3월에 예술인 502명을 조사한 결과 월평균 총소득은 212만 원으로 2026년 최저임금 월 215만 6,880원에 못 미쳤다. 순수한 창작 활동의 월평균 소득은 67만 2천 원이었다(경향신문 2026.10.7). 한 해로 환산하면 약 806만 원으로 추정한다.
+이 변화가 지역 예술인에게 닿는 모양은 숫자로 보인다. 광주 동구가 2026년 1~3월에 예술인 502명을 조사한 결과 창작 활동의 월평균 소득은 67만 2천 원이었다. 다른 소득을 합친 월평균 총소득은 212만 원으로 2026년 최저임금에 못 미쳤다(경향신문 2026.10.7).
 
 새 행정 체계가 문화 조직과 상징을 짜는 중이고 기관이 AI를 쓰고 규제하는 기준은 비어 있다. 이 시점에 정한 기준과 이름은 이후 사업의 바탕이 된다. 이 글은 그 기준을 어디서부터 세울지 제안한다.
 
@@ -94,7 +94,7 @@ date: 2026-12-12
 
 ### 1. 통합특별시의 출범과 조직
 
-민형배 통합시장은 장관급이며 서울특별시장에 준하는 지위를 갖는다. 차관급 부시장 4명을 둘 수 있고 시의회는 91명이다. 출범 때 조직은 4실 7본부 24국이었다(경향신문 2026.7.1). 8월에 입법예고된 개편안은 4실 8본부 27국이다. 부시장 체계는 행정문화, 균형발전, 기본사회, 산업경제로 정해졌고 문화체육 업무는 광주 청사에 있는 행정문화부시장이 맡는다. 관련 조직으로 문화도시예술본부가 언급된다(남도일보 2026.8, 전라일보 2026.8). 문체부 장관과 통합시장은 문화, 체육, 관광 분야 정책 협력을 정례화하는 방향을 논의했다(글로벌뉴스통신 2026).
+민형배 통합시장은 장관급이며 서울특별시장에 준하는 지위를 갖고, 차관급 부시장을 4명까지 둘 수 있다. 시의회는 91명이다. 출범 때 조직은 4실 7본부 24국이었고(경향신문 2026.7.1) 8월에 입법예고된 개편안은 4실 8본부 27국이다. 부시장 체계는 행정문화, 균형발전, 기본사회, 산업경제로 정해졌고 문화체육 업무는 광주 청사에 있는 행정문화부시장이 맡는다. 관련 조직으로 문화도시예술본부가 언급된다(남도일보 2026.8, 전라일보 2026.8). 문체부 장관과 통합시장은 문화, 체육, 관광 분야 정책 협력을 정례화하는 방향을 논의했다(글로벌뉴스통신 2026).
 
 특별법에는 통합 전 각 지역이 받던 문화예술 지원 수준을 유지하고 강화하는 '불이익 배제의 원칙'이 들어 있고, 아시아문화중심도시 조성 사업이 그 예로 언급된다(경향신문 2026.3.2). 조항 원문과 문화재단의 통합 여부는 확인하지 못했다.
 
@@ -121,18 +121,11 @@ date: 2026-12-12
 
 2024년 예술인 실태조사(2025년 3월 발표)에서 2023년 예술인 1인당 평균 연소득은 1,055만 원이었고 국민 평균 2,554만 원의 41.3%였다. 분야별로 건축은 4,261만 원, 만화는 2,684만 원, 방송·연예는 2,485만 원이었고 음악은 901만 원, 무용 802만 원, 미술 603만 원, 문학 454만 원, 사진 334만 원이었다. 예술 경력 단절의 주된 이유는 수입 부족으로 65.5%였다(서울신문 2025.3.7).
 
-<figure class="chart" id="fig2">
-<figcaption><b>그림 2</b> 예술인 연소득, 전국 (만 원)</figcaption>
-<div class="bars" role="img" aria-label="국민 평균 2554만 원, 예술인 전국 평균 1055만 원">
-<div class="br hi"><span class="bl">국민 1인 평균</span><span class="bt"><i style="width:100%" title="2,554만 원"></i></span><b>2,554</b></div>
-<div class="br"><span class="bl">예술인 전국 평균</span><span class="bt"><i style="width:41.3%" title="1,055만 원"></i></span><b>1,055</b></div>
-</div>
-<p class="src">자료: 한국문화예술위원회 2024 예술인 실태조사(2025.3). 광주 동구 조사의 창작 소득은 정의와 표본이 달라 이 그림에 넣지 않았다. 막대 길이는 3,000만 원을 끝으로 한다.</p>
-</figure>
-
 <figure class="chart" id="fig3">
-<figcaption><b>그림 3</b> 분야별 예술인 연소득, 2023년 (만 원)</figcaption>
-<div class="bars" role="img" aria-label="건축 4261, 만화 2684, 방송연예 2485, 음악 901, 무용 802, 미술 603, 문학 454, 사진 334">
+<figcaption><b>그림 2</b> 예술인 연소득, 전국 평균과 분야별, 2023년 (만 원)</figcaption>
+<div class="bars" role="img" aria-label="국민 평균 2554, 예술인 전국 평균 1055, 건축 4261, 만화 2684, 방송연예 2485, 음악 901, 무용 802, 미술 603, 문학 454, 사진 334">
+<div class="br"><span class="bl">국민 1인 평균</span><span class="bt"><i style="width:59.9%" title="2,554"></i></span><b>2,554</b></div>
+<div class="br hi"><span class="bl">예술인 전체 평균</span><span class="bt"><i style="width:24.8%" title="1,055"></i></span><b>1,055</b></div>
 <div class="br hi"><span class="bl">건축</span><span class="bt"><i style="width:100%" title="4,261만 원"></i></span><b>4,261</b></div>
 <div class="br"><span class="bl">만화</span><span class="bt"><i style="width:63%" title="2,684만 원"></i></span><b>2,684</b></div>
 <div class="br"><span class="bl">방송·연예</span><span class="bt"><i style="width:58.3%" title="2,485만 원"></i></span><b>2,485</b></div>
@@ -142,7 +135,7 @@ date: 2026-12-12
 <div class="br"><span class="bl">문학</span><span class="bt"><i style="width:10.7%" title="454만 원"></i></span><b>454</b></div>
 <div class="br"><span class="bl">사진</span><span class="bt"><i style="width:7.8%" title="334만 원"></i></span><b>334</b></div>
 </div>
-<p class="src">자료: 2024 예술인 실태조사(2025.3), 서울신문(2025.3.7) 보도 인용. 막대 길이는 4,261만 원을 끝으로 한다.</p>
+<p class="src">자료: 문화체육관광부·한국문화관광연구원 2024 예술인 실태조사(2025.3 발표), 서울신문(2025.3.7) 보도 인용. 광주 동구 조사의 창작 소득은 정의와 표본이 달라 넣지 않았다. 막대 길이는 4,261만 원을 끝으로 한다.</p>
 </figure>
 
 광주 동구의 조사는 같은 문제를 더 가까이서 보인다. 창작 소득이 100만 원 미만인 응답자가 51.1%, 창작 소득이 아예 없는 응답자가 23.4%, 300만 원 이상은 4.6%였다. 응답자의 73.7%가 창작 외의 스트레스를 겪었고 그중 70.3%가 낮은 보수를 이유로 꼽았다. 필요한 지원으로는 지원금 규모 확대가 62.7%로 가장 많았다(경향신문 2026.10.7). 이 조사는 동구 한 곳의 502명이고 조사 방식을 원문으로 확인하지 못했다. 전남 시군의 예술인 소득은 공개된 자료에서 찾지 못했다.
@@ -187,7 +180,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 기관의 위기는 기관이 위 세 소임에 쓰는 자원이 줄어드는 곳에 있다. 소득이 낮은 창작자가 AI 도구를 쓰면 생산 비용은 줄지만 시장 가격도 같이 내려갈 수 있다. 유네스코 전망이 보여 주는 방향이다. 지원금에 기대는 비율이 높은 지역 예술에서는 이 압력이 더 직접 닿는다. 광주 동구 조사에서 필요한 지원으로 지원금 규모 확대를 꼽은 비율이 62.7%인 것과 맞물린다.
 
-기관 내부의 위기도 있다. 큰 행사는 자동 해설과 번역에서 비용을 줄일 수 있다. 줄어든 비용이 사람 매개자의 자리를 없애는 쪽으로 쓰이면 만남이 줄어든다. 줄어든 비용을 창작자 보수로 돌리는 선택도 가능하다. 이 선택은 기관이 미리 정해 두지 않으면 예산 사정에 따라 그때그때 결정된다.
+기관 내부에도 위기가 있다. 큰 행사는 자동 해설과 번역에서 비용을 줄일 수 있는데, 그 돈이 사람 매개자의 자리를 없애는 쪽으로 쓰이면 만남이 줄어든다. 창작자 보수로 돌리는 선택도 가능하다. 기관이 미리 정해 두지 않으면 이 선택은 예산 사정에 따라 그때그때 결정된다.
 
 ### 3. 기능과 소임의 대응
 
@@ -232,7 +225,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 비전은 다음 한 문장이다. 창작자가 일해서 먹고살 수 있고, 시민이 시군 어디서나 직접 만날 수 있고, 지역의 기록이 이용 조건과 함께 남는 통합특별시. 목표는 셋이다.
 
-목표 1은 창작자의 소득 기반이다. 소득을 처음으로 매년 재고, 창작 소득이 100만 원 미만인 비율을 줄인다. 목표 2는 기관의 AI 기준이다. 모든 공공 문화 기관이 AI 사용 지침을 공개한다. 목표 3은 기록과 이름이다. 공공 소장품과 지역 기록의 이용 조건을 표시하고 통합 문화 브랜드의 기준을 세운다.
+목표 1은 창작자의 소득 기반이다. 소득을 처음으로 매년 재고 창작 소득이 100만 원 미만인 비율을 줄인다. 목표 2는 기관의 AI 기준으로, 모든 공공 문화 기관이 AI 사용 지침을 공개한다. 목표 3은 기록과 이름이다. 공공 소장품과 지역 기록의 이용 조건을 표시하고 통합 문화 브랜드의 기준을 세운다.
 
 ### 2. 추진 전략
 
@@ -265,7 +258,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 사업 6은 AI를 쓰는 작업만 지원하는 것을 피하도록 설계했다. 아트카운슬의 지원이 AI를 쓰는 실무자를 대상으로 한 것과 다르다. 이 제안은 쓰는 쪽과 쓰지 않는 쪽을 같은 규모로 두고, 어느 쪽이 소득과 관객에서 어떤 결과를 냈는지 비교한다. 비교가 가능하면 기관이 다음 지원의 방향을 근거로 정할 수 있다.
 
-사업 7은 시설 대신 사람에 예산을 쓴다. 전남에서는 문화원 7곳이 국비에서 빠졌다. 매개자는 AI 도슨트가 줄 수 없는 일을 한다. 주민의 이야기를 듣고 그 시군의 기록을 사업 5에 연결한다.
+사업 7은 시설 대신 사람에 예산을 쓴다. 전남에서는 문화원 7곳이 국비에서 빠졌는데, 매개자는 그런 곳에서 주민의 이야기를 듣고 그 시군의 기록을 사업 5에 연결한다. 자동 해설이 하지 못하는 일이다.
 
 사업 9는 사업 1부터 8까지의 결과가 나온 뒤 2029년에 확정한다. 정식 CI 제정이 이보다 앞서면 시군 병기와 표기 기준을 별도 지침으로 먼저 낸다.
 
@@ -290,7 +283,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 6. 소요 예산
 
-예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 인센티브는 4년간 최대 20조 원이다. 그 0.1%는 200억 원이다. 또 2026년 광주의 AI 예산은 1,597억 원이다. 이 제안의 연평균 50억 원은 그 약 3.1%에 해당한다. 두 계산은 필자가 했다. 인센티브는 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어 확정된 재원이 아니다. 따라서 표 5의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
+예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 지원은 4년간 최대 20조 원이고 그 0.1%가 200억 원이다. 2026년 광주의 AI 예산은 1,597억 원이며, 이 제안의 연평균 50억 원은 그 약 3.1%다. 두 계산은 필자가 했다. 재정 지원은 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어 확정된 재원이 아니다. 따라서 표 5의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
 
 <p class="tcap" id="tab5"><b>표 5</b> 소요 예산 개요, 4년 합계 (필자 추정)</p>
 
@@ -351,7 +344,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 둘째 반론은 AI를 막는 제안이라는 것이다. 이 제안은 AI 사용을 제한하지 않는다. 사업 6은 AI를 쓰는 창작을 지원 대상에 넣었고 사업 1은 기관의 AI 사용 범위를 정해 공개하는 것이다. 목적은 사용 여부를 감추지 않는 것이다.
 
-셋째 반론은 소득 조사에 비해 AI의 영향이 작다는 것이다. 지금까지의 근거로는 맞는 면이 있다. 지역 예술인의 낮은 소득은 AI 이전의 문제다. 다만 유네스코의 전망이 맞는다면 이미 낮은 소득에 압력이 더해진다. 소득을 먼저 재야 이 압력이 지역에서 실제로 일어나는지 확인할 수 있다.
+셋째 반론은 AI의 영향이 소득 문제에 비해 작다는 것이다. 지금까지의 근거로는 맞는 면이 있다. 지역 예술인의 낮은 소득은 AI 이전의 문제이기 때문이다. 다만 유네스코의 전망이 맞는다면 이미 낮은 소득에 압력이 더해진다. 소득을 먼저 재야 이 압력이 지역에서 실제로 일어나는지 확인할 수 있다.
 
 ### 2. 한계
 
@@ -386,7 +379,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 - UNESCO. *Re|Shaping Policies for Creativity* (4th ed.). 2026.2.18.
 - Zhou, Eric, and Dokyun Lee. "Generative Artificial Intelligence, Human Creativity, and Art." *PNAS Nexus* 3(3), 2024, pgae052.
 - 문화체육관광부·한국저작권위원회. 『생성형 인공지능의 저작물 학습에 대한 저작권법상 공정이용 안내서』. 2026.2.
-- 한국문화예술위원회. 『2024 예술인 실태조사』. 2025.3.
+- 문화체육관광부·한국문화관광연구원. 『2024 예술인 실태조사』. 2025.3.
 - 문화체육관광부. 『2023 전국 문화기반시설 총람』.
 - 경향신문, 「‘대한민국 1호’ 전남광주통합특별시 출범」, 2026.7.1.
 - 경향신문, 「전남광주특별시의 첫 번째 얼굴, ‘임시 CI’ 찾습니다」, 2026.4.21.
@@ -404,7 +397,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 - 코리아넷뉴스, 「‘AI 기본법’ 세계 최초 시행」, 2026.
 - 법무법인 신김, 「AI 기본법 시행과 그 시사점」, 2026.2.11.
 - 디지털데일리, 「문체부 ‘AI 콘텐츠 진흥법’, 규제법 아냐」, 2026.7.14.
-- 머니투데이, 「AI 학습에 ‘공공저작물’ 자유롭게 쓴다」, 2026.1.29.
+- 머니투데이, 「‘K-헤리티지’, AI 학습용으로 푼다」, 2026.1.28.
 - 머니투데이, 「‘국대 AI’ 형사책임 면제…정부, 저작물 AI 학습 확대」, 2026.2.26.
 - 김·장 법률사무소, 「문화체육관광부, 생성형 인공지능 공정이용 안내서 발간」, 2026.
 - KBC, 「광주 AI 예산 1,597억 원 확보」, 2025.12.3.
@@ -420,11 +413,11 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 1. The problem
 
-At midnight on 1 July 2026, Jeollanam-do and Gwangju Metropolitan City were abolished and the Jeonnam-Gwangju Special City began. Twenty-two counties and cities of Jeonnam and five districts of Gwangju now sit in one administration of about 3.2 million people, with a regional gross product of 159 trillion won. The city council passed 330 essential ordinances on the first day (Kyunghyang 2026.7.1). The government spoke of fiscal support of up to 20 trillion won over four years (Kyunghyang 2026.3.2), though some binding clauses in the early bill were reported to have become optional (Nongmin 2026.3.4). Five months on, the official symbol is still unsettled. A temporary logo was called for in April and May, and the official one was expected to take at least six months, ordinance included (Kyunghyang 2026.4.21).
+At midnight on 1 July 2026, Jeollanam-do and Gwangju Metropolitan City were abolished and the Jeonnam-Gwangju Special City began. Twenty-two counties and cities of Jeonnam and five districts of Gwangju now sit in one administration of about 3.2 million people, with a regional gross product of 159 trillion won. (Kyunghyang 2026.7.1). The government spoke of fiscal support of up to 20 trillion won over four years (Kyunghyang 2026.3.2). Five months on, the official symbol is still unsettled.
 
-The AI environment changed in the same year. The AI Basic Act took effect on 22 January (Korea.net News 2026). In February UNESCO's *Re|Shaping Policies for Creativity*, fourth edition, projected that by 2028 generative AI could cost music creators 24% of their income and audiovisual creators 21% (UNESCO 2026).
+The AI environment changed in the same year. The AI Basic Act took effect on 22 January (Korea.net News 2026), and in February UNESCO's *Re|Shaping Policies for Creativity*, fourth edition, projected that by 2028 generative AI could cost music creators 24% of their income and audiovisual creators 21% (UNESCO 2026).
 
-How this reaches local artists shows in one survey. In January to March 2026, Gwangju's Dong District surveyed 502 artists. Their mean monthly total income was 2.12 million won, below the 2026 minimum wage of 2,156,880 won a month. Income from creative work alone averaged 672,000 won a month (Kyunghyang 2026.10.7). That comes to about 8.06 million won a year, by the author's estimate.
+How this reaches local artists shows in one survey. In January to March 2026, Gwangju's Dong District surveyed 502 artists. Income from creative work averaged 672,000 won a month. Total monthly income including other sources was 2.12 million won, below the 2026 minimum wage (Kyunghyang 2026.10.7).
 
 The new administration is still building its cultural bureaus and symbols, and institutions have no shared rule for using or restraining AI. Whatever is set now becomes the base for later projects. This article proposes where to start.
 
@@ -521,18 +514,11 @@ Total stock does not secure access. In a report using the 2025 local culture cen
 
 In the 2024 Artists Survey, released March 2025, the mean annual income of an artist in 2023 was 10.55 million won, or 41.3% of the national mean of 25.54 million. By field, architecture earned 42.61 million, comics 26.84 million and broadcasting and entertainment 24.85 million, while music earned 9.01 million, dance 8.02 million, fine art 6.03 million, literature 4.54 million and photography 3.34 million. Lack of income was the main reason for career breaks at 65.5% (Seoul Shinmun 2025.3.7).
 
-<figure class="chart" id="fig2">
-<figcaption><b>Figure 2</b> Annual artist income, national (10,000 won)</figcaption>
-<div class="bars" role="img" aria-label="National mean 2554, artists nationally 1055">
-<div class="br hi"><span class="bl">National mean</span><span class="bt"><i style="width:100%" title="2,554"></i></span><b>2,554</b></div>
-<div class="br"><span class="bl">Artists, national</span><span class="bt"><i style="width:41.3%" title="1,055"></i></span><b>1,055</b></div>
-</div>
-<p class="src">Source: Korea Arts Council 2024 Artists Survey (2025.3). The Dong District creative income uses a different definition and sample, so it is left out of this figure. Bar length ends at 30 million won.</p>
-</figure>
-
 <figure class="chart" id="fig3">
-<figcaption><b>Figure 3</b> Annual artist income by field, 2023 (10,000 won)</figcaption>
-<div class="bars" role="img" aria-label="Architecture 4261, comics 2684, broadcast 2485, music 901, dance 802, fine art 603, literature 454, photography 334">
+<figcaption><b>Figure 2</b> Annual artist income, national mean and by field, 2023 (10,000 won)</figcaption>
+<div class="bars" role="img" aria-label="National mean 2554, artists overall 1055, architecture 4261, comics 2684, broadcast 2485, music 901, dance 802, fine art 603, literature 454, photography 334">
+<div class="br"><span class="bl">National mean</span><span class="bt"><i style="width:59.9%" title="2,554"></i></span><b>2,554</b></div>
+<div class="br hi"><span class="bl">Artists overall</span><span class="bt"><i style="width:24.8%" title="1,055"></i></span><b>1,055</b></div>
 <div class="br hi"><span class="bl">Architecture</span><span class="bt"><i style="width:100%" title="4,261"></i></span><b>4,261</b></div>
 <div class="br"><span class="bl">Comics</span><span class="bt"><i style="width:63%" title="2,684"></i></span><b>2,684</b></div>
 <div class="br"><span class="bl">Broadcast, entertainment</span><span class="bt"><i style="width:58.3%" title="2,485"></i></span><b>2,485</b></div>
@@ -542,7 +528,7 @@ In the 2024 Artists Survey, released March 2025, the mean annual income of an ar
 <div class="br"><span class="bl">Literature</span><span class="bt"><i style="width:10.7%" title="454"></i></span><b>454</b></div>
 <div class="br"><span class="bl">Photography</span><span class="bt"><i style="width:7.8%" title="334"></i></span><b>334</b></div>
 </div>
-<p class="src">Source: 2024 Artists Survey (2025.3), via Seoul Shinmun (2025.3.7). Bar length ends at 42.61 million won.</p>
+<p class="src">Source: Ministry of Culture, Sports and Tourism and Korea Culture and Tourism Institute, 2024 Artists Survey (released 2025.3), via Seoul Shinmun (2025.3.7). The Dong District creative income uses a different definition and sample and is left out. Bar length ends at 42.61 million won.</p>
 </figure>
 
 The Dong District survey shows the same problem closer up. Respondents with creative income under one million won a month were 51.1%, those with none 23.4%, and those above three million 4.6%. Of respondents, 73.7% reported stress outside the work itself, and 70.3% of those named low pay. The most wanted support was larger grants, at 62.7% (Kyunghyang 2026.10.7). The survey covers 502 people in one district and its method was not checked against the original. Income of artists in Jeonnam counties was not found in public material.
@@ -786,11 +772,11 @@ Fifth, the article proposed ten projects and a scale of about 20 billion won for
 - UNESCO. *Re|Shaping Policies for Creativity* (4th ed.). 18 February 2026.
 - Zhou, Eric, and Dokyun Lee. "Generative Artificial Intelligence, Human Creativity, and Art." *PNAS Nexus* 3(3), 2024, pgae052.
 - Ministry of Culture, Sports and Tourism and Korea Copyright Commission. *Fair Use Guide on Training Generative AI with Copyrighted Works* (Korean). February 2026.
-- Korea Arts Council. *2024 Artists Survey* (Korean). March 2025.
+- Ministry of Culture, Sports and Tourism and Korea Culture and Tourism Institute. *2024 Artists Survey* (Korean). March 2025.
 - Ministry of Culture, Sports and Tourism. *2023 National Cultural Infrastructure Yearbook* (Korean).
 - Kyunghyang Shinmun, 1 July 2026; 2 March 2026 (incentive over four years; no-disadvantage principle); 21 April 2026; 7 October 2026.
 - Namdo Ilbo, 29 April 2026; 17 November 2026; 19 October 2026; August 2026; 21 October 2024 (facility density).
 - Jeolla Ilbo, August 2026. Nongmin Shinmun, 4 March 2026. Seoul Shinmun, 7 March 2025; 21 April 2026.
 - Korea.net News, 2026. Shin & Kim, 11 February 2026. Kim & Chang, 2026. Digital Daily, 14 July 2026.
-- Money Today, 29 January 2026; 26 February 2026.
+- Money Today, 28 January 2026; 26 February 2026.
 - KBC, 3 December 2025. Electronic Times, 24 November 2025. Nate News, 3 August 2026. Global News Agency, 2026. Mudeung Ilbo, 22 April 2021.
