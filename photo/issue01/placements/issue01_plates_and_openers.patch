@@ -18,7 +18,7 @@ index 0274ca0..a98586a 100644
  발터 벤야민(Walter Benjamin)은 「기술복제시대의 예술작품」(1935~1936)에서 복제 기술이 작품의 아우라를 약화한다고 보았다. 아우라는 작품이 지금 여기에 단 한 번 존재한다는 사실, 곧 유일한 현존과 그 위에 쌓인 역사적 증언에서 나온다. 기술복제는 작품을 원래의 장소와 전통에서 떼어 내 더 많은 사람에게 보낸다. 접근이 넓어지는 만큼 작품의 권위와 수용 방식도 바뀐다. 벤야민은 이 변화가 예술의 무게중심을 제의 가치에서 전시 가치로 옮긴다고 썼다.
  
 +<figure class="plate" id="pl1">
-+<img src="img/01-printing.jpg" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="1600년경 인쇄소 안에서 활자를 짜고 종이를 찍는 사람들을 그린 동판화" loading="lazy">
++<img src="img/01-printing.jpg" alt="1600년경 인쇄소 안에서 활자를 짜고 종이를 찍는 사람들을 그린 동판화" loading="lazy">
 +<figcaption><b>도판 1</b> 얀 콜라에르트 1세, 〈새로운 발명품들(노바 레페르타)〉 중 ‘책 인쇄의 발명’, 1600년경, 동판화.</figcaption>
 +<p class="src">소장: 메트로폴리탄미술관, 소장번호 34.30(5). Harris Brisbane Dick Fund, 1934. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 +</figure>
@@ -31,7 +31,7 @@ index 0274ca0..a98586a 100644
  허버트 사이먼(Herbert A. Simon)은 1971년 글에서 정보가 많아지면 정보가 소비하는 것, 곧 받는 사람의 주의가 모자라게 된다고 썼다. 정보의 풍요가 주의의 빈곤을 낳는다는 이 진단은 이후 주의 경제(attention economy) 논의의 출발점이 되었다.
  
 +<figure class="plate" id="pl2">
-+<img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
++<img src="img/01-vermeer.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
 +<figcaption><b>도판 2</b> 요하네스 페르메이르, 〈물주전자를 든 젊은 여인〉, 1662년경, 캔버스에 유채.</figcaption>
 +<p class="src">소장: 메트로폴리탄미술관, 소장번호 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 +</figure>
@@ -59,7 +59,7 @@ index 5d3f1a8..b6a33a7 100644
  Carl G. Jung held that beneath each person's private unconscious lies a layer shared by all humans, the collective unconscious. Its innate forms are archetypes, such as the mother, the shadow or the wise old man. Jung said an archetype is an empty form. What is inherited is the capacity to form a picture, and the picture itself is left to experience.
  
 +<figure class="plate" id="pl1">
-+<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="Three standing figures with arms folded or held at the chest: Cycladic marble, Japanese earthenware, Inca silver" loading="lazy">
++<img src="img/02-three-figures.jpg" alt="Three standing figures with arms folded or held at the chest: Cycladic marble, Japanese earthenware, Inca silver" loading="lazy">
 +<figcaption><b>Plate 1</b> Left to right: Cycladic marble female figure (2600–2400 BCE); Dogū earthenware figurine, Japan (undated); Inca silver female figurine (1400–1533).</figcaption>
 +<p class="src">Collection of The Metropolitan Museum of Art, accession 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
 +</figure>
@@ -72,7 +72,7 @@ index 5d3f1a8..b6a33a7 100644
  칼 구스타프 융은 개인의 무의식 아래에 모든 사람이 공유하는 층이 있다고 보고 집단무의식이라 불렀다. 이 층에 타고난 틀이 원형이다. 어머니, 그림자, 현명한 노인 같은 것이다. 융은 원형을 내용이 빠진 틀로 보았다. 물려받는 것은 그림이 아니고 그림을 만들어 내는 능력이라는 뜻이다.
  
 +<figure class="plate" id="pl1">
-+<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="두 팔을 가슴께에 모은 세 점의 서 있는 인물상. 키클라데스 대리석, 일본 토제, 잉카 은제" loading="lazy">
++<img src="img/02-three-figures.jpg" alt="두 팔을 가슴께에 모은 세 점의 서 있는 인물상. 키클라데스 대리석, 일본 토제, 잉카 은제" loading="lazy">
 +<figcaption><b>도판 1</b> 왼쪽부터 키클라데스 대리석 여인상(기원전 2600~2400년), 일본 도구(土偶) 토제 인형(연대 미상), 잉카 은제 여인상(1400~1533년).</figcaption>
 +<p class="src">소장: 메트로폴리탄미술관, 소장번호 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 +</figure>
@@ -100,7 +100,7 @@ index 04907d3..2e82f3a 100644
  라이브 음악 연구에서 가장 널리 쓰이는 개념은 생태계다. 영국의 라이브 뮤직 익스체인지 연구진은 라이브 음악이 특정한 장소와 시기의 조건에서 이루어지는 일이라고 보고 이를 생태계로 부른다(Behr et al. 2016). 이 연구진은 2017년 영국 전역에서 첫 라이브 음악 센서스를 실시했다. 글래스고, 옥스퍼드, 뉴캐슬-게이츠헤드에서는 2017년 3월 9일 하루 동안 자원봉사자가 공연장을 돌며 관찰과 설문을 했고, 3월부터 6월까지는 관객, 뮤지션, 공연장, 기획자를 대상으로 온라인 설문을 병행했다(Behr et al. 2019).
  
 +<figure class="plate" id="pl1">
-+<img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="검은 석판화로 그린 카페 콘서트 무대 위의 가수" loading="lazy">
++<img src="img/03-american-singer.jpg" alt="검은 석판화로 그린 카페 콘서트 무대 위의 가수" loading="lazy">
 +<figcaption><b>도판 1</b> 앙리 드 툴루즈로트레크, 〈미국인 가수〉(《카페 콩세르》 연작), 1893년, 석판화.</figcaption>
 +<p class="src">소장: 메트로폴리탄미술관, 소장번호 23.30.3.11. Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 +</figure>
@@ -113,7 +113,7 @@ index 04907d3..2e82f3a 100644
  The most widely used concept in live music research is the ecology. The UK Live Music Exchange team sees live music as something that happens under the conditions of a particular place and time, and calls this an ecology (Behr et al. 2016). In 2017 the team ran the first Live Music Census across the UK. In Glasgow, Oxford and Newcastle-Gateshead, volunteers visited venues on March 9, 2017 to observe and survey, and from March to June an online survey of audiences, musicians, venues and promoters ran alongside (Behr et al. 2019).
  
 +<figure class="plate" id="pl1">
-+<img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="A singer on a café-concert stage, drawn in black lithograph" loading="lazy">
++<img src="img/03-american-singer.jpg" alt="A singer on a café-concert stage, drawn in black lithograph" loading="lazy">
 +<figcaption><b>Plate 1</b> Henri de Toulouse-Lautrec, American Singer, from Le Café Concert, 1893, lithograph.</figcaption>
 +<p class="src">Collection of The Metropolitan Museum of Art, accession 23.30.3.11. Harris Brisbane Dick Fund, 1923. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
 +</figure>

@@ -5,4 +5,4 @@
 - ../../content/issues/01/img/: web versions (duotone black+orange for openers, grayscale for plates)
 - rights.csv: rights ledger (also at /mnt/project-files/wobble/rights/issue01_rights.csv)
 - placements/issue01_plates_and_openers.patch: article edits (front matter image fields, plate blocks). Not applied yet. Apply with `git apply` only for articles the edit desk has marked copyedited.
-- Plate markup: figure.plate with data-print pointing at the print file; print.py swaps it in. Opener uses front matter image, image_alt, image_credit_en/ko.
+- Print: gray files are mirrored in content/print-originals/01/img/ under the same names as the web files, which print.py picks up. Plate markup: figure.plate with img, figcaption, p.src. Opener: front matter image, image_alt, image_credit_en/ko (build.py shows the credit).
