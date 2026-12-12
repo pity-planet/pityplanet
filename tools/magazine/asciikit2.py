@@ -572,6 +572,71 @@ def signboard():
     return cv.pre('sgn')
 
 
+# ------------------------------------------------------------------ 16 meritocracy: a balance
+def balance():
+    cv = Cv(60, 15)
+    xl, xr = 6, 52
+    row = lambda x: 2 + (x - xl) * 3 // (xr - xl)
+    for x in range(xl, xr + 1): cv.put(x, row(x), '_')
+    cv.put(29, 2, '▲')
+    for r in range(row(29) + 1, 13): cv.put(29, r, '|')
+    cv.put(24, 13, '▔' * 6)
+    for x, k in ((xl, ''), (xr, HI)):
+        r0 = row(x)
+        for r in range(r0 + 1, r0 + 4): cv.put(x, r, '|', k)
+        cv.put(x - 5, r0 + 4, '\\________/', k)
+    cv.put(xl - 5, row(xl) + 5, '노력하면 성공한다')
+    cv.put(xl - 5, row(xl) + 6, '21.3%')
+    cv.put(xr - 16, row(xr) + 5, '능력대로 보상 77.5%', HI)
+    return cv.pre('bal')
+
+
+# ------------------------------------------------------------------ 18 individualization: a block at night
+def nightblock():
+    rnd = random.Random(361)
+    lit = set(rnd.sample(range(100), 36))
+    cv = Cv(46, 14)
+    cv.box(0, 0, 46, 13, '', 'sharp')
+    for i in range(100):
+        r, c = divmod(i, 10)
+        cv.put(3 + c * 4, 1 + r, '■' if i in lit else '□', HI if i in lit else '')
+    cv.put(2, 12, '1인 가구 36.1%', HI)
+    return cv.pre('nbk')
+
+
+# ------------------------------------------------------------------ 19 trauma: a field of dots
+def dotfield():
+    rnd = random.Random(988)
+    cv = Cv(60, 13)
+    cells = [(r, c) for r in range(9) for c in range(12)]
+    rnd.shuffle(cells)
+    big = set(cells[:9]); skip = set(cells[9:10])
+    for r, c in sorted(cells):
+        if (r, c) in skip: continue
+        x = 2 + c * 5 + rnd.randint(0, 2); y = 1 + r + (1 if rnd.random() < .0 else 0)
+        if (r, c) in big: cv.put(x, y, '●', HI)
+        else: cv.put(x, y, '·')
+    cv.put(2, 11, '겪은 사람 98.8%')
+    cv.put(24, 11, '그중 장애 가능 약 9%', HI)
+    return cv.pre('dtf')
+
+
+# ------------------------------------------------------------------ 71: film strip of the third to eighth arts
+def filmstrip():
+    cv = Cv(62, 9)
+    arts = [(3, '시각'), (4, '음악'), (5, '문학'), (6, '공연'), (7, '영화'), (8, '미디어')]
+    for x in range(0, 60, 4):
+        cv.put(x, 0, '□'); cv.put(x, 8, '□')
+    for i, (n, nm) in enumerate(arts):
+        x = i * 10
+        k = HI if n == 7 else ''
+        cv.box(x, 2, 10, 5, k, 'sharp')
+        cv.put(x + 2, 3, str(n), k)
+        cv.center(5, nm, k, x, x + 10)
+    cv.put(0, 1, '')
+    return cv.pre('flm')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
@@ -579,7 +644,8 @@ FUNCS = {
     'lee-government-culture-policy': steps, 'ip-state-obsession': chain, 'korean-arts-market': ticket,
     'mz-generation-jeonnam-gwangju': flap, 'streaming-payouts': splitbar, 'venue-year': seats,
     'archetypes-zeitgeist-ai': ruler245, 'gwangju-names': signboard,
-    'grammar-ai-creation': tiles, 'grammar-ai-creation-2': drift, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
+    'grammar-ai-creation': tiles, 'grammar-ai-creation-2': filmstrip, 'grammar-ai-creation-3': drift, 'keywords-meritocracy': balance,
+    'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
 
@@ -619,12 +685,16 @@ CAP = {
                    '그림: 한 해의 좌석 배치도. 2025년 공연 하나에 표시 하나, 한 달이 한 줄이다. @ 기획 33, o 시립예술단 78, # 대관 138.'),
     'grammar-ai-creation': ('Drawing: the ten arts of table 1 as element tiles. The symbols are drawn for the picture. The seventh art, film, is orange.',
                             '그림: 표 1의 열 가지 예술을 원소 칸처럼 늘어놓았다. 기호는 그림을 위해 붙였다. 제7예술인 영화가 주황이다.'),
-    'grammar-ai-creation-2': ('Drawing: a field of identical strokes. One breaks the pattern, then more follow, until the broken stroke is the pattern (section 8.5, a grammar that breaks the rules becomes the rule).',
+    'grammar-ai-creation-2': ('Drawing: a film strip of the third to eighth arts, visual art to media art; the seventh, film, is orange.',
+                              '그림: 제3예술부터 제8예술까지, 시각예술에서 미디어예술까지를 필름 한 줄에 담았다. 제7예술인 영화가 주황이다.'),
+    'grammar-ai-creation-3': ('Drawing: a field of identical strokes. One breaks the pattern, then more follow, until the broken stroke is the pattern (section 8.5, a grammar that breaks the rules becomes the rule).',
                               '그림: 같은 획이 늘어선 판. 하나가 어긋나고, 아래로 갈수록 따르는 획이 늘어 마침내 어긋난 획이 판 전체의 모양이 된다. Ⅷ장 5절 「규칙을 어긴 문법이 규칙이 된다」를 그렸다.'),
-    'archetypes-zeitgeist-ai': ('Drawing: four diffusion models on one axis of 245 days, from the latent diffusion paper (day 0) to the public release of Stable Diffusion (day 245).',
-                                '그림: 확산 모델 네 곳을 245일짜리 한 축에 놓았다. 잠재 확산 논문이 0일이고 Stable Diffusion 공개가 245일이다.'),
-    'gwangju-names': ('Drawing: the signboard, its letters going out one row at a time. Gwangju Metropolitan City, 1 Jan 1995 to 30 Jun 2026.',
-                      '그림: 간판의 글자가 줄마다 하나씩 꺼진다. 광주광역시, 1995년 1월 1일부터 2026년 6월 30일까지다.'),
+    'keywords-meritocracy': ('Drawing: a balance. 21.3% agreed that effort leads to success (2022 survey); 77.5% agreed that pay should follow ability regardless of origin (2025 survey). The heavier pan is orange.',
+                             '그림: 저울. 노력하면 성공한다는 데 동의한 사람은 21.3%(2022년 조사), 출신과 무관하게 능력대로 보상받아야 한다는 데 동의한 사람은 77.5%(2025년 조사)다. 무거운 쪽이 주황이다.'),
+    'keywords-individualization': ('Drawing: a block of 100 windows at night, 36 lit: the 36.1% of households in 2024 where one person lives alone.',
+                                   '그림: 밤의 아파트 창 100개 가운데 36개에 불이 켜졌다. 2024년 1인 가구 36.1%다.'),
+    'keywords-trauma': ('Drawing: a hundred dots. In a 2023 Seoul survey 98.8% had been through a potentially traumatic event; after assessment about 9% were judged likely to have a disorder, the nine large dots.',
+                        '그림: 점 백 개. 2023년 서울 시민 조사에서 외상 사건을 겪은 사람은 98.8%였고, 평가를 거쳐 장애 가능성이 있다고 본 사람은 약 9%였다. 큰 점 아홉 개다.'),
     'ai-era-institutions': ('Drawing: a temple front with ten columns, one for each project of the proposal (2027 to 2030). The pediment carries the three words of chapter V: memory, judgment, meeting.',
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
