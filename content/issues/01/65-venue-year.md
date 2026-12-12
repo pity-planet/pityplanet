@@ -24,7 +24,7 @@ date: 2026-12-12
 
 ## 대상과 집계 기준
 
-공연 통계는 대개 전국이나 시도 단위로 나온다. 같은 숫자 안에 서울에서 내려온 전국투어와 동네 합창단의 정기연주회가 함께 들어 있다. 이 노트는 단위를 극장 하나로 줄여 본다. 대상은 광주 북구의 광주예술의전당이고, 2025년 1월부터 12월까지 누리집 공연일정에 오른 공연 249건을 하나씩 읽었다.[^1] 누리집은 지금 전남광주통합특별시(이하 통합특별시) 예술의전당이라는 이름을 쓰지만 이 글은 2025년의 이름 광주예술의전당을 쓴다. 극장이 직접 고른 공연과 빌려 준 무대가 각각 얼마인지, 표값은 얼마였는지, 값을 받지 않은 공연은 몇 건인지를 센다.
+공연 통계는 대개 전국이나 시도 단위로 나온다. 같은 숫자 안에 서울에서 내려온 전국투어와 동네 합창단의 정기연주회가 함께 들어 있다. 이 노트는 단위를 극장 하나로 줄여 본다. 대상은 광주 북구의 광주예술의전당이고, 2025년 1월부터 12월까지 누리집 공연일정에 오른 공연 249건을 하나씩 읽었다.[^1] 누리집은 지금 전남광주통합특별시(이하 통합특별시) 예술의전당이라는 이름을 쓰지만 이 글은 2025년의 이름 광주예술의전당을 쓴다. 극장이 직접 고른 공연과 빌려 준 무대가 각각 얼마인지 세고, 표값과 값을 받지 않은 공연의 건수도 센다.
 
 이 호의 연구 「한국 문화예술 시장 2025~2026」은 광주의 2025년 공연 티켓 판매액이 전국의 1.64%이고 그 가운데 70.8%가 대중음악이라고 밝혔다. 시 전체 통계로는 그 돈이 어떤 무대에서 나왔는지 알 수 없다. 한 극장의 목록으로 시 전체를 설명할 수는 없지만, 무대를 누가 채우는지는 볼 수 있다.
 
@@ -116,7 +116,7 @@ date: 2026-12-12
 
 ## Subject and counting basis
 
-Performance statistics usually come at the national or provincial level. The same figure holds a national tour from Seoul and the regular concert of a neighborhood choir. This note shrinks the unit to one venue. It reads, one by one, the 249 programs that Gwangju Arts Center in Buk District listed on the schedule of its website from January to December 2025.[^1] The website is now named Jeonnam-Gwangju Special City Arts Center, and this note uses the name of 2025. It counts how many the venue chose itself and how many it lent its stage for, what the tickets cost, and how many programs charged nothing.
+Performance statistics usually come at the national or provincial level. The same figure holds a national tour from Seoul and the regular concert of a neighborhood choir. This note shrinks the unit to one venue. It reads, one by one, the 249 programs that Gwangju Arts Center in Buk District listed on the schedule of its website from January to December 2025.[^1] The website is now named Jeonnam-Gwangju Special City Arts Center, and this note uses the name of 2025. It counts how many programs the venue chose itself and how many it lent its stage for, and also checks ticket prices and the number of programs that charged nothing.
 
 This issue's study, "The Korean Arts Market, 2025–2026," reports that Gwangju's 2025 performance ticket sales were 1.64% of the national total and that 70.8% of them came from popular music. Citywide statistics cannot tell which stages that money came from. One venue's list cannot explain the whole city, but it can show who fills a stage.
 

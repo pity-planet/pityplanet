@@ -26,7 +26,7 @@ date: 2026-12-12
 
 네오시티즈(Neocities)는 누구나 무료로 자기 웹사이트를 열 수 있게 해 주는 호스팅 서비스다. 운영자 카일(Kyle)은 서비스를 연 지 일주일쯤 된 2013년 5월 28일에 사이트가 이미 1,600곳 넘게 만들어졌다고 적었고, 계정마다 10MB를 주고 있었다.[^1] 2015년 4월에는 약 4만 3,500곳이었고,[^2] 2026년 1월에 네오시티즈가 밝힌 수는 150만 곳을 넘는다.[^3] 13년 만에 1,600곳에서 150만 곳으로 늘었다.
 
-이 숫자는 개설된 사이트의 수여서 사이트가 얼마나 읽히는지, 얼마나 오래 갱신되는지는 알 수 없다. 다만 2015년에 4만 곳대이던 서비스가 지금은 150만 곳을 넘는다는 방향은 분명하다. 이 글은 그 방향을 만든 사람과 도구, 이유를 차례로 보고, 마지막에 이 흐름이 어디서 막히는지를 따진다.
+이 숫자는 개설된 사이트의 수여서 사이트가 얼마나 읽히는지, 얼마나 오래 갱신되는지는 알 수 없다. 다만 2015년에 4만 곳대이던 사이트가 지금은 150만 곳을 넘으니, 늘어나는 방향만은 분명하다. 이 글은 그 방향을 만든 사람과 도구, 이유를 차례로 보고, 마지막에 이 흐름이 어디서 막히는지를 따진다.
 
 ## 지오시티즈 이후
 
@@ -46,7 +46,7 @@ date: 2026-12-12
 
 <aside class="term"><b>POSSE</b> 'Publish (on your) Own Site, Syndicate Elsewhere'의 줄임말. 내 사이트에 먼저 올리고, 다른 서비스에는 원본으로 링크를 건 사본을 올리는 방식이다. 이 개념은 2010년 5월 26일 첼릭의 글에서 처음 설명되었고 용어는 2012년 6월 21일에 정의되었다.[^12]</aside>
 
-이 운동의 '독립'이 정확히 무엇인지는 학계에서도 정리되어 왔다. 다니엘 비야르온루비아(Daniel Villar-Onrubia)와 빅토리아 마린(Victoria I. Marín)은 2022년 《인터넷 정책 리뷰》의 용어 해설에서 독립 호스팅 웹 출판을 개인이나 공동체가 소유하거나 통제하는 기반 위에 내용을 올리는 일로 정의했다. 보통은 서버 공간을 빌려 정적 사이트나 워드프레스(WordPress.org) 같은 도구로 운영하고 자기가 관리하는 도메인 이름을 쓴다.[^13] 두 사람은 한계도 적는다. 서버는 남의 데이터 센터에서 돌고 도메인은 임차한 것이므로, 여기서 '소유'는 권한과 통제라는 뜻으로 읽어야 한다는 것이다.[^13]
+이 운동의 '독립'이 정확히 무엇인지는 학계에서도 정리한 바 있다. 다니엘 비야르온루비아(Daniel Villar-Onrubia)와 빅토리아 마린(Victoria I. Marín)은 2022년 《인터넷 정책 리뷰》의 용어 해설에서 독립 호스팅 웹 출판을 개인이나 공동체가 소유하거나 통제하는 기반 위에 내용을 올리는 일로 정의했다. 보통은 서버 공간을 빌려 정적 사이트나 워드프레스(WordPress.org) 같은 도구로 운영하고 자기가 관리하는 도메인 이름을 쓴다.[^13] 두 사람은 한계도 적는다. 서버는 남의 데이터 센터에서 돌고 도메인은 임차한 것이므로, 여기서 '소유'는 권한과 통제라는 뜻으로 읽어야 한다는 것이다.[^13]
 
 글을 쌓는 방식에도 이름이 붙었다. 마이크 콜필드(Mike Caulfield)는 2015년 10월 16일 스탠퍼드의 dLRN 2015 학회 기조연설과 이튿날 올린 글에서 소셜 웹의 시간순 피드를 '스트림', 서로 연결된 글이 천천히 자라는 공간을 '정원'이라 불렀다. 스트림은 글 사이의 관계를 순서로 바꾸어 버린다는 것이 그의 비판이다.[^14] 마기 애플턴(Maggie Appleton)이 정리한 역사에서 오늘의 디지털 정원은 글을 날짜가 아닌 맥락으로 묶고, 덜 끝난 노트를 공개해 고쳐 나가는 쪽을 뜻한다.[^15]
 
@@ -66,7 +66,7 @@ date: 2026-12-12
 
 마지널리아(Marginalia) 검색은 빅토르 뢰프그렌(Viktor Löfgren) 한 사람이 운영한다. 글이 많은 비상업 사이트, 그중에서도 작은 개인 사이트와 긴 글을 앞세우는 검색이다.[^21]
 
-이런 도구가 있어도 큰 검색 엔진의 결정 하나가 판을 바꾼다. 네오시티즈는 2026년 1월 27일 올린 글에서 빙(Bing)이 몇 달에 걸쳐 neocities.org 도메인 전체를 사용자 사이트까지 포함해 색인에서 뺐다고 밝혔다. 이 조치는 순위를 내리는 수준을 넘어 색인에서 완전히 지우는 것이었다고 했다. 글은 이 도메인에 독립 사이트가 150만 곳을 넘게 있고 한 달에 십억 번이 넘는 사람의 방문을 받는다고 적었다. 빙이 이 서비스를 사칭한 것으로 의심되는 사이트를 검색 첫 쪽에 보여 주기도 했다고 한다. 네오시티즈는 빙과 빙 결과를 쓰는 검색 엔진을 쓰지 말라고 권했고, 빙에 여러 경로로 문의했으나 명확한 사유도 번복도 받지 못했다고 밝혔다. 글 머리에는 빙이 차단을 푼 것으로 보이며 사이트가 다시 나타나기 시작했다는 갱신이 붙어 있다.[^3] 무료 사이트가 모두 네오시티즈의 도메인 아래 주소를 쓰는 만큼, 색인을 두고 내려진 판단이 사이트 150만 곳에 한꺼번에 미쳤다.
+이런 도구가 있어도 큰 검색 엔진의 결정 하나에 사이트가 한꺼번에 영향을 받는다. 네오시티즈는 2026년 1월 27일 올린 글에서 빙(Bing)이 몇 달에 걸쳐 neocities.org 도메인 전체를 사용자 사이트까지 포함해 색인에서 뺐다고 밝혔다. 이 조치는 순위를 내리는 수준을 넘어 색인에서 완전히 지우는 것이었다고 했다. 글은 이 도메인에 독립 사이트가 150만 곳을 넘게 있고 한 달에 십억 번이 넘는 사람의 방문을 받는다고 적었다. 빙이 이 서비스를 사칭한 것으로 의심되는 사이트를 검색 첫 쪽에 보여 주기도 했다고 한다. 네오시티즈는 빙과 빙 결과를 쓰는 검색 엔진을 쓰지 말라고 권했고, 빙에 여러 경로로 문의했으나 명확한 사유도 번복도 받지 못했다고 밝혔다. 글 머리에는 빙이 차단을 푼 것으로 보이며 사이트가 다시 나타나기 시작했다는 갱신이 붙어 있다.[^3] 무료 사이트가 모두 네오시티즈의 도메인 아래 주소를 쓰는 만큼, 빙의 색인 결정이 사이트 150만 곳에 한꺼번에 미쳤다.
 
 ## 코딩으로 그림을 익히는 도구, p5.js
 
@@ -84,7 +84,7 @@ date: 2026-12-12
 
 첫째는 숫자의 뜻이다. 150만이라는 수치는 네오시티즈가 밝힌 사이트의 수이고, 그중 읽히는 사이트가 몇인지는 알려져 있지 않다. 네오시티즈 안에 사이트끼리 따라가고 웹링으로 건너다니는 기능이 있다 해도,[^2] 방문이 어디서 오는지는 큰 검색 엔진의 결정에 크게 좌우된다. 빙의 일이 그 증거다.[^3]
 
-둘째는 한 곳에 몰린 호스팅이다. 독립이라는 이름을 달고 있어도 사이트의 대부분이 한 회사의 서버와 도메인 아래 있다면 검색 엔진이 내린 하나의 결정이 그 전부에 미친다.[^3] 빌린 도메인이라는 한계와 같은 줄에 놓이는 문제다.[^13]
+둘째는 한 곳에 몰린 호스팅이다. 독립이라는 이름을 달고 있어도 사이트의 대부분이 한 회사의 서버와 도메인 아래 있다면 검색 엔진이 내린 하나의 결정이 그 전부에 미친다.[^3] 앞서 본 빌린 도메인의 한계와 같은 문제다.[^13]
 
 셋째는 선별의 기준이다. 카기의 소규모 웹 목록은 6,000곳 가까이였고 네오시티즈는 150만 곳을 넘었다. 목록이 영어 글만 받는 이상 한국어로 쓰는 사이트는 이 목록에 들어갈 수 없다.[^20]
 
@@ -165,7 +165,7 @@ Search tools for personal sites followed. The search service Kagi launched "Smal
 
 Marginalia Search is run by one person, Viktor Löfgren. It puts forward text-heavy non-commercial sites, above all small personal sites and long writing.[^21]
 
-Even with such tools, one decision by a large search engine can change the picture. In a post of 27 January 2026 Neocities said that over several months Bing had removed the whole neocities.org domain, user sites included, from its index. It described this as complete removal, beyond a lowering of rank. The post says the domain holds more than 1.5 million independent sites that receive over a billion human visits a month. Bing also showed a suspected phishing clone of the service on its first results page. Neocities advised against using Bing or engines that draw on Bing's results, and said that several approaches to Bing brought neither a clear reason nor a reversal. An update at the head of the post says Bing appears to have lifted the block and sites are starting to reappear.[^3] Because free sites all use addresses under Neocities' own domain, a decision about indexing reached about 1.5 million sites at once.
+Even with such tools, one decision by a large search engine can hit many sites at once. In a post of 27 January 2026 Neocities said that over several months Bing had removed the whole neocities.org domain, user sites included, from its index. It described this as complete removal, beyond a lowering of rank. The post says the domain holds more than 1.5 million independent sites that receive over a billion human visits a month. Bing also showed a suspected phishing clone of the service on its first results page. Neocities advised against using Bing or engines that draw on Bing's results, and said that several approaches to Bing brought neither a clear reason nor a reversal. An update at the head of the post says Bing appears to have lifted the block and sites are starting to reappear.[^3] Because free sites all use addresses under Neocities' own domain, a decision about indexing reached about 1.5 million sites at once.
 
 ## p5.js, a tool for learning to code and make art
 
@@ -183,7 +183,7 @@ Several points in the revival need to be weighed.
 
 The first is what the number means. 1.5 million is the count of sites Neocities reports, and how many of them are read is not known. Even with features in Neocities for following other sites and moving between them by web rings,[^2] where visits come from depends heavily on the decisions of large search engines. The Bing case is the evidence.[^3]
 
-The second is hosting piled in one place. Even under the name of independence, if most sites sit under one company's servers and domain, a single decision by a search engine reaches all of them.[^3] It sits on the same line as the leased domain.[^13]
+The second is hosting piled in one place. Even under the name of independence, if most sites sit under one company's servers and domain, a single decision by a search engine reaches all of them.[^3] It is the same problem as the leased domain.[^13]
 
 The third is the standard of selection. Kagi's small web list held nearly 6,000 sites while Neocities passed 1.5 million. Because the list takes English posts only, a site written in Korean cannot enter it.[^20]
 
