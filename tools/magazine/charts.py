@@ -508,3 +508,97 @@ def extra(h, slug):
         return f(h, ko)
     except Exception:
         return h
+
+
+def x_diverge(h, ko):
+    """45: table 6 as a diverging bar chart, rows given in per cent only (rows in %p are a different unit and left out)."""
+    m = re.search(r'<p class="tcap" id="tab6">.*?</p>\s*(?:<div class="tw">)?<table>.*?</table>(?:</div>)?', h, re.S)
+    if not m: return h
+    rows = []
+    for r in _cells(re.search(r'<table>.*?</table>', m.group(0), re.S).group(0))[1:]:
+        mm = re.match(r'([+\-−]?\d+(?:\.\d+)?)%$', r[3].replace(' ', ''))
+        if mm: rows.append((f'{r[0]} · {r[1]}', float(mm.group(1).replace('−', '-'))))
+    if len(rows) < 3: return h
+    mn, mx = min(0, min(v for _, v in rows)), max(0, max(v for _, v in rows))
+    L, R, rh = 230, W - 50, 22
+    sc = (R - L) / (mx - mn)
+    z = L - mn * sc
+    b = [f'<line x1="{z:.1f}" y1="4" x2="{z:.1f}" y2="{8 + rh * len(rows):.0f}" stroke="{K}" stroke-width=".8"/>']
+    for k, (lab, v) in enumerate(rows):
+        y = 8 + k * rh
+        x0, w = (z, v * sc) if v >= 0 else (z + v * sc, -v * sc)
+        b.append(tx(L - 10, y + 12, html.escape(lab), 10.5, 'end'))
+        b.append(f'<rect x="{x0:.1f}" y="{y + 3}" width="{max(w, 1.5):.1f}" height="{rh - 8}" fill="{K if v >= 0 else O}"/>')
+        b.append(tx(z + v * sc + 5 if v >= 0 else z + 5, y + 12, f'{v:+.1f}'.replace('-', '−'), 10.5, 'start', 700, K if v >= 0 else O))
+    H = 14 + rh * len(rows)
+    cap = '2025년 부문별 전년 대비 증감률 (%)' if ko else 'Change on the previous year by sector, 2025 (%)'
+    src = ('자료: 표 6. 단위가 %p인 행(관람률, 독서율)은 뺐다. 정의가 다른 숫자라 방향만 견준다.' if ko else
+           'Source: Table 6. Rows in percentage points (attendance, reading) are left out. The figures are defined differently; compare direction only.')
+    fig = _fig(9, cap, ''.join(b), H, 'x45d', cap, src, ko)
+    return h[:m.end()] + fig + h[m.end():]
+
+
+EXTRA['korean-arts-market'] = x_diverge
+
+
+def x_gantt(h, ko):
+    """77: table 1's first record and activity rows as one bar per band (active years); breaks left open."""
+    m = re.search(r'<p class="tcap" id="tab1">.*?</p>\s*(?:<div class="tw">)?<table>.*?</table>(?:</div>)?', h, re.S)
+    if not m: return h
+    # spans read from table 1 (first record, activity); open end = still active in 2026
+    spans = [((1989 + 7 / 12, 1992),), ((1991 + 4 / 12, 1999 + 2 / 12), (2005, 2026.95)), ((2001, 2007), (2012, 2026.95))]
+    names = ['플리퍼스 기타', '피쉬만즈', '폴라리스'] if ko else ["Flipper's Guitar", 'Fishmans', 'Polaris']
+    L, R, rh = 110, W - 14, 34
+    x = lambda t: L + (R - L) * (t - 1988) / (2027 - 1988)
+    b = []
+    for yv in (1990, 2000, 2010, 2020):
+        b.append(f'<line x1="{x(yv):.1f}" y1="6" x2="{x(yv):.1f}" y2="{12 + rh * 3:.0f}" stroke="{K}" stroke-width=".3" stroke-dasharray="1 3"/>')
+        b.append(tx(x(yv), 26 + rh * 3, str(yv), 10, 'middle'))
+    for k, (nm, sp) in enumerate(zip(names, spans)):
+        y = 8 + k * rh
+        b.append(tx(L - 8, y + 15, html.escape(nm), 11, 'end', 700, O if k == 1 else K))
+        for a, e in sp:
+            b.append(f'<rect x="{x(a):.1f}" y="{y + 4}" width="{x(e) - x(a):.1f}" height="16" fill="{O if k == 1 else K}"/>')
+    H = 34 + rh * 3
+    cap = '세 팀의 활동 기간' if ko else 'When the three bands were active'
+    src = ('자료: 표 1. 첫 음반에서 활동 중단까지를 칠했고, 끊긴 자리는 비웠다. 플리퍼스 기타는 1991년 말까지로 그렸다.' if ko else
+           'Source: Table 1. Bars run from the first record to the end of activity; gaps are left open. Flipper\'s Guitar is drawn to the end of 1991.')
+    fig = _fig(1, cap, ''.join(b), H, 'x77g', cap, src, ko)
+    return h[:m.end()] + fig + h[m.end():]
+
+
+HYUKOH = [('Godspeed!', 287), ('losing day', 382), ('ICICIC', 275), ('KoK', 507), ('Weight of Denial', 278), ('wet book', 280), ('Loading...', 140),
+          ('so long', 379), ('Janga', 253), ('Urn', 243), ('big nothing', 503), ('monoamine', 293), ('Fragment of Flashbacks', 338), ('Fighting!Durian', 245)]
+
+
+def x_tracks(h, ko):
+    """91: the fourteen track lengths given in the text, as columns; over 8 minutes in orange."""
+    k = h.find('<h2', h.find('<h2') + 1)
+    k = h.find('<h2', k + 1) if k > 0 else -1
+    k = h.find('<h2', k + 1) if k > 0 else -1  # the fourth chapter (the running order)
+    if k < 0: return h
+    L, R, top, ch = 24, W - 8, 16, 150
+    cw = (R - L) / len(HYUKOH)
+    b = [f'<line x1="{L}" y1="{top + ch}" x2="{R}" y2="{top + ch}" stroke="{K}" stroke-width=".8"/>']
+    for mm in (2, 4, 6, 8):
+        y = top + ch - ch * mm * 60 / 540
+        b.append(f'<line x1="{L}" y1="{y:.1f}" x2="{R}" y2="{y:.1f}" stroke="{K}" stroke-width=".3" stroke-dasharray="1 3"/>')
+        b.append(tx(L - 4, y + 3, f'{mm}', 9, 'end'))
+    for i, (n, s) in enumerate(HYUKOH):
+        hgt = ch * s / 540
+        c = O if s > 480 else K
+        x0 = L + i * cw + 4
+        b.append(f'<rect x="{x0:.1f}" y="{top + ch - hgt:.1f}" width="{cw - 8:.1f}" height="{hgt:.1f}" fill="{c}"/>')
+        b.append(tx(x0 + (cw - 8) / 2, top + ch + 14, f'{i + 1}', 10, 'middle', 700 if s > 480 else 400, c))
+        if s > 480: b.append(tx(x0 + (cw - 8) / 2, top + ch - hgt - 5, f'{s // 60}:{s % 60:02d}', 10, 'middle', 700, O))
+    H = top + ch + 22
+    cap = '〈33〉 열네 곡의 길이 (분)' if ko else 'The fourteen tracks of 33, by length (minutes)'
+    src = ('자료: 본문 「열네 곡의 배치」의 곡 길이. 모두 73분이고, 8분이 넘는 4번과 11번은 주황이다.' if ko else
+           'Source: track lengths in the running-order section of the text. 73 minutes in all; tracks 4 and 11, over 8 minutes, in orange.')
+    fig = _fig(1, cap, ''.join(b), H, 'x91t', cap, src, ko)
+    e = h.find('</p>', h.find('</h2>', k)) + 4  # after the section's first paragraph, where the lengths are listed
+    return h[:e] + fig + h[e:]
+
+
+EXTRA['shibuya-kei-edge'] = x_gantt
+EXTRA['hyukoh-33'] = x_tracks

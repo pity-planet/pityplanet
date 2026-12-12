@@ -446,8 +446,8 @@ date: 2026-12-12
 
 2024년 예술인 실태조사는 문체부와 한국문화관광연구원이 2025년 3월 6일 발표했고 소득의 기준 연도는 2023년이다. 예술인 한 사람이 예술 창작 활동으로 번 평균 연소득은 1,055만 원으로 3년 전의 695만 원보다 360만 원 늘었다. 예술인 가구의 평균 총소득은 4,590만 원으로 국민 가구소득 평균 6,762만 원보다 약 2,200만 원 적다. 예술 창작 활동 개인 소득이 연 1,200만 원 미만인 예술인은 75.7%이고, 소득이 없는 예술인은 31.0%였다.[^35]
 
-<figure class="chart" id="fig9">
-<figcaption><b>그림 9</b> 예술인의 분야별 연평균 수입 (만 원), 2023년 기준</figcaption>
+<figure class="chart" id="fig10">
+<figcaption><b>그림 10</b> 예술인의 분야별 연평균 수입 (만 원), 2023년 기준</figcaption>
 <div class="bars" role="img" aria-label="건축 4261, 만화 2684, 방송·연예 2485, 전체 평균 1055, 음악 901, 무용 802, 미술 604, 문학 455, 사진 334">
 <div class="br"><span class="bl">건축</span><span class="bt"><i style="width:85.2%" title="4,261만 원"></i></span><b>4,261</b></div>
 <div class="br"><span class="bl">만화</span><span class="bt"><i style="width:53.7%" title="2,684만 원"></i></span><b>2,684</b></div>
@@ -1052,8 +1052,8 @@ If the number of consumers fell while sales rose, we must ask whether anything o
 
 The 2024 Survey of Artists was released by the MCST and the Korea Culture and Tourism Institute on March 6, 2025, and its income year is 2023. An artist's average annual income from creative work was 10.55 million won, up 3.6 million from 6.95 million three years earlier. An artist household's average total income was 45.9 million won, about 22 million below the 67.62 million average of all households. Of artists, 75.7% earned under 12 million won a year from creative work and 31.0% earned nothing from it.[^35]
 
-<figure class="chart" id="fig9">
-<figcaption><b>Figure 9</b> Average annual income of artists by field (10,000 won), income year 2023</figcaption>
+<figure class="chart" id="fig10">
+<figcaption><b>Figure 10</b> Average annual income of artists by field (10,000 won), income year 2023</figcaption>
 <div class="bars" role="img" aria-label="Architecture 4,261, comics 2,684, broadcasting and entertainment 2,485, all artists 1,055, music 901, dance 802, art 604, literature 455, photography 334">
 <div class="br"><span class="bl">Architecture</span><span class="bt"><i style="width:85.2%" title="4,261"></i></span><b>4,261</b></div>
 <div class="br"><span class="bl">Comics</span><span class="bt"><i style="width:53.7%" title="2,684"></i></span><b>2,684</b></div>

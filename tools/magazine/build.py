@@ -190,17 +190,20 @@ def gloss_pre(text):
 def md(text, num):
     h = rq(glue(markdown.markdown(gloss_pre(text), extensions=['sane_lists','tables'])))
     # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
-    roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
+    RN = r'(?:[\u2160-\u216B]|XII|XI|IX|X|VIII|VII|VI|IV|V|III|II|I)'  # Korean text uses the Roman-numeral characters, English plain letters
+    roman = bool(re.search(r'<h2>' + RN + r'\.\s', h))
     cnt = [0]
     major = major_chapters(h)
     heads = re.findall(r'<h2>(.*?)</h2>', h)
-    total = len(re.findall(r'<h2>[\u2160-\u216B]\.', h)) if roman else sum(1 for x in heads if not NOCARD.match(re.sub('<[^>]+>', '', x).strip()))
+    total = len(re.findall(r'<h2>' + RN + r'\.\s', h)) if roman else sum(1 for x in heads if not NOCARD.match(re.sub('<[^>]+>', '', x).strip()))
     def _ch(m):
         t = m.group(1)
         plain = re.sub('<[^>]+>', '', t).strip()
-        rm = re.match(r'([\u2160-\u216B])\.\s*(.*)', t, re.S)
+        rm = re.match(r'(' + RN + r')\.\s+(.*)', t, re.S)
         if rm:
-            n, t = ord(rm.group(1)) - 0x215F, rm.group(2)
+            g1 = rm.group(1)
+            n = ord(g1) - 0x215F if len(g1) == 1 and ord(g1) > 0x2000 else ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'].index(g1) + 1
+            t = rm.group(2)
             plain = re.sub('<[^>]+>', '', t).strip()
         elif roman or NOCARD.match(plain):
             return m.group(0)
