@@ -65,3 +65,11 @@
 .xmapw .xmap i{font-style:normal}.xmapw .xmap .xb{opacity:.45}.xmapw .xmap .xz{color:#FF3D00}
 .xmapw figcaption{font-size:12px;margin-top:10px;opacity:.75}
 .xmapw .ridge{margin:0;font:calc(min(100vw - 48px, 1040px) / 60)/.917 MagPxM,monospace;white-space:pre;color:var(--ink,#000)}
+/* article heads: text drawings, a different technique per article (asciikit.py) */
+.akw{margin:28px 0 0;overflow-x:auto}
+.akw .ak{margin:0;font:13px/1.25 MagPxM,monospace;white-space:pre;color:var(--ink,#000)}
+.akw .ak i{font-style:normal}.akw .ak .hi{color:#FF3D00}.akw .ak .cur{color:#FF3D00}
+.akw .pcm{display:inline-block;background:#111;color:#F6F2EA;padding:14px 16px}
+.akw .pcm .hi{color:#FF3D00}
+.akw figcaption{font-size:12px;margin-top:10px;opacity:.75;max-width:640px}
+@media (max-width:600px){.akw .ak{font-size:9.5px}}
