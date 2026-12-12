@@ -8,8 +8,8 @@ cover_ko: 인디 공연 관람 27.5%에서 15.4%로
 tag_en: Research
 tag_ko: 연구
 author: 에디터 @yhk
-summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 이 연구는 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 한 틀에서 본다. 먼저 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나눈다. 다음으로 2025~2026년의 시장, 공연장, 소득, 관객, 지원 현황을 정리하고, 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 이어서 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악 등 최근 쟁점이 이 구조를 어떻게 바꾸는지 따진다. 결과를 보면 공연 시장은 커졌지만 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능은 이어받은 곳이 없다. 이에 라이브 클럽 센서스, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 다만 조사 수치는 보도에서 인용했고 영상 시청이 공연 관람으로 이어졌는지 보여 주는 자료는 찾지 못했다.
-summary_en: In autumn 2026 a live club suspension and inspections, an AI-made song at No. 1 on a chart, and the third anniversary of Onstage's closing arrived together. This study looks in one frame at which stretch of the route by which indie music reaches its audience is empty. Drawing on ecology and platformization research, it first divides distribution into four stages: discovery, vetting, live show and record. It then sets out the 2025-2026 situation in the market, venues, income, audiences and support, and compares the five jobs Onstage held in one place with overseas session channels. Next it weighs how recent issues, including the legal status of live clubs, session channels, streaming settlement, short video and AI music, change this structure. The live market grew, yet the share seeing indie shows fell from 27.5% in 2022 to 15.4% in 2024, and money gathers at the live show while exposure gathers in video, with few devices joining the two. The jobs passed to several hands, but no one has taken over a person picking one act a week and presenting it. The study therefore proposes a live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video, and a rebuilt window for discovery. Survey figures were cited from press reports, and no data were found on whether watching video led to attending shows.
+summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 이 연구는 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 한 틀에서 본다. 먼저 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나눈다. 다음으로 2025~2026년의 시장, 공연장, 소득, 관객, 지원 현황을 정리하고, 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 이어서 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악 등 최근 쟁점이 이 구조를 어떻게 바꾸는지 따진다. 결과를 보면 공연 시장은 커졌지만 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로(보도 인용) 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능은 이어받은 곳을 찾지 못했다. 이에 라이브 클럽 센서스, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 다만 조사 수치는 보도에서 인용했고 영상 시청이 공연 관람으로 이어졌는지 보여 주는 자료는 찾지 못했다.
+summary_en: In autumn 2026 a live club suspension and inspections, an AI-made song at No. 1 on a chart, and the third anniversary of Onstage's closing arrived together. This study looks in one frame at which stretch of the route by which indie music reaches its audience is empty. Drawing on ecology and platformization research, it first divides distribution into four stages: discovery, vetting, live show and record. It then sets out the 2025-2026 situation in the market, venues, income, audiences and support, and compares the five jobs Onstage held in one place with overseas session channels. Next it weighs how recent issues, including the legal status of live clubs, session channels, streaming settlement, short video and AI music, change this structure. The live market grew, yet the share seeing indie shows fell from 27.5% in 2022 to 15.4% in 2024 (as reported in the press), and money gathers at the live show while exposure gathers in video, with few devices joining the two. The jobs passed to several hands, but this study found no one who has taken over a person picking one act a week and presenting it. The study therefore proposes a live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video, and a rebuilt window for discovery. Survey figures were cited from press reports, and no data were found on whether watching video led to attending shows.
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
 date: 2026-12-12
 ---
@@ -30,7 +30,7 @@ date: 2026-12-12
 
 출발점은 간격이다. 한국콘텐츠진흥원의 2024년 조사를 인용한 보도에 따르면 오프라인 공연 가운데 라이브 클럽 등 인디 공연을 본 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔다(뉴스저널리즘 2025.2.27). 같은 시기 공연 시장은 커졌다. 2025년 티켓 판매액은 1조 7,326억 원으로 역대 최대였다(아시아투데이 2026.3.11).
 
-이 간격은 세 갈래로 읽힌다. 수요가 줄었다는 해석은 영상과 스트리밍이 편해지면서 공연장까지 갈 이유가 줄었다고 본다. 공급이 줄었다는 해석은 클럽이 문을 닫고 영업이 불안해져 갈 곳이 사라졌다고 본다. 관객이 대형 공연으로 옮겨 갔다는 해석도 있다. 2025년 대중음악 티켓 판매액은 29.0% 늘었고 보도는 그 이유로 1만 석 이상의 대형 공연을 꼽았다(아시아경제 2025.10.29). 세 해석은 함께 맞을 수 있다. 이 연구는 어느 하나를 증명하지 못한다. 대신 온스테이지가 이 흐름 사이에서 어떤 자리에 있었는지를 본다. 온스테이지는 청중이 인디 팀을 처음 알게 되는 입구 가운데 하나였다. 입구가 닫힌 뒤 무엇이 달라졌는지가 이 연구의 관심이다.
+이 간격은 세 갈래로 읽힌다. 수요가 줄었다는 해석은 영상과 스트리밍이 편해지면서 공연장까지 갈 이유가 줄었다고 본다. 공급이 줄었다는 해석은 클럽이 문을 닫고 영업이 불안해져 갈 곳이 사라졌다고 본다. 관객이 대형 공연으로 옮겨 갔다는 해석도 있다. 2025년 대중음악 티켓 판매액은 29.0% 늘었다(아시아투데이 2026.3.11). 그해 3분기를 다룬 보도는 증가의 이유로 1만 석 이상의 대형 공연을 꼽았다(아시아경제 2025.10.29). 세 해석은 함께 맞을 수 있다. 여기에 기준 연도의 문제도 있다. 2022년은 코로나19 방역이 풀린 직후여서 비교의 출발점이 높았을 수 있고, 줄어든 구간은 온스테이지가 닫힌 2023년 11월과 겹친다. 이 연구는 어느 하나를 증명하지 못한다. 대신 온스테이지가 이 흐름 사이에서 어떤 자리에 있었는지를 본다. 온스테이지는 청중이 인디 팀을 처음 알게 되는 입구 가운데 하나였다. 입구가 닫힌 뒤 무엇이 달라졌는지가 이 연구의 관심이다.
 
 ### 2. 연구 질문
 
@@ -84,7 +84,7 @@ date: 2026-12-12
 
 앞의 이론에서 이 연구는 인디 음악의 유통을 네 단계로 나눈다. 구분은 필자의 정리다.
 
-첫째는 발견이다. 청중이 팀을 처음 알게 되는 일이다. 둘째는 검증이다. 알게 된 팀이 들을 만하다고 믿게 하는 일이다. 셋째는 현장이다. 공연장에서 표를 팔고 공연하고 정산하는 일이다. 넷째는 기록과 확산이다. 공연이 영상과 음원으로 남아 다시 발견되게 하는 일이다.
+첫째는 발견으로, 청중이 팀을 처음 알게 되는 일이다. 둘째는 검증이다. 알게 된 팀이 들을 만하다고 믿게 하는 일을 가리키며, 이름이 알려진 곳의 선택이 흔히 이 구실을 한다. 셋째는 현장이다. 공연장에서 표를 팔고 공연하고 정산하는 일이다. 넷째는 기록과 확산이다. 공연이 영상과 음원으로 남아 다시 발견되게 하는 일이다.
 
 생태계 연구가 강조한 것은 셋째 단계의 소규모 공연장이 약한 고리라는 점이다. 플랫폼화 연구가 강조한 것은 첫째와 넷째 단계가 플랫폼에 기대게 되었다는 점이다. 이 연구는 두 단계 묶음이 서로 이어지는지를 묻는다.
 
@@ -107,7 +107,7 @@ date: 2026-12-12
 
 ### 3. 비대칭이 뜻하는 것
 
-표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지 종료 사유에서 재단이 한 말도 이와 맞닿는다. 누구나 쉽게 영상을 만들 수 있게 되었다는 것이다(뉴시스 2023.10.13). 그러나 공연을 여는 비용은 그대로다. 임대료와 인건비, 음향 장비는 영상 앱이 대신하지 못한다. 한국음악레이블산업협회 회장이 공연장 감소와 인건비 상승을 어려움의 이유로 꼽은 것도 이 맥락이다(뉴스저널리즘 2025.2.27). 발견은 싸지고 현장은 비싸진 셈이다. 청중이 싼 쪽에 머물고 비싼 쪽으로 건너오지 않는 것은 자연스러운 결과일 수 있다. 이는 필자의 추정이다.
+표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지 종료 사유에서 재단이 한 말도 이와 맞닿는다. 누구나 쉽게 영상을 만들 수 있게 되었다는 것이다(뉴시스 2023.10.13). 그러나 공연을 여는 비용은 그대로다. 임대료와 인건비, 음향 장비는 영상 앱이 대신하지 못한다. 한국음악레이블산업협회 회장이 공연장 감소와 인건비 상승을 어려움의 이유로 꼽은 것도 이 맥락이다(뉴스저널리즘 2025.2.27). 발견은 싸지고 현장은 비싸진 셈이다. 청중이 싼 쪽에 머물고 비싼 쪽으로 건너오지 않는 것은 자연스러운 결과일 수 있다고 추정한다.
 
 반대 해석도 가능하다. 영상은 처음부터 공연으로 이끄는 홍보 수단이므로 영상에서 돈이 오가지 않아도 결함이 아니라는 입장이다. 이 입장을 받아들이면 문제는 다른 곳으로 옮겨 간다. 홍보가 공연 관객으로 돌아오는지를 아무도 재지 않는다는 점이다. 온스테이지는 누적 조회 2억 회라는 숫자를 내놓았다. 공연 예매나 관람과 이은 수치는 공개 자료에서 찾지 못했다. 재지 않으면 효과가 있었다고도 없었다고도 말할 수 없다.
 
@@ -117,7 +117,7 @@ date: 2026-12-12
 
 ### 1. 시장: 커지는 판과 대형 공연
 
-한국예술경영지원센터의 KOPIS 결산에 따르면 2025년 공연 시장의 티켓 판매액은 1조 7,326억 원으로 전년의 1조 4,589억 원보다 18.8% 늘었다. 티켓 판매는 약 2,477만 매로 10.8% 늘었다(아시아투데이 2026.3.11). 총액을 판매 매수로 나누면 한 장당 약 7만 원이다. 이는 필자의 계산이다. 대중음악의 판매액은 9,817억 원으로 29.0% 늘어 뮤지컬의 4,989억 원을 두 배 가까이 앞섰다. 증가의 주요 원인으로는 1만 석 이상의 대형 공연이 많았다는 분석이 붙었다(아시아경제 2025.10.29). 판매액의 82.7%는 수도권에서 나왔다.
+한국예술경영지원센터의 KOPIS 결산에 따르면 2025년 공연 시장의 티켓 판매액은 1조 7,326억 원으로 전년의 1조 4,589억 원보다 18.8% 늘었다. 티켓 판매는 약 2,477만 매로 10.8% 늘었다(아시아투데이 2026.3.11). 총액을 판매 매수로 나누면 한 장당 약 7만 원으로 계산된다. 대중음악의 판매액은 9,817억 원으로 29.0% 늘어 뮤지컬의 4,989억 원을 두 배 가까이 앞섰다. 3분기 시장을 다룬 보도는 1만 석 이상의 대형 공연이 많았다는 점을 원인으로 짚었다. 이 분석은 연간 증가에 그대로 옮길 수 있는 것은 아니다(아시아경제 2025.10.29). 판매액의 82.7%는 수도권에서 나왔다.
 
 <figure class="chart" id="fig1">
 <figcaption><b>그림 1</b> 2025년 장르별 티켓 판매액 (억 원)</figcaption>
@@ -128,9 +128,9 @@ date: 2026-12-12
 <p class="src">자료: 한국예술경영지원센터 KOPIS, 아시아투데이(2026.3.11) 보도 인용. 전체 판매액은 1조 7,326억 원이며 다른 장르는 생략했다. 막대 길이는 1조 원을 끝으로 한다.</p>
 </figure>
 
-티켓 가격은 올랐다. 대극장 뮤지컬의 VIP석은 2022년 상반기까지 15만 원 선이 사실상의 상한이었으나 일부 작품은 22만 원 선까지 올랐다(메가경제 2026). 개정 공연법은 2026년 1월 29일 국회를 통과했고 8월 28일부터 시행되었다. 매크로 사용 여부와 관계없이 재판매 목적의 구매와 정가를 넘는 판매를 금지하고 판매 금액의 50배 이하 과징금을 물린다. 문체부는 시행 100일 동안 접수된 암표 신고가 약 24만 건이고 하루 평균 신고 건수가 전년의 약 21배라고 밝혔다. 그럼에도 2026년 12월 26일 대전 공연의 VIP석은 정가 17만 6천 원의 3.1~3.4배인 55만~60만 원에 재판매 등록되었다(충남일보 2026.12.10).
+개정 공연법은 2026년 1월 29일 국회를 통과했고 8월 28일부터 시행되었다. 문체부는 시행 100일 동안 접수된 암표 신고가 약 24만 건이라고 밝혔다. 이 쟁점은 대형 공연에서 두드러지며 소규모 인디 공연에서 암표가 문제가 된다는 보도는 찾지 못했다. 소규모 공연에서는 반대로 객석을 채우는 일이 과제다.
 
-이 쟁점은 대형 공연에서 두드러진다. 소규모 인디 공연에서 암표가 문제가 된다는 보도는 찾지 못했다. 소규모 공연에서는 반대로 객석을 채우는 일이 과제다. 같은 공연 시장 안에서 한쪽은 표를 구하지 못해 웃돈을 주고 다른 쪽은 객석을 채우지 못한다.
+같은 공연 시장 안에서 한쪽은 표를 구하지 못해 웃돈을 주고 다른 쪽은 객석을 채우지 못한다.
 
 ### 2. 공연장: 법적 지위와 점검
 
@@ -211,7 +211,7 @@ date: 2026-12-12
 <p class="src">자료: 이투데이(2026.9.16), MTN(2026.9.16) 보도 인용. 2025년 값은 보도의 "약 302억 원"이고 2027년은 국회 심의 전의 안이다. 막대 길이는 900억 원을 끝으로 한다.</p>
 </figure>
 
-민간 후원도 있다. 카카오창작재단은 2024년 5월부터 홍대 라이브클럽데이의 대관료와 출연료를 지원한다. 2026년 유료 관객은 약 6,000명으로 2023년의 3,200명보다 약 88% 늘었고 회당 평균 관객은 640명에서 약 1,000명이 되었다(데일리안 2026.12.1). 다른 보도는 2026년 4월 기준으로 회당 관객이 600명에서 987명, 출연팀이 109팀에서 135팀, 출연료가 50% 넘게 올랐다고 전한다(ZDNet Korea 2026.12.1). 후원 이전에는 기존 클럽이 평소 받는 금액 이상을 받지 않는다는 원칙 때문에 표를 다 팔아도 수익이 거의 없었고 행사는 연 3~6회에 그쳤다.
+민간 후원도 있다. 카카오창작재단은 2024년 5월부터 홍대 라이브클럽데이의 대관료와 출연료를 지원한다. 2026년 유료 관객은 약 6,000명으로 2023년의 3,200명보다 약 88% 늘었고 회당 평균 관객은 640명에서 약 1,000명이 되었다(데일리안 2026.12.1). 다른 보도는 2026년 4월 기준으로 회당 관객이 600명에서 987명, 출연팀이 109팀에서 135팀, 출연료가 50% 넘게 올랐다고 전한다(ZDNet Korea 2026.12.1). 멜론의 트랙제로는 매주 인디 음악 플레이리스트와 방송을 내고 홍대에서 공연 시리즈 트랙제로 얼라이브를 여는 사업으로, 3년 동안 1,000여 팀을 소개했다고 한다(다음뉴스 2025.4.23). 후원 이전에는 기존 클럽이 평소 받는 금액 이상을 받지 않는다는 원칙 때문에 표를 다 팔아도 수익이 거의 없었고 행사는 연 3~6회에 그쳤다.
 
 <figure class="chart" id="fig6">
 <figcaption><b>그림 6</b> 라이브클럽데이 회당 평균 관객 (명)</figcaption>
@@ -275,7 +275,7 @@ date: 2026-12-12
 
 ### 5. 온스테이지를 어떻게 평가할 것인가
 
-온스테이지의 힘은 규칙성에서 나왔다고 필자는 본다. 매주 한 팀이라는 약속은 팬이 습관으로 찾아올 이유가 되었다. 출연하는 팀에게는 선택받았다는 신호가 되었다. 13년 동안 약속이 지켜졌고 650여 팀이라는 수는 그 결과다. 규칙성에는 한계도 있다. 650팀을 13년으로 나누면 한 해 50팀 안팎이다. 인디 뮤지션이 3,168팀이라는 집계와 견주면 선택에서 빠진 팀이 훨씬 많다(뉴스저널리즘 2025.2.27). 온스테이지는 재단이 고른 일부를 비추는 창이었다. 인디 전체를 비춘 것으로 보기는 어렵다.
+온스테이지는 인디를 얼마나 비췄는가? 힘은 규칙성에서 나왔다고 필자는 본다. 매주 한 팀이라는 약속은 팬이 습관으로 찾아올 이유가 되었다. 출연하는 팀에게는 선택받았다는 신호가 되었다. 13년 동안 약속이 지켜졌고 650여 팀이라는 수는 그 결과다. 규칙성에는 한계도 있다. 650팀을 13년으로 나누면 한 해 50팀 안팎이다. 인디 뮤지션이 3,168팀이라는 집계와 견주면 선택에서 빠진 팀이 훨씬 많다(뉴스저널리즘 2025.2.27). 온스테이지는 재단이 고른 일부를 비추는 창이었다. 인디 전체를 비춘 것으로 보기는 어렵다.
 
 공개 자료에서 제작비를 찾지 못한 것이 이 평가의 가장 큰 약점이다. 비영리 재단 사업이어서 수익 없이도 13년을 이어 갔을 것이다. 플랫폼화 이론의 말로 하면 온스테이지는 플랫폼 의존에서 비교적 자유로운 창구였다. 대신 한 재단의 결정에 의존했다. 재단의 방침이 바뀌면 끝나는 구조였고 실제로 그렇게 끝났다. 다만 종료의 이유가 재단 내부 사정이었는지는 확인할 수 없다.
 
@@ -320,7 +320,7 @@ date: 2026-12-12
 
 ### 2. 세션 채널로 옮겨 간 영상 제작
 
-종료 뒤 인디 세션 영상을 만드는 곳은 여럿으로 갈라졌다. 허밋 라이브세션은 숨은 인디 뮤지션을 찾아 합정 인근에서 촬영해 매주 공개한다고 채널 소개에 적었다. 2026년 11월에는 AoB와 KT&G 상상마당 춘천이 만든 라이브 시리즈 사운드그리드에서 한 밴드의 세션이 공개되었다(팸타임스 2026.11). 딩고의 킬링보이스는 같은 형식이지만 출연자가 대부분 이름이 알려진 가수다. 아이유 편은 조회 6,400만 회를 넘겼다. 성시경은 자신의 라이브 방송에서 출연료로 10만 원을 받았다고 말했다. 한 사람의 발언이어서 일반 기준으로 삼을 수는 없다.
+종료 뒤 인디 세션 영상을 만드는 곳은 여럿으로 갈라졌다. 허밋 라이브세션은 숨은 인디 뮤지션을 찾아 합정 인근에서 촬영해 매주 공개한다고 채널 소개에 적었다. 2026년 11월에는 AoB와 KT&G 상상마당 춘천이 만든 라이브 시리즈 사운드그리드에서 한 밴드의 세션이 공개되었다(팸타임스 2026.11). 딩고의 킬링보이스는 같은 형식이지만 출연자가 대부분 이름이 알려진 가수다.
 
 인디 세션 채널이 늘었다는 근거는 이번 조사에서 확인하지 못했다. 채널의 구독자와 조회 수를 정리한 자료가 없고 현재 운영 여부를 확인한 곳도 일부다. 부상한다는 인상은 있으나 규모는 증명되지 않았다. 이 점이 쟁점의 첫 과제다. 어떤 채널이 인디 팀을 소개하고 그 영상이 얼마나 보이는지를 세는 작업이 필요하다.
 
@@ -347,13 +347,13 @@ date: 2026-12-12
 
 ### 4. 숏폼과 알고리즘 발견
 
-숏폼은 발견의 힘이 크다. 위아더나잇의 2015년 곡이 9년 만에 챌린지와 패러디로 되살아나 틱톡의 국내 제작 음원 5위에 올랐다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다(아시아경제 2025.12.10). 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
+숏폼은 발견의 힘이 크다. 스포티파이의 2025년 결산에서는 한국 인디의 해외 스트리밍이 전년보다 68% 늘었고 글로벌 인디 차트 1위는 카더가든의 곡이었다. 한로로의 곡이 4위와 5위였다(아시아경제 2025.12.10). 이러한 사례는 인디 음악이 해외 청중을 만날 수 있음을 보여 준다.
 
 한계도 있다. 차트 상위의 이름은 활동 기간이 긴 팀으로 보인다. 신인이 처음 발견되는 경로는 따로 봐야 하며 이는 확인하지 않은 추정이다. 숏폼에는 곡이 짧아지고 서사가 줄어든다는 비판이 따라붙는다. 모리스(2015)의 논의를 따르면 추천 체계는 취향을 읽는 중개자이며, 팀을 고르는 기준이 사람의 안목에서 데이터로 옮겨 간다. 이 경우 온스테이지가 하던 공개적인 선택과 달리 선택의 기준이 외부에 보이지 않는다.
 
 ### 5. 인공지능 음악
 
-2026년 11월 13일 멜론 톱100에서 작곡과 노래를 인공지능이 맡은 곡이 1위에 올랐다. 가사는 제작팀이 썼고 곡은 2주 넘게 1위를 지켰다(경향신문 2026.11.29). 디토뮤직이 9월에 112개국 독립 뮤지션 5,039명에게 물은 조사에서 47%가 제작에 인공지능을 쓴다고 답했다. 타이달은 12월 9일부터 완전한 인공지능 생성곡의 신규 등록을 막고 기존 곡을 삭제하기로 했고, 스포티파이는 올해 인공지능 양산곡을 포함한 저품질 음원 5,000만 곡 이상을 추천에서 제외했다. 멜론은 인공지능 콘텐츠를 분류하려면 정의가 먼저 필요하다는 입장이다. 한국대중음악산업협회는 11월 24일 표시와 공정한 정산 기준을 요구했다.
+2026년 11월 13일 멜론 톱100에서 작곡과 노래를 인공지능이 맡은 곡이 1위에 올랐다. 가사는 제작팀이 썼고 곡은 2주 넘게 1위를 지켰다(경향신문 2026.11.29). 같은 보도에 따르면 디토뮤직이 9월에 112개국 독립 뮤지션 5,039명에게 물은 조사에서 47%가 제작에 인공지능을 쓴다고 답했고, 타이달은 12월 9일부터 완전한 인공지능 생성곡의 신규 등록을 막기로 했다. 한국대중음악산업협회는 11월 24일 표시와 공정한 정산 기준을 요구했다(경향신문 2026.11.29). 이 수치들은 이 한 건의 보도에 의존하며 원 조사와 대조하지 못했다.
 
 정산이 비례배분이라면 대량 업로드와 재생 부풀리기는 사람이 만든 곡의 몫을 줄일 수 있다(경향신문 2026.11.29). 인디 뮤지션에게는 두 가지 영향이 겹친다. 도구를 쓰는 쪽이기도 하고 몫을 잃을 수 있는 쪽이기도 하다. 인디 뮤지션이 받는 직접적인 영향을 분석한 자료는 찾지 못했다.
 
@@ -375,14 +375,14 @@ date: 2026-12-12
 
 | 기능 | 지금 맡는 곳 | 남은 틈 |
 |---|---|---|
-| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | 사람이 매주 고르고 이름을 거는 방식은 이어받은 곳이 없음 |
+| 발견 | 스트리밍 추천, 숏폼, 세션 채널, 지자체 공모 | 사람이 매주 고르고 이름을 거는 방식은 이어받은 곳을 찾지 못함. EBS는 2026년 4월 스페이스 공감 무료 라이브를 3년 만에 재개하고 헬로루키를 되살린다고 밝혔으나 운영 방식은 확인하지 못함(뉴시스 2026.1.28) |
 | 검증 | 공모 상금, 차트, 페스티벌 출연 | 한 곳의 이력으로 모이지 않음 |
 | 제작 | 세션 채널, 재단 지원 | 인디 대상 상설 제작은 허밋과 사운드그리드 등으로 확인되며 규모는 미확인 |
-| 배포 | 유튜브, 스트리밍 | 영상과 예매가 이어지는 곳은 라이브클럽데이와 트랙제로 사례 정도 |
+| 배포 | 유튜브, 스트리밍 | 영상과 예매가 이어지는 곳은 라이브클럽데이와 멜론 트랙제로 사례 정도 |
 | 기록 | 개별 채널 | 공적 보관 체계는 확인하지 못함 |
 | 현장 지원 | 카카오창작재단, 지자체, 문체부 예산 | 라이브 클럽의 법적 지위는 미정 |
 
-기능은 대부분 누군가 맡고 있다. 문제는 맡는 방식이 다르다는 점이다. 온스테이지는 한 기관이 매주 하나를 고르는 방식이었다. 지금은 공모와 추천과 후원이 따로 돈다. 어느 쪽이 나은지는 단정하기 어렵다. 분산의 장점은 한 곳의 취향에 갇히지 않는다는 데 있다. 단점은 신청한 팀만 볼 수 있는 공모의 성격이다. 마포문화재단 프로그램의 지난해 참여 팀 376팀은 인디 뮤지션 집계 3,168팀의 약 12%다. 두 숫자의 기준이 달라 엄밀한 비교는 아니다. 그래도 지원을 받는 팀과 받지 못하는 팀 사이에 격차가 생길 수 있다는 점은 짚어 둘 만하다. 이는 필자의 추정이다.
+기능은 대부분 누군가 맡고 있다. 문제는 맡는 방식이 다르다는 점이다. 온스테이지는 한 기관이 매주 하나를 고르는 방식이었다. 지금은 공모와 추천과 후원이 따로 돈다. 어느 쪽이 나은지는 단정하기 어렵다. 분산의 장점은 한 곳의 취향에 갇히지 않는다는 데 있다. 단점은 신청한 팀만 볼 수 있는 공모의 성격이다. 마포문화재단 프로그램의 지난해 참여 팀 376팀은 인디 뮤지션 집계 3,168팀의 약 12%다. 두 숫자의 기준이 달라 엄밀한 비교는 아니다. 그래도 지원을 받는 팀과 받지 못하는 팀 사이에 격차가 생길 수 있다는 점은 짚어 둘 만하다고 추정한다.
 
 라이브클럽데이의 관객 증가는 후원의 효과로 읽을 수 있다. 대관료와 출연료를 지원받아 티켓 가격을 낮게 두고 홍보에 힘을 쏟을 수 있었을 것이다. 그러나 세 가지를 따로 가려야 한다. 코로나19 이후의 회복, 멜론과 이어진 노출, 후원 자체가 각각 얼마나 기여했는지는 보도로 알 수 없다. 관객 구성 통계가 없어 새 관객이 늘었는지 같은 관객이 더 자주 왔는지도 모른다. 이 사례는 가능성을 보여 줄 뿐 효과를 증명하지는 못한다.
 
@@ -390,11 +390,11 @@ date: 2026-12-12
 
 ### 2. 영상은 공연으로 이어졌나
 
-온스테이지는 영상 쪽의 가장 큰 인디 창구였다. 같은 시기에 인디 공연 관람은 줄었다. 영상이 공연장으로 번졌다면 두 흐름이 반대로 가기 어려웠을 것이라는 추정이 가능하다. 이것은 가설이다. 영상을 본 사람이 공연장에 갔는지를 한 이용자 단위로 이은 자료가 없어 검증하지 못했다.
+영상은 공연장으로 이어졌는가? 온스테이지는 영상 쪽의 가장 큰 인디 창구였다. 같은 시기에 인디 공연 관람은 줄었다. 영상이 공연장으로 번졌다면 두 흐름이 반대로 가기 어려웠을 것이라는 추정이 가능하다. 이것은 가설이다. 영상을 본 사람이 공연장에 갔는지를 한 이용자 단위로 이은 자료가 없어 검증하지 못했다.
 
 이 가설은 확인 가능한 형태로 바꿀 수 있다. 영상이 공연으로 이어졌다면 세 가지가 보여야 한다. 하나, 온스테이지에 출연한 팀의 이후 공연 관객이 출연 전보다 늘어야 한다. 둘, 출연 영상의 조회가 많은 팀일수록 늘어난 폭이 커야 한다. 셋, 영상이 많이 시청된 지역과 공연이 늘어난 지역이 겹쳐야 한다. 세 가지 모두 공개 자료에서 찾지 못했다. 재단이나 예매 업체가 자료를 갖고 있을 수 있으므로 후속 연구가 접근을 요청할 수 있다.
 
-반대 해석도 있다. 영상은 공연을 대신하는 소비가 되었을 수 있다. 집에서 좋은 화질과 음향으로 보는 라이브가 공연장에서 보는 것보다 편하다. 이 경우 영상이 늘수록 공연 관람은 줄 수 있다. 어느 해석이 맞는지는 이용자 단위의 자료 없이는 가릴 수 없다.
+반대 해석도 있다. 영상은 공연을 대신하는 소비가 되었을 수 있다. 집에서 좋은 화질과 음향으로 보는 라이브가 공연장에서 보는 것보다 편하다. 이 경우 영상이 늘수록 공연 관람은 줄 수 있다. 어느 해석이 맞는지는 이용자 단위의 자료 없이는 가릴 수 없다. 비교 구간 자체도 문제다. 2022년이 방역 완화 직후의 높은 기준이었다면 줄어든 폭의 일부는 반등 뒤의 조정일 수 있고, 온스테이지의 종료와 무관한 몫이 얼마인지 이 자료로는 나눌 수 없다.
 
 복수 응답이어서 이용 수단 비율의 합은 100%를 넘는다. 영상과 공연을 모두 이용하는 사람이 있다는 뜻이다. 영상 이용률이 높고 공연 이용률이 낮다는 사실만으로 영상이 공연을 대체한다고 말할 수 없다. 이 구분이 이 연구에서 가장 크게 비어 있는 부분이다.
 
@@ -414,7 +414,7 @@ date: 2026-12-12
 
 셋째, 영상 제작을 공연장에 둔다. 온스테이지는 한 스튜디오에서 만들었다. 소극장에 간단한 촬영 설비를 두고 공연을 그대로 담으면 공연장이 영상 자산을 갖게 된다. 근거는 앞 절의 구조 진단이다. 2027년 안에서 지역 공연 지원은 70곳으로 늘어나므로 그 예산의 일부를 설비와 촬영에 쓸 수 있는지 검토할 만하다. 예상되는 반론은 소극장이 촬영과 편집 인력을 감당하기 어렵다는 것이다. 설비를 지원하고 편집을 공동 작업으로 돌리는 방법을 생각할 수 있다. 예산 판단은 소관 부처의 몫이다.
 
-넷째, 정산 기준을 공개한다. 2023년 한겨레 보도가 다룬 카운팅 공연 논란에서 가장 큰 문제로 꼽힌 것은 사전 미고지였다. 공연장 쪽은 팀마다 관객을 모으는 힘이 다르니 똑같이 나누는 것이 공정한지 알 수 없다고 주장했고, 뮤지션 쪽은 미리 알리지 않고 정산금이 0원이었다는 점을 문제 삼았다. 두 입장이 부딪히는 곳은 방식보다 고지다. 사전 고지와 최소 출연료를 공적 지원의 조건에 넣을 수 있다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 최소 출연료를 받치면 부담이 줄어든다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
+넷째, 정산 기준을 공개한다. 카운팅 공연은 공연장이 팀별로 모은 관객 수에 따라 정산하는 공연이다. 한 보도에 따르면 공연장 쪽은 개별 정산을 유지하되 섭외 때 이를 더 분명히 알리겠다고 했고, 카운팅 공연이 무급 노동으로 이어진다는 지적에는 공연을 열어도 손해인 '마이너스 노동'이 현실이라고 답했다(노컷뉴스, 게재일 미확인). 쟁점은 방식보다 고지에 있다고 본다. 사전 고지와 최소 출연료를 공적 지원의 조건에 넣을 수 있다. 예상되는 반론은 최소 출연료가 클럽의 부담을 키운다는 것이다. 지원금으로 받치면 줄일 수 있으나 지원 규모가 정해지지 않은 지금은 이 반론이 풀리지 않는다. 라이브클럽데이에서 출연료가 50% 넘게 오른 사례가 지원금으로 출연료를 올릴 수 있음을 보여 준다.
 
 다섯째, 공적 지원으로 만든 영상은 공공 아카이브에 맡긴다. 온스테이지 영상이 지금도 모두 재생되는지 이번에 확인하지 못했다. 한 기업의 서비스에 기록을 맡기면 그 서비스가 닫힐 때 불안하다. 온스테이지의 종료가 그 예다. 예상되는 반론은 보관과 저작권 정리에 비용이 든다는 것이다. 그러나 영상 제작 단계에서 보관 조건을 계약에 넣으면 나중의 비용이 줄어든다.
 
@@ -432,7 +432,7 @@ date: 2026-12-12
 
 넷째, 2026년 하반기의 쟁점은 구조를 흔든다. 라이브 클럽은 업종 분류의 틈에서 점검과 처분을 받고 제도 논의가 막 시작되었다. 스트리밍은 비례배분 아래 곡당 몇 원의 수익에 머물고, 인공지능 음악은 정산과 발견 양쪽에 압력을 더한다. 숏폼과 추천 알고리즘은 발견의 힘을 키우면서 선택의 기준을 눈에 보이지 않게 했다.
 
-다섯째, 종료 뒤 세션 채널, 스트리밍과 숏폼, 지자체와 재단, 정부 예산이 기능을 나누어 맡기 시작했다. 다만 사람이 매주 팀을 골라 이름을 걸고 소개하는 기능은 이어받은 곳이 보이지 않는다. 라이브 클럽의 센서스, 영상과 예매의 연결, 공연장의 촬영 설비, 정산 기준의 공개, 공적 영상의 보관, 발견 창구의 재구축을 이 틈에 대한 제안으로 남긴다.
+다섯째, 종료 뒤 세션 채널, 스트리밍과 숏폼, 지자체와 재단, 정부 예산이 기능을 나누어 맡기 시작했다. 다만 사람이 매주 팀을 골라 이름을 걸고 소개하는 기능은 이어받은 곳을 이번 조사에서 찾지 못했다. EBS의 스페이스 공감과 헬로루키는 재개 소식만 확인해 이 판단에서 제외할 수 없다. 라이브 클럽의 센서스, 영상과 예매의 연결, 공연장의 촬영 설비, 정산 기준의 공개, 공적 영상의 보관, 발견 창구의 재구축을 이 틈에 대한 제안으로 남긴다.
 
 이 연구에는 한계가 있다. 한국콘텐츠진흥원과 예술인복지재단의 조사는 보도에서 인용했고 원문과 대조하지 못했다. 학술 문헌 가운데 일부는 초록 수준으로 확인했다. 서로 다른 조사를 나란히 읽었으므로 인과를 말할 수 없다. 온스테이지의 제작비와 출연료, 영상과 공연 관람의 연결, 영상의 현재 재생 여부, 인디만의 공연 매출, 전국 라이브 클럽의 수는 확인하지 못했다. 팬 플랫폼과 페스티벌 쏠림은 분석할 자료를 충분히 찾지 못했다. 해외 사례는 영문 자료와 위키백과를 포함하며 숫자의 시점이 서로 다르다. 후속 연구는 조사 원문과 KOPIS 원자료를 직접 분석하고 라이브 클럽의 센서스를 설계해야 한다.
 
@@ -451,6 +451,9 @@ date: 2026-12-12
 - 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
 - 경향신문. 「차트 삼킨 'AI 음악'…속 답답한 플랫폼들」. 2026.11.29. https://www.khan.co.kr/article/202611292030005
 - 경향신문. 「월수입 69만원… 배고픈 음악가 '인디밴드'」. 2012.2.10. https://www.khan.co.kr/article/201202102124545
+- 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
+- 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
+- 노컷뉴스. 카운팅 공연 정산 관련 공연장 입장 보도(게재일 미확인). https://nocutnews.co.kr/news/5889655
 - 뉴스저널리즘. 「30주년 맞은 한국 인디 음악…'라이브 공연'은 어디에」. 2025.2.27. https://www.ngetnews.com/news/articleView.html?idxno=520862
 - 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.13. https://www.newsis.com/view/NISX20231013_0002482467
 - 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
@@ -503,7 +506,7 @@ The three events look unrelated, but they converge on one question. By what rout
 
 The starting point is a gap. According to a press report citing a 2024 Korea Creative Content Agency survey, the share of offline-concert goers who had seen indie shows such as those at live clubs fell from 27.5% in 2022 to 15.4% in 2024 (News Journalism 2025.2.27). Over the same period the performance market grew. Ticket sales in 2025 reached 1,732.6 billion won, a record (Asia Today 2026.3.11).
 
-The gap can be read in several ways. One reading is that demand fell: video and streaming became so convenient that there is less reason to go to a venue. Another is that supply fell: clubs closed and operating conditions became unstable, so there are fewer places to go. The last is that audiences moved to large concerts. Popular-music ticket sales rose 29.0% in 2025, and the report named concerts of 10,000 seats or more as the reason (Asia Economy 2025.10.29). The three readings can all be true. This study cannot prove any one of them. It looks instead at where Onstage stood among these currents. Onstage was one of the entrances through which audiences first met an indie act. What changed after the entrance closed is the concern here.
+The gap can be read in several ways. One reading is that demand fell: video and streaming became so convenient that there is less reason to go to a venue. Another is that supply fell: clubs closed and operating conditions became unstable, so there are fewer places to go. The last is that audiences moved to large concerts. Popular-music ticket sales rose 29.0% in 2025 (Asia Today 2026.3.11), and a report on that year's third quarter named concerts of 10,000 seats or more as the reason (Asia Economy 2025.10.29). The three readings can all be true. There is also a base-year problem: 2022 came just after Covid-19 restrictions eased, so the starting point may have been high, and the period of decline overlaps Onstage's closing in November 2023. This study cannot prove any one of them. It looks instead at where Onstage stood among these currents. Onstage was one of the entrances through which audiences first met an indie act. What changed after the entrance closed is the concern here.
 
 ### 2. Research questions
 
@@ -590,7 +593,7 @@ This chapter sets out the present state of indie live distribution from public s
 
 ### 1. Market: a growing field and large concerts
 
-According to the KOPIS year-end report of the Korea Arts Management Service, ticket sales in the 2025 performance market were 1,732.6 billion won, up 18.8% from 1,458.9 billion won the year before. About 24.77 million tickets were sold, up 10.8% (Asia Today 2026.3.11). Dividing the total by the number of tickets gives about 70,000 won a ticket; this is the author's calculation. Popular music sold 981.7 billion won, up 29.0% and nearly double musicals at 498.9 billion won. The analysis attached to the figure named many concerts of 10,000 seats or more as the main cause (Asia Economy 2025.10.29). The capital region accounted for 82.7% of sales.
+According to the KOPIS year-end report of the Korea Arts Management Service, ticket sales in the 2025 performance market were 1,732.6 billion won, up 18.8% from 1,458.9 billion won the year before. About 24.77 million tickets were sold, up 10.8% (Asia Today 2026.3.11). Dividing the total by the number of tickets gives about 70,000 won a ticket; this is the author's calculation. Popular music sold 981.7 billion won, up 29.0% and nearly double musicals at 498.9 billion won. A report on the third-quarter market named many concerts of 10,000 seats or more as the cause; that analysis cannot simply be carried over to the full-year rise (Asia Economy 2025.10.29). The capital region accounted for 82.7% of sales.
 
 <figure class="chart" id="fig1">
 <figcaption><b>Figure 1</b> Ticket sales by genre, 2025 (100 million won)</figcaption>
@@ -601,9 +604,9 @@ According to the KOPIS year-end report of the Korea Arts Management Service, tic
 <p class="src">Source: Korea Arts Management Service KOPIS, cited from Asia Today (2026.3.11). Total sales were 1,732.6 billion won; other genres are omitted. Bar length ends at 1 trillion won.</p>
 </figure>
 
-Ticket prices rose. For large-theater musicals, about 150,000 won had been the practical ceiling for VIP seats until the first half of 2022, but some productions reached about 220,000 won (Mega Economy 2026). The amended Performance Act passed the National Assembly on January 29, 2026 and took effect on August 28. It bans purchase for resale and sale above face value whether or not a macro program is used, and sets fines of up to 50 times the sale amount. The ministry said about 240,000 scalping reports came in during the first 100 days and that the daily average was about 21 times the previous year's. Even so, VIP seats for a Daejeon show on December 26, 2026 were listed for resale at 550,000 to 600,000 won, 3.1 to 3.4 times the face value of 176,000 won (Chungnam Ilbo 2026.12.10).
+The amended Performance Act passed the National Assembly on January 29, 2026 and took effect on August 28. The ministry said about 240,000 scalping reports came in during the first 100 days. The issue stands out in large concerts, and no report of scalping as a problem at small indie shows was found. For small shows the task is the reverse: filling the house.
 
-This issue stands out in large concerts. No report of scalping as a problem at small indie shows was found. For small shows the task is the reverse: filling the house. In the same market one side pays a premium for tickets it cannot get and the other cannot fill seats.
+In the same market one side pays a premium for tickets it cannot get and the other cannot fill seats.
 
 ### 2. Venues: legal status and inspections
 
@@ -684,7 +687,7 @@ The ministry's popular-music budget rose from about 30.2 billion won in 2025 to 
 <p class="src">Source: Etoday (2026.9.16), MTN (2026.9.16). The 2025 value is the reported "about 30.2 billion won"; the 2027 figure is a proposal before Assembly review. Bar length ends at 90 billion won.</p>
 </figure>
 
-Private sponsorship exists too. Since May 2024 the Kakao Creative Foundation has supported venue rental and appearance fees for Hongdae Live Club Day. In 2026 paid attendance was about 6,000, up about 88% from 3,200 in 2023, and average attendance per event rose from 640 to about 1,000 (Dailian 2026.12.1). Another report says that as of April 2026 attendance per event rose from 600 to 987, acts from 109 to 135, and appearance fees by more than 50% (ZDNet Korea 2026.12.1). Before the sponsorship, clubs followed a rule of not taking more than they usually receive, so earnings were close to nil even when every ticket sold, and the event ran only three to six times a year.
+Private sponsorship exists too. Since May 2024 the Kakao Creative Foundation has supported venue rental and appearance fees for Hongdae Live Club Day. In 2026 paid attendance was about 6,000, up about 88% from 3,200 in 2023, and average attendance per event rose from 640 to about 1,000 (Dailian 2026.12.1). Another report says that as of April 2026 attendance per event rose from 600 to 987, acts from 109 to 135, and appearance fees by more than 50% (ZDNet Korea 2026.12.1). Melon's Track Zero issues a weekly indie playlist and broadcast and runs the Hongdae show series Track Zero Alive; it is said to have introduced about 1,000 acts in three years (Daum News 2025.4.23). Before the sponsorship, clubs followed a rule of not taking more than they usually receive, so earnings were close to nil even when every ticket sold, and the event ran only three to six times a year.
 
 <figure class="chart" id="fig6">
 <figcaption><b>Figure 6</b> Average attendance per Live Club Day event (people)</figcaption>
@@ -748,7 +751,7 @@ The foundation said that over thirteen years several live-video platforms had ap
 
 ### 5. How to assess Onstage
 
-The author sees Onstage's strength as coming from regularity. The promise of one act a week gave fans a reason to return as a habit and gave the acts a signal that they had been chosen. The promise held for thirteen years, and the count of more than 650 acts is its result. Regularity has limits too. Dividing 650 acts by thirteen years gives about 50 a year. Against a count of 3,168 indie musician teams, far more were left out (News Journalism 2025.2.27). Onstage was a window onto a selection made by the foundation. It is hard to regard it as a view of the whole of indie.
+The author sees Onstage's strength as coming from regularity. How much of indie did it actually light up? The promise of one act a week gave fans a reason to return as a habit and gave the acts a signal that they had been chosen. The promise held for thirteen years, and the count of more than 650 acts is its result. Regularity has limits too. Dividing 650 acts by thirteen years gives about 50 a year. Against a count of 3,168 indie musician teams, far more were left out (News Journalism 2025.2.27). Onstage was a window onto a selection made by the foundation. It is hard to regard it as a view of the whole of indie.
 
 That production costs could not be found is the largest weakness of this assessment. As a nonprofit foundation program it probably ran for thirteen years without revenue. In the vocabulary of platformization theory, Onstage was a window comparatively free of platform dependence. In exchange it depended on the decision of one foundation. It was a structure that would end when the foundation's policy changed, and it did end. Whether the reason was internal to the foundation cannot be confirmed.
 
@@ -793,7 +796,7 @@ The move to seated shows displays the first link of this chain. The same report 
 
 ### 2. Video production moves to session channels
 
-After the closing, places making indie session video split into several. Hermit Live Session says in its channel introduction that it finds hidden indie musicians, films near Hapjeong and releases weekly. In November 2026 a band's session was released on Soundgrid, a live series made by AoB and KT&G Sangsangmadang Chuncheon (Famtimes 2026.11). Dingo's Killing Voice has the same format, but most of its guests are well-known singers. The IU episode passed 64 million views. Sung Si-kyung said on his own live broadcast that he was paid 100,000 won for an appearance. It is one person's remark and cannot serve as a general standard.
+After the closing, places making indie session video split into several. Hermit Live Session says in its channel introduction that it finds hidden indie musicians, films near Hapjeong and releases weekly. In November 2026 a band's session was released on Soundgrid, a live series made by AoB and KT&G Sangsangmadang Chuncheon (Famtimes 2026.11). Dingo's Killing Voice has the same format, but most of its guests are well-known singers.
 
 Evidence that indie session channels have grown could not be confirmed in this survey. No material compiles channel subscribers and views, and whether the channels are still operating was confirmed for only some. There is an impression of a rise, but its scale is unproven. That is the first task of this issue: counting which channels introduce indie acts and how much their videos are seen.
 
@@ -820,13 +823,13 @@ This issue connects to the income structure of indie musicians. In the UK study,
 
 ### 4. Short video and algorithmic discovery
 
-Short video has great power of discovery. A 2015 song by We Are the Night was revived nine years later through challenges and parodies and reached fifth among domestically produced sounds on TikTok. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth (Asia Economy 2025.12.10). Such cases show that indie music can meet overseas audiences.
+Short video has great power of discovery. In Spotify's 2025 year-end report, overseas streaming of Korean indie rose 68% over the year before, the No. 1 song on the global indie chart was by Car, the Garden, and songs by Hanroro took fourth and fifth (Asia Economy 2025.12.10). Such cases show that indie music can meet overseas audiences.
 
 There are limits. The names at the top of the chart seem to be acts with long careers. How a newcomer is first discovered must be looked at separately, and this is an unconfirmed estimate. Short video draws the criticism that songs get shorter and narrative thins out. Following Morris (2015), a recommendation system is an intermediary that reads taste, and the criterion for picking acts moves from human judgment to data. Unlike the public choosing Onstage did, the criterion of choice is then not visible from outside.
 
 ### 5. AI music
 
-On November 13, 2026 a song whose composition and singing were done by artificial intelligence took No. 1 on Melon's Top 100. The production team wrote the lyrics, and the song held No. 1 for more than two weeks (Kyunghyang Shinmun 2026.11.29). In a September survey by Ditto Music of 5,039 independent musicians in 112 countries, 47% said they use AI in production. Tidal decided to block new registration of fully AI-generated songs and remove existing ones from December 9, and Spotify said it has excluded more than 50 million low-quality tracks, including mass-produced AI songs, from recommendation this year. Melon holds that a definition is needed before AI content can be classified. The Korea Popular Music Industry Association demanded labeling and fair settlement standards on November 24.
+On November 13, 2026 a song whose composition and singing were done by artificial intelligence took No. 1 on Melon's Top 100. The production team wrote the lyrics, and the song held No. 1 for more than two weeks (Kyunghyang Shinmun 2026.11.29). The same report says that in a September survey by Ditto Music of 5,039 independent musicians in 112 countries, 47% said they use AI in production, and that Tidal would block new registration of fully AI-generated songs from December 9. The Korea Popular Music Industry Association demanded labeling and fair settlement standards on November 24 (Kyunghyang Shinmun 2026.11.29). These figures rest on that single report and were not checked against the original surveys.
 
 If settlement is pro rata, mass uploads and inflated plays can reduce the share of songs made by people (Kyunghyang Shinmun 2026.11.29). Two effects overlap for indie musicians: they are both users of the tools and possible losers of share. No material analyzing the direct effect on indie musicians was found.
 
@@ -848,10 +851,10 @@ Table 6 is the author's arrangement of who now holds the functions Onstage held,
 
 | Function | Who holds it now | Remaining gap |
 |---|---|---|
-| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No one has taken over a person choosing weekly and putting a name to it |
+| Discovery | Streaming recommendation, short video, session channels, local-government calls for entries | No successor found for a person choosing weekly and putting a name to it. EBS said it would resume Space Gonggam free live shows in April 2026 and revive Hello Rookie, but how they run was not confirmed (Newsis 2026.1.28) |
 | Vetting | Prize money from contests, charts, festival slots | Not gathered into one record |
 | Production | Session channels, foundation support | Permanent production for indie is confirmed at Hermit, Soundgrid and a few others; scale unconfirmed |
-| Distribution | YouTube, streaming | Places linking video to ticketing are limited to cases such as Live Club Day and Track Zero |
+| Distribution | YouTube, streaming | Places linking video to ticketing are limited to cases such as Live Club Day and Melon's Track Zero |
 | Record | Individual channels | No public archive system confirmed |
 | Live-show support | Kakao Creative Foundation, local governments, ministry budget | Legal status of live clubs undecided |
 
@@ -863,11 +866,11 @@ A larger budget is a clear change, but its use is not yet set. Eight billion won
 
 ### 2. Did video lead to shows?
 
-Onstage was the largest indie window on the video side. In the same period attendance at indie shows fell. If video had spread toward venues, it would have been hard for the two trends to run in opposite directions, one can estimate. This is a hypothesis. No data link a video viewer to a venue visit at the single-user level, so it could not be tested.
+Did video lead to the venue? Onstage was the largest indie window on the video side. In the same period attendance at indie shows fell. If video had spread toward venues, it would have been hard for the two trends to run in opposite directions, one can estimate. This is a hypothesis. No data link a video viewer to a venue visit at the single-user level, so it could not be tested.
 
 The hypothesis can be turned into a testable form. If video led to shows, three things should be visible. One, audiences at shows by acts that appeared on Onstage should be larger than before the appearance. Two, acts whose appearance videos got more views should show larger increases. Three, regions where the videos were watched most should overlap with regions where shows increased. None of the three was found in public sources. The foundation or ticketing companies may hold the data, so follow-up research could request access.
 
-A counter-reading exists. Video may have become consumption that replaces the show. Live watched at home in good picture and sound is more convenient than watching at a venue. In that case, the more video, the less attendance can be. Which reading is right cannot be sorted out without user-level data.
+A counter-reading exists. Video may have become consumption that replaces the show. Live watched at home in good picture and sound is more convenient than watching at a venue. In that case, the more video, the less attendance can be. Which reading is right cannot be sorted out without user-level data. The comparison window is itself a problem: if 2022 was a high base just after restrictions eased, part of the fall may be an adjustment after a rebound, and this data cannot say how much is unrelated to Onstage's closing.
 
 Because responses allowed multiple answers, the shares by means add up to over 100%. That means some people use both video and shows. The fact that video use is high and concert use is low does not by itself say video replaces shows. This distinction is the largest blank in this study.
 
@@ -887,7 +890,7 @@ Second, link video to ticketing. Put a booking link for a nearby show under sess
 
 Third, put video production in venues. Onstage worked from one studio. If small theaters had simple filming gear and recorded shows as they are, venues would hold video assets. The ground is the structural diagnosis in the previous section. Since regional performance support rises to 70 sites in the 2027 proposal, it is worth examining whether part of that budget can go to gear and filming. The expected objection is that small theaters cannot manage filming and editing staff. Supporting the gear and sharing the editing work is one way. Budget decisions belong to the responsible ministry.
 
-Fourth, publish settlement standards. In the 2023 Hankyoreh coverage of the counting-show dispute, the biggest problem named was the lack of prior notice. The venue side argued that since each act draws a different crowd, equal division may not be fair; the musician side objected that they were not told in advance and the settlement was 0 won. The two sides meet at notice more than at method. Prior notice and a minimum fee could be made conditions of public support. The expected objection is that a minimum fee raises clubs' burden. Subsidy backing the minimum fee would reduce it. The Live Club Day case, where fees rose by more than 50%, shows fees can be raised with support money.
+Fourth, publish settlement standards. A counting show is one where the venue settles by the number of audience members each act brings. In one report the venue side said it would keep individual settlement but state it more clearly when booking, and answered the charge that counting shows amount to unpaid labor by saying that 'negative labor', where holding a show loses money, is the reality (Nocut News, date unconfirmed). The point of dispute seems to lie in notice more than in method. Prior notice and a minimum fee could be made conditions of public support. The expected objection is that a minimum fee raises clubs' burden. Subsidy could back it, but with the scale of support undecided this objection is not resolved. The Live Club Day case, where fees rose by more than 50%, shows fees can be raised with support money.
 
 Fifth, entrust publicly funded video to a public archive. Whether all Onstage videos still play could not be confirmed this time. Leaving records to one company's service is risky when that service closes; Onstage's closing is the example. The expected objection is that storage and copyright clearance cost money. But writing storage conditions into the contract at the production stage reduces later cost.
 
@@ -905,7 +908,7 @@ Third, money gathers at the live show and exposure gathers in video and streamin
 
 Fourth, the issues of the second half of 2026 shake the structure. Live clubs are inspected and penalized in the gaps of business classification, and policy debate has only just begun. Streaming stays at a few won a play under pro rata, and AI music adds pressure on both settlement and discovery. Short video and recommendation algorithms raised the power of discovery and made the criterion of choice invisible.
 
-Fifth, since the closing, session channels, streaming and short video, local governments and foundations, and the government budget have begun to divide the functions. But the function of a person choosing an act each week and putting a name to it has no visible successor. A live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video and a rebuilt window for discovery are left as proposals for this gap.
+Fifth, since the closing, session channels, streaming and short video, local governments and foundations, and the government budget have begun to divide the functions. But for the function of a person choosing an act each week and putting a name to it, this survey found no successor. EBS's Space Gonggam and Hello Rookie are only confirmed as resuming, so they cannot be ruled out. A live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video and a rebuilt window for discovery are left as proposals for this gap.
 
 This study has limits. The Korea Creative Content Agency and Korea Artists Welfare Foundation surveys were cited from reports and not checked against the originals. Part of the academic literature was checked at abstract level. Different surveys were read side by side, so causation cannot be claimed. Onstage's production cost and fees, the link between video and show attendance, whether the videos still play, revenue from indie shows alone and the number of live clubs nationwide could not be confirmed. Not enough data was found to analyze fan platforms and festival concentration. Overseas cases include English-language sources and Wikipedia, and the dates of their figures differ. Follow-up research should analyze the original surveys and KOPIS raw data directly and design a census of live clubs.
 
@@ -924,6 +927,9 @@ This study has limits. The Korea Creative Content Agency and Korea Artists Welfa
 - 한국콘텐츠진흥원. 『2024 음악 이용자 조사』. 2024.11. (보도 인용)
 - 경향신문. 「차트 삼킨 'AI 음악'…속 답답한 플랫폼들」. 2026.11.29. https://www.khan.co.kr/article/202611292030005
 - 경향신문. 「월수입 69만원… 배고픈 음악가 '인디밴드'」. 2012.2.10. https://www.khan.co.kr/article/201202102124545
+- 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
+- 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
+- 노컷뉴스. 카운팅 공연 정산 관련 공연장 입장 보도(게재일 미확인). https://nocutnews.co.kr/news/5889655
 - 뉴스저널리즘. 「30주년 맞은 한국 인디 음악…'라이브 공연'은 어디에」. 2025.2.27. https://www.ngetnews.com/news/articleView.html?idxno=520862
 - 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.13. https://www.newsis.com/view/NISX20231013_0002482467
 - 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
