@@ -226,8 +226,8 @@ def build_html(iss, pages):
 <section class="full"><div class="pd-theme">{esc(theme)}</div><div class="pd-line">{esc(theme_en).upper()}</div><div class="pd-no">ISSUE {num}</div></section>
 <section class="full"><div class="pl"><h2>기획 · 이번 호의 주제어</h2><p class="pt">주제어 교차표</p>{keyword_matrix(arts)}
   <p class="pn">각 글의 주제어(태그)에서 두 글 이상에 나오는 말만 골랐다. 주황 점은 그 글의 주제어라는 뜻이다.</p></div></section>
-<section class="full"><div class="op r"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 3))}</p></div>' for j in range(1, 4) if j in units)}</div></section>
-<section class="full"><div class="op"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 3))}</p></div>' for j in range(4, len(arts) + 1) if j in units)}</div></section>
+<section class="full"><div class="op r"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 2))}</p></div>' for j in range(1, (len(arts) + 1) // 2 + 1) if j in units)}</div></section>
+<section class="full"><div class="op"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 2))}</p></div>' for j in range((len(arts) + 1) // 2 + 1, len(arts) + 1) if j in units)}</div></section>
 """
     # ---- sections
     mid_html = tail_html = ''
@@ -955,10 +955,21 @@ def find_pages(pdf, iss):
         if i not in starts: continue
         end = starts.get(i + 1, len(txt) + 1)
         chs = article_chapters(a)
+        prev = starts[i]
         for k, c in enumerate(chs, 1):
             mark = c['label'].replace(' ', '')
-            for pi in range(starts[i], end):
-                if mark in txt[pi - 1]: found[(i, k)] = pi; break
+            # 'CHAPTER 03' is printed only where a chapter opens a page; a chapter that starts mid-page, and every
+            # chapter of a note (label 'NOTES' on all of them), is found by its heading text, never before the previous chapter
+            name = re.sub(r'\s+', '', re.sub(r'<[^>]+>', '', c['name']))
+            probes = [mark] if mark.startswith('CHAPTER') else []
+            probes += [(c['roman'] or '') + name, name] if c['label'] != 'REFERENCES' else [mark]
+            hit = None
+            for pr_ in probes:
+                if not pr_: continue
+                for pi in range(prev, end):
+                    if pr_ in txt[pi - 1]: hit = pi; break
+                if hit: break
+            if hit: found[(i, k)] = hit; prev = hit
     for i in starts:
         found[('dob', i)] = starts[i] - 1
         for pi, t in enumerate(txt, 1):

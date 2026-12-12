@@ -317,3 +317,8 @@ CAT_LINE = {
     '지역': '전남광주를 중심으로 지역의 문화를 다룬 글.',
     '색인': '숫자로 본 호, 용어 사전, 읽을거리, 출처.',
 }
+
+# the contents list (17 rows, 2+ pages) sat in a fixed 217 mm flex box; the rows past the box were painted over the pages that follow
+CSS += '.toc.R{height:auto;display:block}\n.toc.R li.ta1{break-inside:avoid}\n.toc.R .tsec{break-after:avoid}\n.toc.R .tocth{break-after:avoid}\n'
+# opening essay: 18 entries on two pages (it was 3 + 15 and the second page cut off everything after entry 10)
+CSS += '.op .oi{margin:0 0 4mm}\n.toc.R li.ta1{padding:3mm 0 2.6mm}\n.toc.R .tocth{margin:3mm 0 5mm}\n'
