@@ -78,7 +78,7 @@ date: 2026-12-12
 
 옛 컴퓨터 화면의 모양은 서체 파일로도 퍼져 있다. 갈무리(Galmuri)는 닌텐도 DS의 글꼴 디자인에서 영감을 받은 비트맵 서체로, 갈무리14와 11, 9, 7이 있고 SIL 오픈 폰트 라이선스 1.1(이하 OFL)로 공개되어 있다.[^24] 비트맵 서체는 화면의 점을 하나씩 찍어 글자 모양을 정한 서체다. 네오둥근모는 1990년대 도스(DOS)용으로 Jungtae Kim이 만들어 공개한 비트맵 글꼴 '둥근모꼴'의 윤곽을 트루타입으로 옮기고 없던 글자를 보탠 서체이며, 역시 OFL을 따른다. 저작권 표시에는 Eunbin Jeong(Dalgona.)의 이름이 2017년부터 2024년까지로 적혀 있다.[^25] 두 서체는 내려받아 사이트에 곧바로 쓸 수 있다. 갈무리의 안내문은 비트맵 글꼴의 저작권 지위를 따로 설명하고, 확대할 수 있는 윤곽선 글꼴 파일은 제작자의 창작물이라고 밝힌다. 네오둥근모는 제3자가 관리하는 npm 꾸러미로도 배포된다. 이 잡지의 제호와 라벨도 갈무리로 짠다.
 
-## 세어지지 않는 방문, 한곳에 몰린 호스팅, 영어로 짠 목록
+## 이 흐름이 부딪히는 네 가지 한계
 
 개인 사이트의 부활에는 따져 볼 대목이 몇 있다.
 
@@ -88,7 +88,7 @@ date: 2026-12-12
 
 셋째는 선별의 기준이다. 카기의 소규모 웹 목록은 6,000곳 가까이였고 네오시티즈는 150만 곳을 넘었다. 목록이 영어 글만 받는 이상 한국어로 쓰는 사이트는 이 목록에 들어갈 수 없다.[^20]
 
-넷째는 향수와 도구의 관계다. 싸이월드는 옛 모양을 그대로 옮겼고 일촌은 대부분 휴면 상태였다.[^23] 서체는 모양만 내려받아 쓰므로, 같은 서체를 쓴 사이트에도 담기는 내용은 제각각이다.[^24] 개인 사이트가 옛 인터넷을 흉내 내는 데서 나아가려면, 같은 모양 위에 무엇을 올리는지가 사이트마다 달라야 한다.
+넷째는 옛 모양을 빌리는 데 그치는 문제다. 싸이월드는 옛 모양을 그대로 옮겼고 일촌은 대부분 휴면 상태였다.[^23] 서체는 모양만 내려받아 쓰므로, 같은 서체를 쓴 사이트에도 담기는 내용은 제각각이다.[^24] 개인 사이트가 옛 인터넷을 흉내 내는 데서 나아가려면, 같은 모양 위에 무엇을 올리는지가 사이트마다 달라야 한다.
 
 ## 참고문헌
 
@@ -177,7 +177,7 @@ In Korea, the memory of a personal space belongs to Cyworld. It returned on 2 Ap
 
 The look of old computer screens has also spread as font files. Galmuri is a bitmap font inspired by the font design of the Nintendo DS, in sizes 14, 11, 9 and 7, released under the SIL Open Font License 1.1 (OFL below).[^24] A bitmap font fixes the shape of each letter by placing dots one by one. NeoDunggeunmo converts the outlines of Dunggeunmo-kkol, a bitmap font Jungtae Kim made for DOS and released in the 1990s, into TrueType and adds glyphs it lacked; it is also under the OFL. The copyright line credits Eunbin Jeong (Dalgona.) for 2017 to 2024.[^25] Both can be downloaded and used on a site at once. Galmuri's notes explain the copyright status of bitmap fonts separately and state that the scalable outline file is the creator's own work. NeoDunggeunmo is also distributed as an npm package maintained by a third party. The masthead and labels of this magazine are also set in Galmuri.
 
-## Visits no one counts, hosting in one place, a list in English
+## Four limits this movement runs into
 
 Several points in the revival need to be weighed.
 
