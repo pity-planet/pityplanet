@@ -1,6 +1,6 @@
 ---
-title_en: The Lineage of Korean Post-Rock
-title_ko: 한국 포스트록의 계보
+title_en: "From Yellow Kitchen to Jambinai: The Lineage of Korean Post-Rock"
+title_ko: 옐로우키친에서 잠비나이까지, 한국 포스트록의 계보
 dek_en: From a 1996 split record to the Hongdae live clubs of 2026, this piece lines up records, venues and awards, and checks the overseas music each act has been placed beside.
 dek_ko: 1996년의 스플릿 음반에서 2026년 홍대 라이브클럽의 현재까지, 음반과 공연장, 시상 기록을 맞추고 각 팀이 어떤 해외 음악 곁에 놓였는지를 살핀다.
 cover_en: Two 1996 bands shared one record
@@ -75,6 +75,152 @@ date: 2026-12-12
 
 계보에서 불싸조의 자리는 두 겹이다. 하나는 방법의 자리다. 필자는 연재 15회에서 옐로우키친의 전자음악과 불싸조의 샘플링은 선배 포스트록 팀들이 록의 바깥에서 다른 장르를 끌어온 사례이고, 아폴로18과 모즈다이브, 로만티카처럼 록의 안쪽에서 다른 장르를 끌어오는 경우가 뒤에 늘었다고 정리한다.[^13] 다른 하나는 기타 연주의 자리다. 연재는 포스트록 기타 연주가 속옷밴드(와 조월)에서 시작해 불싸조를 지나 프렌지까지 닿았고, 글리터링 블랙니스, 폴(GBF)이 이 계보를 이어 다시 한 번 도약시켰다고 쓴다.[^14] 모즈다이브는 속옷밴드, 프렌지, 노 리스펙트 포 뷰티로 이어지는 정제된 포스트록과 달리 불싸조와 아폴로18의 노선을 이어 거칠고 날 선 펑크를 접목했다고 평한다.[^15] 불싸조를 빼면 이 계보는 속옷밴드에서 GBF까지 가는 한 줄의 기타 이야기로 읽히고, 샘플링과 개러지 쪽으로 난 옆길이 보이지 않는다.
 
+연재가 직접 이은 관계만 선으로 그리면 그림 1과 같다. 불싸조는 기타 줄기와 혼합 줄기가 만나는 자리에 있고, 잠비나이와 파란노을은 한국 팀 사이의 연결이 서술되어 있지 않아 아래 줄에 따로 두었다.
+
+<figure class="chart" id="fig-ko1">
+<figcaption><b>그림 1</b> 한국 포스트록 팀 사이의 계보</figcaption>
+<svg viewBox="0 0 680 330" role="img" aria-label="한국 포스트록 팀 사이의 계보. 전자음 줄기, 기타 줄기, 혼합 줄기" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<line x1="60.0" y1="50.0" x2="670.0" y2="50.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="42.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">전자음</text>
+<line x1="60.0" y1="120.0" x2="670.0" y2="120.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="112.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">기타</text>
+<line x1="60.0" y1="205.0" x2="670.0" y2="205.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="197.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">혼합</text>
+<line x1="60.0" y1="285.0" x2="670.0" y2="285.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="277.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">별도</text>
+<line x1="115.0" y1="61.0" x2="255.0" y2="109.0" stroke="#000" stroke-width="1.6"/>
+<line x1="177.5" y1="120.0" x2="211.8" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="298.2" y1="120.0" x2="337.0" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="413.0" y1="120.0" x2="442.0" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="518.0" y1="120.0" x2="563.6" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="255.0" y1="109.0" x2="335.0" y2="95.0" stroke="#000" stroke-width="1.6"/>
+<text x="303.0" y="105.0" font-size="9.5" text-anchor="start" fill="#000">멤버 박현민</text>
+<line x1="163.5" y1="50.0" x2="456.8" y2="50.0" stroke="#000" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="310.1" y="44.0" font-size="9.5" text-anchor="middle" fill="#000">음색 연상</text>
+<line x1="290.0" y1="201.0" x2="470.0" y2="196.0" stroke="#000" stroke-width="1.6"/>
+<line x1="290.0" y1="223.0" x2="470.0" y2="229.0" stroke="#000" stroke-width="1.6"/>
+<line x1="375.0" y1="131.0" x2="470.0" y2="174.0" stroke="#000" stroke-width="1.6"/>
+<line x1="123.1" y1="285.0" x2="165.2" y2="285.0" stroke="#000" stroke-width="1.6"/>
+<text x="144.1" y="279.0" font-size="9.5" text-anchor="middle" fill="#000">성기완</text>
+<rect x="66.5" y="39.0" width="97.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="115.0" y="53.8" font-size="10.5" text-anchor="middle" fill="#000">옐로우키친 1996</text>
+<rect x="456.8" y="39.0" width="86.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="500.0" y="53.8" font-size="10.5" text-anchor="middle" fill="#000">스위밍돌 2010</text>
+<rect x="291.8" y="73.0" width="86.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="335.0" y="87.8" font-size="10.5" text-anchor="middle" fill="#000">니나이안 2010</text>
+<rect x="122.5" y="109.0" width="55.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="150.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">잠 2000</text>
+<rect x="211.8" y="109.0" width="86.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="255.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">속옷밴드 2003</text>
+<rect x="337.0" y="109.0" width="76.0" height="22.0" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="375.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="700">불싸조 2005</text>
+<rect x="442.0" y="109.0" width="76.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="480.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">프렌지 2002</text>
+<rect x="563.6" y="109.0" width="62.7" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="595.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">GBF 2010</text>
+<rect x="245.9" y="201.0" width="88.1" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="290.0" y="215.8" font-size="10.5" text-anchor="middle" fill="#000">아폴로18 2009</text>
+<rect x="436.8" y="174.0" width="66.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="470.0" y="188.8" font-size="10.5" text-anchor="middle" fill="#000">모즈다이브</text>
+<rect x="442.0" y="229.0" width="56.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="470.0" y="243.8" font-size="10.5" text-anchor="middle" fill="#000">티어파크</text>
+<rect x="96.9" y="274.0" width="26.2" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="110.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">99</text>
+<rect x="165.2" y="274.0" width="99.7" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="215.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">3호선 버터플라이</text>
+<rect x="346.8" y="274.0" width="86.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="390.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">잠비나이 2009</text>
+<rect x="511.8" y="274.0" width="86.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="555.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">파란노을 2021</text>
+<text x="340.0" y="320.0" font-size="9.5" text-anchor="middle" fill="#000">실선은 연재가 직접 이은 관계, 점선은 소리의 연상. 아래 줄은 팀 사이의 연결이 서술되지 않은 팀</text>
+</svg>
+<p class="src">자료: 위브 「우리의 포스트록을 찾아서」 1~15회에서 팀 사이의 이음이 서술된 관계만 그렸다. 점선은 소리의 연상이다.</p>
+</figure>
+
+## 음반 안에서 보이는 구성
+
+> [질문] 계보로 묶은 팀들은 한 장의 음반 안에서 곡을 어떤 순서와 길이로 짜는가?
+
+계보도는 팀 사이의 선후를 보여 주지만, 그 팀들의 소리가 서로 어떻게 다른지는 말해 주지 않는다. 연재가 곡 단위로 짚은 대목을 따라 속옷밴드, 할로우 잰, 로로스, 아폴로18, 프렌지, 노 리스펙트 포 뷰티, 글리터링 블랙니스, 폴(GBF)의 대표 음반을 곡의 순서와 구성의 문제로 다시 읽어 본다. 아래의 곡 평은 모두 나원영의 청취에서 나온 것이고, 이 글은 그 서술을 구성의 관점에서 정리한다.
+
+속옷밴드부터 보면, 이 팀의 구성은 다섯 명 가운데 세 명이 기타를 맡는 데서 출발한다. 조월, 박현민, 정승호의 기타 세 대가 겹겹이 쌓은 소리 위에 장윤영의 베이스와 정지완의 드럼이 무게를 얹는다.[^4] 2003년 EP 『사랑의 유람선』은 9분짜리 첫 곡 「폭우」에서 조용한 기타 노이즈를 되풀이하며 시작하고, 「My Favorite Tunnel」에 이르러서야 한 번 터진다. 필자는 이 EP의 앞부분이 다소 늘어진다고 보면서도 그 반복이 뒤에 오는 곡들의 다양한 구성을 받치는 장치라고 읽고, 마지막 곡 「It's Not Your Fault」이 첫머리의 분위기로 돌아와 음반이 수미상관의 모양을 띤다고 적는다.[^4] 2006년 1집에서는 사정이 달라진다. 테이프를 넣는 소리 다음에 곧바로 꽉 찬 서정적 연주가 나오는 「안녕」이 이 팀이 노이즈를 잔잔하게 되풀이하는 단계를 넘어섰음을 알리고, 대표곡으로 꼽히는 「멕시코행 고속열차」에서는 첫 번째 기타가 중심 리프를 되풀이하고 두 번째 기타가 노이즈를 덮은 다음 세 번째 기타가 주 멜로디로 들어온다.[^4] 기타 세 대가 각자 하는 일이 정해져 있고 들어오는 순서가 곧 곡의 전개가 되는 셈이다. 필자는 이 음반 전체가 기승전결을 따르며 「멕시코행 고속열차」가 그중 '전'에 놓이고, 마지막 곡 「Bluemoon」이 반복 리프에서 시작해 「안녕」과 「멕시코행 고속열차」의 절정으로 음반을 닫는다고 정리한다.[^4] 곡이 쌓이다 터지는 이 문법을 필자는 갓스피드 유! 블랙 엠퍼러의 「Storm」이나 20분 동안 소리를 쌓고 부수는 「Mladic」이 주는 카타르시스와 같은 방식으로 읽는다.[^4]
+
+할로우 잰은 같은 문법을 짧고 밀도 높게 줄인 쪽이다. 필자는 포스트록의 긴 호흡을 줄이고 그 안에 감정을 더 빽빽하게 넣으면 어떻게 되는가를 물은 뒤, 그 답이 스크리모만은 아니지만 하드코어 펑크 계열이 대개 짧은 곡 길이와 격정적 표현을 쓴다는 점에서 두 장르가 만난다고 쓴다.[^5] 2006년 『Rough Draft In Progress』의 첫 세 곡 「Dvaita」, 「Spotless」, 「Nachthexen」은 시작과 끝이 이어져 10분이 넘는 하나의 큰 호흡이 된다.[^5] 대표곡 「Empty」는 반복되는 드럼 비트가 끓어오르고, 보컬이 들어오며 연주 전체가 넓어지고, 인스트루멘탈 구간을 한 번 지난 뒤 코러스가 더해지고, 정점에서 트레몰로를 몰아치며 끝난다.[^5] 포스트록의 점층 구조에 스크리밍 보컬을 얹은 곡이다. 레이첼스(Rachel's)의 원곡을 다시 연주한 「Water From The Same Source」는 후반부에 거문고 소리가 낮게 들어와 음반에서 다른 곳에서는 듣기 어려운 결을 만든다.[^5] 2014년 『Day Off』는 죽음을 주제로 하루씩 번호를 단 곡들로 짜인 음반이고, 「Day 4 - Invitation Of The Wind」는 스크리모나 포스트록의 폭발 없이 기타, 효과음, 드럼 비트, 현악기만으로 5분 정도 분위기를 유지한다.[^5] 필자는 효과음의 비중이 더 큰 「Day 6 - Return To Universe」와 함께 이 음반에서 엔비와의 유사성이 서서히 떨어져 나간다고 본다.[^5]
+
+로로스는 연주 구성보다 편성에서 앞의 두 팀과 갈린다. 필자에 따르면 로로스의 포스트록은 속옷밴드나 불싸조, 프렌지처럼 기타가 중심인 쪽과 달리 건반과 기타를 중심에 두고 첼로를 더한 감성적 연주에서 출발한다.[^9] 2008년 『Pax』는 전자음 인트로에서 이어지는 「I Say」와 표제곡 「Pax」가 포스트록의 전형적인 전개를 들려주고, 「It's Raining」은 보통 7~8분인 곡을 두 파트로 쪼갠다. 파트 1은 2분 동안 분위기를 깔고 절정 직전에 끊긴 뒤 도돌이표처럼 파트 2로 돌아가며, 파트 2는 폭발이 예상되는 자리에서 예상을 비켜 간다.[^9] 「Doremi」는 주술적인 낭송과 찌그러진 기타로 동양적이고 몽환적인 곡이어서, 같은 음반 안에서 사이키델릭 록과 모던록 쪽으로도 폭이 열려 있음을 보여 준다.[^9] 2009년 『Dream(s)』는 EP로 불리지만 30분짜리 한 곡이 세 부분으로 나뉜 음반이다. 필자는 12분 동안 기타와 첼로, 건반, 드럼이 천천히 소리를 쌓는 1부, 기타 노이즈와 사이렌 같은 소리가 따뜻함을 뒤집는 2부, 건반이 돌아와 1부의 온기에 2부의 차가움을 일부 섞는 3부를 차례로 짚으면서, 이 음반이 노랫말을 버리고 오로지 구성과 서사만으로 포스트록에 접근했다고 평한다.[^9] 2014년 『W.A.N.D.Y』에서는 반대로 노랫말의 비중이 커지고, 「Undercurrent」처럼 폭발 없이 정교한 박자에 집중하는 곡이 음반 한가운데서 포스트록의 일반적 어법을 거부한다.[^9]
+
+아폴로18의 구성은 한 음반 안에서 곡마다 장르가 바뀐다는 데 있다. 2009년 데뷔 EP 『The Red Album』은 천둥소리로 시작해 9분 가까이 서정적으로 쌓이는 「Warm」 다음에 2분 남짓 질주하며 소리를 지르는 「End」를 놓는다. 필자는 앞의 두 곡이 이 팀의 두 얼굴을 미리 알리는 복선이라고 읽는다.[^11] 파도 소리로 시작하는 정규 『The Blue Album』은 43분 동안 곡들이 유기적으로 이어지고, 하드코어와 스크리모, 사이키델릭 잼 사이를 오가다가 음반 한가운데의 「Orbis」에서 포스트록의 성향을 크게 키운 다음 다시 앞의 스타일로 돌아가면서 세 가지 성향이 서로 섞인다.[^11] 2010년 『The Violet Album』은 박자를 잘게 쪼개는 매쓰 록을 들여오지만 연주곡이 네 곡뿐이어서 싱겁게 끝난다는 아쉬움이 따른다.[^11] 이 팀의 구성은 한 곡을 길게 쌓는 대신 음반 단위로 장르의 배치를 설계하는 쪽에 있고, 불싸조가 샘플링으로 한 일을 하드코어와 사이키델릭으로 한 셈이다.
+
+프렌지는 속옷밴드의 구성을 기술의 쪽으로 밀고 간 팀이다. 필자는 이 팀이 불규칙한 노이즈와 불협화음, 규칙적인 구조와 테크닉을 오가며 곡을 쌓고, 쌓은 소리를 무너뜨린 다음 다시 쌓기도 한다고 쓴다. 곡을 풀어 가는 방식은 속옷밴드의 곡 가운데 덜 앰비언트한 「멕시코행 고속열차」나 「안녕」과 가장 닮았다는 것이다.[^8] 2010년의 마지막 음반 『Nein Songs』는 「소멸하는 밤 (Part.1)」의 묵직한 드럼과 노이즈 낀 기타로 열고 「Sundance」의 밝은 노이즈로 닫혀, 음반 전체가 기승전결을 갖춘 하나의 큰 곡처럼 짜여 있다.[^8] 두 번째 곡 「Icarus」는 잔잔한 데서 천천히 절정까지 올라 모든 것을 뒤집는 정석적인 구성이고, 「Apollo 11」은 반복되는 리프로 우주를 떠도는 듯한 느낌을 만들다가 두 대의 기타가 솟구치는 연주로 이어지며, 이 곡의 첫 버전은 『빵 컴필레이션 3』에 실렸다.[^8] 필자는 심사위원이 연주 밴드는 파트별 솔로가 있어야 임팩트가 있다고 평했던 일을 들며, 프렌지는 솔로 없이도 임팩트를 내는 팀이라고 반박한다.[^8]
+
+노 리스펙트 포 뷰티는 같은 기타 중심의 계보에서 편성을 줄인 팀이다. 기타, 베이스, 드럼의 3인조로 7인조에 기타 세 대인 GBF와 달리 소리를 겹치지 않고 세 악기의 균형으로 밀도를 만든다. 필자는 베이스가 아주 묵직하면서도 기타를 잡아먹지 않고, 드럼이 기타 리프의 빈칸에 들어가 박자를 두 배로 느끼게 한다고 적는다.[^12] 『Why Perish』(2012)의 진행에서 이 팀이 다른 팀과 갈리는 점은 긴장을 터뜨리는 시점이다. 아폴로18의 「Warm」이나 로로스의 「Babel」, 해일의 「세계관」이 한 곡 안에서 반복과 변주로 긴장을 크게 터뜨린다면, 이 팀은 절정 직전에 드럼이 빠져 긴장을 유보한 다음 다시 쌓아 올린다. 「Owls On The Ground」가 절정에서 몇 초 동안 기타 리프만 낮게 남기고, 「Summit Collision」이 한 곡 안에 절정을 세 번 두며, 마지막 곡 「I Am A Shadow」가 드럼이 사라진 자리를 트레몰로 노이즈로 1분쯤 메운 뒤 완전한 소리로 돌아오는 것이 그 예다.[^12] 같은 3인조인 아폴로18이 뜨거운 연주를 한다면 이 팀은 차가운 쪽이라는 것이 필자의 비교다.[^12]
+
+GBF는 속옷밴드에서 시작한 쌓는 문법을 가장 엄밀하게 밀어붙인 팀이다. 필자는 이 팀의 포스트록이 세밀하게 짜인 구성과 구조에 집중하며 기타 연주의 진화가 한 번 더 도약했다고 쓴다.[^14] 첫 EP의 첫 곡 「0」은 7분 동안 베이스 리프로 시작해 디스토션 노이즈의 기타가 쌓이고 맑은 기타가 그 위에 얹힌 다음, 앞쪽 절반에서 소리의 공간을 만들고 다시 베이스 리프만 남는 처음으로 돌아간다.[^14] 곡마다 번호만 붙은 이 EP에서 「1」은 갓스피드 유! 블랙 엠퍼러의 『F# A# ∞』와 『Slow Riot for New Zerø Kanada』를 닮은 스산한 분위기에 소리를 하나씩 더하는 곡이다.[^14] 2014년 정규 『Untitled』는 EP의 「3」을 「3-1」, 「3-2」, 「3-3」으로 다시 짓고 「4」를 다시 녹음한다. 「3-2」는 건반의 앰비언트한 소리로 안쪽을 향하고, 「3-3」은 처음부터 빠르게 바깥으로 달리며, 두 곡은 같은 리프 계열의 멜로디를 두고 대조를 이룬다.[^14] EP의 「4」는 노이즈의 절정 뒤에 조용한 스트로크를 남겼지만 정규의 「4」는 곧바로 「5」로 이어져 여운을 자른다.[^14] 필자는 이 반복과 변주와 대비를 두고 EP로 세운 세계를 정규에서 해체하고 다시 세운 과정이라 평한다.[^14]
+
+일곱 팀을 나란히 놓으면 구성의 방식이 두 쪽으로 나뉜다. 속옷밴드와 프렌지, GBF는 악기를 하나씩 쌓아 한 번에 터뜨리는 구조를 다듬는 쪽이고, 노 리스펙트 포 뷰티는 그 터뜨리는 시점을 늦추는 변형이며, 할로우 잰과 로로스, 아폴로18은 곡의 길이와 편성, 장르를 바꿔서 같은 점층 구조를 다르게 쓰는 쪽이다. 그림 2는 이 팀들과 앞서 다룬 팀들의 소리 특징을 연재와 공식 소개가 명시한 범위에서 한 장에 모은 것이다. 표시가 없는 칸은 근거가 되는 서술이 아직 없는 자리다.
+
+<figure class="chart" id="fig-ko2">
+<figcaption><b>그림 2</b> 팀별 소리 특징의 비교</figcaption>
+<svg viewBox="0 0 680 380" role="img" aria-label="팀별 소리의 특징 비교" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<text x="194.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">기타 노이즈</text>
+<text x="282.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">전자음·신스</text>
+<text x="370.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">샘플링</text>
+<text x="458.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">하드코어·메탈</text>
+<text x="546.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">건반·현악·국악기</text>
+<text x="634.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">슈게이징</text>
+<line x1="8.0" y1="34.0" x2="672.0" y2="34.0" stroke="#000" stroke-width="1.6"/>
+<text x="8.0" y="62.0" font-size="11" text-anchor="start" fill="#000">옐로우키친</text>
+<line x1="8.0" y1="72.0" x2="672.0" y2="72.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="58.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="58.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="634.0" cy="58.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="90.0" font-size="11" text-anchor="start" fill="#000">잠</text>
+<line x1="8.0" y1="100.0" x2="672.0" y2="100.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="86.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="86.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="634.0" cy="86.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="118.0" font-size="11" text-anchor="start" fill="#000">속옷밴드</text>
+<line x1="8.0" y1="128.0" x2="672.0" y2="128.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="114.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="146.0" font-size="11" text-anchor="start" fill="#000">불싸조</text>
+<line x1="8.0" y1="156.0" x2="672.0" y2="156.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="142.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="370.0" cy="142.0" r="6" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<circle cx="634.0" cy="142.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M634.0 136.0 A6 6 0 0 0 634.0 148.0 Z" fill="#000"/>
+<text x="8.0" y="174.0" font-size="11" text-anchor="start" fill="#000">할로우 잰</text>
+<line x1="8.0" y1="184.0" x2="672.0" y2="184.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="282.0" cy="170.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M282.0 164.0 A6 6 0 0 0 282.0 176.0 Z" fill="#000"/>
+<circle cx="458.0" cy="170.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="546.0" cy="170.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M546.0 164.0 A6 6 0 0 0 546.0 176.0 Z" fill="#000"/>
+<text x="8.0" y="202.0" font-size="11" text-anchor="start" fill="#000">로로스</text>
+<line x1="8.0" y1="212.0" x2="672.0" y2="212.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="198.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="198.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M282.0 192.0 A6 6 0 0 0 282.0 204.0 Z" fill="#000"/>
+<circle cx="546.0" cy="198.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="230.0" font-size="11" text-anchor="start" fill="#000">아폴로18</text>
+<line x1="8.0" y1="240.0" x2="672.0" y2="240.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="226.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="226.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M282.0 220.0 A6 6 0 0 0 282.0 232.0 Z" fill="#000"/>
+<circle cx="458.0" cy="226.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="258.0" font-size="11" text-anchor="start" fill="#000">데이드림</text>
+<line x1="8.0" y1="268.0" x2="672.0" y2="268.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="254.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="546.0" cy="254.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="286.0" font-size="11" text-anchor="start" fill="#000">잠비나이</text>
+<line x1="8.0" y1="296.0" x2="672.0" y2="296.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="458.0" cy="282.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="546.0" cy="282.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="314.0" font-size="11" text-anchor="start" fill="#000">파란노을</text>
+<line x1="8.0" y1="324.0" x2="672.0" y2="324.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="634.0" cy="310.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="16.0" cy="348.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="28.0" y="352.0" font-size="10" text-anchor="start" fill="#000">연재나 공식 소개가 명시</text>
+<circle cx="250.0" cy="348.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M250.0 342.0 A6 6 0 0 0 250.0 354.0 Z" fill="#000"/>
+<text x="262.0" y="352.0" font-size="10" text-anchor="start" fill="#000">일부 곡이나 부분적으로 언급</text>
+</svg>
+<p class="src">자료: 위브 「우리의 포스트록을 찾아서」 1~15회, Vice(2016), KEIA(2018), Consequence(2021)에서 서술이 확인된 항목만 표시했다.</p>
+</figure>
+
 ## 바깥에서 들여온 문법
 
 > [질문] 이 팀들은 어떤 해외 음악을 기준점으로 삼았고, 기준점은 어떻게 갈렸는가?
@@ -130,6 +276,73 @@ date: 2026-12-12
 <figcaption><b>영상 2</b> 이상의날개, 「의식의흐름」(첫 정규작 『의식의 흐름』, 2016). 밴드 공식 채널(Wings of the ISANG)의 뮤직비디오. https://www.youtube.com/watch?v=sGpOqu4Pz3w</figcaption>
 </figure>
 
+그림 3은 이 글에서 다룬 팀을 공연장, 레이블, 플랫폼과 이은 것이다. 로로스와 프렌지, 데이드림이 모두 빵에서 나왔다는 점이 먼저 눈에 들어오고, 잠비나이는 국내 시상과 방송 무대를 거쳐 해외 레이블에 닿은 유일한 경로를 보여 준다. 파란노을은 밴드캠프 한 곳에만 이어진다.
+
+<figure class="chart" id="fig-ko3">
+<figcaption><b>그림 3</b> 팀과 공연장, 레이블, 플랫폼의 연결</figcaption>
+<svg viewBox="0 0 680 380" role="img" aria-label="한국 포스트록 팀과 공연장, 레이블, 플랫폼의 연결 지도" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<text x="8.0" y="18.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">공연장·레이블·플랫폼</text>
+<text x="672.0" y="18.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">팀</text>
+<line x1="235.0" y1="40.0" x2="455.0" y2="40.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="40.0" x2="455.0" y2="73.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="73.0" x2="455.0" y2="40.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="73.0" x2="455.0" y2="73.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="106.0" x2="455.0" y2="106.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="106.0" x2="455.0" y2="139.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="106.0" x2="455.0" y2="172.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="139.0" x2="455.0" y2="205.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="172.0" x2="455.0" y2="238.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="205.0" x2="455.0" y2="271.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="205.0" x2="455.0" y2="238.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="238.0" x2="455.0" y2="304.0" stroke="#FF3D00" stroke-width="1.8"/>
+<line x1="235.0" y1="271.0" x2="455.0" y2="304.0" stroke="#FF3D00" stroke-width="1.8"/>
+<line x1="235.0" y1="304.0" x2="455.0" y2="304.0" stroke="#FF3D00" stroke-width="1.8"/>
+<line x1="235.0" y1="337.0" x2="455.0" y2="337.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<rect x="8.0" y="29.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="44.0" font-size="10.5" text-anchor="start" fill="#000">스팽글(클럽)</text>
+<rect x="8.0" y="62.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="77.0" font-size="10.5" text-anchor="start" fill="#000">벌룬 앤 니들(레이블)</text>
+<rect x="8.0" y="95.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="110.0" font-size="10.5" text-anchor="start" fill="#000">빵(클럽)</text>
+<rect x="8.0" y="128.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="143.0" font-size="10.5" text-anchor="start" fill="#000">GMC 레코드(레이블)</text>
+<rect x="8.0" y="161.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="176.0" font-size="10.5" text-anchor="start" fill="#000">공중캠프(모임)</text>
+<rect x="8.0" y="194.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="209.0" font-size="10.5" text-anchor="start" fill="#000">미러볼뮤직(레이블)</text>
+<rect x="8.0" y="227.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="242.0" font-size="10.5" text-anchor="start" fill="#000">벨라 유니언(레이블)</text>
+<rect x="8.0" y="260.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="275.0" font-size="10.5" text-anchor="start" fill="#000">네이버 온스테이지</text>
+<rect x="8.0" y="293.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="308.0" font-size="10.5" text-anchor="start" fill="#000">EBS 헬로루키</text>
+<rect x="8.0" y="326.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="341.0" font-size="10.5" text-anchor="start" fill="#000">밴드캠프</text>
+<rect x="455.0" y="29.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="44.0" font-size="10.5" text-anchor="start" fill="#000">퓨어디지털사일런스</text>
+<rect x="455.0" y="62.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="77.0" font-size="10.5" text-anchor="start" fill="#000">피와꽃</text>
+<rect x="455.0" y="95.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="110.0" font-size="10.5" text-anchor="start" fill="#000">로로스</text>
+<rect x="455.0" y="128.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="143.0" font-size="10.5" text-anchor="start" fill="#000">프렌지</text>
+<rect x="455.0" y="161.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="176.0" font-size="10.5" text-anchor="start" fill="#000">데이드림</text>
+<rect x="455.0" y="194.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="209.0" font-size="10.5" text-anchor="start" fill="#000">아폴로18</text>
+<rect x="455.0" y="227.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="242.0" font-size="10.5" text-anchor="start" fill="#000">해일</text>
+<rect x="455.0" y="260.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="275.0" font-size="10.5" text-anchor="start" fill="#000">이상의날개</text>
+<rect x="455.0" y="293.0" width="215.0" height="22.0" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="463.0" y="308.0" font-size="10.5" text-anchor="start" fill="#fff" font-weight="700">잠비나이</text>
+<rect x="455.0" y="326.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="341.0" font-size="10.5" text-anchor="start" fill="#000">파란노을</text>
+<text x="340.0" y="372.0" font-size="9" text-anchor="middle" fill="#000">주황 선은 잠비나이가 국내 시상에서 해외 레이블까지 거친 경로. 스팽글과 벌룬 앤 니들은 두 팀이 그 주변에서 음반을 냈다는 서술</text>
+</svg>
+<p class="src">자료: 위브 연재 2·8·9·11회, 시사IN(2016), OSEN(2017), 공중캠프, 문화포털(2014), The Line of Best Fit(2016), Bandcamp. 스팽글과 벌룬 앤 니들은 두 팀이 그 주변에서 음반을 냈다는 서술이다.</p>
+</figure>
+
 ## 바깥으로 나간 잠비나이
 
 > [질문] 한국 포스트록은 어떤 경로로 국내 인디의 바깥에 닿았는가?
@@ -177,6 +390,96 @@ date: 2026-12-12
 | 2016 | 이상의날개 | 『의식의 흐름』 |
 | 2016 | 잠비나이 | 『A Hermitage』(벨라 유니언) |
 | 2019 | 잠비나이 | 『ONDA』 |
+
+그림 4는 지금까지 확인한 연도를 한 장에 놓은 연표다. 왼쪽 열은 음반과 팀, 오른쪽 열은 시상과 무대, 공연장이다. 2006년까지는 왼쪽 열만 채워지고, 시상 기록은 2007년의 특별상 뒤 2010년대에 몰려 있다.
+
+<figure class="chart" id="fig-ko4">
+<figcaption><b>그림 4</b> 한국 포스트록 연표, 1994~2026</figcaption>
+<svg viewBox="0 0 680 646" role="img" aria-label="1994년부터 2026년까지의 연표" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<text x="8.0" y="18.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">음반과 팀</text>
+<text x="380.0" y="18.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">시상, 무대, 공연장</text>
+<line x1="8.0" y1="26.0" x2="672.0" y2="26.0" stroke="#000" stroke-width="1.6"/>
+<line x1="338.0" y1="30.0" x2="338.0" y2="640.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 3" stroke-opacity="0.5"/>
+<text x="332.0" y="48.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">1994</text>
+<text x="380.0" y="48.0" font-size="10.5" text-anchor="start" fill="#000">빵, 이화여대 후문 근처에서 개점</text>
+<circle cx="338.0" cy="44.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="73.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">1996</text>
+<text x="8.0" y="73.0" font-size="10.5" text-anchor="start" fill="#000">옐로우키친 『Our Nation 1』(크라잉넛과 스플릿)</text>
+<circle cx="338.0" cy="69.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="98.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">1998</text>
+<text x="8.0" y="98.0" font-size="10.5" text-anchor="start" fill="#000">옐로우키친 『Mushroom, Echoway, Kleidose』</text>
+<circle cx="338.0" cy="94.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="123.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2000</text>
+<text x="8.0" y="123.0" font-size="10.5" text-anchor="start" fill="#000">잠 『낮잠』</text>
+<circle cx="338.0" cy="119.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="148.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2004</text>
+<text x="8.0" y="148.0" font-size="10.5" text-anchor="start" fill="#000">잠 『거울놀이』</text>
+<text x="380.0" y="148.0" font-size="10.5" text-anchor="start" fill="#000">빵, 홍대 앞으로 이전</text>
+<circle cx="338.0" cy="144.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="173.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2005</text>
+<text x="8.0" y="173.0" font-size="10.5" text-anchor="start" fill="#000">불싸조 『Furious Five』</text>
+<circle cx="338.0" cy="169.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="198.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2006</text>
+<text x="8.0" y="198.0" font-size="10.5" text-anchor="start" fill="#000">속옷밴드 1집, 불싸조 2집, 할로우 잰 1집</text>
+<circle cx="338.0" cy="194.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="223.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2007</text>
+<text x="380.0" y="223.0" font-size="10.5" text-anchor="start" fill="#000">『빵 컴필레이션 3』, 한국대중음악상 특별상</text>
+<circle cx="338.0" cy="219.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="248.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2008</text>
+<text x="8.0" y="248.0" font-size="10.5" text-anchor="start" fill="#000">로로스 『Pax』</text>
+<circle cx="338.0" cy="244.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="273.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2009</text>
+<text x="8.0" y="273.0" font-size="10.5" text-anchor="start" fill="#000">아폴로18 데뷔 EP, 잠비나이 결성</text>
+<circle cx="338.0" cy="269.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="298.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2011</text>
+<text x="8.0" y="298.0" font-size="10.5" text-anchor="start" fill="#000">이상의날개 결성</text>
+<text x="380.0" y="298.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이, EBS 헬로루키 심사위원특별상</text>
+<circle cx="338.0" cy="294.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="323.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2012</text>
+<text x="8.0" y="323.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이 『차연』</text>
+<circle cx="338.0" cy="319.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="348.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2013</text>
+<text x="380.0" y="348.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이, 최우수 재즈/크로스오버</text>
+<circle cx="338.0" cy="344.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="373.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2014</text>
+<text x="8.0" y="373.0" font-size="10.5" text-anchor="start" fill="#000">GBF 『Untitled』</text>
+<text x="380.0" y="373.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이, SXSW</text>
+<circle cx="338.0" cy="369.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="398.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2015</text>
+<text x="8.0" y="398.0" font-size="10.5" text-anchor="start" fill="#000">해일 『세계관』</text>
+<text x="380.0" y="398.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이, 선정위원회 특별상</text>
+<circle cx="338.0" cy="394.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="423.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2016</text>
+<text x="8.0" y="423.0" font-size="10.5" text-anchor="start" fill="#000">이상의날개 1집, 불싸조 4집, 『A Hermitage』</text>
+<circle cx="338.0" cy="419.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="448.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2017</text>
+<text x="380.0" y="448.0" font-size="10.5" text-anchor="start" fill="#000">이상의날개, 최우수 모던록 음반</text>
+<circle cx="338.0" cy="444.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="473.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2018</text>
+<text x="380.0" y="473.0" font-size="10.5" text-anchor="start" fill="#000">평창 폐막식 잠비나이</text>
+<circle cx="338.0" cy="469.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="498.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2019</text>
+<text x="8.0" y="498.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이 『ONDA』</text>
+<circle cx="338.0" cy="494.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="523.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2020</text>
+<text x="380.0" y="523.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이 록 2관왕, 명월관 폐업(9월)</text>
+<circle cx="338.0" cy="519.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="548.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2021</text>
+<text x="8.0" y="548.0" font-size="10.5" text-anchor="start" fill="#000">파란노을 『To See the Next Part of the Dream』</text>
+<circle cx="338.0" cy="544.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="573.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2022</text>
+<text x="380.0" y="573.0" font-size="10.5" text-anchor="start" fill="#000">이상의날개, 모던록 음반 2회째</text>
+<circle cx="338.0" cy="569.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="598.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2023</text>
+<text x="380.0" y="598.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이, 최우수 록 노래</text>
+<circle cx="338.0" cy="594.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="623.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2026</text>
+<text x="8.0" y="623.0" font-size="10.5" text-anchor="start" fill="#000">잠비나이 『적벽』(2월)</text>
+<text x="380.0" y="623.0" font-size="10.5" text-anchor="start" fill="#000">홍대 라이브클럽 점검·입장문(11월)</text>
+<circle cx="338.0" cy="619.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+</svg>
+<p class="src">자료: 본문 각주에 밝힌 출처. 연도는 각 출처에 적힌 것만 썼다.</p>
+</figure>
 
 ## 2020년 이후의 팀들
 
@@ -290,6 +593,152 @@ The third album, *Banquo: Looks Like Rain Tonight / First Murderer: Accept Your 
 
 Bulssajo's place in the lineage has two layers. One is a place of method. In part fifteen the author sorts the matter this way. Yellow Kitchen's electronics and Bulssajo's sampling are cases in which the senior post-rock acts drew other genres in from outside rock, and later it became more common for acts such as Apollo 18, Mozdive and Romantica to draw other genres in from inside rock.[^13] The other is a place on the guitar line. The series writes that post-rock guitar playing began with Underwear Band (and Jo Wol), passed through Bulssajo and reached Frenzy, and that Glittering Blackness, Pole (GBF) carried this line forward and made it leap once more.[^14] Mozdive, the author says, followed the line of Bulssajo and Apollo 18 and grafted rough, edgy punk onto it, unlike the refined post-rock that runs from Underwear Band through Frenzy to No Respect for Beauty.[^15] Without Bulssajo this lineage would read as a single guitar story running from Underwear Band to GBF, and the side road toward sampling and garage would disappear from view.
 
+Drawing only the relations the series links directly gives Figure 1. Bulssajo sits where the guitar branch meets the mixture branch, and Jambinai and Parannoul, whose links to other Korean acts are not described, are set apart in the bottom row.
+
+<figure class="chart" id="fig-en1">
+<figcaption><b>Figure 1</b> Lineage among Korean post-rock acts</figcaption>
+<svg viewBox="0 0 680 330" role="img" aria-label="Lineage among Korean post-rock acts: electronics, guitar and mixture branches" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<line x1="60.0" y1="50.0" x2="670.0" y2="50.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="42.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">Electronics</text>
+<line x1="60.0" y1="120.0" x2="670.0" y2="120.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="112.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">Guitar</text>
+<line x1="60.0" y1="205.0" x2="670.0" y2="205.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="197.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">Mixture</text>
+<line x1="60.0" y1="285.0" x2="670.0" y2="285.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 4" stroke-opacity="0.35"/>
+<text x="6.0" y="277.0" font-size="10.5" text-anchor="start" fill="#000" font-weight="700">Apart</text>
+<line x1="115.0" y1="61.0" x2="255.0" y2="109.0" stroke="#000" stroke-width="1.6"/>
+<line x1="190.5" y1="120.0" x2="190.1" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="319.9" y1="120.0" x2="328.4" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="421.6" y1="120.0" x2="439.5" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="520.5" y1="120.0" x2="563.6" y2="120.0" stroke="#000" stroke-width="1.6"/>
+<line x1="255.0" y1="109.0" x2="335.0" y2="95.0" stroke="#000" stroke-width="1.6"/>
+<text x="303.0" y="105.0" font-size="9.5" text-anchor="start" fill="#000">member Park Hyun-min</text>
+<line x1="179.9" y1="50.0" x2="441.2" y2="50.0" stroke="#000" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="310.5" y="44.0" font-size="9.5" text-anchor="middle" fill="#000">recalls in sound</text>
+<line x1="290.0" y1="201.0" x2="470.0" y2="196.0" stroke="#000" stroke-width="1.6"/>
+<line x1="290.0" y1="223.0" x2="470.0" y2="229.0" stroke="#000" stroke-width="1.6"/>
+<line x1="375.0" y1="131.0" x2="470.0" y2="174.0" stroke="#000" stroke-width="1.6"/>
+<line x1="123.1" y1="285.0" x2="159.3" y2="285.0" stroke="#000" stroke-width="1.6"/>
+<text x="141.2" y="279.0" font-size="9.5" text-anchor="middle" fill="#000">Sung Ki-wan</text>
+<rect x="50.1" y="39.0" width="129.7" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="115.0" y="53.8" font-size="10.5" text-anchor="middle" fill="#000">Yellow Kitchen 1996</text>
+<rect x="441.2" y="39.0" width="117.5" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="500.0" y="53.8" font-size="10.5" text-anchor="middle" fill="#000">Swimmingdoll 2010</text>
+<rect x="291.5" y="73.0" width="87.1" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="335.0" y="87.8" font-size="10.5" text-anchor="middle" fill="#000">Ninaian 2010</text>
+<rect x="109.5" y="109.0" width="81.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="150.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">Zzzaam 2000</text>
+<rect x="190.1" y="109.0" width="129.7" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="255.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">Underwear Band 2003</text>
+<rect x="328.4" y="109.0" width="93.2" height="22.0" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="375.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="700">Bulssajo 2005</text>
+<rect x="439.5" y="109.0" width="81.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="480.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">Frenzy 2002</text>
+<rect x="563.6" y="109.0" width="62.7" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="595.0" y="123.8" font-size="10.5" text-anchor="middle" fill="#000">GBF 2010</text>
+<rect x="240.4" y="201.0" width="99.3" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="290.0" y="215.8" font-size="10.5" text-anchor="middle" fill="#000">Apollo 18 2009</text>
+<rect x="441.7" y="174.0" width="56.6" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="470.0" y="188.8" font-size="10.5" text-anchor="middle" fill="#000">Mozdive</text>
+<rect x="438.6" y="229.0" width="62.7" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="470.0" y="243.8" font-size="10.5" text-anchor="middle" fill="#000">Tierpark</text>
+<rect x="96.9" y="274.0" width="26.2" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="110.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">99</text>
+<rect x="159.3" y="274.0" width="111.4" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="215.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">Line 3 Butterfly</text>
+<rect x="343.4" y="274.0" width="93.2" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="390.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">Jambinai 2009</text>
+<rect x="505.4" y="274.0" width="99.3" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="555.0" y="288.8" font-size="10.5" text-anchor="middle" fill="#000">Parannoul 2021</text>
+<text x="340.0" y="320.0" font-size="9.5" text-anchor="middle" fill="#000">Solid lines: links stated by the series. Dashed: resemblance in sound. Bottom row: acts with no stated link</text>
+</svg>
+<p class="src">Source: only relations described in parts 1–15 of Weiv's "Looking for Our Post-Rock." Dashed lines show resemblance in sound.</p>
+</figure>
+
+## Inside the records: how the acts build a song
+
+> [Question] Within a single record, in what order and at what length do the acts in this lineage lay out their songs?
+
+The lineage chart shows who came before whom but not how the sound differs. Following the passages where the series goes song by song, this chapter rereads the representative records of Underwear Band, Hollow Jan, Loro's, Apollo 18, Frenzy, No Respect for Beauty and Glittering Blackness, Pole (GBF) as questions of track order and construction. Every judgment on a song below comes from Na Won-young's listening, and this essay only rearranges it from the viewpoint of construction.
+
+Start with Underwear Band, whose construction begins with three of its five members playing guitar. The guitars of Jo Wol, Park Hyun-min and Jeong Seung-ho pile up layers, and Jang Yun-young's bass and Jeong Ji-wan's drums add weight.[^4] The 2003 EP *Love Cruise* opens with the nine-minute "Downpour," repeating quiet guitar noise, and bursts only once, in "My Favorite Tunnel." The author finds the first half of this EP somewhat slack but reads the repetition as a device that supports the varied construction of the later songs, and notes that the last song, "It's Not Your Fault," returns to the mood of the opening so that the record has a ring shape.[^4] On the 2006 first album things change. After the sound of a tape being inserted, "Hello" goes straight into full, lyrical playing and announces that the band has moved past quietly repeating noise, and in the signature song "Express Train to Mexico" the first guitar repeats a central riff, the second covers it with noise, and the third enters with the main melody.[^4] Each of the three guitars has a fixed job, and the order of entry becomes the development of the song. The author sums up the record as following the four-part rise-and-fall pattern, with "Express Train to Mexico" in the third position, and with the last song, "Bluemoon," starting from a repeated riff and closing on the lyrical peaks of "Hello" and "Express Train to Mexico."[^4] This grammar of piling up and bursting is read in the same way as the catharsis of Godspeed You! Black Emperor's "Storm" and of "Mladic," which stacks and breaks sound for twenty minutes.[^4]
+
+Hollow Jan shortens the same grammar and packs it tighter. The author asks what happens if post-rock's long breath is cut short and emotion is packed in more densely, and answers that screamo is not the only possible result but that hardcore punk subgenres usually have short songs and intense expression, which is where the two genres meet.[^5] The first three songs of *Rough Draft In Progress* (2006), "Dvaita," "Spotless" and "Nachthexen," are joined at their ends into a single large breath of more than ten minutes.[^5] The signature song "Empty" starts with a repeated drum beat that boils up, widens the whole playing when the vocal enters, passes an instrumental break, adds a chorus, and ends in a flood of tremolo at the peak.[^5] It is a song that puts a screaming vocal on post-rock's gradual build. "Water From The Same Source," a reworking of a Rachel's original, brings in a low geomungo late in the song and gives the record a texture hard to find elsewhere on it.[^5] *Day Off* (2014) is a record about death built from songs numbered by day, and "Day 4 - Invitation Of The Wind" keeps its mood for about five minutes with only guitar, effects, drum beat and strings, without any screamo or post-rock eruption.[^5] The author sees the resemblance to Envy gradually falling away on this record, together with "Day 6 - Return To Universe," which gives still more space to effects.[^5]
+
+Loro's differs from the two earlier acts less in construction than in instrumentation. According to the author, Loro's post-rock starts from emotional playing with keyboards and guitar at the center and a cello added, unlike the guitar-centered post-rock of Underwear Band, Bulssajo and Frenzy.[^9] On *Pax* (2008), "I Say," which follows an electronic intro, and the title song "Pax" play out the typical development of post-rock, while "It's Raining" splits a song that would normally run seven or eight minutes into two parts. Part one sets the mood for two minutes and cuts off just before its peak, going back like a repeat sign into part two, which sidesteps the burst the listener expects.[^9] "Doremi" is an oriental, dreamlike song with incantatory recitation and warped guitar, showing within the same record that the range opens toward psychedelic rock and modern rock.[^9] *Dream(s)* (2009) is called an EP but is one thirty-minute piece divided into three parts. The author goes through part one, in which guitar, cello, keyboards and drums slowly build sound for twelve minutes, part two, in which guitar noise and siren-like sounds overturn the warmth, and part three, in which the keyboards return and mix part two's coldness partly into part one's warmth, and judges that the record approaches post-rock through construction and narrative alone, giving up lyrics.[^9] On *W.A.N.D.Y* (2014), by contrast, lyrics weigh more, and songs like "Undercurrent," which concentrate on precise rhythm without any burst, refuse post-rock's usual idiom at the middle of the record.[^9]
+
+Apollo 18 builds by changing genre from song to song within one record. The 2009 debut EP *The Red Album* opens with thunder and places "Warm," which builds lyrically for nearly nine minutes, before "End," which races for just over two minutes with shouted vocals. The author reads these two songs as foreshadowing the band's two faces.[^11] The full-length *The Blue Album*, which begins with the sound of waves, joins its songs organically for 43 minutes, moves among hardcore, screamo and psychedelic jam, raises its post-rock side sharply at "Orbis" in the middle, and returns to the earlier styles so that the three tendencies mix.[^11] *The Violet Album* (2010) brings in math rock that chops the beat finely, but with only four real songs it ends rather thinly, which the author finds disappointing.[^11] The band's construction lies in designing the arrangement of genres across a record instead of building one song for a long time, and it did with hardcore and psychedelia what Bulssajo did with sampling.
+
+Frenzy pushed Underwear Band's construction toward technique. The author writes that the band builds songs by moving between irregular noise and dissonance on one side and regular structure and technique on the other, and sometimes brings the built sound down and builds it again. Its way of unfolding a song is closest to the less ambient songs of Underwear Band, "Express Train to Mexico" and "Hello."[^8] The last record, *Nein Songs* (2010), opens with the heavy drums and noisy guitar of "Vanishing Night (Part.1)" and closes with the bright noise of "Sundance," so that the whole record is shaped like one large piece with its own rise and fall.[^8] The second song, "Icarus," is an orthodox build from a calm place up to a peak that overturns everything, while "Apollo 11" makes a feeling of drifting in space with a repeated riff and then moves on to playing in which two guitars soar, and the first version of this song was on *Bbang Compilation 3*.[^8] Recalling a judge's remark that an instrumental band needs a solo for each part to have impact, the author replies that Frenzy gives impact without solos.[^8]
+
+No Respect for Beauty cut down the instrumentation in the same guitar-centered lineage. It is a three-piece of guitar, bass and drums, and unlike GBF, a seven-piece with three guitars, it makes density from the balance of three instruments rather than from layering. The author writes that the bass is very heavy but never swallows the guitar, and that the drums slip into the gaps of the guitar riffs so that the beat is felt twice over.[^12] What sets this band apart on *Why Perish* (2012) is the timing of the release of tension. If Apollo 18's "Warm," Loro's "Babel" and Hail's "Worldview" release tension greatly within one song through repetition and variation, this band holds the tension back by dropping the drums just before a peak and then builds it again. "Owls On The Ground" leaves only a quiet guitar riff for a few seconds at its peak, "Summit Collision" places three peaks in one song, and the last song, "I Am A Shadow," fills the space where the drums disappeared with tremolo noise for about a minute before the full sound returns.[^12] The author's comparison is that Apollo 18, also a trio, plays hot, while this band plays cold.[^12]
+
+GBF pushed the piling-up grammar that began with Underwear Band the most rigorously. The author writes that the band's post-rock concentrates on finely woven construction and structure, and that the evolution of post-rock guitar playing made another leap.[^14] The first song of the first EP, "0," starts with a bass riff for seven minutes, adds guitars with distortion noise and lays a clearer guitar over them, makes the space of the sound in its front half, and then returns to the beginning, where only the bass riff remains.[^14] On this EP, where songs carry only numbers, "1" adds sound one piece at a time in a bleak mood resembling Godspeed You! Black Emperor's *F# A# ∞* and *Slow Riot for New Zerø Kanada*.[^14] The 2014 full-length *Untitled* rebuilds the EP's "3" as "3-1," "3-2" and "3-3" and re-records "4." "3-2" turns inward with ambient keyboard sound, "3-3" runs outward at speed from the start, and the two contrast on melodies of the same riff family.[^14] The EP's "4" left a quiet stroke after its peak of noise, but the full-length's "4" runs straight into "5" and cuts off the afterglow.[^14] The author calls this repetition, variation and contrast a process of dismantling and rebuilding the world the EP had set up.[^14]
+
+Put seven acts side by side and the ways of construction divide in two. Underwear Band, Frenzy and GBF refine a structure that adds instruments one at a time and bursts once, No Respect for Beauty is a variant that delays the burst, and Hollow Jan, Loro's and Apollo 18 use the same build in a different way by changing the length, the instrumentation and the genre of the song. Figure 2 gathers the sound features of these acts and the earlier ones, within what the series and the official profiles state. A blank cell is a place where no supporting statement exists yet.
+
+<figure class="chart" id="fig-en2">
+<figcaption><b>Figure 2</b> Comparison of sound features by act</figcaption>
+<svg viewBox="0 0 680 380" role="img" aria-label="Comparison of sound features by act" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<text x="194.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">Guitar noise</text>
+<text x="282.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">Electronics</text>
+<text x="370.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">Sampling</text>
+<text x="458.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">Hardcore, metal</text>
+<text x="546.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">Keys, strings, gugak</text>
+<text x="634.0" y="22.0" font-size="10" text-anchor="middle" fill="#000" font-weight="700">Shoegaze</text>
+<line x1="8.0" y1="34.0" x2="672.0" y2="34.0" stroke="#000" stroke-width="1.6"/>
+<text x="8.0" y="62.0" font-size="11" text-anchor="start" fill="#000">Yellow Kitchen</text>
+<line x1="8.0" y1="72.0" x2="672.0" y2="72.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="58.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="58.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="634.0" cy="58.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="90.0" font-size="11" text-anchor="start" fill="#000">Zzzaam</text>
+<line x1="8.0" y1="100.0" x2="672.0" y2="100.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="86.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="86.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="634.0" cy="86.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="118.0" font-size="11" text-anchor="start" fill="#000">Underwear Band</text>
+<line x1="8.0" y1="128.0" x2="672.0" y2="128.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="114.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="146.0" font-size="11" text-anchor="start" fill="#000">Bulssajo</text>
+<line x1="8.0" y1="156.0" x2="672.0" y2="156.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="142.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="370.0" cy="142.0" r="6" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<circle cx="634.0" cy="142.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M634.0 136.0 A6 6 0 0 0 634.0 148.0 Z" fill="#000"/>
+<text x="8.0" y="174.0" font-size="11" text-anchor="start" fill="#000">Hollow Jan</text>
+<line x1="8.0" y1="184.0" x2="672.0" y2="184.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="282.0" cy="170.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M282.0 164.0 A6 6 0 0 0 282.0 176.0 Z" fill="#000"/>
+<circle cx="458.0" cy="170.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="546.0" cy="170.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M546.0 164.0 A6 6 0 0 0 546.0 176.0 Z" fill="#000"/>
+<text x="8.0" y="202.0" font-size="11" text-anchor="start" fill="#000">Loro&#x27;s</text>
+<line x1="8.0" y1="212.0" x2="672.0" y2="212.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="198.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="198.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M282.0 192.0 A6 6 0 0 0 282.0 204.0 Z" fill="#000"/>
+<circle cx="546.0" cy="198.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="230.0" font-size="11" text-anchor="start" fill="#000">Apollo 18</text>
+<line x1="8.0" y1="240.0" x2="672.0" y2="240.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="226.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="282.0" cy="226.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M282.0 220.0 A6 6 0 0 0 282.0 232.0 Z" fill="#000"/>
+<circle cx="458.0" cy="226.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="258.0" font-size="11" text-anchor="start" fill="#000">Daydream</text>
+<line x1="8.0" y1="268.0" x2="672.0" y2="268.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="194.0" cy="254.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="546.0" cy="254.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="286.0" font-size="11" text-anchor="start" fill="#000">Jambinai</text>
+<line x1="8.0" y1="296.0" x2="672.0" y2="296.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="458.0" cy="282.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="546.0" cy="282.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="8.0" y="314.0" font-size="11" text-anchor="start" fill="#000">Parannoul</text>
+<line x1="8.0" y1="324.0" x2="672.0" y2="324.0" stroke="#000" stroke-width="0.6" stroke-opacity="0.25"/>
+<circle cx="634.0" cy="310.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<circle cx="16.0" cy="348.0" r="6" fill="#000" stroke="#000" stroke-width="1.4"/>
+<text x="28.0" y="352.0" font-size="10" text-anchor="start" fill="#000">Stated by the series or official profile</text>
+<circle cx="250.0" cy="348.0" r="6" fill="#fff" stroke="#000" stroke-width="1.4"/><path d="M250.0 342.0 A6 6 0 0 0 250.0 354.0 Z" fill="#000"/>
+<text x="262.0" y="352.0" font-size="10" text-anchor="start" fill="#000">Mentioned for some tracks or in part</text>
+</svg>
+<p class="src">Source: only features stated in Weiv's "Looking for Our Post-Rock" parts 1–15, Vice (2016), KEIA (2018) and Consequence (2021) are marked.</p>
+</figure>
+
 ## Grammar brought in from outside
 
 > [Question] Which overseas music did these bands take as reference points, and how did the reference points divide?
@@ -345,6 +794,73 @@ Wings of the ISANG is a four-piece Moon Jeong-min formed in 2011, and it release
 <figcaption><b>Video 2</b> Wings of the ISANG, "Stream of Consciousness" (first full-length *Stream of Consciousness*, 2016). Music video on the band's official channel. https://www.youtube.com/watch?v=sGpOqu4Pz3w</figcaption>
 </figure>
 
+Figure 3 links the acts in this essay to venues, labels and platforms. That Loro's, Frenzy and Daydream all came out of Bbang stands out first, and Jambinai shows the only route that went from domestic prizes and broadcast stages to an overseas label. Parannoul connects to Bandcamp alone.
+
+<figure class="chart" id="fig-en3">
+<figcaption><b>Figure 3</b> Links between acts, venues, labels and platforms</figcaption>
+<svg viewBox="0 0 680 380" role="img" aria-label="Map linking Korean post-rock acts to venues, labels and platforms" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<text x="8.0" y="18.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">Venues, labels, platforms</text>
+<text x="672.0" y="18.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">Acts</text>
+<line x1="235.0" y1="40.0" x2="455.0" y2="40.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="40.0" x2="455.0" y2="73.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="73.0" x2="455.0" y2="40.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="73.0" x2="455.0" y2="73.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="106.0" x2="455.0" y2="106.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="106.0" x2="455.0" y2="139.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="106.0" x2="455.0" y2="172.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="139.0" x2="455.0" y2="205.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="172.0" x2="455.0" y2="238.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="205.0" x2="455.0" y2="271.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="205.0" x2="455.0" y2="238.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<line x1="235.0" y1="238.0" x2="455.0" y2="304.0" stroke="#FF3D00" stroke-width="1.8"/>
+<line x1="235.0" y1="271.0" x2="455.0" y2="304.0" stroke="#FF3D00" stroke-width="1.8"/>
+<line x1="235.0" y1="304.0" x2="455.0" y2="304.0" stroke="#FF3D00" stroke-width="1.8"/>
+<line x1="235.0" y1="337.0" x2="455.0" y2="337.0" stroke="#000" stroke-width="1.2" stroke-opacity="0.8"/>
+<rect x="8.0" y="29.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="44.0" font-size="10.5" text-anchor="start" fill="#000">Spangle (club)</text>
+<rect x="8.0" y="62.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="77.0" font-size="10.5" text-anchor="start" fill="#000">Balloon &amp; Needle (label)</text>
+<rect x="8.0" y="95.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="110.0" font-size="10.5" text-anchor="start" fill="#000">Bbang (club)</text>
+<rect x="8.0" y="128.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="143.0" font-size="10.5" text-anchor="start" fill="#000">GMC Records (label)</text>
+<rect x="8.0" y="161.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="176.0" font-size="10.5" text-anchor="start" fill="#000">Kuchu-Camp (fan group)</text>
+<rect x="8.0" y="194.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="209.0" font-size="10.5" text-anchor="start" fill="#000">Mirrorball Music (label)</text>
+<rect x="8.0" y="227.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="242.0" font-size="10.5" text-anchor="start" fill="#000">Bella Union (label)</text>
+<rect x="8.0" y="260.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="275.0" font-size="10.5" text-anchor="start" fill="#000">Naver Onstage</text>
+<rect x="8.0" y="293.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="308.0" font-size="10.5" text-anchor="start" fill="#000">EBS Hello Rookie</text>
+<rect x="8.0" y="326.0" width="227.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="16.0" y="341.0" font-size="10.5" text-anchor="start" fill="#000">Bandcamp</text>
+<rect x="455.0" y="29.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="44.0" font-size="10.5" text-anchor="start" fill="#000">Pure Digital Silence</text>
+<rect x="455.0" y="62.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="77.0" font-size="10.5" text-anchor="start" fill="#000">Pi-wa-kkot</text>
+<rect x="455.0" y="95.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="110.0" font-size="10.5" text-anchor="start" fill="#000">Loro&#x27;s</text>
+<rect x="455.0" y="128.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="143.0" font-size="10.5" text-anchor="start" fill="#000">Frenzy</text>
+<rect x="455.0" y="161.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="176.0" font-size="10.5" text-anchor="start" fill="#000">Daydream</text>
+<rect x="455.0" y="194.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="209.0" font-size="10.5" text-anchor="start" fill="#000">Apollo 18</text>
+<rect x="455.0" y="227.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="242.0" font-size="10.5" text-anchor="start" fill="#000">Hail</text>
+<rect x="455.0" y="260.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="275.0" font-size="10.5" text-anchor="start" fill="#000">Wings of the ISANG</text>
+<rect x="455.0" y="293.0" width="215.0" height="22.0" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="463.0" y="308.0" font-size="10.5" text-anchor="start" fill="#fff" font-weight="700">Jambinai</text>
+<rect x="455.0" y="326.0" width="215.0" height="22.0" fill="#fff" stroke="#000" stroke-width="1.4"/>
+<text x="463.0" y="341.0" font-size="10.5" text-anchor="start" fill="#000">Parannoul</text>
+<text x="340.0" y="372.0" font-size="9" text-anchor="middle" fill="#000">Orange lines: Jambinai&#x27;s route from domestic prizes to an overseas label. Spangle and Balloon &amp; Needle: both acts released records around them</text>
+</svg>
+<p class="src">Source: Weiv parts 2, 8, 9, 11; Sisa IN (2016); OSEN (2017); Kuchu-Camp; Culture Portal (2014); The Line of Best Fit (2016); Bandcamp. Spangle and Balloon & Needle are described as places around which two acts released records.</p>
+</figure>
+
 ## Jambinai goes outside
 
 > [Question] By what route did Korean post-rock reach beyond domestic indie?
@@ -392,6 +908,96 @@ Jambinai's career took a different route from the earlier generations. If Yellow
 | 2016 | Wings of the ISANG | *Stream of Consciousness* |
 | 2016 | Jambinai | *A Hermitage* (Bella Union) |
 | 2019 | Jambinai | *ONDA* |
+
+Figure 4 puts the years confirmed so far on one sheet. The left column holds records and acts, the right awards, stages and venues. Up to 2006 only the left column is filled, and award records crowd into the 2010s after the special prize of 2007.
+
+<figure class="chart" id="fig-en4">
+<figcaption><b>Figure 4</b> Timeline of Korean post-rock, 1994–2026</figcaption>
+<svg viewBox="0 0 680 646" role="img" aria-label="Timeline, 1994 to 2026" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<text x="8.0" y="18.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">Records and acts</text>
+<text x="380.0" y="18.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">Awards, stages, venues</text>
+<line x1="8.0" y1="26.0" x2="672.0" y2="26.0" stroke="#000" stroke-width="1.6"/>
+<line x1="338.0" y1="30.0" x2="338.0" y2="640.0" stroke="#000" stroke-width="0.8" stroke-dasharray="2 3" stroke-opacity="0.5"/>
+<text x="332.0" y="48.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">1994</text>
+<text x="380.0" y="48.0" font-size="10.5" text-anchor="start" fill="#000">Club Bbang opens near Ewha back gate</text>
+<circle cx="338.0" cy="44.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="73.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">1996</text>
+<text x="8.0" y="73.0" font-size="10.5" text-anchor="start" fill="#000">Yellow Kitchen, Our Nation 1 (split with Crying Nut)</text>
+<circle cx="338.0" cy="69.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="98.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">1998</text>
+<text x="8.0" y="98.0" font-size="10.5" text-anchor="start" fill="#000">Yellow Kitchen, Mushroom, Echoway, Kleidose</text>
+<circle cx="338.0" cy="94.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="123.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2000</text>
+<text x="8.0" y="123.0" font-size="10.5" text-anchor="start" fill="#000">Zzzaam, Nap</text>
+<circle cx="338.0" cy="119.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="148.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2004</text>
+<text x="8.0" y="148.0" font-size="10.5" text-anchor="start" fill="#000">Zzzaam, Mirror Play</text>
+<text x="380.0" y="148.0" font-size="10.5" text-anchor="start" fill="#000">Bbang moves to Hongdae</text>
+<circle cx="338.0" cy="144.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="173.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2005</text>
+<text x="8.0" y="173.0" font-size="10.5" text-anchor="start" fill="#000">Bulssajo, Furious Five</text>
+<circle cx="338.0" cy="169.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="198.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2006</text>
+<text x="8.0" y="198.0" font-size="10.5" text-anchor="start" fill="#000">Underwear Band, Bulssajo, Hollow Jan debuts</text>
+<circle cx="338.0" cy="194.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="223.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2007</text>
+<text x="380.0" y="223.0" font-size="10.5" text-anchor="start" fill="#000">Bbang Compilation 3; KMA special prize</text>
+<circle cx="338.0" cy="219.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="248.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2008</text>
+<text x="8.0" y="248.0" font-size="10.5" text-anchor="start" fill="#000">Loro&#x27;s, Pax</text>
+<circle cx="338.0" cy="244.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="273.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2009</text>
+<text x="8.0" y="273.0" font-size="10.5" text-anchor="start" fill="#000">Apollo 18 debut EP; Jambinai forms</text>
+<circle cx="338.0" cy="269.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="298.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2011</text>
+<text x="8.0" y="298.0" font-size="10.5" text-anchor="start" fill="#000">Wings of the ISANG forms</text>
+<text x="380.0" y="298.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, EBS Hello Rookie special prize</text>
+<circle cx="338.0" cy="294.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="323.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2012</text>
+<text x="8.0" y="323.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, Differance</text>
+<circle cx="338.0" cy="319.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="348.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2013</text>
+<text x="380.0" y="348.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, Best Jazz/Crossover</text>
+<circle cx="338.0" cy="344.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="373.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2014</text>
+<text x="8.0" y="373.0" font-size="10.5" text-anchor="start" fill="#000">GBF, Untitled</text>
+<text x="380.0" y="373.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai at SXSW</text>
+<circle cx="338.0" cy="369.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="398.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2015</text>
+<text x="8.0" y="398.0" font-size="10.5" text-anchor="start" fill="#000">Hail, Worldview</text>
+<text x="380.0" y="398.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, Selection Committee Special Award</text>
+<circle cx="338.0" cy="394.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="423.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2016</text>
+<text x="8.0" y="423.0" font-size="10.5" text-anchor="start" fill="#000">Wings 1st album; Bulssajo 4th; A Hermitage</text>
+<circle cx="338.0" cy="419.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="448.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2017</text>
+<text x="380.0" y="448.0" font-size="10.5" text-anchor="start" fill="#000">Wings, Best Modern Rock Album</text>
+<circle cx="338.0" cy="444.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="473.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2018</text>
+<text x="380.0" y="473.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai at Pyeongchang closing</text>
+<circle cx="338.0" cy="469.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="498.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2019</text>
+<text x="8.0" y="498.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, ONDA</text>
+<circle cx="338.0" cy="494.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="523.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2020</text>
+<text x="380.0" y="523.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai wins two rock prizes; MWG closes (Sept)</text>
+<circle cx="338.0" cy="519.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="548.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2021</text>
+<text x="8.0" y="548.0" font-size="10.5" text-anchor="start" fill="#000">Parannoul, To See the Next Part of the Dream</text>
+<circle cx="338.0" cy="544.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="573.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2022</text>
+<text x="380.0" y="573.0" font-size="10.5" text-anchor="start" fill="#000">Wings, second modern rock prize</text>
+<circle cx="338.0" cy="569.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="598.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2023</text>
+<text x="380.0" y="598.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, Best Rock Song</text>
+<circle cx="338.0" cy="594.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+<text x="332.0" y="623.0" font-size="11" text-anchor="end" fill="#FF3D00" font-weight="700">2026</text>
+<text x="8.0" y="623.0" font-size="10.5" text-anchor="start" fill="#000">Jambinai, Red Cliff (Feb)</text>
+<text x="380.0" y="623.0" font-size="10.5" text-anchor="start" fill="#000">Hongdae live-club inspections, joint statement (Nov)</text>
+<circle cx="338.0" cy="619.0" r="3" fill="#FF3D00" stroke="#FF3D00" stroke-width="1.4"/>
+</svg>
+<p class="src">Source: the references cited in the text. Years are those given in each source.</p>
+</figure>
 
 ## Teams since 2020
 
