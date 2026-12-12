@@ -803,6 +803,16 @@ def main():
                 dst = os.path.join(ROOT, 'issues', iss['num'], 'files', rel)
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy(os.path.join(root, f), dst)
+    # old article URLs after articles move between issues (content/redirects.json: {"01/slug": "02/slug"})
+    try: RED = json.load(open(os.path.join(ROOT, 'content', 'redirects.json'), encoding='utf-8'))
+    except Exception: RED = {}
+    live = set(pages)
+    for old, new in RED.items():
+        if f'issues/{new}/index.html' in live and f'issues/{old}/index.html' not in live:
+            u = f'{SITE}issues/{new}/'
+            pages[f'issues/{old}/index.html'] = (f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>.webwobble</title>'
+                f'<link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url={u}"><meta name="robots" content="noindex">'
+                f'<script>location.replace({json.dumps(u)}+location.hash)</script></head><body><p><a href="{u}">{u}</a></p></body></html>')
     for p, s in pages.items(): write(p, s.replace('@@CANON@@', SITE + (p[:-10] if p.endswith('index.html') else p)))
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     for f in ('favicon.svg', 'favicon_32.png', 'favicon_192.png'): shutil.copy(os.path.join(HERE, 'logo', f), os.path.join(ROOT, 'mag', 'img', f))
