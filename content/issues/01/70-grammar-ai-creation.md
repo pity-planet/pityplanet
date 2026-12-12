@@ -829,7 +829,7 @@ date: 2026-12-12
 
 이 경로를 일반 이론으로 옮기면 두 가지 설명이 있다. 하워드 베커는 『예술 세계』에서 예술을 여러 사람이 협력해 만드는 활동으로 보고, 관습이 그 협력을 가능하게 하는 대신 혁신을 어렵게 만든다고 설명한다.[^71] 비평가와 유통 담당자, 관객이 같은 약속을 공유해야 작품이 돌아가기 때문이다. 폴 디마지오와 월터 파월은 불확실한 환경에서 조직들이 성공한 조직을 따라 하며 서로 닮아 간다고 논했다.[^72] 샤프트식 연출이 다른 제작사와 팬 영상으로 퍼진 과정은 이 설명과 맞아떨어진다. 다만 두 설명은 문법이 규범이 되는 방향만 알려 줄 뿐 규범이 얼마나 단단한지는 분야마다 다르다. 영화에서는 스튜디오 분업과 제작 관행이 규범을 떠받쳤기 때문에 보드웰과 스테이저, 톰프슨이 1917년부터 1960년까지의 할리우드 스타일을 하나의 규범 체계로 분석할 수 있었다.[^73] 문학은 사정이 다르다. 공통의 제작 체계가 없으므로 부르디외는 작가들이 장 안의 자리를 두고 겨루는 과정에서 새 형식이 인정받는다고 보았다.[^74] 이렇게 규범이 굳으면 창작은 둘로 갈린다. 보든의 구분을 빌리면 문법을 바꾸는 창작은 규칙이 정한 공간 자체를 바꾸는 변형적 창의성에 해당하고, 관습이 된 문법 안에서 하는 작업은 그 공간을 탐색하는 창의성에 가깝다.[^75]
 
-종합하면 성공한 문법은 이름이 붙고, 제도가 받아들이고, 모방의 비용이 내려가는 순서로 관습이 된다. 마지막 단계에서 문법은 겉으로 드러나는 요소의 목록으로 줄어들기 쉽다. 이 점이 다음 장의 문제와 이어진다. 생성형 AI는 목록으로 줄어든 문법을 가장 빠르게 학습한다.
+종합하면 성공한 문법은 이름이 붙고, 제도가 받아들이고, 모방의 비용이 내려가는 순서로 관습이 된다. 마지막 단계에서 문법은 겉으로 드러나는 요소의 목록으로 줄어들기 쉽다. 목록으로 줄어든 문법을 가장 빠르게 학습하는 쪽이 생성형 AI이므로 이 점은 다음 장의 문제와 곧바로 이어진다.
 
 ## Ⅸ. 생성형 AI 시대의 창작 문법
 
@@ -963,7 +963,7 @@ AI 시대의 창작은 기술적 생산과 인간의 판단이 어떤 관계를 
 
 AI 시대의 새로운 창작자도 마찬가지다. AI를 활용했다는 사실보다 AI로 기존 매체의 표현 가능성을 어떻게 바꾸었는지가 중요하다.
 
-마지막 장은 이 기준과 한계를 묶어 결론을 낸다.
+마지막 장은 이 기준에 이 글의 한계를 더해 연구 질문에 대한 답을 적는다.
 
 
 ## Ⅺ. 결론과 한계
@@ -1905,7 +1905,7 @@ In architecture, the work of Le Corbusier and other European modernists was boun
 
 Two general accounts help here. In Art Worlds, Howard Becker treats art as an activity made by many people in cooperation, and explains that conventions make the cooperation possible while making innovation harder.[^71] A work circulates only when critics, distributors and audiences share the same understandings. Paul DiMaggio and Walter Powell argued that under uncertainty organizations copy successful ones and come to resemble each other.[^72] The way SHAFT-style direction spread to other studios and to fan videos fits that account. Yet both accounts say only in which direction a grammar becomes a norm, and how firm the norm gets differs by field. In film, studio division of labour and production routines held the norms up, which is why Bordwell, Staiger and Thompson could analyse Hollywood style from 1917 to 1960 as one system of norms.[^73] Literature is different. With no common production system, Bourdieu, analysing the literary field, held that new forms win recognition as writers compete for positions in the field.[^74] Once norms harden, creation splits in two. In Boden's terms, creation that changes a grammar is transformational creativity, which alters the space the rules define, and work inside a grammar that has become convention is closer to exploratory creativity, which searches that space.[^75]
 
-Put together, a successful grammar becomes convention in a sequence: it is named, the institution accepts it, and the cost of imitation falls. At the last step a grammar tends to shrink to a list of visible elements. That connects to the problem of the next chapter, because generative AI learns a grammar fastest once it has shrunk to a list.
+Put together, a successful grammar becomes convention in a sequence: it is named, the institution accepts it, and the cost of imitation falls. At the last step a grammar tends to shrink to a list of visible elements. Because generative AI learns a grammar fastest once it has shrunk to a list, this point leads straight into the problem of the next chapter.
 
 ## IX. Creative Grammar in the Age of Generative AI
 
@@ -2039,7 +2039,7 @@ Webtoons turned the condition of the digital environment, the vertical scroll, i
 
 The same holds for new creators of the age of AI. What matters is not the fact that they used AI but how, through AI, they changed the expressive possibilities of an existing medium.
 
-The last chapter ties these criteria and the limits of this essay into a conclusion.
+The last chapter adds the limits of this essay to these criteria and writes out the answer to the research question.
 
 
 ## XI. Conclusion and Limits
