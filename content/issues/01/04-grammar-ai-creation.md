@@ -265,7 +265,7 @@ date: 2026-12-12
 
 #### 2. 데이비드 호크니
 
-영국의 데이비드 호크니(David Hockney)는 사진과 회화의 관계를 실험한 작가다.
+영국의 데이비드 호크니(David Hockney)는 사진과 회화의 관계를 실험한 작가다. 호크니는 이 사진 콜라주를 ‘조이너(joiner)’라 불렀고, 《Pearblossom Highway》를 르네상스 일점 투시에 대한 파노라마식 공격이라고 설명했다.<sup>[72]</sup>
 
 그의 사진 콜라주 작업은 여러 장의 사진을 이어 붙여 하나의 장면을 구성한다. 사진은 일반적으로 한순간의 시점을 고정하지만, 여러 장의 사진을 결합하면 시간과 시점이 중첩된 이미지가 만들어진다.
 
@@ -438,7 +438,7 @@ date: 2026-12-12
 
 #### 1. 피나 바우슈
 
-독일의 안무가 피나 바우슈(Pina Bausch)는 현대무용의 문법을 크게 변화시킨 인물이다.
+독일의 안무가 피나 바우슈(Pina Bausch)는 현대무용의 문법을 크게 변화시킨 인물이다. 바우슈는 사람들이 어떻게 움직이는지보다 무엇이 그들을 움직이게 하는지에 관심이 있다고 말한 것으로 널리 인용된다.<sup>[60]</sup>
 
 그녀의 탄츠테아터(Tanztheater)는 춤과 연극의 경계를 허문다. 무용수는 아름다운 동작을 수행하는 신체에 머물지 않는다. 말하고, 걷고, 넘어지고, 반복하고, 서로를 바라보는 행위가 안무의 일부가 된다.
 
@@ -446,13 +446,13 @@ date: 2026-12-12
 
 #### 2. 프랑스의 지젤 비엔
 
-프랑스의 연출가이자 안무가 지젤 비엔(Gisèle Vienne)은 인형과 실제 배우, 조명과 음악을 결합해 현실과 허구의 경계를 흔드는 작품을 만든다.
+프랑스의 연출가이자 안무가 지젤 비엔(Gisèle Vienne)은 인형과 실제 배우, 조명과 음악을 결합해 현실과 허구의 경계를 흔드는 작품을 만든다. 비엔은 철학을 공부한 뒤 국립고등인형극학교에서 배웠고, 작가 데니스 쿠퍼와 자주 작업한다.<sup>[61]</sup>
 
 그의 작업에서 인형은 단순한 소품이 아니다. 인간의 신체와 비슷하지만 인간이 아닌 존재로서 관객의 시선을 불안하게 만든다. 실제 배우의 움직임과 인형의 정지된 자세가 결합하면서 무대는 현실적인 시간과 비현실적인 시간이 공존하는 공간이 된다.
 
 #### 3. 일본의 오카다 도시키
 
-일본의 연출가 오카다 도시키(岡田利規)는 극단 첼핏슈(Chelfitsch)에서 독자적인 연극 언어를 키웠다.
+일본의 연출가 오카다 도시키(岡田利規)는 극단 첼핏슈(Chelfitsch)에서 독자적인 연극 언어를 키웠다. 오카다는 2001년부터 젊은 세대의 느슨한 구어를 ‘슈퍼 리얼 일본어’라 부르며 대사에 썼고, 말과 몸짓을 일부러 어긋나게 한다.<sup>[62]</sup>
 
 그의 작품에서는 인물의 말과 신체 움직임이 자연스럽게 일치하지 않는다. 대사는 일상적인 말투로 이어지지만 몸은 어색하게 움직이거나 반복적인 동작을 수행한다. 이 불일치는 인물이 말로 표현하지 못하는 감정과 사회적 관계를 드러낸다.
 
@@ -460,15 +460,15 @@ date: 2026-12-12
 
 #### 4. 한국의 정금형
 
-한국의 퍼포먼스 아티스트 정금형은 신체와 사물, 기계의 관계를 탐구한다. 그는 인형과 기계 장치, 일상적인 물건을 사용해 신체의 욕망과 통제, 인간과 비인간의 경계를 다룬다.
+한국의 퍼포먼스 아티스트 정금형은 신체와 사물, 기계의 관계를 탐구한다. 그는 인형과 기계 장치, 일상적인 물건을 사용해 신체의 욕망과 통제, 인간과 비인간의 경계를 다룬다. 2022년 베네치아 비엔날레에서는 알루미늄 프로파일과 직류 모터로 만든 로봇 조각과 영상 《토이 프로토타입》을 선보였고, 자신의 퍼포먼스를 기계와의 ‘듀엣’이라 부른다.<sup>[63]</sup>
 
 그의 작업에서 신체는 단순한 표현 도구가 아니다. 사물과 관계를 맺고, 사물 때문에 움직임이 제한되거나 넓어지는 존재다. 관객은 인간의 몸이 얼마나 독립적인지, 신체의 행동이 외부의 사물과 환경에 얼마나 의존하는지 질문하게 된다.
 
-자하 쿠(Jaha Koo)는 연극과 영상, 음악, 기술을 결합해 한국의 역사와 사회적 기억을 다룬다. 그의 작업에서는 실제 인물의 목소리와 영상, 전자 장치가 무대 위에서 서로 다른 시간의 층위를 만든다.
+자하 쿠(Jaha Koo)는 연극과 영상, 음악, 기술을 결합해 한국의 역사와 사회적 기억을 다룬다. 그의 작업에서는 실제 인물의 목소리와 영상, 전자 장치가 무대 위에서 서로 다른 시간의 층위를 만든다. 《쿠쿠(Cuckoo)》(2017년 초연)에서는 개조한 전기밥솥이 무대 위 연기자로 나와 지난 20년의 한국 현대사를 이야기한다.<sup>[64]</sup>
 
 #### 5. 영미권의 신체와 기술
 
-영국의 안무가 웨인 맥그리거(Wayne McGregor)는 움직임과 인지과학, 기술을 결합한 작업을 지속해 왔다. 그는 신체의 움직임을 고정된 안무의 반복으로만 보지 않고, 새로운 움직임을 생성하는 시스템으로 탐구한다.
+영국의 안무가 웨인 맥그리거(Wayne McGregor)는 움직임과 인지과학, 기술을 결합한 작업을 지속해 왔다. 그는 신체의 움직임을 고정된 안무의 반복으로만 보지 않고, 새로운 움직임을 생성하는 시스템으로 탐구한다. 2019년 구글 아츠 앤드 컬처 랩과 만든 《Living Archive》는 25년치 영상 기록을 학습한 도구가 무용수에게 다음 동작을 제안하는 실험이었고, 이 도구는 2024년 《Autobiography》에도 쓰였다.<sup>[65]</sup>
 
 이러한 작업은 공연예술이 인간의 신체만을 표현 수단으로 삼는다는 전통적인 생각을 확장한다. 기술은 무용수의 움직임을 기록하고 분석하며, 새로운 움직임의 가능성을 제안하는 요소가 된다.
 
@@ -487,7 +487,7 @@ date: 2026-12-12
 
 #### 1. 세르게이 에이젠슈테인
 
-세르게이 에이젠슈테인(Sergei Eisenstein)은 몽타주 이론에서 영화의 의미가 개별 장면 자체가 아니라 장면 사이의 충돌에서 발생한다고 보았다.
+세르게이 에이젠슈테인(Sergei Eisenstein)은 몽타주 이론에서 영화의 의미가 개별 장면 자체가 아니라 장면 사이의 충돌에서 발생한다고 보았다. 이 생각은 논문 모음 『영화 형식』(Film Form, 1949년 영어판)에 정리되어 있다.<sup>[56]</sup>
 
 그의 몽타주 이론에서 편집은 단순히 장면을 연결하는 기술이 아니다. 서로 다른 이미지가 충돌하면서 새로운 의미가 만들어지는 과정이다.
 
@@ -501,7 +501,7 @@ date: 2026-12-12
 
 #### 2. 장뤽 고다르
 
-프랑스 누벨바그의 대표적인 감독 장뤽 고다르(Jean-Luc Godard)는 영화의 연속성과 자연스러운 편집에 의문을 제기했다.
+프랑스 누벨바그의 대표적인 감독 장뤽 고다르(Jean-Luc Godard)는 영화의 연속성과 자연스러운 편집에 의문을 제기했다. 고다르가 연속 편집에서 왜 벗어났는지는 연구자마다 설명이 갈린다.<sup>[57]</sup>
 
 《네 멋대로 해라(À bout de souffle)》(1960)의 점프컷은 장면의 연속성을 의도적으로 끊는다. 인물의 움직임과 시간의 흐름이 매끄럽게 연결되지 않으면서 관객은 영화가 현실을 자연스럽게 재현한다는 믿음을 다시 생각하게 된다.
 
@@ -509,7 +509,7 @@ date: 2026-12-12
 
 #### 3. 일본의 사토시 곤
 
-일본의 애니메이션 감독 사토시 곤(今敏)은 현실과 환상, 기억과 현재를 편집의 방식으로 연결한 작가다.
+일본의 애니메이션 감독 사토시 곤(今敏)은 현실과 환상, 기억과 현재를 편집의 방식으로 연결한 작가다. 곤은 2008년 인터뷰에서 자기 영화가 꿈과 현실이 섞이는 자리에 놓여 있다고 말했고, 같은 방식을 되풀이하면 중복이 될까 봐 《도쿄 갓파더스》에서는 다른 종류의 이야기를 택했다고 밝혔다.<sup>[58]</sup>
 
 《퍼펙트 블루》에서는 현실과 환상, 촬영된 영상과 실제 사건의 경계가 계속 흔들린다. 장면과 장면이 자연스럽게 이어지는 것처럼 보이지만, 어느 순간 관객은 자신이 보고 있는 것이 현실인지 영상 속 장면인지 확신할 수 없게 된다.
 
@@ -529,7 +529,7 @@ date: 2026-12-12
 
 #### 5. 한국의 홍상수
 
-홍상수 감독의 영화는 제한된 공간과 인물, 일상적인 대화, 반복되는 상황으로 관계의 미묘한 변화를 다룬다.
+홍상수 감독의 영화는 제한된 공간과 인물, 일상적인 대화, 반복되는 상황으로 관계의 미묘한 변화를 다룬다. 홍상수는 인터뷰에서 인물의 말과 행동은 늘 대본에 있고, 강한 의도에서 출발하면 이미 본 것을 되풀이하게 되므로 현장에서 주어진 것을 보고 반응한다고 말했다.<sup>[59]</sup>
 
 그의 영화에서 비슷한 상황은 반복되지만 완전히 동일하게 재현되지는 않는다. 인물의 말과 행동, 술자리와 산책, 우연한 만남이 조금씩 달라지면서 관객은 인물의 감정과 관계를 새롭게 해석하게 된다.
 
@@ -565,7 +565,7 @@ date: 2026-12-12
 
 #### 2. 모리스 베나윤
 
-프랑스의 미디어 아티스트 모리스 베나윤(Maurice Benayoun)은 가상현실과 인터랙티브 설치로 관객의 행동이 작품의 구성 요소가 되는 방식을 실험했다.
+프랑스의 미디어 아티스트 모리스 베나윤(Maurice Benayoun)은 가상현실과 인터랙티브 설치로 관객의 행동이 작품의 구성 요소가 되는 방식을 실험했다. 이 작품은 장바티스트 바리에르의 음악과 함께 몰입형 CAVE 설치로 만들어졌고, 촬영한 부분은 화면에서 지워져 검은 실루엣으로 바뀐다. 1998년 아르스 일렉트로니카 인터랙티브 아트 부문에서 골든 니카를 받았다.<sup>[67]</sup>
 
 《World Skin》(1997)은 전쟁 사진과 가상공간, 관객의 촬영 행위를 결합한 작품이다. 관객은 가상공간 안에서 사진을 찍을 수 있지만, 사진을 촬영하는 행위는 이미지의 일부를 사라지게 하는 결과를 가져온다.
 
@@ -573,7 +573,7 @@ date: 2026-12-12
 
 #### 3. 일본의 다이토 마나베
 
-일본의 미디어 아티스트 다이토 마나베(Daito Manabe)는 신체와 전자신호, 알고리즘, 영상기술을 결합한다.
+일본의 미디어 아티스트 다이토 마나베(Daito Manabe)는 신체와 전자신호, 알고리즘, 영상기술을 결합한다. 2008년의 《Electric Stimulus to Face》는 음악에 맞춰 얼굴 근육에 전기 자극을 보내는 작업이다.<sup>[66]</sup>
 
 그의 작업은 얼굴 근육의 움직임과 전기신호를 시각적·음향적 결과로 변환하거나, 신체의 움직임을 디지털 시스템과 연결한다.
 
@@ -597,7 +597,7 @@ date: 2026-12-12
 
 #### 6. 영미권의 로런 리 매카시
 
-미국의 작가 로런 리 매카시(Lauren Lee McCarthy)는 감시와 자동화, 인간관계의 기술적 매개를 탐구한다.
+미국의 작가 로런 리 매카시(Lauren Lee McCarthy)는 감시와 자동화, 인간관계의 기술적 매개를 탐구한다. 《LAUREN》(2017년~)에서는 참가자의 집에 설치한 카메라와 마이크, 스위치를 통해 작가가 사람 스마트홈 비서가 되어 원격으로 생활을 돌본다.<sup>[68]</sup>
 
 그의 작업은 일상적인 관계와 행동이 기술로 기록되고 관리되는 상황을 다룬다. 관객은 작품을 경험하면서 자신이 기술을 사용하는 주체인지, 기술에 관찰되는 대상인지 질문하게 된다.
 
@@ -626,7 +626,7 @@ date: 2026-12-12
 
 #### 1. 윌 아이스너
 
-미국의 만화가 윌 아이스너(Will Eisner)는 만화를 ‘순차예술(Sequential Art)’로 설명했다.
+미국의 만화가 윌 아이스너(Will Eisner)는 만화를 ‘순차예술(Sequential Art)’로 설명했다. ‘순차예술’이라는 말은 1985년 책 『Comics and Sequential Art』에서 나왔고, 아이스너는 칸을 연속된 동작의 한 토막을 붙잡는 장치로 보았다.<sup>[69]</sup>
 
 그는 만화가 그림을 나열하는 방식이 아니라 이미지와 이미지 사이의 관계로 시간과 사건을 전한다고 보았다. 독자는 한 칸에서 다음 칸으로 이동하면서 생략된 시간과 움직임을 상상한다.
 
@@ -634,7 +634,7 @@ date: 2026-12-12
 
 #### 2. 크리스 웨어
 
-미국의 만화가 크리스 웨어(Chris Ware)는 페이지의 구성과 반복적인 도형, 시간의 분절을 활용해 독특한 그래픽 서사를 만든다.
+미국의 만화가 크리스 웨어(Chris Ware)는 페이지의 구성과 반복적인 도형, 시간의 분절을 활용해 독특한 그래픽 서사를 만든다. 웨어는 한 쪽을 만드는 데 대개 40시간쯤 걸린다고 말했고, 『Building Stories』는 읽는 순서가 정해지지 않은 낱권들이 든 상자 책이다.<sup>[71]</sup>
 
 그의 작품에서 페이지는 이야기를 담는 그릇이 아니다. 독자가 시선을 이동하고 정보를 연결하는 하나의 구조다. 작은 칸과 반복되는 이미지, 서로 다른 시간의 층위가 결합하면서 독자는 페이지를 읽는 동시에 해석하게 된다.
 
@@ -648,7 +648,7 @@ date: 2026-12-12
 
 #### 4. 프랑스의 루이스 트롱댕과 우바포
 
-프랑스 만화가 루이스 트롱댕(Lewis Trondheim)은 만화의 규칙을 실험하는 집단 우바포(OuBaPo, Ouvroir de Bande Dessinée Potentielle)의 활동과도 연결된다.
+프랑스 만화가 루이스 트롱댕(Lewis Trondheim)은 만화의 규칙을 실험하는 집단 우바포(OuBaPo, Ouvroir de Bande Dessinée Potentielle)의 활동과도 연결된다. 우바포는 1992년 11월 출범해 L'Association을 통해 책을 냈고, 1997년 첫 선집 《OuPus》를 펴냈다.<sup>[70]</sup>
 
 우바포는 문학의 형식 실험 집단 울리포(OuLiPo)의 영향을 받아 만화의 형식적 제약과 규칙을 실험했다. 특정한 칸의 배열이나 반복 규칙, 이미지의 제한을 설정하고 그 안에서 새로운 만화적 가능성을 탐색했다.
 
@@ -696,7 +696,7 @@ date: 2026-12-12
 
 #### 2. 코지마 히데오
 
-코지마 히데오(Hideo Kojima)는 게임의 서사와 시스템, 영화적 연출을 결합해 온 창작자다.
+코지마 히데오(Hideo Kojima)는 게임의 서사와 시스템, 영화적 연출을 결합해 온 창작자다. 코지마는 《데스 스트랜딩》을 출시 전 ‘소셜 스트랜드 시스템’ 또는 ‘스트랜드 게임’이라 불렀지만, 나중에는 새 장르를 만들려는 것은 아니라고 말하기도 했다.<sup>[73]</sup>
 
 《메탈 기어》 시리즈는 잠입이라는 규칙으로 전투 중심의 액션게임과 다른 경험을 내놓았다. 이용자는 적을 제거하는 대신 적의 시선을 피하고 공간을 통과해야 한다.
 
@@ -722,7 +722,7 @@ date: 2026-12-12
 
 #### 5. 영미권의 인디게임
 
-미국의 게임 개발자 토비 폭스(Toby Fox)는 《언더테일(Undertale)》에서 전투와 대화, 선택의 관계를 새롭게 구성했다.
+미국의 게임 개발자 토비 폭스(Toby Fox)는 《언더테일(Undertale)》에서 전투와 대화, 선택의 관계를 새롭게 구성했다. 폭스는 출시 전 인터뷰에서 적을 죽이느냐 마느냐의 선택이 계속 의미를 가질 것이라고 말했다.<sup>[74]</sup>
 
 게임의 규칙은 플레이어가 적을 물리치는 방식만 제공하지 않는다. 적과 대화하거나 공격하지 않는 선택도 가능하다. 게임은 플레이어의 행동을 기억하고, 그 행동을 서사의 일부로 반영한다.
 
@@ -941,7 +941,7 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 
 이 글은 열 가지 예술 영역을 비교하는 연구 에세이이고, 작가와 작품 설명은 다음 범위에서 확인했다. 베네치아 비엔날레 일본관과 일본국제교류기금 자료(모리 유코), 프리츠커상과 아이치 트리엔날레 공식 작가 소개(야마모토 리켄, 류자쿤, 권병준), 테이트 자료(부르주아), 이노의 음반 해설문, 인디펜던트 게임 페스티벌 시상 발표(소미, 제니 샤), 칸 영화제 공식 소개(허가영, 세스페데스, 박찬욱), 프랑스 문화부와 국립도서관 자료(셰페르, 쇠페르, 퇴프퍼), 신보 아키유키의 인터뷰 재수록분이다. 작가 인터뷰는 권오상과 홀리 허든, 구단 리에도 확인해 본문에 반영했다. 확인 과정에서 레드캔들게임즈가 한국이 아닌 대만의 개발사라는 점을 바로잡았고 모리 유코의 작업 설명을 고쳤다.
 
-다음 사례는 1차 자료를 직접 대조하지 못했다. 에이젠슈테인, 고다르, 사토시 곤, 홍상수, 피나 바우슈, 지젤 비엔, 오카다 도시키, 정금형, 자하 쿠, 웨인 맥그리거, 마나베 다이토, 로런 리 매카시, 윌 아이스너, 크리스 웨어, 마쓰모토 타이요, 우바포, 틸리 월든, 프롬소프트웨어, 코지마 히데오, 토비 폭스와 문학·회화 부분의 작가들(호크니, 니시무라 유, 정유진, 이시 우드, 파두주티미, 우엘벡, 에두아르 루이, 김보영, 배수아, 황정은)은 널리 알려진 작품에 대한 설명에 기대고 있고, 기관 자료나 보도 하나 정도를 근거로 삼은 곳도 있다. 정유진은 작가 본인의 소개글이 유일한 근거다. 이 작가들의 서술은 작품 해석이므로, 인용문과 연도 같은 사실관계가 필요한 독자는 참고문헌의 원자료로 확인하기 바란다. 열 가지 예술의 번호는 시대와 자료에 따라 다르며, 이 글은 프랑스 문화부와 도서관 자료에 나오는 분류를 따랐다.
+이번 대조에서 인터뷰, 공식 소개, 작가 본인의 발언이나 기관 해설을 찾아 각주로 단 사례는 에이젠슈테인, 고다르, 사토시 곤, 홍상수, 피나 바우슈, 지젤 비엔, 오카다 도시키, 정금형, 자하 쿠, 웨인 맥그리거, 다이토 마나베, 로런 리 매카시, 모리스 베나윤, 윌 아이스너, 크리스 웨어, 우바포, 코지마 히데오, 토비 폭스, 호크니다. 에이젠슈테인의 『영화 형식』과 아이스너의 책은 본문 해석을 원문 쪽수로 대조하지 못하고 서지만 밝혔다. 다음 사례는 작가 본인의 글이나 공식 해설을 끝내 찾지 못했다. 마쓰모토 타이요, 틸리 월든, 프롬소프트웨어(미야자키 히데타카의 인터뷰는 2차 보도로만 확인), 니시무라 유, 정유진(작가 본인의 소개글이 유일한 근거), 이시 우드, 파두주티미, 우엘벡, 에두아르 루이, 김보영, 배수아, 황정은이다. 이 작가들의 서술은 널리 알려진 작품에 대한 해석이므로 인용문과 연도가 필요한 독자는 참고문헌의 원자료로 확인하기 바란다. 열 가지 예술의 번호는 시대와 자료에 따라 다르며, 이 글은 프랑스 문화부와 도서관 자료에 나오는 분류를 따랐다.
 
 신진 작가는 2025년과 2026년에 비엔날레, 영화제, 문학상, 독립게임 시상 등 기관의 소개 자료에 오른 작가로 골랐다. 이들의 문법 변화는 소개 자료의 설명에 기대고 있어서 작품 단위의 분석은 아니다.
 
@@ -1010,6 +1010,25 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 - The Japan Times, 「Akutagawa Prize winner Rie Kudan says about 5% of her novel quotes ChatGPT」, 2024년 1월 19일 보도. 구단 리에의 수상 기자회견 발언.
 - Anne Lacaton, Jean-Philippe Vassal, Frédéric Druot, Christophe Hutin, 「Transformation of 530 dwellings, Grand Parc Bordeaux」 프로젝트 설명(ArchDaily 게재). 개조 사업의 규모와 거주자 조건.
 - Red Candle Games, 《Nine Sols》 보도자료(Game Developer 게재). 개발사의 ‘타오펑크’ 설명.
+- Sergei Eisenstein, 『Film Form: Essays in Film Theory』, ed. Jay Leyda, New York: Harcourt, 1949. 몽타주 이론의 영어판 논문 모음.
+- Richard Raskin, 「The Art of Film Editing」, P.O.V. 6, Aarhus University. 고다르의 불연속 편집 동기를 둘러싼 가설들.
+- Anime News Network, 「Satoshi Kon」 인터뷰, 2008년 8월 21일. 곤의 영화 작업 방식에 관한 발언.
+- MUBI Notebook, 「An Interview with Hong Sang-soo」. 홍상수의 작업 방식에 관한 발언.
+- Praemium Imperiale, 「Pina Bausch」 수상자 소개 및 탄츠테아터 관련 해설. 바우슈의 작업 관점.
+- Holland Festival, 「Gisèle Vienne」 작가 소개. 비엔의 학력과 작업.
+- Tokyo Art Beat, 「Instructing Audiences: A Theater Text Like a Pill」, 2010년 2월 20일. 오카다 도시키 인터뷰.
+- La Biennale di Venezia, 「Geumhyung Jeong」, 제59회 국제미술전, 2022. 《Toy Prototype》 설명.
+- Walker Art Center, 「Program Notes for Jaha Koo: Cuckoo」. 《쿠쿠》의 구성과 배경.
+- Studio Wayne McGregor, 「Living Archive: An AI Performance Experiment」, 2019. 도구와 공연 설명.
+- CTM Festival Archive, 「Daito Manabe」. 《Electric Stimulus to Face》 설명.
+- Ars Electronica Archive, 「World Skin」, 1998년 프리 아르스 일렉트로니카. 베나윤과 바리에르의 작품 설명.
+- Lauren Lee McCarthy, 「LAUREN」, Google Arts & Culture 게재 작가 설명. 프로젝트의 구성.
+- Will Eisner, 『Comics and Sequential Art』, Poorhouse Press, 1985. ‘순차예술’ 개념의 출처.
+- 「Oubapo」, Ouvroir de Bande Dessinée Potentielle 항목 및 프랑스어 자료(pierrefeuilleciseaux.com). 우바포의 창립과 선집.
+- Chris Ware, Art21 인터뷰, 그리고 Smithsonian Magazine, 「Designing Lives and Building Stories, Chris Ware's Comic Book Epic」. 웨어의 작업 방식과 『Building Stories』의 구성.
+- David Hockney의 조이너 작업 자료, Edward Tufte, 「Space-time joiner photographs」 게재 작가 발언. 《Pearblossom Highway》 설명.
+- GamesRadar, 「Death Stranding is going to be part of a new genre of gaming called strand games, according to Kojima」, 그리고 Gamereactor 인터뷰. 코지마의 발언.
+- The Escapist, 「Undertale Dev: Every Monster Should Feel Like an Individual」. 토비 폭스 인터뷰.
 
 === en
 ## I. Introduction
@@ -1262,7 +1281,7 @@ Cézanne's visual experiments became an important opening toward Cubism. As the 
 
 #### 2. David Hockney
 
-The British artist David Hockney experimented with the relation between photography and painting.
+The British artist David Hockney experimented with the relation between photography and painting. Hockney called these photo collages “joiners” and described *Pearblossom Highway* as a panoramic assault on Renaissance one-point perspective.<sup>[72]</sup>
 
 His photo-collage work builds a single scene by joining many photographs. A photograph ordinarily fixes the viewpoint of one moment, but combining many creates an image in which time and viewpoint overlap.
 
@@ -1434,7 +1453,7 @@ The grammar of performance varies with how movement and speech, the relation of 
 
 #### 1. Pina Bausch
 
-The German choreographer Pina Bausch greatly changed the grammar of contemporary dance.
+The German choreographer Pina Bausch greatly changed the grammar of contemporary dance. Bausch is widely quoted as saying she was less interested in how people move than in what moves them.<sup>[60]</sup>
 
 Her Tanztheater breaks down the border between dance and theatre. A dancer does not stay a body performing beautiful movement. Speaking, walking, falling, repeating and looking at one another become part of the choreography.
 
@@ -1442,13 +1461,13 @@ In Bausch's work repetition is not a mere reproduction of movement. The longer t
 
 #### 2. Gisèle Vienne in France
 
-The French director and choreographer Gisèle Vienne makes works that shake the border between reality and fiction by combining puppets, live performers, lighting and music.
+The French director and choreographer Gisèle Vienne makes works that shake the border between reality and fiction by combining puppets, live performers, lighting and music. Vienne studied philosophy and then trained at the national puppetry school, and often works with the writer Dennis Cooper.<sup>[61]</sup>
 
 In her work the puppet is not a mere prop. As a being that resembles a human body but is not human, it unsettles the viewer's gaze. As the movement of live performers combines with the frozen postures of puppets, the stage becomes a space where real time and unreal time coexist.
 
 #### 3. Toshiki Okada in Japan
 
-The Japanese director Toshiki Okada (岡田利規) developed a theatrical language of his own through the company Chelfitsch.
+The Japanese director Toshiki Okada (岡田利規) developed a theatrical language of his own through the company Chelfitsch. From 2001 Okada used the loose colloquial speech of young people, which he called “super-real Japanese”, and deliberately lets speech and gesture drift apart.<sup>[62]</sup>
 
 In his work, characters' words and bodily movements do not coincide naturally. Lines run in everyday speech, but the body moves awkwardly or performs repetitive actions. This mismatch reveals feelings and social relations that characters cannot put into words.
 
@@ -1456,15 +1475,15 @@ Okada's grammar dismantles the rule of traditional stage acting that matches spe
 
 #### 4. Geumhyung Jeong in Korea
 
-The Korean performance artist Geumhyung Jeong explores the relation among body, objects and machines. Using puppets, mechanical devices and everyday objects, she deals with the desire and control of the body and the boundary between human and non-human.
+The Korean performance artist Geumhyung Jeong explores the relation among body, objects and machines. Using puppets, mechanical devices and everyday objects, she deals with the desire and control of the body and the boundary between human and non-human. At the 2022 Venice Biennale she showed *Toy Prototype*, robotic sculptures built from aluminium profiles and DC motors with video, and she calls her performances “duets” with machines.<sup>[63]</sup>
 
 In her work the body is not a mere tool of expression. It is a being that enters into relations with objects and whose movement is limited or extended by them. Viewers are led to ask how independent the human body is, and how far the body's action depends on outside objects and environment.
 
-Jaha Koo combines theatre, video, music and technology to deal with Korean history and social memory. In his work real people's voices, video and electronic devices make layers of different times on the stage.
+Jaha Koo combines theatre, video, music and technology to deal with Korean history and social memory. In his work real people's voices, video and electronic devices make layers of different times on the stage. In *Cuckoo* (premiered 2017) a hacked rice cooker acts on stage and tells the last twenty years of Korean history.<sup>[64]</sup>
 
 #### 5. Body and technology in the English-speaking world
 
-The British choreographer Wayne McGregor has kept up work that combines movement, cognitive science and technology. He explores the movement of the body not only as the repetition of fixed choreography but as a system that generates new movement.
+The British choreographer Wayne McGregor has kept up work that combines movement, cognitive science and technology. He explores the movement of the body not only as the repetition of fixed choreography but as a system that generates new movement. *Living Archive*, made in 2019 with Google Arts & Culture Lab, was an experiment in which a tool trained on 25 years of video suggests the next movement to dancers, and the tool was used again in *Autobiography* in 2024.<sup>[65]</sup>
 
 Such work widens the traditional idea that the performing arts use only the human body as a means of expression. Technology becomes an element that records and analyses a dancer's movement and suggests possibilities for new movement.
 
@@ -1483,7 +1502,7 @@ Film combines elements of photography, theatre, literature and music, but it is 
 
 #### 1. Sergei Eisenstein
 
-Through his theory of montage, Sergei Eisenstein held that the meaning of film arises not in individual shots themselves but in the collision between shots.
+Through his theory of montage, Sergei Eisenstein held that the meaning of film arises not in individual shots themselves but in the collision between shots. He set this out in the essay collection *Film Form* (English edition 1949).<sup>[56]</sup>
 
 In his theory of montage, editing is not a mere technique for joining scenes. It is a process in which different images collide and new meaning is made.
 
@@ -1497,7 +1516,7 @@ This view is an important starting point for understanding the grammar of film. 
 
 #### 2. Jean-Luc Godard
 
-Jean-Luc Godard, a leading director of the French New Wave, questioned the continuity and natural editing of film.
+Jean-Luc Godard, a leading director of the French New Wave, questioned the continuity and natural editing of film. Scholars differ on why Godard left continuity editing.<sup>[57]</sup>
 
 The jump cuts of *À bout de souffle* (1960) cut the continuity of a scene on purpose. As the movement of characters and the flow of time are not joined smoothly, the audience is made to reconsider the belief that film naturally reproduces reality.
 
@@ -1505,7 +1524,7 @@ Godard's grammar showed the possibility that film can reveal, within the work, i
 
 #### 3. Satoshi Kon in Japan
 
-The Japanese animation director Satoshi Kon (今敏) connected reality and fantasy, memory and the present through editing.
+The Japanese animation director Satoshi Kon (今敏) connected reality and fantasy, memory and the present through editing. In a 2008 interview Kon said his films sit where dream and reality blend, and that he chose a different kind of story for *Tokyo Godfathers* because making films the same way could make them redundant.<sup>[58]</sup>
 
 In *Perfect Blue*, the borders between reality and fantasy, filmed footage and actual events keep wavering. Scenes seem to join naturally, but at some point the audience can no longer be sure whether what they are watching is reality or a scene within a film.
 
@@ -1525,7 +1544,7 @@ This is a case of turning the production conditions of animation into an aesthet
 
 #### 5. Hong Sang-soo in Korea
 
-Hong Sang-soo's films deal with subtle changes in relations through limited spaces and characters, everyday conversation and repeated situations.
+Hong Sang-soo's films deal with subtle changes in relations through limited spaces and characters, everyday conversation and repeated situations. In an interview Hong said that what characters say and do is always scripted, and that starting from a strong intention leads to repeating what one has already seen, so on set he watches and responds to what is given.<sup>[59]</sup>
 
 In his films similar situations repeat but are not reproduced exactly the same. As characters' words and actions, drinking and walks, and chance meetings change little by little, the audience reinterprets the characters' feelings and relations.
 
@@ -1561,7 +1580,7 @@ The French Ministry of Culture's timeline of digital art presents *CYSP 1* as an
 
 #### 2. Maurice Benayoun
 
-The French media artist Maurice Benayoun experimented with how the audience's actions become components of a work through virtual reality and interactive installation.
+The French media artist Maurice Benayoun experimented with how the audience's actions become components of a work through virtual reality and interactive installation. The work was built as an immersive CAVE installation with music by Jean-Baptiste Barrière, and each photographed part is erased from the screen and replaced by a black silhouette. It won the Golden Nica for interactive art at Ars Electronica in 1998.<sup>[67]</sup>
 
 *World Skin* (1997) combines war photographs, virtual space and the audience's act of shooting. Visitors can take photographs inside the virtual space, but the act of photographing makes part of the image disappear.
 
@@ -1569,7 +1588,7 @@ The work questions the way the audience consumes images. It prompts thought abou
 
 #### 3. Daito Manabe in Japan
 
-The Japanese media artist Daito Manabe combines the body, electrical signals, algorithms and imaging technology.
+The Japanese media artist Daito Manabe combines the body, electrical signals, algorithms and imaging technology. His *Electric Stimulus to Face* of 2008 sends electrical stimulation to the muscles of the face in time with music.<sup>[66]</sup>
 
 His work converts the movement of facial muscles and electrical signals into visual and acoustic results, or connects the body's movement to digital systems.
 
@@ -1593,7 +1612,7 @@ Korean media art is also expanding into data visualisation, artificial intellige
 
 #### 6. Lauren Lee McCarthy in the English-speaking world
 
-The American artist Lauren Lee McCarthy explores surveillance, automation and the technological mediation of human relations.
+The American artist Lauren Lee McCarthy explores surveillance, automation and the technological mediation of human relations. In *LAUREN* (from 2017) cameras, microphones and switches installed in a participant's home let the artist act as a human smart-home assistant who looks after their life remotely.<sup>[68]</sup>
 
 Her work deals with situations in which everyday relations and behaviour are recorded and managed through technology. Experiencing the work, visitors are led to ask whether they are subjects who use technology or objects observed by it.
 
@@ -1621,7 +1640,7 @@ The French Ministry of Culture's material on the history of comics traces their 
 
 #### 1. Will Eisner
 
-The American cartoonist Will Eisner described comics as "sequential art."
+The American cartoonist Will Eisner described comics as "sequential art." The term “sequential art” comes from his 1985 book *Comics and Sequential Art*, in which Eisner treats the panel as a device that captures a segment of continuous action.<sup>[69]</sup>
 
 He held that comics convey time and events not by lining up pictures but through the relation between one image and the next. Moving from one panel to the next, the reader imagines the omitted time and movement.
 
@@ -1629,7 +1648,7 @@ The grammar of comics lies in precisely this omission. Because comics do not sho
 
 #### 2. Chris Ware
 
-The American cartoonist Chris Ware makes a distinctive graphic narrative using the composition of the page, repeated shapes and the segmenting of time.
+The American cartoonist Chris Ware makes a distinctive graphic narrative using the composition of the page, repeated shapes and the segmenting of time. Ware has said a page usually takes about 40 hours, and *Building Stories* is a boxed book of loose parts with no fixed reading order.<sup>[71]</sup>
 
 In his work the page is not a vessel that holds a story. It is a structure in which the reader moves the eye and connects information. As small panels, repeated images and layers of different times combine, the reader reads and interprets the page at once.
 
@@ -1643,7 +1662,7 @@ His comics create a cinematic sense of space through the size and placement of p
 
 #### 4. Lewis Trondheim and OuBaPo in France
 
-The French cartoonist Lewis Trondheim is also connected with the activity of OuBaPo (Ouvroir de Bande Dessinée Potentielle), a group that experiments with the rules of comics.
+The French cartoonist Lewis Trondheim is also connected with the activity of OuBaPo (Ouvroir de Bande Dessinée Potentielle), a group that experiments with the rules of comics. OuBaPo was founded in November 1992, published through L'Association, and issued its first anthology, *OuPus*, in 1997.<sup>[70]</sup>
 
 Influenced by OuLiPo, the group of formal literary experiment, OuBaPo tried out formal constraints and rules in comics. It set a particular arrangement of panels, a rule of repetition or a limit on images, and explored new comic possibilities within it.
 
@@ -1691,7 +1710,7 @@ In a game, space is not simply a background to move through. It decides how the 
 
 #### 2. Hideo Kojima
 
-Hideo Kojima is a creator who has combined a game's narrative, system and cinematic direction.
+Hideo Kojima is a creator who has combined a game's narrative, system and cinematic direction. Before release Kojima called *Death Stranding* a “Social Strand System” or “strand game”, though he later said he did not mean to create a new genre.<sup>[73]</sup>
 
 The *Metal Gear* series offered an experience different from combat-centred action games through the rule of stealth. The user does not eliminate enemies but avoids their sight and passes through the space.
 
@@ -1717,7 +1736,7 @@ Such cases show that a distinctive grammar of games may be formed not by repeati
 
 #### 5. Indie games in the English-speaking world
 
-The American developer Toby Fox newly composed the relation among combat, dialogue and choice in *Undertale*.
+The American developer Toby Fox newly composed the relation among combat, dialogue and choice in *Undertale*. In a pre-release interview Fox said the choice to kill or not to kill would continue to matter.<sup>[74]</sup>
 
 The rules of the game do not offer only the way of defeating enemies. Talking with an enemy, or choosing not to attack, is also possible. The game remembers the player's actions and reflects them as part of the narrative.
 
@@ -1935,7 +1954,7 @@ The age when everyone can make things has come. That does not mean everyone need
 
 This essay is a comparison of the ten arts, and descriptions of artists and works were checked within the following range. Material of the Venice Biennale Japan Pavilion and the Japan Foundation (Yuko Mohri), the Pritzker Prize and the official Aichi Triennale artist pages (Riken Yamamoto, Liu Jiakun, Kwon Byungjun), Tate material (Bourgeois), Eno's liner notes, the announcements of the Independent Games Festival (Somi, Jenny Jiao Hsia), the official presentations of the Cannes festival (Heo Gayoung, Céspedes, Park Chan-wook), material of the French Ministry of Culture and the national library (Schaeffer, Schöffer, Töpffer), and reprinted interviews with Akiyuki Shinbo. Artist interviews were also checked for Gwon Osang, Holly Herndon and Rie Kudan and reflected in the text. The check corrected that Red Candle Games is a Taiwanese, not Korean, developer, and revised the description of Mohri's work.
 
-The following cases could not be compared directly with primary sources. Eisenstein, Godard, Satoshi Kon, Hong Sang-soo, Pina Bausch, Gisèle Vienne, Toshiki Okada, Jung Geumhyung, Jaha Koo, Wayne McGregor, Daito Manabe, Lauren Lee McCarthy, Will Eisner, Chris Ware, Taiyo Matsumoto, OuBaPo, Tillie Walden, FromSoftware, Hideo Kojima and Toby Fox, and the artists in the literature and painting parts (Hockney, Yu Nishimura, Yujin Jung, Issy Wood, Fadojutimi, Houellebecq, Édouard Louis, Kim Bo-young, Bae Suah, Hwang Jung-eun), rest on descriptions of well-known works, and in some places on a single institutional or press source. The only source for Yujin Jung is the artist's own profile. These accounts are interpretations of works, so a reader who needs facts such as quotations and dates should check the original sources in the reference list. The numbering of the ten arts differs by period and source, and this essay follows the classification found in French Ministry of Culture and library material.
+In this check, interviews, official presentations, artists' own statements or institutional commentary were found and footnoted for Eisenstein, Godard, Satoshi Kon, Hong Sang-soo, Pina Bausch, Gisèle Vienne, Toshiki Okada, Geumhyung Jeong, Jaha Koo, Wayne McGregor, Daito Manabe, Lauren Lee McCarthy, Maurice Benayoun, Will Eisner, Chris Ware, OuBaPo, Hideo Kojima, Toby Fox and Hockney. For Eisenstein's *Film Form* and Eisner's book, the reading in the text was not compared with the original pages, and only the bibliographic data is given. For the following, no artist's own text or official commentary was found: Taiyo Matsumoto, Tillie Walden, FromSoftware (Hidetaka Miyazaki's interview is known only through secondary reports), Yu Nishimura, Yujin Jung (whose own profile is the only source), Issy Wood, Fadojutimi, Houellebecq, Édouard Louis, Kim Bo-young, Bae Suah and Hwang Jung-eun. Accounts of these artists are interpretations of well-known works, so a reader who needs quotations and dates should check the original sources in the reference list. The numbering of the ten arts differs by period and source, and this essay follows the classification found in French Ministry of Culture and library material.
 
 The newcomers were chosen as artists who appeared in institutional presentations of 2025 and 2026 biennials, film festivals, literary prizes and independent-game awards. Their changes of grammar rest on the descriptions in those presentations, so this is not an analysis work by work.
 
@@ -2004,3 +2023,22 @@ The most important conclusion of this essay is as follows.
 - The Japan Times, “Akutagawa Prize winner Rie Kudan says about 5% of her novel quotes ChatGPT”, Jan. 19, 2024. Kudan's remarks at the prize press conference.
 - Anne Lacaton, Jean-Philippe Vassal, Frédéric Druot and Christophe Hutin, “Transformation of 530 dwellings, Grand Parc Bordeaux”, project description (published on ArchDaily). Scale of the project and conditions for residents.
 - Red Candle Games, press release for *Nine Sols* (published on Game Developer). The studio's description of “taopunk”.
+- Sergei Eisenstein, *Film Form: Essays in Film Theory*, ed. Jay Leyda, New York: Harcourt, 1949. The English collection of his montage essays.
+- Richard Raskin, “The Art of Film Editing”, P.O.V. 6, Aarhus University. Hypotheses on what motivated Godard's discontinuous editing.
+- Anime News Network, “Satoshi Kon” interview, Aug. 21, 2008. Kon on how he makes films.
+- MUBI Notebook, “An Interview with Hong Sang-soo”. Hong on his way of working.
+- Praemium Imperiale, “Pina Bausch” laureate page and commentary on Tanztheater. Bausch's approach.
+- Holland Festival, “Gisèle Vienne” artist profile. Vienne's training and work.
+- Tokyo Art Beat, “Instructing Audiences: A Theater Text Like a Pill”, Feb. 20, 2010. Interview with Toshiki Okada.
+- La Biennale di Venezia, “Geumhyung Jeong”, 59th International Art Exhibition, 2022. On *Toy Prototype*.
+- Walker Art Center, “Program Notes for Jaha Koo: Cuckoo”. The structure and background of *Cuckoo*.
+- Studio Wayne McGregor, “Living Archive: An AI Performance Experiment”, 2019. The tool and the performance.
+- CTM Festival Archive, “Daito Manabe”. On *Electric Stimulus to Face*.
+- Ars Electronica Archive, “World Skin”, Prix Ars Electronica 1998. Description of Benayoun and Barrière's work.
+- Lauren Lee McCarthy, “LAUREN”, artist's description published on Google Arts & Culture. The structure of the project.
+- Will Eisner, *Comics and Sequential Art*, Poorhouse Press, 1985. The source of the concept of sequential art.
+- “Oubapo”, entry on the Ouvroir de Bande Dessinée Potentielle, and French-language material (pierrefeuilleciseaux.com). Founding and anthologies of OuBaPo.
+- Chris Ware, Art21 interview, and Smithsonian Magazine, “Designing Lives and Building Stories, Chris Ware's Comic Book Epic”. Ware's way of working and the structure of *Building Stories*.
+- David Hockney on his joiner works, quoted in Edward Tufte, “Space-time joiner photographs”. On *Pearblossom Highway*.
+- GamesRadar, “Death Stranding is going to be part of a new genre of gaming called strand games, according to Kojima”, and the Gamereactor interview. Kojima's remarks.
+- The Escapist, “Undertale Dev: Every Monster Should Feel Like an Individual”. Interview with Toby Fox.
