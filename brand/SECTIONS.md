@@ -10,8 +10,9 @@
 | 3 | 노트 | Note | 한 가지 사실을 짧게 읽는 글. | One fact, read briefly. |
 | 4 | 기고 | Contribution | 투고로 들어온 글. | Pieces sent in by contributors. |
 | 5 | 제안 | Proposal | 읽은 것을 바탕으로 앞으로 할 일을 적은 글. | What to do next, based on what was read. |
-| 6 | 색인 | Index | 숫자로 본 호, 용어 사전, 읽을거리, 출처. | The issue in numbers, glossary, further reading, sources. |
-| 7 | 헛소리 | Nonsense | 정기 연재. 매 호 맨 끝에 실린다. | A regular column, last in every issue. |
+| 6 | 자료 | Sourcebook | 한 주제의 공식 자료를 항목별로 모은 자료집. | Official documents on one subject, listed item by item. |
+| 7 | 색인 | Index | 숫자로 본 호, 용어 사전, 읽을거리, 출처. | The issue in numbers, glossary, further reading, sources. |
+| 8 | 헛소리 | Nonsense | 정기 연재. 매 호 맨 끝에 실린다. | A regular column, last in every issue. |
 
 ## 헛소리
 - 이름은 고문이 정한 「헛소리」를 그대로 쓴다. 영문은 Nonsense를 제안한다. 평범한 단어라 번역 같지 않고, 제호의 흔들림과 결이 맞는다. 대안은 Hot Air(허풍 쪽으로 기운다), Bunk(미국 속어 느낌이 강하다).
@@ -19,6 +20,10 @@
 - 문체는 한다체로 못 박지 않는다. 고문 원고를 따르고, 편집은 교열만 한다.
 - 필자는 고문이다. 1호부터 싣고 분량은 4쪽이다. 내용은 고문 원고에 따른다. 간지에는 "정기 연재."만 적고, 내용 소개는 원고가 온 뒤에 쓴다.
 - 라벨은 다른 섹션과 같은 서체와 크기를 쓴다. 이름만 다르고 장치는 같다.
+
+## 자료
+- 영문은 Reference가 아니라 Sourcebook으로 한다. Reference는 참고문헌으로 읽혀 색인의 읽을거리·출처와 겹친다.
+- 기록과 달리 독립 섹션이고 간지가 있다. 위치는 제안 뒤, 색인 앞이다.
 
 ## 지면 형식(섹션이 아님)
 - 기록은 연구 안의 지면 형식이다. 글 라벨은 기록이고 차례에는 "연구 · 기록"으로 쓴다.
