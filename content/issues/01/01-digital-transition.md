@@ -3,8 +3,10 @@ title_en: Digital Transition and the Reconstruction of Affect
 title_ko: 디지털 전환과 정서의 재구성
 dek_en: A study of the object of feeling, artistic authenticity, and the conditions under which a work becomes a classic.
 dek_ko: 감정의 대상, 예술적 진정성, 고전의 존속 조건에 관한 연구
-tag_en: Research report
-tag_ko: 연구보고서
+cover_en: How long a feeling stays on one object
+cover_ko: 감정이 한 대상에 머무는 시간
+tag_en: Research
+tag_ko: 연구
 author: 
 summary_ko: 이 연구는 디지털 전환이 예술 경험의 조건을 어떻게 바꾸는지 검토한다. 출발점이 되는 물음은 정서가 옅어진 환경에서도 대상이 분명한 감정이 가능한가이다. 먼저 네트워크와 추천 알고리즘이 감정과 대상의 관계에 개입하는 방식을 살핀다. 다음으로 기술복제에서 생성형 인공지능으로 넘어가며 작품의 정서적 진정성이 어디에 자리 잡는지 묻는다. 끝으로 디지털 기록이 쉽게 사라지는 환경에서 작품이 고전으로 남는 조건을 정리한다. 방법은 문헌 연구이고, IFPI의 음반 산업 수익 자료, 글로리아 마크의 주의 지속 시간 연구, 퓨 리서치 센터의 웹 콘텐츠 소실 조사를 보조 지표로 쓴다. 검토 결과 디지털 환경의 정서 문제는 감정의 양보다 감정이 한 대상에 머무는 시간과 더 깊이 관련된다. 정서적 진정성은 창작자의 체험 한 곳에 귀속하기 어렵다. 고전의 조건에는 미학적 가치와 수용의 역사에 더해 기술적으로 접근할 수 있는가가 들어가야 한다.
 tags: 디지털 전환 / digital transition / デジタル転換 / transition numérique / 정서 / affect / 感情 / affect / 대상 / object / 対象 / objet / 알고리즘 / algorithm / アルゴリズム / algorithme / 플랫폼 / platform / プラットフォーム / plateforme / 아우라 / aura / オーラ / aura / 복제 / reproduction / 複製 / reproduction / 생성 / generation / 生成 / génération / 생성형 인공지능 / generative AI / 生成AI / IA générative / 진정성 / authenticity / 真正性 / authenticité / 고전 / classic / 古典 / classique / 보존 / preservation / 保存 / conservation / 디지털 유산 / digital heritage / デジタル遺産 / patrimoine numérique / 아카이브 / archive / アーカイブ / archive / 주의 / attention / 注意 / attention / 기억 / memory / 記憶 / mémoire / 벤야민 / Benjamin / ベンヤミン / Benjamin

@@ -3,8 +3,10 @@ title_en: Indie Live Distribution After Onstage
 title_ko: 온스테이지 이후의 인디 공연 유통
 dek_en: A study of the jobs Onstage held, the gap left after it closed, and who fills it
 dek_ko: 온스테이지가 맡던 기능과 종료 뒤 공백, 이를 채우는 곳에 관한 연구
-tag_en: Research report
-tag_ko: 연구보고서
+cover_en: Indie show attendance, 27.5% to 15.4%
+cover_ko: 인디 공연 관람 27.5%에서 15.4%로
+tag_en: Research
+tag_ko: 연구
 author: 에디터 @yhk
 summary_ko: 이 연구는 2023년 11월 종료한 네이버 온스테이지가 한국 인디 음악 유통에서 맡은 기능과, 종료 뒤 그 기능을 누가 어떻게 채우는지 검토한다. 출발점은 공연 시장은 커지는데 인디 공연 관람은 줄었다는 간격이다. 먼저 유통을 발견, 검증, 현장, 기록의 네 단계로 나누고 공연장, 뮤지션, 플랫폼, 관객, 공공 지원이 돈과 노출을 주고받는 방식을 정리한다. 다음으로 온스테이지가 다섯 가지 기능을 한 곳에서 맡았음을 운영 방식과 규모로 확인하고 해외 세션 채널과 견준다. 이어서 종료 뒤 유튜브 세션 채널, 스트리밍과 숏폼, 지자체와 재단, 정부 예산이 어떤 기능을 이어받았는지 살핀다. 검토 결과 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔고 공연 시장의 성장은 대형 공연에 몰렸다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능은 이어받은 곳이 없다. 이에 영상과 예매의 연결, 공연장 상설 촬영 설비, 정산 기준 공개, 공적 지원 영상의 보관, 발견 창구의 재구축을 제안한다. 다만 조사 수치는 보도에서 인용했고, 영상 시청이 공연 관람으로 이어졌는지 보여 주는 자료는 찾지 못했다.
 summary_en: This study examines the jobs Naver Onstage, which closed in November 2023, held in Korean indie music distribution, and who fills them now. It starts from a gap: the live market grew while attendance at indie shows fell. It first divides distribution into four stages, discovery, vetting, live show and archive, and sets out how venues, musicians, platforms, audiences and public funders exchange money and exposure. It then confirms from its operation and scale that Onstage held five jobs in one place, and compares it with overseas session channels. Next it looks at which jobs YouTube session channels, streaming and short video, local governments and foundations, and the government budget have taken over since the closure. The share attending live clubs and other indie shows fell from 27.5% in 2022 to 15.4% in 2024, and live-market growth concentrated in large concerts. The jobs passed to several hands, but no one has taken over a person picking one act a week and presenting it. The study therefore proposes linking video to ticketing, permanent filming gear in venues, public settlement standards, archiving of publicly funded video, and a rebuilt window for discovery. Survey figures were cited from press reports, and no data were found on whether watching a video led to attending a show.

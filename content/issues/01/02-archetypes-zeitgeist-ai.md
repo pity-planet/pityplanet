@@ -3,8 +3,10 @@ title_en: Archetypes and the Zeitgeist in the Age of Generative AI
 title_ko: AI 시대의 원형과 시대정신
 dek_en: How archetype-like patterns and a shared sense of the times are made inside generative AI, and where they are likely to go as it spreads.
 dek_ko: 원형과 시대정신은 생성형 인공지능 안에서 어떻게 만들어지고, 인공지능이 퍼질수록 어디로 향하는가
-tag_en: Research report
-tag_ko: 연구보고서
+cover_en: Same tools, same-looking work
+cover_ko: 같은 도구를 쓰면 결과물도 닮아간다
+tag_en: Research
+tag_ko: 연구
 summary_en: This study examines how theories of archetypes and of the Zeitgeist work in the age of generative AI and where they are heading. The old question is why people who never met come to think alike, and the study asks how it recurs inside AI. The method is a review of experiments, field data and the sociology of science. Archetype-like patterns do appear, in two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.
 summary_ko: 이 연구는 원형과 시대정신 이론이 생성형 인공지능 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 방법은 실험과 현장 자료, 과학사회학 문헌의 검토다. 원형처럼 보이는 패턴은 실제로 나타나며 두 겹이다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
 author: 에디터 @yhk

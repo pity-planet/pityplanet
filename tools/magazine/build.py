@@ -282,7 +282,7 @@ def ticker_html(issues):
     items = [('<b>.web</b>wobble', '<b>.web</b>wobble'), (f"No.{int(iss['num']):02d} {fm.get('date', '')}", f"{int(iss['num']):02d}호 {fm.get('date', '')}")]
     items += [(esc(g(fm, 'theme', 'en')), esc(g(fm, 'theme', 'ko')))] if g(fm, 'theme', 'en') else []
     for a in iss['arts']:
-        items.append((esc(art_title(a, 'en')), esc(art_title(a, 'ko'))))
+        items.append((esc(art_cover(a, 'en')), esc(art_cover(a, 'ko'))))
     one = ''.join(f'<span>{bi(a, b)}</span><i>/</i>' for a, b in items)
     tg = ''.join(a['fm'].get('tags', '') + ' / ' for a in iss['arts'])
     tg = ' / '.join(t.strip() for t in tg.split('/') if t.strip())
@@ -292,7 +292,7 @@ def ticker_html(issues):
 
 def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
-<div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
+<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
@@ -306,6 +306,11 @@ def band(items):
 
 
 def art_title(a, l): return g(a['fm'], 'title', l)
+def art_cover(a, l): return g(a['fm'], 'cover', l) or art_title(a, l)
+TAG_EN = 'Things that wobble on the web.'
+TAG_KO = '웹에서 흔들리는 것들.'
+DESC_EN = '.webwobble is an independent magazine that reads, at length, what wobbles on the web.'
+DESC_KO = '웹에서 흔들리는 것들을 길게 읽는 독립 매거진.'
 
 
 def rows(issue, base):
@@ -328,7 +333,7 @@ def cover_card(B, issue, href):
     ink = '#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'
     te, tk = g(fm, 'theme', 'en') or g(fm, 'title', 'en'), g(fm, 'theme', 'ko') or g(fm, 'title', 'ko')
     KO_HD.update(tk)
-    lines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(art_title(a, "en")), esc(art_title(a, "ko")))}</li>' for i, a in enumerate(issue['arts'][:6], 1))
+    lines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(art_cover(a, "en")), esc(art_cover(a, "ko")))}</li>' for i, a in enumerate(issue['arts'][:6], 1))
     img = f'<img class="ic-art" src="{B}issues/{issue["num"]}/files/{fm["cover_image"]}" alt="">' if fm.get('cover_image') else ''
     return f'''<a class="icover" href="{href}" aria-label="Issue {int(issue['num']):02d}" style="background:{color};color:{ink}"><div class="ic-top"><span class="ic-mast wm">{WM}</span><span class="ic-no">No.{int(issue['num']):02d}<br>{esc(fm.get('date', ''))}</span></div>
 <div class="ic-theme hdf">{bi(esc(te), esc(tk))}</div>{img}<ul class="ic-lines">{lines}</ul><div class="ic-foot"><span>.webwobble</span><span>{bi('Issue', '호')} {int(issue['num']):02d}</span></div></a>'''
@@ -345,13 +350,13 @@ def wg_strip(B, iss):
 
 
 def page_home(issues, B=''):
-    h = head(B, '.webwobble', '.webwobble', '.webwobble is a magazine.', '.webwobble은 매거진이다.')
+    h = head(B, '.webwobble', '.webwobble', DESC_EN, DESC_KO)
     if not issues:
-        body = f'''{nav(B)}<main>{masthead(B, 'An independent magazine. One theme per issue, every page in English and Korean.', '한 호에 주제가 하나인 독립 매거진. 모든 페이지를 영어와 한국어로 읽을 수 있다.', '', 3, 'No.01', bi('In preparation', '준비 중'))}<section class="cover2"><div class="in">
+        body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, '', 3, 'No.01', bi('In preparation', '준비 중'))}<section class="cover2"><div class="in">
 <div class="icover empty-c" style="background:#EB4A2D;color:#F7F3EA"><div class="ic-top"><span class="ic-mast wm">{WM}</span><span class="ic-no">No.01</span></div>
-<div class="ic-foot"><span>{bi('The first issue is in preparation.', '첫 호를 준비하고 있다.')}</span><span>.webwobble</span></div></div>
+<div class="ic-foot"><span>{bi('No.01 is not out yet.', '1호는 아직 나오지 않았다.')}</span><span>.webwobble</span></div></div>
 <div class="cvr-text"><div class="kick">{bi('Magazine', '매거진')}</div><h1 class="hdf">.webwobble</h1>
-<p class="lede">{bi('.webwobble is a magazine. Each issue has one theme, and every page can be read in English and in Korean. The first issue has not been published yet.', '.webwobble은 매거진이다. 한 호에 주제가 하나 있고, 모든 페이지를 영어와 한국어로 읽을 수 있다. 첫 호는 아직 나오지 않았다.')}</p>
+<p class="lede">{bi(DESC_EN + ' The first issue is not out yet.', DESC_KO + ' 첫 호는 아직 나오지 않았다.')}</p>
 <a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></div></div></section>
 </main>{foot(B)}'''
         return fix(h + body, B)
@@ -361,7 +366,7 @@ def page_home(issues, B=''):
     tick = [('.webwobble', '.webwobble'), (g(fm, 'title', 'en'), g(fm, 'title', 'ko'))] + [(art_title(a, 'en'), art_title(a, 'ko')) for a in iss['arts']]
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
     alltags = fm.get('tags') or ' / '.join(a['fm'].get('tags', '') for a in iss['arts'] if a['fm'].get('tags'))
-    body = f'''{nav(B)}<main>{masthead(B, g(fm, 'lede', 'en'), g(fm, 'lede', 'ko'), alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}<section class="cover2"><div class="in">{cover_card(B, iss, base)}
+    body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}<section class="cover2"><div class="in">{cover_card(B, iss, base)}
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue', '호')} {int(iss['num']):02d}</span><span class="chip">{bi(esc(de), esc(dk))}</span></div>
 <h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
@@ -371,7 +376,7 @@ def page_home(issues, B=''):
 
 
 def page_archive(issues, B='../'):
-    h = head(B, 'Issues', '호 목록', 'All issues of .webwobble.', '.webwobble의 모든 호.')
+    h = head(B, 'Issues', '호 목록', 'Every issue of .webwobble, newest first.', '.webwobble의 모든 호. 최신 호부터.')
     if issues:
         items = ''
         for i in issues:
@@ -462,10 +467,17 @@ def page_article(issue, i, B='../../../'):
 
 
 def page_about(B='../'):
-    h = head(B, 'About', '소개', 'About .webwobble.', '.webwobble 소개.')
+    h = head(B, 'About', '소개', DESC_EN, DESC_KO)
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About .webwobble', '.webwobble 소개')}</h1></div></section>
 <section class="sec"><div class="in prose">
-<p class="first">{bi('.webwobble is a magazine. Each issue has one theme.', '.webwobble은 매거진이다. 한 호에 주제가 하나 있다.')}</p>
+<p class="first">{bi(DESC_EN, DESC_KO)}</p>
+<p>{bi('The web changed how work gets made, found, paid for and kept. Platforms, distribution, taste and the lifespan of a record are all unsteady now. That is the name: .web, plus wobble, the motion of something that has not fallen and has not settled.', '웹은 일이 만들어지고, 발견되고, 정산되고, 보존되는 방식을 바꿨다. 플랫폼, 유통, 취향, 기록의 수명이 지금 다 흔들린다. 이름이 거기서 왔다. .web에 wobble을 붙였다. 쓰러지지도 자리를 잡지도 않은 움직임이다.')}</p>
+<h2 class="hdf">{hd('What it covers', '다루는 것')}</h2>
+<p>{bi('Distribution, discovery, settlement, preservation and attention. Creation and taste after the tools changed. The slow way markets and institutions adjust. Every piece rests on figures and primary sources, mostly academic, with press reports as support.', '유통, 발견, 정산, 보존, 주의. 도구가 바뀐 뒤의 창작과 취향. 시장과 제도가 늦게 맞추는 과정. 모든 글은 수치와 1차 자료에 기대고, 자료는 학술 문헌이 중심이며 보도는 보조한다.')}</p>
+<h2 class="hdf">{hd('What it does not', '다루지 않는 것')}</h2>
+<p>{bi('Breaking news, product reviews, how-tos, ranked lists. Artwork and merchandise live on the family site, pityplanet.', '속보, 제품 리뷰, 사용법, 순위 목록. 그림과 굿즈는 패밀리 사이트 pityplanet에 있다.')}</p>
+<h2 class="hdf">{hd('How an issue works', '한 호는 이렇게 나온다')}</h2>
+<p>{bi('One theme per issue, three to seven pieces. Contributions come in, and the editor sets the order, the headlines, the summaries and the cover lines. Each piece opens with a summary. Issues come out on the web and in print at the same time.', '한 호에 주제가 하나고 글은 셋에서 일곱 편이다. 투고가 들어오면 에디터가 순서와 제목, 요약문, 커버라인을 정한다. 글마다 맨 위에 요약문이 있다. 웹과 인쇄본으로 함께 낸다.')}</p>
 <p>{bi('Every page has an English and a Korean version. The button at the top right switches between them.', '모든 페이지에 영어판과 한국어판이 있다. 오른쪽 위 버튼으로 바꾼다.')}</p>
 <p>{bi('Editor: @yhk', '에디터: @yhk')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
