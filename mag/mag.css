@@ -424,3 +424,13 @@ sup.fn a[aria-expanded=true]{background:#FF3D00;color:#fff}
 .comments .cmt-open{font:700 13px/1 'MagPx','MagKR',sans-serif;background:#0B0B0B;color:#F7F3EA;border:0;padding:12px 18px;cursor:pointer;min-height:44px}
 .comments .cmt-open:hover{background:var(--a)}
 @media print{.comments{display:none}}
+
+.art-plate{margin:0 0 2rem;max-width:var(--plate-w,34rem)}
+.plate-in{position:relative;aspect-ratio:216/281;container-type:inline-size;overflow:hidden;background:#F7F3EA;border:1px solid #000}
+.plate-in>*{position:absolute}
+.plate-in .big{font-family:Unbounded,sans-serif;font-weight:700;letter-spacing:-.06em;line-height:.78;white-space:nowrap;color:#FF3D00}
+.plate-in .vert{writing-mode:vertical-rl;font:700 4.9cqw/1.15 Galmuri11,monospace;color:#FF3D00;white-space:nowrap}
+.plate-in .tl{left:6.94cqw;right:6.94cqw;top:13.9cqw;bottom:13.9cqw}
+.plate-in .tl svg{width:100%;height:100%}
+.plate-in svg{overflow:visible}
+.art-plate figcaption{font:.78rem/1.6 Galmuri11,monospace;margin-top:.6rem}
