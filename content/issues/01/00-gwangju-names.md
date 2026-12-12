@@ -2,7 +2,7 @@
 title_en: Gwangju Metropolitan City, Until 30 June 2026
 title_ko: 광주광역시, 2026년 6월 30일까지
 dek_en: The law abolished two names and kept every district and county name. We follow where the lost names remain, through the statute, the sign and Derrida.
-dek_ko: 법은 광역 이름 둘을 폐지하고 구·군 이름은 그대로 두었다. 사라진 이름이 어디에 남았는지 법조문과 간판과 데리다를 따라 찾는다.
+dek_ko: 법은 광역 이름 둘을 없애고 구·군 이름은 남겼다. 없어진 이름이 어디에 남아 있는지 법조문과 간판, 데리다의 글에서 찾아본다.
 cover_en: On 30 June the Gwangju City Hall signboard came down
 cover_ko: 6월 30일 광주광역시청 현판이 내려갔다
 tag_en: Feature
@@ -14,7 +14,7 @@ category_ko: 기획기사
 category_en: Special Report
 order: 12
 author: 에디터 @yhk
-summary_ko: 2026년 7월 1일 시행된 특별법은 전라남도와 광주광역시를 폐지하고 전남광주통합특별시를 설치했다(제7조). 구·군의 이름과 구역은 그대로 두었고(제9조), 5·18 관련 법률을 포함해 열다섯 건의 법률에서 '광주광역시'와 '전라남도'를 부칙으로 고쳐 썼다(부칙 제16조). 이 글은 법 원문과 보도로 무엇이 사라지고 무엇이 남았는지를 가려 적고, 데리다의 흔적, 아카이브, 유령 개념으로 읽는다. 이름은 한꺼번에 사라지지 않았다. 법은 옛 이름의 서류를 새 이름의 서류로 '본다'고 정했고, 길 위의 표지판에는 석 달 뒤에도 '전라남도'가 남았다. 같은 법 제5조 ⑤는 사라진 광주광역시의 역사적 가치를 이어 가라고 명령한다.
+summary_ko: 2026년 7월 1일 시행된 특별법은 전라남도와 광주광역시를 폐지하고 전남광주통합특별시를 설치했다(제7조). 구·군의 이름과 구역은 그대로 두었고(제9조), 5·18 관련 법률을 포함해 열다섯 건의 법률에서 '광주광역시'와 '전라남도'를 부칙으로 고쳐 썼다(부칙 제16조). 이 글은 법 원문과 보도로 무엇이 사라지고 무엇이 남았는지를 가려 적은 다음, 데리다의 흔적, 아카이브, 유령 개념으로 풀어 본다. 이름은 한꺼번에 사라지지 않았다. 법은 옛 이름의 서류를 새 이름의 서류로 '본다'고 정했고, 길 위의 표지판에는 석 달 뒤에도 '전라남도'가 남았다. 같은 법 제5조 ⑤는 사라진 광주광역시의 역사적 가치를 이어 가라고 정해 두었다.
 summary_en: The special act that took effect on 1 July 2026 abolished Jeollanam-do and Gwangju Metropolitan City and created the Jeonnam-Gwangju Special City (Article 7). It kept the names and boundaries of every district and county (Article 9), and its addenda rewrote "Gwangju Metropolitan City" and "Jeollanam-do" in fifteen other laws, including laws on the May 18 uprising (Addenda Article 16). This essay sorts what vanished from what stayed, using the statute and news reports, and reads it through Derrida's trace, archive and spectre. The names did not vanish at once. The law says old-name documents are to be "deemed" new-name documents, and three months later a road sign still read "Jeollanam-do". Article 5, paragraph 5 orders the new city to carry on the historical value of the abolished Gwangju.
 tags: 전남광주통합특별시 / Jeonnam-Gwangju Special City / 全南光州統合特別市 / Ville spéciale de Jeonnam-Gwangju, 이름 / names / 名前 / noms, 아카이브 / archive / アーカイブ / archive, 흔적 / trace / 痕跡 / trace, 유령론 / hauntology / 憑在論 / hantologie, 데리다 / Derrida / デリダ / Derrida
 date: 2026-12-12
