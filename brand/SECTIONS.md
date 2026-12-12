@@ -35,3 +35,19 @@
 - 헛소리를 뺀 섹션의 간지는 홀수쪽(오른쪽)에 온다. 간지에 쓰는 글은 위 문구 한 줄과 섹션에 실린 글의 제목 목록이다.
 - 차례에는 섹션 이름과 글 제목, 쪽수를 쓴다. 기록은 연구 아래에 같은 줄로 들여 쓴다.
 - 웹의 호 페이지도 같은 순서와 이름으로 묶는다.
+
+## 주제 분류 (12/12 고문 지시, 목차의 1차 구분)
+목차는 주제 분류로 먼저 나누고, 위의 섹션 이름은 글 형식 라벨로 남긴다. 분류 순서는 철학, 문화, 인터넷문화, 기획기사, 문화정책, 지역이고 그 뒤에 색인, 헛소리가 온다. 분류마다 간지가 한 쪽 있다.
+
+| 순서 | 한국어 | English | 간지 문구 KO | 간지 문구 EN |
+|---|---|---|---|---|
+| 1 | 철학 | Philosophy | 감정, 원형 같은 오래된 개념을 오늘의 자료로 읽은 글. | Old ideas such as feeling and archetype, read against today's evidence. |
+| 2 | 문화 | Culture | 공연, 음악, 창작이 만들어지고 유통되는 방식을 다룬 글. | How performance, music and making are produced and distributed. |
+| 3 | 인터넷문화 | Internet Culture | 웹에서 퍼지고 사라지는 것들을 다룬 글. | What spreads and disappears on the web. |
+| 4 | 기획기사 | Special Report | 이 호를 위해 따로 기획한 글. | Pieces planned specially for this issue. |
+| 5 | 문화정책 | Cultural Policy | 정부와 기관의 문화 정책을 수치로 따진 글. | Government and institutional culture policy, checked against figures. |
+| 6 | 지역 | Region | 전남광주를 중심으로 지역의 문화를 다룬 글. | Regional culture, centered on Jeonnam-Gwangju. |
+
+- 영문 분류명은 편집 데스크 제안을 그대로 받았다. Culture와 Cultural Policy는 이름이 가깝지만 목차에서 순서와 간지로 갈린다.
+- 분류 간지에는 위 한 줄과 실린 글의 제목, 형식 라벨을 쓴다. 글 front matter에는 분류용 키(`category_ko`/`category_en`)를 따로 두고 `tag`는 형식 라벨로 유지한다.
+- 웹의 호 페이지도 분류 순서로 묶고, 글 줄마다 형식 라벨을 작게 붙인다.
