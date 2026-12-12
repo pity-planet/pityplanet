@@ -1,0 +1,160 @@
+/* responsive.css v2 (web layout editor, 12/12). Load LAST, after style.css, grid.css, figure.css, shaft.css, ticker.css, logo.css.
+   Needs the companion change in grid.css: the three @media(min-width:1100px) blocks become 1400px (grid_threshold.patch).
+   Layouts: <981 single column | 981-1399 tablet and small laptop: labels stacked above the body, one centred column |
+            >=1400 rail + body + side note | >=1800 and >=2400 scaled up. Colours, fonts, 2-colour rules untouched. */
+
+/* ---- 1. Article column ---- */
+@media(min-width:981px){
+ .art-body{grid-template-columns:minmax(0,1fr)}          /* the old side-meta column (282px) no longer exists */
+ .art-body .art-text{grid-column:1}
+}
+@media(min-width:981px) and (max-width:1399px){
+ .art-text{max-width:780px;margin:0 auto}                  /* 17px type: about 42 Korean characters per line */
+ .art-text p,.art-text ul,.art-text ol,.art-text .kw,.art-text .langnote,.art-text blockquote,.art-text figure.chart,.art-text .tw,.art-text .tcap,.art-text .summary{max-width:none}
+}
+@media(min-width:1400px){
+ .art-text{max-width:1166px}                                /* rail 196 + 40 + body 700 + 40 + note 190 */
+ .art-text aside.term{margin:.3em 0 1.2em 0}
+}
+@media(min-width:1800px){
+ .art-body{max-width:1560px}
+ .art-text{max-width:1330px;padding-left:260px}
+ html[lang=ko] .art-text{font-size:19px}
+ .art-text p,.art-text ul,.art-text ol,.art-text .kw,.art-text .langnote{max-width:780px}
+ .art-text h2.ch,.art-text h2.ch.has-shaft,.art-text h2.ch.compact{margin-left:-260px;grid-template-columns:220px minmax(0,1fr)}
+ .art-text h3,.art-text h2:not(.ch){margin-left:-260px;width:220px}
+ .art-text aside.term{width:210px}
+ html[data-fs="1"][lang=ko] .art-text{font-size:16.5px}html[data-fs="3"][lang=ko] .art-text{font-size:21px}html[data-fs="4"][lang=ko] .art-text{font-size:23.5px}
+ html[data-fs="1"][lang=en] .art-text{font-size:18px}html[data-fs="3"][lang=en] .art-text{font-size:22px}html[data-fs="4"][lang=en] .art-text{font-size:24.5px}
+}
+@media(min-width:2400px){
+ .art-body{max-width:1800px}
+ .art-text{max-width:1500px;padding-left:300px}
+ html[lang=ko] .art-text{font-size:22px}
+ .art-text p,.art-text ul,.art-text ol,.art-text .kw,.art-text .langnote{max-width:900px}
+ .art-text h2.ch,.art-text h2.ch.has-shaft,.art-text h2.ch.compact{margin-left:-300px;grid-template-columns:250px minmax(0,1fr)}
+ .art-text h3,.art-text h2:not(.ch){margin-left:-300px;width:250px}
+ .art-text aside.term{width:240px}
+ .art-text figure.chart,.art-text .tw,.art-text .tcap{max-width:1100px}
+ html[data-fs="1"][lang=ko] .art-text{font-size:19px}html[data-fs="3"][lang=ko] .art-text{font-size:24px}html[data-fs="4"][lang=ko] .art-text{font-size:27px}
+ html[data-fs="1"][lang=en] .art-text{font-size:21px}html[data-fs="3"][lang=en] .art-text{font-size:25px}html[data-fs="4"][lang=en] .art-text{font-size:28px}
+}
+
+/* ---- 2. Ticker: slower (one lap 480s), reserves space, smaller on short screens ---- */
+.tk{animation-duration:480s}
+body{padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+html{scroll-padding-bottom:48px}
+@media(orientation:landscape) and (max-height:900px){
+ .tkr{height:calc(24px + env(safe-area-inset-bottom));font-size:11px;line-height:24px}
+ body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+ .top .in{height:52px}
+}
+@media(max-height:500px) and (orientation:landscape){   /* landscape phone: header scrolls away, ticker hidden */
+ .top{position:static}
+ .top .in{height:44px}
+ .tkr{display:none}
+ body{padding-bottom:0}
+ .ft{padding-bottom:40px!important}
+}
+
+/* ---- 3. Small screens: tables scroll to the screen edge, charts fit the width ---- */
+@media(max-width:560px){
+ .art-text .tw,.art-text .chart .wwc{margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .art-text .tw table{min-width:0}
+ .art-text .tw table:has(th:nth-child(3)){min-width:480px}
+ .art-text .tw table:has(th:nth-child(4)){min-width:560px}
+ .art-text .tw table:has(th:nth-child(5)){min-width:680px}
+ .art-text .tw table:has(th:nth-child(6)){min-width:760px}
+ .art-text .tw table th,.art-text .tw table td{padding-right:12px}
+ .art-text .chart .wwc svg{min-width:0}
+}
+
+/* ---- 4. Touch targets of at least 44px ---- */
+@media(pointer:coarse),(max-width:760px){
+ .top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+ .top .brand{display:inline-flex;align-items:center;min-height:44px}
+ .art-head .idx a{display:inline-block;padding:11px 2px;margin:-11px 0}
+ .fsz button{min-width:44px;min-height:44px}
+}
+html{overflow-x:clip}
+
+/* ---- 5. Chapter cards: small, in the text column, three shapes in rotation ---- */
+.shaft{width:auto!important;margin-left:0!important;margin-top:2.2em;margin-bottom:.6em;margin-right:0;min-height:0;padding:16px 20px 14px}
+.shaft .sh-n{position:absolute;right:14px;bottom:-.06em;font-size:84px;transform:rotate(-7deg);transform-origin:80% 90%}
+.shaft.flip .sh-n{right:auto;left:14px;transform:rotate(6deg)}
+.shaft .sh-t{font-size:clamp(28px,5.2vw,44px);line-height:1.02;max-width:calc(100% - 96px)}
+.shaft.flip .sh-t{max-width:none;margin-left:92px}
+.shaft .sh-t .w:nth-child(2n),.shaft .sh-t .w:nth-child(3n){margin-left:0}
+.shaft .sh-g{margin:0 0 12px;max-height:34px;overflow:hidden}
+.shaft .sh-f{position:static;display:block;margin-top:14px;font-size:11px}
+.art-text h2.ch.has-shaft{margin:0 0 .8em}
+/* B: every third card is a thin band on the heading line */
+.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft{padding:10px 16px;display:flex;align-items:baseline;gap:14px;min-height:0}
+.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-g,.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-f{display:none}
+.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-n{position:static;transform:none;font-size:34px;line-height:1;order:-1;margin:0}
+.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-t{font-size:24px;max-width:none;margin:0}
+/* C: every third card (offset) is a narrow tab on the left of the column, no float, so nothing can overlap it */
+@media(min-width:760px){
+ .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft{width:min(62%,420px)!important;padding:12px 16px}
+ .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-g,.art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-f{display:none}
+ .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-n{font-size:64px}
+ .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-t{font-size:30px}
+}
+/* the heading text under the card stays readable at every width */
+.art-text h2.ch.has-shaft .cht{font-size:clamp(22px,2.6vw,30px)}
+.shaft .sh-t .w{display:inline;margin-right:.28em}
+@media(min-width:1400px){
+ .art-text h2.ch.has-shaft .num{font-size:56px}
+ .art-text h2.ch.has-shaft .cht{font-size:clamp(26px,2.2vw,32px)}
+}
+.shaft.flip .sh-n{right:14px;left:auto;transform:rotate(-7deg);transform-origin:80% 90%}
+.shaft.flip .sh-t{margin-left:0;max-width:calc(100% - 96px);text-align:left}
+.shaft.flip .sh-t .w{margin-left:0!important}
+
+/* ---- 6. First paragraph after a chapter or section heading is indented 1em too ---- */
+html[lang] .art-text .ko>:is(h2,h3,h4)+p,html[lang] .art-text .en>:is(h2,h3,h4)+p,
+html[lang] .art-text .ko>p:first-child,html[lang] .art-text .en>p:first-child{text-indent:1em}
+html[lang] .art-text .ko>p.kw,html[lang] .art-text .en>p.kw,html[lang] .art-text .ko>p.tcap,html[lang] .art-text .en>p.tcap,html[lang] .art-text .ko>p.src,html[lang] .art-text .en>p.src{text-indent:0}
+
+/* ---- 7. Justified text: Korean breaks per syllable so Safari does not open wide word gaps; English hyphenates ---- */
+html[lang=ko] .art-text p,html[lang=ko] .art-text li{word-break:normal;line-break:strict;overflow-wrap:break-word}
+html[lang=en] .art-text p,html[lang=en] .art-text li{word-break:normal;hyphens:auto;-webkit-hyphens:auto}
+
+/* ---- 8. Air before a new chapter: about 5.5em on large screens, 3.5em on phones; sections (h3) keep their smaller gap ---- */
+.art-text .ko>:has(+h2.ch),.art-text .en>:has(+h2.ch){margin-bottom:3.5em}
+@media(min-width:760px){
+ .art-text .ko>:has(+h2.ch),.art-text .en>:has(+h2.ch){margin-bottom:5.5em}
+}
+
+/* ---- 9. Nothing may sit on top of anything else: blocks clear the side-note column and each other ---- */
+@media(min-width:1400px){
+ .art-text figure,.art-text .tw,.art-text .tcap,.art-text blockquote,.art-text .summary,.art-text .plate,.art-text h2.ch,.art-text ol,.art-text ul{clear:right}
+}
+.art-text h2.ch,.art-text figure,.art-text .tw,.art-text blockquote{clear:both}
+@media(min-width:1400px){.art-text h2.ch,.art-text figure,.art-text .tw,.art-text blockquote{clear:both}}
+
+/* ---- 10. Term notes: `용어*` in the text, `[*] 용어: 설명` under the paragraph, set small and grey ---- */
+sup.gref{color:var(--a);font-size:.8em;line-height:0;margin-left:1px}
+.art-text p.gloss{font-size:.82em;line-height:1.7;color:#55544e;margin:-.5em 0 1.3em;padding-left:1.5em;text-indent:-1.5em;text-align:left}
+html[lang] .art-text .ko>p.gloss,html[lang] .art-text .en>p.gloss,html[lang] .art-text .ko>p.gloss+p,html[lang] .art-text .en>p.gloss+p{text-indent:-1.5em}
+html[lang] .art-text .ko>p.gloss+p,html[lang] .art-text .en>p.gloss+p{text-indent:0}
+.art-text p.gloss+p.gloss{margin-top:-1em}
+.art-text p.gloss .gm{color:var(--a);margin-right:.4em}
+.art-text p.gloss b{color:#0B0B0B;font-weight:700;margin-right:.3em}
+
+/* ---- 11. Chapter rail at the right edge (>=1400px) ---- */
+.toc-rail{display:none}
+@media(min-width:1400px){
+ .toc-rail{display:flex;flex-direction:column;align-items:flex-end;gap:2px;position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:35;max-height:70vh;overflow:hidden;font-family:'MagPx','MagKR',sans-serif;font-size:12px;line-height:1.3}
+ .toc-rail[hidden]{display:none}
+ .toc-rail a{display:flex;align-items:center;gap:8px;max-width:44px;overflow:hidden;white-space:nowrap;text-decoration:none;color:#8c8b85;background:transparent;padding:6px 8px;border-right:2px solid #c9c7c0}
+ .toc-rail i{font-style:normal;min-width:20px;text-align:right}
+ .toc-rail span{opacity:0}
+ .toc-rail a.on{color:var(--a);border-right-color:var(--a)}
+ .toc-rail:hover,.toc-rail:focus-within{background:rgba(247,246,243,.96);box-shadow:0 0 0 1px #0B0B0B;padding:6px 0}
+ .toc-rail:hover a,.toc-rail:focus-within a{max-width:max(150px,min(240px,calc(100vw - 1290px)));color:#0B0B0B}
+ .toc-rail:hover a.on,.toc-rail:focus-within a.on{color:var(--a)}
+ .toc-rail:hover span,.toc-rail:focus-within span{opacity:1;overflow:hidden;text-overflow:ellipsis}
+ .toc-rail a:hover{background:#0B0B0B;color:#F7F6F3}
+}
+@media print{.toc-rail{display:none!important}}
