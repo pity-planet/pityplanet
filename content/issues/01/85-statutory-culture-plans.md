@@ -23,7 +23,7 @@ date: 2026-12-12
 === ko
 <p class="kw"><span>주제어</span> 법정계획, 문화정책, 기본계획, 문화기본법, 지역문화진흥법, 도서관발전종합계획, 문화재 기본계획, 콘텐츠산업 진흥 기본계획, 계획 공백</p>
 
-## Ⅰ. 서론
+## Ⅰ. 서른 개의 계획
 
 ### 1. 계획 30개가 3년 안에 끝난다
 
@@ -1328,7 +1328,7 @@ date: 2026-12-12
 === en
 <p class="kw"><span>Keywords</span> statutory plans, cultural policy, basic plans, Framework Act on Culture, library development plan, heritage basic plan, content industry plan, planning gaps</p>
 
-## I. Introduction
+## I. Thirty plans
 
 ### 1. Thirty plans end within three years
 

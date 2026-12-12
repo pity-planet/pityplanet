@@ -82,13 +82,13 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 한 가지 짚어 둘 점이 있다. 이 시험에서 음악 자체는 흠을 입지 않는다. 시험대에 오르는 것은 음악을 매개로 만들어진 관계다. 팬 사이트는 같은 음악을 좋아한다는 이유로 사람들을 이어 주지만, 그 연결이 서로의 현실을 보증하지는 않는다. 푸른 고양이가 위로해 준 사람은 푸른 고양이를 괴롭히는 사람이었다. 이 구조를 놓고 영화를 음악이 가진 힘에 대한 영화로 읽을 수도 있고, 음악 주위에 생기는 공동체의 약점에 대한 영화로 읽을 수도 있다.
 
-## 촬영
+## 거친 입자의 디지털 화면
 
 > [질문] 왜 디지털 카메라로 찍었는가?
 
 이 영화는 소니 CineAlta HDW-F900으로 찍혔다. 이와이는 2019년 한 매체와의 대화에서 처음에는 필름으로 찍을 생각도 했지만 생생한 영화여서 이런 카메라가 더 맞을 것 같았다고 말했다.[^5] 오헤어는 입자가 거칠고 불안정한 디지털 영상이 풀의 초록빛과 밤 장면에서 두드러진다고 평했고, 카메라의 불빛이 의도된 룩의 일부라고 보았다.[^3] 디지털 영상이라는 선택은 이야기의 날것 같은 느낌과 맞물리고, 게시판의 글처럼 즉각적인 매체에서 출발한 영화라는 점과도 어울린다.
 
-## 콘서트
+## 도쿄 공연장에서 만난 두 사람
 
 > [질문] 콘서트 장면에서 두 세계는 어떻게 부딪히는가?
 
@@ -194,13 +194,13 @@ The film tests the belief that music saves people all the way through. Yuichi ge
 
 One point deserves notice. In this test the music itself is not marked. What is tested is the relationship built around music. A fan site joins people because they like the same music, but the connection does not guarantee each other's lives. The one Blue Cat comforted was the one hurting Blue Cat. One can read the film as about the power of music, or as about the weakness of the communities that form around it.
 
-## Camera
+## Grainy digital footage
 
 > [Question] Why was it shot on a digital camera?
 
 The film was shot on a Sony CineAlta HDW-F900. Iwai said in 2019 that he had first considered film stock, but because the story was raw he thought a camera like this might suit it better.[^5] O'Hehir found the grainy, unstable digital image striking in the green of grass and in night scenes, and judged the camera's light a deliberate part of the look.[^3] The choice of digital video fits the raw feel of the story and also suits a film that came from a medium as immediate as a bulletin board post.
 
-## The concert
+## Two people at the Tokyo concert
 
 > [Question] How do the two worlds collide in the concert scene?
 

@@ -23,7 +23,7 @@ date: 2026-12-12
 === ko
 <p class="kw"><span>주제어</span> MZ세대, 극우화, 정치혐오, 비-이데올로기, 보수화, 냉소, 밈과 유머, 온라인 커뮤니티, 라이브 스트리밍, 관계적 밀도</p>
 
-## Ⅰ. 서론
+## Ⅰ. 관심 없다는 청년
 
 > [질문] 정치에 관심이 없다고 말하는 세대에서, 어떻게 가장 날 선 정치적 행동이 나오는가?
 
@@ -354,7 +354,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 넷째, 세대로 읽을 것인가다. 김창환·최성수는 청년 남성의 보수화가 20여 년 이어진 현상이라고 했고, 장민욱·양승훈은 보수 정당 투표가 늘어도 이념의 우경화·극우화로 단정할 근거는 부족하다고 했다.[^4][^6] 투표의 이동과 이념의 이동은 다른 층위이며, 이 글이 비-이데올로기라고 부른 상태는 두 층위가 어긋나는 자리다.
 
-## Ⅶ. 전망
+## Ⅶ. 세 가지 시나리오
 
 > [질문] 이념을 정하지 않은 다수는 앞으로 어느 쪽으로 움직이는가?
 
@@ -379,7 +379,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 
 김창환·최성수는 서구 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 근저에 있을 가능성이 높다고 보고, 극우를 가르는 기준이 절차적 민주주의 수용성이 아니라 약자를 대하는 태도라면 극우의 확산을 막는 과제는 약자 포용의 저변을 넓히는 문제로 모인다고 썼다.[^12] 장민욱·양승훈의 분석을 합치면 대응의 방향은 두 가지다. 약자를 대하는 태도를 건드리는 제도와 담론의 일관성, 그리고 정치를 이야기할 수 있는 관계를 만드는 일이다. 기존 정치의 언어를 유보 상태의 사람들에게 다시 주입하는 것은 길이 아니다. 사람들이 공동의 문제를 발견하고 다른 사람과 관계를 맺으며 자신의 경험을 공적인 언어로 말할 환경이 먼저다.
 
-## Ⅷ. 결론
+## Ⅷ. 지금 말할 수 있는 것
 
 이 글은 MZ세대의 극우화를 세 질문으로 읽었다.
 
@@ -435,7 +435,7 @@ KGSS 자료의 추가 분석에서 청년 남성의 보수화는 어느 시점�
 === en
 <p class="kw"><span>Keywords</span> MZ generation, far-right turn, political disaffection, non-ideology, conservative shift, cynicism, memes and humor, online communities, live streaming, relational density</p>
 
-## I. Introduction
+## I. Young people who say they do not care
 
 > [Question] How can the sharpest political action come from a generation that says it takes no interest in politics?
 
@@ -768,7 +768,7 @@ Third, whether the online world is a cause or a channel. There are experimental 
 
 Fourth, whether to read by generation. Kim and Choi say young men's conservative shift has continued for some twenty years, and Jang and Yang say that even if votes for conservative parties rise, grounds are insufficient to conclude that ideology has shifted right or far right.[^4][^6] A shift in votes and a shift in ideology are different layers, and the state this article calls non-ideology is where the two layers come apart.
 
-## VII. Outlook
+## VII. Three scenarios
 
 > [Question] In which direction will the majority that has not decided on an ideology move?
 
@@ -793,7 +793,7 @@ Scenario C is the formation of new political subjects. Political cynicism does n
 
 Kim and Choi judge that, where Western far-right orientation formed around anti-immigration, in Korea hostility toward the vulnerable is likely the base, and that if the line dividing the far right is attitude toward the vulnerable rather than acceptance of procedural democracy, the task of stopping the spread of far-right orientation comes down to widening the base of inclusion for the vulnerable.[^12] Combined with Jang and Yang's analysis, the direction of response is twofold: consistency of the institutions and discourse that touch attitudes toward the vulnerable, and making relationships in which politics can be talked about. Feeding the language of existing politics back to people in postponement is not the way. An environment where people find common problems, form relationships with others and put their experience into public language comes first.
 
-## VIII. Conclusion
+## VIII. What can be said now
 
 This article read the far-right turn of the MZ generation through three questions.
 
