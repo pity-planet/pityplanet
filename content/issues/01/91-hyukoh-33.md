@@ -75,7 +75,7 @@ date: 2026-12-12
 > [질문] 앨범은 어디에서 어떻게 만들어졌는가?
 
 <figure class="plate" id="ph1">
-<img src="img/fx/91-hyukoh-riso.png" data-print="photo/issue01/print/91-hyukoh_print_gray.jpg" alt="푸른 조명 아래 무대에서 연주하는 혁오 세 명과 관객의 뒷모습" loading="lazy">
+<img src="img/91-hyukoh.jpg" data-print="photo/issue01/print/91-hyukoh_print_gray.jpg" alt="푸른 조명 아래 무대에서 연주하는 혁오 세 명과 관객의 뒷모습" loading="lazy">
 <figcaption><b>사진 1</b> 공연 중인 혁오. 2017년 7월 2일, 타이완 가오슝.</figcaption>
 <p class="src">사진: reeqhair, 2017년 7월 2일. 출처: Flickr, 사진 번호 35599026591. CC BY 2.0.</p>
 </figure>
@@ -361,7 +361,7 @@ Set side by side, the two number albums show a clear change of scale. Tracks ros
 > [Question] Where and how was the album made?
 
 <figure class="plate" id="ph1">
-<img src="img/fx/91-hyukoh-riso.png" data-print="photo/issue01/print/91-hyukoh_print_gray.jpg" alt="Three members of Hyukoh playing on a stage under blue lights, with the audience in silhouette" loading="lazy">
+<img src="img/91-hyukoh.jpg" data-print="photo/issue01/print/91-hyukoh_print_gray.jpg" alt="Three members of Hyukoh playing on a stage under blue lights, with the audience in silhouette" loading="lazy">
 <figcaption><b>Photo 1</b> Hyukoh on stage in Kaohsiung, Taiwan, 2 July 2017.</figcaption>
 <p class="src">Photo: reeqhair, 2 July 2017. Source: Flickr photo 35599026591. CC BY 2.0.</p>
 </figure>

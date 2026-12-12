@@ -86,7 +86,7 @@ date: 2026-12-12
 > [질문] 2025년 공연 판매액 18.8% 증가는 무엇이 만들었고, 2026년에는 왜 방향이 두 번 바뀌었는가?
 
 <figure class="plate" id="ph1">
-<img src="img/fx/45-sac-riso.png" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="서울 예술의전당 오페라하우스 외관" loading="lazy">
+<img src="img/45-sac.jpg" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="서울 예술의전당 오페라하우스 외관" loading="lazy">
 <figcaption><b>사진 1</b> 서울 예술의전당. 2011년 7월.</figcaption>
 <p class="src">사진: Jirka Matousek, 2011년 7월 7일. 출처: Flickr, 사진 번호 8405546773. CC BY 2.0.</p>
 </figure>
@@ -710,7 +710,7 @@ With that frame in hand, the first thing to check is the size of the whole marke
 > [Question] What produced the 18.8% rise in 2025 performance sales, and why did the direction change twice in 2026?
 
 <figure class="plate" id="ph1">
-<img src="img/fx/45-sac-riso.png" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="Exterior of the Seoul Arts Center opera house" loading="lazy">
+<img src="img/45-sac.jpg" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="Exterior of the Seoul Arts Center opera house" loading="lazy">
 <figcaption><b>Photo 1</b> The Seoul Arts Center, July 2011.</figcaption>
 <p class="src">Photo: Jirka Matousek, 7 July 2011. Source: Flickr photo 8405546773. CC BY 2.0.</p>
 </figure>

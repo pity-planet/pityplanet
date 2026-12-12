@@ -28,7 +28,7 @@ date: 2026-12-12
 > [질문] 시부야계라는 이름은 어떤 음악을 가리키고, 누가 그 이름을 붙였는가?
 
 <figure class="plate" id="ph1">
-<img src="img/fx/77-shibuya-riso.png" data-print="photo/issue01/print/77-shibuya_print_gray.jpg" alt="밤의 시부야 스크램블 교차로와 횡단하는 사람들" loading="lazy">
+<img src="img/77-shibuya.jpg" data-print="photo/issue01/print/77-shibuya_print_gray.jpg" alt="밤의 시부야 스크램블 교차로와 횡단하는 사람들" loading="lazy">
 <figcaption><b>사진 1</b> 밤의 시부야 스크램블 교차로. 2023년 9월.</figcaption>
 <p class="src">사진: Syced, 2023년 9월 2일. 출처: Wikimedia Commons, ‘Shibuya Scramble crossing.jpg’. CC0.</p>
 </figure>
@@ -610,7 +610,7 @@ SNC 시리즈에서 피쉬만즈의 이름이 붙은 회차는 2010년 SNC.10 �
 > [Question] What music does the name Shibuya-kei refer to, and who gave it that name?
 
 <figure class="plate" id="ph1">
-<img src="img/fx/77-shibuya-riso.png" data-print="photo/issue01/print/77-shibuya_print_gray.jpg" alt="Shibuya Scramble crossing at night with people crossing" loading="lazy">
+<img src="img/77-shibuya.jpg" data-print="photo/issue01/print/77-shibuya_print_gray.jpg" alt="Shibuya Scramble crossing at night with people crossing" loading="lazy">
 <figcaption><b>Photo 1</b> The Shibuya Scramble crossing at night, September 2023.</figcaption>
 <p class="src">Photo: Syced, 2 September 2023. Source: Wikimedia Commons, “Shibuya Scramble crossing.jpg”. CC0.</p>
 </figure>
