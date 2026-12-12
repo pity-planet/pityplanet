@@ -1,6 +1,6 @@
 ---
 title_en: The Text Message as a Spirit, Personal Shopper
-title_ko: 문자 메시지가 유령이 되는 조건, 「퍼스널 쇼퍼」
+title_ko: 「퍼스널 쇼퍼」, 문자 메시지가 유령이 되는 조건
 dek_en: Olivier Assayas's 2016 ghost story won the Cannes directing prize after being booed at its first screening. Its longest sequence is a conversation on a phone.
 dek_ko: 올리비에 아사야스의 2016년 영화는 첫 상영에서 야유를 받고도 칸 영화제 감독상을 받았다. 영화에서 가장 긴 장면은 휴대전화 속 대화다.
 cover_en: Booed at Cannes, then Best Director
