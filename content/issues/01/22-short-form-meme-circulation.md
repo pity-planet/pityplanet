@@ -101,7 +101,7 @@ date: 2026-12-12
 
 다른 조사도 같은 순서를 보인다. 컨슈머인사이트가 2025년 상반기에 만 14세 이상 3,151명에게 물은 결과, 숏폼을 주로 보는 플랫폼은 유튜브 쇼츠 75%, 인스타그램 릴스 43%, 틱톡 20%, 네이버 클립 17%였다(최대 3순위 복수 응답). 숏폼을 한 번 보기 시작하면 평균 21분을 본다는 응답도 나왔다.[^21] 청소년으로 내려가면 순서가 달라진다. 한국언론진흥재단이 한국갤럽에 맡겨 2025년 6~9월 초등 4학년부터 고등 3학년까지 2,674명을 조사한 결과, 온라인 동영상 시청은 하루 200.6분이었고 가장 많이 쓰는 플랫폼으로는 인스타그램 릴스가 37.2%, 유튜브가 35.8%, 유튜브 쇼츠가 16.5%, 틱톡이 8.0%를 차지했다.[^22] 두 조사는 대상과 문항이 달라 곧바로 견줄 수 없다. 그래도 성인에게는 쇼츠가, 청소년에게는 릴스가 가장 많이 꼽히고 틱톡의 몫은 어느 연령에서도 크지 않다는 점은 읽힌다. 한국에서 밈이 퍼지는 길은 연령에 따라 달라진다.
 
-이용자가 숏폼을 보는 이유는 짧아서 부담이 없다는 응답이 76.0%로 가장 많았고, 재미있는 부분만 보려고(51.4%), 추천 알고리즘 때문(47.0%)이 뒤를 이었다.[^4] 응답자의 거의 절반이 알고리즘을 이유로 든다는 사실은 눈여겨볼 만하다. 이용자가 피드가 가져다주는 것을 보는 방식에 익숙해졌음을 보여 준다고 읽을 수 있다.
+이용자가 숏폼을 보는 이유는 짧아서 부담이 없다는 응답이 76.0%로 가장 많았고, 재미있는 부분만 보려고(51.4%), 추천 알고리즘 때문(47.0%)이 뒤를 이었다.[^4] 응답자의 거의 절반이 알고리즘을 이유로 들었으니, 이용자가 피드가 가져다주는 것을 보는 방식에 익숙해졌다고 읽을 수 있다.
 
 <figure class="chart" id="fig2">
 <figcaption><b>그림 2</b> 숏폼을 보는 이유 (%)</figcaption>
@@ -115,11 +115,11 @@ date: 2026-12-12
 
 즐겨 보는 숏폼의 종류도 밈의 성격을 알려 준다. 예능·오락 편집본이 62.1%로 가장 많았고, 드라마 편집본(38.1%), 생활·정보(36.9%), 뉴스·시사(31.8%), 영화 편집본(29.3%)이 뒤따랐다.[^4] 상위 두 항목과 다섯째 항목이 모두 이미 있는 방송과 영화를 잘라 다시 엮은 영상이다. 한국의 숏폼에서는 새로 찍은 영상만큼이나 원본에서 떼어 낸 장면이 밈의 재료로 돈다.
 
-쇼핑 링크를 눌러 본 숏폼 이용자는 33.3%였고, 그중 31.4%가 실제로 샀다.[^4] 숏폼이 구매 통로로도 쓰인다는 것을 보여 준다. 원작 시청으로 이어지는 정도는 이보다 낮다. 콘진원이 정리한 자료에서 숏폼 시청자 가운데 원작 콘텐츠 시청으로 이어진 비율은 11.3%였다.[^3] 조각을 보고 본편으로 가는 사람이 열 명에 한 명 남짓이라는 뜻이다.
+쇼핑 링크를 눌러 본 숏폼 이용자는 33.3%였고, 그중 31.4%가 실제로 샀다.[^4] 숏폼은 구매 통로로도 쓰인다. 원작 시청으로 이어지는 정도는 이보다 낮다. 콘진원이 정리한 자료에서 원작 콘텐츠 시청으로 이어진 비율은 11.3%에 그쳤다.[^3]
 
 ### 2. 해외
 
-해외 자료도 같은 방향이다. 로이터연구소의 2025년 보고서에서 소셜 영상으로 뉴스를 보는 비율은 2020년 52%에서 2025년 65%로 올랐고, 어떤 형태든 영상으로 뉴스를 본다는 비율은 67%에서 75%로 올랐다.[^2] 2026년 보고서는 뉴스에 쓰는 플랫폼으로 페이스북 43%, 유튜브 34%, 인스타그램 26%, 틱톡 20%를 꼽았다. 틱톡의 뉴스 이용은 미국 10%, 영국 7%인 반면 태국과 케냐에서는 절반을 넘었다.[^1] 같은 틱톡이라도 나라마다 쓰이는 자리가 이만큼 다르다. 한국의 플랫폼 순위와 견주면 영상 형식은 같아도 중심이 되는 플랫폼은 나라마다 다르다.
+해외 자료도 같은 방향이다. 로이터연구소의 2025년 보고서에서 소셜 영상으로 뉴스를 보는 비율은 2020년 52%에서 2025년 65%로 올랐고, 어떤 형태든 영상으로 뉴스를 본다는 비율은 67%에서 75%로 올랐다.[^2] 2026년 보고서는 뉴스에 쓰는 플랫폼으로 페이스북 43%, 유튜브 34%, 인스타그램 26%, 틱톡 20%를 꼽았다. 틱톡의 뉴스 이용은 미국 10%, 영국 7%인 반면 태국과 케냐에서는 절반을 넘었다.[^1] 같은 틱톡이라도 나라마다 쓰이는 자리가 이만큼 다르다.
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 영상으로 뉴스를 매주 보는 비율, 2020년과 2025년 (48개 시장 평균, %)</figcaption>
@@ -192,7 +192,7 @@ Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖
 
 ### 3. 이용자가 알고리즘을 읽는 방식
 
-이용자들은 알고리즘이 어떻게 움직이는지 나름대로 짐작하며 영상을 만든다. Klug 등은 2021년 연구에서 틱톡 이용자 28명과 인터뷰해, 이용자들이 영상 반응과 올리는 시간, 해시태그를 쌓는 방법이 노출을 좌우한다고 믿는다는 것을 확인했다. 이어 인기 영상 목록에서 모은 영상 30만 617건을 분석했더니 댓글·좋아요·공유 같은 반응이 많을수록, 또 특정 시간대에 올릴수록 인기 영상에 오를 가능성이 높았다. 인기 해시태그를 쌓는 방법은 효과가 확인되지 않았다.[^30] 이용자의 믿음 가운데 일부는 맞고 일부는 틀린 채로 퍼져 있다는 이야기다.
+이용자들은 알고리즘이 어떻게 움직이는지 나름대로 짐작하며 영상을 만든다. Klug 등은 2021년 연구에서 틱톡 이용자 28명과 인터뷰해, 이용자들이 영상 반응과 올리는 시간, 해시태그를 쌓는 방법이 노출을 좌우한다고 믿는다는 것을 확인했다. 이어 인기 영상 목록에서 모은 영상 30만 617건을 분석했더니 댓글·좋아요·공유 같은 반응이 많을수록, 또 특정 시간대에 올릴수록 인기 영상에 오를 가능성이 높았다. 인기 해시태그를 쌓는 방법은 효과가 확인되지 않았다.[^30]
 
 알고리즘은 이용자에게 낯설기만 한 대상도 아니다. Taylor와 Chen은 사전 등록한 두 연구, 곧 설문과 2주간의 일기 조사에서 포유 피드가 자신의 정체성과 닿는 긍정적 콘텐츠를 자주 보여 준다고 느낄수록 알고리즘이 자기 반응에 응답한다는 인식이 높고, 그 인식이 높을수록 사회적 연결감도 높다는 결과를 얻었다.[^31] 알고리즘이 사회적 연결을 해친다는 통념과 다른 결과다. Kang과 Lou의 인터뷰 연구에서도 이용자들은 개인화를 받아들이면서 알고리즘이 자기 취향에 맞도록 의도적으로 영향을 주고 있었다.[^32]
 
@@ -212,13 +212,13 @@ Weng 등은 2012년 『사이언티픽 리포트(Scientific Reports)』 논문�
 
 Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 여러 영역의 수십 년치 자료를 모아, 문화 항목이 집단의 주의를 받는 곡선이 가팔라지고 기간은 짧아졌다는 것을 보였다. 모형은 콘텐츠의 생산과 소비가 늘어 주의가 더 빨리 소진되기 때문이라고 설명했다.[^14] Ford 등은 2023년 레딧의 밈을 생태계에 견주어 분석했다. 밈의 개체 수는 10년 동안 전체 콘텐츠 생산량과 거의 같은 비율로 늘었고, 밈의 다양성은 공동체 수준에서 조금 줄었으며, 밈의 평균 수명은 크게 짧아졌다. 연구진은 이를 한정된 주의를 두고 벌어지는 경쟁이 심해진 증거로 읽었다.[^15] Coscia는 이보다 앞서 2013년 밈 사이트 퀵밈(Quickmeme)의 수백 개 밈과 수천 개 구현 자료로 밈이 성공하는 데 영향을 주는 특성을 통계로 서술했다.[^35]
 
-앞의 두 연구를 이으면 한 줄이 그려진다. 콘텐츠가 늘수록 주의는 더 빨리 소진되고, 밈은 더 빨리 난립하며 더 빨리 사라진다. 숏폼은 올리는 문턱이 낮고 피드가 끊임없이 새것을 내보내므로, 이 압력이 가장 세게 걸리는 곳이라고 짐작할 수 있다. 다만 이 연구들은 틱톡의 소리 한 건이나 챌린지 하나의 수명을 직접 재지 않았다. 숏폼에서 밈의 수명이 얼마나 줄었는지는 같은 방법을 틱톡 자료에 적용한 연구가 나와야 숫자로 말할 수 있다.
+앞의 두 연구를 이으면 한 줄이 그려진다. 콘텐츠가 늘수록 주의는 빨리 소진되고, 밈은 난립하다 일찍 사라진다. 숏폼은 올리는 문턱이 낮고 피드가 끊임없이 새것을 내보내므로, 이 압력이 가장 세게 걸리는 곳이라고 짐작할 수 있다. 다만 이 연구들은 틱톡의 소리 한 건이나 챌린지 하나의 수명을 직접 재지 않았다. 숏폼에서 밈의 수명이 얼마나 줄었는지는 같은 방법을 틱톡 자료에 적용한 연구가 나와야 숫자로 말할 수 있다.
 
 숏폼 피드의 구조는 이 가정과 닮았다. 화면에는 한 번에 영상 한 편이 뜨고, 넘기면 다음 영상이 오며, 이용자가 하루에 쓸 수 있는 시간은 정해져 있다. 새로 올라온 영상은 그 시간을 두고 앞서 퍼진 영상과 다툰다. 이 조건에서는 밈이 하나 터질 때마다 다른 밈이 밀려난다.
 
 ### 2. 2024~2026년의 밈과 사건
 
-최근 두 해의 밈을 연표로 놓으면 수명의 감각이 잡힌다.
+최근 두 해의 밈과 사건을 연표로 놓는다.
 
 <p class="tcap" id="tab2"><b>표 2</b> 숏폼·밈과 관련한 주요 사건, 2024년 12월~2026년 12월</p>
 
@@ -243,13 +243,13 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 ### 3. 수명을 읽는 법
 
-세 사례에는 공통점이 하나 있다. 만들기 쉽고 따라 하기 쉬운 형식이라는 점이다. 지브리풍 변환은 사진 한 장과 한 줄 요청이면 끝났고, '67'은 손동작 하나로 따라 할 수 있었다. 이용자가 힘들이지 않고 낼 수 있는 변주가 많을수록 밈은 빨리 번지고, 그만큼 피드에서 빨리 같아 보인다. 웽의 모형과 포드의 결과에 비추면 쉽게 퍼지는 만큼 쉽게 포화된다는 것이 필자의 해석이다. 개별 밈의 수명을 쟀다는 뜻이 아니고, 공개된 자료에서 사례들이 같은 쪽을 가리킨다는 정도의 읽기다.
+두 사례에는 공통점이 하나 있다. 만들기 쉽고 따라 하기 쉬운 형식이라는 점이다. 지브리풍 변환은 사진 한 장과 한 줄 요청이면 끝났고, '67'은 손동작 하나로 따라 할 수 있었다. 이용자가 힘들이지 않고 낼 수 있는 변주가 많을수록 밈은 빨리 번지고, 그만큼 피드에서 빨리 같아 보인다. Weng의 모형과 Ford의 결과에 비추면 쉽게 퍼지는 만큼 쉽게 포화된다는 것이 필자의 해석이다. 개별 밈의 수명을 쟀다는 뜻이 아니고, 공개된 자료에서 사례들이 같은 쪽을 가리킨다는 정도의 읽기다.
 
 변주가 이어지면 수명은 다르게 흐른다. 사전 사이트는 '67'에서 갈라져 나온 말로 '식스센디(six-sendy)'와 '41'을 들었다.[^38] 같은 틀을 이용자가 계속 바꿔 쓰면 한 번의 큰 유행이 여러 번의 작은 유행으로 쪼개져 이어진다. Shifman의 틀로 보면 내용과 형식은 두고 태도만 바꾸는 변주가 그 역할을 한다. 이 역시 필자의 해석이며, 이 쪼개짐이 수명을 실제로 늘리는지는 시계열 자료가 있어야 확인된다.
 
 ## Ⅵ. 음원으로 번지는 경로
 
-### 1. 상위 10% 곡이 틱톡 창작의 96%를 쓴다
+### 1. 상위 10% 곡이 틱톡 영상 제작의 96%를 차지한다
 
 숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다. 소리가 곧 밈의 틀이 되는 곳이다.[^9]
 
@@ -272,11 +272,11 @@ Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아
 
 한국에서는 틱톡과 음악 앱을 직접 잇는 장치가 있다. 2024년 11월 보도에 따르면 틱톡은 매주 인기 음원 30곡을 멜론DJ 서비스의 틱톡 계정으로 '틱톡 주간차트' 플레이리스트에 올리고, 멜론과 제휴해 틱톡에서 찾은 노래를 멜론 앱에 저장하는 기능을 도입했다. 그해 10월 넷째 주 주간차트 1위는 블랙핑크 로제의 「APT.」였고, 마리탱의 「가장 예쁜 별을 너에게」는 숏폼 200만 개 이상에, 오데타리(Odetari)의 「KEEP UP」은 140만 개 이상에 쓰였다.[^45] 「APT.」는 틱톡의 '2025 올해의 음악'에서 국내 1위, 글로벌 6위에 올랐다고 소속사가 밝혔다.[^46]
 
-이런 사례는 한국에서 숏폼의 유행과 음원 소비가 닿는 경로가 제도처럼 갖춰졌음을 보여 준다. 콘진원의 11.3%는 영상 콘텐츠의 숏폼을 본 사람 가운데 원작 시청으로 이어진 비율이어서 음원에 그대로 대입할 수 없다. 음원에서는 Winkler 등의 결과처럼 틱톡 노출이 스트리밍 수요를 지탱한다는 증거가 있고, 그 효과는 바이럴 곡에 몰려 있다.
+이런 사례는 한국에서 숏폼의 유행과 음원 소비가 닿는 경로가 제도처럼 갖춰졌음을 보여 준다. 콘진원의 11.3%는 영상 콘텐츠의 원작 시청에 대한 값이어서 음원에 그대로 대입할 수 없다. 음원에서는 Winkler 등의 결과처럼 틱톡 노출이 스트리밍 수요를 지탱한다는 증거가 있고, 그 효과는 바이럴 곡에 몰려 있다.
 
 ### 3. 상품으로의 전이
 
-숏폼에서 옮겨 가는 것은 곡만이 아니다. 앞서 본 콘진원 조사에서 숏폼 이용자의 33.3%가 영상 속 쇼핑 링크에 들어갔고, 그중 31.4%가 샀다.[^4] 두 비율을 이어 계산하면 숏폼 이용자 열 명 가운데 한 명꼴(약 10.5%)이 링크로 구매한 경험이 있다. 원작 시청으로 이어진 비율 11.3%와 비슷한 크기다. 한국의 숏폼에서 이용자가 영상 밖으로 나가는 문은 원작으로 가는 문과 상품으로 가는 문이 비슷한 폭으로 열려 있는 셈이다.
+숏폼에서 옮겨 가는 것은 곡만이 아니다. 앞서 본 콘진원 조사에서 숏폼 이용자의 33.3%가 영상 속 쇼핑 링크에 들어갔고, 그중 31.4%가 샀다.[^4] 두 비율을 이어 계산하면 숏폼 이용자 열 명 가운데 한 명꼴(약 10.5%)이 링크로 구매한 경험이 있다. 원작 시청으로 이어진 비율 11.3%와 비슷한 크기다. 두 비율은 분모가 달라 크기를 가늠하는 데만 쓴다.
 
 ## Ⅶ. AI가 만든 밈
 
@@ -317,7 +317,7 @@ OpenAI가 지브리풍 유행 직후 생존 작가의 화풍을 요청하면 거
 
 ### 6. 챗봇으로 뉴스를 보는 사람이 10%, 한국은 14%가 되었다
 
-AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱톡 이용자 인터뷰에서 AI가 콘텐츠 제작과 네트워킹을 돕는다고 보았다.[^32] 여기에 만드는 사람이 사라지면 모방의 대상은 사람의 몸짓에서 모델이 내놓는 장면으로 옮겨 간다. 같은 틀을 따라 찍는 일이 같은 요청문을 따라 입력하는 일로 바뀌는 것이다. 지브리풍 변환이 그랬다.
+AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱톡 이용자 인터뷰에서 AI가 콘텐츠 제작과 네트워킹을 돕는다고 보았다.[^32] AI가 영상을 직접 만들면 모방의 대상은 사람의 몸짓에서 모델이 내놓는 장면으로 옮겨 간다. 같은 틀을 따라 찍는 일이 같은 요청문을 따라 입력하는 일로 바뀌는 것이다. 지브리풍 변환이 그랬다.
 
 찾는 쪽에서도 변화가 시작되었다. 로이터연구소의 2026년 보고서에서 AI 챗봇으로 뉴스를 매주 본다는 사람은 10%로 전해의 7%에서 늘었고, 35세 미만에서는 16%였다. 한국은 14%로 1년 사이 두 배가 된 시장으로 꼽혔다. 챗봇 답변을 믿는다는 사람은 20%에 그쳤으며, 온라인에서 무엇이 진짜이고 가짜인지 걱정한다는 응답은 62%로 4%포인트 늘었다.[^1] 피드가 아닌 질문창이 정보를 건네는 길이 열리고 있고, 그 길을 믿는 정도는 아직 낮다.
 
@@ -380,7 +380,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 구조를 여섯 대목으로 나누어 읽었다. 추천은 이용자의 행동에 반응하면서도 낯선 영상을 일부러 섞는다. 설계는 같은 소리와 형식으로 따라 하기 쉽게 만들고, 따라 한 영상들이 모여 밈이 된다. 한국에서는 방송과 영화의 편집본이 큰 몫을 차지하며, 그 시청이 원작으로 이어지는 비율은 11.3%다. 밈의 수명은 한정된 주의를 두고 벌이는 경쟁 때문에 짧아지는 쪽으로 연구들이 가리키고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠려 있다.
 
-2025~2026년에는 두 가지가 겹쳤다. AI가 밈의 생산 비용을 없애면서 슬롭이라는 말이 올해의 단어가 되었고, 각국이 추천 시스템과 무한 스크롤을 규제 대상으로 올려놓았다. 한국의 입법 논의는 2026년 12월 현재 국회에 9건이 계류한 단계다. 이 글은 틱톡 안에서 밈의 수명을 직접 잰 연구가 아직 드물다는 점을 한계로 남기며, 한국 이용자를 대상으로 추천의 작동을 감사한 연구와 숏폼 밈의 수명 측정이 다음 과제다.
+2025~2026년에는 두 가지가 겹쳤다. AI가 밈의 생산 비용을 없애면서 슬롭이라는 말이 올해의 단어가 되었고, 각국이 추천 시스템과 무한 스크롤을 규제 대상으로 올려놓았다. 한국의 입법 논의는 2026년 12월 현재 국회에 9건이 계류한 단계다. 이 글의 한계는 틱톡 안에서 밈의 수명을 직접 잰 연구가 아직 드물다는 점이다. 한국 이용자를 대상으로 추천의 작동을 감사한 연구와 숏폼 밈의 수명 측정이 다음 과제다.
 
 ## 참고문헌
 
@@ -535,7 +535,7 @@ Users said they watch short-form video because it is short enough to be no burde
 
 The kinds of short-form video people watch also say something about memes. Edited cuts of variety shows came first at 62.1%, followed by drama cuts (38.1%), life and information (36.9%), news and current affairs (31.8%) and film cuts (29.3%).[^4] The first, second and fifth items are all clips cut from existing broadcasts and films and put back together. In Korea, scenes lifted from the original circulate as raw material for memes almost as much as newly filmed video does.
 
-Of short-form users, 33.3% opened a shopping link in a video, and 31.4% of them bought.[^4] That shows short video also works as a channel to purchase. Continuing to the original is rarer. In material KOCCA compiled, the share of short-form viewers who went on to watch the original content was 11.3%.[^3] About one person in ten moves from the clip to the full work.
+Of short-form users, 33.3% opened a shopping link in a video, and 31.4% of them bought.[^4] That shows short video also works as a channel to purchase. Continuing to the original is rarer. In material KOCCA compiled, the share that went on to watch the original content was only 11.3%.[^3]
 
 ### 2. Abroad
 
@@ -692,11 +692,11 @@ The force short video exerts on the music market is concentrated in a few songs.
 
 Korea has devices that link TikTok to music apps directly. According to a November 2024 report, TikTok posts a weekly list of 30 popular tracks as a "TikTok weekly chart" playlist through the TikTok account on Melon's DJ service, and with Melon it introduced a function to save a song found on TikTok into the Melon app. The weekly chart's No. 1 in the fourth week of October was Rosé's "APT.," while Maritang's "The Prettiest Star to You" had been used in more than 2 million short videos and Odetari's "KEEP UP" in more than 1.4 million.[^45] Rosé's agency said "APT." ranked first in Korea and sixth globally in TikTok's "2025 Year in Music."[^46]
 
-Such cases show that the route by which a short-video fad reaches music consumption in Korea has taken firm shape. KOCCA's 11.3% is the share of short-form viewers of video content who went on to the original, and cannot be applied to music directly. For music, Winkler's result is evidence that TikTok exposure supports streaming demand, and the effect is concentrated in viral songs.
+Such cases show that the route by which a short-video fad reaches music consumption in Korea has taken firm shape. KOCCA's 11.3% concerns watching the original of video content, and cannot be applied to music directly. For music, Winkler's result is evidence that TikTok exposure supports streaming demand, and the effect is concentrated in viral songs.
 
 ### 3. The move into goods
 
-What moves out of short video is not only songs. In the KOCCA survey above, 33.3% of short-form users opened a shopping link in a video and 31.4% of them bought.[^4] Chaining the two rates gives about one purchaser in ten short-form users (about 10.5%) who has bought through a link. That is close to the 11.3% who moved to the original. In Korean short-form video, the door out of the clip toward the original and the door toward goods are open about equally wide.
+What moves out of short video is not only songs. In the KOCCA survey above, 33.3% of short-form users opened a shopping link in a video and 31.4% of them bought.[^4] Chaining the two rates gives about one purchaser in ten short-form users (about 10.5%) who has bought through a link. That is close to the 11.3% who moved to the original. The two rates have different denominators, so they are used only to gauge size.
 
 ## VII. Memes made by AI
 
