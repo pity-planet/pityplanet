@@ -152,7 +152,7 @@ date: 2026-12-12
 
 반대 방향의 사례가 스레드다. 스레드가 한국에서 늘어난 이유로 한 보도는 인스타그램 계정으로 바로 로그인해 진입 장벽이 낮다는 점과 반말로 소통하는 문화를 들었다.[^35]
 
-디스코드의 연령 확인은 설계 변경이 항의로 번진 또 다른 경우다. 디스코드는 2026년 2월 모든 계정을 성인임을 인증하기 전까지 청소년용 환경으로 둔다고 발표했고 반발을 샀다. 2월 24일에는 시행을 2026년 하반기로 미루면서 이용자의 약 90%는 인증할 필요가 없다고 설명했다. 최고기술책임자 스타니슬라프 비슈네프스키(Stanislav Vishnevskiy)는 이번 시행이 논란이 되리라 알고 있었다고 밝히고, 계획을 더 자세히 설명했어야 한다고 썼다.[^7] 앞서 2025년 10월 디스코드는 연령 관련 이의 신청을 처리하던 외부 업체가 해킹당해 약 7만 명의 신분증 사진 등이 노출됐을 수 있다고 밝혔다.[^7] 연령 확인은 신분증 사진 같은 민감한 자료를 다루는데, 같은 기능을 맡았던 외부 업체에서 이미 유출이 있었으므로 이용자가 불안해한 것으로 읽힌다. 이것도 필자의 해석이다.
+디스코드의 연령 확인은 설계 변경이 항의로 번진 또 다른 경우다. 디스코드는 2026년 2월 모든 계정을 성인임을 인증하기 전까지 청소년용 환경으로 둔다고 발표했고 반발을 샀다. 2월 24일에는 시행을 2026년 하반기로 미루면서 이용자의 약 90%는 인증할 필요가 없다고 설명했다. 최고기술책임자 스타니슬라프 비슈네프스키(Stanislav Vishnevskiy)는 이번 시행이 논란이 되리라 알고 있었다고 밝히고, 계획을 더 자세히 설명했어야 한다고 썼다.[^7] 앞서 2025년 10월 디스코드는 연령 관련 이의 신청을 처리하던 외부 업체가 해킹당해 약 7만 명의 신분증 사진 등이 노출됐을 수 있다고 밝혔다.[^7] 연령 확인은 신분증 사진 같은 민감한 자료를 다루는데, 같은 기능을 맡았던 외부 업체에서 이미 유출이 있었으므로 이용자가 불안해했을 것이다. 이것도 필자의 해석이다.
 
 ## Ⅴ. 한국 커뮤니티의 지형
 
@@ -192,7 +192,7 @@ date: 2026-12-12
 
 한국어 커뮤니티가 갈라진 사례로 2016년 7월 8일 경향신문이 정리한 메갈리아의 분화가 있다. 이 보도에 따르면 웹사이트 메갈리아는 워마드, 레디즘, 페이스북 페이지, 포털 카페로 나뉘었다. 워마드는 회원이 약 2만 5,000명이었고, 사이트가 힘을 잃은 뒤에는 페이스북 페이지 '메르스 갤러리 저장소 3'(구독자 약 9,200명)과 '메갈리아4'(약 2만 1,000명)가 커뮤니티 노릇을 했다. 보도는 메르스 갤러리의 글을 옮겨 싣는 페이지를 따로 적었다.[^39] 한 커뮤니티가 노선에 따라 갈라져 여러 곳에 흩어진 모습은 피슬러와 다임의 응답자들이 파편화라고 부른 것과 겹친다.
 
-기업의 공식 커뮤니티도 옮겨 간다. 2025년 9월 6일 연합뉴스는 넥슨, 넷마블, 엔씨소프트, 크래프톤이 신작을 내기 전에 디스코드 채널을 연다고 전했다. 이전에는 네이버나 다음 카페가 홈페이지보다 이용자를 모으고 관리하기 쉬워 쓰였고, 네이버는 2021년 게임사가 공식 커뮤니티를 열 수 있는 라운지를 선보였다. 그러나 카페와 라운지의 이용자는 한국 시장에 한정되어 있다는 지적이 나온다. 게임사는 해외와 국내 이용자를 하나의 공간에서 만나게 하려 하고, 개발 초기부터 이용자의 의견을 모으려 하며, 소규모 개발사에는 무료라는 점이 맞는다. 판교의 중견 개발사 관계자는 게시판 형식의 카페보다 채팅 형식의 디스코드에서 대화가 훨씬 활발하다고 했다. 디스코드의 월간 이용자는 전 세계 약 2억 명이고 90% 넘게 게임에 쓴다.[^32]
+기업의 공식 커뮤니티도 옮겨 간다. 2025년 9월 6일 연합뉴스는 넥슨, 넷마블, 엔씨소프트, 크래프톤이 신작을 내기 전에 디스코드 채널을 연다고 전했다. 이전에는 네이버나 다음 카페가 홈페이지보다 이용자를 모으고 관리하기 쉬워 쓰였고, 네이버는 2021년 게임사가 공식 커뮤니티를 열 수 있는 라운지를 선보였다. 그러나 카페와 라운지의 이용자는 한국 시장에 한정되어 있다는 지적이 나온다. 게임사는 해외와 국내 이용자를 한 공간에서 만나게 하고 개발 초기부터 이용자의 의견을 모으려 하는데, 소규모 개발사에는 무료라는 점도 잘 맞는다. 판교의 중견 개발사 관계자는 게시판 형식의 카페보다 채팅 형식의 디스코드에서 대화가 훨씬 활발하다고 했다. 디스코드의 월간 이용자는 전 세계 약 2억 명이고 90% 넘게 게임에 쓴다.[^32]
 
 한국의 사이트별 이용자 증감은 공개된 통계로 비교하기 어렵다. 이 글은 앱 이용자 통계와 개별 사례를 맞대어 읽고, 디시인사이드, 더쿠, 에펨코리아 같은 개별 커뮤니티의 순이동은 따지지 않는다.
 
@@ -200,7 +200,7 @@ date: 2026-12-12
 
 ### 1. 팬이 모이는 곳의 변천
 
-팬 활동이 포털 카페에서 시작되었다는 점은 앞서 본 2009년의 다음 카페 개편이 팬 카페를 따로 주제로 둔 데서 드러난다.[^36] 그 뒤 회사가 만든 전용 앱이 차례로 들어섰다. 하이브의 위버스는 2019년 방탄소년단과 투모로우바이투게더를 포함한 세 팀으로 시작했다. 디어유의 버블은 2020년에 문을 열어 아티스트와 1대1로 대화하는 기능을 앞세웠다. 2023년 1월 보도에서 위버스의 가입자는 약 5,300만 명, 아티스트 커뮤니티는 78개였고, 버블은 67개 기획사의 125팀, 아티스트 372명과 계약했다.[^26] 브이라이브와 유니버스가 문을 닫으면서 삼파전은 양강 구도로 좁혀졌다고 당시 기사는 전했다(Ⅳ장).[^26]
+2009년 다음 카페 개편이 팬 카페를 따로 주제로 둔 것을 보면, 팬 활동은 포털 카페에서 시작되었다.[^36] 그 뒤 회사가 만든 전용 앱이 차례로 들어섰다. 하이브의 위버스는 2019년 방탄소년단과 투모로우바이투게더를 포함한 세 팀으로 시작했다. 디어유의 버블은 2020년에 문을 열어 아티스트와 1대1로 대화하는 기능을 앞세웠다. 2023년 1월 보도에서 위버스의 가입자는 약 5,300만 명, 아티스트 커뮤니티는 78개였고, 버블은 67개 기획사의 125팀, 아티스트 372명과 계약했다.[^26] 브이라이브와 유니버스가 문을 닫으면서 삼파전은 양강 구도로 좁혀졌다고 당시 기사는 전했다(Ⅳ장).[^26]
 
 그 뒤 구도는 다시 넓어졌다. 카카오엔터테인먼트가 2025년 3월 25일 문을 연 베리즈는 서비스를 지식재산마다 골라 구성하는 모듈형으로 설계되었고, 가수뿐 아니라 웹툰, 드라마, 영화, 뮤지컬의 팬도 대상으로 삼는다.[^40] 머니투데이는 2026년 2월 위버스, 베리즈에 더해 비마이프렌즈의 비스테이지(Bstage)와 CJ ENM의 엠넷 플러스가 도전하는 4파전을 예상했다.[^28]
 
@@ -251,7 +251,7 @@ date: 2026-12-12
 
 돈이 된다는 것이 확인되자 경쟁이 붙는다. 디어유의 2026년 3분기 잠정 실적을 보면 매출은 228억 3,900만 원으로 1년 전보다 2%, 영업이익은 92억 500만 원으로 6% 늘었다. 그러나 순손실은 74억 2,600만 원으로 적자 전환했다. 회사는 이유를 선급한 아티스트 최소 보증금(MG, 아티스트가 계약하는 대가로 미리 지급하는 돈)의 손상차손과 원화 강세에 따른 달러 예금의 평가손실로 설명했다.[^41] 평균 구독자는 197만 명으로 전 분기와 같았다. 배우 이광수가 10월 문을 연 '버블 포 스타쉽'은 열흘 만에 구독 2만 명을 넘겼고 한 주 안에 애플 앱스토어 무료 앱 1위에 올랐다.[^41]
 
-경쟁은 아티스트를 데려오는 비용의 형태로 실적에 나타난다. 최소 보증금이 높아지면 그 비용이 구독료나 부가 상품 가격에 얹힐 수 있다. 이는 필자의 전망이고, 근거는 선급 보증금을 손실로 처리한 한 회사의 한 분기 실적이다.
+아티스트를 데려오는 경쟁은 디어유의 실적에 비용으로 잡혀 있다. 최소 보증금이 높아지면 그 비용이 구독료나 부가 상품 가격에 얹힐 수 있다. 이는 필자의 전망이고, 근거는 선급 보증금을 손실로 처리한 한 회사의 한 분기 실적이다.
 
 디어유는 2026년 3월 화장품, 식품, 잡화, 캐릭터 개발 등 17개 사업 목적을 정관에 추가했고 12월 주주총회에서는 건강기능식품과 의료기기 제조업을 더하려 한다.[^41] 팬 플랫폼이 구독 서비스에서 상품과 오프라인 공간으로 넓어지는 흐름이고, 미국에 짓는 오프라인 공간 '버블 하우스'도 같은 방향이다.[^41]
 
@@ -321,7 +321,7 @@ date: 2026-12-12
 
 셋째, 붙잡는 것은 틈새와 기록이다. 레딧은 이용자가 많은 일반 주제에서는 대안에 밀릴 수 있어도 방대한 틈새 주제의 콘텐츠로 이용자를 붙잡았다.[^15] 이동하려는 이용자 앞에는 쌓아 둔 글과 옛 위키의 검색 순위 같은 비용이 놓여 있다.[^13][^30]
 
-넷째, 항의가 먼저이고 항의가 막힐 때 이동이 일어난다. 레딧은 항의를 받아들이지 않았고,[^29] 마인크래프트 위키의 편집자들은 투표로 떠났으며,[^30] 카카오는 항의를 받아들여 개편을 되돌렸다.[^6] 카카오톡이 이탈 대신 항의를 맞은 데는 네트워크 효과와 전환 비용이 큰 메신저라는 조건이 있었다고 읽힌다.
+넷째, 항의가 먼저이고 항의가 막힐 때 이동이 일어난다. 레딧은 항의를 받아들이지 않았고,[^29] 마인크래프트 위키의 편집자들은 투표로 떠났으며,[^30] 카카오는 항의를 받아들여 개편을 되돌렸다.[^6] 카카오톡이 이탈 대신 항의를 맞은 데는 네트워크 효과와 전환 비용이 큰 메신저라는 조건이 있었기 때문일 것이다.
 
 다섯째, 쫓아내도 문제는 사라지지 않는다.[^19][^20] 한국에서는 디시인사이드의 갤러리를 닫으면 이용자가 다른 커뮤니티로 옮겨 가는 풍선효과가 우려되었고,[^23] 방송통신심의위원회는 이용자가 머무는 텔레그램과 협력해 게시물을 지우는 길을 택했다.[^24]
 
@@ -470,7 +470,7 @@ Moving also costs more than social ties. Posts, photos, follower lists and hard-
 
 ### 2. Exit, Voice, Loyalty
 
-In his 1970 book *Exit, Voice, and Loyalty*, Albert Hirschman divided what members do when an organization declines into two paths. They leave (exit), or they stay and speak up (voice). Loyalty affects which of the two they choose.[^14] Applied to platforms, a move reads as the last choice, made when speaking up does not work. The protest of June 2023, when thousands of subreddits closed on Reddit, and the flood of one-star app store reviews of KakaoTalk in September 2025 are both voice. When voice is heard, moves do not happen or are put off. Kakao heard it and Reddit did not, and Chapter IV returns to that difference.
+In his 1970 book *Exit, Voice, and Loyalty*, Albert Hirschman divided what members do when an organization declines into two paths. They leave (exit), or they stay and speak up (voice). Loyalty affects which of the two they choose.[^14] Applied to platforms, a move looks like the last choice, made when speaking up does not work. The protest of June 2023, when thousands of subreddits closed on Reddit, and the flood of one-star app store reviews of KakaoTalk in September 2025 are both voice. When voice is heard, moves do not happen or are put off. Kakao heard it and Reddit did not, and Chapter IV returns to that difference.
 
 ### 3. Which Way the Forces Point
 
@@ -605,11 +605,11 @@ Companies' official communities move as well. On September 6, 2025, Yonhap repor
 
 Public statistics make it hard to compare how users of individual Korean sites increased or decreased. This study reads app-user statistics against individual cases and does not weigh net migration among individual communities such as DC Inside, TheQoo and FM Korea.
 
-## VI. Fan Platforms, Moving Into Houses Built by Companies
+## VI. Moving to Fan Platforms Run by Companies
 
 ### 1. How the Places Where Fans Gather Changed
 
-That fan activity began in portal cafes shows in the 2009 Daum Cafe redesign discussed above, which gave fan cafes their own theme.[^36] Company-built apps came in one after another. HYBE's Weverse started in 2019 with three acts, including BTS and Tomorrow X Together. Dear U's Bubble opened in 2020 and put one-on-one conversation with an artist up front. In a January 2023 report, Weverse had about 53 million sign-ups and 78 artist communities, and Bubble had contracts with 125 acts from 67 agencies, 372 artists in all.[^26] With V LIVE and Universe closed, the article of the time said, the three-way race had narrowed to two strong players (Chapter IV).[^26]
+The 2009 Daum Cafe redesign discussed above gave fan cafes their own theme, which shows that fan activity began in portal cafes.[^36] Company-built apps came in one after another. HYBE's Weverse started in 2019 with three acts, including BTS and Tomorrow X Together. Dear U's Bubble opened in 2020 and put one-on-one conversation with an artist up front. In a January 2023 report, Weverse had about 53 million sign-ups and 78 artist communities, and Bubble had contracts with 125 acts from 67 agencies, 372 artists in all.[^26] With V LIVE and Universe closed, the article of the time said, the three-way race had narrowed to two strong players (Chapter IV).[^26]
 
 The field then widened again. Berriz, which Kakao Entertainment opened on March 25, 2025, is designed in modules assembled for each piece of intellectual property, and it targets fans not only of singers but of webtoons, dramas, films and musicals.[^40] In February 2026 Money Today expected a four-way contest in which Bmyfriends' Bstage and CJ ENM's Mnet Plus would challenge Weverse and Berriz.[^28]
 
@@ -654,13 +654,13 @@ Fiesler and Dym's survey produced a contrast. The only places where a majority n
 
 The two Korean studies are small qualitative ones. Set beside a report that 87% of Weverse's visits are from abroad, they still allow one hypothesis.[^31] Overseas fans may be filling the place domestic fans leave. Berriz's overseas sign-ups are 80%, and more than 70% of Bstage's users are overseas.[^9][^28] The growth of Korean fan platforms is hard to read as a move of Korean fans. The hypothesis can be tested only when trends in domestic users are published.
 
-### 3. The Cost of Competing for Tenants
+### 3. The Cost of Competing for Artists
 
 In February 2026 Money Today reported the global market for fan-engagement platforms at 5.9 billion dollars (about 8.6 trillion won) in 2024, with a forecast from the research firm GM Insights of 16.3% annual growth. Weverse Company's 2024 revenue was 255.6 billion won.[^28] The same report included the case of a 28-year-old BTS fan who spent 30,000 won a month on fan club dues, 30,000 won on a new album and 150,000 won on official merchandise.[^28]
 
 Once money is confirmed, competition follows. In Dear U's preliminary results for the third quarter of 2026, revenue was 22.839 billion won, up 2% from a year earlier, and operating profit was 9.205 billion won, up 6%. Net income, however, turned to a loss of 7.426 billion won. The company explained the cause as an impairment loss on minimum guarantees (MG, money paid in advance to an artist in return for joining) and a valuation loss on dollar deposits caused by the stronger won.[^41] Average subscribers were 1.97 million, unchanged from the previous quarter. "Bubble for Starship," opened in October by actor Lee Kwang-soo, passed 20,000 subscribers within ten days and reached first place among free apps on Apple's App Store within a week.[^41]
 
-Competition shows up in results as the cost of bringing artists in. When tenant deposits rise, the cost can be added to subscription fees or the prices of extra products. This is the author's outlook, and the basis is one company's one quarter in which advance deposits were booked as a loss.
+The competition to bring artists in is booked in Dear U's results as a cost. When the minimum guarantees rise, the cost can be added to subscription fees or the prices of extra products. This is the author's outlook, and the basis is one company's one quarter in which advance guarantees were booked as a loss.
 
 In March 2026 Dear U added 17 business purposes to its articles of incorporation, including cosmetics, food, sundries and character development, and at a shareholders' meeting in December it seeks to add health supplements and medical-device manufacturing.[^41] It is part of a drift of fan platforms from subscription services into goods and offline space, and so is the offline venue "Bubble House" being built in the United States.[^41]
 
@@ -767,7 +767,7 @@ In Korea the gateways to news are concentrated in portals and communities, and o
 
 ### 4. 87% of Weverse Visits Come From Abroad
 
-With Weverse moving on one act's activity cycle, and Berriz and Bstage leading with their overseas sign-up share, competition among fan platforms comes down to which act moves into which house.[^8][^28] As SM artists used Weverse and Bubble together, cases of one act living in several houses may grow.[^27] The fan's burden then becomes how many subscriptions to pay in parts. Whether the cost of tenancy is passed to fans can be read in the next results of Dear U and Weverse Company.[^41]
+With Weverse moving on one act's activity cycle, and Berriz and Bstage leading with their overseas sign-up share, competition among fan platforms comes down to which act signs with which platform.[^8][^28] As SM artists used Weverse and Bubble together, cases of one act using several platforms may grow.[^27] The fan's burden then becomes how many subscriptions to pay in parts. Whether the cost of signing artists is passed to fans can be read in the next results of Dear U and Weverse Company.[^41]
 
 ### 5. Indicators to Watch
 
@@ -779,7 +779,7 @@ Table 6 gathers the indicators.
 |---|---|---|
 | Discord's users after age checks begin | Similarweb, Discord notices | Whether the demand for proof leads to moves[^7] |
 | Weverse's domestic user share | HYBE earnings releases | Whether overseas fans are replacing domestic fans[^8] |
-| Dear U's advance guarantees and subscribers | Dear U quarterly results | Whether tenancy costs are passed to fans[^41] |
+| Dear U's advance guarantees and subscribers | Dear U quarterly results | Whether signing costs are passed to fans[^41] |
 | Routes to news in Korea | Korea Press Foundation Digital News Report | The role of portals and communities as gateways[^37] |
 | Bluesky and AT Protocol apps | Similarweb, Bluesky public statistics | Whether competition among protocols lowers the cost of moving[^3] |
 
