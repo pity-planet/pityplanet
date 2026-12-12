@@ -1,0 +1,592 @@
+""".webwobble text drawings, second set: one technique per article, drawn from the article's own material.
+Static output only, fixed width (64 cells at most, so a 390px phone shows it whole).
+GalmuriMono11 cells: ASCII 1 cell, Hangul / box drawing / blocks / symbols 2 cells. A Cv places text by cell column.
+
+Techniques in use (see also asciikit.py; the running list is in /mnt/project-files/wobble/design/ascii_kit/assignments.md)
+  lot        (10 digital transition)   a dithered portrait in a gilt frame, with the 2018 auction price on the plate
+  idcard     (12 taste 1)              an ID card, the name blacked out, what is liked left in chips
+  vitrine    (12 taste 2)              a glass case, three shelves, the goods growing alike from top to bottom
+  funnel     (12 taste 3)              a funnel: everything on offer in, one item out
+  mbtigrid   (13 MBTI)                 the 4 x 4 table of the sixteen types
+  gaslamps   (14 gaslighting)          six gas lamps, the flame lower in each, labelled by year of the word's history
+  ring       (15 politics)             the chapters' subjects on a ring, the middle left empty
+  flatday    (17 living without story) a plot arc, then a day drawn as a flat line with ticks
+  monthgrid  (25 timeline)             months by field, one mark for each entry of the table
+  slabs      (27 Apple)                five product outlines, corners and fill changing with the years
+  rig        (30 indie distribution)   thirteen spotlights, the beam as long as that year's list
+  steps      (42 culture budget)       block-height bars of the ministry budget 2009-2027, by government
+  chain      (44 IP)                   a chain from a hook, one link per policy date, "IP" hanging at the end
+  ticket     (45 arts market)          a ticket as a 10 x 10 waffle, the capital region's share filled
+  flap       (47 MZ Gwangju-Jeonnam)   a split-flap departure board of where Gwangju's net outflow goes
+  splitbar   (55 streaming payouts)    the same 13,000 won shared two ways, as two bars
+  seats      (65 a theater's 2025)     a seating plan, one seat for each programme of the year
+  tiles      (70 grammar of AI)        the ten arts as element tiles
+  temple     (80 AI-era institutions)  a temple front of ten columns, the three functions in the pediment
+  gantt      (85 statutory plans)      four plans' periods on one time axis, the gap years shaded
+  nametag    (99 nonsense 1)           a name tag filled in
+  hammock    (99 nonsense 2)           a hammock between two trees
+  level      (99 nonsense 3)           a spirit level, the bubble off centre but inside the mark
+"""
+import math
+import random
+import re
+
+from asciikit import _pre, _w, width, pad, cut, CAPTIONS, for_article as _base_for_article
+
+HI = 'hi'
+
+
+class Cv:
+    def __init__(s, W, H):
+        s.W = W
+        s.g = [[(' ', '')] * W for _ in range(H)]
+
+    def put(s, x, y, t, k=''):
+        for c in t:
+            w = _w(c)
+            if 0 <= y < len(s.g) and 0 <= x and x + w <= s.W:
+                s.g[y][x] = (c, k)
+                if w == 2: s.g[y][x + 1] = ('', k)
+            x += w
+        return x
+
+    def center(s, y, t, k='', x0=0, x1=None):
+        x1 = s.W if x1 is None else x1
+        s.put(x0 + (x1 - x0 - width(t)) // 2, y, t, k)
+
+    def box(s, x, y, w, h, k='', style='round'):
+        tl, tr, bl, br = ('╭', '╮', '╰', '╯') if style == 'round' else (('╔', '╗', '╚', '╝') if style == 'dbl' else ('┌', '┐', '└', '┘'))
+        hz, vt = ('═', '║') if style == 'dbl' else ('─', '│')
+        s.put(x, y, tl + hz * ((w - 4) // 2) + tr, k)
+        s.put(x, y + h - 1, bl + hz * ((w - 4) // 2) + br, k)
+        for r in range(y + 1, y + h - 1):
+            s.put(x, r, vt, k); s.put(x + w - 2, r, vt, k)
+
+    def pre(s, cls):
+        out = []
+        for row in s.g:
+            runs = []
+            for ch, k in row:
+                if ch == '': continue
+                if runs and runs[-1][1] == k: runs[-1][0] += ch
+                else: runs.append([ch, k])
+            while runs and runs[-1][0].strip() == '': runs.pop()
+            if runs: runs[-1][0] = runs[-1][0].rstrip()
+            out.append([(t, k) for t, k in runs] or '')
+        while out and out[0] == '': out.pop(0)
+        while out and out[-1] == '': out.pop()
+        return _pre(out, cls)
+
+
+# ------------------------------------------------------------------ 10 digital transition
+def lot():
+    """The 2018 portrait sold for 432,500 dollars: a blurred, dithered portrait in a frame, the price on the plate."""
+    PW, PH = 36, 15
+    rnd = random.Random(432500)
+    v = [[0.0] * PW for _ in range(PH)]
+    for y in range(PH):
+        for x in range(PW):
+            val = .22 + .08 * math.sin(x * .7 + y)
+            hair = ((x - 18) / 9.6) ** 2 + ((y - 5.0) / 6.2) ** 2
+            if hair < 1: val = .7
+            face = ((x - 18) / 6.4) ** 2 + ((y - 5.6) / 4.6) ** 2
+            if face < 1: val = .06 + .2 * face
+            coat = ((x - 18) / 17.5) ** 2 + ((y - 17.5) / 8.6) ** 2
+            if coat < 1: val = .92
+            if abs(x - 18) < 3.2 and 9.2 < y < 13: val = .12
+            if abs(x - 18) < 2.2 and 12 < y: val = .05
+            for ex in (15.2, 20.8):
+                if (x - ex) ** 2 / 1.2 + (y - 5.0) ** 2 / .5 < 1: val = .85
+            v[y][x] = val + (rnd.random() - .5) * .22
+    for _ in range(2):
+        v = [[(r[max(0, x - 1)] + 2 * r[x] + r[min(PW - 1, x + 1)]) / 4 for x in range(PW)] for r in v]
+    ramp = ' .:-=+*#%@'
+    cv = Cv(40, PH + 7)
+    cv.box(0, 0, 40, PH + 2, HI, 'dbl')
+    for y in range(PH):
+        cv.put(2, y + 1, ''.join(ramp[max(0, min(9, int(c * 10)))] for c in v[y]))
+    cv.center(PH + 3, '$432,500', HI)
+    cv.center(PH + 4, "Christie's, 2018", '')
+    cv.center(PH + 5, '추정가 $7,000~10,000', '')
+    return cv.pre('lot')
+
+
+# ------------------------------------------------------------------ 12 taste part 1
+def idcard():
+    cv = Cv(48, 15)
+    cv.box(0, 0, 48, 15)
+    cv.put(4, 2, '이름')
+    cv.put(12, 2, '█' * 7)
+    for r in range(4, 8): cv.put(4, r, '░' * 5)
+    cv.put(16, 4, '좋아하는 것')
+    chips = ['취향이 만들어지는 곳', '정체성의 증거', '취향 공동체', '타인의 취향']
+    y = 5
+    for c in chips:
+        cv.put(16, y, '[ ' + c + ' ]', HI if y == 5 else '')
+        y += 1
+    cv.put(4, 9, '─' * 20 + '┄' * 0)
+    cv.put(4, 10, '한 줄 소개')
+    cv.put(4, 11, '좋아하는 것으로 설명되는 사람')
+    cv.put(4, 13, '서명')
+    cv.put(10, 13, '_' * 14)
+    return cv.pre('idc')
+
+
+# ------------------------------------------------------------------ 12 taste part 2
+def vitrine():
+    cv = Cv(60, 16)
+    cv.box(0, 0, 48, 16, '', 'dbl')
+    shelves = [('◆ ○ △ ▽ □ ◇ ● ▲'.split(), '모양'),
+               ('○ ○ □ ○ ○ △ ○ ○'.split(), '값'),
+               ('○ ○ ○ ○ ○ ○ ○ ○'.split(), '같아짐')]
+    y = 2
+    for items, lab in shelves:
+        for i, it in enumerate(items):
+            cv.put(5 + i * 5, y, it, HI if it == '◆' else '')
+            cv.put(5 + i * 5, y + 1, '▔▔')
+        cv.put(2, y + 2, '═' * 22)
+        cv.put(50, y, '← ' + lab, HI if lab == '같아짐' else '')
+        y += 5
+    return cv.pre('vit')
+
+
+# ------------------------------------------------------------------ 12 taste part 3
+def funnel():
+    cv = Cv(48, 12)
+    counts = [13, 9, 6, 3, 1]
+    for r, n in enumerate(counts[:-1]):
+        w = n * 3 - 1
+        x0 = (48 - w) // 2
+        for i in range(n): cv.put(x0 + i * 3, r * 2, '○')
+        cv.put(x0 - 3, r * 2 + 1, '╲'); cv.put(x0 + w + 1, r * 2 + 1, '╱')
+    cv.put(23, 8, '│'); cv.put(23, 9, '│')
+    cv.put(23, 10, '●', HI)
+    cv.put(27, 10, '다음 곡 자동재생', HI)
+    cv.put(0, 0, '')
+    return cv.pre('fun')
+
+
+# ------------------------------------------------------------------ 13 MBTI
+def mbtigrid():
+    cv = Cv(50, 12)
+    cols, rows = ['ST', 'SF', 'NF', 'NT'], ['IJ', 'IP', 'EP', 'EJ']
+    px, x0 = 10, 6
+    for j, c in enumerate(cols): cv.put(x0 + j * px + 4, 0, c, HI)
+    for j in range(5):
+        for r in range(1, 10): cv.put(x0 + j * px, r, '│')
+    for i in range(5):
+        cv.put(x0, 1 + i * 2, '┌' if i == 0 else '├' if i < 4 else '└')
+        for j in range(1, 4): cv.put(x0 + j * px, 1 + i * 2, '┬' if i == 0 else '┼' if i < 4 else '┴')
+        cv.put(x0 + 4 * px, 1 + i * 2, '┐' if i == 0 else '┤' if i < 4 else '┘')
+        for j in range(4): cv.put(x0 + j * px + 2, 1 + i * 2, '─' * 4)
+    for i, r in enumerate(rows):
+        cv.put(0, 2 + i * 2, r, HI)
+        for j, c in enumerate(cols):
+            cv.put(x0 + j * px + 4, 2 + i * 2, r[0] + c + r[1])
+    return cv.pre('mbt')
+
+
+# ------------------------------------------------------------------ 14 gaslighting
+def gaslamps():
+    cv = Cv(60, 15)
+    marks = [(1938, '희곡'), (1944, '영화'), (1969, '임상'), (1981, '분석'), (2014, '철학'), (2019, '사회학')]
+    for k, (yr, lab) in enumerate(marks):
+        x = k * 10 + 3
+        n = 5 - k
+        for r in range(n): cv.put(x + 1, 4 - r, '▲' if r == n - 1 else '█', HI)
+        if n == 0: cv.put(x + 1, 4, '·')
+        cv.put(x + 1, 5, '┃')
+        cv.put(x, 6, '╭╧╮')
+        for r in (7, 8, 9): cv.put(x, r, '│' + ('░' if n > 0 else ' ') + '│')
+        cv.put(x, 10, '╰─╯')
+        cv.put(x, 11, '▀▀')
+        cv.put(x - 1, 12, str(yr), HI if k == 5 else '')
+        cv.put(x - 1, 13, lab)
+    return cv.pre('gas')
+
+
+# ------------------------------------------------------------------ 15 politics without politics
+def ring():
+    W, H = 62, 15
+    cv = Cv(W, H)
+    cx, cy, rx, ry = 31, 7, 29, 6.5
+    for t in range(0, 360, 4):
+        a = math.radians(t)
+        cv.put(int(round(cx + rx * math.cos(a))), int(round(cy + ry * math.sin(a))), '·')
+    words = ['현황', '이념 거부', '디지털 문화', '동원 구조', '정치적 실패', '쟁점', '전망']
+    for i, w in enumerate(words):
+        a = math.radians(-90 + i * 360 / len(words))
+        x = int(round(cx + rx * math.cos(a))); y = int(round(cy + ry * math.sin(a)))
+        t = ' ' + w + ' '
+        cv.put(max(0, min(W - width(t), x - width(t) // 2)), y, t, HI if i == 1 else '')
+    return cv.pre('rng')
+
+
+# ------------------------------------------------------------------ 17 living without story
+def flatday():
+    cv = Cv(62, 17)
+    cv.put(0, 0, '이야기')
+    base = 9
+    x = 8
+    cv.put(x, base, '_' * 8); x += 8
+    for p in range(1, 8):
+        cv.put(x, base - p, '/'); x += 2
+    top = x
+    cv.put(x, base - 8, '^', HI)
+    x += 2
+    for p in range(7, 0, -1):
+        cv.put(x, base - p, '\\'); x += 2
+    cv.put(x, base, '_' * 8)
+    cv.put(top - 2, base - 10, '절정', HI)
+    cv.put(8, base + 1, '발단'); cv.put(24, base + 1, '전개'); cv.put(x + 2, base + 1, '결말')
+    cv.put(0, 12, '하루')
+    cv.put(8, 12, '_' * 52)
+    ticks = [('연말 결산', 0), ('기록', 1), ('갓생', 0), ('행복 순위', 1), ('운동', 0), ('몰입', 1), ('무위', 0)]
+    x = 8
+    for i, (t, r) in enumerate(ticks):
+        cv.put(x, 12, '|', HI if i >= 4 else '')
+        cv.put(x, 13 + r, t, HI if i >= 4 else '')
+        x += 8
+    return cv.pre('fld2')
+
+
+# ------------------------------------------------------------------ 25 timeline
+def monthgrid(ko):
+    rows = re.findall(r'^\| (20\d\d)\.(\d+)\.\d+ \| ([^|]+?) \|', ko, re.M)
+    from collections import Counter, OrderedDict
+    cnt = Counter((f.strip(), (int(y) - 2025) * 12 + int(m) - 1) for y, m, f in rows)
+    fields = Counter(f.strip() for _, _, f in rows)
+    order = [f for f, _ in fields.most_common()]
+    cv = Cv(10 + 48 + 2, len(order) + 4)
+    cv.put(10, 0, '2025')
+    cv.put(34, 0, '2026', HI)
+    for m in range(24):
+        if m % 3 == 0: cv.put(10 + m * 2, 1, str(m % 12 + 1), HI if m >= 12 else '')
+    for r, f in enumerate(order):
+        cv.put(0, 3 + r, f)
+        for m in range(24):
+            n = cnt.get((f, m), 0)
+            if n: cv.put(10 + m * 2, 3 + r, '●' if n == 1 else '■', HI if m >= 12 else '')
+    return cv.pre('mog'), len(rows)
+
+
+# ------------------------------------------------------------------ 27 Apple
+def slabs():
+    cv = Cv(60, 12)
+    S = [
+        (1977, ['┌───┐', '│▒▒▒│', '│▒▒▒│', '│▒▒▒│', '└───┘']),
+        (1998, ['╭───╮', '│░░░│', '│░○░│', '│░░░│', '╰───╯']),
+        (2001, ['╭─╮', '│ │', '│ │', '│○│', '╰─╯']),
+        (2010, ['╭╮', '││', '││', '││', '╰╯']),
+        (2025, ['╭──╮', '│░▒│', '│▒░│', '╰──╯']),
+    ]
+    for k, (yr, spr) in enumerate(S):
+        x = k * 12 + 2
+        top = 6 - len(spr)
+        for r, ln in enumerate(spr): cv.put(x + (10 - width(ln)) // 2, top + r, ln, HI if k == 4 else '')
+        cv.put(x + 3, 8, str(yr), HI if k == 4 else '')
+    for k, nm in enumerate(['베이지', '반투명', '흰색', '알루미늄', '유리']):
+        cv.put(k * 12 + 2 + (10 - width(nm)) // 2, 10, nm, HI if k == 4 else '')
+    return cv.pre('slb')
+
+
+# ------------------------------------------------------------------ 30 indie distribution
+def rig():
+    totals = [57, 51, 60, 58, 56, 58, 82, 80, 66, 56, 52, 65, 42]
+    cv = Cv(54, 15)
+    mx = max(totals)
+    for i, t in enumerate(totals):
+        x = 2 + i * 4
+        h = max(1, round(t / mx * 10))
+        k = HI if i == 12 else ''
+        cv.put(x, 0, '▼', k)
+        for r in range(h): cv.put(x, 1 + r, '▒', k)
+        cv.put(x, 12, f'{11 + i:02d}', k)
+    cv.put(0, 11, '▔' * 27)
+    return cv.pre('rig')
+
+
+# ------------------------------------------------------------------ 42 culture budget
+def steps():
+    data = [(2009, 27672), (2012, 37194), (2013, 41048), (2014, 44224), (2015, 49959), (2016, 54948), (2017, 56971),
+            (2018, 52578), (2019, 59233), (2020, 64803), (2021, 68637), (2022, 73968), (2023, 67408), (2024, 69545),
+            (2025, 70672), (2026, 78555), (2027, 96307)]
+    gov = [('이명박', 3), ('박근혜', 4), ('문재인', 5), ('윤석열', 3), ('이재명', 2)]
+    H, oy = 8, 1
+    cv = Cv(54, H + 5)
+    mx = 100000
+    blocks = ' ▁▂▃▄▅▆▇█'
+    for i, (y, v) in enumerate(data):
+        x = 1 + i * 3
+        lv = v / mx * H * 8
+        k = HI if i == len(data) - 1 else ''
+        for r in range(H):
+            n = int(max(0, min(8, lv - r * 8)))
+            if n > 0: cv.put(x, oy + H - 1 - r, blocks[n], k)
+        cv.put(x, oy + H, f'{y % 100:02d}', k)
+    cv.put(36, 0, '2027  96,307억 원', HI)
+    i = 0
+    for name, n in gov:
+        gw = n * 3 - 1
+        cv.put(1 + i * 3, oy + H + 1, '└' + '─' * ((gw - 4) // 2) + '┘' if gw >= 4 else '')
+        cv.put(1 + i * 3, oy + H + 2, name)
+        i += n
+    return cv.pre('stp')
+
+
+# ------------------------------------------------------------------ 44 IP
+def chain():
+    ev = [(1998, '영국 창조산업 정의'), (2002, '일본 지적재산기본법'), (2011, '한국 지식재산기본법'),
+          (2017, '콘텐츠 IP 산업 활성화'), (2023, '콘텐츠 IP 펀드 1,500억 원'), (2025, '국정과제 103번'), (2026, '개정 저작권법')]
+    cv = Cv(56, len(ev) * 2 + 9)
+    cv.put(8, 0, '━━┳━━')
+    y = 1
+    for yr, t in ev:
+        cv.put(10, y, '│')
+        cv.put(9, y + 1, '(○)')
+        cv.put(15, y + 1, str(yr), HI)
+        cv.put(21, y + 1, t)
+        y += 2
+    cv.put(10, y, '│')
+    I = ['███', ' █ ', ' █ ', ' █ ', '███']
+    P = ['██ ', '█ █', '██ ', '█  ', '█  ']
+    for r in range(5):
+        for j, c in enumerate(I[r]):
+            if c == '█': cv.put(5 + j * 2, y + 1 + r, '█', HI)
+        for j, c in enumerate(P[r]):
+            if c == '█': cv.put(14 + j * 2, y + 1 + r, '█', HI)
+    return cv.pre('chn')
+
+
+# ------------------------------------------------------------------ 45 arts market
+def ticket():
+    cv = Cv(62, 14)
+    cv.box(0, 0, 40, 12)
+    for r in range(10):
+        for c in range(10):
+            on = r * 10 + c < 83
+            cv.put(4 + c * 3, 1 + r, '■' if on else '□', HI if on else '')
+    for r in range(0, 12): cv.put(41, r, ':')
+    cv.put(44, 3, '수도권', HI)
+    cv.put(44, 4, '82.7%', HI)
+    cv.put(44, 7, '나머지')
+    cv.put(44, 8, '17.3%')
+    cv.put(2, 13, '2025 공연 티켓 판매액 1조 7,326억 원')
+    return cv.pre('tkt')
+
+
+# ------------------------------------------------------------------ 47 MZ
+def flap():
+    cv = Cv(46, 19)
+    cv.put(0, 0, '2025 상반기 광주 순유출 행선지', HI)
+    for i, nm in enumerate(['전남', '서울', '경기', '충남', '인천']):
+        y = 2 + i * 3
+        cv.put(0, y + 1, str(i + 1))
+        cv.put(4, y, '┌─┬─┐'); cv.put(4, y + 2, '└─┴─┘')
+        a, b = nm
+        cv.put(4, y + 1, '│'); cv.put(6, y + 1, a, HI if i == 0 else '')
+        cv.put(8, y + 1, '│'); cv.put(10, y + 1, b, HI if i == 0 else '')
+        cv.put(12, y + 1, '│')
+    cv.put(0, 18, '20대 순이동률')
+    cv.put(16, 18, '광주 -3.0%', HI)
+    cv.put(30, 18, '전남 -3.1%')
+    return cv.pre('flp')
+
+
+# ------------------------------------------------------------------ 55 streaming payouts
+def splitbar():
+    W = 52
+    cv = Cv(W + 2, 12)
+    cv.put(0, 0, '같은 돈 13,000원을 나누면')
+    def bar(y, a, b, label):
+        na = max(1, round(a / (a + b) * (W // 2)))
+        nb = W // 2 - na
+        cv.put(0, y, label)
+        cv.put(0, y + 1, '█' * na)
+        cv.put(2 * na, y + 1, '░' * nb, HI)
+        cv.put(0, y + 2, f'대형 가수 {a:,}')
+        s = f'작은 팀 {b:,}'
+        cv.put(W - width(s), y + 2, s, HI)
+    bar(2, 12743, 257, '비례배분')
+    bar(7, 6435, 6565, '이용자 중심')
+    return cv.pre('spb')
+
+
+# ------------------------------------------------------------------ 65 theater year
+def seats():
+    mon = [(0, 1, 0), (0, 2, 0), (1, 4, 0), (2, 9, 17), (4, 9, 15), (3, 12, 18), (2, 6, 15), (1, 5, 17), (10, 9, 12), (3, 5, 18), (4, 7, 17), (3, 9, 9)]
+    cv = Cv(50, 16)
+    cv.center(0, '▔' * 12 + ' 무대 ' + '▔' * 12, '', 4, 50)
+    for i, (pl, en, rt) in enumerate(mon):
+        y = 2 + i
+        cv.put(0, y, f'{i + 1}월')
+        s = [('o', '')] * en + [('@', HI)] * pl + [('#', '')] * rt
+        x0 = 4 + (46 - len(s)) // 2
+        for j, (c, k) in enumerate(s): cv.put(x0 + j, y, c, k)
+    cv.put(4, 15, '@ 기획   o 시립예술단   # 대관')
+    return cv.pre('sea')
+
+
+# ------------------------------------------------------------------ 70 ten arts
+def tiles():
+    cv = Cv(62, 13)
+    T = [('Ar', '건축'), ('Sc', '조각'), ('Vi', '시각'), ('Mu', '음악'), ('Li', '문학'),
+         ('Pe', '공연'), ('Ci', '영화'), ('Me', '미디어'), ('Co', '만화'), ('Ga', '게임')]
+    for n, (sym, nm) in enumerate(T):
+        r, c = divmod(n, 5)
+        x, y = c * 12, r * 7
+        k = HI if n == 6 else ''
+        cv.box(x, y, 10, 6, k, 'sharp')
+        cv.put(x + 2, y + 1, str(n + 1), k)
+        cv.put(x + 4, y + 2, sym, k)
+        cv.center(y + 4, nm, k, x, x + 10)
+    return cv.pre('til')
+
+
+# ------------------------------------------------------------------ 80 AI-era institutions
+def temple():
+    cv = Cv(60, 16)
+    for r in range(6):
+        half = 4 + r * 4
+        cv.put(30 - half, r, '░' * (half))
+    cv.put(4, 6, '▀' * 26)
+    cv.center(3, ' 기억 · 판단 · 만남 ', HI, 0, 60)
+    for i in range(10):
+        x = 7 + i * 5
+        for r in range(7, 12): cv.put(x, r, '║')
+    cv.put(4, 12, '▄' * 26)
+    cv.put(2, 13, '▄' * 28)
+    cv.center(15, '열 개 사업 · 2027~2030', '', 0, 60)
+    return cv.pre('tpl')
+
+
+# ------------------------------------------------------------------ 85 statutory plans
+def gantt():
+    y0 = 2011
+    cv = Cv(62, 11)
+    P = [('문화진흥', [(2015, 2019, 'p'), (2020, 2022, 'g'), (2023, 2027, 'p')]),
+         ('지역문화', [(2015, 2019, 'p'), (2020, 2024, 'p'), (2025, 2025, 'g'), (2026, 2030, 'p')]),
+         ('콘텐츠산업', [(2011, 2013, 'p'), (2014, 2016, 'p'), (2017, 2023, 'g'), (2024, 2024, 'a')]),
+         ('공예문화', [(2018, 2022, 'p'), (2023, 2025, 'g'), (2026, 2030, 'p')])]
+    for yr in (2011, 2015, 2020, 2025, 2030): cv.put(14 + (yr - y0) * 2, 0, str(yr)[2:], '')
+    for i, (nm, segs) in enumerate(P):
+        y = 2 + i * 2
+        cv.put(0, y, nm)
+        for a, b, kind in segs:
+            for yr in range(a, b + 1):
+                x = 14 + (yr - y0) * 2
+                if kind == 'p': cv.put(x, y, '█')
+                elif kind == 'g': cv.put(x, y, '░', HI)
+                else: cv.put(x, y, '◆')
+    cv.put(0, 10, '█ 계획 기간   ░ 비어 있는 해   ◆ 발표')
+    return cv.pre('gnt')
+
+
+# ------------------------------------------------------------------ 99 nonsense
+def nametag():
+    cv = Cv(42, 9)
+    cv.box(0, 0, 42, 9, HI, 'round')
+    cv.center(2, '안녕하세요', '', 0, 42)
+    cv.center(3, '저는 이런 걸 좋아합니다', '', 0, 42)
+    cv.center(5, '별  걸  다', HI, 0, 42)
+    cv.put(4, 6, '_' * 34)
+    return cv.pre('nmt')
+
+
+def hammock():
+    cv = Cv(58, 10)
+    trunk = ['  ,@@@@,  ', ' @@@@@@@@ ', "  `@@@@'  ", '    ||    ', '    ||    ', '    ||    ', '    ||    ', '    ||    ']
+    for r, ln in enumerate(trunk):
+        cv.put(0, r + 1, ln); cv.put(47, r + 1, ln)
+    cv.put(6, 5, '-----_.-' + '~' * 26 + '-._-----')
+    cv.put(13, 6, "`-._" + '_' * 22 + "_.-'")
+    cv.put(22, 3, 'z  Z  z', HI)
+    return cv.pre('ham')
+
+
+def level():
+    cv = Cv(60, 7)
+    cv.put(0, 0, '┌' + '─' * 28 + '┐')
+    cv.put(0, 1, '│'); cv.put(58, 1, '│')
+    cv.put(0, 2, '└' + '─' * 28 + '┘')
+    cv.put(21, 1, '¦' if False else ':'); cv.put(37, 1, ':')
+    cv.put(27, 1, '|'); cv.put(31, 1, '|')
+    cv.put(33, 1, 'O', HI)
+    cv.put(29, 3, '▲')
+    cv.put(23, 4, '정중앙')
+    cv.put(33, 3, '↑', HI)
+    cv.put(33, 4, '여기', HI)
+    cv.put(23, 6, '이만하면 됨', HI)
+    return cv.pre('lvl')
+
+
+
+
+FUNCS = {
+    'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
+    'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
+    'living-without-story': flatday, 'apple-industrial-design': slabs, 'indie-distribution': rig,
+    'lee-government-culture-policy': steps, 'ip-state-obsession': chain, 'korean-arts-market': ticket,
+    'mz-generation-jeonnam-gwangju': flap, 'streaming-payouts': splitbar, 'venue-year': seats,
+    'grammar-ai-creation': tiles, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
+    'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
+}
+
+
+CAP = {
+    'digital-transition': ('Drawing: the portrait that sold at Christie\'s in 2018 for 432,500 dollars, against an estimate of 7,000 to 10,000, redrawn as a blur of ten tones in a frame.',
+                           '그림: 2018년 크리스티에서 추정가 7,000~10,000달러를 넘겨 432,500달러에 팔린 초상화를 열 단계의 농도로 흐리게 다시 그렸다.'),
+    'taste-part1': ('Drawing: an ID card with the name blacked out. What is left to read is what the person likes: the four chips are the subjects of chapters II to V.',
+                    '그림: 이름을 지운 신분증. 남은 것은 좋아하는 것이다. 칩 넷은 이 글 Ⅱ~Ⅴ장의 주제다.'),
+    'taste-part2': ('Drawing: a glass case with three shelves. The goods on the top shelf differ, those on the next differ a little, and those on the bottom are all the same. It follows chapters II to IV.',
+                    '그림: 선반이 셋인 유리 진열장. 맨 위 칸의 물건은 서로 다르고, 가운데 칸은 조금 다르고, 맨 아래 칸은 모두 같다. 글의 Ⅱ~Ⅳ장 순서를 따랐다.'),
+    'taste-part3': ('Drawing: a funnel. The wide mouth is everything on offer; what comes out at the bottom is the one item that plays next. The counts are only for the shape.',
+                    '그림: 깔때기. 넓은 입구는 놓여 있는 선택지 전부이고, 아래로 나오는 것은 다음에 재생되는 하나다. 개수는 모양을 위한 것이다.'),
+    'keywords-mbti': ('Drawing: the sixteen types as a 4 x 4 table. The row letters (I or E, J or P) and the column letters (S or N, T or F) are orange.',
+                      '그림: 열여섯 유형을 4×4 표로 놓았다. 행의 글자(I·E, J·P)와 열의 글자(S·N, T·F)는 주황이다.'),
+    'keywords-gaslighting': ('Drawing: six gas lamps, each flame lower than the last, under the years the word moved: play 1938, film 1944, clinical paper 1969, psychoanalytic paper 1981, Abramson 2014, Sweet 2019.',
+                             '그림: 가스등 여섯 개. 불꽃이 하나씩 낮아진다. 아래 연도는 이 말이 옮겨 간 자리로, 1938년 희곡, 1944년 영화, 1969년 임상 논문, 1981년 정신분석 논문, 2014년 에이브럼슨, 2019년 스위트다.'),
+    'politics-without-politics': ('Drawing: the subjects of the chapters set on a ring, the middle left empty.',
+                                  '그림: 장의 주제를 고리 모양으로 놓고 가운데를 비웠다.'),
+    'living-without-story': ('Drawing: above, a story arc from setup to ending; below, a day as a flat line. The first four ticks are the devices of chapter II, the orange three are acts that are complete in themselves (chapter V).',
+                             '그림: 위는 발단에서 결말까지 이어지는 이야기의 곡선이고, 아래는 평평한 선으로 그린 하루다. 처음 네 눈금은 Ⅱ장의 장치이고, 주황 셋은 Ⅴ장의 행위가 이미 완결인 일이다.'),
+    'apple-industrial-design': ('Drawing: five outlines, one for each era of the article, the corners rounder and the fill thinner with the years.',
+                                '그림: 글의 시대마다 하나씩 그린 윤곽 다섯. 해가 갈수록 모서리가 둥글어지고 면이 얇아진다.'),
+    'indie-distribution': ('Drawing: thirteen spotlights, 2011 to 2023. The beam is as long as the number of listed Onstage appearances that year (57, 51, 60 ... 82 in 2017, 42 in 2023). The last one is orange.',
+                           '그림: 2011년부터 2023년까지 해마다 하나씩 켠 조명 열셋. 빛줄기의 길이는 그해 온스테이지 출연 목록 건수(57, 51, 60 ... 2017년 82, 2023년 42)와 같다. 마지막 해는 주황이다.'),
+    'lee-government-culture-policy': ('Drawing: the Ministry of Culture budget as bars, 2009 and 2012 to 2027 (2010 and 2011 are not in the table), grouped by government. The 2027 proposal, 96,307 hundred million won, is orange.',
+                                      '그림: 문화체육관광부 예산을 막대로 그렸다. 2009년과 2012~2027년이고(2010·2011년은 표에 없다), 정부별로 묶었다. 2027년 편성안 96,307억 원은 주황이다.'),
+    'ip-state-obsession': ('Drawing: a chain hung from a hook, one link for each date in the policy table (1998 to 2026), with IP at the end.',
+                           '그림: 고리에 건 사슬. 정책 연표의 날짜(1998~2026년)마다 고리 하나를 달았고, 끝에 IP가 매달려 있다.'),
+    'korean-arts-market': ('Drawing: a ticket made of 100 squares. The capital region took 82.7 per cent of 2025 performance ticket sales, shown as 83 orange squares.',
+                           '그림: 네모 100칸으로 만든 티켓. 2025년 공연 티켓 판매액에서 수도권 몫 82.7%를 주황 83칸으로 나타냈다.'),
+    'mz-generation-jeonnam-gwangju': ('Drawing: a departure board. The first half of 2025: where the largest net outflow from Gwangju went, in order. Below it, the net migration rate of those in their twenties.',
+                                      '그림: 출발 안내 전광판. 2025년 상반기에 광주에서 가장 많은 순유출이 향한 곳을 차례대로 적었다. 아래는 20대 순이동률이다.'),
+    'streaming-payouts': ('Drawing: the same 13,000 won shared two ways. Pro-rata gives the big act 12,743 and the small act 257; user-centric gives 6,435 and 6,565.',
+                          '그림: 같은 13,000원을 두 방식으로 나눈 결과. 비례배분은 대형 가수 12,743원, 작은 팀 257원이고, 이용자 중심은 6,435원과 6,565원이다.'),
+    'venue-year': ('Drawing: a seating plan of the year. One mark for each programme in 2025, a row for each month: @ planned (33), o city ensembles (78), # rentals (138).',
+                   '그림: 한 해의 좌석 배치도. 2025년 공연 하나에 표시 하나, 한 달이 한 줄이다. @ 기획 33, o 시립예술단 78, # 대관 138.'),
+    'grammar-ai-creation': ('Drawing: the ten arts of table 1 as element tiles. The symbols are drawn for the picture. The seventh art, film, is orange.',
+                            '그림: 표 1의 열 가지 예술을 원소 칸처럼 늘어놓았다. 기호는 그림을 위해 붙였다. 제7예술인 영화가 주황이다.'),
+    'ai-era-institutions': ('Drawing: a temple front with ten columns, one for each project of the proposal (2027 to 2030). The pediment carries the three words of chapter V: memory, judgment, meeting.',
+                            '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
+    'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
+                                '그림: 계획 넷의 기간을 2011~2030년 한 축에 놓았다. 주황 빗금은 계획이 없던 해로, 문화진흥 2020~2022년, 지역문화 2025년, 콘텐츠산업 2017~2023년, 공예문화 2023~2025년이다.'),
+    'nonsense-1': ('Drawing: a name tag, filled in.', '그림: 이름표. 칸을 채웠다.'),
+    'nonsense-2': ('Drawing: a hammock between two trees.', '그림: 나무 두 그루 사이에 건 해먹.'),
+    'nonsense-3': ('Drawing: a spirit level. The bubble is off the centre marks and inside the outer ones.', '그림: 수평계. 기포는 가운데 눈금에서 벗어났지만 바깥 눈금 안에 있다.'),
+}
+
+
+def _mog_caption(n):
+    return ('Drawing: the %d entries of the timeline as a grid of months (2025 and 2026) and fields. A dot is one entry, a square two or more in that month.' % n,
+            '그림: 연표 %d건을 달(2025·2026년)과 분야로 나눈 격자. 동그라미는 그달 한 건, 네모는 두 건 이상이다.' % n)
+
+
+def for_article(slug, a):
+    if slug == 'record-timeline-2025-2026':
+        pre, n = monthgrid(a.get('ko', ''))
+        return (pre,) + _mog_caption(n)
+    f = FUNCS.get(slug)
+    if not f: return None
+    return (f(),) + CAP[slug]

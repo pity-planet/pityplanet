@@ -314,10 +314,11 @@ import charts
 import xmap
 import ridge
 import asciikit
+import asciikit2
 
 
 def kit_html(a):
-    r = asciikit.for_article(a['slug'], a)
+    r = asciikit2.for_article(a['slug'], a) or asciikit.for_article(a['slug'], a)
     if not r: return ''
     return f'<figure class="akw">{r[0]}<figcaption>{bi(esc(r[1]), esc(r[2]))}</figcaption></figure>'
 
