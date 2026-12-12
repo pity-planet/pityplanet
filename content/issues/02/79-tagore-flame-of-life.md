@@ -18,7 +18,7 @@ order: 6
 summary_ko: 1982년 청하에서 나온 『삶의 불꽃을 위하여』는 타고르 수상록이라는 부제를 달았으나 목차는 편지 75꼭지와 학교·예술 강연으로 이루어진다. 이 글은 국립중앙도서관 목차를 영역 편지집 『Glimpses of Bengal』과 강연집 『Personality』에 맞춰, 제1장이 영역본의 순서를 따르되 세 통이 빠졌음을 확인하고, 서가의 변천과 「동방의 등불」 중심의 한국 수용사 속에서 이 책의 자리를 가늠한다. 제목이 약속하는 인생론과 실제 내용의 어긋남, 장소와 날짜와 수신자가 지워진 편집, 해설의 부재를 득실로 따진다.
 summary_en: The 1982 Cheongha book 『삶의 불꽃을 위하여』 is subtitled Tagore's essays, but its contents are 75 letter pieces and lectures on school and art. This review matches the National Library contents to the English letters Glimpses of Bengal and the lectures Personality, finds that Chapter 1 follows the English order with three letters missing, and places the book within the changing shelf of Tagore translations and a reception history centred on "The Lamp of the East." It weighs the gap between the title's promise of life wisdom and the actual contents, the editing that removed places, dates and recipients, and the lack of commentary.
 tags: 타고르 / Tagore / タゴール / Tagore / 수상록 / essays / 随想録 / essais / 편지 / letters / 書簡 / lettres / 번역 수용 / translation reception / 翻訳受容 / réception / 산티니케탄 / Santiniketan / シャンティニケタン / Santiniketan / 라사 / rasa / ラサ / rasa
-date: 2026-12-12
+date: 2026-12-21
 ---
 === ko
 <p class="kw"><span>주제어</span> 타고르, 삶의 불꽃을 위하여, 수상록, 편지, 셸리다, 산티니케탄, 라사, 번역, 수용사</p>

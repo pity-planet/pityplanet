@@ -429,7 +429,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
+<nav aria-label="Main"><a href="{B}issues/">{bi('By issue', '호별')}</a><a href="{B}issues/category/">{bi('By category', '분류별')}</a><a href="{B}issues/all/">{bi('All', '전체')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></nav>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
@@ -588,6 +588,50 @@ def page_home(issues, B=''):
     return fix(h + body, B)
 
 
+def vtabs(B, cur):
+    t = [('issue', 'By issue', '호별 보기', 'issues/'), ('category', 'By category', '분류별 보기', 'issues/category/'), ('all', 'All, newest first', '전체 보기 (최신순)', 'issues/all/')]
+    return '<div class="vtabs">' + ''.join(f'<a href="{B}{u}"{" aria-current=page" if k == cur else ""}>{bi(e, k_)}</a>' for k, e, k_, u in t) + '</div>'
+
+
+def flat_row(B, iss, a):
+    fm = a['fm']; num = int(iss['num'])
+    en, ko = art_title(a, 'en'), art_title(a, 'ko')
+    col = iss['fm'].get('color', '#EB4A2D')
+    return f'''<a class="row" href="{B}issues/{iss['num']}/{a['slug']}/">
+<span class="n" style="color:{col}">{bi(f'No.{num}', f'{num}호')}</span><span class="t hdf">{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{esc(str(fm.get('date', '')))}</span><span class="ar">→</span></a>'''
+
+
+def all_arts(issues):
+    out = []
+    for iss in issues:
+        for a in iss['arts']: out.append((iss, a))
+    return out
+
+
+def page_category(issues, B='../../'):
+    h = head(B, 'By category', '분류별 보기', 'Every article by category.', '모든 글을 분류별로 모았다.')
+    arts = all_arts(issues)
+    sec = ''
+    for c in CATS:
+        its = [(i, a) for i, a in arts if (cat_of(a['fm']) or {}).get('slug') == c['slug']]
+        if not its: continue
+        its.sort(key=lambda t: str(t[1]['fm'].get('date', '')), reverse=True)
+        sec += f'<div class="cat"><h2 class="cat-h">{cat_label(c)}</h2><p class="cat-l">{bi(esc(c["line_en"]), esc(c["line_ko"]))}</p></div>' + ''.join(flat_row(B, i, a) for i, a in its)
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('By category', '분류별 보기')}</h1>{vtabs(B, 'category')}</div></section>
+<section class="sec"><div class="in"><div class="ix">{sec}</div></div></section></main>{foot(B)}'''
+    return fix(h + body, B)
+
+
+def page_all(issues, B='../../'):
+    h = head(B, 'All articles', '전체 보기', 'Every article, newest first.', '모든 글을 최신순으로 모았다.')
+    arts = all_arts(issues)
+    arts.sort(key=lambda t: str(t[1]['fm'].get('date', '')), reverse=True)
+    rows_ = ''.join(flat_row(B, i, a) for i, a in arts)
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('All, newest first', '전체 보기 (최신순)')}</h1>{vtabs(B, 'all')}</div></section>
+<section class="sec"><div class="in"><div class="ix">{rows_}</div></div></section></main>{foot(B)}'''
+    return fix(h + body, B)
+
+
 def page_archive(issues, B='../'):
     h = head(B, 'Issues', '호 목록', 'Every issue of .webwobble, newest first.', '.webwobble의 모든 호. 최신 호부터.')
     if issues:
@@ -600,7 +644,7 @@ def page_archive(issues, B='../'):
 <p>{bi(esc(g(fm, 'lede', 'en') or g(fm, 'desc', 'en')), esc(g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
     else:
         items = f'<div class="empty"><p class="first">{bi("No issue has been published yet.", "아직 나온 호가 없다.")}</p></div>'
-    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('Issues', '호 목록')}</h1></div></section>
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('By issue', '호별 보기')}</h1>{vtabs(B, 'issue')}</div></section>
 <section class="sec"><div class="in">{items}</div></section></main>{foot(B)}'''
     return fix(h + body, B)
 
@@ -829,7 +873,7 @@ def main():
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
     for old in ('issues', 'about', 'projects'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
-    pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues),
+    pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues), 'issues/category/index.html': page_category(issues), 'issues/all/index.html': page_all(issues),
              'about/index.html': page_about()}
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)

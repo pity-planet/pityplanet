@@ -22,7 +22,7 @@ image: img/01-great-wave.jpg
 image_alt: 가쓰시카 호쿠사이의 목판화 〈가나가와 해변의 높은 파도 아래〉
 image_credit_en: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print. The Metropolitan Museum of Art, JP1847, H. O. Havemeyer Collection. CC0 public domain. Source: metmuseum.org/art/collection/search/45434. Duotone by .webwobble.
 image_credit_ko: 가쓰시카 호쿠사이, 〈가나가와 해변의 높은 파도 아래〉, 1830~32년경, 목판화. 메트로폴리탄미술관 JP1847, H. O. Havemeyer Collection. 퍼블릭 도메인(CC0). 출처: metmuseum.org/art/collection/search/45434. 듀오톤 처리 .webwobble.
-date: 2026-12-11
+date: 2026-11-02
 ---
 === en
 <p class="kw"><span>Keywords</span> digital transition, affect, determinable object, aura, generative AI, attention, digital heritage, classic</p>

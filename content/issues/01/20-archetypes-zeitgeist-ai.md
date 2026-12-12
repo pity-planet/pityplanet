@@ -22,7 +22,7 @@ image: img/02-two-statuettes.jpg
 image_alt: 3세기 키프로스의 테라코타 여인상 두 점
 image_credit_en: Two terracotta statuettes of a woman, Cypriot, 3rd century BCE. The Metropolitan Museum of Art, 74.51.1728 and 74.51.1732, The Cesnola Collection. CC0 public domain. Source: metmuseum.org/art/collection/search/241283, metmuseum.org/art/collection/search/241287. Duotone by .webwobble.
 image_credit_ko: 여인상 두 점, 키프로스, 기원전 3세기, 테라코타. 메트로폴리탄미술관 74.51.1728, 74.51.1732, The Cesnola Collection. 퍼블릭 도메인(CC0). 출처: metmuseum.org/art/collection/search/241283, metmuseum.org/art/collection/search/241287. 듀오톤 처리 .webwobble.
-date: 2026-12-12
+date: 2026-11-04
 ---
 === en
 <p class="kw"><span>Keywords</span> archetype, Zeitgeist, cultural attractor, feedback loop, homogenization, multiple discovery, generative AI</p>
