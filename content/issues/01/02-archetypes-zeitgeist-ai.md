@@ -240,7 +240,7 @@ Studies of recommendation systems show how such a loop closes. Chaney, Stewart a
 
 Shumailov and colleagues showed the loop's extreme case. When models are trained again and again on the output of earlier models, the tails of the original distribution disappear. They call this model collapse. Their setting is recursive training on model output, and the speed in practice depends on how much human-written material stays in the mix.
 
-Put together, the loop runs as follows. People use the same few tools. Their output grows alike and its wording spreads. That output goes back onto the web as the next round of data for models and recommenders. The shape of the loop is that of Sperber's attractor and Kirby's iterated learning, except that one party in the chain is now a machine and the chain runs fast.
+Put together, the loop runs as follows. When people use the same few tools, their output grows alike and its wording spreads, and that output goes back onto the web as the next round of data for models and recommenders. The shape of the loop is that of Sperber's attractor and Kirby's iterated learning, except that one party in the chain is now a machine and the chain runs fast.
 
 ### 4. Reading it as a Zeitgeist
 
@@ -314,7 +314,7 @@ Second, the question that decides the sense of the times shifts to who designs t
 
 Third, the value of work moves. Output near the average becomes cheap and abundant. What stays scarce is what the average does not contain, such as personal experience or local detail. This is a prediction and not a measurement.
 
-A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded. The wording of public writing can be tracked as Kobak and Yakura did. Without such numbers the loop would go unseen.
+A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded, and the wording of public writing can be tracked as Kobak and Yakura did. Without such numbers the loop would go unseen.
 
 ## Ⅷ. Conclusion
 
@@ -620,7 +620,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 고리의 극단은 Ⅱ-5에서 본 모델 붕괴다. 실제 속도는 사람이 쓴 자료가 얼마나 섞이는지에 달려 있다.
 
-이어 붙이면 고리는 이렇게 돈다. 사람들이 같은 몇 개의 도구를 쓴다. 결과물이 비슷해지고 말투가 퍼진다. 그 결과물이 웹으로 돌아가 모델과 추천 시스템의 다음 자료가 된다. 모양은 스퍼버의 끌개, Kirby의 반복 학습과 같다. 다만 사슬의 한 자리를 기계가 차지했고 사슬이 빠르게 돈다.
+이어 붙이면 고리는 이렇게 돈다. 사람들이 같은 몇 개의 도구를 쓰면 결과물이 비슷해지고 말투가 퍼지는데, 그 결과물이 웹으로 돌아가 모델과 추천 시스템의 다음 자료가 된다. 모양은 스퍼버의 끌개, Kirby의 반복 학습과 같다. 다만 사슬의 한 자리를 기계가 차지했고, 그래서 사슬이 빠르게 돈다.
 
 ### 4. 시대정신으로 읽기
 
@@ -694,7 +694,7 @@ Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 �
 
 셋째, 작업의 값이 이동한다. 평균 가까이에 있는 결과물은 싸고 흔해진다. 평균에 담기지 않은 것, 이를테면 개인의 경험이나 지역의 세부는 귀하게 남는다. 이 말은 측정값이 없는 예측이다.
 
-실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록할 수 있다. 공개된 글의 말투를 Kobak과 Yakura처럼 추적할 수 있다. 이런 숫자가 없으면 고리는 눈에 띄지 않은 채 돈다.
+실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록하고, 공개된 글의 말투를 Kobak과 Yakura처럼 추적하면 된다. 이런 숫자가 없으면 고리는 눈에 띄지 않은 채 돈다.
 
 ## Ⅷ. 결론
 
