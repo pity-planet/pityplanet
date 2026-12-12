@@ -377,3 +377,10 @@ html[data-fs=l][lang=en] .art-text{font-size:22px}
 
 .art-text h4{font-family:'MagSerif',sans-serif;font-weight:700;font-size:17px;line-height:1.4;letter-spacing:-.02em;margin:2em 0 .5em;color:#0B0B0B}
 html[lang=ko] .art-text h4{font-family:'MagKR','MagSerif',sans-serif;letter-spacing:-.03em}
+
+/* typesetting rules (same as print): no lone words, balanced headings, no stranded headings */
+.art-text p,.art-text li,.summary .sb{text-wrap:pretty;orphans:3;widows:3}
+.art-text h2,.art-text h3,.art-text h4,.art-head h1,.art-head .dek,.art-text blockquote,.art-text figcaption,.art-text .tcap{text-wrap:balance}
+.art-text h2,.art-text h3,.art-text h4,.art-text .tcap,.art-text figcaption{break-after:avoid}
+.art-text p{word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+.art-text h3+p,.art-text h4+p{break-before:avoid}
