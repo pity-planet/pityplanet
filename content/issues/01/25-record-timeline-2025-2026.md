@@ -4,19 +4,19 @@ title_ko: 2025~2026 문화예술 쟁점 연표
 dek_en: Thirty-five changes in budgets, laws, the new special city, AI rules and platform policy, each checked against a primary source and set in date order
 dek_ko: 예산, 법, 통합특별시, 인공지능 규칙, 플랫폼 정책에서 일어난 35건을 공식 자료로 확인해 날짜순으로 적었다
 cover_en: Culture ministry budget, 7.9 to 9.6 trillion won
-cover_ko: 문체부 예산 7.9조에서 9.6조로
+cover_ko: 문화체육관광부 예산 7.9조에서 9.6조로
 tag_en: Record
 tag_ko: 기록
 kind: record
 section: 연구
 author: 에디터 @yhk
-summary_ko: 2025년 1월부터 2026년 12월까지 문화예술이 서 있는 바탕이 여러 곳에서 한꺼번에 움직였다. 이 연표는 그 기간의 예산, 법, 지역 행정, 인공지능 규칙, 플랫폼 정책을 한 줄 위에 놓고, 법령과 정부 보도자료, 기업과 기관의 공식 발표로 확인한 35개 항목을 날짜순으로 적는다. 문체부 예산은 2026년 7조 8,555억 원에서 2027년 9조 6,307억 원으로 확정되었고 청년문화패스는 361억 원에서 6,855억 원이 되었다. 같은 기간 한국은 인공지능기본법을 시행했고, 유럽연합은 인공지능법의 적용 시기를 다시 정했으며, Deezer에서는 하루 업로드의 절반 넘게가 인공지능 곡인 달이 나왔다. 전남광주통합특별시가 출범했고 개정 공연법의 암표 규제도 시행되었다. 연표는 사건 사이의 인과를 따지지 않고 날짜와 사실과 출처를 적는다.
+summary_ko: 2025년 1월부터 2026년 12월까지 문화예술이 서 있는 바탕이 여러 곳에서 한꺼번에 움직였다. 이 연표는 그 기간의 예산, 법, 지역 행정, 인공지능 규칙, 플랫폼 정책을 한 줄 위에 놓고, 법령과 정부 보도자료, 기업과 기관의 공식 발표로 확인한 35개 항목을 날짜순으로 적는다. 문화체육관광부 예산은 2026년 7조 8,555억 원에서 2027년 9조 6,307억 원으로 확정되었고 청년문화패스는 361억 원에서 6,855억 원이 되었다. 같은 기간 한국은 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」을 시행했고, 유럽연합은 인공지능법의 적용 시기를 다시 정했으며, Deezer에서는 하루 업로드의 절반 넘게가 인공지능 곡인 달이 나왔다. 전남광주통합특별시가 출범했고 개정 「공연법」의 암표 규제도 시행되었다. 연표는 사건 사이의 인과를 따지지 않고 날짜와 사실과 출처를 적는다.
 summary_en: Between January 2025 and December 2026 the ground under arts and culture moved in several places at once. This timeline puts budgets, laws, regional administration, AI rules and platform policy on one line, and lists 35 items in date order, each checked against a statute, a government press release or an official announcement by a company or institution. The culture ministry's budget was fixed at 9.6307 trillion won for 2027, up from 7.8555 trillion won for 2026, and the youth culture pass went from 36.1 billion to 685.5 billion won. In the same period Korea put its AI Framework Act into force, the European Union reset the dates of its AI Act, and on Deezer AI tracks passed half of daily uploads in at least one month. The Jeonnam-Gwangju Special City opened, and the amended Performance Act's rules against ticket scalping took effect. The timeline does not argue about cause between events. It gives dates, facts and sources.
 tags: 쟁점 연표 / issue timeline / 論点年表 / chronologie des enjeux / 인공지능기본법 / AI Framework Act / AI基本法 / loi-cadre sur l'IA / 문화예술 예산 / arts budget / 文化芸術予算 / budget de la culture / 전남광주통합특별시 / Jeonnam-Gwangju Special City / 全南光州統合特別市 / ville spéciale de Jeonnam-Gwangju / 암표 / ticket scalping / ダフ屋行為 / revente de billets / AI 음악 / AI music / AI音楽 / musique générée par IA
 date: 2026-12-12
 ---
 === ko
-<p class="kw"><span>주제어</span> 연표, 문체부 예산, 청년문화패스, 인공지능기본법, 유럽연합 인공지능법, 전남광주통합특별시, 암표 규제, 인공지능 음악, Deezer</p>
+<p class="kw"><span>주제어</span> 연표, 문화체육관광부 예산, 청년문화패스, 인공지능기본법, 유럽연합 인공지능법, 전남광주통합특별시, 암표 규제, 인공지능 음악, Deezer</p>
 
 ## 이 연표를 읽는 법
 
@@ -28,16 +28,16 @@ date: 2026-12-12
 
 | 날짜 | 분야 | 내용 |
 |---|---|---|
-| 2025.1.21 | 법·제도 | 인공지능기본법이 제정되었다(법률 제20676호). 시행일은 2026년 1월 22일이다.[^1] |
-| 2025.2.2 | 유럽연합 | 인공지능법의 금지 관행 조항과 인공지능 소양 의무가 적용되기 시작했다.[^2] |
-| 2025.3.24 | AI 음악 | 한국음악저작권협회가 곡을 등록받을 때 인공지능을 쓰지 않았다는 보증을 받기 시작했다. 거짓 신고가 드러나면 사용료 지급을 보류하거나 곡을 삭제할 수 있다. 음반은 대상에 들어가지 않는다.[^3] |
+| 2025.1.21 | 법·제도 | 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(이하 인공지능기본법)이 제정되었다(법률 제20676호). 시행일은 2026년 1월 22일이다.[^1] |
+| 2025.2.2 | 유럽연합 | 유럽연합 인공지능법(AI Act, 규정 (EU) 2024/1689)의 금지 관행 조항과 인공지능 소양 의무가 적용되기 시작했다.[^2] |
+| 2025.3.24 | AI 음악 | 한국음악저작권협회(이하 음저협)가 곡을 등록받을 때 인공지능을 쓰지 않았다는 보증을 받기 시작했다. 거짓 신고가 드러나면 사용료 지급을 보류하거나 곡을 삭제할 수 있다. 음반은 대상에 들어가지 않는다.[^3] |
 | 2025.5.9 | 저작권 | 미국 저작권청이 「저작권과 인공지능」 3부(생성형 인공지능 학습)의 사전 공개판을 냈다. 1월 29일에는 2부(인공지능 결과물의 저작물성)가 나왔다. 저작권청은 최종판이 따로 나온다고 안내한다.[^4] |
 | 2025.6.20 | 플랫폼 | Deezer가 완전히 인공지능으로 만든 곡에 표시를 붙이기 시작했다. 이런 곡은 하루 업로드의 18%, 2만 곡 이상이었고 스트리밍 비중은 약 0.5%였다. Deezer는 이런 곡을 알고리즘 추천에서 뺀다.[^5] |
 | 2025.8.2 | 유럽연합 | 인공지능법의 범용 인공지능 모델 의무와 거버넌스 규정이 적용되기 시작했다.[^2] |
-| 2025.9.5 | 예산 | 문체부가 2026년 예산안을 약 7조 8천억 원으로 편성했다. 보도자료 제목은 「'케이-컬처' 300조 원 시대를 향한 출발」이다.[^6] |
-| 2025.9.25 | 플랫폼 | Spotify가 인공지능 보호 조치를 냈다. 아티스트의 허락 없는 음성 모방을 제한하고, 스팸 곡을 가려 추천에서 빼는 필터를 들인다. 인공지능 사용을 크레디트에 적는 업계 표준(DDEX)도 지원한다. 지난 12개월 동안 스팸 곡 7,500만 개 이상을 지웠다고 밝혔다.[^7] |
+| 2025.9.5 | 예산 | 문화체육관광부(이하 문체부)가 2026년 예산안을 약 7조 8천억 원으로 편성했다. 보도자료 제목은 「'케이-컬처' 300조 원 시대를 향한 출발」이다.[^6] |
+| 2025.9.25 | 플랫폼 | Spotify가 인공지능 보호 조치를 냈다. 아티스트의 허락 없는 음성 모방을 제한하고, 스팸 곡을 가려 추천에서 빼는 필터를 들인다. 인공지능 사용을 크레디트에 적는 업계 표준 단체 DDEX(Digital Data Exchange)의 방식도 지원한다. 지난 12개월 동안 스팸 곡 7,500만 개 이상을 지웠다고 밝혔다.[^7] |
 | 2025.10.30 | AI 음악 | 유니버설뮤직그룹이 인공지능 음악 서비스 Udio와 저작권 소송을 합의했다. 허가받은 음악으로 학습한 구독형 서비스를 2026년에 새로 내기로 했고, 합의 금액은 공개되지 않았다.[^8] |
-| 2025.11.11 | 저작권 | 뮌헨 지방법원이 독일 음악저작권단체 GEMA와 OpenAI의 소송(Az. 42 O 14139/24)에서 가사 아홉 곡이 모델에 저장되고 출력된 일을 저작권 침해로 보았다. 중지, 손해배상, 정보 공개를 명했다. 판결은 확정되지 않았다.[^9] |
+| 2025.11.11 | 저작권 | 뮌헨 지방법원이 독일 음악저작권단체 GEMA(음악공연·복제권협회)와 OpenAI의 소송(Az. 42 O 14139/24)에서 가사 아홉 곡이 모델에 저장되고 출력된 일을 저작권 침해로 보았다. 중지, 손해배상, 정보 공개를 명했다. 판결은 확정되지 않았다.[^9] |
 | 2025.11.19 | 유럽연합 | 유럽위원회가 인공지능법의 적용 시기와 일부 규정을 고치는 '디지털 옴니버스' 개정안을 냈다.[^10] |
 | 2025.11.25 | AI 음악 | 워너뮤직그룹이 Suno와 저작권 소송을 합의했다. Suno는 이용자가 곡을 내려받거나 스트리밍 서비스에 올리려면 요금을 내게 하기로 했고, 콘서트 검색 서비스 Songkick을 워너에서 인수했다고 밝혔다.[^11] |
 | 2025.12.3 | 예산 | 문체부 2026년 예산이 7조 8,555억 원으로 확정되었다.[^12] 청년문화예술패스 예산은 361억 원이다.[^13] |
@@ -49,25 +49,25 @@ date: 2026-12-12
 | 2026.1.13 | 플랫폼 | Bandcamp가 전부 또는 상당 부분을 인공지능으로 만든 음악을 올릴 수 없게 했다. 인공지능 도구로 다른 아티스트나 스타일을 흉내 내는 일도 막는다.[^14] |
 | 2026.1.22 | 법·제도 | 인공지능기본법이 시행되었다. 생성형 인공지능 결과물과 딥페이크는 이용자가 알아볼 수 있게 표시해야 한다. 과학기술정보통신부는 최소 1년 이상 규제를 유예하고, 사실조사도 인명 피해나 중대한 권리 침해 같은 예외에만 하겠다고 밝혔다.[^15] |
 | 2026.2.9 | 예산 | 문체부가 19~20세를 대상으로 한 2026년 청년문화예술패스 발급을 안내했다.[^16] |
-| 2026.2.28 | 공연 | 암표 규제를 담은 공연법·국민체육진흥법 개정이 공포되었다. 국회 본회의는 1월 29일 이 안을 통과시켰다. 매크로 사용과 관계없이 부정 구매와 부정 판매를 막고, 신고 포상금과 판매금액 50배 이하의 과징금, 몰수·추징을 두었다.[^17] |
-| 2026.3.5 | 통합특별시 | 「전남광주통합특별시 설치를 위한 특별법」이 제정되었다(법률 제21446호).[^18] |
+| 2026.2.28 | 공연 | 암표 규제를 담은 「공연법」과 「국민체육진흥법」 개정(이하 개정 공연법)이 공포되었다. 국회 본회의는 1월 29일 이 안을 통과시켰다. 매크로 사용과 관계없이 부정 구매와 부정 판매를 막고, 신고 포상금과 판매금액 50배 이하의 과징금, 몰수·추징을 두었다.[^17] |
+| 2026.3.5 | 통합특별시 | 전남광주통합특별시(이하 통합특별시)를 두는 「전남광주통합특별시 설치를 위한 특별법」이 제정되었다(법률 제21446호).[^18] |
 | 2026.5.7 | 유럽연합 | 유럽의회와 이사회가 디지털 옴니버스에 정치적으로 합의했다. 고위험 인공지능 규정의 적용을 늦추는 내용이 들어 있다.[^2] |
-| 2026.7.1 | 통합특별시 | 전남광주통합특별시가 출범했다.[^18] |
+| 2026.7.1 | 통합특별시 | 통합특별시가 출범했다.[^18] |
 | 2026.7.21 | 플랫폼 | Deezer에 하루 올라오는 곡 가운데 인공지능 곡이 6월에 약 9만 곡으로 절반을 넘었다. 2025년 1월에는 약 10%였다. Deezer는 6개월 동안 재생되지 않았거나 사기 스트리밍과 엮인 인공지능 곡을 지우기로 했다.[^5][^19] |
 | 2026.7.24 | 유럽연합 | 인공지능법을 고치는 규정 (EU) 2026/1744가 관보에 실렸고 27일 발효했다. 부속서 III의 고위험 용도(생체인식, 고용 등)는 2027년 12월 2일, 제품에 들어가는 시스템은 2028년 8월 2일로 적용이 늦춰졌다. 8월 2일 이전에 시장에 나온 생성형 인공지능 시스템에는 결과물 표시 의무에 4개월의 유예를 주었다.[^20] |
 | 2026.7.30 | AI 음악 | 국제음반산업협회(IFPI)가 공식 차트에 인공지능 활용 음반을 넣는 조건 여섯 가지를 발표했다. 허가받은 인공지능 서비스를 적법하게 썼고 사람이 상당 부분 만든 음반이어야 하며, 소비자에게 인공지능 사용을 알리는 표시도 조건에 들어 있다. 국가 단체망을 통해 적용할 차트 목록에 한국의 서클차트가 올라 있다.[^21] |
 | 2026.8.2 | 유럽연합 | 인공지능법이 전반적으로 적용되기 시작했다. 집행은 인공지능청과 회원국 당국이 맡고, 투명성 규정은 8월부터 효력이 생긴다고 위원회는 안내한다.[^2] |
-| 2026.8.3 | AI 음악 | 한국음악저작권협회가 창작자가 작사·작곡·편곡에 실질적으로 참여한 인공지능 활용 곡의 등록을 허용하는 기준을 시행했다. 프롬프트만으로 만든 곡은 대상이 아니다. 협회는 8월 4일 이를 발표했다.[^22] |
-| 2026.8.25 | AI 음악 | 협회가 이 기준을 시행 22일 만에 철회했다. 문체부가 8월 18일 문화예술계 전반의 공론화를 권고했고, 국회에서도 사회적 논의가 먼저라는 의견이 나왔다. 이 기준으로 등록된 곡은 취소 절차를 거치고, 신청 중인 곡은 새 기준이 나올 때까지 보류된다.[^23] |
+| 2026.8.3 | AI 음악 | 음저협이 창작자가 작사·작곡·편곡에 실질적으로 참여한 인공지능 활용 곡의 등록을 허용하는 기준을 시행했다. 프롬프트만으로 만든 곡은 대상이 아니다. 음저협은 8월 4일 이를 발표했다.[^22] |
+| 2026.8.25 | AI 음악 | 음저협이 이 기준을 시행 22일 만에 철회했다. 문체부가 8월 18일 문화예술계 전반의 공론화를 권고했고, 국회에서도 사회적 논의가 먼저라는 의견이 나왔다. 이 기준으로 등록된 곡은 취소 절차를 거치고, 신청 중인 곡은 새 기준이 나올 때까지 보류된다.[^23] |
 | 2026.8.26 | 공연 | 부산 남구청이 라이브클럽 오방가르드에 2개월 영업정지를 내렸다. 관객이 춤을 췄다는 이유였고, 일반음식점에서 손님의 춤을 원칙적으로 금하는 식품위생법이 근거였다.[^24] |
-| 2026.8.28 | 공연 | 암표 방지를 위한 공연법 시행령과 국민체육진흥법 시행령 개정안이 시행되었다.[^25] |
+| 2026.8.28 | 공연 | 암표 방지를 위한 「공연법 시행령」과 「국민체육진흥법 시행령」 개정안이 시행되었다.[^25] |
 | 2026.9.4 | 예산 | 문체부가 2027년 예산안을 9조 6,345억 원으로 편성했다. 2026년 본예산 7조 8,555억 원보다 22.6% 늘었다. 문화·예술 부문은 3조 8,545억 원이다. 청년문화패스는 361억 원에서 7,925억 원으로 늘리고 대상을 19~34세로 넓히는 안이다.[^26][^27] |
 | 2026.9.4 | 예산 | 같은 안에 인디음악 생태계 조성 160억 원이 새로 들어갔다. K-콘텐츠 펀드 출자는 4,300억 원에서 6,030억 원으로 늘었다. 예술인 기초생활보장 지원(사회보험)은 15억 원에서 311억 원으로, 지원 인원은 약 4,400명에서 39,000명으로 늘리는 안이다.[^26] |
 | 2026.9.15 | 예산 | 문체부가 청년문화예술패스 예산을 미래대응기금에 확대 반영했다는 보도설명자료를 냈다.[^28] |
 | 2026.10.7 | 공연 | 문체부가 개정 공연법과 국민체육진흥법 시행 이후 처음으로 암표 거래 혐의자 170명을 수사 의뢰했다.[^29] |
 | 2026.12.2 | 유럽연합 | 8월 2일 이전에 시장에 나온 생성형 인공지능 시스템의 결과물 표시 의무 유예가 끝나는 날이다.[^20] |
 | 2026.12.3 | 예산 | 문체부가 2027년 예산이 9조 6,307억 원으로 확정되었다고 밝혔다.[^30] 정부안 9조 6,345억 원보다 38억 원 적다. 청년문화패스는 6,855억 원으로 정부안에서 1,070억 원이 줄었고, 문화·예술 부문은 3조 8,012억 원이다.[^31] |
-| 2026.12.10 | 공연 | 암표방지법 시행 100일을 맞아 문체부는 게시물 약 11만 건의 노출을 제한했고 274명을 수사 의뢰했다고 밝혔다.[^32] |
+| 2026.12.10 | 공연 | 개정 공연법과 개정 「국민체육진흥법」 시행 100일을 맞아 문체부는 게시물 약 11만 건의 노출을 제한했고 274명을 수사 의뢰했다고 밝혔다.[^32] |
 
 ## 참고문헌
 
@@ -126,7 +126,7 @@ A date is the day a public document or official announcement appeared, not the d
 | 2025.9.5 | Budget | The culture ministry drew up its 2026 budget proposal at about 7.8 trillion won. The press release is titled "A start toward the K-culture 300 trillion won era."[^6] |
 | 2025.9.25 | Platform | Spotify announced AI protections. It limits voice imitation without an artist's permission and brings in a filter that finds spam tracks and drops them from recommendations. It also backs an industry standard (DDEX) for stating AI use in credits. It said it had removed more than 75 million spam tracks in the past 12 months.[^7] |
 | 2025.10.30 | AI music | Universal Music Group settled its copyright suit with the AI music service Udio. The two said they would launch a new subscription service trained on licensed music in 2026. The amount was not disclosed.[^8] |
-| 2025.11.11 | Copyright | In a suit by the German music rights society GEMA against OpenAI (case 42 O 14139/24), the Munich Regional Court found that the storing of nine songs' lyrics in the models, and their output, infringed copyright. It ordered OpenAI to stop, to pay damages and to give information. The judgment is not final.[^9] |
+| 2025.11.11 | Copyright | In a suit by the German music rights society GEMA (Society for Musical Performing and Mechanical Reproduction Rights) against OpenAI (case 42 O 14139/24), the Munich Regional Court found that the storing of nine songs' lyrics in the models, and their output, infringed copyright. It ordered OpenAI to stop, to pay damages and to give information. The judgment is not final.[^9] |
 | 2025.11.19 | EU | The European Commission put forward the "Digital Omnibus," a bill to change when parts of the AI Act apply and to amend some of its rules.[^10] |
 | 2025.11.25 | AI music | Warner Music Group settled its copyright suit with Suno. Suno said users would have to pay to download songs or put them on streaming services, and that it had bought the concert-search service Songkick from Warner.[^11] |
 | 2025.12.3 | Budget | The culture ministry's 2026 budget was fixed at 7.8555 trillion won.[^12] The youth culture and arts pass has 36.1 billion won.[^13] |
