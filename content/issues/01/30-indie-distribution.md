@@ -557,7 +557,7 @@ date: 2026-12-12
 39. ZDNet Korea. 「홍대 인디음악 생태계 힘 싣는 카카오엔터…'라이브클럽데이' 가보니」. 2026.12.1. https://zdnet.co.kr/view/?no=20261201083646
 40. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
 41. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
-42. 이정희·김규원·임재선. 『장르 전용 공연장 현황 및 조성 방안 연구』. 한국문화관광연구원 정책연구 2023-02, 2023. https://doi.org/10.16937/kcti.rep.2023.e4
+42. 이정희·김규원·임재선. 『장르 전용 공연장 현황 및 조성 방안 연구』. 한국문화관광연구원 정책연구 2023-02, 2023, 연구 개요 v쪽 각주 1과 vi쪽 표 2. https://doi.org/10.16937/kcti.rep.2023.e4
 43. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
 44. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
 45. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
@@ -1111,7 +1111,7 @@ This study has limits. Different surveys were read side by side, so causation ca
 39. ZDNet Korea. 「홍대 인디음악 생태계 힘 싣는 카카오엔터…'라이브클럽데이' 가보니」. 2026.12.1. https://zdnet.co.kr/view/?no=20261201083646
 40. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
 41. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
-42. Lee Jeong-hee, Kim Gyu-won and Im Jae-seon. Genre-Specific Performance Venues: Current Status and Plans for Their Development (in Korean). Korea Culture and Tourism Institute Policy Research 2023-02, 2023. https://doi.org/10.16937/kcti.rep.2023.e4
+42. Lee Jeong-hee, Kim Gyu-won and Im Jae-seon. Genre-Specific Performance Venues: Current Status and Plans for Their Development (in Korean). Korea Culture and Tourism Institute Policy Research 2023-02, 2023, summary pp. v–vi (footnote 1, Table 2). https://doi.org/10.16937/kcti.rep.2023.e4
 43. IT비즈뉴스. 「네이버 '온스테이지' 10주년, 뮤지션 지원 강화」. 2020.12.23. https://www.itbiznews.com/news/articleView.html?idxno=26802
 44. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
 45. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
