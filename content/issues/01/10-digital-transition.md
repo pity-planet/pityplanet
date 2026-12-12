@@ -59,7 +59,7 @@ date: 2026-12-11
 
 문헌 연구다. 감정과 대상의 관계는 사라 아메드, 기술복제와 아우라는 발터 벤야민과 베히톨트·스프리그먼, 주의의 희소성은 허버트 사이먼과 글로리아 마크, 디지털 관계는 셰리 터클과 한병철의 논의를 바탕으로 본다. 알고리즘의 매개는 타를턴 길레스피와 엘리 파리저, 생성과 창작 주체는 오슈리 바르길의 연구를 쓴다. 보존과 고전은 유네스코(UNESCO, 국제연합 교육과학문화기구) 헌장과 제프 로텐버그, 프랭크 커모드를 따른다.
 
-최근 쟁점(Ⅴ)에서는 청취자 실험을 다룬 학술 논문 두 편을 읽는다. 효과 크기는 다루지 않고 결론의 방향만 쓴다. 사실 확인에는 업계 자료와 법령 보도, 기업 발표문을 보조로 쓴다.
+진정성과 최근 쟁점(Ⅳ-2, Ⅴ)에서는 관람자와 청취자를 대상으로 한 실험·설문 논문 다섯 편을 읽는다. 효과 크기는 다루지 않고 결론의 방향만 쓴다. 사실 확인에는 업계 자료와 법령 보도, 기업 발표문을 보조로 쓴다.
 
 보조 지표는 공개 자료 세 가지다. 국제음반산업협회(IFPI, International Federation of the Phonographic Industry, 이하 IFPI)의 음반 산업 수익 구성, 글로리아 마크의 화면 주의 지속 시간 연구, 퓨 리서치 센터의 2024년 웹 콘텐츠 소실 조사다. 경향을 보여 주는 참고로만 쓰고 주장을 통계로 검증하려 하지 않으며, 다루는 예술은 시각예술과 음악, 디지털로 유통되는 이미지와 영상이다.
 
@@ -93,15 +93,15 @@ date: 2026-12-11
 <p class="src">소장: 메트로폴리탄미술관, 소장번호 34.30(5). Harris Brisbane Dick Fund, 1934. 출처: metmuseum.org/art/collection/search/659683. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
 
-그 뒤로 90년 가까이 지나 복제에는 비용이 거의 들지 않는데도, 아우라를 찾는 마음은 줄지 않았다. 스테판 베히톨트(Stefan Bechtold)와 크리스토퍼 스프리그먼(Christopher Jon Sprigman)은 복제가 흔해진 뒤에도 아우라가 시들지 않았다고 분석한다.[^6] 이들은 아우라를 만드는 이야기를 작가에 기대는 것, 장소에 기대는 것, 원본이라는 사실에 기대는 것으로 나누고, 법과 시장이 이런 이야기를 만들고 유지한다고 본다. 이 글이 쓰는 것은 아우라가 새로 만들어질 수 있다는 점뿐이다.
+그 뒤로 90년 가까이 지나 복제에는 비용이 거의 들지 않는데도, 아우라를 찾는 마음은 줄지 않았다. 스테판 베히톨트(Stefan Bechtold)와 크리스토퍼 스프리그먼(Christopher Jon Sprigman)은 복제가 흔해진 뒤에도 아우라가 시들지 않았다고 분석한다.[^6] 이들은 아우라를 만드는 이야기를 작가에 기대는 것, 장소에 기대는 것, 원본이라는 사실에 기대는 것으로 나누고, 법과 시장이 이런 이야기를 만들고 유지한다고 본다. 이 글이 쓰는 것은 아우라가 새로 만들어질 수 있다는 점뿐이다. 국내 연구도 같은 방향이다. 박제언은 알고리즘이 복제를 맡는 시대에 아우라가 사라지지 않고 유령 같은 모습으로 바뀌어 돌아온다고 해석하며, 창작의 책임이 한 사람에게 모이지 않는다고 본다.[^7]
 
-2021년 3월 크리스티 경매에서 디지털 작가 비플(Beeple)의 〈Everydays: The First 5000 Days〉가 약 6,930만 달러에 팔렸다.[^7] 누구나 내려받아 볼 수 있는 이미지 파일이었으나, 값이 붙은 것은 그 파일이 원본임을 증명하는 기록, 곧 NFT(대체 불가능 토큰, Non-Fungible Token)였다.
+2021년 3월 크리스티 경매에서 디지털 작가 비플(Beeple)의 〈Everydays: The First 5000 Days〉가 약 6,930만 달러에 팔렸다.[^8] 누구나 내려받아 볼 수 있는 이미지 파일이었으나, 값이 붙은 것은 그 파일이 원본임을 증명하는 기록, 곧 NFT(대체 불가능 토큰, Non-Fungible Token)였다.
 
 <aside class="term"><b>NFT</b> 대체 불가능 토큰(Non-Fungible Token)의 줄임말이다. 파일에 붙은 소유 기록을 블록체인이라는 공유 장부에 적어 두고 그 기록을 사고판다. 파일은 얼마든지 복제되지만 기록상의 주인은 한 명이다.</aside>
 
 ### 3. 정보가 늘면 모자라는 것
 
-허버트 사이먼(Herbert A. Simon)은 1971년에 정보가 많아지면 그 정보가 먹어 치우는 것이 생긴다고 썼다. 받는 사람의 주의다.[^8] 정보가 풍부할수록 주의가 모자란다는 이 진단에서 주의 경제 논의가 시작되었는데, 주의 경제는 사람의 주의를 한정된 자원으로 보고, 그것을 얻으려는 경쟁을 따지는 관점이다.
+허버트 사이먼(Herbert A. Simon)은 1971년에 정보가 많아지면 그 정보가 먹어 치우는 것이 생긴다고 썼다. 받는 사람의 주의다.[^9] 정보가 풍부할수록 주의가 모자란다는 이 진단에서 주의 경제 논의가 시작되었는데, 주의 경제는 사람의 주의를 한정된 자원으로 보고, 그것을 얻으려는 경쟁을 따지는 관점이다.
 
 <figure class="plate" id="pl2">
 <img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
@@ -109,7 +109,7 @@ date: 2026-12-11
 <p class="src">소장: 메트로폴리탄미술관, 소장번호 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. 출처: metmuseum.org/art/collection/search/437881. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
 
-예술 경험에도 주의가 든다. 한 작품 앞에 머무는 시간과 다시 찾아가는 횟수가 작품과 관계를 맺는 재료다. 하르트무트 로자(Hartmut Rosa)는 근대 사회를 가속의 관점에서 분석했다. 같은 시간에 처리하는 경험이 늘면 경험 하나에 돌아가는 시간은 줄어든다.[^9] 이 글은 이 점을 근거로 정서를 주의와 함께 다룬다.
+예술 경험에도 주의가 든다. 한 작품 앞에 머무는 시간과 다시 찾아가는 횟수가 작품과 관계를 맺는 재료다. 하르트무트 로자(Hartmut Rosa)는 근대 사회를 가속의 관점에서 분석했다. 같은 시간에 처리하는 경험이 늘면 경험 하나에 돌아가는 시간은 줄어든다.[^10] 이 글은 이 점을 근거로 정서를 주의와 함께 다룬다.
 
 ## Ⅲ. 화면 안의 작품
 
@@ -121,7 +121,7 @@ date: 2026-12-11
 
 디지털 전환으로 사람 사이에 닿는 길이 크게 늘었다. 길이 늘었다고 해서 관계가 깊어지지는 않는다.
 
-셰리 터클(Sherry Turkle)은 수백 건의 인터뷰로 기술이 친밀함을 어떻게 바꾸는지 기록했다. 기술로 이어져 있다는 사실과 실제로 관계를 맺고 있다는 사실 사이에 틈이 생길 수 있다고 그는 관찰했다.[^10] 한병철(Byung-Chul Han)은 디지털 네트워크에 모인 사람들을 군집이라 불렀다. 서로 얼굴을 모른 채 흩어져 있다가 어떤 일에 반응할 때만 빠르게 모였다 흩어지는 집단이며, 즉각 반응하고 정보를 퍼뜨리는 데는 강하지만 오래가는 공동의 경험을 만드는 데는 약하다는 것이 그의 진단이다.[^11]
+셰리 터클(Sherry Turkle)은 수백 건의 인터뷰로 기술이 친밀함을 어떻게 바꾸는지 기록했다. 기술로 이어져 있다는 사실과 실제로 관계를 맺고 있다는 사실 사이에 틈이 생길 수 있다고 그는 관찰했다.[^11] 한병철(Byung-Chul Han)은 디지털 네트워크에 모인 사람들을 군집이라 불렀다. 서로 얼굴을 모른 채 흩어져 있다가 어떤 일에 반응할 때만 빠르게 모였다 흩어지는 집단이며, 즉각 반응하고 정보를 퍼뜨리는 데는 강하지만 오래가는 공동의 경험을 만드는 데는 약하다는 것이 그의 진단이다.[^12]
 
 두 사람의 말은 정서가 옅어졌다는 이야기가 왜 나오는지를 설명하는 정황이다. 옅어졌다는 사실을 입증하는 자료는 아니므로, 이 글은 이를 작업 가설로만 둔다.
 
@@ -133,11 +133,11 @@ date: 2026-12-11
 
 예전에도 광고와 유통, 비평과 제도가 취향에 영향을 주었지만 작품을 고르는 쪽은 대체로 개인이었다. 플랫폼에서는 개인의 검색과 시청, 청취, 반응이 데이터로 쌓이고, 그 데이터로 콘텐츠가 추천되고 배열된다.
 
-타를턴 길레스피(Tarleton Gillespie)는 추천과 검색 알고리즘이 무엇이 관련 있는 정보인지를 판정해 사람들이 보게 되는 범위를 정한다고 지적했다.[^12] 엘리 파리저(Eli Pariser)는 개인화된 추천이 이용자를 이미 좋아하는 것 주변에 가두는 현상을 필터 버블이라 불렀다.[^13]
+타를턴 길레스피(Tarleton Gillespie)는 추천과 검색 알고리즘이 무엇이 관련 있는 정보인지를 판정해 사람들이 보게 되는 범위를 정한다고 지적했다.[^13] 엘리 파리저(Eli Pariser)는 개인화된 추천이 이용자를 이미 좋아하는 것 주변에 가두는 현상을 필터 버블이라 불렀다.[^14]
 
 <aside class="term"><b>필터 버블</b> 추천 알고리즘이 이용자의 지난 선택을 학습해 비슷한 것만 보여 주면서 이용자를 거품처럼 둘러싸는 현상이다. 취향 밖의 것을 만날 기회가 줄어든다.</aside>
 
-음악은 이 변화가 가장 크게 일어난 분야다. 2025년 세계 음반 산업 수익은 317억 달러로 전년보다 6.4% 늘었다. 이 가운데 스트리밍이 69.6%였고, 유료 구독만 52.4%였다. 유료 구독 계정은 8억 3,700만 개였다.[^14] 2024년에는 스트리밍이 69.0%, 유료 구독이 51.2%였다(그림 1).[^15] 수익 비중이 곧 청취 경로는 아니어도, 음악이 유통되는 주된 장소가 추천과 재생목록으로 움직이는 플랫폼이 되었다는 점은 분명하다.
+음악은 이 변화가 가장 크게 일어난 분야다. 2025년 세계 음반 산업 수익은 317억 달러로 전년보다 6.4% 늘었다. 이 가운데 스트리밍이 69.6%였고, 유료 구독만 52.4%였다. 유료 구독 계정은 8억 3,700만 개였다.[^15] 2024년에는 스트리밍이 69.0%, 유료 구독이 51.2%였다(그림 1).[^16] 수익 비중이 곧 청취 경로는 아니어도, 음악이 유통되는 주된 장소가 추천과 재생목록으로 움직이는 플랫폼이 되었다는 점은 분명하다.
 
 <figure class="chart" id="fig1">
 <figcaption><b>그림 1</b> 세계 음반 산업 수익에서 스트리밍이 차지하는 비중 (%)</figcaption>
@@ -147,7 +147,7 @@ date: 2026-12-11
 <div class="br"><span class="bl">유료 구독 2024</span><span class="bt"><i style="width:51.2%" title="51.2%"></i></span><b>51.2</b></div>
 <div class="br hi"><span class="bl">유료 구독 2025</span><span class="bt"><i style="width:52.4%" title="52.4%"></i></span><b>52.4</b></div>
 </div>
-<p class="src">자료: IFPI, Global Music Report 2025(2024년 값)와 2026(2025년 값). 전체는 광고 기반을 포함한 스트리밍 합계, 유료 구독은 그 가운데 유료 구독 스트리밍. 막대 길이는 100%를 끝으로 한다.[^14][^15]</p>
+<p class="src">자료: IFPI, Global Music Report 2025(2024년 값)와 2026(2025년 값). 전체는 광고 기반을 포함한 스트리밍 합계, 유료 구독은 그 가운데 유료 구독 스트리밍. 막대 길이는 100%를 끝으로 한다.[^15][^16]</p>
 </figure>
 
 이런 환경에서 사람이 만나는 대상은 본인의 선택만으로 정해지지 않는다. 애착이 생기는 과정에는 작품을 발견한 경로와 반복 노출, 남의 평가, 플랫폼의 추천이 끼어든다. 감정을 설명하려면 개인과 대상의 관계에 더해 그 관계를 짜는 기술과 상업의 구조도 봐야 한다.
@@ -174,9 +174,9 @@ date: 2026-12-11
 
 예전 창작은 창작자가 대상을 관찰하고 경험을 해석해 어떤 매체로 구현하는 일이 중심이었다. 생성형 인공지능을 쓰면 표현 요소를 하나하나 직접 만들지 않아도 된다. 원하는 결과를 글로 적은 명령, 곧 프롬프트를 쓰고, 나온 결과를 고르고 고치고 배열해서 작품을 짠다. 창작자의 역할이 사라지지는 않으며, 판단이 과정의 어느 지점에 놓이는지가 달라진다.
 
-오슈리 바르길(Oshri Bar-Gil)은 이 변화를 벤야민에서 이어 논한다.[^16] 벤야민이 다룬 복제 기술은 사람의 뚜렷한 의도로 만든 작품을 베끼는 기술이었다. 생성형 인공지능의 작품에서는 행위가 여러 곳으로 나뉜다. 프롬프트를 쓴 사람, 그것을 해석한 알고리즘, 학습 데이터를 만든 사람들이 모두 관여한다. 바르길은 이를 분산된 행위성(distributed agency)이라 부른다. 이 글이 가져다 쓰는 것은 출처가 한 사람에게 모이지 않는다는 점이다.
+오슈리 바르길(Oshri Bar-Gil)은 이 변화를 벤야민에서 이어 논한다.[^17] 벤야민이 다룬 복제 기술은 사람의 뚜렷한 의도로 만든 작품을 베끼는 기술이었다. 생성형 인공지능의 작품에서는 행위가 여러 곳으로 나뉜다. 프롬프트를 쓴 사람, 그것을 해석한 알고리즘, 학습 데이터를 만든 사람들이 모두 관여한다. 바르길은 이를 분산된 행위성(distributed agency)이라 부른다. 이 글이 가져다 쓰는 것은 출처가 한 사람에게 모이지 않는다는 점이다.
 
-사례가 둘 있다. 〈에드몽 드 벨라미의 초상〉은 2018년 크리스티 경매에서 43만 2,500달러에 팔렸다. 추정가는 7,000~1만 달러였다.[^17] 생성 이미지가 미술 시장에서 작품으로 팔린 첫 사례로 보도되었다. 2023년 소니 월드 포토그래피 어워드 창작 부문에서는 보리스 엘다크센(Boris Eldagsen)이 생성형 인공지능으로 만든 이미지로 수상한 뒤 상을 거절했다. 사진 공모전이 이런 이미지를 받을 준비가 되었는지 시험하려 했다는 것이 그의 설명이다. 주최 측은 그가 인공지능 공동 창작이라는 점을 미리 확인해 주었고 심사위원도 알고 있었다고 반박했다.[^18] 사실관계가 엇갈리는 사건이지만, 출처를 어떻게 밝힐지가 공모전의 규칙 문제가 되었다.
+사례가 둘 있다. 〈에드몽 드 벨라미의 초상〉은 2018년 크리스티 경매에서 43만 2,500달러에 팔렸다. 추정가는 7,000~1만 달러였다.[^18] 생성 이미지가 미술 시장에서 작품으로 팔린 첫 사례로 보도되었다. 2023년 소니 월드 포토그래피 어워드 창작 부문에서는 보리스 엘다크센(Boris Eldagsen)이 생성형 인공지능으로 만든 이미지로 수상한 뒤 상을 거절했다. 사진 공모전이 이런 이미지를 받을 준비가 되었는지 시험하려 했다는 것이 그의 설명이다. 주최 측은 그가 인공지능 공동 창작이라는 점을 미리 확인해 주었고 심사위원도 알고 있었다고 반박했다.[^19] 사실관계가 엇갈리는 사건이지만, 출처를 어떻게 밝힐지가 공모전의 규칙 문제가 되었다.
 
 ### 2. 겪지 않은 감정도 진짜일 수 있나
 
@@ -191,13 +191,15 @@ date: 2026-12-11
 | 관객의 경험 | 작품이 관객에게 일으키는 실제 정서 | 출처와 무관하게 정서가 발생할 수 있어 비중이 커진다. |
 | 맥락과 기록 | 제작 과정과 역사적 맥락에 관한 정보 | 생성 여부와 출처를 밝히는 일이 신뢰의 조건이 된다. |
 
+관객의 지각이 중요하다는 점은 국내 설문 연구에도 나타난다. 최철영과 진무위는 인공지능이 만든 디지털 미술작품을 본 성인을 조사해, 진정성을 높게 지각할수록 미적 판단이 높아지고 수용 태도도 긍정적이 된다는 결과를 구조방정식 분석으로 얻었다.[^20] 진정성은 관객이 지각하는 것이기도 하다는 점을 이 결과가 보여 준다. 필자는 이것을 표 1의 관객의 경험 줄과 맥락과 기록 줄이 이어지는 자리로 읽는다. 관객이 무엇을 근거로 진정하다고 지각하는지가 출처 정보에 달려 있을 수 있기 때문이다.
+
 창작자의 체험 하나로 진정성을 재기는 어려워졌다. 작품이 무엇을 다루고 관객에게 어떤 경험을 일으키는지를 같이 봐야 한다. 이 글은 인공지능이 사람보다 잘 만드는지는 묻지 않는다. 판단과 책임이 과정의 어디에 남는지를 따진다. 표의 마지막 줄인 맥락과 기록은 Ⅴ에서 다시 나온다.
 
 ### 3. 한 화면에 47초
 
 창작 도구의 문턱이 낮아지면 더 많은 사람이 자기 생각과 감정을 작품으로 만든다. 작품이 많아진다고 예술 경험이 따라 늘지는 않으며, 작품이 대량으로 만들어지고 빠르게 퍼질수록 한 작품에 주의를 쏟고, 해석하고, 오래 기억하기는 어려워진다.
 
-주의를 잰 연구가 있다. 글로리아 마크(Gloria Mark)는 사람들이 일하면서 한 화면에 머무는 평균 시간을 재 왔다. 2004년 약 150초이던 시간이 2012년 약 75초, 2016~2020년 조사에서는 47초로 줄었다(그림 2).[^19] 업무 중 컴퓨터 화면 전환을 잰 수치라 예술 감상에 그대로 옮길 수 없으므로, 이 글은 화면 위에서 주의가 머무는 시간이 짧아지는 방향만 참고한다.
+주의를 잰 연구가 있다. 글로리아 마크(Gloria Mark)는 사람들이 일하면서 한 화면에 머무는 평균 시간을 재 왔다. 2004년 약 150초이던 시간이 2012년 약 75초, 2016~2020년 조사에서는 47초로 줄었다(그림 2).[^21] 업무 중 컴퓨터 화면 전환을 잰 수치라 예술 감상에 그대로 옮길 수 없으므로, 이 글은 화면 위에서 주의가 머무는 시간이 짧아지는 방향만 참고한다.
 
 <figure class="chart" id="fig2">
 <figcaption><b>그림 2</b> 한 화면에 머무는 평균 시간 (초)</figcaption>
@@ -206,7 +208,7 @@ date: 2026-12-11
 <div class="br"><span class="bl">2012</span><span class="bt"><i style="width:50%" title="75초"></i></span><b>75</b></div>
 <div class="br hi"><span class="bl">2016~2020</span><span class="bt"><i style="width:31.3%" title="47초"></i></span><b>47</b></div>
 </div>
-<p class="src">자료: Gloria Mark, Attention Span (2023)과 저자 인터뷰. 업무 중 컴퓨터 화면 하나에 머문 뒤 다른 화면으로 옮겨 가기까지의 평균 시간.[^19]</p>
+<p class="src">자료: Gloria Mark, Attention Span (2023)과 저자 인터뷰. 업무 중 컴퓨터 화면 하나에 머문 뒤 다른 화면으로 옮겨 가기까지의 평균 시간.[^21]</p>
 </figure>
 
 표현의 자유와 생산 가능성은 넓어졌는데 개별 작품이 받는 주의는 오히려 줄었다. 수많은 표현 가운데 하나를 고르고 그 대상과 오래 관계를 잇는 일이 남고, 그러려면 대상을 발견하는 일과 대상에 머무를 시간을 확보하는 일이 둘 다 필요하다.
@@ -236,7 +238,7 @@ date: 2026-12-11
 
 ### 2. 97%가 구별하지 못했다
 
-같은 시기의 조사에서는 구별이 문제로 나왔다. 디저는 여론조사 기관 입소스(Ipsos)에 의뢰해 8개국 9,000명을 조사했다. 블라인드 청취에서 응답자의 97%가 완전 인공지능 곡과 사람이 만든 곡을 가려내지 못했다. 80%는 완전 인공지능 곡을 분명히 표시해야 한다는 데 동의했다.[^1]
+같은 시기의 조사에서는 구별이 문제로 나왔다. 디저는 여론조사 기관 입소스(Ipsos)에 의뢰해 8개국 9,000명을 조사했다. 블라인드 청취에서 응답자의 97%가 완전 인공지능 곡과 사람이 만든 곡을 가려내지 못했다. 80%는 완전 인공지능 곡을 분명히 표시해야 한다는 데 동의했다.[^1] 시를 쓴 실험에서도 사람이 결과를 골라 준 인공지능 시는 믿을 만하게 가려지지 않았다.[^22]
 
 대응은 표시와 출처 기록으로 모였다. 표 2는 2025~2026년에 확인되는 세 가지를 비교한다.
 
@@ -244,7 +246,7 @@ date: 2026-12-11
 
 | 주체 | 시점 | 내용 | 대상 확정의 조건과의 관계 |
 |---|---|---|---|
-| 스포티파이[^20] | 2025년 9월 발표 | 곡 정보에 인공지능 사용 여부를 적는 업계 표준(DDEX) 지지, 스팸 필터와 목소리 모방 금지 정책. 최근 12개월에 스팸 곡 7,500만 개 이상 제거 | 출처를 곡 정보에 남긴다. |
+| 스포티파이[^23] | 2025년 9월 발표 | 곡 정보에 인공지능 사용 여부를 적는 업계 표준(DDEX) 지지, 스팸 필터와 목소리 모방 금지 정책. 최근 12개월에 스팸 곡 7,500만 개 이상 제거 | 출처를 곡 정보에 남긴다. |
 | 디저[^1][^2] | 2025년 11월, 2026년 4월 발표 | 완전 인공지능 곡을 탐지해 표시하고 추천에서 빼며, 부정 재생은 정산에서 제외 | 출처를 가르고 노출을 줄인다. |
 | 한국 인공지능기본법[^3] | 2026년 1월 22일 시행 | 딥페이크 결과물은 이용자가 명확히 알아볼 수 있게 표시하고, 웹툰·애니메이션 같은 비딥페이크는 보이지 않는 워터마크도 허용. 사업자 대상이며 최소 1년 이상 과태료 계도기간을 둠 | 출처 표시를 법으로 요구한다. |
 
@@ -258,9 +260,11 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 
 출처를 알면 감상이 달라지는지를 두고 실험 연구의 답은 한쪽으로 모이지 않았다.
 
-코베 밀레(Kobe Millet) 등은 4개 실험, 1,708명을 대상으로 같은 작품이 인공지능 작품으로 표시되면 덜 창의적으로 평가되고 경외감이 줄어든다고 보고했다. 창의성을 인간 고유의 것으로 믿는 사람에게서 이 효과가 더 컸다. 시각 작품을 쓴 연구이고, 참가자는 서구 선진국 두 나라에서 모집했다.[^21]
+코베 밀레(Kobe Millet) 등은 4개 실험, 1,708명을 대상으로 같은 작품이 인공지능 작품으로 표시되면 덜 창의적으로 평가되고 경외감이 줄어든다고 보고했다. 창의성을 인간 고유의 것으로 믿는 사람에게서 이 효과가 더 컸다. 시각 작품을 쓴 연구이고, 참가자는 서구 선진국 두 나라에서 모집했다.[^24]
 
-음악에서는 다른 결과가 나왔다. 수키 치아(Suqi Chia) 등은 팝 음악을 인공지능으로 표시했을 때 오히려 긍정 정서 평가가 높게 나왔다고 보고했다.[^22] 매체와 설계, 곡의 성격이 달라서 두 결과를 곧바로 맞세우기는 어렵다. 이 글이 읽는 것은 방향뿐이다. 출처를 알리는 일이 감상에 미치는 효과는 합의된 결과가 아직 없다.
+음악에서는 다른 결과가 나왔다. 수키 치아(Suqi Chia) 등은 팝 음악을 인공지능으로 표시했을 때 오히려 긍정 정서 평가가 높게 나왔다고 보고했다.[^25] 매체와 설계, 곡의 성격이 달라서 두 결과를 곧바로 맞세우기는 어렵다. 이 글이 읽는 것은 방향뿐이다. 출처를 알리는 일이 감상에 미치는 효과는 합의된 결과가 아직 없다.
+
+두 갈래의 연구가 더 있다. 닐스 쾨비스(Nils Köbis)와 루카 모싱크(Luca Mossink)는 830명이 참여한 두 실험에서, 출처를 알든 모르든 인공지능이 쓴 시에 약한 반감이 있었다고 보고했다.[^22] 레베카 챔벌린(Rebecca Chamberlain) 등은 컴퓨터가 만든 미술을 낮게 보는 편견을 확인하면서도, 로봇이 작업하는 모습을 관찰자가 볼 수 있을 때 그 편견이 뒤집혔다고 보고했다.[^26] 필자의 해석으로는, 이 결과들은 출처를 문구로 알리는 일과 과정을 눈앞에 보여 주는 일이 다른 효과를 낼 수 있음을 시사한다.
 
 ### 4. 출처는 무엇을 확정하는가
 
@@ -278,9 +282,9 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 
 예술의 지속성을 따지려면 작품이 보존되는 방식부터 봐야 한다. 전통적인 작품은 물리적 원본과 재료를 보존하면서 지속되었다. 디지털 작품은 파일 형식과 소프트웨어, 하드웨어, 운영체제, 플랫폼과 네트워크 환경에 기댄다. 파일이 남아 있어도, 그것을 실행하거나 재생할 환경이 사라지면 사실상 볼 수 없다.
 
-제프 로텐버그(Jeff Rothenberg)는 이 문제를 일찍 지적했다. 디지털 문서는 매체가 손상되기 전에 그것을 읽을 소프트웨어와 하드웨어가 먼저 사라질 수 있다는 것이다.[^23] 유네스코는 디지털로 만들어졌거나 디지털로 바뀐 지식과 표현의 자원을 디지털 유산으로 정의했다. 헌장은 이 자원이 쉽게 사라지므로 체계적으로 보존해야 한다고 밝혔다.[^24]
+제프 로텐버그(Jeff Rothenberg)는 이 문제를 일찍 지적했다. 디지털 문서는 매체가 손상되기 전에 그것을 읽을 소프트웨어와 하드웨어가 먼저 사라질 수 있다는 것이다.[^27] 유네스코는 디지털로 만들어졌거나 디지털로 바뀐 지식과 표현의 자원을 디지털 유산으로 정의했다. 헌장은 이 자원이 쉽게 사라지므로 체계적으로 보존해야 한다고 밝혔다.[^28]
 
-소실의 규모를 보여 주는 자료도 있다. 퓨 리서치 센터는 2013년부터 2023년까지 해마다 모은 웹 페이지 표본을 2023년 10월에 다시 열어 보았다. 2013년 페이지의 38%에 더는 접속할 수 없었다(그림 4). 2023년 페이지도 8%가 이미 사라졌고, 같은 조사에서 위키백과 문서의 54%, 뉴스 사이트 문서의 23%, 정부 사이트 문서의 21%가 깨진 링크를 하나 이상 포함했다(그림 5). 게시된 지 석 달이 지난 트윗 가운데 약 18%는 더는 공개적으로 볼 수 없었다.[^25]
+소실의 규모를 보여 주는 자료도 있다. 퓨 리서치 센터는 2013년부터 2023년까지 해마다 모은 웹 페이지 표본을 2023년 10월에 다시 열어 보았다. 2013년 페이지의 38%에 더는 접속할 수 없었다(그림 4). 2023년 페이지도 8%가 이미 사라졌고, 같은 조사에서 위키백과 문서의 54%, 뉴스 사이트 문서의 23%, 정부 사이트 문서의 21%가 깨진 링크를 하나 이상 포함했다(그림 5). 게시된 지 석 달이 지난 트윗 가운데 약 18%는 더는 공개적으로 볼 수 없었다.[^29]
 
 <figure class="chart" id="fig4">
 <figcaption><b>그림 4</b> 수집 연도별 웹 페이지 가운데 2023년 10월 현재 접속할 수 없는 비율 (%)</figcaption>
@@ -289,7 +293,7 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 <div class="br"><span class="bl">2021년 페이지</span><span class="bt"><i style="width:40%" title="약 20%"></i></span><b>약 20</b></div>
 <div class="br"><span class="bl">2023년 페이지</span><span class="bt"><i style="width:16%" title="8%"></i></span><b>8</b></div>
 </div>
-<p class="src">자료: Pew Research Center, When Online Content Disappears (2024). 보고서가 수치를 밝힌 연도만 표시했다. 2021년 값은 보고서의 "약 5분의 1"을 따른다. 막대 길이는 50%를 끝으로 한다.[^25]</p>
+<p class="src">자료: Pew Research Center, When Online Content Disappears (2024). 보고서가 수치를 밝힌 연도만 표시했다. 2021년 값은 보고서의 "약 5분의 1"을 따른다. 막대 길이는 50%를 끝으로 한다.[^29]</p>
 </figure>
 
 <figure class="chart" id="fig5">
@@ -299,16 +303,16 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 <div class="br"><span class="bl">뉴스 사이트 문서</span><span class="bt"><i style="width:23%" title="23%"></i></span><b>23</b></div>
 <div class="br"><span class="bl">정부 사이트 문서</span><span class="bt"><i style="width:21%" title="21%"></i></span><b>21</b></div>
 </div>
-<p class="src">자료: Pew Research Center, When Online Content Disappears (2024). 위키백과는 참고문헌 링크 기준이며, 보고서 요약은 54%, 본문은 53%로 적어 요약값을 썼다. 막대 길이는 100%를 끝으로 한다.[^25]</p>
+<p class="src">자료: Pew Research Center, When Online Content Disappears (2024). 위키백과는 참고문헌 링크 기준이며, 보고서 요약은 54%, 본문은 53%로 적어 요약값을 썼다. 막대 길이는 100%를 끝으로 한다.[^29]</p>
 </figure>
 
-예술에서도 같은 일이 있었다. 2000년대 웹의 애니메이션과 게임, 인터랙티브 작품은 상당수가 어도비의 플래시(Flash)로 만들어졌다. 어도비가 2020년 말 플래시 지원을 끝내면서 이 작품들은 일반 브라우저에서 열리지 않게 되었다. 인터넷 아카이브는 2020년 11월 에뮬레이터 루플(Ruffle)을 붙여 일부를 다시 볼 수 있게 했다. 에뮬레이터는 옛 소프트웨어를 새 환경에서 돌려 주는 프로그램이다. 당시 올라온 플래시 항목은 1,000건 남짓이었고, 아카이브는 호환성이 100%에 못 미친다고 밝혔다.[^26] 파일은 남아 있었지만, 작품을 경험할 조건은 따로 애를 써야 되살아났다.
+예술에서도 같은 일이 있었다. 2000년대 웹의 애니메이션과 게임, 인터랙티브 작품은 상당수가 어도비의 플래시(Flash)로 만들어졌다. 어도비가 2020년 말 플래시 지원을 끝내면서 이 작품들은 일반 브라우저에서 열리지 않게 되었다. 인터넷 아카이브는 2020년 11월 에뮬레이터 루플(Ruffle)을 붙여 일부를 다시 볼 수 있게 했다. 에뮬레이터는 옛 소프트웨어를 새 환경에서 돌려 주는 프로그램이다. 당시 올라온 플래시 항목은 1,000건 남짓이었고, 아카이브는 호환성이 100%에 못 미친다고 밝혔다.[^30] 파일은 남아 있었지만, 작품을 경험할 조건은 따로 애를 써야 되살아났다.
 
 디지털 시대의 고전은 미학적 가치만으로 버틸 수 없다. 작품을 재생하고, 접근하고, 원래 경험에 가깝게 되살릴 수 있는 기술과 제도의 바탕이 함께 있어야 한다. Ⅱ-1의 둘째 조건인 다시 찾아갈 수 있다는 조건이 여기서 기술의 문제가 된다.
 
 ### 2. 고전은 세 겹으로 남는다
 
-프랭크 커모드(Frank Kermode)는 고전을 시대가 바뀌어도 새 해석을 받아들이는 작품으로 설명했다. 한 번 정해진 뜻에 묶이지 않고 읽는 시대마다 다르게 읽히며 살아남는다는 것이다.[^27] 이 관점은 디지털 시대에도 쓸 수 있지만, 디지털 작품이 새로 읽히려면 먼저 열려야 한다.
+프랭크 커모드(Frank Kermode)는 고전을 시대가 바뀌어도 새 해석을 받아들이는 작품으로 설명했다. 한 번 정해진 뜻에 묶이지 않고 읽는 시대마다 다르게 읽히며 살아남는다는 것이다.[^31] 이 관점은 디지털 시대에도 쓸 수 있지만, 디지털 작품이 새로 읽히려면 먼저 열려야 한다.
 
 플랫폼은 작품의 접근성을 넓히지만 장기 존속을 보장하는 공공 아카이브와는 성격이 다르다. 한 플랫폼에서 조회 수가 높던 작품도 정책이나 서비스가 바뀌면 열기 어려워질 수 있다. 적은 관객에게 소비된 작품이 기록과 보존, 비평과 재해석을 거쳐 오래가는 문화적 가치를 얻기도 한다. 디지털 시대의 고전 형성은 표 3의 세 층위로 살필 수 있다.
 
@@ -332,7 +336,7 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 
 ### 1. 표시는 청취자에게 닿는가
 
-한국 인공지능기본법의 과태료는 최소 1년 이상의 계도기간을 거치므로, 집행의 모양은 빨라야 2027년 1월 22일 이후에 드러난다.[^3] 그사이에 표시 자료는 쌓인다. 스포티파이는 인공지능 사용 여부를 곡 정보에 적는 시험판을 열었고, 하루 수만 건의 표시가 접수된다고 밝혔다.[^20] 표시가 곡 정보에 남기 시작하면 Ⅴ-3에서 갈린 실험 결과를 실제 청취 환경에서 다시 시험할 수 있다. 핵심 지표는 표시를 본 청취자가 같은 곡을 다시 찾아가는가이다. 표시가 재방문을 바꾸지 못한다면, 표시는 출처를 확정하는 데서 멈추고 애착에는 닿지 못한다는 이 글의 해석이 힘을 얻는다.
+한국 인공지능기본법의 과태료는 최소 1년 이상의 계도기간을 거치므로, 집행의 모양은 빨라야 2027년 1월 22일 이후에 드러난다.[^3] 그사이에 표시 자료는 쌓인다. 스포티파이는 인공지능 사용 여부를 곡 정보에 적는 시험판을 열었고, 하루 수만 건의 표시가 접수된다고 밝혔다.[^23] 표시가 곡 정보에 남기 시작하면 Ⅴ-3에서 갈린 실험 결과를 실제 청취 환경에서 다시 시험할 수 있다. 핵심 지표는 표시를 본 청취자가 같은 곡을 다시 찾아가는가이다. 표시가 재방문을 바꾸지 못한다면, 표시는 출처를 확정하는 데서 멈추고 애착에는 닿지 못한다는 이 글의 해석이 힘을 얻는다.
 
 ### 2. 업로드 비중과 재생 비중
 
@@ -340,7 +344,7 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 
 ### 3. 출처 기록의 수명
 
-출처 기록이 플랫폼의 곡 정보에 남는다면, 그 기록도 플랫폼이 닫히거나 정책이 바뀔 때 함께 사라질 수 있다. 웹 페이지가 10년 만에 38% 사라졌다는 조사는 이 가능성을 가늠하는 근거다.[^25] 표시로 출처를 확정하는 일이 둘째 조건, 곧 다시 찾아갈 수 있는 조건에 기댄다는 것이 필자의 해석이다. 출처 기록을 플랫폼 밖에 보존하는 방식이 마련되는지가 지표다.
+출처 기록이 플랫폼의 곡 정보에 남는다면, 그 기록도 플랫폼이 닫히거나 정책이 바뀔 때 함께 사라질 수 있다. 웹 페이지가 10년 만에 38% 사라졌다는 조사는 이 가능성을 가늠하는 근거다.[^29] 표시로 출처를 확정하는 일이 둘째 조건, 곧 다시 찾아갈 수 있는 조건에 기댄다는 것이 필자의 해석이다. 출처 기록을 플랫폼 밖에 보존하는 방식이 마련되는지가 지표다.
 
 <p class="tcap" id="tab4"><b>표 4</b> 앞으로 일 년의 전망과 시험 조건</p>
 
@@ -358,13 +362,15 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 
 첫째, 디지털 시대의 정서 문제는 감정의 양보다 감정과 대상의 관계가 오래가기 어려운 데서 생긴다. 연결과 표현이 늘어도 관계의 깊이는 따라 늘지 않는다. 마크의 측정도 같은 방향이지만 업무 중 화면 전환을 잰 보조 근거일 뿐이다.
 
-둘째, 작품의 존재 방식이 바뀌었다. 작품은 물리적 원본에서 떨어져 데이터와 화면의 모양으로 존재하고, 플랫폼과 알고리즘이 개인이 대상을 발견하는 과정에 끼어든다. 음반 산업 수익의 69.6%가 스트리밍에서 나온다는 사실로 보아 이 매개는 이미 기본 조건이다.[^14]
+둘째, 작품의 존재 방식이 바뀌었다. 작품은 물리적 원본에서 떨어져 데이터와 화면의 모양으로 존재하고, 플랫폼과 알고리즘이 개인이 대상을 발견하는 과정에 끼어든다. 음반 산업 수익의 69.6%가 스트리밍에서 나온다는 사실로 보아 이 매개는 이미 기본 조건이다.[^15]
 
 셋째, 생성형 인공지능은 창작 주체의 개념을 다시 짠다. 창작자의 직접 체험 없이도 관객에게 정서적 경험을 일으키는 작품이 만들어진다면 진정성을 창작자의 실제 감정에만 귀속할 수 없다. 진정성은 형식과 선택의 판단, 관객의 경험, 맥락과 기록에 나뉘어 자리 잡는다.
 
 넷째, 2025~2026년의 인공지능 음악은 이 틀을 시험한 사례다. 올라오는 곡은 폭증했는데 재생은 적었고, 청취자는 구별하지 못했으며, 사업자와 법은 표시와 출처 기록으로 대응했다. 출처는 감정이 머물 대상을 확정하는 조건이었고, 감정이 생기는 데는 출처가 필요하지 않았다. 표시가 감상에 미치는 효과는 합의된 결과가 없다.
 
-다섯째, 디지털 시대의 고전은 미학적 지속성과 사회적 지속성에 더해 기술적 지속성을 갖춰야 한다. 2013년 웹 페이지의 38%가 10년 만에 사라졌다는 조사와 플래시의 사례를 보면, 복제가 쉬워졌다고 보존까지 쉬워진 것은 아니다.[^25]
+다섯째, 디지털 시대의 고전은 미학적 지속성과 사회적 지속성에 더해 기술적 지속성을 갖춰야 한다. 2013년 웹 페이지의 38%가 10년 만에 사라졌다는 조사와 플래시의 사례를 보면, 복제가 쉬워졌다고 보존까지 쉬워진 것은 아니다.[^29]
+
+앞으로 일 년의 전망(Ⅶ)은 세 가지로 시험할 수 있다. 표시를 본 청취자의 재방문, 재생 비중의 추이, 출처 기록의 외부 보존이다(표 4). 하나라도 어긋나면 이 글의 해석을 고쳐야 한다.
 
 디지털 시대의 예술가에게 남는 일은 수많은 표현 가운데 한 대상을 고르고, 그 대상과의 관계를 충분히 겪고, 자기 형식으로 조직하는 것이다. 그런 작품이 당대의 기술과 유행을 넘어 다음 세대에게도 새 경험을 일으킨다면 디지털 시대에도 예술-고전은 생겨날 수 있다.
 
@@ -378,24 +384,28 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 4. Ahmed, Sara. *The Cultural Politics of Emotion*. Edinburgh University Press, 2004.
 5. Benjamin, Walter. 「기술복제시대의 예술작품」(1935~1936). 『발터 벤야민 선집 2』, 최성만 옮김, 도서출판 길, 2007.
 6. Bechtold, Stefan, and Christopher Jon Sprigman. "Intellectual Property and the Manufacture of Aura." *Harvard Journal of Law & Technology* 36(2), 2023, pp. 291–358.
-7. AFP. "Art world rocked as digital 'NFT' work fetches $69.3 mn." 2021년 3월.
-8. Simon, Herbert A. "Designing Organizations for an Information-Rich World." In M. Greenberger (ed.), *Computers, Communications, and the Public Interest*. Johns Hopkins Press, 1971, pp. 37–72.
-9. Rosa, Hartmut. *Social Acceleration: A New Theory of Modernity*. Columbia University Press, 2013. 독일어판 2005.
-10. Turkle, Sherry. *Alone Together: Why We Expect More from Technology and Less from Each Other*. Basic Books, 2011. 『외로워지는 사람들』, 이은주 옮김, 청림출판, 2012.
-11. Han, Byung-Chul. *Im Schwarm: Ansichten des Digitalen*. Matthes & Seitz, 2013. 영어판 *In the Swarm: Digital Prospects*, MIT Press, 2017.
-12. Gillespie, Tarleton. "The Relevance of Algorithms." In T. Gillespie, P. J. Boczkowski and K. A. Foot (eds.), *Media Technologies: Essays on Communication, Materiality, and Society*. MIT Press, 2014, pp. 167–194.
-13. Pariser, Eli. *The Filter Bubble: What the Internet Is Hiding from You*. Penguin Press, 2011.
-14. IFPI. *Global Music Report 2026*. 2026년 3월 18일.
-15. IFPI. *Global Music Report 2025*. 2025. 2024년 값은 Music Business Worldwide, "11 quick (and important) takeaways from IFPI's Global Music Report 2025" 인용.
-16. Bar-Gil, Oshri. "The transformation of artistic creation: from Benjamin's reproduction to AI generation." *AI & Society* 40(8), 2025, pp. 6439–6453. doi:10.1007/s00146-025-02432-5
-17. Artnet News. "The First AI-Generated Portrait Ever Sold at Auction Shatters Expectations, Fetching $432,500—43 Times Its Estimate." 2018.
-18. Seymour, Tom. "The camera never lies? Creator of AI image rejects prestigious photo award." The Art Newspaper, 2023년 4월 18일.
-19. Mark, Gloria. *Attention Span: A Groundbreaking Way to Restore Balance, Happiness and Productivity*. Hanover Square Press, 2023.
-20. Spotify. Spotify Newsroom, 인공지능 보호 조치 발표문, 2025년 9월 25일.
-21. Millet, Kobe, Florian Buehler, Guanzhong Du, and Michail D. Kokkoris. "Defending humankind: Anthropocentric bias in the appreciation of AI art." *Computers in Human Behavior* 143, 2023, 107707. doi:10.1016/j.chb.2023.107707
-22. Chia, Suqi, Andree Hartanto, and Eddie M. W. Tong. "Do listeners devalue AI-generated pop music? Exploring negative biases in listeners' responses to AI-labelled vs human-labelled pop music." *Computers in Human Behavior: Artificial Humans* 6, 2025, 100217. doi:10.1016/j.chbah.2025.100217
-23. Rothenberg, Jeff. "Ensuring the Longevity of Digital Documents." *Scientific American* 272(1), 1995, pp. 42–47.
-24. UNESCO. *Charter on the Preservation of Digital Heritage*. 2003.
-25. Pew Research Center. "When Online Content Disappears." 2024년 5월 17일.
-26. Scott, Jason. "Flash Animations Live Forever at the Internet Archive." Internet Archive Blog, 2020년 11월 19일.
-27. Kermode, Frank. *The Classic: Literary Images of Permanence and Change*. Faber and Faber, 1975.
+7. 박제언. 「포스트프로덕션 이후, 알고리즘 복제 시대의 '분산된 저작권' 쟁점: 유령적 아우라와 포스트휴먼 윤리를 중심으로」. 『콘텐츠플러스』 23(5), 한국영상학회, 2025, pp. 5–22.
+8. AFP. "Art world rocked as digital 'NFT' work fetches $69.3 mn." 2021년 3월.
+9. Simon, Herbert A. "Designing Organizations for an Information-Rich World." In M. Greenberger (ed.), *Computers, Communications, and the Public Interest*. Johns Hopkins Press, 1971, pp. 37–72.
+10. Rosa, Hartmut. *Social Acceleration: A New Theory of Modernity*. Columbia University Press, 2013. 독일어판 2005.
+11. Turkle, Sherry. *Alone Together: Why We Expect More from Technology and Less from Each Other*. Basic Books, 2011. 『외로워지는 사람들』, 이은주 옮김, 청림출판, 2012.
+12. Han, Byung-Chul. *Im Schwarm: Ansichten des Digitalen*. Matthes & Seitz, 2013. 영어판 *In the Swarm: Digital Prospects*, MIT Press, 2017.
+13. Gillespie, Tarleton. "The Relevance of Algorithms." In T. Gillespie, P. J. Boczkowski and K. A. Foot (eds.), *Media Technologies: Essays on Communication, Materiality, and Society*. MIT Press, 2014, pp. 167–194.
+14. Pariser, Eli. *The Filter Bubble: What the Internet Is Hiding from You*. Penguin Press, 2011.
+15. IFPI. *Global Music Report 2026*. 2026년 3월 18일.
+16. IFPI. *Global Music Report 2025*. 2025. 2024년 값은 Music Business Worldwide, "11 quick (and important) takeaways from IFPI's Global Music Report 2025" 인용.
+17. Bar-Gil, Oshri. "The transformation of artistic creation: from Benjamin's reproduction to AI generation." *AI & Society* 40(8), 2025, pp. 6439–6453. doi:10.1007/s00146-025-02432-5
+18. Artnet News. "The First AI-Generated Portrait Ever Sold at Auction Shatters Expectations, Fetching $432,500—43 Times Its Estimate." 2018.
+19. Seymour, Tom. "The camera never lies? Creator of AI image rejects prestigious photo award." The Art Newspaper, 2023년 4월 18일.
+20. 최철영·진무위. 「AI 생성 디지털 미술작품에 대한 관람자의 진정성 지각이 미적 판단과 수용태도에 미치는 영향 연구」. 『콘텐츠와산업』 7(6), 2025, pp. 233–237.
+21. Mark, Gloria. *Attention Span: A Groundbreaking Way to Restore Balance, Happiness and Productivity*. Hanover Square Press, 2023.
+22. Köbis, Nils, and Luca D. Mossink. "Artificial intelligence versus Maya Angelou: Experimental evidence that people cannot differentiate AI-generated from human-written poetry." *Computers in Human Behavior* 114, 2021, 106553. doi:10.1016/j.chb.2020.106553
+23. Spotify. Spotify Newsroom, 인공지능 보호 조치 발표문, 2025년 9월 25일.
+24. Millet, Kobe, Florian Buehler, Guanzhong Du, and Michail D. Kokkoris. "Defending humankind: Anthropocentric bias in the appreciation of AI art." *Computers in Human Behavior* 143, 2023, 107707. doi:10.1016/j.chb.2023.107707
+25. Chia, Suqi, Andree Hartanto, and Eddie M. W. Tong. "Do listeners devalue AI-generated pop music? Exploring negative biases in listeners' responses to AI-labelled vs human-labelled pop music." *Computers in Human Behavior: Artificial Humans* 6, 2025, 100217. doi:10.1016/j.chbah.2025.100217
+26. Chamberlain, Rebecca, Caitlin Mullin, Bram Scheerlinck, and Johan Wagemans. "Putting the art in artificial: Aesthetic responses to computer-generated art." *Psychology of Aesthetics, Creativity, and the Arts* 12(2), 2018, pp. 177–192. doi:10.1037/aca0000136
+27. Rothenberg, Jeff. "Ensuring the Longevity of Digital Documents." *Scientific American* 272(1), 1995, pp. 42–47.
+28. UNESCO. *Charter on the Preservation of Digital Heritage*. 2003.
+29. Pew Research Center. "When Online Content Disappears." 2024년 5월 17일.
+30. Scott, Jason. "Flash Animations Live Forever at the Internet Archive." Internet Archive Blog, 2020년 11월 19일.
+31. Kermode, Frank. *The Classic: Literary Images of Permanence and Change*. Faber and Faber, 1975.
