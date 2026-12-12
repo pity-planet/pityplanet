@@ -513,6 +513,17 @@ def wg_strip(B, iss):
 <p class="wgs-c"><span>PIXEL SORT / SLIT-SCAN / TILE / ピクセルソート / 픽셀 정렬 / mosaïque</span></p></div>'''
 
 
+def past_issues(old, B):
+    """Back issues on the home page: one line per earlier issue, newest first."""
+    if not old: return ''
+    lines = ''.join(
+        f'<a class="row" href="{B}issues/{i["num"]}/"><span class="n">{int(i["num"]):02d}</span>'
+        f'<span class="t hdf">{hd(g(i["fm"], "title", "en"), g(i["fm"], "title", "ko"))}</span>'
+        f'<span class="d">{bi(esc(g(i["fm"], "lede", "en")), esc(g(i["fm"], "lede", "ko")))}</span>'
+        f'<span class="g">{esc(i["fm"].get("date", ""))}</span><span class="ar">→</span></a>' for i in old)
+    return f'<section class="sec"><div class="in"><div class="kick">{bi("Back issues", "지난 호")}</div><div class="ix">{lines}</div></div></section>'
+
+
 def page_home(issues, B=''):
     h = head(B, '.webwobble', '.webwobble', DESC_EN, DESC_KO)
     if not issues:
@@ -535,7 +546,7 @@ def page_home(issues, B=''):
 <h1 class="hdf">{hd(g(fm, 'title', 'en'), g(fm, 'title', 'ko'))}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
 <a class="btn" href="{base}">{bi('Read the issue', '이번 호 읽기')} →</a></div></div></section>
-<section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section></main>{foot(B)}'''
+<section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section>{past_issues(issues[1:], B)}</main>{foot(B)}'''
     return fix(h + body, B)
 
 
