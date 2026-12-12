@@ -26,7 +26,9 @@ date: 2026-12-12
 
 ### 1. 계획 30개가 3년 안에 끝난다
 
-법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 10개, 2027년에 7개, 2028년에 13개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 국어, 인문학, 출판, 인쇄, 장애예술인, 세계유산, 지방문화원, 무형유산 계획과 체육의 바둑 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지, 한국수어, 문화기술 R&D, 문학진흥, 국민여가 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성, 점자, 지역신문 계획과 체육의 스포츠 진흥, 스포츠산업, 스포츠클럽, 태권도 계획, 관광의 국제회의산업 계획에 더해 아시아문화중심도시 조성 종합계획과 게임산업 진흥 종합계획이 끝난다.
+법이 수립을 의무로 정한 문화 분야 계획 가운데 기간이 확인되는 것을 연도별로 세면, 2026년에 10개, 2027년에 7개, 2028년에 13개가 끝난다(그림 1). 2026년에 끝나는 것은 문화재, 국어, 인문학, 출판, 인쇄, 장애예술인, 세계유산, 지방문화원, 무형유산 계획과 체육의 바둑 계획이다. 2027년에는 문화진흥, 문화예술교육, 예술인 복지, 한국수어, 문화기술 R&D\*, 문학진흥, 국민여가 계획이, 2028년에는 독서문화진흥, 도서관발전, 박물관·미술관 진흥, 문화다양성, 점자, 지역신문 계획과 체육의 스포츠 진흥, 스포츠산업, 스포츠클럽, 태권도 계획, 관광의 국제회의산업 계획에 더해 아시아문화중심도시 조성 종합계획과 게임산업 진흥 종합계획이 끝난다.
+
+[\*] R&D: 연구개발을 뜻하는 영어 줄임말이다.
 
 이 글은 계획 이름에 기본계획이나 종합계획이 붙은, 법에 수립 조항이 있고 계획 기간이 확인되는 계획을 센다. 한 부처가 3년 사이에 30개의 후속 계획을 내야 하는 시기에, 지난 계획이 돈과 일에서 얼마나 이루어졌는지를 확인하는 일이 먼저다.
 
@@ -178,7 +180,11 @@ date: 2026-12-12
 
 ### 1. 결산이 알려 주는 것
 
-계획 단위의 집행률은 공개되지 않는다. 결산은 사업과 회계, 기금 단위로 나오기 때문에 계획에 묶인 돈은 사업명을 하나씩 찾아 맞춰야 한다. 국회예산정책처의 2024회계연도 결산 분석으로 문체부와 국가유산청 소관의 집행률을 보면, 문체부 일반회계는 예산현액 3조 4,221억 원 가운데 95.2%를 지출했고 938억 원을 다음 해로 이월, 716억 원을 불용 처리했다. 지역균형발전특별회계는 91.8%, 아시아문화중심도시조성특별회계는 81.1%였다.[^17] 아시아문화중심도시조성특별회계는 종합계획(제3차 수정 2022~2028)을 집행하는 회계이고, 예산현액 1,297억 원 가운데 1,052억 원을 지출하고 152억 원을 이월했다.[^17]
+계획 단위의 집행률은 공개되지 않는다. 결산은 사업과 회계, 기금 단위로 나오기 때문에 계획에 묶인 돈은 사업명을 하나씩 찾아 맞춰야 한다. 국회예산정책처\*의 2024회계연도 결산 분석으로 문체부와 국가유산청\* 소관의 집행률을 보면, 문체부 일반회계는 예산현액 3조 4,221억 원 가운데 95.2%를 지출했고 938억 원을 다음 해로 이월, 716억 원을 불용 처리했다. 지역균형발전특별회계는 91.8%, 아시아문화중심도시조성특별회계는 81.1%였다.[^17] 아시아문화중심도시조성특별회계는 종합계획(제3차 수정 2022~2028)을 집행하는 회계이고, 예산현액 1,297억 원 가운데 1,052억 원을 지출하고 152억 원을 이월했다.[^17]
+
+[\*] 국회예산정책처: 국회에서 예산과 결산을 분석하는 기관이다.
+
+[\*] 국가유산청: 2024년 5월 문화재청에서 이름을 바꾼 기관이다.
 
 <aside class="term"><b>결산 읽는 법</b> 예산현액은 올해 쓸 수 있게 확정된 돈이다. 집행은 실제로 지출한 돈, 이월은 다음 해로 넘긴 돈, 불용은 쓰지 않고 남긴 돈이다. 일반회계는 세금으로 짜는 기본 예산이고, 기금은 문화예술진흥기금처럼 특정한 목적에 쓰려고 따로 모은 돈이다.</aside>
 
@@ -247,7 +253,11 @@ date: 2026-12-12
 
 ### 3. 집행 부진이 반복되는 사업
 
-도서관발전종합계획 아래의 사업 집행도 결산으로 확인된다. 제3차 계획(2019~2023) 2년차인 2020년에 도서관 정책개발 및 서비스환경 개선 사업은 예산현액 145억 원 가운데 119억 원을 집행해 81.8%였고 26억 원을 이월했다. 이 가운데 신규 편성한 공공도서관 대체서비스 지원 내역사업은 추경 25.7억 원 중 3.5억 원만 교부되었고 지방자치단체 실집행률은 추경예산 대비 11.9%였다.[^27] 국회예산정책처는 사전 수요조사보다 예산을 과다하게 편성하지 않도록 주의가 필요하다고 지적했다.[^27] 2023년에는 같은 사업의 예산현액 168.6억 원 가운데 5.2억 원이 불용되었고, 상임위 검토보고서가 국가도서관위원회의 장기간 미구성을 원인으로 지적했다고 보도되었다.[^28]
+도서관발전종합계획 아래의 사업 집행도 결산으로 확인된다. 제3차 계획(2019~2023) 2년차인 2020년에 도서관 정책개발 및 서비스환경 개선 사업은 예산현액 145억 원 가운데 119억 원을 집행해 81.8%였고 26억 원을 이월했다. 이 가운데 신규 편성한 공공도서관 대체서비스 지원 내역사업은 추경\* 25.7억 원 중 3.5억 원만 교부되었고 지방자치단체 실집행률\*은 추경예산 대비 11.9%였다.[^27] 국회예산정책처는 사전 수요조사보다 예산을 과다하게 편성하지 않도록 주의가 필요하다고 지적했다.[^27] 2023년에는 같은 사업의 예산현액 168.6억 원 가운데 5.2억 원이 불용되었고, 상임위 검토보고서가 국가도서관위원회의 장기간 미구성을 원인으로 지적했다고 보도되었다.[^28]
+
+[\*] 실집행률: 지방자치단체가 받은 돈 가운데 실제로 쓴 비율이다.
+
+[\*] 추경: 추가경정예산의 줄임말로, 연중에 다시 짜는 예산이다.
 
 2024회계연도 결산에도 지자체 보조사업의 실집행 부진이 같은 모양으로 나온다. 국회예산정책처는 문체부 소관 국고보조사업의 실집행률이 낮아 집행잔액이 과다하게 발생한다고 지적했고, 종교문화시설건립 사업은 최근 5년(2020~2024년) 가운데 추경으로 감액한 2020년을 제외하고 매년 실집행률이 30~50%였으며 2024년은 33.0%로 가장 낮았다.[^17] 계획이 정하는 것은 사업의 방향이고, 실제 집행은 지자체가 신청하고 교부받아 쓰는 구조여서 계획 기간이 아무리 지켜져도 집행은 따로 흔들린다.
 
@@ -255,7 +265,9 @@ date: 2026-12-12
 
 산업 계획은 집행률만 보면 가장 성실하다. 국회예산정책처의 콘텐츠산업 육성사업 평가에 따르면 제3차 콘텐츠산업 진흥 기본계획 첫 두 해인 2024년과 2025년의 프로그램 집행률은 각각 99.6%, 99.4%였다. 2025년에는 당초 8,870억 원이던 예산이 추가경정예산으로 1조 239억 원이 되었는데도 1조 181억 원이 집행되었다.[^29] 영화산업 육성 및 지원 사업의 집행률은 2022~2025년 93.5~95.4%였다.[^19]
 
-집행률이 높다고 돈이 현장에 닿은 것은 아니다. K-콘텐츠펀드는 정부 출자금이 예산으로는 집행되지만, 그 돈을 받은 자펀드가 실제 작품과 기업에 투자하기까지 시간이 걸린다. 문화계정의 자펀드 조성액은 2020년 2,438억 원에서 2024년 6,792억 원으로 늘었는데, 결성한 해에 투자한 비율은 2020년 22.8%, 2022년 9.8%, 2025년 6.3%로 낮아졌다. 영화계정은 2025년 신규 출자가 550억 원으로 2023년의 5.5배가 되었으나 자펀드의 결성 첫 해 투자 비율은 0.9%였다.[^29][^19]
+집행률이 높다고 돈이 현장에 닿은 것은 아니다. K-콘텐츠펀드는 정부 출자금이 예산으로는 집행되지만, 그 돈을 받은 자펀드\*가 실제 작품과 기업에 투자하기까지 시간이 걸린다. 문화계정의 자펀드 조성액은 2020년 2,438억 원에서 2024년 6,792억 원으로 늘었는데, 결성한 해에 투자한 비율은 2020년 22.8%, 2022년 9.8%, 2025년 6.3%로 낮아졌다. 영화계정은 2025년 신규 출자가 550억 원으로 2023년의 5.5배가 되었으나 자펀드의 결성 첫 해 투자 비율은 0.9%였다.[^29][^19]
+
+[\*] 자펀드: 정부 돈으로 만든 큰 펀드(모펀드)가 다시 나누어 출자해 만드는 작은 펀드로, 작품과 기업에 직접 투자한다.
 
 평가서는 성과계획서의 지표가 자펀드 결성액이어서 실제 투자 성과는 지표에 잡히지 않는다고 지적했다.[^19] 계획이 약속한 정책금융 5조 원대가 얼마나 쓰였는지는 결산으로 알 수 없어 투자 실적을 따로 재야 하고, 그 실적은 기본계획의 점검 결과로 공표되지 않는다.
 
@@ -519,7 +531,9 @@ date: 2026-12-12
 
 앞 계획의 기간이 끝난 뒤 비는 해가 있다. 문화진흥 기본계획은 2020~2022년 3년이 비었고 언론은 코로나19로 수립이 늦어졌다고 전했다.[^48] 지역문화진흥 기본계획은 2025년 한 해가,[^49] 공예문화산업 진흥 기본계획은 2023~2025년 3년이[^34] 비었고, 콘텐츠산업 진흥 기본계획은 제2차(2014~2016) 뒤 제3차가 2024년 6월 18일에 나와 2017~2023년 7년이 비었다. 법이 3년마다 수립하도록 정했으므로 이 기간에 수립 시기가 두 번 지나갔다.[^12][^23]
 
-기간이 이어지는 계획도 늦게 나온다. 시작 연도 1월 1일을 0으로 두고 24개 계획의 발표 시점을 재면 시작 전에 나온 계획은 3개이고 중앙값은 시작 뒤 4.1개월이다. 6개월 넘게 늦은 계획이 6개 있고 가장 늦은 박물관·미술관 진흥 기본계획 제3차는 11.8개월 뒤인 2024년 12월 26일에 발표되었다(그림 10).[^37] 계획 기간의 첫 해에서 3분의 1쯤은 계획 없이 지나간 셈이다. 계획이 늦으면 첫 해 사업은 계획에 앞서 집행되고, 계획과 결산을 맞춰 보기도 어려워진다.
+기간이 이어지는 계획도 늦게 나온다. 시작 연도 1월 1일을 0으로 두고 24개 계획의 발표 시점을 재면 시작 전에 나온 계획은 3개이고 중앙값\*은 시작 뒤 4.1개월이다. 6개월 넘게 늦은 계획이 6개 있고 가장 늦은 박물관·미술관 진흥 기본계획 제3차는 11.8개월 뒤인 2024년 12월 26일에 발표되었다(그림 10).[^37] 계획 기간의 첫 해에서 3분의 1쯤은 계획 없이 지나간 셈이다. 계획이 늦으면 첫 해 사업은 계획에 앞서 집행되고, 계획과 결산을 맞춰 보기도 어려워진다.
+
+[\*] 중앙값: 순서대로 늘어놓았을 때 가운데에 오는 값이다.
 
 <figure class="chart" id="figP">
 <figcaption><b>그림 10</b> 계획 기간 시작 연도 1월 1일을 0으로 둔 발표 시점, 24개 계획 (빈 원은 시작 전 발표)</figcaption>
@@ -647,7 +661,9 @@ date: 2026-12-12
 
 ### 1. 이미 움직이는 후속 계획
 
-다음 계획을 준비하는 흔적은 문체부 입찰정보에서 볼 수 있다. 만료되는 해에 이미 수립 연구를 낸 계획은 셋이다. 제5차 국어발전 기본계획 수립 연구는 2026년 3월 18일부터 입찰이 올라와 3월 31일에 재공고되었고, 제3차 인문정신문화 진흥 기본계획 수립 연구는 3월 3일 입찰 뒤 3월 18일에 재공고되었다. 장애예술인 문화예술활동 지원 제2차 기본계획(2027~2031)의 수립 연구는 4월 16일부터 올라왔다.[^65]
+다음 계획을 준비하는 흔적은 문체부 입찰정보에서 볼 수 있다. 만료되는 해에 이미 수립 연구\*를 낸 계획은 셋이다. 제5차 국어발전 기본계획 수립 연구는 2026년 3월 18일부터 입찰이 올라와 3월 31일에 재공고되었고, 제3차 인문정신문화 진흥 기본계획 수립 연구는 3월 3일 입찰 뒤 3월 18일에 재공고되었다. 장애예술인 문화예술활동 지원 제2차 기본계획(2027~2031)의 수립 연구는 4월 16일부터 올라왔다.[^65]
+
+[\*] 수립 연구: 계획을 세우기 전에 정부가 맡기는 연구용역이다.
 
 세 계획 모두 2026년 만료 계획의 후속이고, 장애예술인은 첫 기본계획의 계획 기간이 끝나기 여덟 달 전에 후속 연구가 시작된 셈이다. 도서관발전종합계획은 2028년에 만료되는데도 2026년 11월 6일 「2027년도 도서관발전종합계획 수립시행 운영 지원」 용역이 공고되어 11월 20일 재공고되었다. 이 용역은 연도별 시행계획을 돕는 것이어서 만료 계획의 수립 연구는 아니다.[^65] 지역문화진흥 기본계획 제3차(2026~2030)는 2026년 9월 15일 발표되었고, 공예문화산업 진흥 기본계획 제2차(2026~2030)는 6월 30일 발표되었다.[^35][^34]
 
@@ -1364,7 +1380,9 @@ With the budget in view, the next question is whether the money was spent. Execu
 
 ### 1. What settlements show
 
-Plan-level execution is not published; settlements come by programme, account and fund. In fiscal 2024 the MCST general account spent 95.2% of its 3.4221 trillion won budget, the regional balance account 91.8% and the Asian Culture Hub City account, which carries the hub city plan, 81.1%. The Culture and Arts Fund spent 85.1% and the Film Development Fund 49.9% of 138.0 billion won;[^7] the Film Act (Article 3) requires a basic plan, which the ministry identifies as the 2019 Korean film industry development plan, expanded and replaced in November 2023 by the video industry leap strategy.[^8][^9][^10] The Heritage Administration's general account spent 95.8% (Figure 4 shows the 2024 rates).[^7] Over three years its rate rose from 95.4% in 2023 to 95.8% and 97.2% in 2025, while the MCST total moved 94.9%, 94.4% and 95.8%; the Asian Culture Hub City special account ran lower and unsteadier at 87.4%, 81.1% and 85.4%. The artists' creative safety net project under the artists' welfare plan spent 99.9% in both 2023 and 2025.[^11][^12]
+Plan-level execution is not published; settlements come by programme, account and fund. In fiscal 2024 the MCST general account spent 95.2% of its 3.4221 trillion won budget, the regional balance account 91.8% and the Asian Culture Hub City account, which carries the hub city plan, 81.1%. The Culture and Arts Fund spent 85.1% and the Film Development Fund 49.9% of 138.0 billion won;[^7] the Film Act (Article 3) requires a basic plan, which the ministry identifies as the 2019 Korean film industry development plan, expanded and replaced in November 2023 by the video industry leap strategy.[^8][^9][^10] The Heritage Administration\*'s general account spent 95.8% (Figure 4 shows the 2024 rates).[^7] Over three years its rate rose from 95.4% in 2023 to 95.8% and 97.2% in 2025, while the MCST total moved 94.9%, 94.4% and 95.8%; the Asian Culture Hub City special account ran lower and unsteadier at 87.4%, 81.1% and 85.4%. The artists' creative safety net project under the artists' welfare plan spent 99.9% in both 2023 and 2025.[^11][^12]
+
+[\*] Heritage Administration: Renamed in May 2024 from the Cultural Heritage Administration.
 
 <aside class="term"><b>Budget terms</b> The budget figure is what the year's budget allowed to be spent after adjustments. Execution is actual spending, carry-over is money moved to the next year, and unused is money left unspent. The general account is the basic budget funded by taxes; a fund is money set aside for a specific purpose, such as the Culture and Arts Fund.</aside>
 
@@ -1423,13 +1441,19 @@ The cultural properties plan 2022–2026 sets the management budget as an indica
 
 ### 3. Projects that repeatedly under-execute
 
-Library plan projects show recurrent under-execution: in 2020, year two of the third plan, the library policy project spent 81.8% of 14.5 billion won, and its new pandemic substitute-service line reached 11.9% of its supplementary budget.[^18] In 2023, 0.52 billion of 16.86 billion won went unused, reportedly because the National Library Committee had long gone unformed.[^19] NABO also flagged low execution of MCST local subsidies, with a 33.0% rate for religious culture facilities in 2024.[^7]
+Library plan projects show recurrent under-execution: in 2020, year two of the third plan, the library policy project spent 81.8% of 14.5 billion won, and its new pandemic substitute-service line reached 11.9% of its supplementary budget\*.[^18] In 2023, 0.52 billion of 16.86 billion won went unused, reportedly because the National Library Committee had long gone unformed.[^19] NABO also flagged low execution of MCST local subsidies, with a 33.0% rate for religious culture facilities in 2024.[^7]
+
+[\*] supplementary budget: A budget drawn up again during the year.
 
 ### 4. Budgets are spent; money arrives late
 
-Industry plans look the most diligent by execution rate. The National Assembly Budget Office's evaluation of content industry programmes puts programme execution in the first two years of the third basic plan at 99.6% in 2024 and 99.4% in 2025; in 2025 a budget of 887.0 billion won grew to 1.0239 trillion by supplementary budget and 1.0181 trillion was spent.[^20] The film industry support project ran at 93.5–95.4% in 2022–2025.[^10]
+Industry plans look the most diligent by execution rate. The National Assembly Budget Office\*'s evaluation of content industry programmes puts programme execution in the first two years of the third basic plan at 99.6% in 2024 and 99.4% in 2025; in 2025 a budget of 887.0 billion won grew to 1.0239 trillion by supplementary budget and 1.0181 trillion was spent.[^20] The film industry support project ran at 93.5–95.4% in 2022–2025.[^10]
 
-A high rate does not mean the money reached the field. Government contributions to K-Content Fund are spent as budget, but the sub-funds that receive them take time to invest. Sub-fund formation in the culture account grew from 243.8 billion won in 2020 to 679.2 billion in 2024, while the share invested in the year of formation fell from 22.8% in 2020 to 9.8% in 2022 and 6.3% in 2025. In the film account, new contributions in 2025 were 55.0 billion won, 5.5 times 2023, yet first-year investment was 0.9%.[^20][^10] The evaluation notes that the performance indicator is the amount of sub-funds formed, which leaves actual investment unmeasured.[^10] How much of the policy finance of about 5 trillion won in the plan was used has to be measured by investment records, and those are not published as plan follow-up.
+[\*] National Assembly Budget Office: The parliamentary body that analyses budgets and settlements.
+
+A high rate does not mean the money reached the field. Government contributions to K-Content Fund are spent as budget, but the sub-fund\*s that receive them take time to invest. Sub-fund formation in the culture account grew from 243.8 billion won in 2020 to 679.2 billion in 2024, while the share invested in the year of formation fell from 22.8% in 2020 to 9.8% in 2022 and 6.3% in 2025. In the film account, new contributions in 2025 were 55.0 billion won, 5.5 times 2023, yet first-year investment was 0.9%.[^20][^10] The evaluation notes that the performance indicator is the amount of sub-funds formed, which leaves actual investment unmeasured.[^10] How much of the policy finance of about 5 trillion won in the plan was used has to be measured by investment records, and those are not published as plan follow-up.
+
+[\*] sub-fund: A smaller fund set up with money from a large government-backed parent fund; it invests directly in works and firms.
 
 ### 5. Targets and the results later documents report
 
@@ -1649,7 +1673,9 @@ From a law taking effect to its first basic plan took 10 years 2 months for the 
 </figure>
 
 
-Gaps: culture promotion 2020–2022 (attributed by the press to COVID-19),[^44] regional culture 2025,[^45] crafts 2023–2025,[^26] content industry 2017–2023, seven years in which two statutory cycles passed.[^40][^14] Among 24 plans, 3 were announced before their start, the median was 4.1 months after it and the latest, the third Museum Plan, 11.8 months (Figure 10).[^29] Late plans leave first-year projects ahead of any plan and make matching plans to settlements harder.
+Gaps: culture promotion 2020–2022 (attributed by the press to COVID-19),[^44] regional culture 2025,[^45] crafts 2023–2025,[^26] content industry 2017–2023, seven years in which two statutory cycles passed.[^40][^14] Among 24 plans, 3 were announced before their start, the median\* was 4.1 months after it and the latest, the third Museum Plan, 11.8 months (Figure 10).[^29] Late plans leave first-year projects ahead of any plan and make matching plans to settlements harder.
+
+[\*] median: The middle value when figures are put in order.
 
 <figure class="chart" id="figP">
 <figcaption><b>Figure 10</b> Announcement date relative to 1 January of the start year, 24 plans (open circles were announced before the start)</figcaption>
