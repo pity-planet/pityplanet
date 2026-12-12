@@ -55,7 +55,7 @@ date: 2026-12-12
 
 <aside class="term"><b>네트워크 효과</b> 쓰는 사람이 많을수록 그 서비스가 쓸모 있어지는 현상. 메신저는 친구가 다 거기 있어서 쓰고, 커뮤니티는 이야기할 사람이 많아서 쓴다. 이 글에서는 좋은 서비스가 나와도 사람이 바로 옮겨 가지 않는 이유를 설명하는 데 쓴다.</aside>
 
-네트워크 효과가 강하면 더 나은 서비스가 나와도 한꺼번에 옮기기가 어렵다. 나만 옮기면 이야기할 상대가 없기 때문이다. 반대로 한번 옮기기 시작하면 속도가 붙는다. 친구가 떠난 곳에 남을 이유가 줄어들기 때문이다. 이동에서 개인의 선택보다 관계의 모양이 먼저 보이는 까닭이 여기 있다.
+네트워크 효과가 강하면 더 나은 서비스가 나와도 한꺼번에 옮기기가 어렵다. 나만 옮기면 이야기할 상대가 없기 때문이다. 반대로 한번 옮기기 시작하면 속도가 붙는다. 친구가 떠난 곳에 남을 이유가 줄어들기 때문이다.
 
 옮기는 데는 사회적 비용 말고도 실제 비용이 든다. 쌓아 둔 글과 사진, 팔로어 목록, 직접 익힌 사용법이 새 곳으로 따라오지 않는다. 팬 커뮤니티를 연구한 케이시 피슬러(Casey Fiesler)와 브리아나 다임(Brianna Dym)은 새 플랫폼을 쓰는 법을 익히다가 포기한 사례를 기록했다. 한 응답자는 텀블러(Tumblr)로 옮기는 일이 자기가 속한 팬덤들을 죽였다고 말했다.[^13] 
 
@@ -140,7 +140,7 @@ date: 2026-12-12
 
 2023년 4월 레딧은 외부 앱이 쓰는 API(응용 프로그램 인터페이스, 서로 다른 프로그램이 데이터를 주고받는 통로)를 유료로 바꾸겠다고 밝혔다. 레딧용 인기 앱 아폴로(Apollo)를 만든 크리스천 셀리그(Christian Selig)는 요금을 감당할 수 없다며 6월 30일 서비스를 끝냈고, 다른 외부 앱 몇 개도 같은 길을 걸었다. 6월 12일부터 14일까지 수천 개의 서브레딧이 문을 닫고 항의했으며, 300곳 넘는 곳은 무기한 휴업을 예고했다. 레딧의 스티브 허프먼(Steve Huffman) 최고경영자는 내부 메모에서 이번 소동도 지나갈 것이라고 썼고 수익에는 큰 영향이 없다고 했다. 그는 레딧이 아직 흑자를 내지 못하고 있으며 이익이 날 때까지 수익을 우선하겠다고도 말했다.[^29] 허시먼의 틀로 보면 항의를 운영 주체가 받아들이지 않은 경우에 해당한다.
 
-위키 호스팅 회사 팬덤(Fandom)의 사례는 더 구체적이다. 마인크래프트(Minecraft) 위키 편집자들은 2023년 7월 광고와 팝업, 편집자와 상의 없이 붙은 사이드바, 사용성보다 검색 노출을 앞세운 운영, 투명성 부족에 항의하며 팬덤을 떠나는 안에 압도적으로 찬성했다. 새 호스트로는 광고가 적고 기술 기반이 단단한 위어드 글루프(Weird Gloop)를 골랐다.[^30] 이동에는 비용이 따랐다. 옛 위키가 관리되지 않은 채 남아 팬덤의 높은 검색 순위 덕분에 새 위키보다 먼저 검색될 수 있고, 같은 글이 두 곳에 있으면 구글이 중복으로 걸러 새 곳의 글을 고쳐 써야 한다는 우려가 나왔다.[^30] 옮기는 쪽이 치르는 비용이 검색 순위로 나타난 셈이다.
+위키 호스팅 회사 팬덤(Fandom)의 사례는 더 구체적이다. 마인크래프트(Minecraft) 위키 편집자들은 2023년 7월 광고와 팝업, 편집자와 상의 없이 붙은 사이드바, 사용성보다 검색 노출을 앞세운 운영, 투명성 부족에 항의하며 팬덤을 떠나는 안에 압도적으로 찬성했다. 새 호스트로는 광고가 적고 기술 기반이 단단한 위어드 글루프(Weird Gloop)를 골랐다.[^30] 이동에는 비용이 따랐다. 옛 위키가 관리되지 않은 채 남아 팬덤의 높은 검색 순위 덕분에 새 위키보다 먼저 검색될 수 있고, 같은 글이 두 곳에 있으면 구글이 중복으로 걸러 새 곳의 글을 고쳐 써야 한다는 우려가 나왔다.[^30]
 
 한국의 팬 플랫폼에서는 수익화가 구독의 형태를 띤다. 위버스는 2024년 12월 월 2,700원에서 5,400원의 디지털 멤버십을 내놓았고,[^31] 버블은 아티스트와 1대1로 대화하는 기능을 구독권으로 판다. 2023년 1월 보도에서 한 30대 팬은 비용이 크지 않으니 서로 필요가 맞으면 유료도 괜찮다고 했고, 한 아티스트가 사적 메시지에 답하는 데 100일 넘게 걸린 일을 아쉬워했다. 음악 업계 관계자는 일부 아티스트가 유료 플랫폼 대신 유튜브나 인스타그램 라이브를 택한다고 전했다.[^26] 디스코드는 채널을 여는 데 돈을 받지 않고, 서버의 품질을 높이는 니트로(Nitro)와 부스트(Boost) 같은 유료 요금제를 운영자가 고르게 한다.[^32]
 
@@ -152,17 +152,17 @@ date: 2026-12-12
 
 반대 방향의 사례가 스레드다. 스레드가 한국에서 늘어난 이유로 한 보도는 인스타그램 계정으로 바로 로그인해 진입 장벽이 낮다는 점과 반말로 소통하는 문화를 들었다.[^35]
 
-디스코드의 연령 확인은 설계 변경이 항의로 번진 또 다른 경우다. 디스코드는 2026년 2월 모든 계정을 성인임을 인증하기 전까지 청소년용 환경으로 둔다고 발표했고 반발을 샀다. 2월 24일에는 시행을 2026년 하반기로 미루면서 이용자의 약 90%는 인증할 필요가 없다고 설명했다. 최고기술책임자 스타니슬라프 비슈네프스키(Stanislav Vishnevskiy)는 이번 시행이 논란이 되리라 알고 있었다고 밝히고, 계획을 더 자세히 설명했어야 한다고 썼다.[^7] 앞서 2025년 10월 디스코드는 연령 관련 이의 신청을 처리하던 외부 업체가 해킹당해 약 7만 명의 신분증 사진 등이 노출됐을 수 있다고 밝혔다.[^7] 연령 확인은 신분증 사진 같은 민감한 자료를 다루는데, 같은 기능을 맡았던 외부 업체에서 이미 유출이 있었다는 점이 이용자 불안의 배경으로 읽힌다. 이것도 필자의 해석이다.
+디스코드의 연령 확인은 설계 변경이 항의로 번진 또 다른 경우다. 디스코드는 2026년 2월 모든 계정을 성인임을 인증하기 전까지 청소년용 환경으로 둔다고 발표했고 반발을 샀다. 2월 24일에는 시행을 2026년 하반기로 미루면서 이용자의 약 90%는 인증할 필요가 없다고 설명했다. 최고기술책임자 스타니슬라프 비슈네프스키(Stanislav Vishnevskiy)는 이번 시행이 논란이 되리라 알고 있었다고 밝히고, 계획을 더 자세히 설명했어야 한다고 썼다.[^7] 앞서 2025년 10월 디스코드는 연령 관련 이의 신청을 처리하던 외부 업체가 해킹당해 약 7만 명의 신분증 사진 등이 노출됐을 수 있다고 밝혔다.[^7] 연령 확인은 신분증 사진 같은 민감한 자료를 다루는데, 같은 기능을 맡았던 외부 업체에서 이미 유출이 있었으므로 이용자가 불안해한 것으로 읽힌다. 이것도 필자의 해석이다.
 
 ## Ⅴ. 한국 커뮤니티의 지형
 
 ### 1. 포털 카페와 디시인사이드
 
-한국 커뮤니티의 뿌리는 1999년으로 거슬러 올라간다. 다음 카페는 그해 5월 한국 최초의 커뮤니티 서비스로 문을 열었다. 2009년 6월 4일 다음커뮤니케이션(현 카카오)은 오픈 10주년 보도자료에서 회원이 3,800만 명으로 인구의 약 78%에 해당하고, 개설된 카페는 770만 개, 쌓인 게시글은 36억 건이라고 밝혔다. 이 개편에는 팬 카페와 교육, 게임, 육아에 맞춘 주제별 구성이 들어 있었다.[^36] 팬 카페가 포털 카페의 주요 용도로 꼽혔음을 보여 준다.
+한국 커뮤니티의 뿌리는 1999년으로 거슬러 올라간다. 다음 카페는 그해 5월 한국 최초의 커뮤니티 서비스로 문을 열었다. 2009년 6월 4일 다음커뮤니케이션(현 카카오)은 오픈 10주년 보도자료에서 회원이 3,800만 명으로 인구의 약 78%에 해당하고, 개설된 카페는 770만 개, 쌓인 게시글은 36억 건이라고 밝혔다. 이 개편에는 팬 카페와 교육, 게임, 육아에 맞춘 주제별 구성이 들어 있었다.[^36] 팬 카페가 포털 카페의 주요 용도로 꼽혔다는 뜻이다.
 
 같은 1999년에 디시인사이드가 문을 열었다. 2023년 5월 한 방송 보도는 이곳에 하루 100만 건 가까운 게시물이 올라온다고 전했다.[^23] 이 보도는 익명이 보장되는 온라인 공간이 젊은 이용자를 끈다고 짚었다. 회원제 카페와 익명 게시판이 이동에서 어떻게 달랐는지는 비교할 만한 통계가 공개되어 있지 않다.
 
-커뮤니티의 영향은 오늘날 뉴스 이용에서 가장 선명하게 읽힌다. 시밀러웹이 2026년 3월에 집계한 한국의 뉴스·미디어 웹사이트 순위에서 1위는 네이버 뉴스, 2위는 커뮤니티 성격이 강한 에펨코리아였고 동아일보, 네이트 뉴스, 조선일보가 뒤를 이었다. 같은 보도가 인용한 한국언론진흥재단의 「디지털뉴스리포트 2025」에서 뉴스 웹사이트나 앱을 주로 쓴다는 한국 이용자는 6%로 조사 대상 48개국 가운데 가장 낮았고 평균은 23%였다. 재단의 2025년 조사에서 지난 일주일 포털 뉴스를 본 비율은 66.5%로 2021년의 정점 79.2%에서 내려왔고, 영상 플랫폼으로 뉴스를 본 비율은 18.4%에서 30.0%로, 숏폼 뉴스는 11.1%에서 22.9%로 올랐다.[^37] 뉴스로 가는 관문이 포털과 커뮤니티에 몰려 있는 가운데 이용이 영상과 숏폼 쪽으로 늘고 있다.
+커뮤니티의 영향은 뉴스 이용에서 가장 뚜렷하다. 시밀러웹이 2026년 3월에 집계한 한국의 뉴스·미디어 웹사이트 순위에서 1위는 네이버 뉴스, 2위는 커뮤니티 성격이 강한 에펨코리아였고 동아일보, 네이트 뉴스, 조선일보가 뒤를 이었다. 같은 보도가 인용한 한국언론진흥재단의 「디지털뉴스리포트 2025」에서 뉴스 웹사이트나 앱을 주로 쓴다는 한국 이용자는 6%로 조사 대상 48개국 가운데 가장 낮았고 평균은 23%였다. 재단의 2025년 조사에서 지난 일주일 포털 뉴스를 본 비율은 66.5%로 2021년의 정점 79.2%에서 내려왔고, 영상 플랫폼으로 뉴스를 본 비율은 18.4%에서 30.0%로, 숏폼 뉴스는 11.1%에서 22.9%로 올랐다.[^37] 뉴스로 가는 관문이 포털과 커뮤니티에 몰려 있는 가운데 이용이 영상과 숏폼 쪽으로 늘고 있다.
 
 ### 2. 앱 이용자의 이동
 
@@ -192,7 +192,7 @@ date: 2026-12-12
 
 한국어 커뮤니티가 갈라진 사례로 2016년 7월 8일 경향신문이 정리한 메갈리아의 분화가 있다. 이 보도에 따르면 웹사이트 메갈리아는 워마드, 레디즘, 페이스북 페이지, 포털 카페로 나뉘었다. 워마드는 회원이 약 2만 5,000명이었고, 사이트가 힘을 잃은 뒤에는 페이스북 페이지 '메르스 갤러리 저장소 3'(구독자 약 9,200명)과 '메갈리아4'(약 2만 1,000명)가 커뮤니티 노릇을 했다. 보도는 메르스 갤러리의 글을 옮겨 싣는 페이지를 따로 적었다.[^39] 한 커뮤니티가 노선에 따라 갈라져 여러 곳에 흩어진 모습은 피슬러와 다임의 응답자들이 파편화라고 부른 것과 겹친다.
 
-기업의 공식 커뮤니티도 옮겨 간다. 2025년 9월 6일 연합뉴스는 넥슨, 넷마블, 엔씨소프트, 크래프톤이 신작을 내기 전에 디스코드 채널을 연다고 전했다. 이전에는 네이버나 다음 카페가 홈페이지보다 이용자를 모으고 관리하기 쉬워 쓰였고, 네이버는 2021년 게임사가 공식 커뮤니티를 열 수 있는 라운지를 선보였다. 그러나 카페와 라운지의 이용자는 한국 시장에 한정되어 있다는 지적이 나온다. 게임사는 해외와 국내 이용자를 하나의 공간에서 만나게 하려 하고, 개발 초기부터 이용자의 의견을 모으려 하며, 소규모 개발사에는 무료라는 점이 맞는다. 판교의 중견 개발사 관계자는 게시판 형식의 카페보다 채팅 형식의 디스코드에서 대화가 훨씬 활발하다고 했다. 디스코드의 월간 이용자는 전 세계 약 2억 명이고 90% 넘게 게임에 쓴다.[^32] 이 이동은 운영하는 기업이 정했고 이용자는 따라간다.
+기업의 공식 커뮤니티도 옮겨 간다. 2025년 9월 6일 연합뉴스는 넥슨, 넷마블, 엔씨소프트, 크래프톤이 신작을 내기 전에 디스코드 채널을 연다고 전했다. 이전에는 네이버나 다음 카페가 홈페이지보다 이용자를 모으고 관리하기 쉬워 쓰였고, 네이버는 2021년 게임사가 공식 커뮤니티를 열 수 있는 라운지를 선보였다. 그러나 카페와 라운지의 이용자는 한국 시장에 한정되어 있다는 지적이 나온다. 게임사는 해외와 국내 이용자를 하나의 공간에서 만나게 하려 하고, 개발 초기부터 이용자의 의견을 모으려 하며, 소규모 개발사에는 무료라는 점이 맞는다. 판교의 중견 개발사 관계자는 게시판 형식의 카페보다 채팅 형식의 디스코드에서 대화가 훨씬 활발하다고 했다. 디스코드의 월간 이용자는 전 세계 약 2억 명이고 90% 넘게 게임에 쓴다.[^32]
 
 한국의 사이트별 이용자 증감은 공개된 통계로 비교하기 어렵다. 이 글은 앱 이용자 통계와 개별 사례를 맞대어 읽고, 디시인사이드, 더쿠, 에펨코리아 같은 개별 커뮤니티의 순이동은 따지지 않는다.
 
@@ -233,7 +233,7 @@ date: 2026-12-12
 <p class="src">자료: 한국경제(2023년 3분기와 2024년 3분기), 뉴시스(2025년 2분기), 머니투데이가 인용한 아이엠증권 추정(2025년 3분기), 하나증권(2025년 4분기와 2026년 1분기). 막대 길이는 1,400만 명을 끝으로 한다.[^31][^42][^28][^8]</p>
 </figure>
 
-2023년 3분기의 1,060만 명이 이후 2024년 3분기 970만 명으로 내려갔다가, 2025년 2분기에 1,090만 명으로 돌아왔고 이 분기 6월에는 1,200만 명으로 사상 최고를 찍었다. 뉴시스는 이 6월의 수치를 방탄소년단의 군 공백기 이후 복귀와 연결해 보도했다.[^42] 2026년 1분기에 1,340만 명으로 전 분기보다 220만 명 늘어난 일을 두고 하나증권은 방탄소년단의 컴백을 가장 큰 원인으로 짚었다.[^8] 이용자 수가 늘고 줄어드는 모양이 한 팀의 활동 일정에 얼마나 기대는지를 볼 수 있는 대목이다.
+2023년 3분기의 1,060만 명이 이후 2024년 3분기 970만 명으로 내려갔다가, 2025년 2분기에 1,090만 명으로 돌아왔고 이 분기 6월에는 1,200만 명으로 사상 최고를 찍었다. 뉴시스는 이 6월의 수치를 방탄소년단의 군 공백기 이후 복귀와 연결해 보도했다.[^42] 2026년 1분기에 1,340만 명으로 전 분기보다 220만 명 늘어난 일을 두고 하나증권은 방탄소년단의 컴백을 가장 큰 원인으로 짚었다.[^8]
 
 ### 2. 이동을 누가 정하는가
 
@@ -289,17 +289,17 @@ date: 2026-12-12
 
 ### 1. 대안은 생겼지만 대체는 일어나지 않았다
 
-앞서 본 숫자를 이어 붙이면 이렇다. 시밀러웹 추정으로 2026년 7월 엑스의 모바일 일간 이용자는 1년 전보다 7% 줄어 1억 2,370만 명이고, 앱 월간 이용자는 6월 기준 약 3억 200만 명으로 3% 줄었다. 그런데 같은 달 엑스의 웹 방문은 5.3% 늘어 47억 건이었다. 스레드의 일간 이용자는 21.3% 늘어 1억 4,700만 명, 웹 방문은 112% 늘어 4억 7,160만 건이다.[^3] 한쪽이 다른 쪽을 대체했다기보다 두 서비스가 나란히 쓰이며 앱에서는 스레드의 무게가 커지고 웹에서는 엑스가 압도하는 모양이다.
+앞서 본 숫자를 이어 붙이면 이렇다. 시밀러웹 추정으로 2026년 7월 엑스의 모바일 일간 이용자는 1년 전보다 7% 줄어 1억 2,370만 명이고, 앱 월간 이용자는 6월 기준 약 3억 200만 명으로 3% 줄었다. 그런데 같은 달 엑스의 웹 방문은 5.3% 늘어 47억 건이었다. 스레드의 일간 이용자는 21.3% 늘어 1억 4,700만 명, 웹 방문은 112% 늘어 4억 7,160만 건이다.[^3] 두 서비스는 나란히 쓰이며, 앱에서는 스레드의 무게가 커지고 웹에서는 엑스가 앞선다.
 
-켈 등이 학자를 대상으로 본 대로 이동은 사회적 연결을 따라 번졌고, 이웃의 이동이 영향을 미치는 효과는 첫 한 주에 몰렸다.[^18] 번진 이동이 오래 머물지 않은 곳도 있다. 블루스카이는 모바일 월간 이용자가 2026년 6월 1,040만 명으로 1년 전보다 27.2% 줄었고, 하루 이용자를 월간 이용자로 나눈 고착도는 약 29%로 스레드와 비슷했다. 새로 부임한 토니 슈나이더(Toni Schneider) 최고경영자는 블루스카이 앱 하나의 성공보다 에이티 프로토콜(AT Protocol, 블루스카이가 만든 개방형 규약으로 여러 앱이 같은 규약 위에서 만들어진다)이 많은 소셜 앱의 바탕이 되는 일을 우선으로 삼는 것으로 전해졌다.[^3] 경쟁의 무게를 앱에서 규약으로 옮기는 셈이다. 지아 등이 마스토돈에서 본 대로 분산을 내세운 서비스에서도 이주자가 큰 곳에 쏠렸으므로,[^1] 규약이 열려 있다는 사실이 곧 이용자의 분산을 뜻하지는 않는다.
+켈 등이 학자를 대상으로 본 대로 이동은 사회적 연결을 따라 번졌고, 이웃의 이동이 영향을 미치는 효과는 첫 한 주에 몰렸다.[^18] 번진 이동이 오래 머물지 않은 곳도 있다. 블루스카이는 모바일 월간 이용자가 2026년 6월 1,040만 명으로 1년 전보다 27.2% 줄었고, 하루 이용자를 월간 이용자로 나눈 고착도는 약 29%로 스레드와 비슷했다. 새로 부임한 토니 슈나이더(Toni Schneider) 최고경영자는 블루스카이 앱 하나의 성공보다 에이티 프로토콜(AT Protocol, 블루스카이가 만든 개방형 규약으로 여러 앱이 같은 규약 위에서 만들어진다)이 많은 소셜 앱의 바탕이 되는 일을 우선으로 삼는 것으로 전해졌다.[^3] 지아 등이 마스토돈에서 본 대로 분산을 내세운 서비스에서도 이주자가 큰 곳에 쏠렸으므로,[^1] 규약이 열려 있다는 사실이 곧 이용자의 분산을 뜻하지는 않는다.
 
 ### 2. 사람임을 증명하라는 요구
 
-디스코드의 연령 확인과 디그의 실패는 서로 다른 사건이지만 같은 질문을 던진다. 누가 사람이고 몇 살인지를 어떻게 아는가?
+디스코드의 연령 확인과 디그의 실패는 서로 다른 사건이지만 같은 질문이 나온다. 누가 사람이고 몇 살인지를 어떻게 아는가?
 
 디스코드는 앞서 본 대로 2026년 2월 연령 확인을 발표했다가 시행을 미뤘다. 얼굴 연령 추정이나 신분증 제출이 이용자를 고민하게 했고, 회사는 신용카드 인증 같은 방법을 추가하고 기기 안에서만 연령을 확인하는 업체와만 일하겠다고 밝혔다. 신원 확인에 참여하던 업체 퍼소나(Persona)와는 거리를 두겠다고 했다.[^7] 디스코드는 월간 이용자가 약 2억 명인 서비스이고,[^32] 2026년 1월에는 비공개로 기업공개를 신청했다는 보도가 나왔다.[^45]
 
-디그는 2026년 1월 다시 문을 연 뒤 3월 13일 인력을 줄여 소규모 핵심 팀만 남기겠다고 밝혔다. 회사는 정교한 인공지능 에이전트와 자동 계정이 투표와 참여 체계에 전례 없는 영향을 미쳤고, 기존 소셜미디어와 경쟁하면서 시장에 맞는 제품에 이르지 못했다고 설명했다. 저스틴 메젤(Justin Mezzell) 최고경영자는 투표와 댓글이 진짜라고 믿을 수 없으면 플랫폼이 토대를 잃는다고 썼다. 디그는 사라지지 않을 것이며 창업자 케빈 로즈(Kevin Rose)가 4월부터 전업으로 재건을 이끈다고 했다.[^10][^11] 투표로 순위가 정해지는 커뮤니티는 투표한 쪽이 사람인지 가려내지 못하면 토대를 잃는다.
+디그는 2026년 1월 다시 문을 연 뒤 3월 13일 인력을 줄여 소규모 핵심 팀만 남기겠다고 밝혔다. 회사는 정교한 인공지능 에이전트와 자동 계정이 투표와 참여 체계에 전례 없는 영향을 미쳤고, 기존 소셜미디어와 경쟁하면서 시장에 맞는 제품에 이르지 못했다고 설명했다. 저스틴 메젤(Justin Mezzell) 최고경영자는 투표와 댓글이 진짜라고 믿을 수 없으면 플랫폼이 토대를 잃는다고 썼다. 디그는 사라지지 않을 것이며 창업자 케빈 로즈(Kevin Rose)가 4월부터 전업으로 재건을 이끈다고 했다.[^10][^11]
 
 익명을 허용하는 한국어 커뮤니티에도 이 질문은 닿는다. 신원을 요구하면 이용자가 익명이 허용되는 다른 곳으로 옮길 수 있고, 요구하지 않으면 자동화된 계정이 커뮤니티를 채울 수 있다.
 
@@ -350,7 +350,7 @@ date: 2026-12-12
 
 ### 2. 디스코드 연령 확인 시행이 첫 시험대다
 
-디스코드의 연령 확인과 디그의 자동 계정 문제는 같은 방향을 가리킨다. 자동화된 계정이 늘수록 플랫폼은 사람임을 증명하라고 요구하게 되고, 그 요구는 이용자가 쓰던 익명성이나 사생활과 부딪친다.[^7][^11] 증명하라는 요구가 강해지면 이용자는 항의하고, 항의가 받아들여지지 않으면 이동한다는 허시먼의 순서가 되풀이될 수 있다. 디스코드가 시행을 미룬 2026년 하반기 이후의 이용자 반응이 첫 시험이다.[^7] 이 부분은 필자의 전망이다.
+디스코드의 연령 확인과 디그의 자동 계정 문제에서 같은 흐름이 보인다. 자동화된 계정이 늘수록 플랫폼은 사람임을 증명하라고 요구하게 되고, 그 요구는 이용자가 쓰던 익명성이나 사생활과 부딪친다.[^7][^11] 증명하라는 요구가 강해지면 이용자는 항의하고, 항의가 받아들여지지 않으면 이동한다는 허시먼의 순서가 되풀이될 수 있다. 디스코드가 시행을 미룬 2026년 하반기 이후의 이용자 반응이 첫 시험이다.[^7] 이 부분은 필자의 전망이다.
 
 ### 3. 한국의 뉴스 이용은 포털에서 영상으로 움직인다
 
@@ -464,7 +464,7 @@ The most common reason people stay on a platform is that other people are there.
 
 <aside class="term"><b>Network effect</b> The way a service becomes more useful as more people use it. People use a messenger because their friends are all there, and a community because there are many people to talk to. This study uses the idea to explain why people do not move at once when a better service appears.</aside>
 
-When the network effect is strong, a better service still cannot pull people over all together, since anyone who moves alone has no one to talk to. Once a move begins, though, it gathers speed, because there is less reason to stay where friends have left. That is why, in migration, the shape of relationships shows before individual choices do.
+When the network effect is strong, a better service still cannot pull people over all together, since anyone who moves alone has no one to talk to. Once a move begins, though, it gathers speed, because there is less reason to stay where friends have left.
 
 Moving also costs more than social ties. Posts, photos, follower lists and hard-won know-how do not follow you to the new place. Casey Fiesler and Brianna Dym, who studied fan communities, recorded people who gave up while learning a new platform. One respondent said that moving to Tumblr killed the fandoms they belonged to.[^13] Because moving is expensive, people put up with a good deal before they go.
 
@@ -549,7 +549,7 @@ On fan platforms a change of owner takes the form of an instruction to move. Nav
 
 In April 2023 Reddit announced that it would charge for the API (application programming interface, the channel through which different programs exchange data) that outside apps use. Christian Selig, who made the popular Reddit app Apollo, said he could not afford the fees and shut the service down on June 30, and several other outside apps followed. From June 12 to 14, thousands of subreddits closed in protest, and more than 300 announced indefinite closures. In an internal memo Reddit's chief executive Steve Huffman wrote that this commotion would also pass and said revenue was not much affected. He also said Reddit was not yet profitable and would put revenue first until it was.[^29] In Hirschman's frame this is a case where the operator did not accept the protest.
 
-The case of the wiki-hosting company Fandom is more concrete. In July 2023, editors of the Minecraft wiki voted overwhelmingly to leave Fandom, protesting ads and pop-ups, a sidebar added without consulting editors, an emphasis on search visibility over usability, and a lack of transparency. They chose Weird Gloop as the new host for its lighter advertising and solid technical base.[^30] The move had costs. Concerns arose that the old wiki, left unmaintained, might still show up in searches ahead of the new one thanks to Fandom's high search ranking, and that because identical text on two sites is filtered as duplicate by Google, articles on the new site would have to be rewritten.[^30] The cost borne by those who move showed up in search ranking.
+The case of the wiki-hosting company Fandom is more concrete. In July 2023, editors of the Minecraft wiki voted overwhelmingly to leave Fandom, protesting ads and pop-ups, a sidebar added without consulting editors, an emphasis on search visibility over usability, and a lack of transparency. They chose Weird Gloop as the new host for its lighter advertising and solid technical base.[^30] The move had costs. Concerns arose that the old wiki, left unmaintained, might still show up in searches ahead of the new one thanks to Fandom's high search ranking, and that because identical text on two sites is filtered as duplicate by Google, articles on the new site would have to be rewritten.[^30]
 
 On Korean fan platforms, monetization takes the form of subscriptions. Weverse launched a digital membership at 2,700 to 5,400 won a month in December 2024,[^31] and Bubble sells one-on-one chats with an artist as a subscription. In a January 2023 report, a fan in their thirties said the cost was not large and that paying was fine if both sides needed it, and regretted that one artist took more than 100 days to answer a private message. A music-industry source said some artists choose YouTube or Instagram Live over paid platforms.[^26] Discord charges nothing to open a channel and lets operators choose paid plans such as Nitro and Boost to raise a server's quality.[^32]
 
@@ -561,17 +561,17 @@ What deserves notice in this episode is that almost no migration took place. By 
 
 Threads is a case in the other direction. One report gave the low barrier of logging in directly with an Instagram account and a culture of conversing in casual speech as reasons Threads grew in Korea.[^35]
 
-Discord's age verification is another case of a design change that grew into protest. In February 2026 Discord announced that it would treat every account as a teen account until it was verified as an adult, and drew a backlash. On February 24 it postponed the rollout to the second half of 2026, saying that about 90% of users would not need to verify. Chief technology officer Stanislav Vishnevskiy said he had known the rollout would be controversial and wrote that the plan should have been explained in more detail.[^7] Earlier, in October 2025, Discord had disclosed that an outside vendor handling age-related appeals had been hacked and that photos of about 70,000 people's ID documents might have been exposed.[^7] Age checks involve sensitive material such as ID photos, and the fact that a vendor in the same function had already suffered a leak seems to lie behind users' unease. This too is the author's interpretation.
+Discord's age verification is another case of a design change that grew into protest. In February 2026 Discord announced that it would treat every account as a teen account until it was verified as an adult, and drew a backlash. On February 24 it postponed the rollout to the second half of 2026, saying that about 90% of users would not need to verify. Chief technology officer Stanislav Vishnevskiy said he had known the rollout would be controversial and wrote that the plan should have been explained in more detail.[^7] Earlier, in October 2025, Discord had disclosed that an outside vendor handling age-related appeals had been hacked and that photos of about 70,000 people's ID documents might have been exposed.[^7] Age checks involve sensitive material such as ID photos, and because a vendor in the same function had already suffered a leak, users seem to have been uneasy. This too is the author's interpretation.
 
 ## V. The Korean Community Landscape
 
 ### 1. Portal Cafes and DC Inside
 
-Korean communities go back to 1999. Daum Cafe opened in May of that year as Korea's first community service. In a press release for its tenth anniversary on June 4, 2009, Kakao said it had 38 million members, about 78% of the population, 7.7 million cafes and 3.6 billion posts. The redesign that came with it included fan cafes and themed groups for education, games and child-rearing.[^36] It shows that fan cafes were counted among the main uses of portal cafes.
+Korean communities go back to 1999. Daum Cafe opened in May of that year as Korea's first community service. In a press release for its tenth anniversary on June 4, 2009, Kakao said it had 38 million members, about 78% of the population, 7.7 million cafes and 3.6 billion posts. The redesign that came with it included fan cafes and themed groups for education, games and child-rearing.[^36] This means fan cafes were counted among the main uses of portal cafes.
 
 DC Inside opened the same year, 1999. A May 2023 broadcast report said nearly a million posts a day were uploaded there.[^23] The report noted that online spaces guaranteeing anonymity attract young users. No published statistics allow a comparison of how member-based cafes and anonymous boards differed in migration.
 
-The influence of communities shows most clearly today in news use. In Similarweb's March 2026 ranking of Korean news and media websites, first place went to Naver News and second to FM Korea, a site with a strong community character, followed by Dong-A Ilbo, Nate News and Chosun Ilbo. In the Korea Press Foundation's Digital News Report 2025, cited in the same report, 6% of Korean users said they mainly use news websites or apps, the lowest among 48 countries surveyed, against an average of 23%. In the foundation's 2025 survey, the share who had seen portal news in the past week was 66.5%, down from the 2021 peak of 79.2%, while the share who saw news on video platforms rose from 18.4% to 30.0% and short-form news from 11.1% to 22.9%.[^37] The gateways to news are concentrated in portals and communities, while use is growing toward video and short-form.
+The influence of communities is clearest in news use. In Similarweb's March 2026 ranking of Korean news and media websites, first place went to Naver News and second to FM Korea, a site with a strong community character, followed by Dong-A Ilbo, Nate News and Chosun Ilbo. In the Korea Press Foundation's Digital News Report 2025, cited in the same report, 6% of Korean users said they mainly use news websites or apps, the lowest among 48 countries surveyed, against an average of 23%. In the foundation's 2025 survey, the share who had seen portal news in the past week was 66.5%, down from the 2021 peak of 79.2%, while the share who saw news on video platforms rose from 18.4% to 30.0% and short-form news from 11.1% to 22.9%.[^37] The gateways to news are concentrated in portals and communities, while use is growing toward video and short-form.
 
 ### 2. How App Users Moved
 
@@ -601,7 +601,7 @@ In the same survey, 96.3% of internet users used video services, spending 7.9 ho
 
 One example of a Korean-language community splitting is the breakup of Megalia, summarized by the Kyunghyang Shinmun on July 8, 2016. According to the report, the website Megalia divided into Womad, Redism, a Facebook page and a portal cafe. Womad had about 25,000 members, and after the site lost strength, the Facebook pages "MERS Gallery Archive 3" (about 9,200 subscribers) and "Megalia 4" (about 21,000) served as communities. The report separately noted a page that reposted material from the MERS gallery.[^39] A community splitting along lines of stance and scattering across several places resembles what Fiesler and Dym's respondents called fragmentation.
 
-Companies' official communities move as well. On September 6, 2025, Yonhap reported that Nexon, Netmarble, NCSOFT and Krafton open a Discord channel before releasing a new game. Naver and Daum cafes had earlier been used because they gathered and managed users more easily than a homepage, and in 2021 Naver introduced Lounge, which lets game companies open an official community. But cafes and the lounge are limited to the Korean market, the report noted. Game companies want to meet overseas and domestic users in one space and to collect opinions from early in development, and Discord's being free suits small developers. An official at a mid-sized developer in Pangyo said conversation is far livelier on chat-style Discord than in board-style cafes. Discord has about 200 million monthly users worldwide, and more than 90% use it for games.[^32] This move was decided by the companies that run the communities, and users follow.
+Companies' official communities move as well. On September 6, 2025, Yonhap reported that Nexon, Netmarble, NCSOFT and Krafton open a Discord channel before releasing a new game. Naver and Daum cafes had earlier been used because they gathered and managed users more easily than a homepage, and in 2021 Naver introduced Lounge, which lets game companies open an official community. But cafes and the lounge are limited to the Korean market, the report noted. Game companies want to meet overseas and domestic users in one space and to collect opinions from early in development, and Discord's being free suits small developers. An official at a mid-sized developer in Pangyo said conversation is far livelier on chat-style Discord than in board-style cafes. Discord has about 200 million monthly users worldwide, and more than 90% use it for games.[^32]
 
 Public statistics make it hard to compare how users of individual Korean sites increased or decreased. This study reads app-user statistics against individual cases and does not weigh net migration among individual communities such as DC Inside, TheQoo and FM Korea.
 
@@ -642,7 +642,7 @@ Weverse's monthly users (Figure 2) move in step with the activity cycle of one a
 <p class="src">Source: Korea Economic Daily (Q3 2023 and Q3 2024), Newsis (Q2 2025), an estimate by IM Securities cited by Money Today (Q3 2025), Hana Securities (Q4 2025 and Q1 2026). The bars end at 14 million.[^31][^42][^28][^8]</p>
 </figure>
 
-From 10.6 million in the third quarter of 2023, the figure fell to 9.7 million in the third quarter of 2024, came back to 10.9 million in the second quarter of 2025, and hit a record 12 million in June of that quarter. Newsis tied that June figure to BTS's return after the military hiatus.[^42] When monthly users rose to 13.4 million in the first quarter of 2026, up 2.2 million from the previous quarter, Hana Securities named the BTS comeback as the largest cause.[^8] It shows how much the rise and fall of user numbers depends on one act's schedule.
+From 10.6 million in the third quarter of 2023, the figure fell to 9.7 million in the third quarter of 2024, came back to 10.9 million in the second quarter of 2025, and hit a record 12 million in June of that quarter. Newsis tied that June figure to BTS's return after the military hiatus.[^42] When monthly users rose to 13.4 million in the first quarter of 2026, up 2.2 million from the previous quarter, Hana Securities named the BTS comeback as the largest cause.[^8]
 
 ### 2. Who Decides the Move
 
@@ -662,7 +662,7 @@ Once money is confirmed, competition follows. In Dear U's preliminary results fo
 
 Competition shows up in results as the cost of bringing artists in. When tenant deposits rise, the cost can be added to subscription fees or the prices of extra products. This is the author's outlook, and the basis is one company's one quarter in which advance deposits were booked as a loss.
 
-In March 2026 Dear U added 17 business purposes to its articles of incorporation, including cosmetics, food, sundries and character development, and at a shareholders' meeting in December it seeks to add health supplements and medical-device manufacturing.[^41] It is part of a drift of fan platforms from subscription services into goods and offline space, and the offline venue "Bubble House" being built in the United States points in the same direction.[^41]
+In March 2026 Dear U added 17 business purposes to its articles of incorporation, including cosmetics, food, sundries and character development, and at a shareholders' meeting in December it seeks to add health supplements and medical-device manufacturing.[^41] It is part of a drift of fan platforms from subscription services into goods and offline space, and so is the offline venue "Bubble House" being built in the United States.[^41]
 
 ## VII. The Issues of 2025–2026
 
@@ -700,15 +700,15 @@ Before the issues, Table 4 gathers the events discussed so far in time order.
 
 Putting the numbers seen so far together gives this. By Similarweb's estimate, X's mobile daily users in July 2026 were down 7% from a year earlier at 123.7 million, and its app monthly users in June were about 302 million, down 3%. Yet that same month X's web visits rose 5.3% to 4.7 billion. Threads' daily users rose 21.3% to 147 million, and its web visits rose 112% to 471.6 million.[^3] Rather than one replacing the other, the two services are used side by side, with Threads gaining weight in the app and X dominant on the web.
 
-As Quelle and colleagues saw among academics, migration spread along social ties, and the effect of neighbors' moves was concentrated in the first week.[^18] In some places the spread migration did not stay. Bluesky's mobile monthly users in June 2026 were 10.4 million, down 27.2% from a year earlier, and its stickiness, daily users divided by monthly users, was about 29%, similar to Threads. Toni Schneider, its newly appointed chief executive, was reported to put the AT Protocol (an open protocol made by Bluesky, on which many apps can be built) becoming the base of many social apps ahead of the success of the single Bluesky app.[^3] This moves the weight of competition from the app to the protocol. As Zia and colleagues saw on Mastodon, migrants crowded onto the large places even in a service that advertises decentralization,[^1] so an open protocol does not by itself mean users are spread out.
+As Quelle and colleagues saw among academics, migration spread along social ties, and the effect of neighbors' moves was concentrated in the first week.[^18] In some places the spread migration did not stay. Bluesky's mobile monthly users in June 2026 were 10.4 million, down 27.2% from a year earlier, and its stickiness, daily users divided by monthly users, was about 29%, similar to Threads. Toni Schneider, its newly appointed chief executive, was reported to put the AT Protocol (an open protocol made by Bluesky, on which many apps can be built) becoming the base of many social apps ahead of the success of the single Bluesky app.[^3] As Zia and colleagues saw on Mastodon, migrants crowded onto the large places even in a service that advertises decentralization,[^1] so an open protocol does not by itself mean users are spread out.
 
 ### 2. The Demand to Prove You Are Human
 
-Discord's age verification and Digg's failure are different events that raise the same question. How do you know who is a person and how old they are?
+Discord's age verification and Digg's failure are different events, but the same question comes up in both. How do you know who is a person and how old they are?
 
 As seen earlier, Discord announced age verification in February 2026 and then postponed it. Face-based age estimation and ID submission gave users pause, and the company said it would add methods such as credit-card verification and work only with vendors that confirm age on the device. It said it would keep its distance from Persona, a vendor that had taken part in identity checks.[^7] Discord is a service with about 200 million monthly users,[^32] and in January 2026 it was reported to have filed confidentially for an initial public offering.[^45]
 
-Digg reopened in January 2026 and said on March 13 that it would cut staff and keep a small core team. The company explained that sophisticated AI agents and automated accounts had an unprecedented effect on its voting and engagement systems, and that while competing with existing social media it had not reached a product that fit the market. Chief executive Justin Mezzell wrote that when votes and comments cannot be trusted to be real, a platform loses its foundation. Digg said it would not disappear and that its founder Kevin Rose would lead the rebuilding full time from April.[^10][^11] A community whose ranking is set by votes loses its foundation if it cannot tell whether the voters are people.
+Digg reopened in January 2026 and said on March 13 that it would cut staff and keep a small core team. The company explained that sophisticated AI agents and automated accounts had an unprecedented effect on its voting and engagement systems, and that while competing with existing social media it had not reached a product that fit the market. Chief executive Justin Mezzell wrote that when votes and comments cannot be trusted to be real, a platform loses its foundation. Digg said it would not disappear and that its founder Kevin Rose would lead the rebuilding full time from April.[^10][^11]
 
 The question reaches Korean-language communities that allow anonymity as well. If identity is required, users can move to another place that allows anonymity, and if it is not, automated accounts can fill the community.
 
