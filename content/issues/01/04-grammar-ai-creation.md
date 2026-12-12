@@ -493,6 +493,12 @@ date: 2026-12-12
 
 이 관점은 영화의 문법을 이해하는 데 중요한 출발점이 된다. 영화의 의미는 화면 안에 완성된 상태로 존재하지 않는다. 장면과 장면 사이의 관계, 관객이 그 사이에서 만들어 내는 해석에서 생긴다.
 
+<figure class="chart pic" id="fig2">
+<figcaption><b>그림 2</b> 세르게이 에이젠슈테인, 《전함 포템킨》(1925) 오데사 계단 장면.</figcaption>
+<img src="img/odessa-steps-potemkin-1925.jpg" alt="《전함 포템킨》의 오데사 계단 장면" loading="lazy">
+<p class="src">출처: 인터넷 아카이브 archive.org/details/odessasteps 사본의 한 장면. 1925년 영화로 퍼블릭 도메인이다. 원본 해상도가 낮아 화질이 거칠다.</p>
+</figure>
+
 #### 2. 장뤽 고다르
 
 프랑스 누벨바그의 대표적인 감독 장뤽 고다르(Jean-Luc Godard)는 영화의 연속성과 자연스러운 편집에 의문을 제기했다.
@@ -612,8 +618,8 @@ date: 2026-12-12
 
 프랑스 문화부의 만화 역사 자료는 19세기 로돌프 퇴프퍼(Rodolphe Töpffer)의 연속 그림과 서사 실험에서 만화의 초기 역사를 찾는다. 1845년 퇴프퍼가 발표한 《생리학적 연구(Essai de physiognomonie)》는 그래픽 서사의 표현 방식을 다룬 초기 저작으로 소개된다.<sup>[3]</sup>
 
-<figure class="chart pic" id="fig2">
-<figcaption><b>그림 2</b> 로돌프 퇴프퍼, 『무슈 자보 이야기』(1833) 6쪽.</figcaption>
+<figure class="chart pic" id="fig3">
+<figcaption><b>그림 3</b> 로돌프 퇴프퍼, 『무슈 자보 이야기』(1833) 6쪽.</figcaption>
 <img src="img/topffer-jabot-1833.jpg" alt="퇴프퍼의 『무슈 자보 이야기』 6쪽, 세 칸" loading="lazy">
 <p class="src">출처: 인터넷 아카이브 「Histoire de Mr. Jabot」(옥스퍼드대학 소장본 스캔, archive.org/details/histoiredemrjab00tpgoog). 1833년에 나온 책으로 퍼블릭 도메인이다.</p>
 </figure>
@@ -1475,6 +1481,12 @@ In his theory of montage, editing is not a mere technique for joining scenes. It
 
 This view is an important starting point for understanding the grammar of film. The meaning of a film does not exist finished within the frame. It arises from the relation between shot and shot, and from the interpretation the audience builds between them.
 
+<figure class="chart pic" id="fig2">
+<figcaption><b>Figure 2</b> Sergei Eisenstein, <i>Battleship Potemkin</i> (1925), the Odessa Steps sequence.</figcaption>
+<img src="img/odessa-steps-potemkin-1925.jpg" alt="A frame from the Odessa Steps sequence of Battleship Potemkin" loading="lazy">
+<p class="src">Source: a frame from the copy at Internet Archive, archive.org/details/odessasteps. A 1925 film, public domain. The source resolution is low, so the image is coarse.</p>
+</figure>
+
 #### 2. Jean-Luc Godard
 
 Jean-Luc Godard, a leading director of the French New Wave, questioned the continuity and natural editing of film.
@@ -1593,8 +1605,8 @@ In the French-speaking world comics are called "the ninth art" (*neuvième art*)
 
 The French Ministry of Culture's material on the history of comics traces their early history to the sequences of drawings and narrative experiments of Rodolphe Töpffer in the nineteenth century. His *Essai de physiognomonie*, published in 1845, is presented as an early work on how graphic narrative expresses itself.<sup>[3]</sup>
 
-<figure class="chart pic" id="fig2">
-<figcaption><b>Figure 2</b> Rodolphe Töpffer, <i>Histoire de Mr. Jabot</i> (1833), page 6.</figcaption>
+<figure class="chart pic" id="fig3">
+<figcaption><b>Figure 3</b> Rodolphe Töpffer, <i>Histoire de Mr. Jabot</i> (1833), page 6.</figcaption>
 <img src="img/topffer-jabot-1833.jpg" alt="Page 6 of Töpffer’s Monsieur Jabot, three panels" loading="lazy">
 <p class="src">Source: Internet Archive, “Histoire de Mr. Jabot” (scan of the Oxford University copy, archive.org/details/histoiredemrjab00tpgoog). A book of 1833, public domain.</p>
 </figure>
