@@ -318,7 +318,11 @@ A world tour, HYUKOH [33] TOUR, starting at Seoul's Olympic Hall in January 2027
 
 To place 33 one has to unfold Hyukoh's years. The band formed in May 2014 around Oh Hyuk and debuted with the EP 20 on 18 September. After filling small Hongdae venues, they became known through the 2015 Infinite Challenge highway song festival and on 21 July 2015 became the first act signed to HIGHGRND, an independent label of YG Entertainment. In 2016 they played the Strawberry Music Festival in Shanghai and Beijing and Summer Sonic in Japan.[^6] The first studio album 23 (24 April 2017) produced Tomboy, and in June 2018 Citizen Kane was used in an iPhone X advert.[^6]
 
-The next years were uneven. A world tour planned for February 2020 was cut to Seoul and Japan dates. Bassist Im Dong-geon enlisted on 20 April 2021. JNKYRD joined in 2020 while drummer Lee In-woo rested, and is now called an unofficial fifth member.[^6] In 2024, AAA with Sunset Rollercoaster and a joint tour followed, and the album drew seven nominations at the 36th Golden Melody Awards.[^7] 33 is the first Hyukoh-named album after all of this (Figure 1).
+The next years were uneven. A world tour planned for February 2020 was cut to Seoul and Japan dates. Bassist Im Dong-geon enlisted on 20 April 2021. JNKYRD** joined in 2020 while drummer Lee In-woo rested, and is now called an unofficial fifth member.[^6] In 2024, AAA with Sunset Rollercoaster* and a joint tour followed, and the album drew seven nominations at the 36th Golden Melody Awards.[^7] 33 is the first Hyukoh-named album after all of this (Figure 1).
+
+[*] A Taiwanese band. They made AAA with Hyukoh and toured together. AAA stands for all areas access.
+
+[**] A producer whose real name is Kwon Seong-cheol. He played drums in 2020 while Lee In-woo was on hiatus.
 
 <figure class="chart" id="fig1">
 <figcaption><b>Figure 1</b> Hyukoh timeline, 2014 to 2027</figcaption>

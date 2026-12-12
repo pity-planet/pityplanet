@@ -252,7 +252,9 @@ The last Onstage video went up on 16 November 2023: Peppertones.[^1] The service
 
 It rests on two sources. The first is the Videos tab of the official YouTube channel, which on 12 December 2026 held 2,690 videos, each titled with an episode number and an act.[^3] The second is a Korean Wikipedia list of performers, compiled from those titles, with a YouTube posting date on every row and 783 rows across six tables (main series, 2.0, Plus, Live, other specials, and unknown number).[^1] A row stands for one episode, meaning one act or one special, so its unit differs from a video. Yearly counts come from the list, and numbers and video counts were checked against the channel's titles.
 
-Posting dates are not original release dates. Episode 1, La Ventana, went up on Naver on 18 November 2010 and reached YouTube on 2 January 2011.[^1] The channel itself was created on 2 January 2011,[^3] so everything released in 2010 falls into 2011 here. Every yearly count uses the posting date. List dates often run a day behind the channel's own posting date (UTC): of 64 2.0 rows since September 2021 that match channel titles, 54 differ by one day and 10 agree. No row changes year.
+Posting dates are not original release dates. Episode 1, La Ventana, went up on Naver on 18 November 2010 and reached YouTube on 2 January 2011.[^1] The channel itself was created on 2 January 2011,[^3] so everything released in 2010 falls into 2011 here. Every yearly count uses the posting date. List dates often run a day behind the channel's own posting date (UTC*): of 64 2.0 rows since September 2021 that match channel titles, 54 differ by one day and 10 agree. No row changes year.
+
+[*] Coordinated Universal Time. Korea is nine hours ahead of UTC.
 
 The scope is the episodes published between November 2010 and November 2023. Part VII covers genre and region as far as the sources allow.
 

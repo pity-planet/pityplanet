@@ -1519,7 +1519,9 @@ Plan-level execution is not published; settlements come by programme, account an
 
 ### 2. Where plan targets meet settlements
 
-The cultural properties plan 2022–2026 sets the management budget as an indicator: 415.7 billion won in 2007, 522.8 billion in 2011, 731.1 billion in 2016, 1.1416 trillion in 2021 and a target of 1.7 trillion in 2026, which needs 8.3% annual growth after 9.3% in 2016–2021; the repair project execution rate was 46%, 70%, 60% and 78% in those years with a target of 85% (Figure 5).[^13] The third content plan reported content spending of 4.2 trillion won, 0.13% of five-year government spending, against sales up 1.8 times from 2011 to 2022.[^14] The disability arts plan aims at 20 billion won a year against 6.7 billion in 2022;[^15] the artists' welfare plan targeted 66 billion won for 23,000 recipients of the creation fund in 2023,[^16] and MCST's 2024 plan records the fund rising from 16.5 billion won and 5,500 people in 2019 to 66 billion and 23,000 in 2023.[^17]
+The cultural properties plan 2022–2026 sets the management budget as an indicator: 415.7 billion won in 2007, 522.8 billion in 2011, 731.1 billion in 2016, 1.1416 trillion in 2021 and a target of 1.7 trillion in 2026, which needs 8.3% annual growth after 9.3% in 2016–2021; the repair project execution rate* was 46%, 70%, 60% and 78% in those years with a target of 85% (Figure 5).[^13] The third content plan reported content spending of 4.2 trillion won, 0.13% of five-year government spending, against sales up 1.8 times from 2011 to 2022.[^14] The disability arts plan aims at 20 billion won a year against 6.7 billion in 2022;[^15] the artists' welfare plan targeted 66 billion won for 23,000 recipients of the creation fund in 2023,[^16] and MCST's 2024 plan records the fund rising from 16.5 billion won and 5,500 people in 2019 to 66 billion and 23,000 in 2023.[^17]
+
+[*] The share of the money received that was actually spent.
 
 <figure class="chart" id="figH">
 <figcaption><b>Figure 5</b> Cultural properties management budget (line) and repair project execution rate (numbers below), 2007–2026</figcaption>

@@ -195,7 +195,9 @@ This looks like the old question, since separately built things come to resemble
 
 ### 2. The stories GPT-4 wrote
 
-Xu and colleagues at Microsoft Research asked OpenAI's GPT-4 and Meta's LLaMA-3 to write stories again and again. The stories reused the same plot elements across generations, while the elements of human-written stories were rarely echoed. The paper was published in the Proceedings of the National Academy of Sciences (PNAS) in 2025.[^36]
+Xu and colleagues at Microsoft Research asked OpenAI's GPT-4 and Meta's LLaMA-3 to write stories again and again. The stories reused the same plot elements across generations, while the elements of human-written stories were rarely echoed. The paper was published in the Proceedings of the National Academy of Sciences* (PNAS) in 2025.[^36]
+
+[*] A journal published by the US National Academy of Sciences.
 
 Acerbi and Stubbersfield ran a transmission-chain experiment on ChatGPT-3, the design in which one person retells a story to the next. Like humans, the model passed on some kinds of content better than others. These were content consistent with gender stereotypes, social content, negative content, threat-related content and biologically counterintuitive content.[^37] The authors suggest this reflects how common such content is in the training data. Here a human attractor of the kind Sperber described is visibly present in a model.[^31]
 

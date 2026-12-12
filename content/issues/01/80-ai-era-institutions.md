@@ -476,7 +476,9 @@ The last is answered as an actionable proposal.
 
 ### 3. Method and scope
 
-The article reads theory, policy documents, public statistics and press reports together. The academic sources are public value theory, experimental work on how generative tools affect diversity of output, and place branding studies. Overseas material is the 2025–2026 responsible AI reports of Arts Council England (ACE) and UNESCO's 2026 report. Regional material is the cultural infrastructure yearbook of the Ministry of Culture, Sports and Tourism (the Ministry), Gwangju's twenty-year review of the Asian Culture Hub City project, the Dong District artist survey, and reporting on the launch and reorganization of the special city.
+The article reads theory, policy documents, public statistics and press reports together. The academic sources are public value theory*, experimental work on how generative tools affect diversity of output, and place branding studies. Overseas material is the 2025–2026 responsible AI reports of Arts Council England (ACE) and UNESCO's 2026 report. Regional material is the cultural infrastructure yearbook of the Ministry of Culture, Sports and Tourism (the Ministry), Gwangju's twenty-year review of the Asian Culture Hub City project, the Dong District artist survey, and reporting on the launch and reorganization of the special city.
+
+[*] A theory that asks what value public institutions ought to create for society.
 
 The scope is Jeonnam-Gwangju as a whole, but the sources lean toward Gwangju. Every figure comes from public reports or literature, and numbers the author calculated or set are marked as such.
 

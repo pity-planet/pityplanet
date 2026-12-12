@@ -964,7 +964,9 @@ The universities, which are the entrance through which young people come into Gw
 
 ### 2. Rent Support: 200,000 Won a Month, 1,900 People
 
-Gwangju City supports young people aged 19 to 34 who own no home, with income at or below 60% of the median and assets of 122 million won or less, with up to 200,000 won a month for up to 24 months. The 2026 target is about 1,900 people, and the program has changed from a temporary one to a continuing one.[^35] In 2025 the number of applicants doubled and support was suspended from May; the city said it had secured an additional 3.36 billion won in national funds, but gave only "the second half" as the time of resumption.[^36]
+Gwangju City supports young people aged 19 to 34 who own no home, with income at or below 60% of the median* and assets of 122 million won or less, with up to 200,000 won a month for up to 24 months. The 2026 target is about 1,900 people, and the program has changed from a temporary one to a continuing one.[^35] In 2025 the number of applicants doubled and support was suspended from May; the city said it had secured an additional 3.36 billion won in national funds, but gave only "the second half" as the time of resumption.[^36]
+
+[*] The income of the household in the middle when all households are lined up by income.
 
 Housing is a small share of the reasons Gwangju's young people give for leaving, at 7.7%. Because applicants for rent support doubled and the programme was paused, rent is evidently a burden for young people who stayed too, and their circumstances do not appear in migration statistics.
 

@@ -1763,7 +1763,9 @@ His comics create a cinematic sense of space through the size and placement of p
 
 The French cartoonist Lewis Trondheim is also connected with the activity of OuBaPo (Ouvroir de Bande Dessinée Potentielle), a group that experiments with the rules of comics. OuBaPo was founded in November 1992, published through L'Association, and issued its first anthology, *OuPus*, in 1997.[^55]
 
-Influenced by OuLiPo, the group of formal literary experiment, OuBaPo tried out formal constraints and rules in comics. It set a particular arrangement of panels, a rule of repetition or a limit on images, and explored new comic possibilities within it.
+Influenced by OuLiPo*, the group of formal literary experiment, OuBaPo tried out formal constraints and rules in comics. It set a particular arrangement of panels, a rule of repetition or a limit on images, and explored new comic possibilities within it.
+
+[*] A literary experiment group founded in 1960 by Raymond Queneau and François Le Lionnais, whose work puts formal constraints on writing.
 
 This shows that creative freedom does not arise only where there is no constraint. New expression can come from setting a particular rule and varying it.
 
