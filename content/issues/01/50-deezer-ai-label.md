@@ -1,8 +1,8 @@
 ---
 title_en: Reading Deezer's AI Label
-title_ko: [확인] AI 곡 표시, 정확히 뭘 알려 주나
+title_ko: 디저의 AI 곡 표시를 읽는다
 dek_en: What a tag on a song tells listeners, and what it leaves out.
-dek_ko: 디저는 AI 생성 표시가 붙은 곡을 추천에서 제외하고 2026년 10월에는 검색에서 숨기는 스위치를 예고했는데, 이 표시가 무엇을 정하고 무엇을 정하지 않는지 공개 문서로 따진다.
+dek_ko: 추천에서 빼고 검색에서 숨기는 그 표시가 듣는 사람에게 알려 주는 것과 알려 주지 않는 것
 cover_en: 90,000 tracks a day, 1 to 3% of streams
 cover_ko: 하루 9만 곡, 재생의 1~3%
 tag_en: Note
@@ -15,16 +15,16 @@ category_en: Internet Culture
 order: 9
 author: 에디터 @yhk
 summary_en: Since June 2025 the music service Deezer has tagged albums that contain fully AI-generated tracks and has dropped those tracks from recommendations, and in October 2026 it announced a switch to hide them from search. This note reads Deezer's public documents beside the policies of Spotify, YouTube, Apple Music and Bandcamp and asks what a label settles and what it does not. The label began as the service's own sorting tool against fraudulent streaming and catalogue overload, and only later became information for listeners. A detector's label speaks only for what the detector caught, and the absence of a label means something different on each service. Research suggests the label itself changes how a song is heard. For a label to be useful, services need to say who decided, what the object was, what absence means and who corrects an error.
-summary_ko: 음악 서비스 디저는 2025년 6월부터 완전히 AI가 만든 곡이 든 앨범에 표시를 붙이고 그 곡을 추천에서 빼 왔으며, 2026년 10월에는 이런 곡을 검색에서 숨기는 스위치를 예고했다. 이 노트는 디저의 공개 문서를 스포티파이, 유튜브, 애플뮤직, 밴드캠프의 방침과 나란히 읽고 표시가 무엇을 정하고 무엇을 정하지 않는지 따진다. 디저의 표시는 부정 재생과 카탈로그 과잉을 다루려는 서비스의 분류에서 출발했고 청취자용 정보가 된 것은 그 뒤다. 탐지기가 붙이는 표시는 탐지기가 잡은 것만 말하며, 표시가 없다는 사실이 뜻하는 바도 서비스마다 다르다. 연구에 따르면 AI 표시는 곡을 듣는 방식도 바꾼다. 표시가 쓸모 있으려면 서비스가 누가 판정했는지, 무엇을 대상으로 했는지, 없으면 무슨 뜻인지, 틀렸을 때 누가 바로잡는지를 밝혀야 한다.
+summary_ko: 디저는 완전히 AI가 만든 곡이 들어 있는 앨범에 표시를 붙여 추천에서 빼고 있고, 2026년 10월에는 이용자가 검색 결과에서도 이런 곡을 숨길 수 있게 하겠다고 밝혔다. 이 글은 디저가 공개한 자료를 기준으로 스포티파이, 유튜브, 애플뮤직, 밴드캠프의 방침을 견주어, 그 표시가 듣는 사람에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 본다. 디저의 표시는 가짜 재생과 과잉 업로드를 정리하려는 서비스 쪽 필요에서 먼저 생겼고, 듣는 사람에게 알리는 구실은 그 뒤에 붙었다. 탐지기가 붙이는 표시는 탐지기가 잡아낸 곡만 가리키며, 표시가 없을 때의 뜻은 서비스마다 다르다. 연구에서는 AI 표시만으로도 곡을 듣는 방식이 달라졌다. 표시가 쓸모 있으려면 누가 판정했는지, 무엇을 대상으로 했는지, 표시가 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다.
 tags: AI 음악 라벨 / AI music label / AI音楽ラベル / étiquette musique IA / 탐지 / detection / 検出 / détection / 스트리밍 / streaming / ストリーミング / streaming / 추천 / recommendation / レコメンド / recommandation / 투명성 / transparency / 透明性 / transparence / 디저 / Deezer / ディーザー / Deezer
 date: 2026-12-12
 ---
 === ko
 ## 왜 지금 읽는가
 
-2026년 10월 13일 디저(Deezer)는 완전히 AI가 만든 곡과 앨범, 그리고 그런 곡을 낸 아티스트를 검색 결과에서 감추는 스위치를 연말까지 전 세계에 내놓겠다고 발표했다. 이용자가 켜고 끌 수 있고, 사람이 만든 음악에 AI가 일부 쓰인 곡은 대상에서 빠진다.[^1] 같은 발표문에 따르면 디저가 2025년 1월부터 2026년 8월까지 탐지해 추천에서 뺀 AI 곡은 4,200만 곡이 넘고, 표시를 붙인 앨범은 1,400만 장이 넘는다. 하루에 들어오는 완전 AI 곡은 9만 곡에 가깝고 많은 날에는 전체 유입의 절반을 넘는다. 그러나 이 곡들이 전체 재생에서 차지하는 몫은 1~3%다.[^1] 모두 디저가 직접 세어 발표한 수치라서 독립된 검증은 거치지 않았다.
+2026년 10월 13일 디저(Deezer)는 완전히 AI가 만든 곡과 앨범, 그런 곡을 낸 아티스트를 검색 결과에서 숨기는 기능을 연말까지 전 세계에 내놓겠다고 발표했다. 이용자가 켜고 끌 수 있고, 사람이 만든 음악에 AI가 일부 쓰인 곡은 대상이 아니다.[^1] 같은 발표문에 따르면 디저가 2025년 1월부터 2026년 8월까지 탐지해 추천에서 뺀 AI 곡은 4,200만 곡이 넘고, 표시를 붙인 앨범은 1,400만 장이 넘는다. 하루에 들어오는 완전 AI 곡은 9만 곡에 가깝고 많은 날에는 전체 유입의 절반을 넘는다. 그러나 이 곡들이 전체 재생에서 차지하는 몫은 1~3%다.[^1] 모두 디저가 직접 세어 발표한 수치라서 독립된 검증은 거치지 않았다.
 
-한 서비스의 기능 하나를 길게 읽는 까닭은 따로 있다. 2025년 가을부터 2026년 가을 사이에 스포티파이, 유튜브 뮤직, 애플뮤직, 밴드캠프가 제각기 AI 곡을 어떻게 다룰지 방침을 내놓았고, 국내 서비스는 아직 표시를 도입하지 않았다.[^2] 다들 'AI 표시'라고 부르지만 붙이는 대상과 판정하는 주체, 표시가 없을 때의 뜻이 서비스마다 다르다. 이 글은 디저의 공개 문서를 기준으로 삼아 나머지를 견주고, 표시가 청취자와 음악가에게 무엇을 정해 주고 무엇을 정해 주지 않는지 따진다. 쓴 자료는 회사 발표문과 도움말, 논문, 보도다.
+디저의 표시 하나를 길게 읽는 데는 까닭이 있다. 2025년 가을부터 2026년 가을 사이에 스포티파이, 유튜브 뮤직, 애플뮤직, 밴드캠프가 제각기 AI 곡을 어떻게 다룰지 방침을 내놓았고, 국내 서비스는 아직 표시를 도입하지 않았다.[^2] 다들 'AI 표시'라고 부르지만 붙이는 대상과 판정하는 주체, 표시가 없을 때의 뜻이 서비스마다 다르다. 이 글은 디저가 공개한 자료를 기준으로 다른 서비스의 방침을 견주어, 그 표시가 청취자와 음악가에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 본다. 자료는 회사 발표문과 도움말, 논문, 보도다.
 
 ## 표시가 붙는 방식
 
@@ -84,7 +84,7 @@ date: 2026-12-12
 
 두 연구를 합치면, 구별이 어려운 환경에서 표시는 청취자의 거의 유일한 단서가 되고 그 단서는 곡의 값을 깎는 쪽으로 작용하기 쉽다. 표시가 맞으면 정보가 전달되지만, 오탐이거나 판정 범위를 모른 채 읽히면 곡이 까닭 없이 깎인다.
 
-## 표시가 정하지 않는 것
+## 표시가 알려 주지 않는 것
 
 표시는 곡이 좋은지 나쁜지를 정하지 않는다. 디저가 판정하는 것은 만든 방식이고 청취자 조사에서 드러난 불편함도 대부분 만든 방식을 향한다. 돈의 흐름도 마찬가지다. 디저 발표문은 수익 제외 같은 다음 조치는 신중히 검토해야 한다고 적었고,[^1] 최고경영자는 청취자가 직접 고른 완전 AI 곡의 재생은 수익을 받아야 한다고 본다고 로이터에 말했다.[^5] 지금 수익에서 빠지는 것은 부정 재생으로 판단된 재생뿐이어서, 표시가 붙었다고 정산이 달라지지는 않는다.
 
