@@ -58,7 +58,7 @@ date: 2026-12-12
 
 ### 1. 밈
 
-밈(meme)이라는 말은 리처드 도킨스가 1976년 『이기적 유전자』에서 만들었다. 유전자가 몸에서 몸으로 복제되듯 노래 한 소절, 유행하는 말투, 옷 입는 방식이 사람의 머리에서 머리로 복제된다고 보고 그 단위에 이름을 붙였다.[^16] 이 단어가 인터넷에서 새 쓰임을 얻었다. 리모어 시프먼(Limor Shifman)은 디지털 밈을 서로 닮은 여러 변형의 묶음으로 보자고 했고, 한 밈을 이루는 요소를 내용, 형식, 태도의 세 차원으로 나누어 분석하는 틀을 제안했다.[^7] 내용은 무엇을 말하는가, 형식은 어떻게 만들어졌는가, 태도는 만든 사람이 그 내용과 어떤 거리를 두는가를 가리킨다. 이 틀을 따르면 어떤 영상이 밈인지는 그 영상 하나가 아니라 따라 만든 다른 영상들과의 관계로 정해진다.
+밈(meme)이라는 말은 리처드 도킨스가 1976년 『이기적 유전자』에서 만들었다. 유전자가 몸에서 몸으로 복제되듯 노래 한 소절, 유행하는 말투, 옷 입는 방식이 사람의 머리에서 머리로 복제된다고 보고 그 단위에 이름을 붙였다.[^16] 이 단어가 인터넷에서 새 쓰임을 얻었다. 리모어 시프먼(Limor Shifman)은 디지털 밈을 서로 닮은 여러 변형의 묶음으로 보자고 했고, 한 밈을 이루는 요소를 내용, 형식, 태도의 세 차원으로 나누어 분석하는 틀을 제안했다.[^7] 내용은 무엇을 말하는가, 형식은 어떻게 만들어졌는가, 태도는 만든 사람이 그 내용과 어떤 거리를 두는가를 가리킨다. 이 틀을 따르면 어떤 영상이 밈인지는 따라 만든 다른 영상들과의 관계로 정해진다.
 
 <aside class="term"><b>밈</b> 사람들이 서로 따라 하고 바꿔 가며 퍼뜨리는 문화의 단위. 한 편의 영상보다는 그 영상을 닮은 수많은 변형이 만드는 흐름을 가리킨다. 챌린지 춤, 유행하는 효과음, 같은 틀에 말만 바꿔 넣는 자막 영상이 모두 해당한다.</aside>
 
@@ -161,7 +161,7 @@ Boeker와 Urman은 2022년 감사 연구에서 접속 언어와 위치, 팔로�
 
 Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖의 발견을 함께 엮은 데 있다고 보았다.[^25] 피드가 이용자가 좋아할 것을 맞히면서 가끔 빗나가게 한다는 말이다. 필자의 해석으로는 이 빗나감이 밈의 입구가 된다. 이용자는 찾아본 적 없는 영상을 우연히 만나고, 그 영상의 형식을 따라 하는 쪽으로 넘어갈 수 있다.
 
-피드가 이용자의 선택을 거의 대신한다는 사실은 정치 콘텐츠에서 드러났다. Ibrahim 등은 2026년 『네이처(Nature)』 논문에서 2024년 미국 대선 기간 27주 동안 민주당 또는 공화당 영상을 먼저 본 가짜 계정으로 323번의 감사 실험을 하고 28만 건이 넘는 추천을 모았다. 공화당 쪽으로 시작한 계정은 같은 쪽 콘텐츠를 민주당 쪽 계정보다 약 11.5% 더 받았고, 민주당 쪽 계정은 상대 당 쪽 콘텐츠에 약 7.5% 더 노출되었다.[^12] 연구진은 '포유' 피드가 거의 전적으로 알고리즘 추천으로 채워져 이용자가 개입할 여지가 좁다는 점에서 틱톡을 실험 대상으로 골랐다. 밈 같은 정치 밖의 콘텐츠도 같은 추천 구조를 지난다.
+피드가 이용자의 선택을 거의 대신한다는 사실은 정치 콘텐츠에서 드러났다. Ibrahim 등은 2026년 『네이처(Nature)』 논문에서 2024년 미국 대선 기간 27주 동안 틱톡에서 민주당 또는 공화당 영상을 먼저 본 가짜 계정으로 323번의 감사 실험을 하고 28만 건이 넘는 추천을 모았다. 공화당 쪽으로 시작한 계정은 같은 쪽 콘텐츠를 민주당 쪽 계정보다 약 11.5% 더 받았고, 민주당 쪽 계정은 상대 당 쪽 콘텐츠에 약 7.5% 더 노출되었다.[^12] 연구진은 '포유' 피드가 거의 전적으로 알고리즘 추천으로 채워져 이용자가 개입할 여지가 좁다는 점에서 틱톡을 실험 대상으로 골랐다. 밈 같은 정치 밖의 콘텐츠도 같은 추천 구조를 지난다.
 
 ### 2. 모방을 쉽게 만드는 설계
 
@@ -581,7 +581,7 @@ In a 2022 audit, Maximilian Boeker and Aleksandra Urman showed that the access l
 
 Julia Salles argued in 2025 that TikTok's success lies in joining predictive accuracy with serendipitous discovery.[^25] A feed guesses what a user will like and misses on purpose now and then. In my reading, the miss is an entry point for memes. Users meet a video they never looked for and may move on to copying its form.
 
-How far the feed stands in for the user's choice showed up in political content. In a 2026 paper in *Nature*, Hazem Ibrahim and colleagues ran 323 audit experiments with fake accounts that first watched Democratic or Republican videos during 27 weeks of the 2024 US campaign and gathered more than 280,000 recommendations. Accounts seeded with Republican content received about 11.5% more co-partisan content than Democratic-seeded accounts, and Democratic-seeded accounts saw about 7.5% more cross-partisan content.[^12] The authors chose TikTok because its For You feed is filled almost entirely by algorithmic recommendation, leaving users little room to intervene. Non-political content such as memes passes through the same recommender.
+How far the feed stands in for the user's choice showed up in political content. In a 2026 paper in *Nature*, Hazem Ibrahim and colleagues ran 323 audit experiments on TikTok with fake accounts that first watched Democratic or Republican videos during 27 weeks of the 2024 US campaign and gathered more than 280,000 recommendations. Accounts seeded with Republican content received about 11.5% more co-partisan content than Democratic-seeded accounts, and Democratic-seeded accounts saw about 7.5% more cross-partisan content.[^12] The authors chose TikTok because its For You feed is filled almost entirely by algorithmic recommendation, leaving users little room to intervene. Non-political content such as memes passes through the same recommender.
 
 ### 2. Design that makes copying easy
 
