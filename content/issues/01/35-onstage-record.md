@@ -15,8 +15,8 @@ category_en: Special Report
 category: report
 order: 22
 author: 에디터 @yhk
-summary_ko: 온스테이지가 문을 닫은 지 3년이 지났지만 13년 동안 몇 회가 언제 올라갔는지 한 장에 모은 표가 없었다. 이 기록은 공식 유튜브 채널의 영상 제목을 정리한 위키백과 목록 783건을 연도별로 세고, 2020년과 2023년 보도의 팀 수와 영상 수에 맞춰 본다. 정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개 사이로 올라갔고, 채널 게시일은 2021년 이후 영상 303개 중 296개가 목요일이다. 번호 있는 본편은 2018년 8월 1일의 394회로 끝나고 8월 9일부터 원테이크 2.0이 이어졌으며, 2023년에는 3월 30일 이후 69일 동안 정규 회차가 목록에 없다가 6월 7일에 번호 없이 재개되어 11월 16일 페퍼톤스까지 24팀이 올랐다. 이름을 겹치지 않게 세면 정규 회차는 636개로 보도의 650여 팀과 가깝지만 2020년 9월 기준 488개는 540여 팀에 못 미치고, 어느 기준도 두 시점에 함께 맞지 않는다. 채널 제목과 맞춰 본 번호는 본편 394회 중 382개다. 게시일은 원래 공개일과 다르고, 장르는 자료에 항목이 없어 집계하지 않았다. 끝으로 향후 전망과 함께 제작사, 지원기관, 창작자에게 각각 제언을 붙였다.
-summary_en: Three years after Onstage closed, no single table showed how many episodes went up in each of its thirteen years. This record counts the 783 rows of a Korean Wikipedia list, compiled from the titles of videos on the official YouTube channel, year by year, and sets the result against the act and video counts in press reports of 2020 and 2023. In the eleven years other than 2018 and 2023, regular episodes numbered between 47 and 57, and the channel's own posting date is a Thursday for 296 of 303 videos since 2021. The numbered main series ended with episode 394 on 1 August 2018, and a one-take format, Onstage 2.0, began on 9 August. In 2023 the list has no regular episode for 69 days after 30 March, and unnumbered episodes resume on 7 June and run to Peppertones on 16 November, 24 acts in all. Counting names without repeats gives 636 regular entries, close to the press figure of 650-plus, yet 488 for September 2020 falls short of 540-plus, and no counting rule fits both dates. Episode numbers checked against channel titles cover 382 of the main series' 394. Posting dates differ from original release dates, and genre has no field in the sources, so it was not tallied. The record closes with an outlook and recommendations for producers, funders and artists.
+summary_ko: 온스테이지가 문을 닫은 지 3년이 지났지만 13년 동안 몇 회가 언제 올라갔는지 한 장에 모은 표가 없었다. 이 기록은 공식 유튜브 채널의 영상 제목을 정리한 공개 목록 783건을 연도별로 세고, 2020년과 2023년 보도의 팀 수와 영상 수에 맞춰 본다. 정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개 사이로 올라갔고, 채널 게시일은 2021년 이후 영상 303개 중 296개가 목요일이다. 번호 있는 본편은 2018년 8월 1일의 394회로 끝나고 8월 9일부터 원테이크 2.0이 이어졌으며, 2023년에는 3월 30일 이후 69일 동안 정규 회차가 목록에 없다가 6월 7일에 번호 없이 재개되어 11월 16일 페퍼톤스까지 24팀이 올랐다. 이름을 겹치지 않게 세면 정규 회차는 636개로 보도의 650여 팀과 가깝지만 2020년 9월 기준 488개는 540여 팀에 못 미치고, 어느 기준도 두 시점에 함께 맞지 않는다. 채널 제목과 맞춰 본 번호는 본편 394회 중 382개다. 게시일은 원래 공개일과 다르고, 장르는 자료에 항목이 없어 집계하지 않았다. 끝으로 향후 전망과 함께 제작사, 지원기관, 창작자에게 각각 제언을 붙였다.
+summary_en: Three years after Onstage closed, no single table showed how many episodes went up in each of its thirteen years. This record counts the 783 rows of a public list, compiled from the titles of videos on the official YouTube channel, year by year, and sets the result against the act and video counts in press reports of 2020 and 2023. In the eleven years other than 2018 and 2023, regular episodes numbered between 47 and 57, and the channel's own posting date is a Thursday for 296 of 303 videos since 2021. The numbered main series ended with episode 394 on 1 August 2018, and a one-take format, Onstage 2.0, began on 9 August. In 2023 the list has no regular episode for 69 days after 30 March, and unnumbered episodes resume on 7 June and run to Peppertones on 16 November, 24 acts in all. Counting names without repeats gives 636 regular entries, close to the press figure of 650-plus, yet 488 for September 2020 falls short of 540-plus, and no counting rule fits both dates. Episode numbers checked against channel titles cover 382 of the main series' 394. Posting dates differ from original release dates, and genre has no field in the sources, so it was not tallied. The record closes with an outlook and recommendations for producers, funders and artists.
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 연표 / timeline / 年表 / chronologie / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 아카이브 / archive / アーカイブ / archive / 유튜브 / YouTube / ユーチューブ / YouTube
 date: 2026-12-12
 ---
@@ -85,7 +85,7 @@ date: 2026-12-12
 <div class="br"><span class="bl">2022</span><span class="bt"><i style="width:78.3%" title="47"></i></span><b>47</b></div>
 <div class="br hi"><span class="bl">2023</span><span class="bt"><i style="width:61.7%" title="37"></i></span><b>37</b></div>
 </div>
-<p class="src">자료: 위키백과 「온스테이지 출연 음악가 목록」을 필자가 연도별로 센 값.[^1] 막대 길이는 60을 끝으로 한다. 강조한 막대는 시리즈가 바뀌거나 공백이 낀 2018년과 2023년이다.</p>
+<p class="src">자료: 공식 채널 영상 제목을 정리한 공개 목록을 필자가 연도별로 센 값.[^1] 막대 길이는 60을 끝으로 한다. 강조한 막대는 시리즈가 바뀌거나 공백이 낀 2018년과 2023년이다.</p>
 </figure>
 
 2018년과 2023년을 뺀 열한 해는 47개에서 57개 사이에 있다. 일 년이 52주니 주 1회와 맞는다. 2014년과 2017년은 정확히 52개다. 2011년의 57개에는 앞서 말한 사정이 섞여 있다. 처음 여섯 회가 1월 2일과 3일 이틀에 올라갔고, 2010년 11~12월에 네이버에서 나간 회차가 몇 개인지는 목록에 없다.
@@ -115,7 +115,7 @@ date: 2026-12-12
 | 2023 | – | 13 | 24 | 37 | 5 | 42 |
 | 합계 | 384 | 236 | 24 | 644 | 139 | 783 |
 
-<p class="src">자료: 위키백과 「온스테이지 출연 음악가 목록」을 필자가 연도별로 센 값.[^1] –는 그 해에 해당 시리즈의 건이 없다는 뜻이다. '정규 외'는 플러스, 라이브, 그 밖의 기획, 회차 미상 가운데 정규에 넣지 않은 3건이다.</p>
+<p class="src">자료: 공식 채널 영상 제목을 정리한 공개 목록을 필자가 연도별로 센 값.[^1] –는 그 해에 해당 시리즈의 건이 없다는 뜻이다. '정규 외'는 플러스, 라이브, 그 밖의 기획, 회차 미상 가운데 정규에 넣지 않은 3건이다.</p>
 
 2018년 정규 회차는 38개다. 1월부터 8월 1일까지 본편이 23개이고 같은 기간 온스테이지 라이브가 21건 올라갔다. 8월 이후에는 2.0이 15건, 그 밖의 기획이 20건이다. 정규 회차가 줄어든 이유는 목록에서 알 수 없다. 2023년의 37개에는 3월 30일부터 6월 7일까지의 공백이 들어 있다.
 
@@ -142,7 +142,7 @@ date: 2026-12-12
 <div class="br"><span class="bl">2022</span><span class="bt"><i style="width:40.0%" title="18"></i></span><b>18</b></div>
 <div class="br"><span class="bl">2023</span><span class="bt"><i style="width:11.1%" title="5"></i></span><b>5</b></div>
 </div>
-<p class="src">자료: 위키백과 「온스테이지 출연 음악가 목록」을 필자가 연도별로 센 값.[^1] 막대 길이는 45를 끝으로 한다. 강조한 막대는 2017년과 2018년이다.</p>
+<p class="src">자료: 공식 채널 영상 제목을 정리한 공개 목록을 필자가 연도별로 센 값.[^1] 막대 길이는 45를 끝으로 한다. 강조한 막대는 2017년과 2018년이다.</p>
 </figure>
 
 그림 2에서 눈에 띄는 해는 2017년과 2018년이다. 두 해에 정규 바깥의 회차이 30개와 42개로 몰렸고, 2018년에는 정규 회차(38)보다 많다. 2.0으로 바뀌던 때와 겹친다. 2022년의 18건은 라이브 8건(8월과 12월)과 기획 10건(1~2월과 11~12월)이다.[^1] 2021년에는 클럽 온에어 한 건뿐이다.
@@ -169,7 +169,7 @@ date: 2026-12-12
 <div class="br"><span class="bl">정규+플러스</span><span class="bt"><i style="width:90.4%" title="678"></i></span><b>678</b></div>
 <div class="br"><span class="bl">정규+플러스+라이브</span><span class="bt"><i style="width:94.1%" title="706"></i></span><b>706</b></div>
 </div>
-<p class="src">자료: 비즈니스코리아(2020.9.24), 뉴시스(2023.11.16), 위키백과 목록. 목록 쪽은 필자가 이름 기준으로 센 값이다.[^4][^2][^1] '여'가 붙은 보도 숫자는 대략의 값이다. 막대 길이는 750을 끝으로 한다. 강조한 막대가 보도 숫자다.</p>
+<p class="src">자료: 비즈니스코리아(2020.9.24), 뉴시스(2023.11.16), 공개 목록. 목록 쪽은 필자가 이름 기준으로 센 값이다.[^4][^2][^1] '여'가 붙은 보도 숫자는 대략의 값이다. 막대 길이는 750을 끝으로 한다. 강조한 막대가 보도 숫자다.</p>
 </figure>
 
 정규 회차만 세면 2020년 9월은 488개로 540에 52개 모자라고, 2023년 11월은 636개로 650에 14개 모자란다. 플러스를 더하면 2020년은 531개로 9개 모자라지만 2023년은 678개로 28개 넘는다. 라이브까지 더하면 두 시점 모두 보도를 넘는다. 두 시점에 같은 기준이 맞지 않는다는 뜻이다. 공개된 자료에는 재단의 집계 기준이 없다.
@@ -199,7 +199,7 @@ date: 2026-12-12
 | 조회수 | 채널 4억 1,663만 회(2026.12.12)[^3]. 2020.9 보도 2억 회 넘음[^4] | 영상별 조회수 합산 기준 |
 | 기획위원 | 기획위원 22명 중 21명이 종료 설문에 응답. 매달 위원 전원 일치로 팀을 골랐다고 보도[^2]. 2020년 보도는 18명[^4] | 위원 선정 기준과 교체 시기 |
 
-<p class="src">자료: 공식 채널(영상 탭, 소개 페이지), 위키백과 목록, 비즈니스코리아(2020.9.24), 데일리안(2023.10.17), 뉴시스(2023.11.16).</p>
+<p class="src">자료: 공식 채널(영상 탭, 소개 페이지), 공개 목록, 비즈니스코리아(2020.9.24), 데일리안(2023.10.17), 뉴시스(2023.11.16).</p>
 
 ## Ⅶ. 향후 전망과 제언
 
@@ -250,7 +250,7 @@ date: 2026-12-12
 
 The last Onstage video went up on 16 November 2023: Peppertones.[^1] The service ended that day. The Naver Cultural Foundation (the foundation below) said it had presented more than 650 acts over thirteen years, with more than 2,700 videos.[^2] Press reports repeat those two figures, but no table showed how many episodes went up each year or which year brought a new series. This record builds one from public material.
 
-It rests on two sources. The first is the Videos tab of the official YouTube channel, which on 12 December 2026 held 2,690 videos, each titled with an episode number and an act.[^3] The second is a Korean Wikipedia list of performers, compiled from those titles, with a YouTube posting date on every row and 783 rows across six tables (main series, 2.0, Plus, Live, other specials, and unknown number).[^1] A row stands for one episode, meaning one act or one special, so its unit differs from a video. Yearly counts come from the list, and numbers and video counts were checked against the channel's titles.
+It rests on two sources. The first is the Videos tab of the official YouTube channel, which on 12 December 2026 held 2,690 videos, each titled with an episode number and an act.[^3] The second is a public list of performers, compiled from those titles, with a YouTube posting date on every row and 783 rows across six tables (main series, 2.0, Plus, Live, other specials, and unknown number).[^1] A row stands for one episode, meaning one act or one special, so its unit differs from a video. Yearly counts come from the list, and numbers and video counts were checked against the channel's titles.
 
 Posting dates are not original release dates. Episode 1, La Ventana, went up on Naver on 18 November 2010 and reached YouTube on 2 January 2011.[^1] The channel itself was created on 2 January 2011,[^3] so everything released in 2010 falls into 2011 here. Every yearly count uses the posting date. List dates often run a day behind the channel's own posting date (UTC): of 64 2.0 rows since September 2021 that match channel titles, 54 differ by one day and 10 agree. No row changes year.
 
@@ -306,7 +306,7 @@ Figure 1 adds the numbered main series, 2.0 and the unnumbered regular episodes.
 <div class="br"><span class="bl">2022</span><span class="bt"><i style="width:78.3%" title="47"></i></span><b>47</b></div>
 <div class="br hi"><span class="bl">2023</span><span class="bt"><i style="width:61.7%" title="37"></i></span><b>37</b></div>
 </div>
-<p class="src">Source: author's yearly count of the Korean Wikipedia list.[^1] Bars end at 60. The highlighted bars are 2018 and 2023, when a series changed or a gap fell in the year.</p>
+<p class="src">Source: author's yearly count of a public list compiled from official channel titles.[^1] Bars end at 60. The highlighted bars are 2018 and 2023, when a series changed or a gap fell in the year.</p>
 </figure>
 
 The eleven years other than 2018 and 2023 fall between 47 and 57. A year has 52 weeks, so that fits one episode a week. 2014 and 2017 hit 52 exactly. The 57 of 2011 includes the effect described above: the first six episodes were posted on 2 and 3 January, and the list does not say how many episodes aired on Naver in November and December 2010.
@@ -336,7 +336,7 @@ Table 2 splits the same counts by series.
 | 2023 | – | 13 | 24 | 37 | 5 | 42 |
 | Total | 384 | 236 | 24 | 644 | 139 | 783 |
 
-<p class="src">Source: author's yearly count of the Korean Wikipedia list.[^1] A dash means no rows for that series in that year. "Other" covers Plus, Live, other specials, and the three unnumbered rows not counted as regular.</p>
+<p class="src">Source: author's yearly count of a public list compiled from official channel titles.[^1] A dash means no rows for that series in that year. "Other" covers Plus, Live, other specials, and the three unnumbered rows not counted as regular.</p>
 
 Regular episodes number 38 in 2018: 23 of the main series up to 1 August, and 15 of 2.0 after it. Onstage Live added 21 rows between January and July, and other specials added 20 from August on. The list gives no reason for the lower count. The 37 of 2023 contain the gap from 30 March to 7 June.
 
@@ -363,7 +363,7 @@ Three more series sit in the list. Onstage Plus has 44 rows from 19 December 201
 <div class="br"><span class="bl">2022</span><span class="bt"><i style="width:40.0%" title="18"></i></span><b>18</b></div>
 <div class="br"><span class="bl">2023</span><span class="bt"><i style="width:11.1%" title="5"></i></span><b>5</b></div>
 </div>
-<p class="src">Source: author's yearly count of the Korean Wikipedia list.[^1] Bars end at 45. The highlighted bars are 2017 and 2018.</p>
+<p class="src">Source: author's yearly count of a public list compiled from official channel titles.[^1] Bars end at 45. The highlighted bars are 2017 and 2018.</p>
 </figure>
 
 The peaks are 2017 and 2018, with 30 and 42 rows. In 2018 that outweighs the 38 regular episodes, and the year overlaps the switch to 2.0. The 18 rows of 2022 are 8 Live rows (August and December) and 10 specials (January to February, November to December).[^1] In 2021 there is one row, Club On Air.
@@ -390,7 +390,7 @@ The foundation gave 540-plus acts in September 2020 and 650-plus in November 202
 <div class="br"><span class="bl">Reg.+Plus</span><span class="bt"><i style="width:90.4%" title="678"></i></span><b>678</b></div>
 <div class="br"><span class="bl">Reg.+Plus+Live</span><span class="bt"><i style="width:94.1%" title="706"></i></span><b>706</b></div>
 </div>
-<p class="src">Source: Businesskorea (24 Sep 2020), Newsis (16 Nov 2023), Korean Wikipedia list. List figures are the author's count by name.[^4][^2][^1] Press figures marked "plus" are approximate. Bars end at 750. The highlighted bars are the press figures.</p>
+<p class="src">Source: Businesskorea (24 Sep 2020), Newsis (16 Nov 2023), public list. List figures are the author's count by name.[^4][^2][^1] Press figures marked "plus" are approximate. Bars end at 750. The highlighted bars are the press figures.</p>
 </figure>
 
 Regular episodes alone give 488 in September 2020, 52 short of 540, and 636 in November 2023, 14 short of 650. Adding Plus gives 531 for 2020, 9 short, and 678 for 2023, 28 over. Adding Live puts both dates above the press. The same rule does not fit both dates, and the published material gives no counting rule.
@@ -420,7 +420,7 @@ Genre and region show only in part. Video descriptions are performer biographies
 | Views | Channel 416.63 million (12 Dec 2026);[^3] 2020 press: over 200 million[^4] | The counting basis of the two figures |
 | Planning panel | 22 members, 21 answered the closing survey; acts picked monthly by unanimous vote of the panel, per the report;[^2] 18 members in the 2020 report[^4] | Selection criteria and terms |
 
-<p class="src">Source: the official channel (Videos tab, About page), the Korean Wikipedia list, Businesskorea (24 Sep 2020), Dailian (17 Oct 2023), Newsis (16 Nov 2023).</p>
+<p class="src">Source: the official channel (Videos tab, About page), the public list, Businesskorea (24 Sep 2020), Dailian (17 Oct 2023), Newsis (16 Nov 2023).</p>
 
 ## VII. Outlook and Recommendations
 
