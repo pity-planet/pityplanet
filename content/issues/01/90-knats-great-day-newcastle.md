@@ -183,6 +183,12 @@ date: 2026-12-12
 
 > [질문] 앨범은 뉴캐슬을 어떻게 담았는가?
 
+<figure class="plate" id="ph1">
+<img src="img/90-newcastle.jpg" data-print="photo/issue01/print/90-newcastle_print_gray.jpg" alt="타인강 위로 여러 다리가 겹쳐 보이는 뉴캐슬 강변" loading="lazy">
+<figcaption><b>사진 1</b> 타인강의 다리들과 뉴캐슬 강변. 2008년 9월.</figcaption>
+<p class="src">사진: Wilka Hudson, 2008년 9월 4일. 출처: Wikimedia Commons. CC BY 2.0. 인쇄판은 흑백으로 처리했다.</p>
+</figure>
+
 앨범은 뉴캐슬의 구체적인 장소와 사물로 가득하다. 뉴캐슬 유나이티드의 구단 매체에 실린 인터뷰는 이 앨범이 구단과 탄광, 스토티(stottie)라 불리는 빵, 빅 마켓을 언급한다고 적었다.[^12] 우드워드는 세인트 제임스 파크 근처에서 자랐고, 밴드는 구단의 새 아디다스 오리지널스 제품군의 모델로 서기도 했다.[^12] 앨범 제목과 표지, 첫 곡의 낭독과 마지막 곡의 광부 노래는 모두 같은 도시를 가리키지만, 지역을 칭송하는 방식은 한결같지 않다. 〈Bigg Market Scrappa〉와 〈Never Gonna Be A Boxer〉는 이 도시의 폭력과 남성성을 다루고, 〈Carpet Doctor〉는 출소 이후의 삶을 다룬다.[^6][^7][^33]
 
 지역 음악계에 관한 멤버들의 말은 신중하다. 킬즈비는 자신이 운이 좋았다고 하면서 예술 부문이 천천히 깎여 나가고 있다고 말했고, 머큐리 프라이즈 후보가 사업에는 도움이 되어도 풀뿌리 음악계에는 실제로 도움이 되지 않는다고 했다.[^15] 엘레치는 다음 작업에서는 아직 가 보지 않은 영역으로 얼마나 멀리 갈 수 있는지 보겠다고 했다.[^15] 앨범은 미국 SXSW 데뷔 직후에 나왔고, 팀은 첫 단독 투어와 영국 밖 공연을 이 시기에 처음 했다.[^1][^15]
@@ -436,6 +442,12 @@ Bigg Market Scrappa is short yet the most-cited pick. Clash and Far Out both nam
 ## City and neighbourhood
 
 > [Question] How does the album hold Newcastle?
+
+<figure class="plate" id="ph1">
+<img src="img/90-newcastle.jpg" data-print="photo/issue01/print/90-newcastle_print_gray.jpg" alt="Newcastle quayside with several bridges over the River Tyne" loading="lazy">
+<figcaption><b>Photo 1</b> The bridges over the River Tyne and the Newcastle quayside, September 2008.</figcaption>
+<p class="src">Photo: Wilka Hudson, 4 September 2008. Source: Wikimedia Commons. CC BY 2.0. The print edition is converted to black and white.</p>
+</figure>
 
 The album is full of specific Newcastle places and things. An interview on Newcastle United's club site says the record refers to the club, the coal mines, the bread known as the stottie, and the Bigg Market.[^12] Woodward grew up near St James' Park, and the band also modelled the club's new adidas Originals range.[^12] The title and cover, the recitation on the first track and the miners' song on the last all point to the same city, but the way the region is praised is not uniform. Bigg Market Scrappa and Never Gonna Be A Boxer deal with the city's violence and masculinity, and Carpet Doctor with life after prison.[^6][^7][^33]
 
