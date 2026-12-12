@@ -723,6 +723,12 @@ date: 2026-12-12
 
 > [질문] 2026~2028년에 끝나는 30개 계획의 후속은 어떤 순서로, 어떤 쟁점 위에서 나올 것인가?
 
+<figure class="plate" id="ph2">
+<img src="img/85-hangul-sculpture.jpg" data-print="photo/issue01/print/85-hangul-sculpture_print_gray.jpg" alt="한글 자모를 쌓아 올린 타일 조형물이 가로수와 건물 사이에 서 있다" loading="lazy">
+<figcaption><b>사진 2</b> 글자를 쌓아 올린 조형물. 2025년 7월.</figcaption>
+<p class="src">사진: @yhk, 2025년 7월 28일.</p>
+</figure>
+
 지금까지 본 집행의 편차와 평가의 공백, 발표 시점의 지각은 후속 계획이 안고 갈 조건이다. 이를 바탕으로 이미 움직이는 후속 계획과 변수, 시나리오를 차례로 적는다.
 
 ### 1. 이미 움직이는 후속 계획
@@ -1958,6 +1964,12 @@ Gathering the cases, delivery management in Gwangju and Jeonnam falls in three l
 ## VIII. What Comes Next for the Thirty
 
 > [Question] In what order, and on what issues, will successors to the thirty plans ending in 2026–2028 appear?
+
+<figure class="plate" id="ph2">
+<img src="img/85-hangul-sculpture.jpg" data-print="photo/issue01/print/85-hangul-sculpture_print_gray.jpg" alt="A tiled sculpture of stacked Hangul letters standing between trees and buildings" loading="lazy">
+<figcaption><b>Photo 2</b> A sculpture of stacked letters, July 2025.</figcaption>
+<p class="src">Photo: @yhk, 28 July 2025.</p>
+</figure>
 
 The spread in execution, the gaps in evaluation and the late announcements seen so far are the conditions successors inherit. On that basis we describe the successors already moving, the variables and the scenarios.
 
