@@ -196,7 +196,7 @@ date: 2026-12-12
 
 ### 1. 팬이 모이는 곳의 변천
 
-팬 활동이 포털 카페에서 시작되었다는 점은 앞서 본 2009년의 다음 카페 개편이 팬 카페를 따로 주제로 둔 데서 드러난다.[^36] 그 뒤 회사가 만든 전용 앱이 차례로 들어섰다. 하이브의 위버스는 2019년 방탄소년단과 투모로우바이투게더를 포함한 세 팀으로 시작했다. 디어유의 버블은 2020년에 문을 열어 아티스트와 1대1로 대화하는 기능을 앞세웠다. 2023년 1월 보도에서 위버스의 가입자는 약 5,300만 명, 아티스트 커뮤니티는 78개였고, 버블은 67개 기획사의 125팀, 아티스트 372명과 계약했다.[^26] 브이라이브는 2022년 12월 31일 서비스를 마쳤고 콘텐츠가 위버스로 옮겨 갔으며, 엔씨소프트의 유니버스는 성장이 더뎌 디어유에 아티스트를 넘기고 문을 닫았다.[^26] 삼파전이 양강 구도로 좁혀졌다는 것이 당시 기사의 제목이었다.[^26]
+팬 활동이 포털 카페에서 시작되었다는 점은 앞서 본 2009년의 다음 카페 개편이 팬 카페를 따로 주제로 둔 데서 드러난다.[^36] 그 뒤 회사가 만든 전용 앱이 차례로 들어섰다. 하이브의 위버스는 2019년 방탄소년단과 투모로우바이투게더를 포함한 세 팀으로 시작했다. 디어유의 버블은 2020년에 문을 열어 아티스트와 1대1로 대화하는 기능을 앞세웠다. 2023년 1월 보도에서 위버스의 가입자는 약 5,300만 명, 아티스트 커뮤니티는 78개였고, 버블은 67개 기획사의 125팀, 아티스트 372명과 계약했다.[^26] 브이라이브와 유니버스가 문을 닫으면서 삼파전은 양강 구도로 좁혀졌다고 당시 기사는 전했다(Ⅳ장).[^26]
 
 그 뒤 구도는 다시 넓어졌다. 카카오엔터테인먼트가 2025년 3월 25일 문을 연 베리즈는 서비스를 지식재산마다 골라 구성하는 모듈형으로 설계되었고, 가수뿐 아니라 웹툰, 드라마, 영화, 뮤지컬의 팬도 대상으로 삼는다.[^40] 머니투데이는 2026년 2월 위버스, 베리즈에 더해 비마이프렌즈의 비스테이지(Bstage)와 CJ ENM의 엠넷 플러스가 도전하는 4파전을 예상했다.[^28]
 
@@ -307,7 +307,7 @@ date: 2026-12-12
 
 카카오톡 개편은 인공지능 서비스 카나나와 챗지피티(ChatGPT)를 앱에 들이고 숏폼을 담는 새 탭을 붙이는 일과 함께 이루어졌다.[^5] 항의 끝에 카카오는 12월 16일 친구 목록을 기본 화면으로 돌리고 피드형 소식 탭은 선택 사항으로 남겼다.[^6] 2025년 1월부터 11월까지 카카오톡의 월간 이용자는 줄지 않았다.[^4] 앞으로 메신저 첫 화면에 무엇을 둘지를 놓고 운영 주체가 이용자의 반응을 계속 살피게 될 것이다.
 
-## Ⅷ. 이동의 규칙성
+## Ⅷ. 이웃을 따라 번지고 기록에 붙들리는 이동
 
 앞의 연구와 사례를 한데 놓으면 여섯 가지가 반복해서 보인다.
 
@@ -319,7 +319,7 @@ date: 2026-12-12
 
 넷째, 항의가 먼저이고 항의가 막힐 때 이동이 일어난다. 레딧은 항의를 받아들이지 않았고,[^29] 마인크래프트 위키의 편집자들은 투표로 떠났으며,[^30] 카카오는 항의를 받아들여 개편을 되돌렸다.[^6] 카카오톡이 이탈 대신 항의를 맞은 데는 네트워크 효과와 전환 비용이 큰 메신저라는 조건이 있었다고 읽힌다.
 
-다섯째, 쫓아내도 문제는 사라지지 않는다. 레딧이 두 서브레딧을 닫았을 때 남은 이용자의 혐오 표현은 줄었지만,[^19] 쫓겨난 이들이 세운 사이트에서는 한 곳의 독성 지표가 올랐다.[^20] 한국에서는 디시인사이드의 갤러리를 닫으면 이용자가 다른 커뮤니티로 옮겨 가는 풍선효과가 우려되었고,[^23] 방송통신심의위원회는 이용자가 머무는 텔레그램과 협력해 게시물을 지우는 길을 택했다.[^24]
+다섯째, 쫓아내도 문제는 사라지지 않는다.[^19][^20] 한국에서는 디시인사이드의 갤러리를 닫으면 이용자가 다른 커뮤니티로 옮겨 가는 풍선효과가 우려되었고,[^23] 방송통신심의위원회는 이용자가 머무는 텔레그램과 협력해 게시물을 지우는 길을 택했다.[^24]
 
 여섯째, 팬덤에서는 이동의 결정권이 회사에 있다. 광야클럽, 유니버스, 브이라이브의 이동은 회사가 날짜를 정했다.[^27][^26] 회사가 지은 플랫폼에서는 팬의 진정성이 구매력이라는 수치로 읽힌다는 연구도 있다.[^44]
 
@@ -340,19 +340,19 @@ date: 2026-12-12
 
 ## Ⅸ. 전망
 
-### 1. 병행 이용은 상태가 된다
+### 1. 엑스는 웹에서, 스레드는 앱에서 앞선 채 간다
 
-엑스는 웹에서, 스레드는 앱에서 앞서는 지금의 모양이 한동안 이어지리라고 본다. 근거는 둘이다. 하나는 브라질 사례에서 이동 확률 증가분의 약 3분의 2가 첫 7일에 몰렸다는 켈 등의 결과다.[^18] 다른 하나는 이주자의 대다수가 옛 곳을 지우지 않는다는 지아 등의 결과다.[^1] 새 플랫폼이 나와도 한꺼번에 비우는 이동은 드물 것이다. 이때 커뮤니티를 운영하는 쪽은 한 곳에서의 공지로는 닿지 않는 이용자를 떠안게 된다. 피슬러와 다임의 응답자들이 말한 파편화가 일상이 되는 것이다.[^13]
+지금의 모양이 한동안 이어지리라고 본다. 근거는 둘이다. 하나는 브라질 사례에서 이동 확률 증가분의 약 3분의 2가 첫 7일에 몰렸다는 켈 등의 결과다.[^18] 다른 하나는 이주자의 대다수가 옛 곳을 지우지 않는다는 지아 등의 결과다.[^1] 새 플랫폼이 나와도 한꺼번에 비우는 이동은 드물 것이다. 이때 커뮤니티를 운영하는 쪽은 한 곳에서의 공지로는 닿지 않는 이용자를 떠안게 된다. 피슬러와 다임의 응답자들이 말한 파편화가 일상이 되는 것이다.[^13]
 
-### 2. 사람임을 증명하는 비용이 이동의 마찰이 된다
+### 2. 디스코드 연령 확인 시행이 첫 시험대다
 
 디스코드의 연령 확인과 디그의 자동 계정 문제는 같은 방향을 가리킨다. 자동화된 계정이 늘수록 플랫폼은 사람임을 증명하라고 요구하게 되고, 그 요구는 이용자가 쓰던 익명성이나 사생활과 부딪친다.[^7][^11] 증명하라는 요구가 강해지면 이용자는 항의하고, 항의가 받아들여지지 않으면 이동한다는 허시먼의 순서가 되풀이될 수 있다. 디스코드가 시행을 미룬 2026년 하반기 이후의 이용자 반응이 첫 시험이다.[^7] 이 부분은 필자의 전망이다.
 
-### 3. 한국어 커뮤니티는 관문과 영상 사이에서 움직인다
+### 3. 포털 뉴스 66.5%, 영상으로 보는 뉴스 30.0%
 
 한국에서는 뉴스로 가는 관문이 포털과 커뮤니티에 몰려 있고, 그 위에서 영상과 숏폼의 비중이 늘고 있다.[^37] 오래된 소셜미디어의 이용자는 줄고 새로운 텍스트 소셜미디어의 이용자는 늘었으므로 서비스의 세대교체가 진행 중일 수 있다.[^4] 이 글은 이를 확정하지 않는다. 다음 해의 이용자 통계와 한국언론진흥재단의 조사가 이 가설을 가를 것이다.
 
-### 4. 팬 플랫폼은 입주 경쟁과 해외 비중으로 움직인다
+### 4. 위버스 접속의 87%는 해외에서 온다
 
 위버스가 한 팀의 활동 주기에 따라 움직이고 베리즈와 비스테이지가 해외 가입자 비중을 앞세우는 지금, 팬 플랫폼의 경쟁은 어느 팀이 어느 집에 입주하느냐로 판가름이 난다.[^8][^28] 에스엠 소속 아티스트가 위버스와 버블을 함께 쓴 것처럼 한 팀이 여러 집에 사는 경우가 늘 수 있다.[^27] 그때 팬의 부담은 구독을 몇 개로 나눠 내느냐가 된다. 입주 비용이 팬에게 전가되는지는 디어유와 위버스컴퍼니의 다음 실적에서 읽을 수 있다.[^41]
 
@@ -605,7 +605,7 @@ Public statistics make it hard to compare how users of individual Korean sites i
 
 ### 1. How the Places Where Fans Gather Changed
 
-That fan activity began in portal cafes shows in the 2009 Daum Cafe redesign discussed above, which gave fan cafes their own theme.[^36] Company-built apps came in one after another. HYBE's Weverse started in 2019 with three acts, including BTS and Tomorrow X Together. Dear U's Bubble opened in 2020 and put one-on-one conversation with an artist up front. In a January 2023 report, Weverse had about 53 million sign-ups and 78 artist communities, and Bubble had contracts with 125 acts from 67 agencies, 372 artists in all.[^26] V LIVE closed on December 31, 2022, and its content moved to Weverse, while NCSOFT's Universe, with slow growth, handed its artists to Dear U and closed.[^26] The headline of the article at the time said a three-way race had narrowed to two strong players.[^26]
+That fan activity began in portal cafes shows in the 2009 Daum Cafe redesign discussed above, which gave fan cafes their own theme.[^36] Company-built apps came in one after another. HYBE's Weverse started in 2019 with three acts, including BTS and Tomorrow X Together. Dear U's Bubble opened in 2020 and put one-on-one conversation with an artist up front. In a January 2023 report, Weverse had about 53 million sign-ups and 78 artist communities, and Bubble had contracts with 125 acts from 67 agencies, 372 artists in all.[^26] With V LIVE and Universe closed, the article of the time said, the three-way race had narrowed to two strong players (Chapter IV).[^26]
 
 The field then widened again. Berriz, which Kakao Entertainment opened on March 25, 2025, is designed in modules assembled for each piece of intellectual property, and it targets fans not only of singers but of webtoons, dramas, films and musicals.[^40] In February 2026 Money Today expected a four-way contest in which Bmyfriends' Bstage and CJ ENM's Mnet Plus would challenge Weverse and Berriz.[^28]
 
@@ -716,7 +716,7 @@ Fan platforms are widening from singers to shows and actors. In its first-annive
 
 The KakaoTalk redesign came together with bringing the AI service Kanana and ChatGPT into the app and adding a new tab for short-form video.[^5] After the protest, on December 16 Kakao returned the friend list to the default screen and left the feed-style News tab as an option.[^6] From January through November 2025, KakaoTalk's monthly users did not fall.[^4] From here on, operators will keep watching how users react to what is put on a messenger's first screen.
 
-## VIII. Regularities of Migration
+## VIII. Moves That Follow Neighbors and Cling to Records
 
 Setting the studies and cases side by side, six things recur.
 
@@ -728,7 +728,7 @@ Third, what holds people is niches and records. Reddit could lose to alternative
 
 Fourth, protest comes first, and a move happens when protest is blocked. Reddit did not accept the protest,[^29] the Minecraft wiki's editors left by vote,[^30] and Kakao accepted the protest and reversed the redesign.[^6] That KakaoTalk met protest instead of departure seems to reflect the conditions of a messenger, where the network effect and the switching cost are large.
 
-Fifth, expelling does not make the problem vanish. When Reddit closed two subreddits, the remaining users' hate speech fell,[^19] but on the site set up by the expelled, one measure of toxicity rose.[^20] In Korea there was concern that closing a DC Inside gallery would send users to other communities in a balloon effect,[^23] and the Korea Communications Standards Commission chose to cooperate with Telegram, where users stay, to delete posts.[^24]
+Fifth, expelling does not make the problem vanish.[^19][^20] In Korea there was concern that closing a DC Inside gallery would send users to other communities in a balloon effect,[^23] and the Korea Communications Standards Commission chose to cooperate with Telegram, where users stay, to delete posts.[^24]
 
 Sixth, in fandoms the decision to move rests with the company. The moves of Gwangya Club, Universe and V LIVE were dated by the companies.[^27][^26] There is also research finding that on company-built platforms a fan's authenticity is read as purchasing power in numbers.[^44]
 
@@ -749,19 +749,19 @@ Table 5 gathers the earlier cases by the four triggers.
 
 ## IX. Outlook
 
-### 1. Multi-homing Becomes a Condition
+### 1. X Ahead on the Web, Threads Ahead in the App
 
-The present shape, with X ahead on the web and Threads ahead in the app, will probably last for a while. There are two grounds. One is the result of Quelle and colleagues that about two thirds of the added chance of moving came in the first seven days in the Brazil case.[^18] The other is the finding of Zia and colleagues that most migrants do not delete the old place.[^1] Even when a new platform appears, a move that empties the old one all at once will be rare. The operators of communities then take on users who cannot be reached by an announcement in one place. The fragmentation Fiesler and Dym's respondents described becomes everyday.[^13]
+The present shape will probably last for a while. There are two grounds. One is the result of Quelle and colleagues that about two thirds of the added chance of moving came in the first seven days in the Brazil case.[^18] The other is the finding of Zia and colleagues that most migrants do not delete the old place.[^1] Even when a new platform appears, a move that empties the old one all at once will be rare. The operators of communities then take on users who cannot be reached by an announcement in one place. The fragmentation Fiesler and Dym's respondents described becomes everyday.[^13]
 
-### 2. The Cost of Proving You Are Human Becomes Friction in Moving
+### 2. Discord's Age Check Is the First Test
 
 Discord's age check and Digg's trouble with automated accounts point the same way. The more automated accounts there are, the more platforms demand proof of being human, and that demand runs into users' anonymity and privacy.[^7][^11] As the demand for proof grows stronger, users protest, and if protest is not accepted they move, in the sequence Hirschman described, and this can repeat. How users react after the second half of 2026, when Discord has postponed the rollout to, will be the first test.[^7] This section is the author's outlook.
 
-### 3. Korean-Language Communities Move Between Gateways and Video
+### 3. Portal News at 66.5%, News by Video at 30.0%
 
 In Korea the gateways to news are concentrated in portals and communities, and on top of them the share of video and short-form is growing.[^37] Users of older social media fell and users of newer text-based social media rose, so a generational turnover of services may be under way.[^4] This study does not settle it. Next year's user statistics and the Korea Press Foundation's survey will decide the hypothesis.
 
-### 4. Fan Platforms Move on Competition for Tenants and Overseas Share
+### 4. 87% of Weverse Visits Come From Abroad
 
 With Weverse moving on one act's activity cycle, and Berriz and Bstage leading with their overseas sign-up share, competition among fan platforms comes down to which act moves into which house.[^8][^28] As SM artists used Weverse and Bubble together, cases of one act living in several houses may grow.[^27] The fan's burden then becomes how many subscriptions to pay in parts. Whether the cost of tenancy is passed to fans can be read in the next results of Dear U and Weverse Company.[^41]
 
