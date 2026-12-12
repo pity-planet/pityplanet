@@ -5,7 +5,7 @@ dek_en: A study of what the end of a weekly live-video programme shows about how
 dek_ko: 영상 유통 창구의 종료와 현장 공연 지원의 이동에 관한 연구
 tag_en: Research report
 tag_ko: 연구보고서
-author: 
+author: 에디터 @yhk
 summary_ko: 네이버 온스테이지는 2010년부터 2023년 11월까지 650여 팀, 2,700여 편의 영상으로 인디 음악을 소개한 창구였다. 이 연구는 종료 뒤 3년 사이 한국 인디 음악이 청중에게 닿는 경로가 어떻게 달라졌는지를 보도와 공공기관 조사 결과를 대조해 살폈다. 음악 이용은 스트리밍과 동영상 쪽에 몰려 있고, 라이브 클럽 등 인디 공연을 본 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔다. 그 사이 지원은 영상에서 공연장 대관료와 출연료, 지역 공연 쪽으로 옮겨 갔다. 다만 온스테이지 시청이 공연 관객으로 이어졌는지를 보여 주는 공개 자료는 찾지 못했고, 인용한 조사 수치는 보도를 거친 것이어서 인과를 단정하지 않는다.
 summary_en: Naver Onstage introduced indie music through more than 650 acts and 2,700 videos between 2010 and November 2023. This study cross-checks press reports and public-body survey results to see how the routes by which Korean indie music reaches listeners changed in the three years since it closed. Music use is concentrated in streaming and video, and the share seeing live clubs and other indie performances fell from 27.5% in 2022 to 15.4% in 2024. Over the same period support moved from video to venue rental, performer fees and regional performance. No public data show whether Onstage viewing led to concert attendance, and the survey figures cited came through press reports, so no causation is claimed.
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
