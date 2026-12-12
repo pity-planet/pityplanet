@@ -1,8 +1,8 @@
 ---
 title_en: Issue 02
 title_ko: 2호
-name_ko: 서비스 종료와 안부; 문 닫고 나서 건네는 인사
-name_en: Service Shutdowns and Check-Ins; A Hello After the Door Closes
+name_ko: 디지털 아카이브 이삿짐; 사라지는 웹
+name_en: Digital Archive Moving Day; The Vanishing Web
 theme_en: After the Window Closed
 theme_ko: 창구가 닫힌 뒤
 date: 2026.12

@@ -1,8 +1,8 @@
 ---
 title_en: Issue 03
 title_ko: 3호
-name_ko: 행정통합과 문패; 법이 바꿔도 대문 이름은 그대로
-name_en: Administrative Merger and the Nameplate; The Gate Keeps Its Name Whatever the Law Says
+name_ko: 장례식; 전략적 시대유감
+name_en: Funeral; Strategic Regret for the Times
 theme_en: Names and Institutions
 theme_ko: 이름과 제도
 date: 2027.01
