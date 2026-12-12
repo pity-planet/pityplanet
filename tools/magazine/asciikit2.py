@@ -539,12 +539,46 @@ def drift():
     return cv.pre('dft')
 
 
+# ------------------------------------------------------------------ 20 archetypes: four diffusion models in 245 days
+def ruler245():
+    cv = Cv(60, 9)
+    pts = [(0, 'LDM', '0'), (114, 'DALL-E 2', '114'), (154, 'Imagen', '154'), (245, 'Stable Diffusion', '245')]
+    x0, x1 = 2, 56
+    cv.put(x0, 4, '+' + '-' * (x1 - x0 - 1) + '+')
+    for d in range(0, 246, 10):
+        cv.put(x0 + round(d / 245 * (x1 - x0)), 5, '|' if d % 50 == 0 else "'")
+    for i, (d, nm, lab) in enumerate(pts):
+        x = x0 + round(d / 245 * (x1 - x0))
+        k = HI if i == 3 else ''
+        for r in range(1 + (i % 2) * 2, 4): cv.put(x, r, '|', k)
+        top = 1 + (i % 2) * 2
+        t = nm
+        cv.put(min(x, 60 - width(t)) if i == 3 else x, top - 1 if top > 0 else 0, t, k)
+        cv.put(x - len(lab) // 2 if x > 2 else x, 6, lab, k)
+    cv.put(0, 8, '일 (잠재 확산 논문 제출일부터)')
+    return cv.pre('r245')
+
+
+# ------------------------------------------------------------------ 00 gwangju names: the signboard that came down
+def signboard():
+    cv = Cv(48, 9)
+    name = '광주광역시'
+    cv.box(0, 0, 48, 9, '', 'sharp')
+    for r in range(5):
+        t = ''.join(c if (i * 7 + r * 3) % 5 >= min(4, r) else '░' for i, c in enumerate(name))
+        if r == 4: t = '░' * len(name)
+        cv.center(1 + r, ' '.join(t), HI if r == 0 else '', 2, 46)
+    cv.center(7, '1995.1.1 ~ 2026.6.30', '', 2, 46)
+    return cv.pre('sgn')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
     'living-without-story': flatday, 'apple-industrial-design': slabs, 'indie-distribution': rig,
     'lee-government-culture-policy': steps, 'ip-state-obsession': chain, 'korean-arts-market': ticket,
     'mz-generation-jeonnam-gwangju': flap, 'streaming-payouts': splitbar, 'venue-year': seats,
+    'archetypes-zeitgeist-ai': ruler245, 'gwangju-names': signboard,
     'grammar-ai-creation': tiles, 'grammar-ai-creation-2': drift, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
@@ -587,6 +621,10 @@ CAP = {
                             '그림: 표 1의 열 가지 예술을 원소 칸처럼 늘어놓았다. 기호는 그림을 위해 붙였다. 제7예술인 영화가 주황이다.'),
     'grammar-ai-creation-2': ('Drawing: a field of identical strokes. One breaks the pattern, then more follow, until the broken stroke is the pattern (section 8.5, a grammar that breaks the rules becomes the rule).',
                               '그림: 같은 획이 늘어선 판. 하나가 어긋나고, 아래로 갈수록 따르는 획이 늘어 마침내 어긋난 획이 판 전체의 모양이 된다. Ⅷ장 5절 「규칙을 어긴 문법이 규칙이 된다」를 그렸다.'),
+    'archetypes-zeitgeist-ai': ('Drawing: four diffusion models on one axis of 245 days, from the latent diffusion paper (day 0) to the public release of Stable Diffusion (day 245).',
+                                '그림: 확산 모델 네 곳을 245일짜리 한 축에 놓았다. 잠재 확산 논문이 0일이고 Stable Diffusion 공개가 245일이다.'),
+    'gwangju-names': ('Drawing: the signboard, its letters going out one row at a time. Gwangju Metropolitan City, 1 Jan 1995 to 30 Jun 2026.',
+                      '그림: 간판의 글자가 줄마다 하나씩 꺼진다. 광주광역시, 1995년 1월 1일부터 2026년 6월 30일까지다.'),
     'ai-era-institutions': ('Drawing: a temple front with ten columns, one for each project of the proposal (2027 to 2030). The pediment carries the three words of chapter V: memory, judgment, meeting.',
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
