@@ -447,7 +447,7 @@ SNC 시리즈에서 피쉬만즈의 이름이 붙은 회차는 2010년 SNC.10 �
 
 서울의 소개글은 일본의 공식 소개문과 다른 범위로 이름을 쓴다. 뮤직카로마의 글은 시부야케이를 보사노바와 프렌치 팝, 소울, 인디 팝, 힙합을 접목한 세련된 소리로 설명하면서, 피쉬만즈를 그 정점으로 소개하고 폴라리스를 그 뒤를 잇는 팀으로 놓는다.[^14] 피쉬만즈 공식 소개문은 같은 소리를 레게와 덥, 록스테디로 부르고 시부야계라는 말은 쓰지 않는다.[^3] 같은 팀이 일본의 공식 소개문과 서울의 소개글에서 다른 이름으로 불린다. 한국어 소개글에서 이 이름은 세련되고 힘을 뺀 일본 인디 팝을 두루 부르는 말로 넓어졌고, 그 안에 피쉬만즈의 레게와 덥이 들어간다.
 
-공중캠프는 다른 장르의 무대이기도 했다. 2016년 1월에는 포스트록 밴드 해일이 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^22] 이 이야기는 이 호의 「한국 포스트록의 계보」에서 이어진다.
+공중캠프는 다른 장르의 무대이기도 했다. 2016년 1월에는 포스트록 밴드 해일이 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^22] 이 이야기는 2호의 「한국 포스트록, 옐로우키친에서 잠비나이까지」에서 이어진다.
 
 그림 5는 이 글에서 확인한 연도를 한 장에 놓은 연표다. 일본 쪽 열은 음반과 팀, 서울 쪽 열은 공중캠프의 행사이고, 폴라리스가 활동을 시작한 2000년에 서울의 모임도 시작했다는 점이 눈에 들어온다.
 
@@ -1007,7 +1007,7 @@ Kuchu-Camp's own introduction page does not use the name. The group began on 12 
 
 Seoul's introductions use the name over a different range than the Japanese official biography does. Music Caroma's piece explains Shibuya-kei as a refined sound grafting bossa nova, French pop, soul, indie pop and hip-hop, and introduces Fishmans as its peak and Polaris as the band that follows.[^14] The Fishmans official biography calls the same sound reggae, dub and rocksteady rather than Shibuya-kei.[^3] The same band is thus called by different names in the Japanese official biography and in the Seoul introduction. In Korean-language introductions the name widened into a general term for refined, relaxed Japanese indie pop, and Fishmans' reggae and dub fit inside it.
 
-Kuchu-Camp was also a stage for other genres. In January 2016 the post-rock band Hail appeared at "Night Cruising" vol. 4, held by Kuchu-Camp.[^22] That story continues in this issue's "The Lineage of Korean Post-Rock."
+Kuchu-Camp was also a stage for other genres. In January 2016 the post-rock band Hail appeared at "Night Cruising" vol. 4, held by Kuchu-Camp.[^22] That story continues in "Korean Post-Rock, from Yellow Kitchen to Jambinai" in Issue 2.
 
 Figure 5 puts the years confirmed in this essay on one sheet. The Japan column holds records and acts and the Seoul column the events of Kuchu-Camp, and it stands out that the group in Seoul began in 2000, the year Polaris began.
 

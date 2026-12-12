@@ -35,7 +35,7 @@ date: 2026-12-12
 
 서비스가 내건 이유는 서로 겹친다. 스포티파이는 재생 수를 부풀리는 부정, 1,000회가 안 되는 곡에 흩어지는 소액, 소음 트랙을 문제로 꼽았다.[^1] 디저는 소음 콘텐츠에 수익을 주지 않고 대량으로 만든 인공지능 소음을 업로드 단계에서 걸러 풀을 지키겠다고 했다.[^3]
 
-한국에서 네이버는 소수 계정의 반복 재생으로 정산금을 가져가는 사재기를 이유로 들었다.[^5] 세 곳 모두 풀을 나누는 기준을 바꿔 풀이 새는 곳을 막으려 했다. 같은 호의 인디 공연 유통 글이 정산을 한 대목으로 다뤘는데, 이 노트는 그 대목을 따로 떼어 더 자세히 읽고자 한다. 순서는 두 가지 계산법의 설명, 프랑스 국립음악센터의 2021년 연구, 학술 연구, 디저와 스포티파이의 기준, 한국의 도입 경과, 작은 음악가에게 닿는 효과다. 근거는 공개된 보고서와 서비스의 공지, 학술 논문, 보도에서 가져왔다.
+한국에서 네이버는 소수 계정의 반복 재생으로 정산금을 가져가는 사재기를 이유로 들었다.[^5] 세 곳 모두 풀을 나누는 기준을 바꿔 풀이 새는 곳을 막으려 했다. 2호의 「온스테이지 이후의 인디 공연 유통」이 정산을 한 대목으로 다뤘는데, 이 노트는 그 대목을 따로 떼어 더 자세히 읽고자 한다. 순서는 두 가지 계산법의 설명, 프랑스 국립음악센터의 2021년 연구, 학술 연구, 디저와 스포티파이의 기준, 한국의 도입 경과, 작은 음악가에게 닿는 효과다. 근거는 공개된 보고서와 서비스의 공지, 학술 논문, 보도에서 가져왔다.
 
 ## 2. 같은 돈을 나누는 두 가지 계산
 
@@ -191,7 +191,7 @@ The three rules look different but answer the same question: whose share is a mo
 
 The reasons the services gave overlap. Spotify named artificial streams, small sums scattered over tracks under 1,000 streams, and noise tracks.[^1] Deezer said it would stop paying on noise content and filter mass-produced AI noise at upload to protect the pool.[^3]
 
-In Korea Naver cited the fraud in which a few accounts' repeated plays take settlement money.[^5] All three tried to change the basis of the division so as to close the places where the pool leaks. The indie live distribution piece in this issue handled payouts in one section, and this note takes that section apart. It first explains the two calculations, then reads a 2021 study by the French national music centre, academic work, the new standards of Deezer and Spotify, and Korea's course. It ends with what these mean for a small act. The sources are public reports, service notices, academic papers and press coverage.
+In Korea Naver cited the fraud in which a few accounts' repeated plays take settlement money.[^5] All three tried to change the basis of the division so as to close the places where the pool leaks. "Indie Live Distribution After Onstage" in Issue 2 handled payouts in one section, and this note takes that section apart. It first explains the two calculations, then reads a 2021 study by the French national music centre, academic work, the new standards of Deezer and Spotify, and Korea's course. It ends with what these mean for a small act. The sources are public reports, service notices, academic papers and press coverage.
 
 ## 2. Two ways to divide the same money
 

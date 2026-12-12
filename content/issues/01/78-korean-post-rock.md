@@ -290,7 +290,7 @@ GBF는 속옷밴드에서 시작한 쌓는 문법을 가장 엄밀하게 밀어�
 
 연재는 이와 별도로 글리터링 블랙니스, 폴(GBF)을 2010년대 한국 포스트록의 가장 앞줄에 둔다. 2010년 EP와 2014년 정규 음반이 모두 『Untitled』이고, 속옷밴드-불싸조-프렌지의 계보를 이은 정석적인 포스트록이라는 평이다.[^14] 노 리스펙트 포 뷰티는 2010년 데뷔해 2012년 정규 1집 『Why Perish』를 냈다.[^12] 2014년과 2015년에는 로만티카(『Revenge』), 루흐(『Escape From Reality』), 아이러닉 휴(『For Melting Steel』), 해오(『Structure』), 썸머 네버 컴즈(『Black Out』), 이사히(『Thanatos』), 포프X포프, 해일(『세계관』)이 음반을 냈고, 필자는 2006년 전후와 2009년 전후, 2014년 전후를 한국 포스트록이 앞으로 나아간 세 번의 때로 꼽는다.[^13]
 
-이 흐름 안에서 해일(Hail)은 2015년 첫 정규작 『세계관』을 냈고, 연재 15회가 이 음반을 다룬다.[^13] 해일은 2016년 1월 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^18] 공중캠프는 이 호의 「시부야계의 가장자리, 피쉬만즈와 폴라리스」가 다루는 피쉬만즈의 팬 모임이어서, 한 공간이 서로 다른 장르의 청취자를 모은 사례가 된다.
+이 흐름 안에서 해일(Hail)은 2015년 첫 정규작 『세계관』을 냈고, 연재 15회가 이 음반을 다룬다.[^13] 해일은 2016년 1월 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^18] 공중캠프는 1호의 「피쉬만즈와 폴라리스, 시부야계의 가장자리」가 다루는 피쉬만즈의 팬 모임이어서, 한 공간이 서로 다른 장르의 청취자를 모은 사례가 된다.
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
@@ -822,7 +822,7 @@ Na writes that with the start of the 2010s new post-rock bands increased so fast
 
 Separately, the series puts Glittering Blackness, Pole (GBF) at the front of 2010s Korean post-rock. Both the 2010 EP and the 2014 full-length are titled *Untitled*, and the judgment is that it is orthodox post-rock that continues the Underwear Band–Bulssajo–Frenzy line.[^14] No Respect for Beauty debuted in 2010 and released the first full-length *Why Perish* in 2012.[^12] In 2014 and 2015, Romantica (*Revenge*), Ruach (*Escape From Reality*), Ironic Hue (*For Melting Steel*), Haeo (*Structure*), Summer Never Comes (*Black Out*), Isahi (*Thanatos*), Pope X Pope and Hail (*Worldview*) released records, and the author names the years around 2006, 2009 and 2014 as the three times Korean post-rock moved forward.[^13]
 
-Within this flow Hail released the first full-length *Worldview* in 2015, and part fifteen discusses it.[^13] Hail appeared in "Night Cruising" vol. 4, held by Kuchu-Camp in January 2016.[^18] Kuchu-Camp is the fan group of Fishmans, the subject of this issue's "The Edge of Shibuya-kei: Fishmans and Polaris," so a single space becomes a case of gathering listeners of different genres.
+Within this flow Hail released the first full-length *Worldview* in 2015, and part fifteen discusses it.[^13] Hail appeared in "Night Cruising" vol. 4, held by Kuchu-Camp in January 2016.[^18] Kuchu-Camp is the fan group of Fishmans, the subject of "Fishmans and Polaris at the Edge of Shibuya-kei" in Issue 1, so a single space becomes a case of gathering listeners of different genres.
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">

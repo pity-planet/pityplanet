@@ -146,7 +146,7 @@ Anantrasirichai와 Bull의 문헌 검토는 창의 산업의 AI 응용을 콘텐
 
 2024년 예술인 실태조사(2025년 3월 발표)에서 2023년 예술인 1인당 평균 연소득은 1,055만 원이었고 국민 평균 2,554만 원의 41.3%였다. 분야별로 건축은 4,261만 원, 만화는 2,684만 원, 방송·연예는 2,485만 원이었고 음악은 901만 원, 무용 802만 원, 미술 603만 원, 문학 454만 원, 사진 334만 원이었다. 예술 경력 단절의 주된 이유는 수입 부족으로 65.5%였다.[^28][^29]
 
-분야별 소득을 그린 도표는 같은 호의 「한국 문화예술 시장 2025~2026」에 실려 있다.
+분야별 소득을 그린 도표는 2호의 「한국 문화예술 시장 2025~2026」에 실려 있다.
 
 광주 동구의 조사는 같은 문제를 더 가까이서 보인다. 창작 소득이 100만 원 미만인 응답자가 51.1%, 창작 소득이 아예 없는 응답자가 23.4%, 300만 원 이상은 4.6%였다. 응답자의 73.7%가 창작 외의 스트레스를 겪었고 그중 70.3%가 낮은 보수를 이유로 꼽았다. 필요한 지원으로는 지원금 규모 확대가 62.7%로 가장 많았다.[^6] 이 조사는 동구 한 곳의 502명이 대상이다.
 
@@ -188,7 +188,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 기억은 한 지역에서 일어난 일과 만든 것을 남기는 일이다. 공공 기관은 민간 아카이브, 도서관, 국가기록원과 함께 기록을 오래 보관할 책임을 지는 주체다. 광주에는 1980년 5월의 기록과 비엔날레 30년의 기록이 있고 전남에는 시군마다 지방문화원이 모은 지역 자료가 있다. 이 기록은 AI 학습 자료로서 가치가 높아지고 있어, 누가 어떤 조건으로 쓰는지가 곧 기록을 남기는 기관의 일이 된다.
 
-판단은 무엇을 지원하고 무엇을 전시하며 무엇을 오래 두는지 고르는 일이다. 추천 알고리즘은 이용자가 이미 좋아한 것을 더 보여 준다. 기관의 선택은 아직 아무도 좋아하지 않는 것을 고를 수 있다는 점에서 다르다. 같은 호의 「AI 시대의 원형과 시대정신」이 이 쟁점을 따로 다룬다. Doshi와 Hauser의 결과처럼 도구가 결과물을 닮게 만든다면 낯선 것을 고르는 일은 기관의 몫으로 남는다.
+판단은 무엇을 지원하고 무엇을 전시하며 무엇을 오래 두는지 고르는 일이다. 추천 알고리즘은 이용자가 이미 좋아한 것을 더 보여 준다. 기관의 선택은 아직 아무도 좋아하지 않는 것을 고를 수 있다는 점에서 다르다. 1호의 「AI 시대의 원형과 시대정신」이 이 쟁점을 따로 다룬다. Doshi와 Hauser의 결과처럼 도구가 결과물을 닮게 만든다면 낯선 것을 고르는 일은 기관의 몫으로 남는다.
 
 만남은 사람이 사람을 직접 보고 듣는 자리를 여는 일이다. 전시장, 공연장, 마을 문화센터가 그 자리다. 2024년 국민문화예술활동조사에서 직접 관람률은 63.0%로 역대 최고였다. 사람들은 여전히 직접 가서 본다. 다만 대도시와 읍면 사이 격차는 15.5%포인트로 벌어져 만남의 기회가 고르지 않다.
 
@@ -569,7 +569,7 @@ Total stock does not secure access. In a report using the 2025 local culture cen
 
 In the 2024 Artists Survey, released March 2025, the mean annual income of an artist in 2023 was 10.55 million won, or 41.3% of the national mean of 25.54 million. By field, architecture earned 42.61 million, comics 26.84 million and broadcasting and entertainment 24.85 million, while music earned 9.01 million, dance 8.02 million, fine art 6.03 million, literature 4.54 million and photography 3.34 million. Lack of income was the main reason for career breaks at 65.5%.[^27][^28]
 
-A chart of income by field appears in "The Korean Arts Market, 2025–2026" in the same issue.
+A chart of income by field appears in "The Korean Arts Market, 2025–2026" in Issue 2.
 
 The Dong District survey shows the same problem closer up. Respondents with creative income under one million won a month were 51.1%, those with none 23.4%, and those above three million 4.6%. Of respondents, 73.7% reported stress outside the work itself, and 70.3% of those named low pay. The most wanted support was larger grants, at 62.7%.[^6] The survey covers 502 people in one district.
 
@@ -611,7 +611,7 @@ A long list of missions turns an institution into a body that does everything. T
 
 Memory is keeping what happened and what was made in a place. A public institution, alongside private archives, libraries and the national archives, is a body responsible for holding records for a long time. Gwangju has the records of May 1980 and thirty years of the Biennale, and Jeonnam's local culture centers have gathered local materials in each county. Their value as training data is rising, so who may use them, and on what terms, becomes part of the work of the institution that keeps them.
 
-Judgment is choosing what to fund, show and keep for long. A recommendation system shows more of what a user already liked. An institution's choice can pick what nobody likes yet. If tools make results alike, as in the Doshi and Hauser result, picking the unfamiliar stays with institutions. The same issue's "Archetypes and the Zeitgeist in the Age of Generative AI" takes up this question separately.
+Judgment is choosing what to fund, show and keep for long. A recommendation system shows more of what a user already liked. An institution's choice can pick what nobody likes yet. If tools make results alike, as in the Doshi and Hauser result, picking the unfamiliar stays with institutions. "Archetypes and the Zeitgeist in the Age of Generative AI" in Issue 1 takes up this question separately.
 
 Encounter is opening places where people see and hear one another directly. Galleries, halls and neighborhood centers are those places. That direct attendance reached 63.0% in 2024 reads as people still going in person. The widening gap between large cities and townships shows the chance to meet is uneven.
 
