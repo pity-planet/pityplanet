@@ -12,8 +12,9 @@ on:
 permissions:
   contents: write
 
+# 사이트 빌드와 인쇄 PDF 빌드는 같은 그룹이라 동시에 main에 쓰지 않는다. 대기 중인 실행은 최신 하나만 남는다.
 concurrency:
-  group: build-magazine
+  group: main-writes
   cancel-in-progress: false
 
 jobs:
@@ -21,22 +22,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 푸시 시점이 아니라 지금의 최신 main에서 빌드
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install markdown fonttools brotli numpy pillow
       - run: python3 tools/magazine/build.py
-      - name: Build print edition (PDF)
-        continue-on-error: true
-        run: |
-          pip install pypdf playwright
-          playwright install --with-deps chromium
-          python3 tools/magazine/print.py
       - name: Commit generated site
         run: |
           git config user.name "webwobble-build"
           git config user.email "actions@users.noreply.github.com"
-          git add -A index.html issues about 404.html mag .nojekyll print
+          git add -A index.html issues about 404.html mag .nojekyll
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "build: regenerate site from content"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 3; done

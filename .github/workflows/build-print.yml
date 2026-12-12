@@ -1,0 +1,42 @@
+name: build-print
+
+# 인쇄용 PDF(약 10MB)는 빌드 때마다 새 파일로 쌓이므로 글 푸시마다 만들지 않는다.
+# 실행 시점: 수동 실행(Actions 탭 > build-print > Run workflow), print.py 수정 푸시, 매일 03:00(KST).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/magazine/print.py'
+  schedule:
+    - cron: '0 18 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: main-writes
+  cancel-in-progress: false
+
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install markdown fonttools brotli numpy pillow pypdf playwright
+      - run: playwright install --with-deps chromium
+      - run: python3 tools/magazine/print.py
+      - name: Commit PDF
+        run: |
+          git config user.name "webwobble-build"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A print
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "build: regenerate print PDF"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 3; done
+          exit 1
