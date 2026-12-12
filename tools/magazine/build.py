@@ -93,8 +93,27 @@ def shaft_card(num, n, total, heading):
 NOCARD = re.compile(r'^(참고\s*문헌|참고|주석|각주|notes?|references?|bibliography|sources?|출처)$', re.I)
 
 
+UNITS = r'%|퍼센트|원|명|개|년|월|일|배|곳|건|회|위|억|만|천|조|달러|엔|유로|분|초|시간|세|쪽|편|곡|팀|석|km|kg|mm|cm|m|GB|MB|pt|px'
+
+
+def glue(h):
+    """No-break spaces so a number never parts from its unit, and a caption label from its number. Text nodes only."""
+    def fix(t):
+        t = re.sub(r'(\d)[ ]+(' + UNITS + r')(?![A-Za-z가-힣])', '\\1\u00a0\\2', t)
+        t = re.sub(r'(그림|표|제|약|총|전체|상위|하위)[ ]+(\d)', '\\1\u00a0\\2', t)
+        t = re.sub(r'(\d)[ ]+(~|–|-)[ ]+(\d)', '\\1\u00a0\\2\u00a0\\3', t)
+        return t
+    h = re.sub(r'>([^<>]+)<', lambda m: '>' + fix(m.group(1)) + '<', h)
+    # keep the last two words of a paragraph together so the last line is never a lone word
+    def runt(m):
+        body = m.group(2)
+        t = re.sub(r'(\S+)[ ]+(\S{1,8}[.?!」”’)\]]*)(\s*)$', '\\1\u00a0\\2\\3', body) if not re.search(r'<[^>]+>\s*$', body) else body
+        return m.group(1) + t + m.group(3)
+    return re.sub(r'(<(?:p|li)(?: [^>]*)?>)(.*?)(</(?:p|li)>)', runt, h, flags=re.S)
+
+
 def md(text, num):
-    h = markdown.markdown(text, extensions=['sane_lists','tables'])
+    h = glue(markdown.markdown(text, extensions=['sane_lists','tables']))
     # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
     roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
     cnt = [0]

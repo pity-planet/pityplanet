@@ -27,9 +27,15 @@ esc = B.esc
 ROMAN = '\u2160\u2161\u2162\u2163\u2164\u2165\u2166\u2167\u2168\u2169\u216A\u216B'
 
 
+glue = B.glue
+
+
+BREAK_H3 = set()  # headings the lint found stranded at a column end; they get a column break before them
+
+
 def article_chapters(a):
     """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
-    h = markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])
+    h = glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables']))
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
     # images: use the full-resolution original from content/print-originals/<issue>/ when present,
@@ -42,6 +48,9 @@ def article_chapters(a):
         if not os.path.exists(path): path = os.path.join(d, src)
         return f'{m.group(1)}file://{path}"'
     h = re.sub(r'(<img [^>]*src=")(?!https?:|/|data:|file:)([^"]+)"', _img, h)
+    h = re.sub(r'(<h3[^>]*>.*?</h3>)\s*(<div class="tfig">)', r'\2\1', h, flags=re.S)  # a subheading never sits alone above a full-width table
+    if BREAK_H3:
+        h = re.sub(r'<h3>(.*?)</h3>', lambda m: (f'<h3 style="break-before:page">{m.group(1)}</h3>' if re.sub(r'<[^>]+>', '', m.group(1)).strip()[:30] in BREAK_H3 else m.group(0)), h)
     parts = re.split(r'<h2>(.*?)</h2>', h, flags=re.S)
     pre = parts[0]
     kw = ''.join(re.findall(r'<p class="kw">.*?</p>', pre, flags=re.S))
@@ -275,8 +284,12 @@ i{font-style:normal}
 .tg i{color:#000;font-weight:700}
 
 /* ---- body */
-.abody{break-before:page;columns:2;column-gap:9mm;orphans:2;widows:2}
-.abody p{margin:0 0 .55em;text-align:justify;text-align-last:left;hyphens:manual}
+.abody{break-before:page;columns:2;column-gap:9mm;orphans:3;widows:3;word-break:keep-all;line-break:strict;overflow-wrap:break-word;text-justify:inter-word}
+.abody p{margin:0 0 .55em;text-align:justify;text-align-last:left;hyphens:manual;text-wrap:pretty;orphans:3;widows:3}
+.abody li{orphans:3;widows:3;text-wrap:pretty}
+.abody h3,.abody h4,.tcap,figure.chart figcaption{break-after:avoid;break-inside:avoid;text-wrap:balance}
+.abody h3+p,.abody h4+p,.abody h3+ul,.abody h3+ol{break-before:avoid}
+.abody p.src,.abody figcaption{orphans:2;widows:2}
 .abody p.kw{column-span:all;font:8.25pt/1.7 Px;margin:0 0 5mm;border-bottom:.6pt solid #000;padding-bottom:3mm}
 .abody p.kw span{font-weight:700;margin-right:3mm}
 .abody h2.ch:first-child{margin-top:0}
@@ -620,6 +633,18 @@ def main():
             print(f'pass {npass}: {total} pages, article pages {found}')
             if found == pages: break
             pages = found
+        # stranded headings found by the lint get a column break; re-render (max 3 rounds) until clean
+        import print_lint
+        for rnd in range(3):
+            bad, _ = print_lint.check(tmp)
+            heads = {t[3].strip()[:30] for t in bad if '제목' in t[2]}
+            heads = {h for h in heads if h not in BREAK_H3}
+            if not heads: break
+            BREAK_H3.update(heads); print('column break before:', heads)
+            h = build_html(iss, pages); make_fonts(work, h); tmp = os.path.join(work, f'fix{rnd}.pdf'); render(work, h, tmp)
+            pages, total = find_pages(tmp, iss)
+            h = build_html(iss, pages); make_fonts(work, h); tmp = os.path.join(work, f'fix{rnd}b.pdf'); render(work, h, tmp)
+            pages, total = find_pages(tmp, iss)
         num = iss['num']
         body = []
         n_art = len(iss['arts'])
