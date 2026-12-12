@@ -13,13 +13,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build as B  # noqa: E402
 import markdown  # noqa: E402
+import printparts as P  # noqa: E402
 
 ROOT = B.ROOT
 SRC = os.path.join(HERE, 'fonts-src')
 OUT = os.path.join(ROOT, 'print')
 MM = 72 / 25.4
 BLEED = 3
-TXT_W = 150  # mm, text block width (2-colour system: inner 22, outer 44 incl. 3 mm bleed)
+TXT_W = 164  # mm, text block width (2-colour system: inner 22, outer 30 incl. 3 mm bleed)
 esc = B.esc
 
 
@@ -118,22 +119,28 @@ def build_html(iss, pages):
     cover_tags = tags_p(' / '.join(tl[:48]))
 
     css_pages = ''
-    body = []
     toc = []
+    ctx = dict(ascii=lambda a, motif, cols, rows, seed: ascii_fixed(a, motif, cols, rows, seed),
+               cap=lambda slug: B.asciiart.CAPTIONS.get(slug, ('', ''))[1], chs=article_chapters)
+    # sections in order of first appearance (front matter section_ko, else tag_ko)
+    sec_of = lambda a: (a['fm'].get('section_ko') or B.g(a['fm'], 'tag', 'ko'), a['fm'].get('section_en') or B.g(a['fm'], 'tag', 'en'))
+    sections = []
+    for i, a in enumerate(arts, 1):
+        k = sec_of(a)
+        if not sections or sections[-1][0] != k: sections.append((k, []))
+        sections[-1][1].append((i, a))
+    units = {}
     for i, a in enumerate(arts, 1):
         f = a['fm']
         title = B.g(f, 'title', 'ko'); dek = B.g(f, 'dek', 'ko'); tag = B.g(f, 'tag', 'ko')
         author = f.get('author', '').strip() or '에디터 @yhk'
         summ = f.get('summary_ko', '')
         chs = article_chapters(a)
-        pg = pages.get((i, 0), '')
-        rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{esc(c["name"])}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
-        toc.append(f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></div><ol class="tch">{rows}</ol></li>')
         short = esc(title).replace('"', '')
-        css_pages += f'''
-@page a{i}:left{{margin:30mm 22mm 34mm 44mm;@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
-@page a{i}:right{{margin:30mm 44mm 34mm 22mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
-'''
+        css_pages += f"""
+@page a{i}:left{{margin:26mm 22mm 30mm 30mm;@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+@page a{i}:right{{margin:26mm 30mm 30mm 22mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+"""
         sect = ''
         nrom = sum(1 for c in chs if c['roman'])
         for k, c in enumerate(chs, 1):
@@ -141,65 +148,109 @@ def build_html(iss, pages):
             lab = f'{c["label"]} / {nrom:02d}' if c['roman'] else c['label']
             strip = ascii_slice(a, c['n'], nrom, i) if c['roman'] else ''
             brk = ' brk' if (i, k) in BRK else ''
-            sect += f'''<h2 class="ch{'' if c['roman'] else ' plain'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{esc(c["name"])}</span>{strip}</h2>{c["html"]}'''
-        sect = f'<section class="abody" style="page:a{i}">{sect}</section>'
-        exc = f.get('excerpt_ko', '')
-        pull = f'<blockquote class="opull">{esc(exc)}</blockquote>' + (f'<p class="ocap">{esc(f.get("caption_ko", ""))}</p>' if f.get('caption_ko') else '') if exc else ''
-        body.append(f'''
-<section class="opener">
-  <div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>
-  {ascii_print(104, ART_ROWS, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}
-  <p class="acap">{esc(B.asciiart.CAPTIONS.get(a['slug'], ('', ''))[1])}</p>
-  <div class="omid">
-    <h1>{esc(title)}</h1>
-    <p class="odek">{esc(dek)}</p>
+            sect += f"""<h2 class="ch{'' if c['roman'] else ' plain'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{esc(c["name"])}</span>{strip}</h2>{c["html"]}"""
+        sect = sect.replace('<blockquote>', '<blockquote class="wide">', 1)  # one excerpt per article runs across both columns
+        sect = f'<section class="abody" style="page:a{i}">{sect}<span class="mk">ENDART{i:02d}</span></section>'
+        ql = re.search(r'<blockquote[^>]*>(.*?)</blockquote>', sect, re.S)
+        quote = re.sub(r'<[^>]+>', '', ql.group(1)).strip() if ql else B.g(f, 'cover', 'ko')
+        q_r = ''
+        if a['slug'] == 'archetypes-zeitgeist-ai':
+            mq = re.search(r'^1\.\s*(.+\?)\s*$', a['ko'], re.M)
+            if mq: q_r = f'<p class="q">{esc(mq.group(1))}</p><p class="qsrc">연구 질문 1</p>'
+        vis_r = P.spread_visual(a['slug'], a, i, 'R', ctx)
+        mid = (q_r + f'<div class="dr-mid"><h1 style="font-size:20pt">{esc(title)}</h1><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p></div>') if q_r else f"""
+    <div class="dr-mid"><h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>
     <p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>
-  </div>
-  {pull}
-  <div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div>
-  {tags_p(f.get("tags", ""))}
-</section>
-{sect}''')
+    <div class="osum" style="margin-top:8mm"><span class="slab">요약</span><p>{esc(summ)}</p></div></div>"""
+        if q_r:
+            mid += f'<div class="osum" style="margin-top:6mm"><span class="slab">요약</span><p>{esc(summ)}</p></div>'
+        dob = f"""
+<section class="full L dob" data-fill="{i - 1}">{P.spread_visual(a['slug'], a, i, 'L', ctx)}</section>
+<section class="full opener-r">{vis_r}<div class="dr{' top' if a['slug'] == 'indie-distribution' else ''}"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>{mid}</div></section>"""
+        endp = ''
+        if i in FILL:  # article would end on an even page: its drawing, whole, closes it on the odd page
+            endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p>{ascii_print(104, 60, 40 + i, a['slug'], B.asciiart.words(f.get('tags', '')))}<p class="acap">{esc(ctx['cap'](a['slug']))}</p></div></section>"""
+        units[i] = dict(html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
+        rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{esc(c["name"])}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
+        toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
 
-    items = ''.join(f'<li>{esc(B.g(a["fm"], "title", "ko"))}</li>' for a in arts)
-    cover_list = ''.join(f'<li><b>{i:02d}</b>{esc(B.g(a["fm"], "title", "ko"))}</li>' for i, a in enumerate(arts, 1))
-    css = CSS.replace('/*ARTPAGES*/', css_pages)
-    font_names = ['Galmuri11 갈무리11', '조선일보명조', 'Unbounded', 'Source Serif 4']
-    return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>.webwobble {num}호</title><style>{css}</style></head><body>
-<section class="cover">
-  <div class="c-issue"><b>ISSUE {num}</b><span>{esc(date)}</span></div>
-  <div class="c-logo"><img src="logo_reverse.svg" alt=".webwobble"></div>
-  <div class="c-theme"><b>{esc(theme)}</b><span>{esc(theme_en).upper()}</span></div>
-  <div class="c-tags">{cover_tags}</div>
-  <ul class="c-list">{cover_list}</ul>
+    # ---- front matter (flat plan pages 1-12)
+    front = f"""
+<section class="full blank"></section>
+<section class="full blank"></section>
+<section class="full"><div class="ht-logo"><img src="logo_color.svg" alt=".webwobble"></div></section>
+<section class="full"><img class="fr-img" src="frontis.png" alt=""><div class="fr-cap">표지 이미지를 2도(검정, 주황)로 다시 찍었다.</div></section>
+<section class="full"><div class="tp-logo"><img src="logo_color.svg" alt=".webwobble"></div><div class="tp-no">{num}</div>
+  <div class="tp-theme">{esc(theme)}<span>{esc(theme_en).upper()}</span></div><div class="tp-date">{esc(fm.get("date_full_ko", date))}</div></section>
+<section class="full"><div class="imp"><h2>판권</h2><dl>
+  <dt>제호</dt><dd>.webwobble (닷웹워블)</dd><dt>호수</dt><dd>{num}호 「{esc(theme)}」</dd><dt>발행일</dt><dd>{esc(fm.get("date_full_ko", date))}</dd>
+  <dt>발행·편집</dt><dd>에디터 @yhk</dd><dt>판형</dt><dd>210 × 275 mm</dd><dt>누리집</dt><dd>pity-planet.github.io/pityplanet</dd>
+  <dt>저작권</dt><dd>각 글의 저작권은 필자에게 있다. 이 인쇄판은 같은 호의 누리집 판과 같은 원고로 만든다.</dd>
+  <dt>도판</dt><dd>도판의 출처와 라이선스는 권말 「도판·자료 출처」에 적었다.</dd></dl></div></section>
+<section class="toc R"><div class="tochd"><span>CONTENTS</span><b>차례</b></div><p class="tocth">{num}호 · {esc(theme)}</p>
+  {"".join(f'<p class="tsec"><b>{esc(sk[0])}</b> {esc(sk[1]).upper()}</p><ol>' + "".join(t for j, t, _ in toc if j in [x for x, _ in sa]) + '</ol>' for sk, sa in sections)}
 </section>
-<section class="toc">
-  <div class="tochd"><span>CONTENTS</span><b>목차</b></div>
-  <p class="tocth">{num}호 · {esc(theme)}</p>
-  <ol>{"".join(toc)}</ol>
-  {ascii_print(104, 8, 7, 'flow', FLOW)}
+<section class="toc toc2"><div class="tochd"><span>CHAPTERS</span><b>글의 구성</b></div>
+  <div class="tch2">{"".join(f'<div class="tc2"><p><b>{j:02d}</b> {esc(units[j]["title"])}</p><ol class="tch">{r}</ol></div>' for j, _, r in toc)}</div>
 </section>
-{"".join(body)}
-<section class="colo">
-  <h2>판권</h2>
-  <dl>
-    <dt>제호</dt><dd>.webwobble (닷웹워블)</dd>
-    <dt>호수</dt><dd>{num}호 · {esc(theme)} · {esc(fm.get("date_full_ko", date))}</dd>
-    <dt>에디터</dt><dd>@yhk</dd>
-    <dt>판형</dt><dd>210 × 275 mm, 재단선 밖 3 mm 도련 포함 216 × 281 mm</dd>
-    <dt>수록</dt><dd><ul>{items}</ul></dd>
-    <dt>누리집</dt><dd>https://pity-planet.github.io/pityplanet/</dd>
+<section class="full"><div class="pd-theme">{esc(theme)}</div><div class="pd-line">{esc(theme_en).upper()}</div><div class="pd-no">ISSUE {num}</div></section>
+<section class="full"><div class="pl"><h2>기획 · 이번 호의 주제어</h2><p class="pt">주제어 교차표</p>{keyword_matrix(arts)}
+  <p class="pn">각 글의 주제어(태그)에서 두 글 이상에 나오는 말만 골랐다. 주황 점은 그 글의 주제어라는 뜻이다.</p></div></section>
+<section class="full"><div class="op r"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 3))}</p></div>' for j in range(1, 4) if j in units)}</div></section>
+<section class="full"><div class="op"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 3))}</p></div>' for j in range(4, len(arts) + 1) if j in units)}</div></section>
+"""
+    # ---- sections
+    mid_html = ''
+    for si, (sk, sa) in enumerate(sections):
+        mid_html += f'<section class="full R kfill sdiv"><div class="sd-name"><i>{si + 1:02d}</i>{esc(sk[0])} · {esc(sk[1]).upper()}</div></section>'
+        for j, a in sa: mid_html += units[j]['html']
+        if si < len(sections) - 1:
+            mid_html += f"""<section class="full L"><div class="xp"><h2>{esc(sk[0])} · 발췌</h2>{"".join(f'<div class="xi"><blockquote>{esc(units[j]["quote"])}</blockquote><p><b>{j:02d}</b>{esc(units[j]["title"])}</p></div>' for j, _ in sa)}</div></section>"""
+
+    # ---- back matter
+    figs = figure_list(arts, pages)
+    back = f"""
+<section class="bmf L"><div class="bm"><h2><small>CONTRIBUTORS</small>필자·기고자</h2>
+  {"".join(f'<p class="who">{esc(w)}</p><ul>' + "".join(f'<li><b>{j:02d}</b><span>{esc(units[j]["title"])}</span><span>{pages.get(("dob", j), "")}</span></li>' for j in range(1, len(arts) + 1) if units[j]["author"] == w) + '</ul>' for w in dict.fromkeys(u["author"] for u in units.values()))}</div></section>
+<section class="bmf"><div class="bm"><h2><small>CREDITS</small>도판·자료 출처</h2><ul class="cr">{credits()}</ul></div></section>
+<section class="bmf"><div class="bm"><h2><small>FIGURES AND TABLES</small>그림·표 목록</h2><ul>{figs}</ul></div></section>
+<section class="bmf"><div class="bm"><h2><small>INDEX</small>주제어 색인</h2><div class="ix">{"".join(f'<div><b>{esc(k)}</b><span>{", ".join(str(x) for x in v)}</span></div>' for k, v in INDEX)}</div></div></section>
+{''.join('<section class="full blank"></section>' for _ in range(PAD[0]))}
+<section class="bmf colo"><div class="bm"><h2><small>COLOPHON</small>콜로폰</h2><dl>
+    <dt>판형</dt><dd>210 × 275 mm, 재단선 밖 3 mm 도련 포함 216 × 281 mm. 무선철.</dd>
+    <dt>색</dt><dd>검정과 별색 주황(#FF3D00) 2도.</dd>
     <dt>글꼴</dt><dd>제호와 표제는 갈무리11(SIL OFL 1.1)과 Unbounded(SIL OFL 1.1), 본문은 조선일보명조(© 조선일보, 개인과 기업에 무료 제공)와 Source Serif 4(SIL OFL 1.1)로 짠다.</dd>
-    <dt>그림</dt><dd><ul><li>{esc(B.asciiart.CAPTIONS['flow'][1])} (목차, 뒤표지)</li>{"".join(f"<li>{i:02d} {esc(B.asciiart.CAPTIONS[a['slug']][1])}</li>" for i, a in enumerate(arts, 1) if a['slug'] in B.asciiart.CAPTIONS)}</ul></dd>
-    <dt>저작권</dt><dd>각 글의 저작권은 필자에게 있다. 이 인쇄판은 같은 호의 누리집 판과 같은 원고로 만든다.</dd>
-  </dl>
-</section>
-<section class="back">
-  <div class="b-logo"><img src="logo_reverse.svg" alt=".webwobble"></div>
-  <div class="b-url">pity-planet.github.io/pityplanet</div>
-  {ascii_print(104, 14, 99, 'flow', FLOW)}
-</section>
-</body></html>'''
+    <dt>그림</dt><dd><ul><li>{esc(B.asciiart.CAPTIONS['flow'][1])} (표4)</li>{"".join(f"<li>{i:02d} {esc(B.asciiart.CAPTIONS[a['slug']][1])}</li>" for i, a in enumerate(arts, 1) if a['slug'] in B.asciiart.CAPTIONS)}</ul></dd>
+    <dt>제작</dt><dd>누리집 판과 인쇄판을 같은 원고에서 만든다.</dd>
+    <dt>콜로폰</dt><dd>{num}호, {esc(fm.get("date_full_ko", date))}</dd>
+  </dl></div></section>
+<section class="full blank"></section>
+<section class="full blank"></section>
+"""
+    css = CSS.replace('/*ARTPAGES*/', css_pages) + P.CSS
+    doc = front + mid_html + back
+    # parity: every section that must open on a left (even) or right (odd) page carries a marker; a pass that finds it
+    # on the wrong side adds the article end page in front of it (opener spreads) or a blank leaf (everything else)
+    cnt = [0]
+    def _mark(m):
+        cnt[0] += 1; n = cnt[0]; side = m.group(2)
+        mf = re.search(r'data-fill="(\d+)"', m.group(0)); MARKS[n] = int(mf.group(1)) if mf else 0
+        pre = '<section class="full blank"></section>' if n in BLANKS else ''
+        return f'{pre}{m.group(0)}<span class="mk">PG{n:03d}{side}</span>'
+    doc = re.sub(r'<section class="(full|bmf|toc)[^"]*?\b([LR])\b[^"]*"[^>]*>', _mark, doc)
+    # full-bleed pages are rendered in a document of their own (Chrome shrinks them when they share a document with
+    # pages of other margins); the main document keeps a placeholder page with the same text for page finding
+    FULLS[:] = []
+    def _ph(m):
+        FULLS.append(m.group(0))
+        txt = re.sub(r'<[^>]+>', ' ', m.group(0))
+        return f'<section class="full ph"><div class="phx">FULL{len(FULLS):03d} {txt}</div></section>'
+    doc = re.sub(r'<section class="full[^"]*"[^>]*>.*?</section>', _ph, doc, flags=re.S)
+    head_ = f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>.webwobble {num}호</title><style>{css}</style></head><body>"""
+    FULLS.insert(0, head_)
+    return f"""{head_}
+{doc}
+</body></html>"""
 
 
 CSS = r'''
@@ -213,12 +264,12 @@ CSS = r'''
 @page{size:216mm 281mm;margin:0}
 @page cover{margin:0}
 @page back{margin:0}
-@page toc:left{margin:30mm 22mm 34mm 44mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
-@page toc:right{margin:30mm 44mm 34mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
-@page opener:left{margin:30mm 22mm 34mm 44mm}
-@page opener:right{margin:30mm 44mm 34mm 22mm}
-@page colo:left{margin:30mm 22mm 34mm 44mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
-@page colo:right{margin:30mm 44mm 34mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page toc:left{margin:26mm 22mm 30mm 30mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page toc:right{margin:26mm 30mm 30mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page opener:left{margin:26mm 22mm 30mm 30mm}
+@page opener:right{margin:26mm 30mm 30mm 22mm}
+@page colo:left{margin:26mm 22mm 30mm 30mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page colo:right{margin:26mm 30mm 30mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
 /*ARTPAGES*/
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -268,7 +319,7 @@ i{font-style:normal}
 
 /* ascii */
 .acap{font:7.5pt/1.5 Px;color:#000;margin:1.5mm 0 0}
-.asc{position:relative;width:150mm;overflow:hidden}
+.asc{position:relative;width:164mm;overflow:hidden}
 .asc pre{margin:0;font-family:PxM;line-height:.917;white-space:pre;color:#000}
 .asc svg{position:absolute;left:0;top:0;width:100%;height:100%}
 .asc polyline{fill:none;stroke:#000;stroke-width:1.2;vector-effect:non-scaling-stroke}
@@ -391,7 +442,7 @@ figure.pic img{display:block;margin:0 auto 3mm;max-width:100%;max-height:100mm;w
 .b-logo{left:27mm;top:100mm;width:120mm}
 .b-logo img{display:block;width:100%;height:auto}
 .b-url{left:27mm;top:128mm;font:9.9pt Px}
-.back .asc{left:33mm;bottom:34mm;width:150mm}
+.back .asc{left:26mm;bottom:30mm;width:164mm}
 .back .asc pre{color:#F7F3EA}
 .back .asc polyline{stroke:#FF3D00}
 
@@ -578,6 +629,74 @@ def render_file(work, name, pdf):
         pg.pdf(path=pdf, prefer_css_page_size=True, print_background=True); b.close()
 
 
+
+FULLS = []  # [head, full-page sections...] of the last build
+MARKS = {}
+BLANKS = set()  # parity markers that need a blank leaf in front
+FILL = set()   # articles whose body ends on an even page: an end page is added so the next opener spread starts even
+PAD = [0]      # reserve blank pages before the colophon so the book is a whole number of 16-page signatures
+INDEX = []     # [(keyword, [pages])], from the previous pass
+RIGHTS = [os.path.join(ROOT, 'content', 'issues', '01', 'rights.csv'), '/mnt/project-files/wobble/rights/issue01_rights.csv']
+
+
+def ascii_fixed(a, motif, cols, rows, seed):
+    fs = 200 / (cols * .5)
+    blk = B.asciiart.art(motif if B.asciiart.has(motif) else 'flow', cols, rows, B.asciiart.words(a['fm'].get('tags', '')), seed)
+    return f'<div class="asc" style="font-size:{fs:.3f}mm;height:{rows * .917 * fs:.2f}mm;color:inherit">{blk}</div>'
+
+
+def ko_tags(a):
+    t = [x.strip() for x in (a['fm'].get('tags') or '').split('/') if x.strip()]
+    return [t[k] for k in range(0, len(t), 4)]
+
+
+def keyword_matrix(arts):
+    from collections import Counter
+    per = [set(ko_tags(a)) for a in arts]
+    cnt = Counter(k for s_ in per for k in s_)
+    shared = [k for k, n in cnt.most_common() if n >= 2]
+    if not shared: return ''
+    head = '<tr><th class="kw">주제어</th>' + ''.join(f'<th>{i:02d}</th>' for i in range(1, len(arts) + 1)) + '</tr>'
+    rows = ''.join('<tr><td class="kw">' + esc(k) + '</td>' + ''.join(f'<td><span class="{"d" if k in s_ else ""}"></span></td>' for s_ in per) + '</tr>' for k in shared)
+    return f'<table class="mx">{head}{rows}</table>'
+
+
+def first_sentences(t, n):
+    parts = re.split(r'(?<=[다\.])\s+', (t or '').strip())
+    return ' '.join(parts[:n])
+
+
+def figure_list(arts, pages):
+    out = []
+    for i, a in enumerate(arts, 1):
+        h = markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])
+        for m in re.finditer(r'<b>((?:그림|표|도판)\s*\d+)</b>\s*([^<]*)', h):
+            key = (i, re.sub(r'\s+', '', m.group(1)))
+            out.append(f'<li><b>{i:02d}</b><span>{esc(m.group(1))} {esc(m.group(2).strip())}</span><span>{pages.get(("fig",) + key, "")}</span></li>')
+    return ''.join(out)
+
+
+def credits():
+    import csv
+    for path in RIGHTS:
+        if os.path.exists(path):
+            with open(path, encoding='utf-8-sig') as fh:
+                rows = list(csv.DictReader(fh))
+            return ''.join(f'<li><span>{esc(r.get("글", "")[:2])} {esc(r.get("위치", ""))}</span><span>{esc(r.get("저작자", ""))}, {esc(r.get("제목", ""))}, {esc(r.get("연도", ""))}. {esc(r.get("소장·크레딧", ""))}. {esc(r.get("라이선스", ""))}. {esc(r.get("출처 URL", ""))}</span></li>' for r in rows)
+    return '<li><span></span><span>권리 대장 파일이 없다.</span></li>'
+
+
+def make_frontis(work):
+    """The cover image again, as a 2-colour duotone (black to orange to paper)."""
+    import numpy as np
+    from PIL import Image
+    im = np.asarray(Image.open(os.path.join(work, 'cover.png')).convert('L'), float) / 255
+    k, o, w = np.array([0, 0, 0.]), np.array([255, 61, 0.]), np.array([247, 243, 234.])
+    v = im[..., None]
+    out = np.where(v < .5, k * (1 - v * 2) + o * (v * 2), o * (2 - v * 2) + w * (v * 2 - 1))
+    Image.fromarray(out.astype('uint8')).transpose(Image.FLIP_LEFT_RIGHT).save(os.path.join(work, 'frontis.png'), optimize=True)
+
+
 BRK = set()  # chapters (article, k) whose head would sit low on a page: start them on a new page instead
 LOW_HEAD_MM = 125  # a chapter label lower than this (from the page bottom, incl. bleed) leaves too little room under the head
 
@@ -591,7 +710,7 @@ def low_heads(pdf, iss, found):
     for i, a in enumerate(iss['arts'], 1):
         for k, c in enumerate(article_chapters(a), 1):
             labels[(i, c['label'].replace(' ', ''))] = (i, k)
-    starts = sorted((pn, i) for (i, k), pn in ((key, v) for key, v in found.items() if key != 'colo') if k == 0)
+    starts = sorted((pn, key[0]) for key, pn in found.items() if isinstance(key, tuple) and len(key) == 2 and key[1] == 0 and isinstance(key[0], int))
     mm = 72 / 25.4
     for pn, pg in enumerate(r.pages, 1):
         art = max((i for st, i in starts if st <= pn), default=0)
@@ -625,9 +744,43 @@ def find_pages(pdf, iss):
             mark = c['label'].replace(' ', '')
             for pi in range(starts[i], end):
                 if mark in txt[pi - 1]: found[(i, k)] = pi; break
+    for i in starts:
+        found[('dob', i)] = starts[i] - 1
+        for pi, t in enumerate(txt, 1):
+            if f'ENDART{i:02d}' in t: found[('end', i)] = pi; break
     for pi, t in enumerate(txt, 1):
-        if '판권' in t and '제호' in t and pi > max(starts.values(), default=0): found['colo'] = pi; break
+        if '콜로폰' in t and 'COLOPHON' in t: found['colo'] = pi
+        for m in re.finditer(r'PG(\d{3})([LR])', t): found[('pg', int(m.group(1)))] = (pi, m.group(2))
+    # figure and table pages
+    for i, a in enumerate(iss['arts'], 1):
+        if i not in starts: continue
+        h = markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])
+        for m in re.finditer(r'<b>((?:그림|표|도판)\s*\d+)</b>\s*([^<]*)', h):
+            key = re.sub(r'\s+', '', m.group(1)); probe = key + re.sub(r'\s+', '', m.group(2))[:4]
+            for pi in range(starts[i], found.get(('end', i), len(txt)) + 1):
+                if probe in txt[pi - 1]: found[('fig', i, key)] = pi; break
+    # index: each article's Korean keywords, pages where they occur in running text
+    body = set()
+    for i in starts:
+        body.update(range(starts[i] + 1, found.get(('end', i), starts[i]) + 1))
+    kws = sorted({k for a in iss['arts'] for k in ko_tags(a)})
+    INDEX[:] = []
+    for k in kws:
+        kk = re.sub(r'\s+', '', k)
+        pg = [pi for pi in sorted(body) if kk in txt[pi - 1]]
+        if pg: INDEX.append((k, pg[:10]))
     return found, len(txt)
+
+
+def swap_fulls(pdf, fulls_pdf, out):
+    from pypdf import PdfReader, PdfWriter
+    r, f = PdfReader(pdf), PdfReader(fulls_pdf)
+    w = PdfWriter()
+    for pg in r.pages:
+        m = re.search(r'FULL(\d{3})', pg.extract_text() or '')
+        w.add_page(f.pages[int(m.group(1)) - 1] if m else pg)
+    with open(out, 'wb') as fh: w.write(fh)
+    return out
 
 
 def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
@@ -650,7 +803,7 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
             res = pg['/Resources'].get_object()
             if '/XObject' not in res: res[NameObject('/XObject')] = DictionaryObject()
             res['/XObject'].get_object()[NameObject('/WWLogo')] = fref
-            x = (44 if pn % 2 == 0 else 22) * MM; y = float(pg.mediabox.top) - 26 * MM  # spec: logo 34 mm wide, left edge of the text block, 24 mm from the top
+            x = (30 if pn % 2 == 0 else 22) * MM; y = float(pg.mediabox.top) - 22 * MM  # spec: logo 34 mm wide, left edge of the text block, 20 mm from the top
             st = DecodedStreamObject(); st.set_data(f'q 1 0 0 1 {x:.2f} {y:.2f} cm /WWLogo Do Q'.encode())
             old = pg.raw_get('/Contents')
             q0 = DecodedStreamObject(); q0.set_data(b'q'); q1 = DecodedStreamObject(); q1.set_data(b'Q')  # Chrome leaves its flip transform open
@@ -712,38 +865,43 @@ def main():
     try:
         make_cover(work)
         pages = {}
-        for npass in range(1, 7):
+        make_frontis(work)
+        import print_lint
+        for npass in range(1, 13):
             h = build_html(iss, pages)
             make_fonts(work, h)
             tmp = os.path.join(work, f'p{npass}.pdf')
             render(work, h, tmp)
             found, total = find_pages(tmp, iss)
             low = low_heads(tmp, iss, found) - BRK
-            print(f'pass {npass}: {total} pages, low chapter heads moved to a new page: {sorted(low)}')
-            if found == pages and not low: break
+            fill, blanks = set(), set()
+            flip = 0  # each page added or removed in front flips the parity of every later marker
+            for key, (pi, side) in sorted(((k, v) for k, v in found.items() if isinstance(k, tuple) and k[0] == 'pg'), key=lambda kv: kv[1][0]):
+                if ((pi + flip) % 2 == 0) == (side == 'L'): continue
+                j = MARKS.get(key[1], 0)
+                if j > 0: fill.add(j)
+                else: blanks.add(key[1])
+                flip ^= 1
+            pad = (16 - (total - PAD[0]) % 16) % 16
+            print(f'pass {npass}: {total} pages, low heads {sorted(low)}, end pages added {sorted(fill)}, blanks {sorted(blanks)}, reserve {pad}')
+            if found == pages and not low and not fill and not blanks and pad == PAD[0]:
+                # stranded headings found by the lint get a column break, then the layout settles again
+                bad, _ = print_lint.check(tmp)
+                heads = {t[3].strip()[:30] for t in bad if '제목' in t[2]} - BREAK_H3
+                if not heads: break
+                BREAK_H3.update(heads); print('column break before:', heads)
             pages = found
-            BRK.update(low)
-        # stranded headings found by the lint get a column break; re-render (max 3 rounds) until clean
-        import print_lint
-        for rnd in range(3):
-            bad, _ = print_lint.check(tmp)
-            heads = {t[3].strip()[:30] for t in bad if '제목' in t[2]}
-            heads = {h for h in heads if h not in BREAK_H3}
-            if not heads: break
-            BREAK_H3.update(heads); print('column break before:', heads)
-            h = build_html(iss, pages); make_fonts(work, h); tmp = os.path.join(work, f'fix{rnd}.pdf'); render(work, h, tmp)
-            pages, total = find_pages(tmp, iss)
-            h = build_html(iss, pages); make_fonts(work, h); tmp = os.path.join(work, f'fix{rnd}b.pdf'); render(work, h, tmp)
-            pages, total = find_pages(tmp, iss)
+            BRK.update(low); FILL.symmetric_difference_update(fill); BLANKS.symmetric_difference_update(blanks); PAD[0] = pad
         num = iss['num']
         body = []
-        n_art = len(iss['arts'])
-        for i in range(1, n_art + 1):
-            end = pages.get((i + 1, 0), pages.get('colo', total + 1))
-            body += list(range(pages[(i, 0)] + 1, end))
+        for i in range(1, len(iss['arts']) + 1):
+            if (i, 0) in pages: body += list(range(pages[(i, 0)] + 1, pages.get(('end', i), pages[(i, 0)]) + 1))
         lp = os.path.join(work, 'logo_head.pdf')
         open(os.path.join(work, 'logo_head.html'), 'w').write('<style>@page{size:34mm 5mm;margin:0}body{margin:0}img{display:block;width:34mm}</style><img src="logo_color.svg">')
         render_file(work, 'logo_head.html', lp)
+        fp = os.path.join(work, 'fulls.pdf')
+        render(work, FULLS[0] + ''.join(FULLS[1:]) + '</body></html>', fp)
+        tmp = swap_fulls(tmp, fp, os.path.join(work, 'swapped.pdf'))
         finish(tmp, os.path.join(OUT, f'webwobble-{num}.pdf'), os.path.join(OUT, f'webwobble-{num}-screen.pdf'), f'.webwobble {num}호', body, lp)
         mk = os.path.join(OUT, f'webwobble-{num}-marks.pdf')
         if not os.environ.get('WW_MARKS') and os.path.exists(mk): os.remove(mk)  # crop-mark file only on request (large)

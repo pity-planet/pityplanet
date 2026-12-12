@@ -1,0 +1,210 @@
+""".webwobble print: book parts and the bold spreads (art direction).
+
+Everything here is drawn from what the issue already holds: titles, cover lines, summaries, chapter names,
+the article's own figures and the research questions in the text. No copy is written here.
+Pages are 216 x 281 mm including 3 mm bleed; trim box 210 x 275. Two colours: black and spot orange #FF3D00.
+Large orange or black fills are allowed only on structural pages (endpapers, dividers, opener spreads),
+never on running text pages.
+"""
+import html
+import re
+
+esc = lambda s: html.escape(s or '', quote=True)
+O = '#FF3D00'
+PAPER = '#F7F3EA'
+
+CSS = r'''
+/* ================= book parts ================= */
+@page full{margin:0}
+@page fullL:left{margin:0}
+@page fullR:right{margin:0}
+.full{page:full;position:relative;width:216mm;height:281mm;overflow:hidden;break-before:page;break-after:page}
+.full.L{break-before:left}
+.full.R{break-before:right}
+.full>*{position:absolute}
+.kfill{background:#000;color:'''+PAPER+r'''}
+.ofill{background:'''+O+r'''}
+.blank{}
+/* trim-relative helpers: content sits inside 3 mm bleed + 12 mm safety */
+.safe{left:15mm;right:15mm;top:15mm;bottom:15mm}
+/* half title */
+.ht-logo{left:60mm;right:60mm;top:120mm}
+.ht-logo img{width:100%;display:block}
+/* frontispiece: duotone of the cover image */
+.fr-img{left:0;top:0;width:216mm;height:281mm;object-fit:cover}
+.fr-cap{left:15mm;bottom:15mm;font:7.5pt/1.5 Px;background:'''+PAPER+r''';padding:1.2mm 2mm}
+/* title page */
+.tp-logo{left:30mm;right:22mm;top:40mm}
+.tp-logo img{width:100%;display:block}
+.tp-no{left:30mm;top:84mm;font:700 120pt/.8 Unb;color:'''+O+r''';letter-spacing:-.05em}
+.tp-theme{left:30mm;right:22mm;top:150mm;font:700 30pt/1.2 Px}
+.tp-theme span{display:block;font:700 11pt/1.3 Px;margin-top:4mm;letter-spacing:.06em}
+.tp-date{left:30mm;bottom:33mm;font:700 11pt Px}
+/* imprint (copyright page) */
+.imp{left:30mm;right:22mm;bottom:33mm;font:7.6pt/1.7 Px}
+.imp h2{font:700 7.6pt Px;margin:0 0 3mm;color:'''+O+r''';letter-spacing:.08em}
+.imp dl{display:grid;grid-template-columns:22mm 1fr;gap:1mm 4mm;margin:0;border-top:.6pt solid #000;padding-top:3mm}
+.imp dt{font-weight:700}.imp dd{margin:0}
+/* plan divider and plan */
+.pd-theme{left:15mm;right:15mm;top:92mm;font:700 74pt/1.08 Px;color:#000;word-break:keep-all}
+.pd-line{left:15mm;right:15mm;top:200mm;font:700 12pt/1.4 Px;letter-spacing:.06em}
+.pd-no{right:15mm;bottom:15mm;font:700 9pt Px}
+.pl{left:22mm;right:30mm;top:26mm;bottom:30mm;display:flex;flex-direction:column}
+.pl h2,.op h2{font:700 8.25pt Px;color:'''+O+r''';letter-spacing:.08em;margin:0 0 2mm;border-bottom:.6pt solid #000;padding-bottom:2mm}
+.pl .pt{font:700 22pt/1.3 Px;margin:4mm 0 8mm}
+.mx{border-collapse:collapse;width:100%;font:11pt/1.3 Px}
+.mx th{font-weight:700;text-align:center;padding:2.4mm 0;border-bottom:1.2pt solid #000;width:14mm}
+.mx th.kw{text-align:left;width:auto}
+.mx td{border-bottom:.4pt solid #000;padding:2.6mm 0;text-align:center}
+.mx td.kw{text-align:left}
+.mx .d{display:inline-block;width:6mm;height:6mm;border-radius:50%;background:'''+O+r'''}
+.mx .e{display:inline-block;width:3.2mm;height:3.2mm;border-radius:50%;border:.5pt solid #000}
+.pl .pn{font:7.5pt/1.5 Px;margin-top:3mm}
+/* opening (article introductions, the articles' own summaries) */
+.op{left:30mm;right:22mm;top:26mm;bottom:30mm}
+.op.r{left:22mm;right:30mm}
+.op .oi{break-inside:avoid;margin:0 0 6mm}
+.op .oi b{display:flex;gap:4mm;font:700 11pt/1.4 Px;margin-bottom:1.5mm}
+.op .oi b span{color:'''+O+r'''}
+.op .oi p{margin:0;font:8.6pt/1.75 Mj;text-align:justify}
+/* section divider: black, section name very small, the rest empty */
+.sd-name{left:107mm;top:138mm;font:700 7pt/1 Px;color:'''+PAPER+r''';letter-spacing:.12em;white-space:nowrap}
+.sd-name i{font-style:normal;color:'''+O+r''';margin-right:3mm}
+/* opener spread, left page: bold visual */
+.ds-cap{font:7.2pt/1.5 Px;max-width:120mm}
+.ds-src{font:6.8pt/1.45 Px}
+.big{font-family:Unb;font-weight:700;letter-spacing:-.06em;line-height:.78;white-space:nowrap;color:'''+O+r'''}
+.vert{writing-mode:vertical-rl;font:700 30pt/1.15 Px;color:'''+O+r''';white-space:nowrap}
+.tl{left:15mm;right:15mm;top:30mm;bottom:30mm}
+.tl svg{width:100%;height:100%}
+/* opener spread, right page */
+.dr{left:22mm;right:30mm;top:26mm;bottom:30mm;display:flex;flex-direction:column}
+.dr .otop{margin-bottom:0}
+.dr .dr-mid{margin-top:auto}
+.dr h1{font:700 33pt/1.2 Px;margin:0 0 6mm;letter-spacing:-.01em;word-break:keep-all;text-wrap:balance}
+.dr .q{font:700 21pt/1.45 Mj;margin:0;word-break:keep-all;text-wrap:balance}
+.dr .qsrc{font:7.5pt Px;margin:4mm 0 0}
+/* article end page and excerpt page */
+.xp{left:30mm;right:22mm;top:26mm;bottom:30mm;display:flex;flex-direction:column;justify-content:center}
+.xp .xi{margin:0 0 12mm}
+.xp .xi blockquote{margin:0;font:700 17pt/1.55 Mj;word-break:keep-all;text-wrap:pretty}
+.xp .xi p{margin:3mm 0 0;font:7.5pt Px}
+.xp .xi p b{color:'''+O+r''';margin-right:2mm}
+.xp h2{font:700 8.25pt Px;color:'''+O+r''';letter-spacing:.08em;margin:0 0 10mm}
+.ep{left:30mm;right:22mm;top:26mm;bottom:30mm;display:flex;flex-direction:column;justify-content:flex-end}
+.ep.r{left:22mm;right:30mm}
+/* back matter */
+.bm{left:30mm;right:22mm;top:26mm;bottom:30mm}
+.bm.r{left:22mm;right:30mm}
+.bm h2{font:700 26pt/1.2 Px;margin:0 0 8mm;padding-bottom:3mm;border-bottom:2pt solid #000}
+.bm h2 small{display:block;font:700 8.25pt Px;color:'''+O+r''';letter-spacing:.08em;margin-bottom:2mm}
+.bm .who{font:700 15pt Px;margin:0 0 3mm}
+.bm ul{list-style:none;margin:0;padding:0;font:8.4pt/1.7 Px}
+.bm li{border-top:.4pt solid #000;padding:1.6mm 0;display:grid;grid-template-columns:10mm 1fr 12mm;gap:3mm}
+.bm li b{color:'''+O+r'''}
+.bm li span:last-child{text-align:right}
+.bm .cr li{grid-template-columns:22mm 1fr;font:7pt/1.5 Px}
+.bm .ix{columns:2;column-gap:8mm;font:7.6pt/1.6 Px}
+.bm .ix div{break-inside:avoid;display:flex;justify-content:space-between;gap:3mm;border-bottom:.3pt solid #000;padding:.6mm 0}
+.bm .ix div span{color:#000}
+.bm .ix div b{font-weight:700}
+.bm dl{display:grid;grid-template-columns:24mm 1fr;gap:2mm 5mm;margin:0;font:7.8pt/1.65 Px}
+.bm dt{font-weight:700;color:'''+O+r'''}.bm dd{margin:0}
+.bm dd ul li{display:block;border:0;padding:0 0 .8mm}
+/* body: one excerpt per article runs across both columns */
+.abody blockquote.wide{column-span:all;margin:6mm 0 7mm;padding:5mm 0 0 0;border-left:0;border-top:2.4pt solid '''+O+r''';font:700 17pt/1.5 Mj;break-inside:avoid}
+.abody blockquote.wide p{text-align:left}
+.mk{font:2pt/1 Px;color:#fff;position:absolute;left:5mm;top:5mm}
+.abody .mk{position:static;display:block;height:2pt;text-indent:0}
+.kfill .mk{color:#000}
+.full.L,.full.R,.toc.R,.bmf.L{break-before:page}
+'''
+
+
+def spread_visual(slug, a, i, side, ctx):
+    """Bold visual for the opener spread. side 'L' or 'R' (the right page carries the continuation, if any)."""
+    f = a['fm']
+    if slug == 'digital-transition':
+        # 38: share of 2013 web pages that no longer opened in Oct 2023 (Pew Research Center 2024), across the gutter
+        x = 6 if side == 'L' else 6 - 210
+        cap = ('<div class="ds-cap" style="left:15mm;bottom:15mm">38% · 2013년에 있던 웹 페이지 가운데 2023년 10월에 열리지 않은 비율. '
+               '퓨 리서치 센터, 2024.</div>') if side == 'L' else ''
+        return f'<div class="big" style="left:{x}mm;top:4mm;font-size:190mm">38%</div>{cap}'
+    if slug == 'indie-distribution':
+        # 27.5 -> 15.4: share of offline concertgoers who saw an indie show, 2022 -> 2024; the fold reads as the fall
+        line = ('<svg style="left:0;top:0;width:216mm;height:281mm" viewBox="0 0 216 281"><line x1="20" y1="40" x2="{x2}" y2="{y2}" '
+                'stroke="#FF3D00" stroke-width="2.4"/></svg>')
+        if side == 'L':
+            return (line.format(x2=216, y2=150) +
+                    '<div class="big" style="left:12mm;top:40mm;font-size:118mm;color:#000">27.5</div>'
+                    '<div class="ds-cap" style="left:15mm;top:150mm;font:700 11pt Px">2022</div>'
+                    '<div class="ds-cap" style="left:15mm;bottom:15mm">오프라인 공연 관객 가운데 인디 공연을 본 비율(%). '
+                    '한국콘텐츠진흥원 조사, 보도 인용.</div>')
+        return ('<svg style="left:0;top:0;width:216mm;height:281mm" viewBox="0 0 216 281"><line x1="0" y1="150" x2="64" y2="190" '
+                'stroke="#FF3D00" stroke-width="2.4"/><path d="M56 191 L70 194 L61 182 Z" fill="#FF3D00"/></svg>'
+                '<div class="big" style="left:72mm;top:184mm;font-size:96mm">15.4</div>'
+                '<div class="ds-cap" style="left:74mm;top:176mm;font:700 11pt Px">2024</div>')
+    if side == 'R':
+        return ''
+    if slug == 'archetypes-zeitgeist-ai':
+        # one archetypal figure, the ring, packed with words the way training data is packed
+        return (f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>'
+                f'<div class="orng" style="left:8mm;top:18mm;width:200mm">{ctx["ascii"](a, a["slug"], 60, 42, 3)}</div>'
+                f'<div class="ds-cap" style="left:15mm;bottom:15mm;color:{PAPER}">{esc(ctx["cap"](a["slug"]))}</div>')
+    if slug == 'grammar-ai-creation':
+        names = [c['name'] for c in ctx['chs'](a) if c['roman']]
+        cols = ''.join(f'<div class="vert" style="right:{18 + k * 17}mm;top:22mm;{"color:" + PAPER if k % 2 else ""}">{esc(n)}</div>' for k, n in enumerate(names[:10]))
+        return f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>{cols}'
+    if slug == 'ai-era-institutions':
+        return f'<div class="tl">{timeline_svg()}</div><div class="ds-cap" style="left:15mm;bottom:15mm">표 4 단계별 일정과 사업 번호. 사업 이름은 본문 표 3.</div>'
+    return f'<div style="left:22mm;right:22mm;top:30mm">{ctx["ascii"](a, a["slug"], 104, 60, 40 + i)}</div><div class="ds-cap" style="left:22mm;bottom:20mm">{esc(ctx["cap"](a["slug"]))}</div>'
+
+
+def timeline_svg():
+    """Ten projects on 2027-2030, from the article's table 4 (phases) and table 3 (numbers). Orange is the only colour."""
+    ph = [('1단계 기반', 0, .5, '1 · 3 · 10'), ('2단계 시범', .5, 2, '2 · 4 · 5 · 6 · 7'), ('3단계 평가', 2, 3, '8 · 9'), ('4단계 환류', 3, 4, '전체')]
+    W, H = 186, 215
+    s = [f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" font-family="Px">']
+    x0, x1 = 6, W - 4
+    yr = lambda t: x0 + (x1 - x0) * t / 4
+    for k, y in enumerate(('2027', '2028', '2029', '2030')):
+        s.append(f'<text x="{yr(k) + 1}" y="10" font-size="9" font-weight="700">{y}</text><line x1="{yr(k)}" y1="0" x2="{yr(k)}" y2="{H}" stroke="#000" stroke-width=".3"/>')
+    for k, (name, a, b, nums) in enumerate(ph):
+        y = 30 + k * 46
+        s.append(f'<rect x="{yr(a)}" y="{y}" width="{yr(b) - yr(a) - 1}" height="22" fill="#FF3D00"/>'
+                 f'<text x="{yr(a) + 2}" y="{y + 31}" font-size="6.4" font-weight="700">{name}</text>'
+                 f'<text x="{yr(a) + 2}" y="{y + 39}" font-size="6.4">사업 {nums}</text>')
+    s.append('</svg>')
+    return ''.join(s)
+
+CSS += r'''
+.toc.R{break-before:right}
+.toc .tsec{font:700 8.25pt Px;color:#FF3D00;letter-spacing:.08em;margin:7mm 0 0;padding-bottom:1.5mm;border-bottom:2pt solid #000}
+.toc .tsec b{color:#000;margin-right:2mm}
+.toc .tt em{display:block;font:9pt/1.55 Mj;font-style:normal;margin:1mm 0 1.5mm}
+.toc2 .tch2{columns:1}
+.toc2 .tc2{break-inside:avoid;margin:0 0 5mm;border-top:.6pt solid #000;padding-top:2mm}
+.toc2 .tc2>p{margin:0 0 1.5mm;font:700 9.5pt Px}
+.toc2 .tc2>p b{color:#FF3D00;margin-right:2mm}
+.toc2 .tch{margin-left:0}
+.bmf{page:colo;break-before:page;display:block}
+.bmf.L{break-before:left}
+.bmf .bm{position:static}
+'''
+CSS += r'''
+/* paragraphs: first-line indent 1em, no space between; the first paragraph of a chapter or section is not indented */
+.abody p{margin:0;text-indent:1em}
+.abody h2+p,.abody h3+p,.abody h4+p,.abody p.kw+p,.abody blockquote+p,.abody .tfig+p,.abody figure+p,.abody ul+p,.abody ol+p,.abody .tw+p{text-indent:0}
+.abody p.kw,.abody p.tcap,.abody p.src,.abody .refs p,.abody blockquote p,.abody figure p,.abody li p{text-indent:0}
+.abody h3{margin-top:1.2em}
+'''
+CSS += '.orng .asc pre{color:#FF3D00}\n.toc{position:relative}\n'
+CSS += '.ph{overflow:hidden}\n.phx{position:absolute;left:0;top:0;width:200mm;height:270mm;overflow:hidden;font:2pt/1.1 Px;color:#fff}\n'
+CSS += '.dr.top .dr-mid{margin-top:6mm}\n.dr.top .osum p{font-size:8.6pt;line-height:1.7}\n.dr.top{bottom:110mm}\n'
+CSS += '.bmf .mk,.toc .mk{position:static;display:block;height:3pt;line-height:1}\n'
+CSS += r'''
+/* justification (spec 12/12): wider measure per column and tighter set so a line holds about 9 Korean words;
+   extra space goes between characters, not only between words, so no line opens up */
+.abody{column-gap:7mm;word-break:keep-all;line-break:strict}
+.abody p,.abody li{font-size:8.9pt;letter-spacing:-.015em;text-justify:inter-character}
+'''
