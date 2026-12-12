@@ -115,7 +115,7 @@ def glue(h):
 
 def space_cards(h):
     """A term box that sits right after a figure, table, quote or another box moves below the next paragraph."""
-    card = r'(?:</figure>|</table></div>|</blockquote>|</aside>|<p class="src">.*?</p>)'
+    card = r'(?:</figure>|</table></div>|</blockquote>|</aside>|<p class="src">(?:(?!</p>).)*</p>)'
     for _ in range(4):
         h2 = re.sub(r'(' + card + r')\s*(<aside class="term">.*?</aside>)\s*(<p>.*?</p>)', r'\1\n\3\n\2', h, flags=re.S)
         if h2 == h: break
@@ -135,8 +135,13 @@ def major_chapters(h):
     return set(cand[:max(1, len(lens) // 2)])
 
 
+def rq(h):
+    """`> [질문] ...` / `> [Question] ...` becomes the question block (orange rule, arrow); a plain `>` stays a quotation."""
+    return re.sub(r'<blockquote>(\s*)<p>\[(?:질문|Question)\]\s*', r'<blockquote class="rq">\1<p>', h)
+
+
 def md(text, num):
-    h = glue(markdown.markdown(text, extensions=['sane_lists','tables']))
+    h = rq(glue(markdown.markdown(text, extensions=['sane_lists','tables'])))
     # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
     roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
     cnt = [0]

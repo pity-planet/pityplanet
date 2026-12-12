@@ -36,7 +36,7 @@ BREAK_H3 = set()  # headings the lint found stranded at a column end; they get a
 
 def article_chapters(a):
     """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
-    h = B.notes(glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])), 'ko')
+    h = B.notes(B.rq(glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables']))), 'ko')
     # numbers are atomic: justification may not open gaps between their digits
     h = re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
@@ -505,6 +505,8 @@ body{font:9.2pt/1.8 Ser,Mj,serif}
 .ch.plain .cl{color:#000}
 .abody h3{font:700 10pt/1.5 Px;border-top:.5pt solid #000;padding-top:2mm;margin:1.8em 0 .6em}
 /* body quotes are the author's questions: orange bar, larger serif */
+.abody blockquote.rq{border-left:0;padding:3.2mm 0 3.6mm;margin:1.6em 0;border-top:1.6pt solid var(--o);border-bottom:.6pt solid #000;font:700 11pt/1.6 Px;break-inside:avoid;column-span:none}
+.abody blockquote.rq:before{content:'\2192';display:block;color:var(--o);font:700 13pt/1 Px;margin-bottom:1.6mm}
 .abody blockquote{border-left:2pt solid var(--o);padding:.1em 0 .1em 4mm;margin:1.2em 0;font:10.6pt/1.7 Mj}
 /* opener: wide air on top, drawing, title */
 .opener{justify-content:flex-start}
@@ -600,13 +602,74 @@ def make_cover(work):
 
 JUSTIFY_JS = """() => {
   const skip = el => el.closest('.refs,.tw,.tfig,figure,aside,.osum,.opener,.toc');
-  const st = {lines: 0, done: 0, short: 0, maxGap: 0, maxLs: 0, bad: 0, fixed: 0, shrunk: 0};
+  const st = {lines: 0, done: 0, short: 0, maxGap: 0, maxLs: 0, bad: 0, fixed: 0, shrunk: 0, pulled: 0, nofit: 0, reflowed: 0};
   const ALL = [];
   const rng = document.createRange();
   const tgtOf = (p, r) => { const cs = getComputedStyle(p), pr = parseFloat(cs.paddingRight) || 0, c = r.top + r.height / 2;
     const fr = [...p.getClientRects()].filter(q => q.width > 20);
     let best = fr.find(q => c >= q.top - 1 && c <= q.bottom + 1 && r.left >= q.left - 3 && r.left < q.right) || fr.find(q => c >= q.top - 1 && c <= q.bottom + 1) || fr[0];
     return best.right - pr; };
+  // paragraph reflow (least total looseness, breaks inside Korean words allowed at a penalty); falls back to the browser's lines
+  const HG = c => /[가-힣]/.test(c), CLS = /^[,.;:!?)\]}”’」』·%]/, OPN = /[(\[{“‘「『]$/;
+  function reflow(A, fs, tgt, l0, lN, st) {
+    const n = A.length; if (n < 3) return;
+    const sps = A.filter(a => a.sp && a.w > 0).map(a => a.w).sort((x, y) => x - y);
+    const spW = sps.length ? sps[Math.floor(sps.length / 2)] : fs * 0.28;
+    const W1 = tgt - l0 - 0.9, WN = tgt - lN - 0.9;
+    const cw = [0], gc = [0];
+    for (let i = 0; i < n; i++) { cw.push(cw[i] + (A[i].sp ? spW : A[i].w)); gc.push(gc[i] + (A[i].sp ? 1 : 0)); }
+    const nodes = [{s: 0, e: -1, pen: 0}];
+    for (let i = 1; i < n - 1; i++) {
+      if (A[i].ch === ' ' && A[i - 1].ch !== ' ' ) {
+        let j = i + 1; while (j < n && A[j].ch === ' ') j++;
+        if (j >= n) continue;
+        if (CLS.test(A[j].ch) || OPN.test(A[i - 1].ch)) continue;
+        nodes.push({s: j, e: i, pen: 0});
+      } else if (!A[i].sp && !A[i - 1].sp && A[i].n === A[i - 1].n && HG(A[i].ch) && HG(A[i - 1].ch)) {
+        const lone = !(i >= 2 && HG(A[i - 2].ch) && A[i - 2].n === A[i].n) || !(i + 1 < n && HG(A[i + 1].ch) && A[i + 1].n === A[i].n);
+        nodes.push({s: i, e: i, pen: lone ? 1.6 : 0.7});
+      } else if (!A[i].sp && !A[i - 1].sp && A[i].n === A[i - 1].n && !CLS.test(A[i].ch) && !OPN.test(A[i - 1].ch)) {
+        const p_ = A[i - 1].ch, c_ = A[i].ch;
+        if (/[(\u300c\u300e\u201c\[]/.test(c_) && (HG(p_) || /[)\u300d\u300f\u201d\]]/.test(p_))) nodes.push({s: i, e: i, pen: 0.8});
+        else if (/[)\u300d\u300f\u201d\]]/.test(p_) && HG(c_)) nodes.push({s: i, e: i, pen: 0.5});
+        else if (/[\/\-_]/.test(p_) && /[A-Za-z0-9]/.test(c_)) nodes.push({s: i, e: i, pen: 1.0});
+      }
+    }
+    const m = nodes.length, dp = new Array(m).fill(Infinity), prv = new Array(m).fill(-1);
+    dp[0] = 0;
+    const cost = (a, e, W, last) => {
+      const s = nodes[a].s, nat = cw[e] - cw[s], slack = W - nat;
+      if (slack < -0.8) return null;
+      if (last) return 0;
+      const G = gc[e] - gc[s], nch = e - s - G, lsB = fs * 0.03 * nch, ex = Math.max(0, slack - lsB);
+      if (G === 0) return ex > 0 ? 60 : 0;
+      const r = (ex / G) / (0.25 * fs);
+      return r * r + (r > 2 ? 4 * (r - 2) * (r - 2) : 0) + 0.15 * Math.max(0, slack - ex) / (fs * 0.03 * Math.max(1, nch));
+    };
+    let best = Infinity, bestA = -1;
+    for (let a = 0; a < m; a++) {
+      if (dp[a] === Infinity) continue;
+      const W = a === 0 ? W1 : WN;
+      const cl = cost(a, n, W, true);
+      if (cl !== null && dp[a] < best) { best = dp[a]; bestA = a; }
+      for (let b = a + 1; b < m; b++) {
+        const e = nodes[b].e; if (e <= nodes[a].s) continue;
+        const c = cost(a, e, W, false);
+        if (c === null) { if (cw[e] - cw[nodes[a].s] > W + 40) break; continue; }
+        const v = dp[a] + c + nodes[b].pen;
+        if (v < dp[b]) { dp[b] = v; prv[b] = a; }
+      }
+    }
+    if (bestA < 0) { st.nofit++; return; }
+    const starts = []; for (let a = bestA; a >= 0; a = prv[a]) starts.push(a);
+    starts.reverse();
+    let li = 0, nxt = 1;
+    for (let i = 0; i < n; i++) {
+      if (nxt < starts.length && i >= nodes[starts[nxt]].s) { li++; nxt++; }
+      A[i].it[A[i].k][1] = li;
+    }
+    st.reflowed++;
+  }
   document.querySelectorAll('.abody p, .abody li').forEach(p => {
     if (skip(p)) return;
     const body = p.closest('.abody'), bcs = getComputedStyle(body), bR = body.getBoundingClientRect();
@@ -616,26 +679,30 @@ JUSTIFY_JS = """() => {
     const tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
     const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
     // pass 1: which line does every character sit on (documents order, so lines only move forward)
-    let line = -1, cy = null, cx = null;
-    const plan = nodes.map(t => {
+    let line = -1, cy = null, cx = null, left0 = null, leftN = null, top0 = null;
+    const atoms = [];
+    const plan = nodes.map((t, ni) => {
       const items = []; let idx = 0;
       for (const ch of t.data) {
-        const len = ch.length; let ln = line;
-        if (ch !== ' ' && ch !== '\u00a0') {
-          rng.setStart(t, idx); rng.setEnd(t, idx + len);
-          const r = rng.getBoundingClientRect();
+        const len = ch.length; let ln = line, w = 0;
+        const sp = ch === ' ' || ch === '\u00a0';
+        rng.setStart(t, idx); rng.setEnd(t, idx + len);
+        const r = rng.getBoundingClientRect();
+        if (!sp) {
           if (r.width || r.height) {
             const c = r.top + r.height / 2;
             if (cy === null || Math.abs(c - cy) > lh * 0.5 || r.left < cx - 2) { line++; cy = c; }
-            else cy = Math.min(cy, c) === c ? cy : cy;
-            cx = r.left; ln = line;
+            cx = r.left; ln = line; w = r.width;
+            if (line === 0 && left0 === null) { left0 = r.left; top0 = c; }
+            if (line >= 1 && (leftN === null || r.left < leftN)) leftN = r.left;
           }
-        }
-        items.push([ch, ln]); idx += len;
+        } else if (r.width > 0) w = r.width;
+        items.push([ch, ln]); atoms.push({it: items, k: items.length - 1, ch, w, sp, n: ni}); idx += len;
       }
       return [t, items];
     });
     if (line < 1) return;
+    reflow(atoms, fs, tgtOf(p, {top: top0, height: 0, left: left0}), left0, leftN === null ? left0 : leftN, st);
     // pass 2: wrap per line segment
     const spans = [];
     plan.forEach(([t, items]) => {

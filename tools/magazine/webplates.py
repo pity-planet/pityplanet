@@ -36,6 +36,9 @@ def plate(a):
 
 
 CSS = '''
+.art-text blockquote:not(.rq){border-top:1px solid #999;border-bottom:0;font-weight:500}
+.art-text blockquote:not(.rq)::before{content:"\201C";color:#999}
+.art-text blockquote.rq{border-top:2px solid var(--a);border-bottom:1px solid var(--k)}
 .cat{padding:44px 0 10px;border-bottom:2px solid #000}
 .cat-h{font:700 1.5rem/1.2 Galmuri11,monospace;margin:0}
 .cat-l{margin:.4rem 0 0;font-size:.92rem;color:#444}
