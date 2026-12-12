@@ -18,7 +18,6 @@ FORMS = {
     'digital-transition': ['slope', 'line', 'slope', 'waffle', 'dot'],
     'archetypes-zeitgeist-ai': ['dumbbell', 'line', 'matrix', 'dot', 'timeline'],
     'indie-distribution': ['squares', 'ring', 'dot', 'slope', 'columns', 'slope', 'columns'],
-    'onstage-record': ['columns', 'columns', 'dot'],
     'lee-government-culture-policy': ['line', 'columns', 'stack', 'line', 'treemap', 'ring'],
     'korean-arts-market': ['columns', 'dumbbell', 'dot', 'line', 'columns', 'treemap', 'line', 'dot', 'dot'],
     'venue-year': ['stack', 'ring'],
