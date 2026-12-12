@@ -19,7 +19,6 @@ summary_ko: 능력주의는 1958년 마이클 영이 사회학적 풍자에서 �
 summary_en: Meritocracy began in 1958 as Michael Young's satire and now works in Korean everyday speech as a near synonym of fairness. This study reads it as three layers, institution, belief and norm, and argues that debates misfire because one word names all three. Only 21.3% agreed in 2022 that effort brings success, yet 77.5% in 2025 agreed that rewards should follow ability regardless of origin.
 tags: 능력주의 / meritocracy / 能力主義 / méritocratie / 공정 / fairness / 公正 / équité / 귀인 / attribution / 帰属 / attribution / 공정세계 믿음 / belief in a just world / 公正世界信念 / croyance en un monde juste / 자기 낙인 / self-stigma / 自己スティグマ / auto-stigmatisation
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 능력주의, 공정, 귀인, 공정세계 믿음, 능력주의의 역설, 교육 신분, 인천국제공항 보안검색, 불평등 인식</p>

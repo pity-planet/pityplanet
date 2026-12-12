@@ -19,7 +19,6 @@ summary_ko: 트라우마는 몸의 상처를 뜻하던 말에서 출발해 1980�
 summary_en: Trauma began as a word for bodily wounds, became the diagnosis of PTSD in 1980, and now covers everything from a bad memory after a company dinner to the symptoms of disaster survivors. This study traces how its range widened and where a concept that helps people turns into a trap. In a 2023 Seoul survey 98.8% reported a potentially traumatic event, 236 screened positive and 90 were judged likely cases.
 tags: 트라우마 / trauma / トラウマ / traumatisme / 개념 팽창 / concept creep / 概念の拡張 / élargissement conceptuel / 외상 후 스트레스 장애 / post-traumatic stress disorder / 心的外傷後ストレス障害 / trouble de stress post-traumatique / 회복탄력성 / resilience / レジリエンス / résilience / 재난 심리 지원 / disaster mental health support / 災害時の心理支援 / soutien psychologique en cas de catastrophe
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 트라우마, 외상 후 스트레스 장애, 개념 팽창, 회복탄력성, 간접 노출, 재난 심리 지원, 치료의 언어</p>

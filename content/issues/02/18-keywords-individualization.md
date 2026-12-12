@@ -19,7 +19,6 @@ summary_ko: 개인화는 1980년대 중반 울리히 벡이 제도가 집단이 
 summary_en: Individualization was coined in the mid-1980s by Ulrich Beck for institutions that are built around individuals rather than groups. In Korea one word carries both a wider freedom of choice and a transfer of responsibility to the individual. This study separates institution, belief and norm, using one-person households (36.1% in 2024), loneliness (48.9%), youth burnout (32.2%) and 3,924 lonely deaths.
 tags: 개인화 / individualization / 個人化 / individualisation / 자기 책임 / self-responsibility / 自己責任 / responsabilité individuelle / 압축적 근대 / compressed modernity / 圧縮された近代 / modernité comprimée / 사회적 고립 / social isolation / 社会的孤立 / isolement social / 통제 소재 / locus of control / 統制の所在 / lieu de contrôle
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 개인화, 개인주의, 자기 책임, 성찰적 근대, 압축적 근대, 1인 가구, 사회적 고립, 통제 소재</p>
