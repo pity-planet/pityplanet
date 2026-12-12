@@ -2,14 +2,14 @@
 title_en: "The Shape of the Extra Money: Lee Jae-myung's Cultural Policy Against Its Predecessors"
 title_ko: 늘어난 돈의 모양, 이재명 정부 문화정책을 앞선 정부와 견주다
 dek_en: The 2027 culture budget rises 22.6% to 9.6307 trillion won, but 36.6% of the increase is one programme, the Youth Culture Pass.
-dek_ko: 문체부 2027년 예산은 22.6% 늘어 9조 6,307억 원이 되지만, 증가분의 36.6%는 청년문화예술패스 한 사업이다.
+dek_ko: 문화체육관광부 2027년 예산은 22.6% 늘어 9조 6,307억 원이 되지만, 증가분의 36.6%는 청년문화예술패스 한 사업이다.
 cover_en: 36.6% of the increase is one programme
 cover_ko: 증가분의 36.6%가 한 사업
 tag_en: Research
 tag_ko: 연구
 author: 에디터 @yhk
-summary_ko: 문체부 2027년 예산은 9조 6,307억 원으로 확정되어 22.6% 늘었고, 문화예산이 1%를 넘은 2000년 이후 20%대 증가는 처음이다. 그러나 정부 지출에서 문체부가 차지하는 몫은 2022년 1.22%에서 2025년 1.05%로 내려갔다가 2027년에 1.17%로 돌아오는 수준이어서, 문재인 정부 평균 1.24%와 박근혜 정부 말기 1.42%에는 못 미친다. 증가분 1조 7,752억 원의 36.6%는 청년문화예술패스 한 사업이고 이 사업의 집행률은 2024년 24.9%, 2025년 39.0%, 2026년 8월 27.2%였다. 앞선 보수 정부의 비용은 블랙리스트(9,273건), 콘텐츠 쪽으로 기운 배분(2022~2025년 콘텐츠 11.2% 증가, 문화예술 4.6% 감소), 학교예술강사 국고 77.4% 감축에서 확인된다. 이 연구는 규모, 배분, 전달, 자율 네 층에서 정부별 흐름을 숫자로 비교하고, 현 정부의 증액이 어떤 구조에 실려 있는지 읽는다.
-summary_en: The MCST budget for 2027 was settled at 9.6307 trillion won, up 22.6%, the first rise in the twenties since culture spending passed 1% in 2000. Yet the ministry's share of government spending fell from 1.22% in 2022 to 1.05% in 2025 and returns only to 1.17% in 2027, below the Moon-government average of 1.24% and the Park government's 1.42% at its end. Of the 1.7752 trillion won increase, 36.6% is one programme, the Youth Culture Pass, whose execution rate was 24.9% in 2024, 39.0% in 2025 and 27.2% by August 2026. The cost of the earlier conservative governments shows in the blacklist (9,273 cases), an allocation tilted toward content (content up 11.2% and arts down 4.6% from 2022 to 2025) and a 77.4% cut in national funding for school arts instructors. The study compares governments in figures on four layers, scale, allocation, delivery and autonomy, and reads what structure carries the present increase.
+summary_ko: 문화체육관광부(이하 문체부)의 2027년 예산은 9조 6,307억 원으로 확정되어 22.6% 늘었고, 문화예산이 1%를 넘은 2000년 이후 20%대 증가는 처음이다. 그러나 정부 지출에서 문체부가 차지하는 몫은 2022년 1.22%에서 2025년 1.05%로 내려갔다가 2027년에 1.17%로 돌아오는 수준이어서, 문재인 정부 평균 1.24%와 박근혜 정부 말기 1.42%에는 못 미친다. 증가분 1조 7,752억 원의 36.6%는 청년문화예술패스 한 사업이고 이 사업의 집행률은 2024년 24.9%, 2025년 39.0%, 2026년 8월 27.2%였다. 앞선 보수 정부의 비용은 블랙리스트(9,273건), 콘텐츠 쪽으로 기운 배분(2022~2025년 콘텐츠 11.2% 증가, 문화예술 4.6% 감소), 학교예술강사 국고 77.4% 감축에서 확인된다. 이 연구는 규모, 배분, 전달, 자율 네 층에서 정부별 흐름을 숫자로 비교하고, 현 정부의 증액이 어떤 구조에 실려 있는지 읽는다.
+summary_en: The budget of the Ministry of Culture, Sports and Tourism (MCST) for 2027 was settled at 9.6307 trillion won, up 22.6%, the first rise in the twenties since culture spending passed 1% in 2000. Yet the ministry's share of government spending fell from 1.22% in 2022 to 1.05% in 2025 and returns only to 1.17% in 2027, below the Moon-government average of 1.24% and the Park government's 1.42% at its end. Of the 1.7752 trillion won increase, 36.6% is one programme, the Youth Culture Pass, whose execution rate was 24.9% in 2024, 39.0% in 2025 and 27.2% by August 2026. The cost of the earlier conservative governments shows in the blacklist (9,273 cases), an allocation tilted toward content (content up 11.2% and arts down 4.6% from 2022 to 2025) and a 77.4% cut in national funding for school arts instructors. The study compares governments in figures on four layers, scale, allocation, delivery and autonomy, and reads what structure carries the present increase.
 tags: 문화정책 / cultural policy / 文化政策 / politique culturelle / 문화예산 / culture budget / 文化予算 / budget de la culture / 청년문화예술패스 / Youth Culture Pass / 青年文化芸術パス / pass culture des jeunes / 팔길이 원칙 / arm's-length principle / アームズ・レングスの原則 / principe de distance / 블랙리스트 / blacklist / ブラックリスト / liste noire / 미래대응기금 / Future Response Fund / 未来対応基金 / fonds de réponse future
 date: 2026-12-12
 ---
@@ -20,7 +20,7 @@ date: 2026-12-12
 
 ### 1. 문제 제기
 
-2026년 12월 3일 문화체육관광부(문체부)는 2027년 예산이 9조 6,307억 원으로 확정되었다고 밝혔다. 2026년 본예산 7조 8,555억 원보다 22.6% 많고, 문화예산이 처음 1%를 넘은 2000년 이후 20%대로 늘어난 것은 처음이라는 설명이 붙었다.[^1] 정부 총지출 증가율이 정부안 기준 12.8%이니 그 두 배 가까운 속도다.[^2] 문화계가 오래 기다린 숫자처럼 보인다.
+2026년 12월 3일 문화체육관광부(이하 문체부)는 2027년 예산이 9조 6,307억 원으로 확정되었다고 밝혔다. 2026년 본예산 7조 8,555억 원보다 22.6% 많고, 문화예산이 처음 1%를 넘은 2000년 이후 20%대로 늘어난 것은 처음이라는 설명이 붙었다.[^1] 정부 총지출 증가율이 정부안 기준 12.8%이니 그 두 배 가까운 속도다.[^2] 문화계가 오래 기다린 숫자처럼 보인다.
 
 그런데 3년 앞의 숫자는 반대쪽을 가리킨다. 문체부 예산은 2022년 7조 3,968억 원에서 2025년 7조 672억 원으로 4.5% 줄었고, 같은 기간 정부 총지출은 607.7조 원에서 673.3조 원으로 10.8% 늘었다.[^3][^4][^2] 정부 지출에서 문체부가 차지하는 몫은 1.22%에서 1.05%로 내려갔다. 그 몫이 다시 1.17%까지 올라온 것이 2027년 예산이다. 한 번의 큰 증액이 몇 해의 후퇴를 메우는지, 그 증액이 어떤 사업에 실려 있는지가 이 글이 던지는 첫 질문이다.
 
@@ -34,7 +34,7 @@ date: 2026-12-12
 
 ### 3. 자료와 정의
 
-자료는 문체부 보도자료와 계획 원문, 국회예산정책처(NABO)의 위원회별 분석, 학술지 논문을 우선했고, 보도는 보조로만 썼다. 어느 수치가 어느 수준에서 확인되었는지는 표 1에 적었다.
+자료는 문체부 보도자료와 계획 원문, 국회예산정책처(이하 NABO)의 위원회별 분석, 학술지 논문을 우선했고, 보도는 보조로만 썼다. 어느 수치가 어느 수준에서 확인되었는지는 표 1에 적었다.
 
 <p class="tcap" id="tab1"><b>표 1</b> 자료와 확인 수준</p>
 
@@ -43,7 +43,7 @@ date: 2026-12-12
 | 예산 규모 2009~2027 | 문체부 연도별 예산 보도자료, NABO 분야별 재원배분 | 원문 대조 |
 | 부문별 배분 2021~2027 | 문체부 보도자료 부문 표 | 원문 대조 |
 | 감액 원인(2023) | NABO 2023년도 예산안 분석 | 원문 대조 |
-| 학교예술강사, 청년문화예술패스, 예술활동증명, 문예기금 | NABO 2025회계연도 결산 분석, 2027년도 예산안 분석 | 원문 대조 |
+| 학교예술강사, 청년문화예술패스, 예술활동증명, 문화예술진흥기금 | NABO 2025회계연도 결산 분석, 2027년도 예산안 분석 | 원문 대조 |
 | 중장기 계획 | 문체부 계획 보도자료 | 원문 대조 |
 | 블랙리스트 규모 | 진상조사위 발표를 옮긴 보도, 학술 논문 | 보도 인용, 논문 대조 |
 | 기관 개편, 법안 | 통신사·일간지 보도 | 보도 |
@@ -60,7 +60,7 @@ date: 2026-12-12
 
 네 층은 서로 다른 방향으로 움직일 수 있다. 박근혜 정부는 규모를 가장 크게 키운 정부이면서 블랙리스트를 만든 정부이기도 하다. 규모가 컸다는 사실이 자율이 있었다는 증거가 되지 못한다.
 
-자율의 층에는 팔길이 원칙이 쓰인다. 한국에서 이 원칙은 김대중 정부 때 담론으로 들어왔고 참여정부가 한국문화예술위원회(한예위)를 세우며 제도가 되었다.[^11] 그러나 김자영은 담론의 정합성은 있어도 구조의 정합성은 없다고 평가했다. 정부와 한예위가 상명하복의 관계에 있고 정책이 정권의 이념 지향에 따라 좌우되기 때문이다.[^11]
+자율의 층에는 팔길이 원칙이 쓰인다. 한국에서 이 원칙은 김대중 정부 때 담론으로 들어왔고 참여정부가 한국문화예술위원회(이하 한예위)를 세우며 제도가 되었다.[^11] 그러나 김자영은 담론의 정합성은 있어도 구조의 정합성은 없다고 평가했다. 정부와 한예위가 상명하복의 관계에 있고 정책이 정권의 이념 지향에 따라 좌우되기 때문이다.[^11]
 
 <aside class="term"><b>팔길이 원칙</b> 정부가 예산은 대되, 누구를 지원할지는 정부에서 떨어진 전문가 기구가 정하게 하는 원칙. 정부와 지원 결정 사이에 팔 하나 길이의 거리를 두자는 뜻이다. 정치가 예술의 내용을 고르지 못하게 하는 장치다.</aside>
 
@@ -184,7 +184,7 @@ date: 2026-12-12
 
 2018년 5월 도종환 장관은 블랙리스트를 공식으로 사과하고 문화비전 2030을 냈다. 자율성, 다양성, 창의성을 3대 가치로 하고 9대 의제 37개 과제를 담았으며, 8,000여 명이 의견을 보탰다.[^26] 예술인 고용보험은 2020년 12월 10일 시행되었다. 예술인복지법상 문화예술용역 계약을 맺은 예술인이 대상이고 월 소득 50만 원 미만은 빠지며, 보험료는 노사 각각 0.8%다.[^27] 예술인의 지위와 권리의 보장에 관한 법률은 2022년 9월 25일 시행되었다.[^28]
 
-이 정부의 성과는 제도에 있었다. 한편 예산에서는 앞서 본 대로 비중이 1.22~1.26%에 머물렀다. 2018년 예산 심사 때 국회 상임위 검토보고서는 한예위 공연예술센터 운영비가 94.93억 원에서 21.59억 원으로 77% 줄고 콘텐츠진흥원 지원이 220억 원으로 3년 연속, 8.7% 줄었다고 지적했다.[^29] 문재인 정부가 문체부 예산을 크게 늘린 해는 2019년이다.
+이 정부의 성과는 제도에 있었다. 한편 예산에서는 앞서 본 대로 비중이 1.22~1.26%에 머물렀다. 2018년 예산 심사 때 국회 상임위 검토보고서는 한예위 공연예술센터 운영비가 94.93억 원에서 21.59억 원으로 77% 줄고 한국콘텐츠진흥원 지원이 220억 원으로 3년 연속, 8.7% 줄었다고 지적했다.[^29] 문재인 정부가 문체부 예산을 크게 늘린 해는 2019년이다.
 
 ### 3. 윤석열 정부, 법정계획과 현장의 거리
 
@@ -202,9 +202,9 @@ date: 2026-12-12
 
 예산과 계획이 현장에 닿으려면 기관을 거친다. 연속 계열을 비교할 수 있는 곳은 한예위의 문화예술진흥기금(문예기금), 예술인복지재단의 예술활동증명, 학교예술강사 사업이다. 나머지 기관은 해당 연도의 사업 수치로 읽는다.
 
-### 1. 한예위와 문예기금
+### 1. 한국문화예술위원회와 문화예술진흥기금
 
-한예위가 운용하는 문예기금의 문체부 확정 편성액은 2021년 3,231억 원, 2022년 3,880억 원, 2023년 4,079억 원, 2024년 4,462억 원이었다.[^17] 결산 기준 지출 총계는 2023년 5,756억 원, 2024년 4,933억 원, 2025년 5,293억 원이고 2026년 계획은 6,325억 원, 2027년 안은 6,176억 원이다.[^5][^6] 두 계열은 범위가 달라 나란히 놓을 수 없다. 앞의 것은 문체부가 발표한 예산이고 뒤의 것은 결산상 기금 지출 총계다.
+한예위가 운용하는 문화예술진흥기금(이하 문예기금)의 문체부 확정 편성액은 2021년 3,231억 원, 2022년 3,880억 원, 2023년 4,079억 원, 2024년 4,462억 원이었다.[^17] 결산 기준 지출 총계는 2023년 5,756억 원, 2024년 4,933억 원, 2025년 5,293억 원이고 2026년 계획은 6,325억 원, 2027년 안은 6,176억 원이다.[^5][^6] 두 계열은 범위가 달라 나란히 놓을 수 없다. 앞의 것은 문체부가 발표한 예산이고 뒤의 것은 결산상 기금 지출 총계다.
 
 더 중요한 것은 돈이 어디서 오느냐다. 2025년 결산 총계 5,293억 원 가운데 자체 수입은 827억 원(15.6%)이고 정부 내부 수입이 3,977억 원(75.1%)이다. 내부 수입의 내용은 복권기금 2,677억 원, 국민체육진흥기금 1,000억 원, 일반회계 300억 원이다.[^5] 국회예산정책처는 여유자금 적립금이 줄어 고갈이 우려된다고 지적했다.[^5]
 
@@ -243,11 +243,11 @@ date: 2026-12-12
 
 2022년에 신청 6만 703건 가운데 4만 2,754건이 승인되었다. 2024년에는 5만 322건이 신청해 1만 5,926건이 승인되어, 승인 건수가 2년 만에 62.8% 줄었다. 2025년 신청은 6만 6,456건으로 늘었는데 승인은 2만 609건이다. 평균 처리 기간은 2019년 3주에서 2022년 19주까지 늘었다가 2025년에 12주였고, 2026년 1~3월 신청만 4만 3,419건이 들어와 2025년 전체의 65%에 이르렀다.[^5] 2023년 예술인복지법 개정으로 지역문화재단 12곳이 1차 행정 심의를 맡았는데도 지연은 풀리지 않았다.[^5]
 
-승인률이 70.4%에서 31.0%로 내려간 이유를 국회예산정책처 보고서는 설명하지 않는다. 장관은 2026년 5월 "예술활동증명 개선 TF"를 말했다.[^5] 이 하락은 윤석열 정부 기간과 겹치고 2025년 6월 이후 값은 이재명 정부에도 걸쳐 있으므로 어느 쪽의 선택이라고 단정할 수 없다. 분명한 것은 2024년과 2025년에 승인 건수가 신청 건수의 31%에 그쳤다는 사실이다.
+승인률이 70.4%에서 31.0%로 내려간 이유를 국회예산정책처 보고서는 설명하지 않는다. 장관은 2026년 5월 "예술활동증명 개선 TF"(전담 작업반)를 말했다.[^5] 이 하락은 윤석열 정부 기간과 겹치고 2025년 6월 이후 값은 이재명 정부에도 걸쳐 있으므로 어느 쪽의 선택이라고 단정할 수 없다. 분명한 것은 2024년과 2025년에 승인 건수가 신청 건수의 31%에 그쳤다는 사실이다.
 
-### 3. 예경, 콘진원, 지역문화진흥원과 개편안
+### 3. 예술경영지원센터, 한국콘텐츠진흥원, 지역문화진흥원과 개편안
 
-2026년 9월 3일 정부는 공공기관 기능 개혁에서 문체부 산하 17곳을 7곳으로 줄이겠다고 밝혔다. 예술경영지원센터와 공예·디자인 분야 일부 기능, 국립박물관문화재단, 국립문화공간재단은 한국문화예술산업진흥원(가칭)으로, 지역문화진흥원과 한국문화예술교육진흥원, 한국문화정보원, 한복 관련 센터 등은 한국문화진흥원으로 합쳐진다. 국악방송과 전통공연예술진흥재단은 국악문화산업진흥원이 된다. 고용은 승계한다고 했다.[^7] 이 보도에는 한예위와 예술인복지재단, 콘텐츠진흥원이 나오지 않는다.
+2026년 9월 3일 정부는 공공기관 기능 개혁에서 문체부 산하 17곳을 7곳으로 줄이겠다고 밝혔다. 예술경영지원센터와 공예·디자인 분야 일부 기능, 국립박물관문화재단, 국립문화공간재단은 한국문화예술산업진흥원(가칭)으로, 지역문화진흥원과 한국문화예술교육진흥원, 한국문화정보원, 한복 관련 센터 등은 한국문화진흥원으로 합쳐진다. 국악방송과 전통공연예술진흥재단은 국악문화산업진흥원이 된다. 고용은 승계한다고 했다.[^7] 이 보도에는 한예위와 예술인복지재단, 한국콘텐츠진흥원이 나오지 않는다.
 
 12일 뒤인 9월 15일 문체부는 제3차 지역문화진흥기본계획(2026~2030)을 냈다. 4대 전략 16개 과제를 두고 기초지자체가 문화기본권 보장 계획을 세워 다년 정책협약을 맺게 하며, 임의 규정인 지역문화진흥기금을 강행 규정으로 바꾸는 방안을 검토하고 지역문화진흥원의 역할을 강화한다고 했다.[^8] 보도자료에는 예산 숫자가 없고 지역문화진흥원이 개편안에서 다른 기관과 합쳐진다는 언급도 없다. 역할 강화와 통합이 어떻게 양립하는지는 두 문서 어디에도 적혀 있지 않다.
 
@@ -362,7 +362,7 @@ date: 2026-12-12
 
 문체부 2027년 예산 9조 6,307억 원은 22.6% 늘었고 비중으로는 1.17%다. 윤석열 정부 3년의 1.05~1.06%보다는 높고 문재인 정부 5년의 평균 1.24%에는 못 미치며 박근혜 정부 말기의 1.42%와는 거리가 멀다. 증가분의 36.6%는 집행률 27~39%의 청년문화예술패스이고, 콘텐츠 증가분의 72.3%는 펀드 출자다. 보수 정부의 비용은 자율(블랙리스트 9,273), 배분(콘텐츠 11.2%, 문화예술 4.6% 감소), 전달(학교예술강사 77.4% 감소)에서 확인된다. 현 정부는 규모를 키웠지만 한예위의 재원 구조와 지역 매칭 조건은 확인된 자료에서 달라지지 않았다.
 
-한계는 다음과 같다. 규모 비교는 문체부 소관 총지출 기준이어서 국가유산을 포함한 재정 분야 통계와 값이 다르고, 2011년 값은 표에 넣지 않았다. 기관별 연속 예산은 문예기금과 학교예술강사 사업, 예술활동증명으로 한정했고, 콘텐츠진흥원과 예술경영지원센터, 지역문화재단의 개별 시계열은 다루지 않았다. 기관장 인사 문제도 범위 밖이다. 분석 대상은 예산과 집행 지표이고, 관람이나 예술인 소득의 변화는 정책의 효과로 추정하지 않는다. 2027년 수치는 확정 예산이지 집행 결과가 아니고, 청년문화예술패스의 2026년 집행률은 8월 말 기준이다. 예술활동증명 승인률의 하락 원인은 공개 자료에 없어 단정하지 않는다.
+한계는 다음과 같다. 규모 비교는 문체부 소관 총지출 기준이어서 국가유산을 포함한 재정 분야 통계와 값이 다르고, 2011년 값은 표에 넣지 않았다. 기관별 연속 예산은 문예기금과 학교예술강사 사업, 예술활동증명으로 한정했고, 한국콘텐츠진흥원과 예술경영지원센터, 지역문화재단의 개별 시계열은 다루지 않았다. 기관장 인사 문제도 범위 밖이다. 분석 대상은 예산과 집행 지표이고, 관람이나 예술인 소득의 변화는 정책의 효과로 추정하지 않는다. 2027년 수치는 확정 예산이지 집행 결과가 아니고, 청년문화예술패스의 2026년 집행률은 8월 말 기준이다. 예술활동증명 승인률의 하락 원인은 공개 자료에 없어 단정하지 않는다.
 
 ## 참고문헌
 
@@ -449,7 +449,7 @@ Total spending alone misses too much, so this study reads policy on four layers.
 
 The layers can move in opposite directions. The Park government grew the budget faster than any other and also built the blacklist. A large budget is not evidence of autonomy.
 
-For autonomy the relevant idea is the arm's-length principle. It entered Korean debate under Kim Dae-jung and became an institution when the Roh Moo-hyun government created the Arts Council Korea (ARKO).[^11] Kim Ja-young finds that the council fits the principle in discourse but not in structure, because the government and the council stand in a chain of command and policy swings with the ideology of each administration.[^11]
+For autonomy the relevant idea is the arm's-length principle. It entered Korean debate under Kim Dae-jung and became an institution when the Roh Moo-hyun government created the Arts Council Korea (hereafter ARKO).[^11] Kim Ja-young finds that the council fits the principle in discourse but not in structure, because the government and the council stand in a chain of command and policy swings with the ideology of each administration.[^11]
 
 <aside class="term"><b>Arm's-length principle</b> Government pays, but an expert body at a distance from government decides whom to fund. The distance of one arm's length is meant to keep politics from choosing the content of art.</aside>
 
@@ -589,7 +589,7 @@ Two targets need care. The "2%" in the national agenda uses culture finance, sta
 
 ## VI. Institutions
 
-Money reaches the field through institutions. Continuous series exist for three: the Culture and Arts Promotion Fund run by ARKO, arts activity certification at the Korea Artists Welfare Foundation, and the school arts instructor programme. The other bodies are read through programme figures for single years.
+Money reaches the field through institutions. Continuous series exist for three: the Culture and Arts Promotion Fund run by ARKO (the arts fund), arts activity certification at the Korea Artists Welfare Foundation, and the school arts instructor programme. The other bodies are read through programme figures for single years.
 
 ### 1. ARKO and the arts fund
 
@@ -634,7 +634,7 @@ In 2022, 42,754 of 60,703 applications were approved. In 2024, 15,926 of 50,322 
 
 The NABO report does not explain why the approval rate fell from 70.4% to 31.0%. In May 2026 the minister mentioned a task force to improve certification.[^5] The decline overlaps the Yoon years, and the 2025 figure also covers the months after June in which Lee governed, so it cannot be pinned on either. What is clear is that in 2024 and 2025 approvals were 31% of applications.
 
-### 3. KAMS, the content agency, the regional culture agency and the reform plan
+### 3. The Korea Arts Management Service, the Korea Creative Content Agency, the regional culture agency and the reform plan
 
 On 3 September 2026 the government announced a public-sector reform that would cut 17 bodies under the MCST to seven. The Korea Arts Management Service, some crafts and design functions, the National Museum Foundation and the National Cultural Space Foundation would merge into a Korea Arts Industry Promotion Agency (provisional name). The Korea Regional Cultural Promotion Agency, the Korea Arts and Culture Education Service, the Korea Culture Information Service and a hanbok centre, among others, would merge into a Korea Culture Promotion Agency. Gugak Broadcasting and a traditional performing arts foundation would become a gugak culture-industry agency. Employment would carry over.[^7] The report does not mention ARKO, the Artists Welfare Foundation or the content agency.
 
@@ -751,7 +751,7 @@ Fifth, the regions. Gwangju's national subsidies fell 59% in three years and 76.
 
 The MCST budget of 9.6307 trillion won for 2027 rises 22.6% and is 1.17% of spending. That is above the 1.05–1.06% of the Yoon years, below the Moon average of 1.24% and well short of the 1.42% at the end of the Park government. Of the increase, 36.6% is the Youth Culture Pass, whose execution rate has been 27–39%, and 72.3% of the rise in content is fund contributions. The cost of the conservative governments shows in autonomy (9,273 blacklist cases), allocation (content up 11.2% while arts fell 4.6%) and delivery (school arts instruction down 77.4%). The current government has enlarged the budget, but in the sources reviewed its funding structure for ARKO and its local-matching condition have not changed.
 
-The limits are these. Scale is compared on MCST total expenditure, which differs from government statistics for the culture, sports and tourism field including heritage, and the 2011 value is not in the table. Continuous institutional budgets are limited to the arts fund, school arts instruction and arts activity certification, and series for the content agency, KAMS and the regional culture foundations are not covered. Appointments of agency heads are outside scope. The object of analysis is budget and execution indicators, and changes in attendance or artists' income are not inferred as effects of policy. The 2027 figures are settled budgets and not execution results, and the 2026 execution rate of the Pass is as of the end of August. The cause of the fall in the approval rate is not in public data and is not asserted.
+The limits are these. Scale is compared on MCST total expenditure, which differs from government statistics for the culture, sports and tourism field including heritage, and the 2011 value is not in the table. Continuous institutional budgets are limited to the arts fund, school arts instruction and arts activity certification, and series for the content agency, the Korea Arts Management Service and the regional culture foundations are not covered. Appointments of agency heads are outside scope. The object of analysis is budget and execution indicators, and changes in attendance or artists' income are not inferred as effects of policy. The 2027 figures are settled budgets and not execution results, and the 2026 execution rate of the Pass is as of the end of August. The cause of the fall in the approval rate is not in public data and is not asserted.
 
 ## References
 
