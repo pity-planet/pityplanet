@@ -1,8 +1,8 @@
 ---
-title_en: "Essays on Taste, Part 1: Finding and Forming What We Like"
-title_ko: "취향에 관한 소고 1부: 좋아하는 것으로 자신을 설명해야 하는 사회"
-dek_en: In 2026, 78.8% of Koreans surveyed said they would rather spend on what they truly like than on what many people like. This essay asks how taste is formed and why it became the language of identity.
-dek_ko: 2026년 조사에서 응답자의 78.8%는 많은 사람이 좋아하는 것보다 자신이 진짜 좋아하는 것에 돈을 쓰겠다고 답했다. 취향은 어떻게 만들어지고, 왜 자신을 설명하는 언어가 되었는지 따져 본다.
+title_en: "A Person Explained by What They Like"
+title_ko: "좋아하는 것으로 설명되는 사람"
+dek_en: Essays on Taste, Part 1. In 2026, 78.8% of Koreans surveyed said they would rather spend on what they truly like than on what many people like. This essay asks how taste is formed and why it became the language of identity.
+dek_ko: 「취향에 관한 소고」 1부. 2026년 조사에서 응답자의 78.8%는 많은 사람이 좋아하는 것보다 자신이 진짜 좋아하는 것에 돈을 쓰겠다고 답했다. 취향은 어떻게 만들어지고, 왜 자신을 설명하는 언어가 되었는지 따져 본다.
 cover_en: 78.8% would rather spend on what they truly like
 cover_ko: 내가 진짜 좋아하는 것에 쓴다 78.8%
 tag_en: Research
@@ -16,8 +16,8 @@ category: think
 order: 11
 author: 에디터 @yhk
 draft: true
-summary_ko: 「취향에 관한 소고」 3부작의 첫 편으로, 취향이 어떻게 발견되고 형성되는지를 따져 오늘의 한국 사회가 개인에게 무엇을 요구하는지 진단한다. 출발점은 2026년 8월 조사에서 응답자의 78.8%가 자신이 진짜 좋아하는 것에 돈을 쓰겠다고 답했고, 2025년 말 정부 분석에서 진정성과 자기결정 관련 언급이 늘었다는 사실이다. 방법은 심리학, 사회학, 철학 문헌과 최근 조사 자료를 겹쳐 읽는 문헌 연구다. 결론은 세 가지다. 첫째, 취향은 개인 안에서 완성되어 있다가 발견되는 대상이 아니고, 노출과 반복, 타인의 선택, 몸과 도구와 모임이 함께 만드는 활동의 결과다. 둘째, 취향이 정체성의 증거가 된 것은 자기 설명의 부담이 커진 사회에서 취향이 가장 쉽게 내놓을 수 있는 답이기 때문이며, MBTI의 유행과 자기계발적 취향 탐색이 그 사례다. 셋째, 취향 공동체는 소속과 차별화라는 상반된 두 욕구를 한꺼번에 채워 주지만, 같은 장치가 타인의 취향으로 자신을 확인하는 습관을 굳힌다. 이 진단은 취향을 어떻게 보여 주고 소비하는가를 다룰 2부와, 선택을 어디까지 스스로 하는가를 다룰 3부로 이어진다.
-summary_en: This is the first of three essays on taste and contemporary life. It asks how taste is found and formed, and what that shows about the demands society now places on individuals. The starting point is a survey of August 2026 in which 78.8% said they would rather spend on what they truly like than on what many people like, and a government analysis of late 2025 that recorded more mentions of authenticity and self-determination. The method is a literature study that reads psychology, sociology and philosophy against recent survey data. It reaches three conclusions. First, taste is not a finished inner possession waiting to be discovered. It is the outcome of an activity shaped by exposure and repetition, other people's choices, and bodies, tools and gatherings. Second, taste became evidence of identity because, in a society that asks people to explain themselves, taste is the easiest answer to hand over; the spread of MBTI and the self-improving search for taste are examples. Third, taste communities satisfy two opposed needs, belonging and differentiation, at once, yet the same arrangement strengthens the habit of confirming oneself through other people's taste. The diagnosis leads to Part 2, on how taste is displayed and consumed, and Part 3, on how far choices are still one's own.
+summary_ko: 「취향에 관한 소고」 3부작의 첫 편으로, 취향이 어떻게 발견되고 형성되는지를 따져 오늘의 한국 사회가 개인에게 무엇을 요구하는지 진단한다. 출발점은 2026년 7월 말 조사에서 응답자의 78.8%가 자신이 진짜 좋아하는 것에 돈을 쓰겠다고 답했고, 2025년 말 정부 분석에서 진정성과 자기결정 관련 언급이 늘었다는 사실이다. 방법은 심리학, 사회학, 철학 문헌과 최근 조사 자료를 겹쳐 읽는 문헌 연구다. 결론은 세 가지다. 첫째, 취향은 개인 안에서 완성되어 있다가 발견되는 대상이 아니고, 노출과 반복, 타인의 선택, 몸과 도구와 모임이 함께 만드는 활동의 결과다. 둘째, 취향이 정체성의 증거가 된 것은 자기 설명의 부담이 커진 사회에서 취향이 가장 쉽게 내놓을 수 있는 답이기 때문이며, MBTI의 유행과 자기계발적 취향 탐색이 그 사례다. 셋째, 취향 공동체는 소속과 차별화라는 상반된 두 욕구를 한꺼번에 채워 주지만, 같은 장치가 타인의 취향으로 자신을 확인하는 습관을 굳힌다. 이 진단은 취향을 어떻게 보여 주고 소비하는가를 다룰 2부와, 선택을 어디까지 스스로 하는가를 다룰 3부로 이어진다.
+summary_en: This is the first of three essays on taste and contemporary life. It asks how taste is found and formed, and what that shows about the demands society now places on individuals. The starting point is a survey of late July 2026 in which 78.8% said they would rather spend on what they truly like than on what many people like, and a government analysis of late 2025 that recorded more mentions of authenticity and self-determination. The method is a literature study that reads psychology, sociology and philosophy against recent survey data. It reaches three conclusions. First, taste is not a finished inner possession waiting to be discovered. It is the outcome of an activity shaped by exposure and repetition, other people's choices, and bodies, tools and gatherings. Second, taste became evidence of identity because, in a society that asks people to explain themselves, taste is the easiest answer to hand over; the spread of MBTI and the self-improving search for taste are examples. Third, taste communities satisfy two opposed needs, belonging and differentiation, at once, yet the same arrangement strengthens the habit of confirming oneself through other people's taste. The diagnosis leads to Part 2, on how taste is displayed and consumed, and Part 3, on how far choices are still one's own.
 tags: 취향 / taste / 趣味 / goût / 정체성 / identity / アイデンティティ / identité / 자기개념 / self-concept / 自己概念 / concept de soi / 취향 공동체 / taste community / 趣味共同体 / communauté de goût / MBTI / MBTI / MBTI / MBTI / 최적 차별성 / optimal distinctiveness / 最適弁別性 / distinctivité optimale / 진정성 / authenticity / 真正性 / authenticité
 date: 2026-12-12
 ---
@@ -30,7 +30,7 @@ date: 2026-12-12
 
 ### 1. 문제 제기
 
-2026년 8월 마크로밀 엠브레인의 트렌드모니터는 만 13세부터 69세까지 전국 남녀 1,200명에게 주류 문화와 비주류 문화에 관한 인식을 물었다.[^1] 응답자의 78.8%는 많은 사람이 좋아하는 것보다 자신이 진짜 좋아하는 것에 돈을 쓰고 싶다고 답했고, 77.1%는 남들이 잘 모르는 취향이어도 자신의 만족이 크면 충분하다고 답했다. 최근 더 중요해진 것을 고르는 중복 응답 문항에서 '내가 정말 좋아하는 취향'은 56.9%로, '건강한 생활 리듬'(45.5%)과 '보여 주기보다 실제 만족감'(40.9%)보다 앞섰다. 자신의 취향이 주류인지 비주류인지 크게 신경 쓰지 않는다는 응답도 69.1%였다.
+마크로밀 엠브레인의 트렌드모니터는 2026년 7월 28일부터 30일까지 만 13세부터 69세까지 전국 남녀 1,200명에게 주류 문화와 비주류 문화에 관한 인식을 물었고, 결과를 8월 18일에 공표했다.[^1] 응답자의 78.8%는 많은 사람이 좋아하는 것보다 자신이 진짜 좋아하는 것에 돈을 쓰고 싶다고 답했고, 77.1%는 남들이 잘 모르는 취향이어도 자신의 만족이 크면 충분하다고 답했다. 최근 더 중요해진 것을 고르는 중복 응답 문항에서 '내가 정말 좋아하는 취향'은 56.9%로, '건강한 생활 리듬'(45.5%)과 '보여 주기보다 실제 만족감'(40.9%)보다 앞섰다. 자신의 취향이 주류인지 비주류인지 크게 신경 쓰지 않는다는 응답도 69.1%였다.
 
 비슷한 흐름은 정부 쪽 분석에도 나타난다. 문화체육관광부가 2025년 12월 31일 발표한 「2026 사회문화 트렌드」는 1월부터 11월까지의 온라인 빅데이터 5억 3,800만 건에서 키워드 7만 4,760개를 뽑아 여섯 가지 흐름을 정리했는데, 그중 하나가 '진정성과 초개인화의 시대'였다. 진정성 언급량은 전년보다 10% 늘었고 연관어에는 개인, 정체성, 선택, 자기결정이 들어 있었다.[^2] 부처가 내린 정의는 삶의 선택을 사회의 기준이나 집단의 기대에 맡기지 않고 자신의 정체성과 가치에 따라 하는 것이다. 이 정의에서 눈여겨볼 점은 취향이라는 말이 직접 나오지 않아도, 무엇을 고르고 무엇을 좋아하는지가 곧 정체성의 문제로 읽힌다는 것이다.
 
@@ -289,7 +289,7 @@ MBTI 같은 유형 검사가 자기 이해의 도구인지 고정관념의 도�
 
 ## 참고문헌
 
-1. 마크로밀 엠브레인 트렌드모니터. 「주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명). 2026.8. 보도자료 전재: 엠브레인 갤러리 「유행< 취향, 인맥< 컨디션… '나'를 돌보는 요즘 사람들의 선택」. 2026.8.18. https://gall.dcinside.com/embrain/189
+1. 마크로밀 엠브레인 트렌드모니터. 「2026 주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명, 조사 2026.7.28~30). 2026.8.18 공표. https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
 2. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. "Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'". 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
 3. 엠브레인 트렌드모니터. 「자아 정체성 및 MBTI 인식 조사」(전국 19~59세 성인 1,000명). 보도 인용: 아시아경제. "MBTI Replacing Blood Types... 'It's a Tool to Understand Others'". 2023.5.8. https://www.asiae.co.kr/en/article/2023050816001086349
 4. 아시아경제. "Neighborhood Friend-Making 'Danggeun Meeting'... Surpasses 15 Million Users". 2024.7.31. https://www.asiae.co.kr/en/article/2024073109393063348
@@ -305,7 +305,7 @@ MBTI 같은 유형 검사가 자기 이해의 도구인지 고정관념의 도�
 14. Reckwitz, Andreas. The Society of Singularities. Trans. Valentine Pakis. Cambridge: Polity, 2020. (독일어 원저 Die Gesellschaft der Singularitäten, Suhrkamp, 2017)
 15. Markus, Hazel Rose, and Shinobu Kitayama. "Culture and the Self: Implications for Cognition, Emotion, and Motivation." Psychological Review 98(2) (1991): 224–253.
 16. Kim, Heejung, and Hazel Rose Markus. "Deviance or Uniqueness, Harmony or Conformity? A Cultural Analysis." Journal of Personality and Social Psychology 77(4) (1999): 785–800.
-17. Otterbring, Tobias, Neeraj Bhatnagar, and Magdalena Folwarczny. "Selecting the Special or Choosing the Common? A High-Powered Conceptual Replication of Kim and Markus' (1999) Pen Study." Journal of Social Psychology (2022). https://doi.org/10.1080/00224545.2022.2036670
+17. Otterbring, Tobias, Neeraj Bhatnagar, and Magdalena Folwarczny. "Selecting the Special or Choosing the Common? A High-Powered Conceptual Replication of Kim and Markus' (1999) Pen Study." Journal of Social Psychology 164(2) (2022): 244–250. https://doi.org/10.1080/00224545.2022.2036670
 18. 한병철. 『피로사회』. 김태환 옮김. 문학과지성사, 2012. (독일어 원저 Müdigkeitsgesellschaft, 2010)
 19. Ehrenberg, Alain. La Fatigue d'être soi: Dépression et société. Paris: Odile Jacob, 1998.
 20. Baumeister, Roy F., and Mark R. Leary. "The Need to Belong: Desire for Interpersonal Attachments as a Fundamental Human Motivation." Psychological Bulletin 117(3) (1995): 497–529.
@@ -328,7 +328,7 @@ MBTI 같은 유형 검사가 자기 이해의 도구인지 고정관념의 도�
 
 ### 1. The Problem
 
-In August 2026 Macromill Embrain's Trend Monitor asked 1,200 men and women aged 13 to 69 across the country about their views on mainstream and non-mainstream culture.[^1] Of the respondents, 78.8% said they would rather spend money on what they truly like than on what many people like, and 77.1% said a taste few others know is enough if their own satisfaction is high. In a multiple-response item on what had become more important lately, "the taste I really like" came first at 56.9%, ahead of "a healthy daily rhythm" (45.5%) and "real satisfaction over showing off" (40.9%). And 69.1% said they did not much care whether their taste was mainstream or niche.
+From 28 to 30 July 2026 Macromill Embrain's Trend Monitor asked 1,200 men and women aged 13 to 69 across the country about their views on mainstream and non-mainstream culture, and published the results on 18 August.[^1] Of the respondents, 78.8% said they would rather spend money on what they truly like than on what many people like, and 77.1% said a taste few others know is enough if their own satisfaction is high. In a multiple-response item on what had become more important lately, "the taste I really like" came first at 56.9%, ahead of "a healthy daily rhythm" (45.5%) and "real satisfaction over showing off" (40.9%). And 69.1% said they did not much care whether their taste was mainstream or niche.
 
 The government's own analysis points the same way. "2026 Sociocultural Trends," released by the Ministry of Culture, Sports and Tourism on 31 December 2025, drew 74,760 keywords from 538 million pieces of online big data collected from January to November and sorted them into six trends, one of which was "the era of authenticity and hyper-personalization." Mentions of authenticity rose 10% on the year, and the related terms included individual, identity, choice and self-determination.[^2] The Ministry defined authenticity as making life choices according to one's own identity and values and not leaving them to social standards or group expectations. The word taste does not appear in that definition, yet what one chooses and likes is plainly read as a question of identity.
 
@@ -587,7 +587,7 @@ Part 2 takes up the next stage of this hypothesis. If taste is evidence of ident
 
 ## References
 
-1. Macromill Embrain Trend Monitor. Survey on Mainstream vs Non-Mainstream Culture (1,200 men and women aged 13 to 69 nationwide). August 2026. Press release reposted on the Embrain gallery, "Taste over trends, condition over networks" (in Korean), 18 August 2026. https://gall.dcinside.com/embrain/189
+1. Macromill Embrain Trend Monitor. 2026 Survey on Mainstream vs Non-Mainstream Culture (1,200 men and women aged 13 to 69 nationwide; fieldwork 28–30 July 2026). Published 18 August 2026 (in Korean). https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
 2. Ministry of Culture, Sports and Tourism. 2026 Sociocultural Trends. 31 December 2025. As reported in Asia Economy, "Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'", 31 December 2025. https://www.asiae.co.kr/en/article/2025123110105553083
 3. Embrain Trend Monitor. Self-Identity and MBTI Awareness Survey (1,000 adults aged 19 to 59 nationwide). As reported in Asia Economy, "MBTI Replacing Blood Types... 'It's a Tool to Understand Others'", 8 May 2023. https://www.asiae.co.kr/en/article/2023050816001086349
 4. Asia Economy. "Neighborhood Friend-Making 'Danggeun Meeting'... Surpasses 15 Million Users". 31 July 2024. https://www.asiae.co.kr/en/article/2024073109393063348
@@ -603,7 +603,7 @@ Part 2 takes up the next stage of this hypothesis. If taste is evidence of ident
 14. Reckwitz, Andreas. The Society of Singularities. Trans. Valentine Pakis. Cambridge: Polity, 2020. (German original Die Gesellschaft der Singularitäten, Suhrkamp, 2017)
 15. Markus, Hazel Rose, and Shinobu Kitayama. "Culture and the Self: Implications for Cognition, Emotion, and Motivation." Psychological Review 98(2) (1991): 224–253.
 16. Kim, Heejung, and Hazel Rose Markus. "Deviance or Uniqueness, Harmony or Conformity? A Cultural Analysis." Journal of Personality and Social Psychology 77(4) (1999): 785–800.
-17. Otterbring, Tobias, Neeraj Bhatnagar, and Magdalena Folwarczny. "Selecting the Special or Choosing the Common? A High-Powered Conceptual Replication of Kim and Markus' (1999) Pen Study." Journal of Social Psychology (2022). https://doi.org/10.1080/00224545.2022.2036670
+17. Otterbring, Tobias, Neeraj Bhatnagar, and Magdalena Folwarczny. "Selecting the Special or Choosing the Common? A High-Powered Conceptual Replication of Kim and Markus' (1999) Pen Study." Journal of Social Psychology 164(2) (2022): 244–250. https://doi.org/10.1080/00224545.2022.2036670
 18. Han, Byung-Chul. The Burnout Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015. (German original Müdigkeitsgesellschaft, 2010)
 19. Ehrenberg, Alain. La Fatigue d'être soi: Dépression et société. Paris: Odile Jacob, 1998.
 20. Baumeister, Roy F., and Mark R. Leary. "The Need to Belong: Desire for Interpersonal Attachments as a Fundamental Human Motivation." Psychological Bulletin 117(3) (1995): 497–529.
