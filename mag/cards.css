@@ -3,8 +3,8 @@
    Static: no animation, no reveal, nothing moves. The chapter title is always real text at reading size. */
 .art-text h2.ch.cc-h{display:block;margin:3.4em 0 1.3em;padding:0;border:0;max-width:none;font-size:inherit;line-height:1.2;grid-template-columns:none;clear:both}
 .art-text h2.cc-h .cc{display:block;position:relative;box-sizing:border-box;container-type:inline-size;color:var(--k,#0B0B0B)}
-.art-text h2.cc-h .cc .cht{display:block;color:inherit;grid-column:auto;grid-row:auto;align-self:auto;max-width:none;font-family:'MagKR','MagUnb',sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1.18;word-break:keep-all;font-size:clamp(23px,2.6vw,32px);border:0;padding:0;margin:0}
-.art-text h2.cc-h .cc-n{display:block;font-family:'MagUnb',sans-serif;font-weight:700;letter-spacing:-.06em;line-height:.8}
+.art-text h2.cc-h .cc .cht{display:block;color:inherit;grid-column:auto;grid-row:auto;align-self:auto;max-width:none;font-family:'MagPx','MagKR',sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.2;-webkit-font-smoothing:none;word-break:keep-all;font-size:clamp(23px,2.6vw,32px);border:0;padding:0;margin:0}
+.art-text h2.cc-h .cc-n{display:block;font-family:'MagPx','MagUnb',sans-serif;font-weight:700;letter-spacing:-.04em;line-height:.8;-webkit-font-smoothing:none}
 .art-text h2.cc-h .cc-c{display:block;font:700 11px/1 'MagPx',monospace;letter-spacing:.14em;-webkit-font-smoothing:none}
 .art-text h2.cc-h .cc-a{display:block;overflow:hidden}
 .art-text h2.cc-h .cc .cc-k{margin:0;white-space:pre;font-family:MagPxM,monospace;font-weight:400;letter-spacing:0;line-height:1.2;font-size:min(13px,calc(100cqw / 33));-webkit-font-smoothing:none}
