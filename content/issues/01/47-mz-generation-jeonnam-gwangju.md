@@ -558,9 +558,9 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 | 2027~2031년 | 청년정책 기본계획 | 5개 영역의 사업과 금액, 제325조 제1항 이행 |
 | 2045년 | 지역인구전망 | 15~64세 비중 광주 53.1%, 전남 49.9% |
 
-특별법이 의무로 둔 것은 제325조 제1항 하나다. 나머지 조문은 "할 수 있다"로 끝나므로 청년발전기금이 실제로 만들어지는지, 청년특화구역이 지정되는지는 법 시행 뒤 첫 예산에서 드러난다. 의무와 재량의 구분은 조문에 있고 이행은 예산서에 있다. 2045년에 20대가 되는 사람이 이미 태어나 있다는 점을 생각하면, 2027~2031년의 5년은 줄어드는 코호트를 앞에 두고 상한과 단가, 사업을 정하는 기간이다.
+특별법이 의무로 둔 것은 제325조 제1항 하나다. 나머지 조문은 "할 수 있다"로 끝나므로 청년발전기금이 실제로 만들어지는지, 청년특화구역이 지정되는지는 법 시행 뒤 첫 예산에서 드러난다. 의무와 재량의 구분은 조문에 있고 이행은 예산서에 있다. 2045년에 20대가 되는 사람이 이미 태어나 있다는 점을 생각하면, 통합특별시는 2027~2031년에 줄어드는 코호트를 앞에 두고 청년의 나이 상한과 지원 단가, 사업을 정해야 한다.
 
-일정이 이렇게 잡혀 있다면, 앞의 장들에서 읽은 숫자가 한 가지 이름으로 모이지 않는다는 점이 정책의 문제로 남는다. 같은 이름 아래 갈라지는 숫자를 정책은 어떻게 다룰 수 있는가?
+일정이 이렇게 잡혀 있어도 통합특별시는 한 가지 이름으로 모이지 않는 숫자를 앞에 두고 정책을 짜야 한다. 같은 이름 아래 갈라지는 숫자를 정책은 어떻게 다룰 수 있는가?
 
 ## Ⅸ. 논의
 
@@ -1184,9 +1184,9 @@ Table 2 sets out when and in what unit the indicators read in the earlier chapte
 | 2027–2031 | Basic Plan for Youth Policy | Programs and amounts in the five areas; implementation of Art. 325(1) |
 | 2045 | Regional Population Projections | Share aged 15–64: 53.1% in Gwangju, 49.9% in Jeonnam |
 
-The special act made only Article 325, paragraph 1 a duty. The other articles end in “may,” so whether the Youth Development Fund is actually created and whether youth special zones are designated will show in the first budget after the act takes effect. The line between duty and discretion is in the articles, and performance is in the budget documents. Considering that the people who will be in their twenties in 2045 are already born, the five years of 2027–2031 are the period in which the limit, the unit amount and the programs are fixed in front of a shrinking cohort.
+The special act made only Article 325, paragraph 1 a duty. The other articles end in “may,” so whether the Youth Development Fund is actually created and whether youth special zones are designated will show in the first budget after the act takes effect. The line between duty and discretion is in the articles, and performance is in the budget documents. Considering that the people who will be in their twenties in 2045 are already born, the Special City has to fix the age limit, the unit amount and the programs in 2027–2031 with a shrinking cohort in front of it.
 
-If the schedule runs this way, what remains for policy is that the numbers read in the earlier chapters do not gather under a single name. How can policy deal with numbers that split under one name?
+Even with the schedule set this way, the Special City has to draw up policy with numbers in front of it that do not gather under a single name. How can policy deal with numbers that split under one name?
 
 ## IX. Discussion
 
