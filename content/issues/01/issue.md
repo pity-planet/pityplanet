@@ -1,8 +1,8 @@
 ---
 title_en: Issue 01
 title_ko: 1호
-name_ko: 알고리즘 시대의 변덕; 다 추천받는 시대에도 남는 제멋대로 좋아하는 마음
-name_en: Whims in the Age of the Algorithm; The Willful Liking That Remains Even When Everything Is Recommended
+name_ko: 알고리즘 시대의 변덕; 추천은 받아도 고르는 건 내 맘
+name_en: Whims in the Age of the Algorithm; Take the Recommendations, Pick for Myself
 theme_en: Once the Way of Making Changed
 theme_ko: 만드는 방식이 바뀐 뒤
 date: 2026.11
