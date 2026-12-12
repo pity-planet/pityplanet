@@ -14,8 +14,8 @@ category_ko: 인터넷문화
 category_en: Internet Culture
 order: 11
 author: 에디터 @yhk
-summary_ko: 누구나 무료로 사이트를 열 수 있는 네오시티즈(Neocities)가 낸 사이트 수는 2015년 4월 약 4만 3,500곳에서 2026년 1월 150만 곳 넘게 늘었다. 이 글은 세 가지를 묻는다. 지금 개인 사이트가 늘어난 것은 플랫폼 쇠퇴, 글이 사라지는 링크 부패, 인공지능(AI) 요약으로 검색 결과 링크 클릭률이 15%에서 8%로 내려간 변화가 글을 쓰는 자리와 기간과 길을 하나씩 건드렸기 때문이다. 인디웹, 디지털 정원, 스몰 웹 검색, 비트맵 서체는 소유, 형식, 발견, 모양이라는 서로 다른 동기로 가르는 것이 맞고, 인디웹을 연구한 잭 제이미슨이 쓴 포괄적 기술과 규정적 기술의 구분으로 읽으면 개인 사이트는 규모를 줄이고 통제를 얻는 선택이며 규모가 필요한 발견에서 규정이 되돌아온다. 카기의 소규모 웹 목록은 발표 때 6,000곳 가까이였고 영어 글만 받으며, 네오시티즈는 2026년 1월 빙이 도메인 전체를 색인에서 뺐다고 밝혔다. 한국에서는 네이버가 2025년 블로그 글 3억 3,000만 개를 집계했지만 글은 모두 플랫폼 안에 있고, 2022년 재개한 싸이월드는 기자가 아는 일촌 약 100명이 모두 휴면 계정이었으며, 국가도메인 .kr 통계는 개인과 법인을 나누지 않는다.
-summary_en: The number of sites that Neocities, which lets anyone open a site for free, reports grew from about 43,500 in April 2015 to more than 1.5 million in January 2026. This note asks three questions. Why now: the decline of platforms, link rot and the fall in the click rate on result links from 15% to 8% where an artificial intelligence (AI) summary appears each touched, in turn, the place where people write, how long the writing lasts, and the road by which readers reach it. Do the cases belong together: the IndieWeb, digital gardens, small-web search and bitmap fonts are better sorted by four different motives, ownership, form, discovery and look, and read through Jack Jamieson's use of holistic and prescriptive technology, a personal site is a choice to trade scale for control, and where scale is needed, as in discovery, prescription returns. Kagi's small web list held nearly 6,000 sites at launch and takes English only, and in January 2026 Neocities said Bing had removed its whole domain from the index. And Korea: Naver counted 330 million blog posts in 2025 but all of them sit inside the platform, about one hundred friends a reporter knew on relaunched Cyworld were all dormant, and the .kr domain statistics do not separate individuals from companies.
+summary_ko: 누구나 무료로 사이트를 열 수 있는 네오시티즈(Neocities)가 낸 사이트 수는 2015년 4월 약 4만 3,500곳에서 2026년 1월 150만 곳 넘게 늘었다. 이 글은 세 가지를 묻는다. 플랫폼 쇠퇴 비판, 글이 사라지는 링크 부패, 인공지능(AI) 요약으로 검색 결과 링크 클릭률이 15%에서 8%로 내려간 변화는 각각 글을 쓰는 자리와 글이 남는 기간과 글에 닿는 길에 걸린 사정이고, 개인 사이트가 늘어난 배경으로 읽힌다. 인디웹, 디지털 정원, 스몰 웹 검색, 비트맵 서체는 소유, 형식, 발견, 모양이라는 서로 다른 동기로 가르는 편이 맞다. 인디웹을 연구한 잭 제이미슨이 쓴 포괄적 기술과 규정적 기술의 구분으로 읽으면 개인 사이트는 규모를 줄이고 통제를 얻는 선택이며, 규모가 필요한 발견에서는 규정이 되돌아온다. 한국에서는 네이버가 2025년 블로그 글 3억 3,000만 개를 집계했지만 글은 모두 플랫폼 안에 있고, 국가도메인 .kr 통계는 개인과 법인을 나누지 않는다.
+summary_en: The number of sites that Neocities, which lets anyone open a site for free, reports grew from about 43,500 in April 2015 to more than 1.5 million in January 2026. This note asks three questions. The criticism of platform decline, link rot, and the fall in the click rate on result links from 15% to 8% where an artificial intelligence (AI) summary appears bear on where people write, how long writing lasts, and how readers reach it, and they read as a background to the growth of personal sites. The IndieWeb, digital gardens, small-web search and bitmap fonts are better sorted by four different motives, ownership, form, discovery and look. Read through Jack Jamieson's use of holistic and prescriptive technology, a personal site trades scale for control, and where scale is needed, as in discovery, prescription returns. In Korea Naver counted 330 million blog posts in 2025, but all of them sit inside the platform, and the .kr domain statistics do not separate individuals from companies.
 tags: 개인 웹사이트 / personal website / 個人サイト / site personnel / 인디웹 / IndieWeb / インディーウェブ / IndieWeb / 스몰 웹 / small web / スモールウェブ / petit web / 디지털 정원 / digital garden / デジタルガーデン / jardin numérique / 비트맵 서체 / bitmap font / ビットマップフォント / police bitmap / 싸이월드 / Cyworld / サイワールド / Cyworld
 date: 2026-12-12
 ---
@@ -24,13 +24,15 @@ date: 2026-12-12
 
 ## 세 가지 물음
 
-개인 사이트가 다시 늘고 있다는 말은 흔하지만, 무엇이 어떻게 늘었는지는 흐릿하게 쓰이는 일이 많다. 이 글은 세 가지를 묻는다. 왜 하필 지금인가. 네오시티즈, 인디웹, 디지털 정원, 스몰 웹 검색처럼 한 줄에 놓이는 사례들은 같은 흐름인가, 저마다 다른 동기인가. 한국에서 개인 사이트는 어디에 서 있는가.
+개인 사이트가 다시 늘고 있다는 말은 흔하지만, 무엇이 어떻게 늘었는지는 흐릿하게 쓰이는 일이 많다. 이 글은 세 가지를 묻는다. 왜 하필 지금인가? 네오시티즈, 인디웹, 디지털 정원, 스몰 웹 검색처럼 한 줄에 놓이는 사례들은 같은 흐름인가, 저마다 다른 동기인가? 한국에서 개인 사이트는 어디에 서 있는가?
 
 출발점은 숫자다. 네오시티즈(Neocities)는 누구나 무료로 사이트를 열 수 있는 호스팅 서비스다. 운영자 카일(Kyle)은 서비스를 연 지 일주일쯤 된 2013년 5월 28일에 사이트가 1,600곳 넘게 만들어졌다고 적었고,[^1] 2015년 4월에는 약 4만 3,500곳이었으며,[^2] 2026년 1월에는 네오시티즈가 150만 곳 넘는 사이트가 있다고 썼다.[^3] 모두 개설된 사이트의 수이고, 그중 몇 곳이 읽히고 갱신되는지는 나와 있지 않다.
 
 ## 왜 지금인가
 
-세 가지 압력이 글을 쓰는 자리, 글이 남는 기간, 글에 닿는 길을 하나씩 건드렸다.
+> [질문] 왜 하필 지금 개인 사이트인가?
+
+개인 사이트를 둘러싼 사정은 글을 쓰는 자리, 글이 남는 기간, 글에 닿는 길로 나뉜다.
 
 먼저 자리다. 작가 코리 닥터로(Cory Doctorow)는 2023년 1월 21일 블로그에서 플랫폼이 쇠퇴하는 순서를 세 단계로 짚었다. 처음에는 사용자에게 잘해 주고, 이어 사용자를 희생해 기업 고객에게 잘해 주며, 마지막에는 기업 고객에게서도 가치를 거두어 자기가 가져간다. 그는 이 과정을 엔시티피케이션(enshittification)이라 불렀고, 틱톡이 내부 도구로 고른 영상을 수백만 피드에 밀어 넣는다는 보도를 사례로 삼았다.[^4] 진단이 정확한지는 따로 다툴 일이지만, 개인 사이트 쪽이 첫머리에 두는 원칙과는 정반대에서 같은 문제를 겨눈다. 인디웹(IndieWeb)이 적어 둔 열한 개 원칙의 첫째가 내 도메인과 데이터를 갖는 것이다.[^5]
 
@@ -38,9 +40,11 @@ date: 2026-12-12
 
 마지막은 길이다. 구글 검색에 인공지능(AI) 요약이 뜨면 방문자는 결과 링크를 덜 누른다. 퓨는 미국 성인 900명이 2025년 3월 한 달 동안 한 검색 6만 8,879건을 분석했다. 요약이 뜬 검색에서 일반 결과 링크를 누른 방문은 8%, 뜨지 않은 검색에서는 15%였다. 요약 안에 걸린 출처 링크를 누른 방문은 약 1%였고, 검색 결과 쪽에서 브라우징을 끝낸 방문은 26%와 16%로 갈렸다.[^8]
 
-세 압력을 겹쳐 보면 개인 사이트가 어디까지 답이 되는지가 드러난다. 자기 도메인과 파일을 쥐면 자리와 기간의 문제는 풀린다. 길은 그렇지 않다. 사이트를 열어도 거기까지 사람이 오게 하는 일은 여전히 검색 엔진과 목록의 몫이고, 이 글의 뒷부분은 대부분 이 셋째 문제를 따라간다.
+세 사정을 겹쳐 보면 개인 사이트가 어디까지 답이 되는지가 드러난다. 자기 도메인과 파일을 쥐면 자리와 기간의 문제는 풀린다. 길은 그렇지 않다. 사이트를 열어도 거기까지 사람이 오게 하는 일은 여전히 검색 엔진과 목록의 몫이고, 이 글의 뒷부분은 대부분 이 셋째 문제를 따라간다.
 
 ## 같은 흐름인가
+
+> [질문] 한 줄에 놓이는 사례들은 같은 흐름인가?
 
 사례들을 가르는 기준으로 어슐러 프랭클린(Ursula Franklin)의 구분을 빌린다. 인디웹을 연구한 잭 제이미슨(Jack Jamieson)이 쓴 틀이다.
 
@@ -54,37 +58,50 @@ date: 2026-12-12
 
 네오시티즈는 인디웹과 겹치지만 같은 것이 아니다. 네오시티즈는 스스로를 개인이 만든 정적 HTML 사이트의 집이라 부르며, 광고와 워터마크를 붙이지 않고 사용자 데이터를 팔지 않는다고 적는다. 정적 사이트란 서버가 따로 계산하지 않고 미리 짜 둔 쪽을 그대로 내보내는 사이트이고, HTML은 웹 문서의 기본 언어다.[^15] 2015년 4월의 개편 공지에서는 웹링이 '서핑 모드'라는 이름으로 돌아왔다.[^2] 웹링은 비슷한 주제의 사이트들이 고리처럼 서로 링크를 걸어 두어 한 사이트에서 다음 사이트로 건너가게 하는 방식으로, 1998년 도서관 업계 소식지가 검색 엔진의 대안으로 다룬 적이 있다.[^16] 규모로 보면 인디웹은 수천 곳, 네오시티즈는 150만 곳으로 자릿수가 다르다. 둘은 서로 다른 층에서 같은 요구를 받는다.
 
-다니엘 비야르온루비아(Daniel Villar-Onrubia)와 빅토리아 마린(Victoria I. Marín)은 이 '소유'가 어디까지인지를 따졌다. 2022년 《인터넷 정책 리뷰》의 용어 해설에서 독립 호스팅 웹 출판을 개인이나 공동체가 소유하거나 통제하는 기반 위에 내용을 올리는 일로 정의했고, 서버가 남의 데이터 센터에서 돌고 도메인은 임차한 것이므로 여기서 '소유'는 권한과 통제를 뜻한다고 덧붙였다.[^17] 이 기준이면 네오시티즈의 무료 사이트는 주소의 일부를 호스팅 회사에 빌린 채 파일은 사용자가 쥐는 경우에 든다. 네오시티즈는 사용자가 자기 사이트의 파일을 언제든 내려받을 수 있다고 쓴다.[^15]
+다니엘 비야르온루비아(Daniel Villar-Onrubia)와 빅토리아 마린(Victoria I. Marín)은 이 '소유'가 어디까지인지를 따졌다. 2022년 《인터넷 정책 리뷰》의 용어 해설에서 독립 호스팅 웹 출판을 개인이나 공동체가 소유하거나 통제하는 기반 위에 내용을 올리는 일로 정의했고, 서버가 남의 데이터 센터에서 돌고 도메인은 임차한 것이므로 여기서 '소유'는 권한과 통제를 뜻한다고 덧붙였다.[^17] 이 기준이면 네오시티즈의 무료 사이트는 주소의 일부를 호스팅 회사에 빌린 채 파일은 사용자가 쥐는 경우에 든다. 네오시티즈는 사용자가 자기 사이트의 파일을 언제든 내려받을 수 있다고 적는다.[^15]
 
-형식은 글을 어떻게 배열하는가의 문제다. 마이크 콜필드(Mike Caulfield)는 2015년 10월 16일 스탠퍼드의 dLRN 2015 학회 기조연설과 이튿날 올린 글에서 소셜 웹의 시간순 피드를 '스트림', 서로 연결된 글이 천천히 자라는 공간을 '정원'이라 불렀다. 스트림은 글 사이의 관계를 순서로 바꿔 버린다는 것이 그의 비판이다.[^18] 마기 애플턴(Maggie Appleton)의 정리에서 오늘의 디지털 정원은 글을 날짜가 아닌 맥락으로 묶고 덜 끝난 노트를 공개해 고쳐 나가는 쪽을 뜻하며, 정원사는 열린 웹에 자기 자리를 두고 옮길 수 있는 형식을 써야 한다고 본다.[^19] 2024년 하이퍼텍스트 학회에는 디지털 정원 가꾸기를 야생 하이퍼텍스트의 실천으로 읽은 논문이 올랐다.[^20] 아레나(Are.na)는 같은 감각을 서비스로 옮긴 경우다. 사용자가 올리거나 웹에서 떼어 온 자료를 모아 생각을 잇는 곳으로, 광고와 개인화 추천 없이 회원의 구독료로만 유지된다고 설명한다.[^21] 배열 방식에 관한 주장이 소유 이야기로 이어지므로 형식과 소유는 따로 서기 어렵다.
+형식은 글을 어떻게 배열하는가의 문제다. 마이크 콜필드(Mike Caulfield)는 2015년 10월 16일 스탠퍼드의 dLRN 2015 학회 기조연설과 이튿날 올린 글에서 소셜 웹의 시간순 피드를 '스트림', 서로 연결된 글이 천천히 자라는 공간을 '정원'이라 불렀다. 스트림은 글 사이의 관계를 순서로 바꿔 버린다는 것이 그의 비판이다.[^18] 마기 애플턴(Maggie Appleton)의 정리에서 오늘의 디지털 정원은 글을 날짜가 아닌 맥락으로 묶고 덜 끝난 노트를 공개해 고쳐 나가는 쪽을 뜻하며, 정원사는 열린 웹에 자기 자리를 두고 옮길 수 있는 형식을 써야 한다고 본다.[^19] 2024년 하이퍼텍스트 학회에는 디지털 정원 가꾸기를 야생 하이퍼텍스트의 실천으로 읽은 논문이 올랐다.[^20] 아레나(Are.na)는 같은 감각을 서비스로 옮긴 경우다. 사용자가 올리거나 웹에서 떼어 온 자료를 모아 생각을 잇는 곳으로, 광고와 개인화 추천 없이 회원의 구독료로만 유지된다고 적는다.[^21] 배열 방식에 관한 주장이 소유 이야기로 이어지므로 형식과 소유는 따로 서기 어렵다.
 
-발견은 다음 장에서, 모양은 한국을 다루는 장에서 본다. 그 앞에 짚어 둘 것이 있다. 네 갈래의 동기는 서로 다르다. 소유는 통제를 되찾으려는 것이고 발견은 잃은 규모를 다시 얻으려는 것이어서 둘은 때로 부딪힌다. 한 사이트가 네 요건을 모두 채우기도 어렵다. 네오시티즈의 사이트는 파일을 쥔다는 점에서 소유를 채우지만, 발견에서는 큰 검색 엔진의 한 결정에 걸렸다.
+발견은 다음 장에서, 모양은 한국을 다루는 장에서 본다. 그 앞에 짚어 둘 것이 있다. 네 갈래의 동기는 서로 다르다. 소유는 통제를 되찾으려는 것이고 발견은 잃은 규모를 다시 얻으려는 것이어서 둘은 때로 부딪힌다. 한 사이트가 네 요건을 모두 채우기도 어렵다. 네오시티즈의 사이트는 파일을 쥔다는 점에서 소유를 채우지만, 발견에서는 큰 검색 엔진의 한 결정에 걸렸다. 네 갈래를 표로 묶으면 다음과 같다.
+
+| 갈래 | 되찾으려는 것 | 사례 | 막히는 곳 |
+|---|---|---|---|
+| 소유 | 파일과 주소에 대한 통제 | 인디웹, 네오시티즈 | 도메인과 서버는 빌린 것 |
+| 형식 | 글이 쌓이는 방식 | 디지털 정원, 아레나 | 소유의 문제로 이어짐 |
+| 발견 | 읽는 사람에게 닿는 길 | 카기 스몰 웹, 마지널리아, 웹링 | 선별 기준, 목록의 규모, 검색 엔진의 결정 |
+| 모양 | 옛 화면의 느낌 | 갈무리, 네오둥근모, 싸이월드 재개 | 관계는 복원되지 않음 |
 
 ## 발견의 층
 
-찾기가 어렵다는 불만은 개발자 사이에서 자주 나온다. 긱뉴스(GeekNews)에 2024년 9월 1일 소개된 〈작은 웹 재발견〉(2020)은 상업 플랫폼과 검색 유입을 좇는 웹 때문에 취미로 만든 사이트가 눈에 띄기 어려워졌다고 쓰고, 열 쪽쯤 되는 사이트를 순수 HTML과 CSS로 다시 지은 경험을 적었다. 이어진 해커뉴스(Hacker News) 토론에는 검색 최적화(SEO) 때문에 개인 블로그가 주류 검색에서 거의 보이지 않는다는 한탄과, 와이비(wiby.me), ooh.directory, 마지널리아를 써 보라는 추천이 올라왔다.[^22]
+> [질문] 사이트를 여는 일이 쉬워졌다면, 읽는 사람에게 닿게 하는 일은 누가 하는가?
+
+찾기가 어렵다는 불만은 개발자 사이에서 자주 나온다. 긱뉴스(GeekNews)에 2024년 9월 1일 소개된 〈작은 웹 재발견〉(2020)은 상업 플랫폼과 검색 유입을 좇는 웹 때문에 취미로 만든 사이트가 눈에 띄기 어려워졌다고 쓰고, 열 쪽쯤 되는 사이트를 순수 HTML과 CSS(쪽의 모양을 정하는 스타일 시트)로 다시 지은 경험을 적었다. 이어진 해커뉴스(Hacker News) 토론에는 검색 최적화(SEO) 때문에 개인 블로그가 주류 검색에서 거의 보이지 않는다는 한탄과, 와이비(wiby.me), ooh.directory, 마지널리아를 써 보라는 추천이 올라왔다.[^22]
 
 검색 서비스 카기(Kagi)는 2023년 9월 7일 '스몰 웹(Small Web)'을 내놓았다. 돈을 벌려는 목적 없이 개인이 만든 웹을 가리키는 말이고, 사람이 고른 블로그 목록에서 최근 일주일 안에 올라온 글만 모아 보여 준다. 발표 때 목록은 6,000곳 가까이였다. 포함 조건은 3년 넘은 글이 있는 블로그일 것, 그리고 영어일 것이다. 방문자는 글에 '감사' 표시를 하거나 일주일쯤 뒤 사라지는 짧은 쪽지를 남길 수 있다.[^23] 마지널리아(Marginalia) 검색은 빅토르 뢰프그렌(Viktor Löfgren) 한 사람이 운영하며 글이 많은 비상업 사이트, 그중에서도 작은 개인 사이트와 긴 글을 앞세운다.[^24]
 
-앞의 틀로 읽으면 발견이 가장 먼저 규정을 부르는 자리다. 150만 곳이 넘는 사이트에서 읽을 만한 것을 골라내려면 누군가 기준을 세워야 하고, 카기의 3년 규칙과 영어 조건이 바로 그 기준이다. 6,000곳 가까운 목록은 사람이 고르는 규모의 한계를 보여 주기도 한다. 기준이 사이트를 가리는 방식은 사람이 읽을 수 있는 반면, 규모는 목록 안에 들지 못한 사이트를 모두 어둠에 둔다.
+앞의 틀로 읽으면 발견이 가장 먼저 규정을 부르는 자리다. 150만 곳이 넘는 사이트에서 읽을 만한 것을 골라내려면 누군가 기준을 세워야 하고, 카기의 3년 규칙과 영어 조건이 바로 그 기준이다. 6,000곳 가까운 목록은 사람이 고르는 규모의 한계를 보여 주기도 한다. 기준은 사람이 읽고 따질 수 있지만, 목록이 작으면 들지 못한 사이트는 그만큼 보이지 않는다.
 
-큰 검색 엔진 쪽의 결정은 더 거칠다. 네오시티즈는 2026년 1월 27일 올린 글에서 빙(Bing)이 몇 달에 걸쳐 neocities.org 도메인 전체를 사용자 사이트까지 포함해 색인에서 뺐다고 밝혔다. 순위를 내린 수준을 넘어 색인에서 완전히 지운 것이라고 했다. 글은 이 도메인에 독립 사이트가 150만 곳을 넘게 있고 한 달에 십억 번이 넘는 사람의 방문을 받는다고 적었다. 빙이 이 서비스를 사칭한 것으로 의심되는 사이트를 검색 첫 쪽에 보여 주기도 했고, 네오시티즈는 빙과 빙 결과를 쓰는 검색 엔진을 쓰지 말라고 권했으며, 여러 경로로 문의했으나 명확한 사유도 번복도 받지 못했다고 썼다. 글 머리에는 빙이 차단을 푼 것으로 보이며 사이트가 다시 나타나기 시작했다는 갱신이 붙어 있다.[^3] 무료 사이트가 모두 네오시티즈의 도메인 아래 주소를 쓰는 만큼, 색인에 관한 판단 하나가 사이트 150만 곳에 한꺼번에 미쳤다. 소유의 요건을 채운 사이트들이 호스팅과 검색이라는 두 곳의 결정에 함께 걸려 있는 셈이다.
+큰 검색 엔진 쪽의 결정은 더 거칠다. 네오시티즈는 2026년 1월 27일 올린 글에서 빙(Bing)이 몇 달에 걸쳐 neocities.org 도메인 전체를 사용자 사이트까지 포함해 색인에서 뺐다고 밝혔다. 순위를 내린 수준을 넘어 색인에서 완전히 지운 것이라고 했다. 글은 이 도메인에 독립 사이트가 150만 곳을 넘게 있고 한 달에 십억 번이 넘는 사람의 방문을 받는다고 적었다. 빙이 이 서비스를 사칭한 것으로 의심되는 사이트를 검색 첫 쪽에 보여 주기도 했고, 네오시티즈는 빙과 빙 결과를 쓰는 검색 엔진을 쓰지 말라고 권했으며, 여러 경로로 문의했으나 명확한 사유도 번복도 받지 못했다고 썼다. 글 머리에는 빙이 차단을 푼 것으로 보이며 사이트가 다시 나타나기 시작했다는 갱신이 붙어 있다.[^3] 무료 사이트가 모두 네오시티즈의 도메인 아래 주소를 쓰는 만큼, 색인에 관한 판단 하나가 소유의 요건을 채운 사이트 150만 곳에 한꺼번에 미쳤다.
 
 ## 한국에서 개인 사이트가 서 있는 자리
 
-한국에서 개인이 글을 쓰는 자리는 활발하지만 대부분 플랫폼 안에 있다. 네이버가 2025년 12월 22일 공개한 '2025 블로그 리포트'는 그해 블로그에 올라온 글이 3억 3,000만 개, 블로그 순방문자가 4,500만 명을 넘었고 이웃 관계는 1억 4,000만 건이 맺어졌다고 전한다. 네이버가 직접 집계한 수치다.[^25] 글은 많지만 모두 네이버가 운영하는 서비스 안에 있다. 소유의 요건으로 보면 사용자가 서버도 주소도 쥐지 않는 구조다.
+> [질문] 한국에서 개인 사이트는 어디에 서 있는가?
 
-이 구조는 새롭지 않다. 이항우는 2006년 《한국사회학》에 쓴 논문에서 싸이월드 메인 페이지에 소개된 미니홈피 23개를 내용 분석해, 미니홈피가 가정과 직장에서 떨어진 '제3의 장소'로 쓰이며 이용자가 공과 사의 경계를 스스로 조율한다고 보았다.[^26] 한국에서 개인 공간의 대중적인 기억이 사업자가 운영하는 서비스 안에 있다는 뜻이다. 그 서비스가 돌아온 2022년 4월 2일, 뉴시스 기자는 PC 시절의 미니홈피와 미니룸, 일촌평을 모바일에 그대로 옮긴 점을 가장 낫다고 보았다. 반면 기자가 아는 일촌 약 100명은 모두 휴면 계정이었고, 휴면 계정의 미니홈피는 주인이 되살려야 방문할 수 있었으며, 사진첩은 두 시간이 지나도 '복원 중'이었다.[^27]
+한국에서 개인이 글을 쓰는 자리는 활발하지만 대부분 플랫폼 안에 있다. 네이버가 2025년 12월 22일 공개한 '2025 블로그 리포트'는 그해 블로그에 올라온 글이 3억 3,000만 개, 블로그 순방문자가 4,500만 명을 넘었고 이웃 관계는 1억 4,000만 건이 맺어졌다고 전한다. 네이버가 직접 집계한 수치다.[^25] 글은 많지만 모두 네이버가 운영하는 서비스 안에 있다. 소유의 요건으로 보면 사용자가 서버도 주소도 쥐지 않는 구조다. 이웃 관계 1억 4,000만 건은 플랫폼 안에서 맺어진 연결이어서, 글을 찾고 읽는 길도 그 안에 있다고 볼 수 있다. 네이버는 2025년 7월 글감 피드를, 9월 인공지능 개인화 블로그 홈을 내놓아 이 길을 더 직접 설계하고 있다.
+
+이 구조는 새롭지 않다. 이항우는 2006년 《한국사회학》에 쓴 논문에서 싸이월드 메인 페이지에 소개된 미니홈피 23개를 내용 분석해, 미니홈피가 가정과 직장에서 떨어진 '제3의 장소'로 쓰이며 이용자가 공과 사의 경계를 스스로 조율한다고 보았다.[^26] 한국의 대표적인 개인 공간 사례도 사업자가 운영하는 서비스였다. 그 서비스가 돌아온 2022년 4월 2일, 뉴시스 기자는 PC 시절의 미니홈피와 미니룸, 일촌평을 모바일에 그대로 옮긴 점을 가장 낫다고 보았다. 반면 기자가 아는 일촌 약 100명은 모두 휴면 계정이었고, 휴면 계정의 미니홈피는 주인이 되살려야 방문할 수 있었으며, 사진첩은 두 시간이 지나도 '복원 중'이었다.[^27]
 
 자기 주소를 갖는 쪽의 통계는 한국인터넷정보센터(KRNIC)가 낸다. .kr 도메인 등록은 2023년 1,086,501건에서 2024년 1,055,557건으로 줄었다가 2025년 1,071,417건, 2026년 11월 1,137,825건으로 늘었다.[^28] 이 표는 개인과 법인을 가르지 않고 .com 같은 다른 도메인도 담지 않으므로 개인 사이트의 증감으로 읽을 수는 없다.
 
 한국어 사이트에게는 발견의 문턱이 하나 더 있다. 앞의 카기 목록은 영어 글만 받는다.[^23] 한국어로 쓴 개인 사이트는 이 목록에 들어갈 수 없다.
 
-모양의 갈래는 한국에서 서체 파일로 옮겨 갔다. 갈무리(Galmuri)는 닌텐도 DS의 글꼴 디자인에서 영감을 받은 비트맵 서체로 14, 11, 9, 7 크기가 있고 SIL 오픈 폰트 라이선스 1.1(이하 OFL)로 공개되어 있다.[^29] 비트맵 서체는 화면의 점을 하나씩 찍어 글자 모양을 정한 서체다. 네오둥근모는 1990년대 도스(DOS)용으로 Jungtae Kim이 만들어 공개한 비트맵 글꼴 '둥근모꼴'의 윤곽을 트루타입으로 옮기고 없던 글자를 보탠 서체이며 역시 OFL을 따른다. 저작권 표시에는 Eunbin Jeong(Dalgona.)의 이름이 2017년부터 2024년까지로 적혀 있다.[^30] 서체는 파일이어서 내려받으면 어느 사이트에서든 옛 화면의 글자로 쓸 수 있다. 이 잡지의 제호와 라벨도 갈무리로 짠다.
+모양의 갈래는 한국에서 서체 파일로 옮겨 갔다. 갈무리(Galmuri)는 닌텐도 DS의 글꼴 디자인에서 영감을 받은 비트맵 서체로 14, 11, 9, 7 크기가 있고 SIL 오픈 폰트 라이선스 1.1(이하 OFL)로 공개되어 있다.[^29] 비트맵 서체는 화면의 점을 하나씩 찍어 글자 모양을 정한 서체다. 네오둥근모는 1990년대 도스(DOS)용으로 Jungtae Kim이 만들어 공개한 비트맵 글꼴 '둥근모꼴'의 윤곽을 트루타입으로 옮기고 없던 글자를 보탠 서체이며 역시 OFL을 따른다. 저작권 표시에는 Eunbin Jeong(Dalgona.)의 이름이 2017년부터 2024년까지로 적혀 있다.[^30] 서체는 파일이어서 내려받으면 어느 사이트에서든 옛 화면의 글자로 쓸 수 있다.
+
+한국에서 다른 점을 한데 묶으면 이렇다. 한국에서는 개인이 쓰는 글이 두껍게 쌓이지만 그 글은 플랫폼의 서버와 주소, 이웃 관계와 추천 안에 있고, 자기 주소를 쥔 개인 사이트가 얼마나 되는지는 공개 통계로 비어 있다. 인디웹이나 네오시티즈가 말하는 소유의 층이 한국어 쪽에서는 보이지 않고, 영어 목록 중심의 발견 도구는 한국어 글에 닿지 못한다. 한국에서 개인 사이트가 늘어난다면 그것은 플랫폼 밖으로 나가는 일이 되고, 나간 사이트에는 읽는 사람에게 닿는 길을 새로 만들어야 하는 숙제가 따른다.
 
 ## 숫자가 말하지 않는 것
 
-세 가지가 비어 있다. 네오시티즈의 150만은 개설 수여서 읽히는 사이트가 몇 곳인지 알려 주지 않는다. KRNIC의 .kr 통계는 개인과 법인을 나누지 않아 한국의 개인 사이트가 얼마나 되는지 알 수 없다. 빙의 차단은 풀린 것으로 보인다는 갱신이 붙어 있을 뿐, 모든 하위 주소가 색인으로 돌아왔다는 기록은 없다.[^3]
+세 가지가 비어 있다. 네오시티즈의 150만은 개설 수여서 읽히는 사이트가 몇 곳인지 알려 주지 않는다. KRNIC의 .kr 통계는 개인과 법인을 나누지 않아 한국의 개인 사이트가 얼마나 되는지 알 수 없다. 빙의 차단에 대해서는 풀린 것으로 보인다는 갱신이 붙어 있을 뿐, 모든 하위 주소가 색인으로 돌아왔다는 기록은 없다.[^3]
 
 ## 참고문헌
 
@@ -96,7 +113,7 @@ date: 2026-12-12
 6. Archive Team. "GeoCities." https://wiki.archiveteam.org/index.php/GeoCities
 7. Pew Research Center. "When Online Content Disappears." 2024년 5월 17일. https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/
 8. Pew Research Center. "Google users are less likely to click on links when an AI summary appears in the results." 2025년 7월 22일. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
-9. Jamieson, Jack. "Depending on Other in the IndieWeb: Navigating Holistic and Prescriptive Building in a Decentralized Social Network." *What Would Ursula Franklin Say?* (Humanities Commons), 2022. DOI 10.17613/z0qp-3487. https://hcommons.org/deposits/item/hc:46071/
+9. Jamieson, Jack. "Depending on Other in the IndieWeb: Navigating Holistic and Prescriptive Building in a Decentralized Social Network." *What Would Ursula Franklin Say?* (Humanities Commons), 2022. DOI 10.17613/z0qp-3487. 원고 쪽수 기준 1쪽(초록), 3쪽(포괄적·규정적 기술의 구분), 4쪽(인디웹 규모 "적어도 수천 곳"), 5쪽(2017~2020년 관찰, 기여자 15명 면담). https://hcommons.org/deposits/item/hc:46071/
 10. IndieWeb. "Founders." https://indieweb.org/founders
 11. IndieWeb. "IndieWebCamps." https://indieweb.org/IndieWebCamps
 12. IndieWeb. "Webmention." https://indieweb.org/Webmention
@@ -107,15 +124,15 @@ date: 2026-12-12
 17. Villar-Onrubia, Daniel, and Victoria I. Marín. "Independently-hosted web publishing." *Internet Policy Review* 11(2), 2022년 4월 26일. https://policyreview.info/glossary/independently-hosted-web-publishing
 18. Caulfield, Mike. "The Garden and the Stream: A Technopastoral." Hapgood, 2015년 10월 17일. https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/
 19. Appleton, Maggie. "A Brief History & Ethos of the Digital Garden." https://maggieappleton.com/garden-history
-20. Archiwaranguprok and Toahchoodee. "On Digital Gardening: A Feral Hypertext in Practice." *Proceedings of the 35th ACM Conference on Hypertext and Social Media (HT '24)*, 2024, pp. 197–202. https://dl.acm.org/doi/10.1145/3648188.3675138
+20. Archiwaranguprok, Toahchoodee. "On Digital Gardening: A Feral Hypertext in Practice." *Proceedings of the 35th ACM Conference on Hypertext and Social Media (HT '24)*, 2024, 197–202쪽. https://dl.acm.org/doi/10.1145/3648188.3675138
 21. Are.na. "About." https://www.are.na/about
 22. "작은 웹 재발견 (2020)." GeekNews(news.hada.io), 2024년 9월 1일. https://news.hada.io/topic?id=16558
 23. Kagi. "Kagi Small Web." 2023년 9월 7일. https://blog.kagi.com/small-web
 24. Marginalia Search. "About" (2022년 12월 23일 게시). https://www.marginalia.nu/marginalia-search/about/
-25. 한국경제. "블로그가 대세 1030세대 몰렸다…네이버, 역대급 기록." 2025년 12월 22일(네이버 '2025 블로그 리포트' 보도). https://www.hankyung.com/article/202512229068g
-26. 이항우. "미니홈피와 비공식적 공적 생활의 조건: 공/사 경계의 조율." 《한국사회학》 40(3), 2006, 124–154쪽. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001016615
+25. 한국경제. "블로그가 대세 1030세대 몰렸다…네이버, 역대급 기록." 2025년 12월 22일(네이버 2025 블로그 리포트 보도). https://www.hankyung.com/article/202512229068g
+26. 이항우. "미니홈피와 비공식적 공적 생활의 조건: 공/사 경계의 조율." 《한국사회학》 40권 3호, 2006, 124–154쪽. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001016615
 27. 뉴시스. "부활한 미니홈피, 근데 친구들 어딨니…'싸이월드' 접속해보니." 2022년 4월 2일. https://www.newsis.com/view/NISX20220402_0001818242
-28. 한국인터넷정보센터(KRNIC). ".kr, .한국 연도별 등록 현황." 2026년 11월 자료 포함. https://krnic.or.kr/jsp/eng/domain/kr/statistics.jsp
+28. 한국인터넷정보센터(KRNIC). ".kr, .한국 연도별 등록 현황." 2026년 11월까지. https://krnic.or.kr/jsp/eng/domain/kr/statistics.jsp
 29. quiple. "Galmuri." GitHub. https://github.com/quiple/galmuri
 30. NeoDunggeunmo. "README." GitHub. https://github.com/neodgm/neodgm/blob/main/README.en.md
 
@@ -130,7 +147,9 @@ The starting point is a number. Neocities is a hosting service that lets anyone 
 
 ## Why now
 
-Three pressures touched, one by one, the place where people write, how long the writing lasts, and the road by which readers reach it.
+> [Question] Why personal sites, and why now?
+
+The circumstances around personal sites divide into the place where people write, how long the writing lasts, and the road by which readers reach it.
 
 First, the place. On 21 January 2023 the writer Cory Doctorow described on his blog how platforms decline, in three stages. A platform is first good to its users, then abuses its users to be good to business customers, and finally takes value back from those customers too. He called the process enshittification and took as his example a report that TikTok pushes chosen videos into millions of feeds with an internal tool.[^4] Whether the diagnosis is exact is a separate argument, but it aims at the same problem from the opposite side of the principle personal-site people put first. The first of the eleven principles the IndieWeb lists is to own your domain and data.[^5]
 
@@ -138,9 +157,11 @@ Second, duration. In a 2013 post the Neocities operator took GeoCities as his ex
 
 Third, the road. When an artificial intelligence (AI) summary appears on a Google search, visitors click result links less. Pew analysed 68,879 searches made by 900 US adults in March 2025. On visits where a summary appeared, 8% clicked an ordinary result link, against 15% where none appeared. About 1% clicked a source link inside the summary, and visits that ended browsing on the results page split 26% to 16%.[^8]
 
-Laid over one another, the three pressures show how far a personal site can answer them. Holding one's own domain and files settles the place and the duration. The road is different. Opening a site does not bring readers to it, which still depends on search engines and lists, and most of the rest of this note follows that third problem.
+Laid over one another, the three circumstances show how far a personal site can answer them. Holding one's own domain and files settles the place and the duration. The road is different. Opening a site does not bring readers to it, which still depends on search engines and lists, and most of the rest of this note follows that third problem.
 
 ## One movement or several
+
+> [Question] Do the cases listed together belong to one movement?
 
 To sort the cases we borrow a distinction from Ursula Franklin, the one Jack Jamieson used in his study of the IndieWeb.
 
@@ -158,29 +179,42 @@ Daniel Villar-Onrubia and Victoria I. Marín asked how far this "ownership" goes
 
 Form is the question of how writing is arranged. In a keynote at the dLRN 2015 conference at Stanford on 16 October 2015 and a post the next day, Mike Caulfield called the time-ordered feed of the social web the "stream" and the slowly growing space of linked writing the "garden". His criticism is that the stream turns relations between pieces into a sequence.[^18] In Maggie Appleton's account, today's digital garden ties writing together by context rather than date and publishes unfinished notes to be revised, and gardeners should keep their place on the open web and use formats that can be moved.[^19] A paper at the 2024 Hypertext conference read digital gardening as a practice of feral hypertext.[^20] Are.na carries the same sensibility into a service. It describes itself as a place to collect material that users upload or clip from the web and to connect ideas, and says it has no ads and no personalised recommendations and is sustained by members' subscriptions.[^21] A claim about how writing is arranged leads on to ownership, so form and ownership hardly stand apart.
 
-Discovery is taken up in the next section, and look in the section on Korea. One thing should be set down first. The motives of the four strands differ. Ownership seeks to win back control, and discovery seeks to regain lost scale, so the two sometimes collide. It is also hard for one site to meet all four requirements. A Neocities site holds its files and so meets ownership, but in discovery it was caught by one decision of a large search engine.
+Discovery is taken up in the next section, and look in the section on Korea. One thing should be set down first. The motives of the four strands differ. Ownership seeks to win back control, and discovery seeks to regain lost scale, so the two sometimes collide. It is also hard for one site to meet all four requirements. A Neocities site holds its files and so meets ownership, but in discovery it was caught by one decision of a large search engine. The four strands in a table:
+
+| Strand | What is being won back | Cases | Where it stalls |
+|---|---|---|---|
+| Ownership | Control of files and address | IndieWeb, Neocities | Domain and server are leased |
+| Form | How writing piles up | Digital gardens, Are.na | Leads on to ownership |
+| Discovery | A road to readers | Kagi Small Web, Marginalia, web rings | Selection standards, list size, search engines' decisions |
+| Look | The feel of old screens | Galmuri, NeoDunggeunmo, Cyworld relaunch | Relationships were not restored |
 
 ## Layers of discovery
 
-Complaints about how hard these sites are to find come up often among developers. "Rediscovering the Small Web" (2020), introduced on GeekNews on 1 September 2024, wrote that commercial platforms and a web chasing search traffic have made hobby sites hard to notice, and described rebuilding a site of about ten pages in plain HTML and CSS. The Hacker News discussion that followed included laments that search engine optimisation (SEO) has made personal blogs nearly invisible in mainstream search, and recommendations to try wiby.me, ooh.directory and Marginalia.[^22]
+> [Question] If opening a site has become easy, who gets it in front of readers?
+
+Complaints about how hard these sites are to find come up often among developers. "Rediscovering the Small Web" (2020), introduced on GeekNews on 1 September 2024, wrote that commercial platforms and a web chasing search traffic have made hobby sites hard to notice, and described rebuilding a site of about ten pages in plain HTML and CSS, the style sheet language that sets how a page looks. The Hacker News discussion that followed included laments that search engine optimisation (SEO) has made personal blogs nearly invisible in mainstream search, and recommendations to try wiby.me, ooh.directory and Marginalia.[^22]
 
 The search service Kagi launched "Small Web" on 7 September 2023. The term means the part of the web made by individuals without a profit motive, and the page shows only posts from the last week from a hand-picked list of blogs. The list held nearly 6,000 sites at the launch. A blog must have a post at least three years old, and it must be in English. Visitors can mark a post with thanks or leave a short note that disappears after about a week.[^23] Marginalia Search is run by one person, Viktor Löfgren, and puts forward text-heavy non-commercial sites, above all small personal sites and long writing.[^24]
 
-Read through the earlier distinction, discovery is where prescription arrives first. To pick readable sites out of more than 1.5 million someone must set a standard, and Kagi's three-year rule and its English condition are that standard. A list of nearly 6,000 also shows the limit of what a person can select by hand. A standard can be read by people, while the scale leaves every site outside the list in the dark.
+Read through the earlier distinction, discovery is where prescription arrives first. To pick readable sites out of more than 1.5 million someone must set a standard, and Kagi's three-year rule and its English condition are that standard. A list of nearly 6,000 also shows the limit of what a person can select by hand. A standard can be read and argued over by people, but when a list is small, the sites left out are that much less visible.
 
-Decisions by large search engines are rougher. In a post of 27 January 2026 Neocities said that over several months Bing had removed the whole neocities.org domain, user sites included, from its index. It described this as complete removal, beyond a lowering of rank. The post says the domain holds more than 1.5 million independent sites that receive over a billion human visits a month. Bing also showed a suspected phishing clone of the service on its first results page. Neocities advised against using Bing or engines that draw on Bing's results, and said that several approaches to Bing brought neither a clear reason nor a reversal. An update at the head of the post says Bing appears to have lifted the block and sites are starting to reappear.[^3] Because free sites all use addresses under Neocities' own domain, one decision about indexing reached about 1.5 million sites at once. Sites that meet the ownership requirement hang together on two decisions, the host's and the search engine's.
+Decisions by large search engines are rougher. In a post of 27 January 2026 Neocities said that over several months Bing had removed the whole neocities.org domain, user sites included, from its index. It described this as complete removal, beyond a lowering of rank. The post says the domain holds more than 1.5 million independent sites that receive over a billion human visits a month. Bing also showed a suspected phishing clone of the service on its first results page. Neocities advised against using Bing or engines that draw on Bing's results, and said that several approaches to Bing brought neither a clear reason nor a reversal. An update at the head of the post says Bing appears to have lifted the block and sites are starting to reappear.[^3] Because free sites all use addresses under Neocities' own domain, one decision about indexing reached about 1.5 million sites that meet the ownership requirement, all at once.
 
 ## Where personal sites stand in Korea
 
-In Korea the places where individuals write are lively but mostly inside platforms. Naver's "2025 Blog Report", published on 22 December 2025, says that 330 million posts were published on its blogs that year, that blog unique visitors passed 45 million, and that 140 million neighbour connections were formed. These are Naver's own counts.[^25] The posts are many, but all of them sit inside a service Naver runs. By the ownership standard the user holds neither the server nor the address.
+> [Question] Where do personal sites stand in Korea?
 
-The structure is not new. In a 2006 paper in Korean Sociology, Lee Hang-woo analysed the content of 23 minihompys featured on Cyworld's main page and found that the minihompy served as a "third place" apart from home and work, where users themselves negotiate the boundary between public and private.[^26] The popular memory of personal space in Korea thus lies inside a service run by a company. When that service returned on 2 April 2022, a Newsis reporter judged the best part to be the way the PC-era minihompy, the mini room and the friends' comments were carried onto mobile as they were. But all of about one hundred friends the reporter knew were dormant accounts, a dormant account's minihompy could be visited only after its owner revived it, and after two hours the photo album still read "restoring".[^27]
+In Korea the places where individuals write are lively but mostly inside platforms. Naver's "2025 Blog Report", published on 22 December 2025, says that 330 million posts were published on its blogs that year, that blog unique visitors passed 45 million, and that 140 million neighbour connections were formed. These are Naver's own counts.[^25] The posts are many, but all of them sit inside a service Naver runs. By the ownership standard the user holds neither the server nor the address. The 140 million neighbour connections were formed inside the platform, so the road by which posts are found and read can also be said to lie inside it. Naver launched a Topic Feed in July 2025 and an AI-personalised Blog Home in September, designing that road more directly still.
+
+The structure is not new. In a 2006 paper in Korean Sociology, Lee Hang-woo analysed the content of 23 minihompys featured on Cyworld's main page and found that the minihompy served as a "third place" apart from home and work, where users themselves negotiate the boundary between public and private.[^26] A leading Korean example of a personal space was thus a service run by a company. When that service returned on 2 April 2022, a Newsis reporter judged the best part to be the way the PC-era minihompy, the mini room and the friends' comments were carried onto mobile as they were. But all of about one hundred friends the reporter knew were dormant accounts, a dormant account's minihompy could be visited only after its owner revived it, and after two hours the photo album still read "restoring".[^27]
 
 Statistics on those who hold their own address come from the Korea Internet Number Information Center (KRNIC). Registrations under .kr fell from 1,086,501 in 2023 to 1,055,557 in 2024, then rose to 1,071,417 in 2025 and 1,137,825 in November 2026.[^28] The table does not separate individuals from companies and does not include other domains such as .com, so it cannot be read as the rise or fall of personal sites.
 
 Korean-language sites face one more threshold in discovery. The Kagi list above takes English posts only.[^23] A personal site written in Korean cannot enter it.
 
-The strand of look moved in Korea into font files. Galmuri is a bitmap font inspired by the font design of the Nintendo DS, in sizes 14, 11, 9 and 7, released under the SIL Open Font License 1.1 (OFL below).[^29] A bitmap font fixes the shape of each letter by placing dots one by one. NeoDunggeunmo converts the outlines of Dunggeunmo-kkol, a bitmap font Jungtae Kim made for DOS and released in the 1990s, into TrueType and adds glyphs it lacked; it is also under the OFL. The copyright line credits Eunbin Jeong (Dalgona.) for 2017 to 2024.[^30] A font is a file, so once downloaded it can set the letters of an old screen on any site. The masthead and labels of this magazine are also set in Galmuri.
+The strand of look moved in Korea into font files. Galmuri is a bitmap font inspired by the font design of the Nintendo DS, in sizes 14, 11, 9 and 7, released under the SIL Open Font License 1.1 (OFL below).[^29] A bitmap font fixes the shape of each letter by placing dots one by one. NeoDunggeunmo converts the outlines of Dunggeunmo-kkol, a bitmap font Jungtae Kim made for DOS and released in the 1990s, into TrueType and adds glyphs it lacked; it is also under the OFL. The copyright line credits Eunbin Jeong (Dalgona.) for 2017 to 2024.[^30] A font is a file, so once downloaded it can set the letters of an old screen on any site.
+
+Taken together, what differs in Korea is this. Personal writing piles up thickly, but it sits inside a platform's servers, addresses, neighbour ties and recommendations, and how many personal sites hold their own address is blank in public statistics. The layer of ownership that the IndieWeb and Neocities speak of is not visible on the Korean side, and discovery tools centred on English lists do not reach Korean writing. If personal sites grow in Korea, it will mean leaving platforms, and a site that leaves must build a new road to its readers.
 
 ## What the numbers do not say
 
@@ -196,7 +230,7 @@ Three things are missing. The 1.5 million of Neocities is a count of opened site
 6. Archive Team. "GeoCities." https://wiki.archiveteam.org/index.php/GeoCities
 7. Pew Research Center. "When Online Content Disappears." 17 May 2024. https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/
 8. Pew Research Center. "Google users are less likely to click on links when an AI summary appears in the results." 22 July 2025. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
-9. Jamieson, Jack. "Depending on Other in the IndieWeb: Navigating Holistic and Prescriptive Building in a Decentralized Social Network." *What Would Ursula Franklin Say?* (Humanities Commons), 2022. DOI 10.17613/z0qp-3487. https://hcommons.org/deposits/item/hc:46071/
+9. Jamieson, Jack. "Depending on Other in the IndieWeb: Navigating Holistic and Prescriptive Building in a Decentralized Social Network." *What Would Ursula Franklin Say?* (Humanities Commons), 2022. DOI 10.17613/z0qp-3487. Manuscript pp. 1 (abstract), 3 (holistic and prescriptive distinction), 4 (IndieWeb scale, "at least thousands of sites"), 5 (observation 2017–2020, 15 contributor interviews). https://hcommons.org/deposits/item/hc:46071/
 10. IndieWeb. "Founders." https://indieweb.org/founders
 11. IndieWeb. "IndieWebCamps." https://indieweb.org/IndieWebCamps
 12. IndieWeb. "Webmention." https://indieweb.org/Webmention
@@ -212,9 +246,9 @@ Three things are missing. The 1.5 million of Neocities is a count of opened site
 22. "Rediscovering the Small Web (2020)" (title translated). GeekNews (news.hada.io), 1 September 2024. https://news.hada.io/topic?id=16558
 23. Kagi. "Kagi Small Web." 7 September 2023. https://blog.kagi.com/small-web
 24. Marginalia Search. "About" (posted 23 December 2022). https://www.marginalia.nu/marginalia-search/about/
-25. Hankyung. "Blogs are mainstream, with those in their teens to thirties flocking in: Naver posts a record" (title translated; in Korean). 22 December 2025, reporting Naver's 2025 Blog Report. https://www.hankyung.com/article/202512229068g
-26. Lee Hang-woo. "Mini-Hompy and the Condition of Informal Public Life: Negotiations of the Public and the Private on the Internet" (in Korean). *Korean Sociology* 40(3), 2006, pp. 124–154. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001016615
+25. Hankyung. "Blogs are the trend, teens to thirties flock in: Naver sets a record" (coverage of Naver's 2025 Blog Report). 22 Dec 2025. https://www.hankyung.com/article/202512229068g
+26. Lee, Hang-woo. "Minihompy and the Conditions of Informal Public Life: Negotiating the Public/Private Boundary." *Korean Journal of Sociology* 40(3), 2006, pp. 124–154. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001016615
 27. Newsis. "Cyworld minihompy is back, but where are the friends? Logging in to Cyworld" (title translated; in Korean), 2 April 2022. https://www.newsis.com/view/NISX20220402_0001818242
-28. Korea Internet Number Information Center (KRNIC). ".kr, .한국 Statistics (by year)", including data for November 2026. https://krnic.or.kr/jsp/eng/domain/kr/statistics.jsp
+28. Korea Internet & Security Agency, KRNIC. ".kr, .한국 registrations by year." Data through November 2026. https://krnic.or.kr/jsp/eng/domain/kr/statistics.jsp
 29. quiple. "Galmuri." GitHub. https://github.com/quiple/galmuri
 30. NeoDunggeunmo. "README." GitHub. https://github.com/neodgm/neodgm/blob/main/README.en.md
