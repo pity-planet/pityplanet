@@ -238,6 +238,14 @@ def ascii_block(cols, rows, seed):
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import asciiart
 import charts
+import xmap
+import ridge
+
+
+def xmap_html():
+    """Feature header: Gwangju in x, its years 1995-2026 inside (same drawing as the print opener)."""
+    pre, _ = xmap.html_pre(100, aspect=.917 / .5)
+    return f'<figure class="xmapw">{pre}<figcaption>{bi("Gwangju Metropolitan City, 1 Jan 1995 to 30 Jun 2026. Boundaries: Statistics Korea census boundaries, 2013.", "광주광역시, 1995.1.1 ~ 2026.6.30. " + xmap.SRC_KO + ".")}</figcaption></figure>' + f'<figure class="xmapw rdg">{ridge.html_pre(120, 20)}<figcaption>{bi("Mudeungsan seen from the city, looking east. Elevation: NASA SRTM 1 arc-second.", "무등산, 도심에서 동쪽으로 본 능선. " + ridge.SRC_KO + ".")}</figcaption></figure>'
 
 
 def asc_html(seed, motif='', fill='', cap=False):
@@ -601,7 +609,7 @@ def page_article(issue, i, B='../../../'):
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}</div></header>{cover}
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)

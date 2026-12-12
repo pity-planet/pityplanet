@@ -143,11 +143,15 @@ def spread_visual(slug, a, i, side, ctx):
         return (f'<img src="file://{src}" alt="" style="left:0;top:0;width:216mm;height:281mm;object-fit:cover;filter:grayscale(1) contrast(1.15)">'
                 f'<div class="ds-cap" style="left:15mm;bottom:12mm;max-width:150mm;background:{PAPER};color:#000;padding:4mm 5mm">{esc(cr)}</div>')
     if slug == 'gwangju-names':
-        # the name under erasure: printed, then crossed, still legible
-        return ('<div style="left:18mm;top:86mm;font:400 35mm/1 Mj;letter-spacing:-.02em;white-space:nowrap">광주광역시</div>'
-                '<svg style="left:14mm;top:78mm;width:188mm;height:56mm" viewBox="0 0 188 56"><line x1="2" y1="4" x2="186" y2="52" stroke="#FF3D00" stroke-width="1.6"/>'
-                '<line x1="2" y1="52" x2="186" y2="4" stroke="#FF3D00" stroke-width="1.6"/></svg>'
-                '<div class="ds-cap" style="left:18mm;bottom:20mm">1995.1.1 ~ 2026.6.30</div>')
+        # the city drawn in x (outline, district borders), the inside counted out in its years 1995-2026, 2026 in orange;
+        # under it Mudeungsan seen from the city, nearer ridges in denser characters, across the foot of the page
+        import xmap, ridge
+        pre, rows = xmap.html_pre(120, aspect=.917 / .5)
+        return ('<div style="left:18mm;top:22mm;font:400 17mm/1 Mj;letter-spacing:-.02em;white-space:nowrap">광주광역시</div>'
+                f'<div class="ds-cap" style="left:18mm;top:42mm">1995.1.1 ~ 2026.6.30<br>{xmap.SRC_KO}</div>'
+                f'<div style="left:10mm;top:58mm">{pre}</div>'
+                f'<div style="left:0;bottom:0;width:216mm">{ridge.html_pre(160, 24)}</div>'
+                f'<div class="ds-cap" style="right:12mm;bottom:64mm;text-align:right">무등산, 도심에서 동쪽으로 본 능선<br>{ridge.SRC_KO}</div>')
     if slug == 'korean-arts-market':
         # colour field: the capital area's share of ticket sales, 82.7%, poured from the top of the page
         h = 281 * .827
@@ -326,6 +330,9 @@ CSS += '.op .oi{margin:0 0 4mm}\n.toc.R li.ta1{padding:3mm 0 2.6mm}\n.toc.R .toc
 CSS += '.bhead .osum{grid-template-columns:18mm 1fr;gap:0 6mm}\n.bhead .odek,.bhead .osum p{max-width:none}\n'
 CSS += '.c-list{width:64mm;font:7.4pt/1.45 Px;padding:4mm 5mm}\n.c-list li{margin:0 0 .9mm}\n'
 
+# feature opener: Gwangju in x, years inside (adviser 12/12)
+CSS += '.xmap{margin:0;font:3.267mm/.917 PxM;white-space:pre;color:#000}\n.xmap i{font-style:normal}\n.xmap .xb{color:#8c8c8c}\n.xmap .xz{color:#FF3D00}\n'
+CSS += '.ridge{margin:0;font:2.7mm/.917 PxM;white-space:pre;color:#000}\n'
 
 def quote_visual(quote, i, title):
     """Left page of an opener spread that has no drawing: the article's own cover line (or its research question), set large.
