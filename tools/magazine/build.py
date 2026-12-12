@@ -432,12 +432,17 @@ def page_article(issue, i, B='../../../'):
     bl.append(bi(f"Issue {int(issue['num']):02d}", f"{int(issue['num']):02d}호"))
     bl.append(bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko'))))
     if fm.get('author'): bl.append(bi('By ' + esc(fm['author']), esc(fm['author']) + ' 글'))
+    else: bl.append(bi('Editor @yhk', '에디터 @yhk'))
     def _mins(t, lang):
         plain = re.sub(r'<[^>]+>', ' ', markdown.markdown(t))
         return max(1, round((len(re.findall(r'\S', plain)) / 500) if lang == 'ko' else (len(plain.split()) / 220)))
     me, mk = _mins(a['en'], 'ko' if a['en'] == a['ko'] else 'en'), _mins(a['ko'], 'ko')
     bl.append(bi(f'{me} min read', f'읽는 시간 약 {mk}분'))
     byline = '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
+    sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
+    if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
+    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se), esc(sk))}</p></aside>' if sk else ''
+    KO_HD.update(sk)
     note = '<p class="langnote">This article is available in Korean only.</p>' if a['en'] == a['ko'] else ''
     nx = issue['arts'][(i + 1) % len(issue['arts'])]
     back = f'<div class="in"><a class="back" href="{B}issues/{issue["num"]}/">← {bi("All of issue", "이번 호 전체")} {int(issue["num"]):02d}</a></div>'
@@ -451,7 +456,7 @@ def page_article(issue, i, B='../../../'):
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
-<div class="in art-body"><div class="art-text"><div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
+<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 

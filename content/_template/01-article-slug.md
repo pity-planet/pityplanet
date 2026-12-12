@@ -6,6 +6,8 @@ dek_ko: 한 줄 요약.
 tag_en: Essay
 tag_ko: 에세이
 author: Name
+summary_ko: 이 글이 무엇을 묻고, 어떻게 살피고, 무엇을 말하는지 서너 문장으로 쓴다. 문제, 방법, 결론 순서로 한 단락에 쓴다.
+summary_en: Three or four sentences: the question, the method, the conclusion.
 date: 2026-12-11
 ---
 === en

@@ -35,6 +35,9 @@ desc_ko: 호 목록에 들어갈 짧은 설명.
 
 ## 글 파일 (01-slug.md)
 
+요약(`summary_ko`)은 모든 글에 필수다. 글 맨 위 첫 블록으로 보인다. 없으면 빌드가 경고를 낸다.
+
+
 ```
 ---
 title_en: Article title
@@ -44,6 +47,8 @@ dek_ko: 한 줄 요약.
 tag_en: Essay
 tag_ko: 에세이
 author: Name
+summary_ko: 요약. 모든 글에 필수다. 문제, 방법, 결론 순서로 서너 문장을 한 단락에 쓴다.
+summary_en: Summary in English (optional).
 date: 2026-12-11
 image: photo.jpg        글 맨 위 큰 사진 (생략 가능)
 ---

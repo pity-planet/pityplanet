@@ -134,6 +134,8 @@ ${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</bu
 <label>제목 (영어, 비워도 된다)</label><input id="te" value="${esc(A.fm.title_en)}">
 <label>부제</label><input id="dk" value="${esc(A.fm.dek_ko)}">
 <label>부제 (영어)</label><input id="de" value="${esc(A.fm.dek_en)}">
+<label>요약 (글 맨 위에 첫 블록으로 보인다. 필수)</label><div class="hint">문제, 방법, 결론 순서로 서너 문장. 줄바꿈 없이 한 단락으로 쓴다.</div><textarea id="sk" rows="6" placeholder="이 글이 무엇을 묻고, 어떻게 살피고, 무엇을 말하는지 쓴다">${esc(A.fm.summary_ko)}</textarea>
+<label>요약 (영어, 비워도 된다)</label><textarea id="se" rows="3">${esc(A.fm.summary_en)}</textarea>
 <div class="g2"><div><label>분류</label><input id="gk" value="${esc(A.fm.tag_ko)}" placeholder="기고문"></div><div><label>분류 (영어)</label><input id="ge" value="${esc(A.fm.tag_en)}" placeholder="Essay"></div>
 <div><label>필자</label><input id="au" value="${esc(A.fm.author)}"></div><div><label>날짜</label><input id="dt" type="date" value="${esc(A.fm.date)}"></div></div>
 <label>사진</label><div class="hint">사진을 올리면 이 호 폴더에 저장된다. 사진 아래 버튼으로 본문에 넣거나 글 맨 위 큰 사진으로 정한다.</div>
@@ -194,7 +196,8 @@ ${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</bu
       const path = `content/issues/${num}/${od}-${slug}.md`;
       const it = state.issues.find((i) => i.num === num);
       if (it.articles.some((x) => x.path === path && (!a || x.path !== a.path))) { er.textContent = '같은 이름의 글이 이미 있다. 순서를 바꾼다'; return; }
-      const fm = Object.assign({}, A.fm, { title_ko: $('#tk').value, title_en: $('#te').value, dek_ko: $('#dk').value, dek_en: $('#de').value, tag_ko: $('#gk').value, tag_en: $('#ge').value, author: $('#au').value, date: $('#dt').value });
+      if ($('#dr').value !== '1' && !$('#sk').value.trim()) { er.textContent = '요약을 쓴다. 요약은 모든 글 맨 위에 들어간다'; $('#sk').focus(); return; }
+      const fm = Object.assign({}, A.fm, { summary_ko: $('#sk').value, summary_en: $('#se').value, title_ko: $('#tk').value, title_en: $('#te').value, dek_ko: $('#dk').value, dek_en: $('#de').value, tag_ko: $('#gk').value, tag_en: $('#ge').value, author: $('#au').value, date: $('#dt').value });
       const text = W.serializeArticle({ fm, en: A.en, ko: A.ko, draft: $('#dr').value === '1' });
       const ch = [{ path, text }];
       if (a && a.path !== path) ch.push({ path: a.path, del: true });
