@@ -9,6 +9,7 @@ date: 2026.11
 date_full_en: November 2026
 date_full_ko: 2026년 11월
 color: #EB4A2D
+ink: #FF3D00
 cover_text: light
 lede_en: Now that summarizing, recommending and generating have become the algorithm's defaults, this issue reads what changed in affect, creative grammar, taste and personality types, music labels and personal sites, through philosophy, culture, reviews and internet culture.
 lede_ko: 요약하고 추천하고 생성하는 일이 알고리즘의 기본값이 된 때에, 감정과 창작 문법, 취향과 성격 유형, 곡의 표시와 개인 사이트가 어떻게 달라졌는지를 철학, 문화, 평론, 인터넷 문화로 읽는다.

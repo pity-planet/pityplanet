@@ -603,12 +603,18 @@ def make_fonts(work, html_text):
         shutil.copy(p, os.path.join(fd, n))
 
 
+INK = '#FF3D00'  # spot colour of the issue being printed (issue.md ink:), set in main()
+
+
+def _ink(t): return re.sub('#FF3D00', INK, t, flags=re.I)
+
+
 def make_cover(work):
     t = open(os.path.join(ROOT, 'brand', 'logo', 'webwobble_wordmark_color.svg'), encoding='utf-8').read()
     t = re.sub(r'width="7428" height="1042"', 'width="128" height="18"', t, count=1)  # 34 mm wide for the running head
-    open(os.path.join(work, 'logo_small.svg'), 'w', encoding='utf-8').write(t)
+    open(os.path.join(work, 'logo_small.svg'), 'w', encoding='utf-8').write(_ink(t))
     for n, f in (('logo_reverse.svg', 'webwobble_wordmark_reverse.svg'), ('logo_color.svg', 'webwobble_wordmark_color.svg')):
-        shutil.copy(os.path.join(ROOT, 'brand', 'logo', f), os.path.join(work, n))
+        open(os.path.join(work, n), 'w', encoding='utf-8').write(_ink(open(os.path.join(ROOT, 'brand', 'logo', f), encoding='utf-8').read()))
     import numpy as np
     from PIL import Image
     p = os.path.join(work, '_ps.png')
@@ -826,7 +832,7 @@ VERIFY_JS = """() => {
 def render(work, html_text, pdf):
     from playwright.sync_api import sync_playwright
     hp = os.path.join(work, 'print.html')
-    open(hp, 'w', encoding='utf-8').write(html_text)
+    open(hp, 'w', encoding='utf-8').write(_ink(html_text))
     with sync_playwright() as p:
         b = p.chromium.launch(args=['--no-sandbox'], **({'executable_path': os.environ['WW_CHROME']} if os.environ.get('WW_CHROME') else {}))
         pg = b.new_page()
@@ -1109,6 +1115,8 @@ def main():
     else: issues = issues[:1]
     if not issues: raise SystemExit('no issue')
     iss = issues[0]
+    global INK
+    INK = B.issue_ink(iss)
     CONTENT_DIR[0] = iss['dir']
     os.makedirs(OUT, exist_ok=True)
     work = tempfile.mkdtemp(prefix='wwprint_')

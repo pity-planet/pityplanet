@@ -9,6 +9,7 @@ date: 2026.12
 date_full_en: December 2026
 date_full_ko: 2026년 12월
 color: #EB4A2D
+ink: #0072CE
 cover_text: light
 lede_en: Following closed services, migrating communities and vanishing web pages through distribution, markets, venues and records, the issue reaches the places where taste is displayed and a philosophy of the day piled up as record.
 lede_ko: 서비스가 닫히고 커뮤니티가 옮겨 가고 웹 페이지가 사라지는 일을 유통, 시장, 장소, 기록의 문제로 따라가며, 취향이 진열되는 자리와 하루를 기록으로 쌓는 철학까지 잇는다.

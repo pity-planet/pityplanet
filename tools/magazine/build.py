@@ -528,6 +528,23 @@ def fix(s, B):
     return s.replace('@@B@@', B).replace('<main>', '<main id="main">')
 
 
+BRAND_INK = '#FF3D00'
+
+
+def issue_ink(issue):
+    """Spot colour of the issue (front matter ink:). Charts, logo .web, accents and the ticker follow it on that issue's pages."""
+    return (issue['fm'].get('ink') or BRAND_INK).strip()
+
+
+def inked(page, issue):
+    ink = issue_ink(issue)
+    if ink.upper() == BRAND_INK: return page
+    i = page.find('<body id="top"')
+    head_, rest = page[:i], page[i:]
+    rest = re.sub(BRAND_INK, ink, rest, flags=re.I)  # inline svg charts and drawings
+    return head_ + rest.replace('<body id="top"', f'<body id="top" style="--a:{ink}" data-ink="{ink}"', 1)
+
+
 # ---------------------------------------------------------------- pages
 def wg_strip(B, iss):
     return f'''<div class="wgs" aria-hidden="true"><img src="{B}mag/img/wg-strip.png" alt="" width="1920" height="360">
@@ -600,10 +617,10 @@ def page_issue(issue, B='../../'):
     fm = issue['fm']
     h = head(B, issue_name(fm, 'en'), issue_name(fm, 'ko'), g(fm, 'lede', 'en') or g(fm, 'desc', 'en'), g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko'))
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{ihd(fm)}</h1>
+    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('ink') or fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{ihd(fm)}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>{printlink(issue, B)}</div></section>
 <section class="sec"><div class="in">{rows(issue, '')}</div></section></main>{foot(B)}'''
-    return fix(h + body, B)
+    return inked(fix(h + body, B), issue)
 
 
 def notes(h, lang):
@@ -716,7 +733,7 @@ def page_article(issue, i, B='../../../'):
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''
-    return fix(h + body, B)
+    return inked(fix(h + body, B), issue)
 
 
 def page_about(B='../'):

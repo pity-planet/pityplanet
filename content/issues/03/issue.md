@@ -9,6 +9,7 @@ date: 2027.01
 date_full_en: January 2027
 date_full_ko: 2027년 1월
 color: #EB4A2D
+ink: #C8102E
 cover_text: light
 lede_en: Starting from the names Gwangju loses in the merger, the issue reads the larger culture budget, statutory plans, young people and institutions through the lens of policy, and ends on how a British jazz album writes a city's name.
 lede_ko: 통합으로 사라지는 광주의 이름에서 출발해 늘어난 문화예산, 법이 정한 계획, 청년과 기관의 자리를 제도의 눈으로 읽고, 한 영국 재즈 앨범으로 한 도시의 이름을 적는 법을 본다.

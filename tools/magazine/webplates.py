@@ -40,7 +40,7 @@ CSS = '''
 .art-text ol.refl li{margin-bottom:.5em;overflow-wrap:anywhere}
 .art-text ol.refl .fnb{font-size:.9em}
 .cl{font-family:'MagPx',Galmuri11,monospace;font-weight:700;letter-spacing:0}
-.cl i{color:#FF3D00;font-style:normal}
+.cl i{color:var(--a);font-style:normal}
 .cat-h small,.catchip small{font:400 .72em/1 'MagKR',sans-serif;margin-left:.7em;color:#555}
 .catchip{margin:0 0 .6rem;font-size:1.05rem}
 .art-text blockquote:not(.rq){border-top:1px solid #999;border-bottom:0;font-weight:500}
@@ -49,13 +49,13 @@ CSS = '''
 .cat{padding:44px 0 10px;border-bottom:2px solid #000}
 .cat-h{font:700 1.5rem/1.2 Galmuri11,monospace;margin:0}
 .cat-l{margin:.4rem 0 0;font-size:.92rem;color:#444}
-@media(max-width:980px){.row .g{display:block;grid-column:2;font-size:12px;color:#FF3D00}}
+@media(max-width:980px){.row .g{display:block;grid-column:2;font-size:12px;color:var(--a)}}
 
 .art-plate{margin:0 0 2rem;max-width:var(--plate-w,34rem)}
 .plate-in{position:relative;aspect-ratio:216/281;container-type:inline-size;overflow:hidden;background:#F7F3EA;border:1px solid #000}
 .plate-in>*{position:absolute}
-.plate-in .big{font-family:Unbounded,sans-serif;font-weight:700;letter-spacing:-.06em;line-height:.78;white-space:nowrap;color:#FF3D00}
-.plate-in .vert{writing-mode:vertical-rl;font:700 4.9cqw/1.15 Galmuri11,monospace;color:#FF3D00;white-space:nowrap}
+.plate-in .big{font-family:Unbounded,sans-serif;font-weight:700;letter-spacing:-.06em;line-height:.78;white-space:nowrap;color:var(--a)}
+.plate-in .vert{writing-mode:vertical-rl;font:700 4.9cqw/1.15 Galmuri11,monospace;color:var(--a);white-space:nowrap}
 .plate-in .tl{left:6.94cqw;right:6.94cqw;top:13.9cqw;bottom:13.9cqw}
 .plate-in .tl svg{width:100%;height:100%}
 .plate-in svg{overflow:visible}
