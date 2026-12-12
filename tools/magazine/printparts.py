@@ -294,3 +294,15 @@ CSS += '.toc.toc2{height:auto;display:block}\n.toc2 .tch2{columns:2;column-gap:8
 CSS += '.chart .wwc svg{display:block;width:100%;height:auto}\n.chart.cvf{break-inside:avoid}\n'
 # multi-column bodies: term boxes sit in the column flow (a float inside a column threw off the word-gap justification)
 CSS += '.k-note:not(.g1) aside.term,.k-record aside.term{float:none;width:auto;margin:3mm 0 4mm}\n'
+
+# v4 category dividers: black right page; number, category name, one line from the editors, the pieces in it
+CSS += """
+.sd-no{left:22mm;top:24mm;font:700 9pt/1 Px;color:#FF3D00;letter-spacing:.08em}
+.sd-cat{left:22mm;top:40mm;font:700 40pt/1.1 Px;color:#F7F3EA}
+.sd-cat small{display:block;margin-top:3mm;font:700 9pt/1 Px;letter-spacing:.14em;color:#F7F3EA}
+.sd-line{left:22mm;top:84mm;width:120mm;margin:0;font:12pt/1.7 Mj;color:#F7F3EA}
+.sd-list{left:22mm;right:20mm;bottom:30mm;margin:0;padding:0;list-style:none;border-top:.6pt solid #F7F3EA}
+.sd-list li{display:grid;grid-template-columns:12mm 1fr auto;gap:3mm;align-items:baseline;padding:2.2mm 0;border-bottom:.4pt solid #555;color:#F7F3EA;font:9.5pt/1.4 Px}
+.sd-list b{color:#FF3D00}
+.sd-list em{font-style:normal;font-size:7.5pt;color:#bbb}
+"""

@@ -128,6 +128,8 @@ def build_html(iss, pages):
     SEC_EN = {'특집': 'Feature', '연구': 'Research', '노트': 'Notes', '기고': 'Contribution', '제안': 'Proposal', '색인': 'Index', '기록': 'Record', '헛소리': 'Nonsense', '자료': 'Data'}
     kind_of = lambda a: a['fm'].get('kind') or {'기록': 'record', '노트': 'note', '특집': 'feature', '대화': 'interview', '인터뷰': 'interview', '헛소리': 'column'}.get(B.g(a['fm'], 'tag', 'ko'), '')
     def sec_of(a):
+        if a['fm'].get('category_ko'):  # v4 flat plan: dividers and contents follow the subject category
+            return (a['fm']['category_ko'], a['fm'].get('category_en') or a['fm']['category_ko'])
         k = a['fm'].get('section') or a['fm'].get('section_ko') or ('연구' if kind_of(a) == 'record' else B.g(a['fm'], 'tag', 'ko'))
         return (k, SEC_EN.get(k, B.g(a['fm'], 'tag', 'en')))
     sections = []
@@ -198,7 +200,7 @@ def build_html(iss, pages):
         if i in FILL:  # article would end on an even page: its drawing, whole, closes it on the odd page
             endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p></div></section>"""
         if kind in ('note', 'record', 'interview', 'column'): dob = ''
-        units[i] = dict(html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
+        units[i] = dict(form=B.g(f, 'tag', 'ko') if not f.get('section') else f['section'], html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
         rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{c["name"]}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
         toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
 
@@ -228,21 +230,26 @@ def build_html(iss, pages):
 <section class="full"><div class="op"><h2>여는 글 · 이번 호의 글</h2>{"".join(f'<div class="oi"><b><span>{j:02d}</span>{esc(units[j]["title"])}</b><p>{esc(first_sentences(units[j]["summ"], 3))}</p></div>' for j in range(4, len(arts) + 1) if j in units)}</div></section>
 """
     # ---- sections
-    mid_html = ''
+    mid_html = tail_html = ''
+    ndiv = sum(1 for s_ in sections if s_[0][0] not in NODIV)
     for si, (sk, sa) in enumerate(sections):
-        if sk[0] not in NODIV: mid_html += f'<section class="full R kfill sdiv"><div class="sd-name"><i>{si + 1:02d}</i>{esc(sk[0])} · {esc(sk[1]).upper()}</div></section>'
+        if sk[0] in NODIV:  # the closing column comes after the index, just before the colophon
+            tail_html += ''.join(units[j]['html'] for j, _ in sa); continue
+        mid_html += divider(si + 1, ndiv, sk, [(j, units[j]['title'], units[j]['form']) for j, _ in sa], fm.get('line_' + sk[0], ''))
         for j, a in sa: mid_html += units[j]['html']
-        if si < len(sections) - 1:
+        if si < len(sections) - 1 and sections[si + 1][0][0] not in NODIV:
             mid_html += f"""<section class="full L"><div class="xp"><h2>{esc(sk[0])} · 발췌</h2>{"".join(f'<div class="xi"><blockquote>{esc(units[j]["quote"])}</blockquote><p><b>{j:02d}</b>{esc(units[j]["title"])}</p></div>' for j, _ in sa)}</div></section>"""
 
     # ---- back matter
     figs = figure_list(arts, pages)
     back = f"""
+{divider(None, ndiv, ('색인', 'Index'), [(None, '필자·기고자', ''), (None, '도판·자료 출처', ''), (None, '그림·표 목록', ''), (None, '주제어 색인', '')], fm.get('line_색인', ''))}
 <section class="bmf L"><div class="bm"><h2><small>CONTRIBUTORS</small>필자·기고자</h2>
   {"".join(f'<p class="who">{esc(w)}</p><ul>' + "".join(f'<li><b>{j:02d}</b><span>{esc(units[j]["title"])}</span><span>{pages.get(("dob", j), "")}</span></li>' for j in range(1, len(arts) + 1) if units[j]["author"] == w) + '</ul>' for w in dict.fromkeys(u["author"] for u in units.values()))}</div></section>
 <section class="bmf"><div class="bm"><h2><small>CREDITS</small>도판·자료 출처</h2><ul class="cr">{credits()}</ul></div></section>
 <section class="bmf"><div class="bm"><h2><small>FIGURES AND TABLES</small>그림·표 목록</h2><ul>{figs}</ul></div></section>
 <section class="bmf"><div class="bm"><h2><small>INDEX</small>주제어 색인</h2><div class="ix">{"".join(f'<div><b>{esc(k)}</b><span>{", ".join(str(x) for x in v)}</span></div>' for k, v in INDEX)}</div></div></section>
+{tail_html}
 {''.join('<section class="full blank"></section>' for _ in range(PAD[0]))}
 <section class="bmf colo"><div class="bm"><h2><small>COLOPHON</small>콜로폰</h2><dl>
     <dt>판형</dt><dd>210 × 275 mm, 재단선 밖 3 mm 도련 포함 216 × 281 mm. 무선철.</dd>
@@ -669,6 +676,14 @@ FILL = set()   # articles whose body ends on an even page: an end page is added 
 PAD = [0]      # reserve blank pages before the colophon so the book is a whole number of 16-page signatures
 INDEX = []     # [(keyword, [pages])], from the previous pass
 RIGHTS = [os.path.join(ROOT, 'content', 'issues', '01', 'rights.csv'), '/mnt/project-files/wobble/rights/issue01_rights.csv']
+
+
+def divider(n, total, sk, items, line):
+    """Category divider (right page, black): number, name, the editors' one line, the pieces it holds."""
+    no = f'{n:02d} / {total:02d}' if n else 'INDEX'
+    li = ''.join(f'<li>{f"<b>{j:02d}</b>" if j else "<b>·</b>"}<span>{esc(t)}</span>{f"<em>{esc(fm_)}</em>" if fm_ else ""}</li>' for j, t, fm_ in items)
+    return (f'<section class="full R kfill sdiv"><div class="sd-no">{no}</div><div class="sd-cat">{esc(sk[0])}<small>{esc(sk[1]).upper()}</small></div>'
+            + (f'<p class="sd-line">{esc(line)}</p>' if line else '') + f'<ol class="sd-list">{li}</ol></section>')
 
 
 def endmark(sect, i):
