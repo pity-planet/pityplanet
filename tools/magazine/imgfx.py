@@ -8,6 +8,9 @@ Techniques
   selective  selective colour: the picture in black halftone, one hue family kept and printed in orange
   halftone   amplitude-modulated round dots at 45 degrees, black only (or orange with --ink orange)
 
+--point treats only the point of the picture (the subject, the key object) and leaves the rest in the
+photograph's own tone. This is the house default; whole-picture treatment is the exception.
+
 Originals are never written to. Output is RGB on the paper tone for screen; --plates also writes one
 greyscale file per ink (black, orange) for the printer. Every random step uses a fixed seed: same input, same output.
 """
@@ -126,6 +129,80 @@ def selective(im, hue=(0, 45), sat_min=.25, cell=None, mask=None):
     return _compose([(ocov, ORANGE), (kcov, BLACK)])
 
 
+def region(spec, size):
+    """Mask (0..1) for the point of the picture. spec is a mask PNG path (white = point) or shapes in 0..1 coordinates:
+    'poly:x,y x,y x,y;ell:cx,cy,rx,ry;rect:x0,y0,x1,y1' (several shapes joined with ';')."""
+    w, h = size
+    if spec.lower().endswith(('.png', '.jpg')):
+        return np.asarray(Image.open(spec).convert('L').resize(size), float) / 255
+    m = Image.new('L', size, 0); d = ImageDraw.Draw(m)
+    for part in spec.split(';'):
+        kind, _, nums = part.strip().partition(':')
+        if kind == 'poly':
+            pts = [tuple(float(v) for v in xy.split(',')) for xy in nums.split()]
+            d.polygon([(x * w, y * h) for x, y in pts], fill=255)
+        else:
+            v = [float(x) for x in nums.split(',')]
+            if kind == 'ell':
+                cx, cy, rx, ry = v; d.ellipse(((cx - rx) * w, (cy - ry) * h, (cx + rx) * w, (cy + ry) * h), fill=255)
+            elif kind == 'rect':
+                d.rectangle((v[0] * w, v[1] * h, v[2] * w, v[3] * h), fill=255)
+    return np.asarray(m, float) / 255
+
+
+def refine(im, m, iters=6, holes=True):
+    """Pull a rough region in to the outline of the thing inside it (GrabCut, needs opencv-python-headless).
+    Outside the rough region is background; inside it is probably the point."""
+    import cv2
+    rough = (m > .5).astype(np.uint8)
+    g = np.full(rough.shape, cv2.GC_BGD, np.uint8)
+    g[rough == 1] = cv2.GC_PR_FGD
+    bgd, fgd = np.zeros((1, 65), np.float64), np.zeros((1, 65), np.float64)
+    img = cv2.cvtColor(np.asarray(im.convert('RGB')), cv2.COLOR_RGB2BGR)
+    cv2.grabCut(img, g, None, bgd, fgd, iters, cv2.GC_INIT_WITH_MASK)
+    out = np.isin(g, (cv2.GC_FGD, cv2.GC_PR_FGD)).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(out)  # keep the biggest piece, fill its holes
+    if n > 1:
+        out = (lab == 1 + np.argmax(st[1:, cv2.CC_STAT_AREA])).astype(np.uint8)
+    if not holes:  # thin things like a bridge arch keep their openings
+        return out.astype(float)
+    cnt, _ = cv2.findContours(out, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    filled = np.zeros_like(out); cv2.drawContours(filled, cnt, -1, 1, -1)
+    return filled.astype(float)
+
+
+def point(im, tech, spec, cell=None, fit='fill'):
+    """fit: 'fill' pulls the region in to the outline and fills it, 'open' keeps openings, 'dark' keeps only thin dark
+    structures inside the region, 'none' uses the shapes as drawn."""
+    """Treat only the point of the picture. The rest stays the original photograph's tone, printed in black only."""
+    m = region(spec, im.size)
+    L = _lum(im)
+    if fit == 'dark':  # thin dark structures (steel, wires, lettering): only the pixels darker than their surroundings
+        bg = np.asarray(Image.fromarray((L * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(im.width / 120)), float) / 255
+        thin = (L < bg - .06).astype(np.uint8) * 255
+        thin = np.asarray(Image.fromarray(thin).filter(ImageFilter.MaxFilter(3)), float) / 255
+        m = m * thin
+    elif fit != 'none' and not spec.lower().endswith(('.png', '.jpg')):
+        m = refine(im, m, holes=fit == 'fill')
+    m = np.asarray(Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(max(1, im.width / 800))), float) / 255
+    base = _compose([(np.clip((1 - L) * .96, 0, 1), BLACK)])  # untouched tones, one ink
+    if tech == 'riso':
+        fx = riso(im)
+    elif tech == 'xerox':
+        fx = xerox(im)
+    elif tech == 'halftone':  # orange dots for the point, shadows in black dots at another angle
+        c = cell or max(6, im.width // 110)
+        o = _screen(np.clip((1 - L - .12) / .85, 0, 1) ** 1.2, c, 45)  # whites stay paper, so the edge melts into highlights
+        k = _screen(np.clip((.35 - L) / .35, 0, 1), c, 75)
+        fx = _compose([(o, ORANGE), (k, BLACK)])
+    elif tech == 'selective':  # point printed as an orange continuous tone, deepest shadows in black
+        fx = _compose([(np.clip((1 - L) * 1.1, 0, 1), ORANGE), (np.clip((.3 - L) / .3, 0, 1) * .8, BLACK)])
+    else:
+        raise ValueError(tech)
+    a, b = np.asarray(base, float), np.asarray(fx, float)
+    return Image.fromarray(np.clip(a * (1 - m[..., None]) + b * m[..., None], 0, 255).astype(np.uint8))
+
+
 TECH = {'xerox': xerox, 'riso': riso, 'selective': selective, 'halftone': halftone}
 
 
@@ -134,11 +211,14 @@ def main():
     ap.add_argument('src'); ap.add_argument('tech', choices=sorted(TECH)); ap.add_argument('out')
     ap.add_argument('--width-mm', type=float, default=0); ap.add_argument('--dpi', type=int, default=300)
     ap.add_argument('--hue', default='0,45'); ap.add_argument('--mask'); ap.add_argument('--cell', type=int, default=0)
+    ap.add_argument('--fit', default='fill', choices=['fill', 'open', 'dark', 'none'])
+    ap.add_argument('--point', help='treat only this region (mask PNG or shapes, see region()); the rest keeps the photo tone')
     a = ap.parse_args()
     if os.path.abspath(a.src) == os.path.abspath(a.out): raise SystemExit('refusing to overwrite the original')
     wpx = round(a.width_mm / 25.4 * a.dpi) if a.width_mm else 0
     im = _load(a.src, wpx)
-    if a.tech == 'selective': res = selective(im, tuple(int(x) for x in a.hue.split(',')), cell=a.cell or None, mask=a.mask)
+    if a.point: res = point(im, a.tech, a.point, cell=a.cell or None, fit=a.fit)
+    elif a.tech == 'selective': res = selective(im, tuple(int(x) for x in a.hue.split(',')), cell=a.cell or None, mask=a.mask)
     elif a.tech == 'halftone': res = halftone(im, cell=a.cell or None)
     else: res = TECH[a.tech](im)
     res.save(a.out, dpi=(a.dpi, a.dpi))
