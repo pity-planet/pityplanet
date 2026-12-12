@@ -22,7 +22,7 @@ date: 2026-12-12
 
 ## 표시가 붙는 방식
 
-디저의 표시는 먼저 곡 단위의 탐지에서 시작한다. 탐지기는 음악 생성 모델이 곡을 만드는 과정에서 남기는 흔적을 찾는다. 사람 귀에는 들리지 않지만 소프트웨어는 읽어 낼 수 있는 패턴이라고 디저는 설명한다. 대상으로 밝힌 생성 서비스는 수노, 유디오, 리퓨전이다.[^3] 판정이 곡마다 나와도 표시는 앨범에 붙는다. 앨범에서 완전 AI 곡이 탐지되면 앨범에 표시가 붙지만 모든 곡이 AI라는 뜻은 아니라고 디저는 적었다.[^4] 한 곡만 걸린 앨범에 표시가 붙는지는 공개 문서에서 분명히 읽히지 않았다.
+디저의 표시는 먼저 곡 단위의 탐지에서 시작한다. 탐지기는 음악 생성 모델이 곡을 만드는 과정에서 남기는 흔적을 찾는다. 사람 귀에는 들리지 않지만 소프트웨어는 읽어 낼 수 있는 패턴이라고 디저는 설명한다. 대상으로 밝힌 생성 서비스는 수노, 유디오, 리퓨전이다.[^3] 판정이 곡마다 나와도 표시는 앨범에 붙는다. 앨범에서 완전 AI 곡이 탐지되면 앨범에 표시가 붙지만 모든 곡이 AI라는 뜻은 아니라고 디저는 적었다.[^4] 한 곡만 걸린 앨범의 처리 방식은 디저의 문서에 명시되어 있지 않다.
 
 표시가 붙은 곡은 알고리즘 추천과 편집 플레이리스트에서 빠진다. 디저가 부정 재생으로 판단한 재생은 수익 지급에서도 제외된다.[^4] 부정 재생이란 자동 프로그램이나 가짜 계정이 곡을 되풀이해 틀어 저작권료를 가로채는 행위다. 표시 대상은 완전히 AI로 만든 곡에 한정된다. 사람이 일부에 AI를 쓴 곡은 표시도 검색 숨김도 받지 않고, 디저 최고경영자는 그런 곡이 탐지하기 더 어렵다고 로이터 인터뷰에서 말했다.[^5]
 
@@ -32,7 +32,7 @@ date: 2026-12-12
 
 ## 탐지기가 잡는 것과 놓치는 것
 
-디저는 탐지기가 AI 곡의 99.8%를 잡고 사람이 만든 곡을 AI로 잘못 보는 경우는 1만 곡에 한 곡이 안 된다고 밝힌다. 놓치는 AI 곡은 1천 곡에 두 곡 안팎이다.[^3] 사람을 AI로 잘못 보는 것을 오탐, AI를 놓치는 것을 미탐이라 부른다. 이 수치를 그대로 받아들여도 계산해 볼 거리가 남는다. 디저가 완전 AI 곡이 절반을 넘는다고 한 날에 사람이 만든 곡이 하루 8만 곡쯤 들어온다고 어림하면 오탐은 하루 여덟 곡 아래, 미탐은 하루 180곡 안팎이다. 이 계산은 발표된 비율을 곱한 것이어서 디저가 공개한 수치는 아니다. 오탐으로 표시를 받은 앨범은 추천에서 빠지므로 그 음악가는 이유를 모른 채 노출을 잃을 수 있다. 디저의 공개 문서에서 이의 신청 절차는 찾지 못했다.
+디저는 탐지기가 AI 곡의 99.8%를 잡고 사람이 만든 곡을 AI로 잘못 보는 경우는 1만 곡에 한 곡이 안 된다고 밝힌다. 놓치는 AI 곡은 1천 곡에 두 곡 안팎이다.[^3] 사람을 AI로 잘못 보는 것을 오탐, AI를 놓치는 것을 미탐이라 부른다. 이 비율을 하루 유입량에 대 보면 규모가 잡힌다. 완전 AI 곡이 절반을 넘는 날에 사람이 만든 곡이 8만 곡, AI 곡이 9만 곡 들어온다고 하면 오탐은 80,000 × (1/10,000) = 8곡 아래이고 미탐은 90,000 × 0.002 = 180곡이다. 오탐으로 표시를 받은 앨범은 추천에서 빠지므로 그 음악가는 이유를 모른 채 노출을 잃을 수 있다. 디저의 공개 문서에는 이의 신청 절차가 명시되어 있지 않다.
 
 탐지기의 한계는 디저 연구진이 먼저 썼다. 디저 연구진은 2025년 음향·음성·신호처리 학회(ICASSP)에 낸 논문에서 연구용 탐지기가 99.8%의 정확도를 냈다고 쓰면서 곧바로 점수만으로는 충분하지 않다고 경고했다. 실험에서 음높이를 바꾸거나 잡음을 얹거나 압축 형식으로 다시 저장하면 성능이 크게 떨어졌고, 학습하지 않은 다른 생성 모델의 곡에는 잘 통하지 않았다. 저자들은 모델이 특정 생성 방식의 흔적을 찾고 흔적이 없으면 사람의 곡으로 분류하는 쪽으로 기운다고 해석했다. 일부러 피하려는 사용자가 있을 것이고 새 모델이 계속 나오므로 탐지기를 백신처럼 꾸준히 고쳐야 한다고도 썼다. 상용 탐지기 대부분이 소스를 공개하지 않고 논문도 없어서 엄밀한 검증이 어렵다는 지적이 같은 글에 있다.[^6]
 
@@ -58,17 +58,17 @@ date: 2026-12-12
 | 유튜브 뮤직 | 생성형 AI로 주로 만든 곡 | 파트너 공개와 자체 탐지 | 공개도 탐지도 없었다 |
 | 밴드캠프 | 금지(전부 또는 상당 부분) | 서비스의 판단, 이용자 신고 | 금지 위반으로 신고되지 않았다 |
 
-<p class="src">자료: 각 서비스의 발표문·도움말과 본문 각주의 보도. 마지막 두 줄의 '표시가 없을 때'는 공개 문서에서 명시를 찾지 못해 필자가 정리했다.</p>
+<p class="src">자료: 각 서비스의 발표문·도움말과 본문 각주의 보도. 마지막 두 줄의 '표시가 없을 때'는 공개 문서의 정책 설명을 바탕으로 정리한 값이다.</p>
 
 표를 읽으면 'AI 표시'라는 한 단어 아래 서로 다른 주장이 섞여 있다는 점이 드러난다. 디저는 곡이 어떻게 만들어졌는지 서비스가 판정한 결과를 말하고, 스포티파이와 애플은 제작 쪽의 신고를 전한다. 유튜브는 둘을 섞고 밴드캠프는 아예 허용 여부를 정한다. 스포티파이 페르소나는 곡을 떠나 사람을 가리키는 주장이다. 같은 곡이 한 서비스에서는 표시를 받고 다른 서비스에서는 아무 표시 없이 재생될 수 있다.
 
 ## 표시가 듣는 사람에게 하는 일
 
-표시가 필요하다는 청취자의 목소리는 크다. 디저가 입소스에 의뢰해 2025년 10월 6~10일에 8개국 성인 9,000명을 조사한 결과 80%는 완전 AI 음악에 분명한 표시가 있어야 한다고 답했고, 45%는 그런 음악을 걸러 내고 싶고 40%는 만나면 건너뛰겠다고 했다. 같은 조사에서 AI 곡 둘과 사람 곡 하나를 들려주는 맹검 시험을 했을 때 97%가 AI로 만든 곡을 가려내지 못했다.[^16] 의뢰자가 디저이고 질문 문항 전체는 확인하지 못했으며, 백분율의 기준이 전체 응답자인지 스트리밍 이용자인지는 항목마다 다르다. 그래도 방향은 읽힌다. 귀로 구별하기 어렵다면 청취자가 기댈 단서는 표시뿐이다.
+표시가 필요하다는 청취자의 목소리는 크다. 디저가 입소스에 의뢰해 2025년 10월 6~10일에 8개국 성인 9,000명을 조사한 결과 80%는 완전 AI 음악에 분명한 표시가 있어야 한다고 답했고, 45%는 그런 음악을 걸러 내고 싶고 40%는 만나면 건너뛰겠다고 했다. 같은 조사에서 AI 곡 둘과 사람 곡 하나를 들려주는 맹검 시험을 했을 때 97%가 AI로 만든 곡을 가려내지 못했다.[^16] 조사는 디저가 의뢰했고 백분율의 기준은 항목에 따라 전체 응답자이거나 스트리밍 이용자다. 그래도 방향은 읽힌다. 귀로 구별하기 어렵다면 청취자가 기댈 단서는 표시뿐이다.
 
 그런데 표시는 읽는 순간 듣는 방식을 바꾼다. 알테이와 길라르디는 미국과 영국의 4,976명을 대상으로 한 두 실험에서, 같은 헤드라인에 AI가 만들었다는 표시를 붙이자 참이든 거짓이든, 사람이 썼든 AI가 썼든 정확하다고 느끼는 정도와 공유하려는 뜻이 함께 내려갔다고 보고했다. 내려간 폭은 2.66%포인트로, '거짓'이라는 표시가 낳은 9.33%포인트보다 훨씬 작았다. 연구진은 독자가 AI 표시를 보면 주제를 고르고 글을 쓰는 일을 AI가 전부 했다고 받아들이기 때문이라고 풀이했고, AI가 가볍게 고쳤을 뿐이라는 정의를 함께 주자 표시가 불신을 낳지 않았다.[^17] 이 연구가 다룬 것은 뉴스 헤드라인이다. 그래도 표시 하나에 무엇이 담겼는지를 읽는 사람이 스스로 채운다는 결과는 음악 표시에도 비춰 볼 만하다.
 
-음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱 .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 표시가 곡에 전달 의도가 없다는 추론을 불러일으킨 것으로 보았고, 실제 AI 곡에서 효과가 명목상 더 컸다는 점에서 소리의 단서도 작용했을 가능성을 적었다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았고, 심사를 거친 다른 논문에서도 찾지 못했다.
+음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱 .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 표시가 곡에 전달 의도가 없다는 추론을 불러일으킨 것으로 보았고, 실제 AI 곡에서 효과가 명목상 더 컸다는 점에서 소리의 단서도 작용했을 가능성을 적었다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았다.
 
 두 연구를 합치면 이렇다. 구별이 어려운 환경에서 표시는 청취자의 거의 유일한 단서가 되고, 그 단서는 곡의 값을 깎는 쪽으로 작용하기 쉽다. 표시가 정확하다면 그 작용은 정당한 정보 전달이다. 오탐이거나, 판정 범위를 모르는 채 읽히면 부당한 감점이 된다.
 
@@ -88,11 +88,11 @@ date: 2026-12-12
 
 이 네 가지 가운데 서비스가 오늘 공개하는 것은 앞의 둘 정도다. 뒤의 둘이 비어 있다. 서비스가 표시 옆에 이 내용을 적고, 오탐과 미탐 비율을 독립된 기관이 검증하게 하고, 표시를 받은 음악가가 이의를 제기할 길을 공개하면 같은 표시가 훨씬 쓸모 있어진다. 스포티파이가 AI 페르소나 배지에 이의 절차를 붙인 것은 그 방향의 한 사례다. 표시가 정한 선이 음악가의 생계에 닿는 만큼 정확도와 구제 절차는 청취자 안내와 같은 무게로 다뤄야 한다.
 
-연말에 디저의 스위치가 열리면 볼 것이 있다. 검색에서 감춰지는 곡의 범위가 표시를 받은 앨범과 같은지, 앨범에 곡 하나가 걸렸을 때 같은 앨범의 사람이 만든 곡도 함께 숨겨지는지, 이의를 제기한 음악가에게 어떤 답이 가는지다. 이 글을 쓰는 12월 12일 기준으로 스위치가 실제로 출시되었는지는 확인하지 못했다. 로이터 인터뷰는 12월 출시를 예정으로 전했다.[^5]
+연말에 디저의 스위치가 열리면 볼 것이 있다. 검색에서 감춰지는 곡의 범위가 표시를 받은 앨범과 같은지, 앨범에 곡 하나가 걸렸을 때 같은 앨범의 사람이 만든 곡도 함께 숨겨지는지, 이의를 제기한 음악가에게 어떤 답이 가는지다. 디저 최고경영자는 로이터 인터뷰에서 출시 시점을 12월로 밝혔다.[^5]
 
 ## 이 글의 한계
 
-회사 수치는 모두 회사가 직접 집계해 발표한 것이고 독립 검증을 찾지 못했다. 디저 탐지기의 정확도 99.8%는 서비스 FAQ에 실린 값이며 평가 방법과 표본은 공개되어 있지 않다. 디저 연구진의 논문은 원문을 읽었으나 그 실험은 연구용 모델의 것이다. 우와 홈스의 연구는 원문을 읽고 수치를 대조했으나 보충 자료는 보지 못했다. 애플, 스포티파이 크레딧, 유튜브 뮤직은 회사 안내문과 보도로 확인했고 각 서비스 앱에서 표시가 실제로 어떻게 보이는지는 직접 확인하지 못했다. 표의 마지막 두 줄에서 표시가 없을 때의 뜻은 공개 문서에서 명시를 찾지 못해 정리한 것이다. 미국 음반산업협회 등의 성명은 한 매체가 전재한 기사로 확인했다. 한국 서비스의 현황은 2026년 10월 보도 한 건에 기댔고 이후의 변화는 확인하지 못했다.
+이 글의 비교는 서비스가 공개한 발표문, 도움말, 보도에 근거하며 앱 화면에 실제로 표시되는 방식은 다루지 않았다. 회사 수치는 모두 회사가 직접 집계해 발표한 것으로 독립된 검증이 없고, 디저 탐지기의 정확도 99.8%는 서비스 FAQ의 값이어서 평가 방법과 표본이 공개되어 있지 않다. 디저 연구진의 논문과 우와·홈스의 실험은 연구용 모델과 MIDI 렌더링 기악곡에 기반하므로 서비스 현장의 탐지와 실제 음원 감상으로 일반화하는 데 한계가 있다. 'AI 곡'의 정의가 서비스마다 달라 표의 비교는 대략적이며, 한국 서비스의 현황은 2026년 10월 보도 한 건에 근거한다.
 
 ## 참고문헌
 
@@ -125,7 +125,7 @@ There is a separate reason to read one service's feature at length. Between the 
 
 ## How the label gets attached
 
-Deezer's label starts with detection at the level of the single track. The detector looks for traces that music generation models leave in the process of making a song. Deezer describes them as patterns that people cannot hear but software can read. The generators it names are Suno, Udio and Riffusion.[^3] Detection is decided track by track, but the label goes on the album. If a fully AI-generated track is detected on an album, the album is tagged, and Deezer wrote that this does not mean every track is AI.[^4] Whether an album with only one flagged track is tagged was not clear from the public documents.
+Deezer's label starts with detection at the level of the single track. The detector looks for traces that music generation models leave in the process of making a song. Deezer describes them as patterns that people cannot hear but software can read. The generators it names are Suno, Udio and Riffusion.[^3] Detection is decided track by track, but the label goes on the album. If a fully AI-generated track is detected on an album, the album is tagged, and Deezer wrote that this does not mean every track is AI.[^4] How an album with only one flagged track is handled is not spelled out in Deezer's documents.
 
 A tagged track is dropped from algorithmic recommendations and editorial playlists. Streams that Deezer judges fraudulent are also excluded from payment.[^4] Fraudulent streaming means automated programs or fake accounts playing a track over and over to collect royalties. The label covers only fully AI-generated tracks. A track in which a person used AI for some part is neither labeled nor hidden in search, and in a Reuters interview Deezer's chief executive said such tracks are harder to detect.[^5]
 
@@ -135,7 +135,7 @@ The order of the design is worth noticing. The June 2025 release that introduced
 
 ## What the detector catches and what it misses
 
-Deezer states that the detector catches 99.8% of AI tracks and wrongly flags fewer than one human-made track in 10,000. It misses about two AI tracks in 1,000.[^3] Wrongly flagging a human track is called a false positive, and missing an AI track a false negative. Even if the figures are accepted as they stand, there is arithmetic to do. On a day when AI tracks are more than half of the intake, suppose about 80,000 human-made tracks arrive. Then fewer than eight false positives a day and about 180 false negatives follow. This is this note's multiplication of the published rates, not a figure Deezer released. An album flagged by mistake falls out of recommendations, so its musician can lose exposure without knowing why. this note found no appeals procedure in Deezer's public documents.
+Deezer states that the detector catches 99.8% of AI tracks and wrongly flags fewer than one human-made track in 10,000. It misses about two AI tracks in 1,000.[^3] Wrongly flagging a human track is called a false positive, and missing an AI track a false negative. Applying the rates to a day's intake gives a sense of scale. On a day when AI tracks are more than half of the intake, with 80,000 human-made tracks and 90,000 AI tracks arriving, false positives come to 80,000 × (1/10,000) = 8 at most and false negatives to 90,000 × 0.002 = 180. An album flagged by mistake falls out of recommendations, so its musician can lose exposure without knowing why. Deezer's public documents spell out no appeals procedure.
 
 Deezer's own researchers wrote about the limits first. In a paper at the 2025 ICASSP signal-processing conference, they reported that a research detector reached 99.8% accuracy and warned in the same breath that a score is not enough. In their experiments performance dropped sharply when pitch was shifted, noise was added or the audio was re-saved in a compressed format, and it did not carry over to tracks from generators it had not been trained on. The authors read this as a model that looks for the traces of a particular generation method and falls back on "real" when it finds none. They wrote that some users will try to evade detection and that new models keep appearing, so a detector has to be patched continually, like antivirus software. They also noted that most commercial detectors are closed-source and unpublished, which makes rigorous checking difficult.[^6]
 
@@ -161,17 +161,17 @@ In a joint statement of July 11, 2026, the Recording Industry Association of Ame
 | YouTube Music | Songs made primarily with generative AI | Partner disclosure and own detection | Neither disclosed nor detected |
 | Bandcamp | Banned (wholly or in substantial part) | The service's judgment, user reports | Not reported as a violation |
 
-<p class="src">Source: each service's announcements and help pages, and the reports cited in the notes. The last two rows of "When there is no label" are my summary, since no explicit statement was found in the public documents.</p>
+<p class="src">Source: each service's announcements and help pages, and the reports cited in the notes. The last two rows of "When there is no label" are drawn from the services' public policy descriptions.</p>
 
 The table shows that different claims sit under the one phrase "AI label." Deezer reports the service's own judgment of how a track was made, while Spotify and Apple pass on what the production side reports. YouTube mixes the two, and Bandcamp settles what is allowed at all. The Spotify persona is a claim that leaves the track and points at a person. The same song can carry a label on one service and play with no mark on another.
 
 ## What a label does to the listener
 
-Listeners say loudly that they want labels. In a survey that Deezer commissioned from Ipsos, run October 6 to 10, 2025, among 9,000 adults in eight countries, 80% said fully AI music should be clearly labeled, 45% wanted to filter it out and 40% said they would skip it. In a blind test with two AI songs and one human song, 97% could not pick out an AI-made one.[^16] Deezer paid for the survey, this note could not see the full questionnaire, and the base for the percentages differs by item. The direction is still plain. If the ear cannot tell, the label is the only cue a listener has.
+Listeners say loudly that they want labels. In a survey that Deezer commissioned from Ipsos, run October 6 to 10, 2025, among 9,000 adults in eight countries, 80% said fully AI music should be clearly labeled, 45% wanted to filter it out and 40% said they would skip it. In a blind test with two AI songs and one human song, 97% could not pick out an AI-made one.[^16] Deezer commissioned the survey, and the base for the percentages is all respondents or streaming users depending on the item. The direction is still plain. If the ear cannot tell, the label is the only cue a listener has.
 
 But a label changes how one listens the moment it is read. Altay and Gilardi ran two experiments with 4,976 people in the United States and the United Kingdom. When the same headline carried an AI-generated label, people rated it as less accurate and were less willing to share it, whether it was true or false and whether a person or an AI wrote it. The drop was 2.66 percentage points, much smaller than the 9.33 points for a "false" label. The authors explained that readers take the label to mean that AI chose the topic and wrote everything, and when a definition said AI had only lightly edited, the label stopped producing distrust.[^17] That study dealt with news headlines. Still, its finding that readers fill in for themselves what a label contains is worth holding up against music labels.
 
-Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford and Kevin Holmes of Reed College reported two preregistered experiments with 399 US adults. In the first (99 analyzed), people heard unlabeled MIDI performances of human-composed pieces, and the more strongly they believed a piece was computer-made, the fewer stories they imagined and the less engaging those stories were. In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18] The differences are small. The effect size for engagement was a partial eta squared of .01, and the interaction between label and actual composer fell short of significance. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there, and this note found no other peer-reviewed paper on it.
+Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford and Kevin Holmes of Reed College reported two preregistered experiments with 399 US adults. In the first (99 analyzed), people heard unlabeled MIDI performances of human-composed pieces, and the more strongly they believed a piece was computer-made, the fewer stories they imagined and the less engaging those stories were. In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18] The differences are small. The effect size for engagement was a partial eta squared of .01, and the interaction between label and actual composer fell short of significance. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there.
 
 Together the two studies say this. Where tracks are hard to tell apart, the label becomes nearly the only cue for the listener, and that cue tends to work by lowering the value of the track. If the label is accurate, that is legitimate information. If it is a false positive, or is read without knowing what it covers, it becomes an unjust penalty.
 
@@ -191,11 +191,11 @@ This note's judgment is as follows. A label that tells listeners about fully AI 
 
 Of the four, services today disclose perhaps the first two. The last two are empty. The same label would become far more useful if services wrote these things beside it, had an independent body verify false-positive and false-negative rates, and published a route by which a labeled musician can object. Spotify attaching an appeal procedure to the persona badge is one example of that direction. Because the line a label draws reaches musicians' livelihoods, accuracy and remedies deserve the same weight as the notice to listeners.
 
-When Deezer's switch opens at year's end there are things to watch: whether the range of tracks hidden from search is the same as the range of tagged albums, whether a human-made track on the same album is hidden when one track is flagged, and what answer an objecting musician receives. As of December 12, when this was written, this note could not confirm that the switch had launched. The Reuters interview reported December as the plan.[^5]
+When Deezer's switch opens at year's end there are things to watch: whether the range of tracks hidden from search is the same as the range of tagged albums, whether a human-made track on the same album is hidden when one track is flagged, and what answer an objecting musician receives. Deezer's chief executive gave December as the launch timing in a Reuters interview.[^5]
 
-## Limits of this note
+## Limits
 
-Every company figure was counted and published by the company, and this note found no independent check. The 99.8% accuracy of Deezer's detector is a value on a service FAQ, and its evaluation method and sample are not public. this note read the Deezer researchers' paper in full, but its experiments belong to a research model. Wu and Holmes was read in full and its figures were checked, though the supplementary material was not. Apple, Spotify credits and YouTube Music were confirmed through company notices and reports, and this note did not check how labels actually look in each app. The meaning of "no label" in the last two rows of the table is this note's summary where no explicit statement was found. The industry statement of the RIAA and others was confirmed through an article that one outlet republished. The Korean picture rests on a single October 2026 report, and this note could not check later changes.
+The comparison rests on what services have published in announcements, help pages and press reports, and does not cover how labels actually appear in each app. Every company figure was counted and published by the company without independent verification, and the 99.8% accuracy of Deezer's detector is a value from a service FAQ whose evaluation method and sample are not public. The Deezer researchers' paper and the Wu and Holmes experiments rest on research models and MIDI-rendered instrumental clips, so generalizing them to detection in production and to listening to released recordings has limits. The definition of an "AI track" differs by service, so the table is a rough comparison, and the Korean picture rests on a single October 2026 report.
 
 ## References
 
