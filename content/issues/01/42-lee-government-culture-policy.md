@@ -14,8 +14,8 @@ category_ko: 문화정책
 category_en: Cultural Policy
 order: 17
 author: 에디터 @yhk
-summary_ko: 문화체육관광부(이하 문체부)의 2027년 예산은 9조 6,307억 원으로 확정되어 22.6% 늘었고, 문화예산이 1%를 넘은 2000년 이후 20%대 증가는 처음이다. 그러나 정부 지출에서 문체부가 차지하는 몫은 2022년 1.22%에서 2025년 1.05%로 내려갔다가 2027년에 1.17%로 돌아오는 수준이어서, 문재인 정부 평균 1.24%와 박근혜 정부 말기 1.42%에는 못 미친다. 증가분 1조 7,752억 원의 36.6%는 청년문화예술패스 한 사업이고 이 사업의 집행률은 2024년 24.9%, 2025년 39.0%, 2026년 8월 27.2%였다. 앞선 보수 정부의 비용은 블랙리스트(9,273건), 콘텐츠 쪽으로 기운 배분(2022~2025년 콘텐츠 11.2% 증가, 문화예술 4.6% 감소), 학교예술강사 국고 77.4% 감축에서 확인된다. 법정 계획은 문화진흥·콘텐츠산업·공예문화산업·지역문화진흥 기본계획이 1년에서 7년씩 비었고, 계획과 예산이 어긋난 사례는 문화예술교육 종합계획과 영상산업 도약전략 등에서 확인된다. 이 연구는 규모, 배분, 전달, 자율 네 층과 계획의 연속성을 정부별로 숫자로 비교하고, 현 정부의 증액이 어떤 구조에 실려 있는지 읽는다.
-summary_en: The budget of the Ministry of Culture, Sports and Tourism (MCST) for 2027 was settled at 9.6307 trillion won, up 22.6%, the first rise in the twenties since culture spending passed 1% in 2000. Yet the ministry's share of government spending fell from 1.22% in 2022 to 1.05% in 2025 and returns only to 1.17% in 2027, below the Moon-government average of 1.24% and the Park government's 1.42% at its end. Of the 1.7752 trillion won increase, 36.6% is one programme, the Youth Culture Pass, whose execution rate was 24.9% in 2024, 39.0% in 2025 and 27.2% by August 2026. The cost of the earlier conservative governments shows in the blacklist (9,273 cases), an allocation tilted toward content (content up 11.2% and arts down 4.6% from 2022 to 2025) and a 77.4% cut in national funding for school arts instructors. Statutory plans for culture promotion, content, crafts and regional culture each lapsed for one to seven years, and plans diverged from budgets in cases such as the arts education plan and the image industry strategy. The study compares governments in figures on four layers, scale, allocation, delivery and autonomy, together with the continuity of plans, and reads what structure carries the present increase.
+summary_ko: 문화체육관광부(이하 문체부)의 2027년 예산은 9조 6,307억 원으로 확정되어 22.6% 늘었고, 문화예산이 1%를 넘은 2000년 이후 20%대 증가는 처음이다. 그러나 정부 지출에서 문체부가 차지하는 몫은 2022년 1.22%에서 2025년 1.05%로 내려갔다가 2027년에 1.17%로 돌아오는 수준이어서, 문재인 정부 평균 1.24%와 박근혜 정부 말기 1.42%에는 못 미친다. 증가분 1조 7,752억 원의 36.6%는 청년문화예술패스 한 사업이고 이 사업의 집행률은 2024년 24.9%, 2025년 39.0%, 2026년 8월 27.2%였다. 앞선 보수 정부의 비용은 블랙리스트(9,273건), 콘텐츠 쪽으로 기운 배분(2022~2025년 콘텐츠 11.2% 증가, 문화예술 4.6% 감소), 학교예술강사 국고 77.3% 감축에서 확인된다. 법정 계획은 문화진흥·콘텐츠산업·공예문화산업·지역문화진흥 기본계획이 1년에서 7년씩 비었고, 계획과 예산이 어긋난 사례는 문화예술교육 종합계획과 영상산업 도약전략 등에서 확인된다. 이 연구는 규모, 배분, 전달, 자율 네 층과 계획의 연속성을 정부별로 숫자로 비교하고, 현 정부의 증액이 어떤 구조에 실려 있는지 읽는다.
+summary_en: The budget of the Ministry of Culture, Sports and Tourism (MCST) for 2027 was settled at 9.6307 trillion won, up 22.6%, the first rise in the twenties since culture spending passed 1% in 2000. Yet the ministry's share of government spending fell from 1.22% in 2022 to 1.05% in 2025 and returns only to 1.17% in 2027, below the Moon-government average of 1.24% and the Park government's 1.42% at its end. Of the 1.7752 trillion won increase, 36.6% is one programme, the Youth Culture Pass, whose execution rate was 24.9% in 2024, 39.0% in 2025 and 27.2% by August 2026. The cost of the earlier conservative governments shows in the blacklist (9,273 cases), an allocation tilted toward content (content up 11.2% and arts down 4.6% from 2022 to 2025) and a 77.3% cut in national funding for school arts instructors. Statutory plans for culture promotion, content, crafts and regional culture each lapsed for one to seven years, and plans diverged from budgets in cases such as the arts education plan and the image industry strategy. The study compares governments in figures on four layers, scale, allocation, delivery and autonomy, together with the continuity of plans, and reads what structure carries the present increase.
 tags: 법정계획 / statutory plans / 法定計画 / plans statutaires / 문화정책 / cultural policy / 文化政策 / politique culturelle / 문화예산 / culture budget / 文化予算 / budget de la culture / 청년문화예술패스 / Youth Culture Pass / 青年文化芸術パス / pass culture des jeunes / 팔길이 원칙 / arm's-length principle / アームズ・レングスの原則 / principe de distance / 블랙리스트 / blacklist / ブラックリスト / liste noire / 미래대응기금 / Future Response Fund / 未来対応基金 / fonds de réponse future
 date: 2026-12-12
 draft: true
@@ -35,7 +35,7 @@ draft: true
 
 ### 2. 입장과 연구 질문
 
-이 글은 비평문이다. 이명박, 박근혜, 윤석열 정부의 문화정책에는 비판적인 자리에서 쓴다. 다만 비판의 근거는 전부 수치와 원문이고, 같은 잣대를 이재명 정부와 문재인 정부에도 댄다. 보수 정부를 비판하려면 그 정부가 무엇을 줄였는지 말해야 하는데, 조사해 보니 줄인 것과 늘린 것이 생각과 다르게 섞여 있었다. 그 섞임을 그대로 적는 것이 이 글의 방식이다.
+이 글은 비평문이다. 이명박, 박근혜, 윤석열 정부의 문화정책에는 비판적인 자리에서 쓴다. 다만 비판의 근거는 전부 수치와 원문이고, 같은 잣대를 이재명 정부와 문재인 정부에도 댄다. 보수 정부를 비판하려면 그 정부가 무엇을 줄였는지 말해야 하는데, 줄인 것과 늘린 것이 생각과 다르게 섞여 있다. 그 섞임을 그대로 적는 것이 이 글의 방식이다.
 
 질문은 셋이다. 첫째, 정부가 바뀔 때마다 문화예산의 규모와 배분은 어떻게 달라졌는가. 둘째, 계획 문서가 말한 방향과 기관별 집행은 얼마나 맞았는가. 셋째, 2026~2027년의 증액은 앞선 정부들의 후퇴를 되돌리는 구조인가, 새로 만든 구조인가.
 
@@ -65,7 +65,7 @@ draft: true
 
 문화정책을 평가할 때 예산 총액만 보면 놓치는 것이 많다. 이 글은 네 층으로 나눠 읽는다. 규모는 정부 재정에서 문체부가 차지하는 몫이다. 배분은 그 돈이 예술, 콘텐츠, 관광, 체육 가운데 어디로 가는가다. 전달은 돈이 예술인과 지역에 닿기까지 거치는 기관과 절차다. 자율은 지원 결정이 정부에서 얼마나 떨어져 있는가다.
 
-네 층은 서로 다른 방향으로 움직일 수 있다. 박근혜 정부는 규모를 가장 크게 키운 정부이면서 블랙리스트를 만든 정부이기도 하다. 규모가 컸다는 사실이 자율이 있었다는 증거가 되지 못한다.
+네 층은 서로 다른 방향으로 움직일 수 있다. 박근혜 정부는 규모를 가장 크게 키운 정부이면서 블랙리스트를 만든 정부이기도 하다.
 
 자율의 층에는 팔길이 원칙이 쓰인다. 한국에서 이 원칙은 김대중 정부 때 담론으로 들어왔고 참여정부가 한국문화예술위원회(이하 한예위)를 세우며 제도가 되었다.[^11] 그러나 김자영은 담론의 정합성은 있어도 구조의 정합성은 없다고 평가했다. 정부와 한예위가 상명하복의 관계에 있고 정책이 정권의 이념 지향에 따라 좌우되기 때문이다.[^11]
 
@@ -159,9 +159,9 @@ draft: true
 
 ### 2. 예술 안에서 깎인 것
 
-그렇다면 윤석열 정부에서 예술 지원이 줄어든 곳은 어디인가. 사업 단위에서 확인되는 것이 있다.
+그렇다면 윤석열 정부에서 예술 지원이 줄어든 곳은 어디인가? 사업 단위에서 확인되는 것이 있다.
 
-학교예술강사 지원이 가장 크다. 학교에 예술강사를 보내는 이 사업의 국고는 2023년 574.7억 원에서 2024년 287.4억 원, 2025년 130.2억 원으로 77.4% 줄었다. 강사 수업시수는 152.9만 시간에서 67.9만 시간이 되었고 강사 평균 연봉은 2024년 933만 원에서 2025년 633만 원이 되었다.[^6] 국회예산정책처가 2022년 결산에서 지방교육재정으로 옮기라고 시정을 요구했고 정부가 건전재정 기조에서 국고를 줄였다는 맥락이 붙어 있다. 이재명 정부는 2026년 165억 원, 2027년 안 312억 원으로 되살리는 중이나 2023년 수준에는 이르지 못한다.
+학교예술강사 지원이 가장 크다. 학교에 예술강사를 보내는 이 사업의 국고는 2023년 574.7억 원에서 2024년 287.4억 원, 2025년 130.2억 원으로 77.3% 줄었다. 강사 수업시수는 152.9만 시간에서 67.9만 시간이 되었고 강사 평균 연봉은 2024년 933만 원에서 2025년 633만 원이 되었다.[^6] 국회예산정책처가 2022년 결산에서 지방교육재정으로 옮기라고 시정을 요구했고 정부가 건전재정 기조에서 국고를 줄였다는 맥락이 붙어 있다. 이재명 정부는 2026년 165억 원, 2027년 안 312억 원으로 되살리는 중이나 2023년 수준에는 이르지 못한다.
 
 <figure class="chart" id="fig2">
 <figcaption><b>그림 2</b> 학교예술강사 지원 국고 (억 원)</figcaption>
@@ -256,7 +256,7 @@ draft: true
 
 수립이 끊기지 않았는데도 같은 기간 예산이 계획과 어긋난 사례가 있다. 아시아문화중심도시 계획을 빼면 모두 윤석열 정부 시기에 세워졌다.
 
-문화예술교육 종합계획 2차(2023~2027)는 2023년 2월 27일 발표되었고 국민 문화예술교육 참여율을 2021년 11.4%에서 2027년 25%로 높이는 것을 목표로 삼았다.[^48] 그런데 학교에 예술강사를 보내는 사업의 국고는 같은 기간 574.7억 원에서 130.2억 원으로 77.4% 줄었고 수업시수는 55.6% 줄었다.[^6] 계획 첫 3년에 참여율을 떠받치는 가장 큰 현장 사업이 줄어든 것이다.
+문화예술교육 종합계획 2차(2023~2027)는 2023년 2월 27일 발표되었고 국민 문화예술교육 참여율을 2021년 11.4%에서 2027년 25%로 높이는 것을 목표로 삼았다.[^48] 그런데 학교에 예술강사를 보내는 사업의 국고는 같은 기간 574.7억 원에서 130.2억 원으로 77.3% 줄었고 수업시수는 55.6% 줄었다.[^6] 계획 첫 3년에 참여율을 떠받치는 가장 큰 현장 사업이 줄어든 것이다.
 
 영상산업 도약전략(2023.11)은 2027년까지 영상콘텐츠 산업 규모를 28조 원에서 40조 원으로, 수출을 9.2억 달러에서 18억 달러로 키우겠다고 했다.[^24] 이 계획의 재원이 되는 영화발전기금의 당초 예산은 2023년 2,300억 원, 2024년 1,378억 원, 2025년 937억 원이었다. 2023년에서 2025년까지 59.3% 줄었다.[^24]
 
@@ -409,7 +409,7 @@ draft: true
 |---|---|---|---|---|
 | 규모 (비중) | 1.01%에서 1.42%로 상승 | 1.22~1.26%, 2018년 7.7% 감액 | 1.05~1.06%, 2023년 8.9% 감액 | 1.08%에서 1.17%로 상승, 2027년 22.6% 증액 |
 | 배분 | 문화재정 2% 목표, 합산 방식 비판 | 2018년 체육 21.1% 감액, 문화예술 2.4% 증액 | 2022~2025년 콘텐츠 11.2% 증가, 문화예술 4.6% 감소 | 2027년 문화예술 42.6%, 콘텐츠 12.8% 증가 |
-| 전달 | 공모 심사제도와 심사위원 선정 방식 변경 | 예술인 고용보험(2020), 권리보장법(2022) | 학교예술강사 국고 77.4% 감소, 영화발전기금 40.1% 감소, 승인률 31.0%(2025) | 패스 집행률 27.2%, 기초예술 몫 6.9% |
+| 전달 | 공모 심사제도와 심사위원 선정 방식 변경 | 예술인 고용보험(2020), 권리보장법(2022) | 학교예술강사 국고 77.3% 감소, 영화발전기금 40.1% 감소, 승인률 31.0%(2025) | 패스 집행률 27.2%, 기초예술 몫 6.9% |
 | 자율 | 블랙리스트 9,273건·21,362명 관리 | 문화비전 2030, 공식 사과 | 윤석열차 경고, 지원기관 압박 통로 | 문예기금 정부 내부 수입 75.1%, 개정안 보도는 한예위 지위를 다루지 않음 |
 
 <p class="src">자료: 본문 각 장.</p>
@@ -436,7 +436,7 @@ draft: true
 
 ## Ⅹ. 결론과 한계
 
-문체부 2027년 예산 9조 6,307억 원은 22.6% 늘었고 비중으로는 1.17%다. 윤석열 정부 3년의 1.05~1.06%보다는 높고 문재인 정부 5년의 평균 1.24%에는 못 미치며 박근혜 정부 말기의 1.42%와는 거리가 멀다. 증가분의 36.6%는 집행률 27~39%의 청년문화예술패스이고, 콘텐츠 증가분의 72.3%는 펀드 출자다. 보수 정부의 비용은 자율(블랙리스트 9,273), 배분(콘텐츠 11.2%, 문화예술 4.6% 감소), 전달(학교예술강사 77.4% 감소)에서 확인된다. 현 정부는 규모를 키웠지만 한예위의 재원 구조와 지역 매칭 조건은 확인된 자료에서 달라지지 않았다.
+문체부 2027년 예산 9조 6,307억 원은 22.6% 늘었고 비중으로는 1.17%다. 윤석열 정부 3년의 1.05~1.06%보다는 높고 문재인 정부 5년의 평균 1.24%에는 못 미치며 박근혜 정부 말기의 1.42%와는 거리가 멀다. 증가분의 36.6%는 집행률 27~39%의 청년문화예술패스이고, 콘텐츠 증가분의 72.3%는 펀드 출자다. 보수 정부의 비용은 자율(블랙리스트 9,273), 배분(콘텐츠 11.2%, 문화예술 4.6% 감소), 전달(학교예술강사 77.3% 감소)에서 확인된다. 현 정부는 규모를 키웠지만 한예위의 재원 구조와 지역 매칭 조건은 확인된 자료에서 달라지지 않았다.
 
 정부별 계획 비교에서는 문화진흥, 지역문화진흥, 콘텐츠산업, 공예문화산업 기본계획이 법정 주기에서 1년에서 7년씩 비었다. 이 공백은 정부를 가리지 않았고, 예산이 계획과 어긋난 사례는 모두 윤석열 정부 시기에서 확인된다.
 
@@ -645,7 +645,7 @@ Cutting the series at 2023 gives a slightly different picture. From 2023 to 2025
 
 Where, then, did arts support actually fall under Yoon? Some programmes show it at the level of the line item.
 
-School arts instruction is the largest. The treasury money for sending arts instructors to schools went from 57.47 billion won in 2023 to 28.74 billion in 2024 and 13.02 billion in 2025, down 77.4%. Instructors' teaching hours fell from 1.529 million to 679,000 and average annual pay from 9.33 million won in 2024 to 6.33 million in 2025.[^6] The context is that NABO's 2022 settlement review asked for the programme to move to local education finance, and the government cut the national share under its fiscal-restraint stance. The Lee government restored it to 16.5 billion won in 2026 and proposed 31.2 billion for 2027, still short of 2023.
+School arts instruction is the largest. The treasury money for sending arts instructors to schools went from 57.47 billion won in 2023 to 28.74 billion in 2024 and 13.02 billion in 2025, down 77.3%. Instructors' teaching hours fell from 1.529 million to 679,000 and average annual pay from 9.33 million won in 2024 to 6.33 million in 2025.[^6] The context is that NABO's 2022 settlement review asked for the programme to move to local education finance, and the government cut the national share under its fiscal-restraint stance. The Lee government restored it to 16.5 billion won in 2026 and proposed 31.2 billion for 2027, still short of 2023.
 
 <figure class="chart" id="fig2">
 <figcaption><b>Figure 2</b> National funding for school arts instructors (100 million won)</figcaption>
@@ -740,7 +740,7 @@ From the second plan to the third the strategies stayed at four and the tasks ro
 
 Some plans were adopted without a break and still diverged from the budget of the same years. All but the Asian Culture Hub plan were adopted in the Yoon period.
 
-The Second Arts and Culture Education Plan (2023–2027) was announced on 27 February 2023 and set a goal of raising participation from 11.4% in 2021 to 25% in 2027.[^48] Yet national funding for the programme that sends arts instructors into schools fell 77.4% in the same years, from 57.47 billion to 13.02 billion won, and teaching hours fell 55.6%.[^6] The largest field programme holding up participation shrank in the plan's first three years.
+The Second Arts and Culture Education Plan (2023–2027) was announced on 27 February 2023 and set a goal of raising participation from 11.4% in 2021 to 25% in 2027.[^48] Yet national funding for the programme that sends arts instructors into schools fell 77.3% in the same years, from 57.47 billion to 13.02 billion won, and teaching hours fell 55.6%.[^6] The largest field programme holding up participation shrank in the plan's first three years.
 
 The Image Industry Leap Strategy of November 2023 aimed to grow the sector from 28 trillion to 40 trillion won by 2027 and exports from 920 million to 1.8 billion dollars.[^24] The original budget of the Film Development Fund that finances it was 230.0 billion won in 2023, 137.8 billion in 2024 and 93.7 billion in 2025, down 59.3% from 2023 to 2025.[^24]
 
@@ -893,7 +893,7 @@ Table 6 compares the four layers.
 |---|---|---|---|---|
 | Scale (share) | Rises from 1.01% to 1.42% | 1.22–1.26%, 7.7% cut in 2018 | 1.05–1.06%, 8.9% cut in 2023 | Rises from 1.08% to 1.17%, 22.6% rise in 2027 |
 | Allocation | 2% culture-finance target, criticised for its combined measure | 2018: sport cut 21.1%, arts up 2.4% | 2022–2025: content up 11.2%, arts down 4.6% | 2027: arts up 42.6%, content up 12.8% |
-| Delivery | Changed how open calls are judged and jurors chosen | Artist employment insurance (2020), rights act (2022) | School arts instructors down 77.4%, Film Fund down 40.1%, certification approval 31.0% (2025) | Pass execution 27.2%, basic-arts share 6.9% |
+| Delivery | Changed how open calls are judged and jurors chosen | Artist employment insurance (2020), rights act (2022) | School arts instructors down 77.3%, Film Fund down 40.1%, certification approval 31.0% (2025) | Pass execution 27.2%, basic-arts share 6.9% |
 | Autonomy | Blacklist: 9,273 cases, 21,362 on lists | Culture Vision 2030, formal apology | Warning in the "Yoon Suk-yeolcha" case, a channel for pressure | Arts fund income 75.1% from other government accounts, reports on the bill silent on ARKO's status |
 
 <p class="src">Source: the preceding chapters.</p>
@@ -920,7 +920,7 @@ Sixth, the regions. Gwangju's national subsidies fell 59% in three years and 76.
 
 ## X. Conclusion and limits
 
-The MCST budget of 9.6307 trillion won for 2027 rises 22.6% and is 1.17% of spending. That is above the 1.05–1.06% of the Yoon years, below the Moon average of 1.24% and well short of the 1.42% at the end of the Park government. Of the increase, 36.6% is the Youth Culture Pass, whose execution rate has been 27–39%, and 72.3% of the rise in content is fund contributions. The cost of the conservative governments shows in autonomy (9,273 blacklist cases), allocation (content up 11.2% while arts fell 4.6%) and delivery (school arts instruction down 77.4%). The current government has enlarged the budget, but in the sources reviewed its funding structure for ARKO and its local-matching condition have not changed.
+The MCST budget of 9.6307 trillion won for 2027 rises 22.6% and is 1.17% of spending. That is above the 1.05–1.06% of the Yoon years, below the Moon average of 1.24% and well short of the 1.42% at the end of the Park government. Of the increase, 36.6% is the Youth Culture Pass, whose execution rate has been 27–39%, and 72.3% of the rise in content is fund contributions. The cost of the conservative governments shows in autonomy (9,273 blacklist cases), allocation (content up 11.2% while arts fell 4.6%) and delivery (school arts instruction down 77.3%). The current government has enlarged the budget, but in the sources reviewed its funding structure for ARKO and its local-matching condition have not changed.
 
 Among the plans compared, the culture promotion, regional culture, content industry and crafts industry plans each lapsed for one to seven years against their statutory cycles. The gaps did not respect governments, and every case of a budget diverging from its plan falls in the Yoon period.
 
