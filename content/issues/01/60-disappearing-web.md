@@ -44,9 +44,9 @@ date: 2026-12-12
 
 ## 한국의 보관
 
-한국에서 웹 보존을 법으로 맡은 곳은 국립중앙도서관이다. 도서관법 제20조의2 제1항은 도서관이 대한민국에서 서비스되는 온라인 자료 가운데 보존 가치가 높은 것을 골라 수집하고 보존해야 한다고 정한다.[^10] 이 업무를 오아시스(OASIS)라 부르고 2004년부터 해 왔다.[^11] 2022년 7월의 도서관 지침을 보면 방식은 이렇다. 한국인터넷진흥원이 가진 국내 IP 대역 목록과 대조해 .kr, .com, .net, .org 가운데 국내 도메인을 가려내고, 헤리트릭스(Heritrix)라는 크롤러로 해마다 내려받아 웹 수집물의 국제 표준 파일 형식인 WARC로 저장한다.[^10] 도서관 누리집에는 이 포괄 수집을 2016년부터 시범으로 실시했다는 안내가 있다.[^12] 보존 가치가 높다고 본 개별 사이트와 재난 관련 사이트는 더 깊이, 더 자주 수집한다.[^10]
+한국에서 웹 보존을 법으로 맡은 곳은 국립중앙도서관이다. 도서관법 제20조의2 제1항은 도서관이 대한민국에서 서비스되는 온라인 자료 가운데 보존 가치가 높은 것을 골라 수집하고 보존해야 한다고 정한다.[^10] 이 업무를 오아시스(OASIS)라 부르고 2004년부터 해 왔다.[^11] 2022년 7월의 도서관 지침을 보면 방식은 이렇다. 한국인터넷진흥원이 가진 국내 IP 대역 목록과 대조해 .kr, .com, .net, .org 가운데 국내 도메인을 가려내고, 헤리트릭스(Heritrix)라는 크롤러로 해마다 내려받아 웹 수집물의 국제 표준 파일 형식인 WARC(Web ARChive)로 저장한다.[^10] 도서관 누리집에는 이 포괄 수집을 2016년부터 시범으로 실시했다는 안내가 있다.[^12] 보존 가치가 높다고 본 개별 사이트와 재난 관련 사이트는 더 깊이, 더 자주 수집한다.[^10]
 
-수집은 세 갈래다. 납본은 발행한 사람이 발행일부터 30일 안에 도서관에 내는 것으로, 온라인 자료 가운데서는 국제표준자료번호(ISBN, ISSN)를 받은 것이 대상이다.[^10]
+수집은 세 갈래다. 납본은 발행한 사람이 발행일부터 30일 안에 도서관에 내는 것으로, 온라인 자료 가운데서는 국제표준도서번호(ISBN)나 국제표준연속간행물번호(ISSN)를 받은 것이 대상이다.[^10]
 
 <aside class="term"><b>납본</b> 책이나 간행물을 낸 사람이 법에 따라 국립중앙도서관에 정해진 기한 안에 내야 하는 제도. 도서관이 나라 안에서 나온 자료를 빠짐없이 모으는 기본 장치다. 웹사이트는 발행물처럼 누가 내는 것이 아니어서 도서관이 직접 내려받는 자체수집으로 모은다.</aside>
 
@@ -58,7 +58,7 @@ date: 2026-12-12
 
 법도 바뀌고 있다. 디지털로만 발행된 공공간행물과 디지털 학위논문이 납본 대상에서 빠져 있다는 지적에 따라 국회는 2026년 5월 7일 도서관법 개정안을 본회의에서 의결했고, 6월 2일 법률 제21745호로 공포되었다. 시행일은 법제처 누리집에 2026년 12월 3일로 올라 있다.[^13] 납본 받을 수 있는 온라인 자료의 범위를 넓히고 심의위원회를 거쳐 납본을 받지 않거나 부수를 조정할 수 있게 하는 내용이다.[^14] 제안 이유에는 반대편의 걱정도 적혀 있다. 생성형 인공지능으로 자료를 만들기 쉬워져 보존 가치가 낮은 자료가 납본되고, 납본 보상금과 보존 공간이 부족해질 수 있다는 것이다. 국가기관의 납본 협조 의무와 보상금 환수도 법에 넣었다.[^14]
 
-민간 서비스의 기록은 다른 길을 걸었다. 싸이월드는 1999년에 시작해 2001년 미니홈피를 내놓았고, 한때 가입자가 3,200만 명에 이르렀으며 2010년 매출은 1,090억 원이었다. 2019년 10월 11일 웹과 앱 모두 접속되지 않았다. 당시 보도는 다음 달 12일 도메인이 만료되면 서비스가 공식 종료되고, 회원이 올린 사진 60억 건과 다이어리 글 20억 건, 배경음악 5억 3천만 건이 사라질 수 있다고 전했다. 회사에 전화를 걸어도 연결되지 않았다.[^15] 나흘 뒤인 14일 오후부터 일부 화면이 다시 열렸지만 사진첩에는 '이미지가 없는 콘텐츠'라는 안내가 떴다. 과학기술정보통신부는 회사에서 데이터가 손상 없이 보관되어 있다고 들었다고 밝혔고, 도메인은 1년 연장되었다. 전기통신사업법은 부가통신사업자가 사업을 접으려면 예정일 30일 전까지 신고하도록 하는데, 부처는 최악의 경우에도 이용자가 미리 알고 대비하게 하겠다고 했다.[^16]
+민간 서비스의 기록은 다른 길을 걸었다. 싸이월드는 1999년에 시작해 2001년 미니홈피를 내놓았고, 한때 가입자가 3,200만 명에 이르렀으며 2010년 매출은 1,090억 원이었다. 2019년 10월 11일 웹과 앱 모두 접속되지 않았다. 당시 보도는 다음 달 12일 도메인이 만료되면 서비스가 공식 종료되고, 회원이 올린 사진 60억 건과 다이어리 글 20억 건, 배경음악 5억 3천만 건이 사라질 수 있다고 전했다. 회사에 전화를 걸어도 연결되지 않았다.[^15] 나흘 뒤인 14일 오후부터 일부 화면이 다시 열렸지만 사진첩에는 '이미지가 없는 콘텐츠'라는 안내가 떴다. 과학기술정보통신부(이하 과기정통부)는 회사에서 데이터가 손상 없이 보관되어 있다고 들었다고 밝혔고, 도메인은 1년 연장되었다. 전기통신사업법은 부가통신사업자가 사업을 접으려면 예정일 30일 전까지 신고하도록 하는데, 부처는 최악의 경우에도 이용자가 미리 알고 대비하게 하겠다고 했다.[^16]
 
 이듬해 6월 4일의 보도는 싸이월드가 5월 26일 폐업 처리를 마쳤다고 전했다. 기사는 정보통신망법 제29조를 들어 인터넷 사업자가 폐업하면 보유한 이용자 정보를 바로 파기해야 한다고 설명했다. 기사의 설명대로라면 기록을 지키려는 쪽의 사정과 관계없이 데이터가 없어질 수 있다. 과기정통부는 일방적 폐쇄에 과징금 등 제재를 검토한다는 방침이었고, 대표는 서비스 종료를 생각하지 않는다고 말했다.[^17]
 
@@ -136,9 +136,9 @@ In October 2024 came a breach. Authentication data on 31 million users leaked an
 
 ## Keeping in Korea
 
-In Korea the body charged by law with preserving the web is the National Library of Korea. Article 20-2, paragraph 1 of the Library Act says the library must select online materials of high preservation value that are served in the Republic of Korea, and collect and preserve them.[^10] The library has run this work, called OASIS, since 2004.[^11] According to its guidelines of July 2022, the library takes the domains .kr, .com, .net and .org, picks out those that sit in domestic IP ranges by checking against a list held by the Korea Internet and Security Agency, downloads them every year with a crawler called Heritrix, and stores the result in WARC, the international standard file format for web captures.[^10] The library's site says it began a pilot of this comprehensive collection in 2016.[^12] Individual sites judged to be of high value and sites about disasters are collected more deeply and more often.[^10]
+In Korea the body charged by law with preserving the web is the National Library of Korea. Article 20-2, paragraph 1 of the Library Act says the library must select online materials of high preservation value that are served in the Republic of Korea, and collect and preserve them.[^10] The library has run this work, called OASIS, since 2004.[^11] According to its guidelines of July 2022, the library takes the domains .kr, .com, .net and .org, picks out those that sit in domestic IP ranges by checking against a list held by the Korea Internet and Security Agency, downloads them every year with a crawler called Heritrix, and stores the result in WARC (Web ARChive), the international standard file format for web captures.[^10] The library's site says it began a pilot of this comprehensive collection in 2016.[^12] Individual sites judged to be of high value and sites about disasters are collected more deeply and more often.[^10]
 
-Collection runs along three lines. Legal deposit means that the person who publishes something must submit it to the library within 30 days of publication, and among online materials it covers those that have received an international standard number (ISBN or ISSN).[^10]
+Collection runs along three lines. Legal deposit means that the person who publishes something must submit it to the library within 30 days of publication, and among online materials it covers those that have received an international standard number (the International Standard Book Number, ISBN, or the International Standard Serial Number, ISSN).[^10]
 
 <aside class="term"><b>Legal deposit</b> The duty under law to hand a set copy of what one publishes to the National Library of Korea within a fixed period. It is the library's basic device for gathering what is published in the country. A website is not published by submitting it, so the library collects websites itself.</aside>
 
