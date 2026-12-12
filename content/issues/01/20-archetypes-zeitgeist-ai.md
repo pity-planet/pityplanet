@@ -32,7 +32,7 @@ date: 2026-12-12
 
 ### 1. Problem statement
 
-Societies with no contact produce similar myths and symbols. People in distant places have similar thoughts in the same period. If nothing connected them, why the resemblance? Jung answered that a frame is laid down in the human mind beforehand. He called the sketches it draws of figures and stories, such as the mother or the hero, archetypes, and he called the layer of mind that all people were said to inherit the collective unconscious.[^1] Hegel answered that a spirit runs through each age. The idea later came to be called the Zeitgeist, and it means that people of one age, however differently they seem to think, move within the same current.[^2]
+Societies with no contact produce similar myths and symbols. Generative artificial intelligence (AI), which makes new text, pictures and sound, has made the puzzle practical again, so it is worth putting first. People in distant places have similar thoughts in the same period. If nothing connected them, why the resemblance? Jung answered that a frame is laid down in the human mind beforehand. He called the sketches it draws of figures and stories, such as the mother or the hero, archetypes, and he called the layer of mind that all people were said to inherit the collective unconscious.[^1] Hegel answered that a spirit runs through each age. The idea later came to be called the Zeitgeist, and it means that people of one age, however differently they seem to think, move within the same current.[^2]
 
 The spread of generative AI has made the questions practical again. Ask a chatbot the same thing and many people get similar answers. Type "cat" into an image generator and similar cats come out. Several companies release similar models in the same months. People say that AI brings out the collective unconscious. People also say that AI makes everyone think alike. Both claims need checking against evidence.
 
@@ -49,7 +49,9 @@ The central question is how archetype-like patterns and a shared sense of the ti
 
 ### 3. Method and scope
 
-This is a literature review. Theories come from primary works or standard records. AI evidence is limited to papers in journals and conference proceedings, with preprints posted to the open repository arXiv marked as such. No new experiment was run, and every number is a value reported in the original paper. Chapter Ⅱ gathers 2025–2026 figures from surveys, company statements as relayed by the press, court records and official guidelines, and says which is which. Technical terms are explained where they first appear. In this report homogenization means that the output of different people or models grows alike, and a feedback loop is a cycle in which a result returns as a cause and strengthens the same direction.
+This is a literature review. Theories come from primary works or standard records. AI evidence is limited to papers in journals and conference proceedings, with preprints posted to the open repository arXiv marked as such. No new experiment was run, and every number is a value reported in the original paper. Chapter Ⅱ gathers 2025–2026 figures from surveys, company statements as relayed by the press, court records and official guidelines, and says which is which. Technical terms are explained where they first appear.
+
+<aside class="term"><b>Homogenization and feedback loop</b> Homogenization is the process by which the output of different people or models grows alike. A feedback loop is a cycle in which a result returns as a cause and strengthens the same direction. Here it often means AI output becoming the training data of later AI.</aside>
 
 Some passages state the author's own judgment. They are marked "the author's view" and are kept apart from findings. Section Ⅷ lists the limits of the evidence. One of them is that few studies measured Korean directly.
 
@@ -91,13 +93,13 @@ When more people use the tools, the mix of what gets published changes. The stre
 <p class="src">Source: Deezer statements as reported by Engadget (Apr. 2026) and DJ Mag. The September 2025 value was reported as fully AI-generated tracks, and definitions may differ between dates. Bars end at 50%.[^6]</p>
 </figure>
 
-Web text points the same way. Graphite estimated the share of newly published English articles judged AI-written, using Common Crawl, a public archive of web pages. It passed half around November 2024, and a follow-up covering data to March 2026 found it hovering around half since early 2025. The same analysis found that 86% of articles shown in Google Search were written by people. Detector accuracy is disputed, so the values should be read as estimates. Estimates for academic papers appear in Ⅴ-2.[^7]
+Web text points the same way. The web-analytics firm Graphite estimated the share of newly published English articles judged AI-written, using Common Crawl, a public archive of web pages. It passed half around November 2024, and a follow-up covering data to March 2026 found it hovering around half since early 2025. The same analysis found that 86% of articles shown in Google Search were written by people. Detector accuracy is disputed, so the values should be read as estimates. Estimates for academic papers appear in Ⅴ-2.[^7]
 
 A word has appeared for this. The Merriam-Webster dictionary chose slop as its 2025 word of the year, and defines it as low-quality digital content produced in quantity with AI.[^8]
 
 ### 3. The year the Framework Act on Artificial Intelligence took effect
 
-Korea put its Framework Act on the Development of Artificial Intelligence and Establishment of Trust (hereafter the AI Basic Act) into force on January 22, 2026. Output of generative AI must be marked as AI-made, and deepfakes, meaning realistic fake video and voice made with AI, must carry a mark people can recognize when they are hard to tell from reality. Fines go up to 30 million won, and there is a grace period of at least one year.[^9] Article 50 of the EU AI Act carries transparency duties including marking of generated content, and law-firm commentary reports that it applies from August 2, 2026. A draft code of practice for implementing it was published in January 2026. Platforms moved earlier.[^10] Spotify said on September 25, 2025 that it had removed more than 75 million spam tracks over the previous 12 months, and announced a spam filter, limits on unauthorized voice imitation and support for a disclosure standard for AI use from DDEX, the music industry's digital data exchange body.[^11]
+Korea put its Framework Act on the Development of Artificial Intelligence and Establishment of Trust (hereafter the AI Basic Act) into force on January 22, 2026. Output of generative AI must be marked as AI-made, and deepfakes, meaning realistic fake video and voice made with AI, must carry a mark people can recognize when they are hard to tell from reality. Fines go up to 30 million won, and there is a grace period of at least one year in which violations are pointed out and no fine is imposed.[^9] Article 50 of the EU AI Act carries transparency duties including marking of generated content, and law-firm commentary reports that it applies from August 2, 2026. A draft code of practice for implementing it was published in January 2026. Platforms moved earlier.[^10] Spotify said on September 25, 2025 that it had removed more than 75 million spam tracks over the previous 12 months, and announced a spam filter, limits on unauthorized voice imitation and support for a disclosure standard for AI use from DDEX, the music industry's digital data exchange body.[^11]
 
 <p class="tcap" id="tab1"><b>Table 1</b> Legal and platform responses to AI-generated material</p>
 
@@ -109,11 +111,13 @@ Korea put its Framework Act on the Development of Artificial Intelligence and Es
 
 ### 4. The $1.5 billion settlement
 
-The source of training material is also a question in court. In the US, in the Bartz case brought by authors against Anthropic, the judge ruled in June 2025 that training itself counted as fair use, an exception that allows use without the owner's permission, but that obtaining the books from pirate sites was unlawful. On September 25, 2025 the judge gave preliminary approval to a $1.5 billion settlement, about $3,000 per book.[^12] The UK High Court ruled on November 4, 2025 in Getty Images v Stability AI, largely for Stability AI. A model does not store copyright works, it held, so it is not an infringing copy under the law, and only a narrow trademark claim succeeded. Getty dropped its claim about training itself during the trial.[^13]
+The source of training material is also a question in court. In the US, in the Bartz case brought by authors against Anthropic, the judge ruled in June 2025 that training itself counted as fair use, an exception that allows use without the owner's permission, but that obtaining the books from pirate sites was unlawful. On September 25, 2025 the judge gave preliminary approval to a $1.5 billion settlement, about $3,000 per book.[^12] The UK High Court ruled on November 4, 2025 in Getty Images v Stability AI, largely for Stability AI, a maker of image-generating AI. A model does not store copyright works, it held, so it is not an infringing copy under the law, and only a narrow trademark claim succeeded. Getty dropped its claim about training itself during the trial.[^13]
 
-In Korea, the three terrestrial broadcasters (KBS, MBC and SBS) sued Naver in January 2025, claiming that it used their news articles without permission to train its HyperCLOVA models, and asking for damages and a ban on that training. Naver answered that news reporting is not protected under the copyright act. The broadcasters argued that their supply contracts assumed portal display and did not cover AI training. A second hearing took place in November 2025. As of the latest press reports, the case was still in its hearings.[^14][^15]
+In Korea, the three terrestrial broadcasters (KBS, MBC and SBS) sued Naver in January 2025, claiming that it used their news articles without permission to train HyperCLOVA, Naver's family of AI models, and asking for damages and a ban on that training. Naver answered that news reporting is not protected under the copyright act. The broadcasters argued that their supply contracts assumed portal display and did not cover AI training. A second hearing took place in November 2025. As of the latest press reports, the case was still in its hearings.[^14][^15]
 
-The three cases come from different countries and turn on different issues. They share one feature. What was used for training became the legal question. It is the same problem as the skew layer discussed later.
+The three cases come from different countries and turn on different issues. They share one feature. What was used for training became the legal question. It is the same problem as the skew layer discussed later, the layer that arises because training data lean toward those who write most online (Ⅳ-4).
+
+<aside class="term"><b>Skew layer</b> The part of what AI repeats that comes from training data and design choices, separate from tendencies of the human mind. It follows the people who write most online and so does not hold for everyone. Section Ⅳ-4 treats it in detail.</aside>
 
 ### 5. Do models really collapse?
 
@@ -139,9 +143,9 @@ Carl G. Jung held that beneath each person's private unconscious lies a layer sh
 <p class="src">Collection of The Metropolitan Museum of Art, accession 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. Source: metmuseum.org/art/collection/search/255275, metmuseum.org/art/collection/search/53625, metmuseum.org/art/collection/search/312558. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
 </figure>
 
-Adolf Bastian wrote in 1860 that humans share elementary ideas and that local environments dress them differently.[^19] Joseph Campbell argued in 1949 that hero myths around the world follow one frame of departure, trial and return.[^20] Claude Lévi-Strauss said that the likeness of myths lies in oppositions that the mind uses to organize the world, such as raw and cooked.[^21]
+The ethnologist Adolf Bastian wrote in 1860 that humans share elementary ideas and that local environments dress them differently.[^19] The mythologist Joseph Campbell argued in 1949 that hero myths around the world follow one frame of departure, trial and return.[^20] The structural anthropologist Claude Lévi-Strauss said that the likeness of myths lies in oppositions that the mind uses to organize the world, such as raw and cooked.[^21]
 
-The cognitive science of religion, associated with Pascal Boyer, drops the hidden layer and points to ordinary brain design. Ideas that break intuition only a little, such as a talking tree, are easy to remember and pass on.[^22] In experiments by Barrett and Nyhof, 48 American college students recalled expectation-violating items from unfamiliar folk tales better than mundane ones.[^23]
+The cognitive science of religion, which explains religion by ordinary brain function and is associated with the cognitive anthropologist Pascal Boyer, drops the hidden layer and points to ordinary brain design. Ideas that break intuition only a little, such as a talking tree, are easy to remember and pass on.[^22] In experiments by Barrett and Nyhof, 48 American college students recalled expectation-violating items from unfamiliar folk tales better than mundane ones.[^23]
 
 Two more accounts need no archetype. People share bodies and environments, so birth and death give everyone the same material. Or there was contact nobody knew about, which is diffusionism. Empirical work on universals fits the first account. Donald Brown compiled traits found in every known society.[^24] Mehr and colleagues found music in every society they examined, with more variation inside societies than between them. Ćwiek and colleagues tested the bouba/kiki effect on speakers of 25 languages from nine families using 10 writing systems, and the pairing of sounds with round and spiky shapes held across them.[^25][^26]
 
@@ -158,15 +162,15 @@ Two more accounts need no archetype. People share bodies and environments, so bi
 
 ### 2. From the Axial Age to 150 simultaneous inventions
 
-Karl Jaspers called the years from about 800 to 200 BCE the Axial Age. Confucius and Laozi in China, the Buddha in India, Socrates in Greece and the prophets in Israel produced similar ethical thought without evident exchange.[^27] Mullins and colleagues tested this against the Seshat databank across Afro-Eurasia. Traits cited as axial appear in those regions centuries and sometimes millennia earlier, so a single, bounded axial age does not hold.[^28]
+The philosopher Karl Jaspers called the years from about 800 to 200 BCE the Axial Age. Confucius and Laozi in China, the Buddha in India, Socrates in Greece and the prophets in Israel produced similar ethical thought without evident exchange.[^27] Mullins and colleagues tested this against Seshat, a databank of historical records from many societies, across Afro-Eurasia. Traits cited as axial appear in those regions centuries and sometimes millennia earlier, so a single, bounded axial age does not hold.[^28]
 
-Hegel wrote in the preface to the *Philosophy of Right* (1820) that philosophy is its own time grasped in thought. The idea that an age has a spirit and that individuals express it is usually named the Zeitgeist. It posits an actor outside individuals, which makes it hard to test.[^2]
+The philosopher Hegel wrote in the preface to the *Philosophy of Right* (1820) that philosophy is its own time grasped in thought. The idea that an age has a spirit and that individuals express it is usually named the Zeitgeist. It posits an actor outside individuals, which makes it hard to test.[^2]
 
 Robert Merton gave the question a sociological form.[^29] Ogburn and Thomas compiled in 1922 about 150 cases in which different people made the same invention or discovery independently.[^30] Merton argued in 1961 that in science the common pattern is the multiple, not the single discovery. When the needed knowledge has piled up, discoveries become possible for many people at once.[^29]
 
 ### 3. The cultural attractor
 
-Dan Sperber proposed in 1996 that stories and ideas change a little each time they are passed on, and that the changes drift toward certain shapes. He called those shapes attractors. A shape becomes an attractor when human minds find it easy to remember, tell and believe. Slightly counterintuitive ideas are one example.[^31]
+The cognitive anthropologist Dan Sperber proposed in 1996 that stories and ideas change a little each time they are passed on, and that the changes drift toward certain shapes. He called those shapes attractors. A shape becomes an attractor when human minds find it easy to remember, tell and believe. Slightly counterintuitive ideas are one example.[^31]
 
 Kirby, Cornish and Smith gave this a laboratory form. In their experiment each participant learned an artificial language from the output of the previous participant. Structure appeared over the generations with no one designing it. The learners' habits shaped the language as it was handed down.[^32]
 
@@ -174,7 +178,7 @@ This report uses the attractor as its working version of the archetype. It keeps
 
 ### 4. Morphic resonance
 
-Rupert Sheldrake proposed in 1981 that natural forms are carried by a field that works across distance.[^33] Nature's editorial that year, by editor John Maddox, titled "A book for burning?", called the book pseudo-science.[^34] The proposal has no mechanism that can be tested, and this report does not treat it as a hypothesis.
+The biologist Rupert Sheldrake proposed in 1981 that natural forms are carried by a field that works across distance.[^33] Nature's editorial that year, by editor John Maddox, titled "A book for burning?", called the book pseudo-science.[^34] The proposal has no mechanism that can be tested, and this report does not treat it as a hypothesis.
 
 ## Ⅳ. Archetypes in AI
 
@@ -194,13 +198,13 @@ Xu and colleagues at Microsoft Research asked OpenAI's GPT-4 and Meta's LLaMA-3 
 
 Acerbi and Stubbersfield ran a transmission-chain experiment on ChatGPT-3, the design in which one person retells a story to the next. Like humans, the model passed on some kinds of content better than others. These were content consistent with gender stereotypes, social content, negative content, threat-related content and biologically counterintuitive content.[^37] The authors suggest this reflects how common such content is in the training data. Here a human attractor of the kind Sperber described is visibly present in a model.[^31]
 
-Perez and colleagues made models retell text to one another in a chain. The texts drifted toward attractor states, more strongly when the instruction was open-ended and more strongly for toxicity than for length. The result depended on the starting text, the instruction, and the model and its size.[^38]
+Perez and colleagues made models retell text to one another in a chain. The texts drifted toward attractor states, more strongly when the instruction was open-ended and more strongly for toxicity, the degree of hateful or aggressive language, than for length. The result depended on the starting text, the instruction, and the model and its size.[^38]
 
 ### 3. A model that resembles Western, wealthy societies
 
 Bianchi and colleagues examined Stable Diffusion and DALL·E with everyday prompts, the instructions given to a model. Prompts for basic traits and social roles gave images that treated whiteness as the ideal, occupation prompts amplified racial and gender gaps, and object prompts reflected American norms. The stereotypes persisted when users asked for counter-stereotypical images.[^39]
 
-Atari and colleagues compared language-model responses with cross-cultural data. On cognitive tasks the models most resembled people from WEIRD societies, meaning Western, educated, industrialized, rich and democratic ones, and the resemblance fell as populations lay further from them (r = −.70).[^40] Henrich, Heine and Norenzayan had shown that such populations are often statistical outliers among humans.[^41] Bender and colleagues noted that large web datasets do not represent populations evenly.[^42]
+Atari and colleagues compared language-model responses with cross-cultural data. On cognitive tasks the models most resembled people from WEIRD societies, meaning Western, educated, industrialized, rich and democratic ones, and the resemblance fell as populations lay further from them (a correlation of −.70 on a scale from −1 to 1).[^40] Henrich, Heine and Norenzayan had shown that such populations are often statistical outliers among humans.[^41] Bender and colleagues noted that large web datasets do not represent populations evenly.[^42]
 
 ### 4. Two layers
 
@@ -240,7 +244,7 @@ Doshi and Hauser ran an online experiment in which 293 writers wrote short stori
 <p class="src">Source: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). Bars end at 10. Ratings by 600 evaluators of 293 stories.[^43]</p>
 </figure>
 
-Other studies in Table 4 point the same way, though they test different things. Tuning a model on human feedback narrowed output in two of them (Padmakumar and He; Kirk et al.), writing suggestions pulled Indian participants toward Western style (Agarwal et al.), and different models gave strikingly similar answers to open questions, a result Jiang and colleagues called the Artificial Hivemind. Two cautions apply.[^44][^45][^46] Most of the tasks are short writing tasks, and the Padmakumar and He comparison uses a single pair of models.[^47]
+Other studies in Table 4 point the same way, though they test different things. Tuning a model on human feedback, in which people score answers and the model is adjusted to match (reinforcement learning from human feedback, RLHF), narrowed output in two of them (Padmakumar and He; Kirk et al.), writing suggestions pulled Indian participants toward Western style (Agarwal et al.), and different models gave strikingly similar answers to open questions, a result Jiang and colleagues called the Artificial Hivemind, a swarm of models answering as one.[^44][^45][^46][^47] Two cautions apply. Most of the tasks are short writing tasks, and the Padmakumar and He comparison uses a single pair of models.[^47]
 
 <p class="tcap" id="tab4"><b>Table 4</b> Studies of homogenization</p>
 
@@ -266,11 +270,11 @@ The effect has left the experiment room. Kobak and colleagues analyzed more than
 <p class="src">Source: Liang et al., Nature Human Behaviour (2025), up to 22% and up to 9%, 2020–2024. Kobak et al., Science Advances (2025), at least 13.5% of 2024 PubMed abstracts. Different methods and corpora; bars end at 25.[^48][^49]</p>
 </figure>
 
-Yakura and colleagues looked at speech to avoid the objection that scientists only use AI to copy-edit. In a corpus of about 360,000 academic YouTube talks and about 770,000 podcast episodes in the revised version, words that ChatGPT favors, such as delve, comprehend, boast, swift and meticulous, rose abruptly after its release. People who read and talk with models appear to be absorbing their wording.[^50]
+Yakura and colleagues looked at speech to avoid the objection that scientists only use AI to copy-edit. In a corpus of about 360,000 academic YouTube talks and about 770,000 podcast episodes in the revised version, words that ChatGPT favors, such as delve ("dig into"),  comprehend, boast, swift and meticulous, rose abruptly after its release. People who read and talk with models appear to be absorbing their wording.[^50]
 
 ### 3. When a model feeds a model
 
-Studies of recommendation systems also document how such a loop closes. Chaney, Stewart and Engelhardt simulated systems trained on data from users already shaped by their own recommendations. User behavior became more uniform and the systems did not become more useful.[^51] Anderson and colleagues studied Spotify listening. Listening driven by recommendations went with lower diversity, and users who grew more diverse did so by moving to self-directed listening.[^52] Bommasani and colleagues found that sharing training data reliably increased outcome homogenization on fairness benchmarks. For foundation models, the large general-purpose models trained for many uses, the result was mixed, and the way the model was adapted mattered more than sharing alone.[^53] Sourati and colleagues argued in an opinion piece that models reflect and reinforce dominant styles, and that convergence grows as everyone relies on the same models.[^54]
+Studies of recommendation systems, the devices that choose what a user is shown next, also document how such a loop closes. Chaney, Stewart and Engelhardt simulated systems trained on data from users already shaped by their own recommendations. User behavior became more uniform and the systems did not become more useful.[^51] Anderson and colleagues studied Spotify listening. Listening driven by recommendations went with lower diversity, and users who grew more diverse did so by moving to self-directed listening.[^52] Bommasani and colleagues found that sharing training data reliably increased outcome homogenization on fairness benchmarks, standard tests on which models are compared. For foundation models, the large general-purpose models trained for many uses, the result was mixed, and the way the model was adapted mattered more than sharing alone.[^53] Sourati and colleagues argued in an opinion piece that models reflect and reinforce dominant styles, and that convergence grows as everyone relies on the same models.[^54]
 
 The extreme case of the loop is the model collapse seen in Ⅱ-5. How fast it runs in practice depends on how much human-written material stays in the mix.
 
@@ -288,7 +292,7 @@ The loop was a story about those who use models. Turning to those who build them
 
 ### 1. The lineage of diffusion models
 
-A diffusion model makes new pictures by mixing noise into images step by step and then running the process in reverse. Sohl-Dickstein and colleagues proposed in 2015 to add noise to data step by step and learn the reverse.[^55] Song and Ermon proposed in 2019 a separate line, estimating the gradient of the data distribution at several noise levels.[^56] Ho, Jain and Abbeel presented denoising diffusion probabilistic models in 2020.[^57] Song and colleagues showed in 2021 that the two lines fit one frame of stochastic differential equations.[^58]
+A diffusion model makes new pictures by mixing noise into images step by step and then running the process in reverse. Sohl-Dickstein and colleagues proposed the original form of this method in 2015.[^55] Song and Ermon proposed in 2019 a separate line toward the same goal,[^56] and Ho, Jain and Abbeel brought it to a practical level of image quality in 2020.[^57] Song and colleagues showed in 2021 that the two lines merge into one mathematical frame.[^58]
 
 Text-to-image systems then arrived in quick succession. The latent diffusion paper of Rombach and colleagues was posted to arXiv on 20 December 2021, the DALL·E 2 preprint on 13 April 2022 and the Imagen preprint on 23 May 2022. Stable Diffusion was released publicly on 22 August 2022 (Figure 5).[^59][^60][^61]
 
@@ -448,9 +452,9 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 1. 문제 제기
 
-서로 교류가 없던 사회에서 비슷한 신화와 상징이 나오고, 멀리 떨어진 곳의 사람들이 같은 시기에 비슷한 생각을 한다. 아무것도 연결해 주지 않았는데 왜 닮을까? 융은 사람 마음에 미리 깔린 틀이 있다고 답했다. 그 틀이 만드는 어머니나 영웅 같은 인물과 이야기의 밑그림을 원형이라 불렀고, 모든 사람이 물려받았다고 본 마음의 공유 층을 집단무의식이라 불렀다.[^1] 헤겔은 한 시대를 관통하는 정신이 있다고 답했다. 훗날 시대정신이라 불린 이 생각은 한 시대 사람들이 저마다 다르게 생각하는 듯해도 같은 흐름 안에 있다는 뜻이다.[^2]
+서로 교류가 없던 사회에서 비슷한 신화와 상징이 나오고, 멀리 떨어진 곳의 사람들이 같은 시기에 비슷한 생각을 한다. 아무것도 연결해 주지 않았는데 왜 닮을까? 융은 사람 마음에 미리 깔린 틀이 있다고 답했다. 그 틀이 만드는 어머니나 영웅 같은 인물과 이야기의 밑그림을 원형이라 불렀고, 모든 사람이 물려받았다고 본 마음의 공유 층을 집단무의식이라 불렀다.[^1] 철학자 헤겔은 한 시대를 관통하는 정신이 있다고 답했다. 훗날 시대정신이라 불린 이 생각은 한 시대 사람들이 저마다 다르게 생각하는 듯해도 같은 흐름 안에 있다는 뜻이다.[^2]
 
-생성형 AI가 퍼지면서 이 질문이 다시 눈앞의 문제가 되었다. 챗봇에 같은 걸 물으면 여러 사람이 비슷한 답을 받고, 이미지 생성기에 '고양이'라고 치면 비슷한 고양이가 나온다. 여러 회사가 같은 해에 비슷한 모델을 내놓기도 한다. 이를 두고 AI가 인류의 집단무의식을 꺼내 보여 준다는 말이 있고, 반대로 AI 때문에 모두가 같은 생각을 하게 된다는 말도 있다. 두 말 모두 근거를 따져 봐야 한다.
+글과 그림, 소리를 새로 만들어 내는 생성형 인공지능(AI)이 퍼지면서 이 질문이 다시 눈앞의 문제가 되었다. 챗봇에 같은 걸 물으면 여러 사람이 비슷한 답을 받고, 이미지 생성기에 '고양이'라고 치면 비슷한 고양이가 나온다. 여러 회사가 같은 해에 비슷한 모델을 내놓기도 한다. 이를 두고 AI가 인류의 집단무의식을 꺼내 보여 준다는 말이 있고, 반대로 AI 때문에 모두가 같은 생각을 하게 된다는 말도 있다. 두 말 모두 근거를 따져 봐야 한다.
 
 지금 이 질문을 다루는 이유가 있다. 생성형 AI는 짧은 기간에 주류 도구가 되었고(Ⅱ-1), 공급되는 콘텐츠의 구성이 이미 달라졌으며(Ⅱ-2), 한국과 유럽연합이 표시 의무를 시행하기 시작했고(Ⅱ-3), 학습 자료와 모델 붕괴, 저품질의 대량 생산을 둘러싼 논쟁이 한창이다(Ⅱ-4~6).
 
@@ -465,7 +469,9 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 3. 연구 방법과 범위
 
-이 보고서는 문헌 연구다. 이론은 1차 저작이나 표준 서지를 따랐다. AI 근거는 학술지와 학회 논문집에 실린 논문으로 한정하고, 논문 공개 사이트 arXiv에 올라온 사전 공개본은 그렇게 표시했다. 새 실험은 하지 않았고 인용한 수치는 모두 원 논문이 보고한 값이다. Ⅱ장은 2025~2026년 수치를 조사 통계, 언론이 전한 회사 발표, 판결, 정부 지침으로 나누어 모으고 어느 것인지 밝혔다. 전문 용어는 처음 나올 때 풀어 썼다. 이 글에서 동질화는 서로 다른 사람이나 모델의 결과물이 서로 닮아 가는 일이고, 되먹임 고리는 결과가 다시 원인으로 돌아와 같은 방향을 더 키우는 순환이다.
+이 보고서는 문헌 연구다. 이론은 1차 저작이나 표준 서지를 따랐다. AI 근거는 학술지와 학회 논문집에 실린 논문으로 한정하고, 논문 공개 사이트 arXiv에 올라온 사전 공개본은 그렇게 표시했다. 새 실험은 하지 않았고 인용한 수치는 모두 원 논문이 보고한 값이다. Ⅱ장은 2025~2026년 수치를 조사 통계, 언론이 전한 회사 발표, 판결, 정부 지침으로 나누어 모으고 어느 것인지 밝혔다. 전문 용어는 처음 나올 때 풀어 썼다.
+
+<aside class="term"><b>동질화와 되먹임 고리</b> 동질화는 서로 다른 사람이나 모델의 결과물이 서로 닮아 가는 일이다. 되먹임 고리는 결과가 다시 원인으로 돌아와 같은 방향을 더 키우는 순환이다. 이 글에서는 AI가 만든 결과물이 다시 AI의 학습 자료가 되는 순환을 가리키는 때가 많다.</aside>
 
 필자의 판단이 들어간 대목은 '필자의 견해'라고 밝혀서 연구 결과와 구분했고, 근거의 한계는 Ⅷ에 모았다. 한국어로 직접 잰 연구가 드물다는 점도 그 한계에 든다.
 
@@ -507,13 +513,13 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 <p class="src">자료: Deezer 발표, Engadget(2026.4)과 DJ Mag 보도 인용. 2025년 9월 값은 완전히 AI가 만든 곡 기준으로 보도되었고 정의는 시점마다 다를 수 있다. 막대 길이는 50%를 끝으로 한다.[^6]</p>
 </figure>
 
-웹의 글도 비슷한 방향이다. Graphite는 웹을 통째로 긁어 모은 공개 자료 Common Crawl에서 새로 올라온 영어 기사 가운데 AI가 쓴 것으로 판정된 비중을 추정했다. 2024년 11월 무렵 절반을 넘었고, 2026년 3월까지를 다룬 후속 분석에서는 2025년 초 이후 절반 안팎에서 더 늘지 않았다. 같은 분석에서 구글 검색에 노출된 기사의 86%는 사람이 쓴 글이었다. 탐지 도구의 정확도를 두고 논란이 있어서 이 값은 추정치로 읽어야 한다. 학술 논문에서의 추정은 Ⅴ-2에서 다룬다.[^7]
+웹의 글도 비슷한 방향이다. 웹 분석 업체 Graphite는 웹을 통째로 긁어 모은 공개 자료 Common Crawl에서 새로 올라온 영어 기사 가운데 AI가 쓴 것으로 판정된 비중을 추정했다. 2024년 11월 무렵 절반을 넘었고, 2026년 3월까지를 다룬 후속 분석에서는 2025년 초 이후 절반 안팎에서 더 늘지 않았다. 같은 분석에서 구글 검색에 노출된 기사의 86%는 사람이 쓴 글이었다. 탐지 도구의 정확도를 두고 논란이 있어서 이 값은 추정치로 읽어야 한다. 학술 논문에서의 추정은 Ⅴ-2에서 다룬다.[^7]
 
 이런 흐름을 가리키는 말도 생겼다. 미국의 메리엄웹스터 사전은 2025년 올해의 단어로 슬롭(slop)을 골랐다. 사전은 이를 AI로 대량 생산된 저품질의 디지털 콘텐츠로 풀이한다.[^8]
 
 ### 3. 인공지능 기본법이 시행되던 해
 
-한국은 2026년 1월 22일 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(이하 AI기본법)을 시행했다. 생성형 AI 결과물에는 AI가 만들었다는 표시를 해야 하고, 실제와 구분하기 어려운 딥페이크, 곧 AI로 만든 진짜 같은 가짜 영상과 음성은 사람이 알아볼 수 있게 표시해야 한다. 과태료는 최대 3천만 원이며 적어도 1년의 계도 기간이 있다.[^9] 유럽연합 인공지능법(EU AI Act) 제50조는 생성물 표시를 포함한 투명성 의무를 담고 있고 2026년 8월 2일부터 적용되는 것으로 법률 사무소 해설이 전한다. 기계가 읽는 표시 의무는 이미 시장에 나온 시스템에 한해 2026년 12월 2일까지 유예되었다는 해설도 있다. 이행 지침인 행동강령은 2026년 1월에 초안이 공개되었다. 플랫폼은 먼저 움직였다.[^10] Spotify는 2025년 9월 25일 지난 12개월 동안 스팸 트랙 7,500만 개 이상을 지웠다고 밝히고, 스팸 필터와 허락 없는 음성 모방 제한, AI 사용을 알리는 음악 업계의 디지털 데이터 교환 표준(DDEX) 지원을 발표했다.[^11]
+한국은 2026년 1월 22일 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(이하 AI기본법)을 시행했다. 생성형 AI 결과물에는 AI가 만들었다는 표시를 해야 하고, 실제와 구분하기 어려운 딥페이크, 곧 AI로 만든 진짜 같은 가짜 영상과 음성은 사람이 알아볼 수 있게 표시해야 한다. 과태료는 최대 3천만 원이며 과태료를 물리지 않고 알리는 계도 기간이 적어도 1년 있다.[^9] 유럽연합 인공지능법(EU AI Act) 제50조는 생성물 표시를 포함한 투명성 의무를 담고 있고 2026년 8월 2일부터 적용되는 것으로 법률 사무소 해설이 전한다. 기계가 읽는 표시 의무는 이미 시장에 나온 시스템에 한해 2026년 12월 2일까지 유예되었다는 해설도 있다. 이행 지침인 행동강령은 2026년 1월에 초안이 공개되었다. 플랫폼은 먼저 움직였다.[^10] Spotify는 2025년 9월 25일 지난 12개월 동안 스팸 트랙 7,500만 개 이상을 지웠다고 밝히고, 스팸 필터와 허락 없는 음성 모방 제한, AI 사용을 알리는 음악 업계의 디지털 데이터 교환 표준(DDEX) 지원을 발표했다.[^11]
 
 <p class="tcap" id="tab1"><b>표 1</b> AI 생성물에 대한 제도와 플랫폼의 대응</p>
 
@@ -525,11 +531,13 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 4. 15억 달러 합의
 
-학습 자료의 출처는 법정에서도 쟁점이다. 미국에서는 작가들이 Anthropic을 상대로 낸 Bartz 사건에서 판사가 2025년 6월 AI 학습 자체는 공정 이용, 곧 저작권자의 허락 없이도 쓸 수 있는 예외에 든다고 보면서도 해적판 사이트에서 책을 확보한 방식은 위법이라고 판단했다. 2025년 9월 25일 판사는 15억 달러 규모의 합의안을 예비 승인했다. 책 한 권당 약 3,000달러 수준이다.[^12] 영국 고등법원은 2025년 11월 4일 Getty Images가 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 법이 말하는 침해 복제물로 볼 수 없다는 이유였고, 상표 청구만 아주 좁은 범위에서 인정되었다. Getty는 학습 자체를 문제 삼은 청구를 재판 중에 철회했다.[^13]
+학습 자료의 출처는 법정에서도 쟁점이다. 미국에서는 작가들이 Anthropic을 상대로 낸 Bartz 사건에서 판사가 2025년 6월 AI 학습 자체는 공정 이용, 곧 저작권자의 허락 없이도 쓸 수 있는 예외에 든다고 보면서도 해적판 사이트에서 책을 확보한 방식은 위법이라고 판단했다. 2025년 9월 25일 판사는 15억 달러 규모의 합의안을 예비 승인했다. 책 한 권당 약 3,000달러 수준이다.[^12] 영국 고등법원은 2025년 11월 4일 Getty Images가 그림 생성 AI 회사 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 법이 말하는 침해 복제물로 볼 수 없다는 이유였고, 상표 청구만 아주 좁은 범위에서 인정되었다. Getty는 학습 자체를 문제 삼은 청구를 재판 중에 철회했다.[^13]
 
-한국에서는 지상파 3사(KBS·MBC·SBS)가 2025년 1월 네이버를 상대로 소송을 냈다. 뉴스 기사를 하이퍼클로바 계열 모델의 학습에 무단으로 썼다며 손해배상과 학습 금지를 청구한 것이다. 네이버는 시사보도용 뉴스는 저작권법의 보호 대상이 아니라고 맞섰고, 방송사들은 기사 공급 계약이 포털 노출을 전제로 했으므로 AI 학습은 포함되지 않는다고 주장했다. 2025년 11월에 두 번째 변론이 열렸다. 보도된 시점까지 사건은 변론 단계에 있었다.[^14][^15]
+한국에서는 지상파 3사(KBS·MBC·SBS)가 2025년 1월 네이버를 상대로 소송을 냈다. 뉴스 기사를 네이버가 만든 AI 모델 하이퍼클로바 계열의 학습에 무단으로 썼다며 손해배상과 학습 금지를 청구한 것이다. 네이버는 시사보도용 뉴스는 저작권법의 보호 대상이 아니라고 맞섰고, 방송사들은 기사 공급 계약이 포털 노출을 전제로 했으므로 AI 학습은 포함되지 않는다고 주장했다. 2025년 11월에 두 번째 변론이 열렸다. 보도된 시점까지 사건은 변론 단계에 있었다.[^14][^15]
 
-세 사건은 서로 다른 나라의 사건이고 쟁점도 다르지만, 무엇을 학습시켰느냐가 법의 질문이 되었다는 점은 같다. 이는 뒤에서 다룰 치우침 겹과 같은 문제다.
+세 사건은 서로 다른 나라의 사건이고 쟁점도 다르지만, 무엇을 학습시켰느냐가 법의 질문이 되었다는 점은 같다. 이는 뒤에서 다룰 치우침 겹, 곧 학습 자료가 온라인에 글이 많은 쪽으로 쏠려서 생기는 층(Ⅳ-4)과 같은 문제다.
+
+<aside class="term"><b>치우침 겹</b> AI가 되풀이하는 패턴 가운데 사람 마음의 성향과 따로, 학습 자료와 설계 선택에서 온 부분이다. 온라인에 글이 많은 사람들을 따르므로 모든 사람에게 해당하지 않는다. Ⅳ-4에서 자세히 다룬다.</aside>
 
 ### 5. 모델은 정말 붕괴하는가
 
@@ -555,11 +563,11 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 <p class="src">소장: 메트로폴리탄미술관, 소장번호 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. 출처: metmuseum.org/art/collection/search/255275, metmuseum.org/art/collection/search/53625, metmuseum.org/art/collection/search/312558. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
 
-아돌프 바스티안은 1860년에 인류에게 공통된 기본 관념이 있고 지역의 환경이 거기에 다른 옷을 입힌다고 썼다.[^19] 조지프 캠벨은 1949년에 세계의 영웅 신화가 떠남과 시련, 귀환이라는 같은 틀을 따른다고 분석했다.[^20] 클로드 레비스트로스는 신화가 닮은 이유를 날것과 익힌 것 같은 대립으로 세상을 정리하는 정신의 구조에서 찾았다.[^21]
+민족학자 아돌프 바스티안은 1860년에 인류에게 공통된 기본 관념이 있고 지역의 환경이 거기에 다른 옷을 입힌다고 썼다.[^19] 신화학자 조지프 캠벨은 1949년에 세계의 영웅 신화가 떠남과 시련, 귀환이라는 같은 틀을 따른다고 분석했다.[^20] 구조주의 인류학자 클로드 레비스트로스는 신화가 닮은 이유를 날것과 익힌 것 같은 대립으로 세상을 정리하는 정신의 구조에서 찾았다.[^21]
 
-파스칼 보이어로 대표되는 인지종교학은 숨은 층 대신 뇌의 평범한 설계를 내세운다. 말하는 나무처럼 직관을 조금만 어기는 생각은 기억하기도 전하기도 쉽다는 것이다.[^22] 배럿과 니호프의 실험에서 미국 대학생 48명은 낯선 민담 속 기대를 어기는 항목을 평범한 항목보다 잘 기억했다.[^23]
+인지인류학자 파스칼 보이어로 대표되는 종교를 뇌의 보통 작동으로 설명하는 인지종교학은 숨은 층 대신 뇌의 평범한 설계를 내세운다. 말하는 나무처럼 직관을 조금만 어기는 생각은 기억하기도 전하기도 쉽다는 것이다.[^22] 배럿과 니호프의 실험에서 미국 대학생 48명은 낯선 민담 속 기대를 어기는 항목을 평범한 항목보다 잘 기억했다.[^23]
 
-원형 없이 설명하는 길이 둘 더 있다. 사람들이 같은 몸과 환경을 가졌으니 출생과 죽음이 누구에게나 같은 재료를 준다는 설명이 하나다. 아무도 몰랐던 접촉이 있었다는 전파론이 다른 하나다. 보편성을 다룬 경험 연구는 앞의 설명과 잘 맞는다. 도널드 브라운은 알려진 모든 사회에서 발견되는 특징을 목록으로 모았다.[^24] Mehr 연구진은 조사한 모든 사회에서 음악을 찾았고, 음악의 차이가 사회 사이보다 사회 안에서 더 크다고 보고했다.[^25] Ćwiek 연구진은 9개 어족 25개 언어, 10개 문자 체계의 화자에게 부바/키키 효과를 실험했다. 소리를 둥근 모양과 뾰족한 모양에 짝짓는 경향은 이들 사이에서 유지되었다.[^26]
+원형 없이 설명하는 길이 둘 더 있다. 사람들이 같은 몸과 환경을 가졌으니 출생과 죽음이 누구에게나 같은 재료를 준다는 설명이 하나다. 아무도 몰랐던 접촉이 있었다는 전파론이 다른 하나다. 보편성을 다룬 경험 연구는 앞의 설명과 잘 맞는다. 도널드 브라운은 알려진 모든 사회에서 발견되는 특징을 목록으로 모았다.[^24] Mehr 연구진은 조사한 모든 사회에서 음악을 찾았고, 음악의 차이가 사회 사이보다 사회 안에서 더 크다고 보고했다.[^25] Ćwiek 연구진은 9개 어족, 곧 같은 뿌리에서 갈라진 언어 묶음에 속한 25개 언어, 10개 문자 체계의 화자에게 부바/키키 효과, 곧 둥근 도형에 '부바'를, 뾰족한 도형에 '키키'를 붙이는 경향을 실험했다. 이 경향은 이들 사이에서 유지되었다.[^26]
 
 <p class="tcap" id="tab2"><b>표 2</b> 교류 없는 유사성을 설명하는 이론</p>
 
@@ -574,7 +582,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 2. 축의 시대에서 150건의 동시 발명까지
 
-카를 야스퍼스는 기원전 800년에서 200년 무렵을 축의 시대라 불렀다. 중국의 공자와 노자, 인도의 붓다, 그리스의 소크라테스, 이스라엘의 예언자들이 뚜렷한 교류 없이 비슷한 윤리적 사유를 내놓았다는 관찰이다.[^27] Mullins 연구진은 이 주장을 세샤트 데이터베이스의 아프로-유라시아 자료로 시험했다. 축의 특징이라 꼽힌 요소들은 그 지역들에 수백 년, 때로는 수천 년 앞서 나타났다. 하나의 시기와 지역에 갇힌 축의 시대는 성립하지 않는다는 결론이다.[^28]
+철학자 카를 야스퍼스는 기원전 800년에서 200년 무렵을 축의 시대라 불렀다. 중국의 공자와 노자, 인도의 붓다, 그리스의 소크라테스, 이스라엘의 예언자들이 뚜렷한 교류 없이 비슷한 윤리적 사유를 내놓았다는 관찰이다.[^27] Mullins 연구진은 이 주장을 세계 여러 사회의 역사 자료를 모은 세샤트(Seshat) 데이터베이스의 아프로-유라시아 자료로 시험했다. 축의 특징이라 꼽힌 요소들은 그 지역들에 수백 년, 때로는 수천 년 앞서 나타났다. 하나의 시기와 지역에 갇힌 축의 시대는 성립하지 않는다는 결론이다.[^28]
 
 헤겔은 『법철학』(1820) 서문에서 철학이 자기 시대를 생각으로 붙잡은 것이라고 썼다. 시대에는 정신이 있고 개인은 그것을 드러내는 통로라는 생각을 흔히 시대정신이라 부른다. 개인 밖에 행위자를 두는 주장이어서 시험하기가 어렵다.[^2]
 
@@ -582,7 +590,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 3. 문화적 끌개
 
-댄 스퍼버는 1996년에 이야기와 생각이 전해질 때마다 조금씩 바뀌고, 그 변화가 특정한 모양 쪽으로 쏠린다고 제안했다. 그 모양을 끌개라 부른다. 사람 마음이 기억하기 쉽고 말하기 쉽고 믿기 쉬운 모양이 끌개가 된다. 직관을 조금 어기는 생각이 한 예다.[^31]
+인지인류학자 댄 스퍼버는 1996년에 이야기와 생각이 전해질 때마다 조금씩 바뀌고, 그 변화가 특정한 모양 쪽으로 쏠린다고 제안했다. 그 모양을 끌개라 부른다. 사람 마음이 기억하기 쉽고 말하기 쉽고 믿기 쉬운 모양이 끌개가 된다. 직관을 조금 어기는 생각이 한 예다.[^31]
 
 Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사람이 만든 인공 언어를 배워 다음 사람에게 넘기는 실험이다. 아무도 설계하지 않았는데 세대를 거치며 언어에 구조가 생겼으니, 전하는 사람들의 습관이 전해지는 언어를 빚은 셈이다.[^32]
 
@@ -590,7 +598,7 @@ Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사�
 
 ### 4. 형태 공명
 
-루퍼트 셸드레이크는 1981년에 자연의 형태가 거리를 넘어 작용하는 장으로 전해진다고 제안했다.[^33] 같은 해 『네이처』는 편집장 존 매덕스가 쓴 「태워야 할 책인가」라는 사설에서 이 책을 사이비 과학이라 불렀다.[^34] 시험할 수 있는 기제가 없으므로 이 보고서는 가설로 다루지 않는다.
+생물학자 루퍼트 셸드레이크는 1981년에 자연의 형태가 거리를 넘어 작용하는 장으로 전해진다고 제안했다.[^33] 같은 해 『네이처』는 편집장 존 매덕스가 쓴 「태워야 할 책인가」라는 사설에서 이 책을 사이비 과학이라 불렀다.[^34] 시험할 수 있는 기제가 없으므로 이 보고서는 가설로 다루지 않는다.
 
 ## Ⅳ. AI 안의 원형
 
@@ -600,23 +608,23 @@ Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사�
 
 ### 1. 모델들이 닮아 간다
 
-Huh, Cheung, Wang, Isola는 신경망의 내부 지도가 서로 닮아 간다는 연구들을 정리했다. 시각 모델과 언어 모델이 커질수록 두 데이터가 얼마나 가까운지를 더 비슷하게 잰다는 것이다. 이들은 모델이 현실을 담은 공유된 통계 그림에 다가간다고 제안하고 이를 플라톤적 표상이라 불렀다. 한계와 반례도 함께 논의한다.[^35]
+Huh, Cheung, Wang, Isola는 신경망, 곧 AI가 정보를 처리하는 계산 구조의 내부 지도가 서로 닮아 간다는 연구들을 정리했다. 시각 모델과 언어 모델이 커질수록 두 데이터가 얼마나 가까운지를 더 비슷하게 잰다는 것이다. 이들은 모델이 현실을 담은 공유된 통계 그림에 다가간다고 제안하고 이를 플라톤적 표상이라 불렀다. 한계와 반례도 함께 논의한다.[^35]
 
 오래된 질문과 모양이 같아서 따로 만든 것들이 서로 닮지만, 원인은 숨은 틀보다 평범하다. 모델들은 같은 세계에서 나온 데이터를 본다. 상당수는 웹에서 모은 대체로 같은 자료로 학습하고 공개된 방법을 쓰니, Ⅲ-1의 말로 하면 독립적 출현보다 전파에 가깝다. 이 해석은 필자의 것이고 논문에 있는 말이 아니다.
 
 ### 2. GPT-4가 쓴 이야기
 
-Microsoft Research의 Xu 연구진은 OpenAI의 언어 모델 GPT-4와 Meta의 LLaMA-3에 이야기를 거듭 쓰게 했다. 모델의 이야기는 여러 번 써도 같은 줄거리 요소를 되풀이했지만, 사람이 쓴 이야기의 요소는 거의 되풀이되지 않았다. 2025년 미국국립과학원회보(PNAS)에 실린 연구다.[^36]
+Microsoft Research의 Xu 연구진은 글을 읽고 쓰도록 방대한 문장으로 학습시킨 AI, 곧 대규모 언어 모델인 OpenAI의 GPT-4와 Meta의 LLaMA-3에 이야기를 거듭 쓰게 했다. 모델의 이야기는 여러 번 써도 같은 줄거리 요소를 되풀이했지만, 사람이 쓴 이야기의 요소는 거의 되풀이되지 않았다. 2025년 미국국립과학원회보(PNAS)에 실린 연구다.[^36]
 
 Acerbi와 Stubbersfield는 ChatGPT-3에 전달 사슬 실험을 했다. 한 사람이 들은 이야기를 다음 사람에게 다시 들려주는 방식이다. 모델은 사람처럼 어떤 내용을 더 잘 전했다. 성별 고정관념에 맞는 내용, 사회적 내용, 부정적 내용, 위협과 관련된 내용, 생물학적으로 직관을 어기는 내용이다. 저자들은 학습 데이터에 그런 내용이 흔해서일 수 있다고 본다.[^37] 스퍼버가 말한 사람의 끌개가 모델 안에서 그대로 드러난 사례다.[^31]
 
-Perez 연구진은 모델들이 글을 서로 이어서 다시 쓰게 했다. 글은 끌개 상태 쪽으로 흘렀다. 지시가 열려 있을수록 끌림이 강했고, 길이보다 독성에서 더 강했다. 결과는 처음 글, 지시, 모델, 모델 크기에 따라 달랐다.[^38]
+Perez 연구진은 모델들이 글을 서로 이어서 다시 쓰게 했다. 글은 끌개 상태 쪽으로 흘렀다. 지시가 열려 있을수록 끌림이 강했고, 길이보다 독성, 곧 혐오와 공격성의 정도에서 더 강했다. 결과는 처음 글, 지시, 모델, 모델 크기에 따라 달랐다.[^38]
 
 ### 3. 서구 부유 사회를 닮은 모델
 
 Bianchi 연구진은 Stable Diffusion과 DALL·E를 일상적인 지시문(프롬프트)으로 살폈다. 기본 성질과 사회적 역할을 묻는 지시문에서는 백인을 이상형으로 삼는 그림이 나왔다. 직업을 묻는 지시문은 인종과 성별 격차를 키웠고, 사물을 묻는 지시문은 미국의 규범을 반영했다. 고정관념을 거스르는 그림을 달라고 해도 고정관념은 남았다.[^39]
 
-Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주었다. 인지 과제에서 모델은 서구적이고 교육 수준이 높고 산업화되고 부유한 민주 사회, 곧 Western, Educated, Industrialized, Rich, Democratic의 머리글자를 딴 WEIRD 사회의 사람들과 가장 비슷했다.[^40] 그 사회에서 멀수록 닮음이 줄었다(r = −.70). Henrich, Heine, Norenzayan은 이런 집단이 인류 안에서 통계적으로 예외적인 경우가 많음을 이미 보였다.[^41] Bender 연구진은 대규모 웹 데이터가 인구를 고르게 대표하지 않는다고 지적했다.[^42]
+Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주었다. 인지 과제에서 모델은 서구적이고 교육 수준이 높고 산업화되고 부유한 민주 사회, 곧 Western, Educated, Industrialized, Rich, Democratic의 머리글자를 딴 WEIRD 사회의 사람들과 가장 비슷했다.[^40] 그 사회에서 멀수록 닮음이 뚜렷이 줄었고, 닮은 정도를 −1에서 1 사이로 잰 상관계수는 −.70이었다. Henrich, Heine, Norenzayan은 이런 집단이 인류 안에서 통계적으로 예외적인 경우가 많음을 이미 보였다.[^41] Bender 연구진은 대규모 웹 데이터가 인구를 고르게 대표하지 않는다고 지적했다.[^42]
 
 ### 4. 두 겹으로 나누어 보기
 
@@ -656,7 +664,7 @@ Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기
 <p class="src">자료: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). 막대 길이는 10을 끝으로 한다. 평가자 600명이 이야기 293편을 평가했다.[^43]</p>
 </figure>
 
-표 4에 모은 다른 연구들도 같은 방향이지만 시험한 것은 서로 다르다. 사람 피드백으로 모델을 조정하면 출력이 좁아졌고(Padmakumar와 He, Kirk 외), 글쓰기 제안은 인도 참가자를 서구식 문체로 끌었으며(Agarwal 외), 서로 다른 모델이 열린 질문에 놀랄 만큼 비슷한 답을 내놓았다.[^44][^45][^46] Jiang 연구진은 이를 Artificial Hivemind라 불렀다. 주의할 점이 둘 있다.[^47] 과제 대부분이 짧은 글쓰기이고, Padmakumar와 He의 비교는 모델 한 쌍에 기댄다.[^44]
+표 4에 모은 다른 연구들도 같은 방향이지만 시험한 것은 서로 다르다. 사람이 답에 점수를 매겨 모델을 다듬는 방법(인간 피드백 기반 강화학습, 이하 RLHF)으로 조정하면 출력이 좁아졌고(Padmakumar와 He, Kirk 외), 글쓰기 제안은 인도 참가자를 서구식 문체로 끌었으며(Agarwal 외), 서로 다른 모델이 열린 질문에 놀랄 만큼 비슷한 답을 내놓았다.[^44][^45][^46] Jiang 연구진은 이를 Artificial Hivemind, 곧 서로 다른 모델이 한 무리처럼 같은 답을 내는 현상이라 불렀다.[^47] 주의할 점이 둘 있다. 과제 대부분이 짧은 글쓰기이고, Padmakumar와 He의 비교는 모델 한 쌍에 기댄다.[^44]
 
 <p class="tcap" id="tab4"><b>표 4</b> 동질화를 다룬 연구</p>
 
@@ -682,11 +690,11 @@ Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기
 <p class="src">자료: Liang 외, Nature Human Behaviour (2025), 최대 22%와 최대 9%, 2020~2024년. Kobak 외, Science Advances (2025), 2024년 PubMed 초록의 최소 13.5%. 방법과 자료가 다르다. 막대 길이는 25를 끝으로 한다.[^48][^49]</p>
 </figure>
 
-Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐는 반론을 피하려고 말을 살폈다. 개정판 기준으로 유튜브 학술 강연 약 36만 건과 팟캐스트 약 77만 회분에서, ChatGPT가 즐겨 쓰는 delve, comprehend, boast, swift, meticulous 같은 낱말이 출시 뒤 갑자기 늘었다. 모델과 글을 주고받는 사람들이 그 말투를 흡수하고 있는 듯하다.[^50]
+Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐는 반론을 피하려고 말을 살폈다. 개정판 기준으로 유튜브 학술 강연 약 36만 건과 팟캐스트 약 77만 회분에서, ChatGPT가 즐겨 쓰는 영어 낱말 delve('파고들다'), comprehend, boast, swift, meticulous 같은 낱말이 출시 뒤 갑자기 늘었다. 모델과 글을 주고받는 사람들이 그 말투를 흡수하고 있는 듯하다.[^50]
 
 ### 3. 모델이 모델을 먹일 때
 
-추천 시스템 연구에서도 이런 고리가 닫히는 방식이 확인된다. Chaney, Stewart, Engelhardt의 모의실험에서는 시스템이 자기 추천의 영향을 받은 사용자의 자료로 학습하자 사용자의 행동이 더 획일적으로 변했고 시스템의 쓸모는 늘지 않았다.[^51] Anderson 연구진이 분석한 Spotify 청취에서도 추천을 따라 듣는 쪽은 다양성이 낮았고, 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다.[^52] Bommasani 연구진은 공정성 벤치마크에서 학습 데이터를 공유하면 결과가 같아지는 정도가 꾸준히 커진다고 보고했다. 파운데이션 모델, 곧 여러 용도에 쓰려고 크게 학습한 범용 모델에서는 결과가 엇갈렸고, 공유 자체보다 모델을 어떻게 맞췄느냐가 더 크게 작용했다.[^53] Sourati 연구진은 의견 논문에서 모델이 지배적인 문체를 반영하고 강화하며, 모두가 같은 모델에 기댈수록 수렴이 커진다고 논증했다.[^54]
+이용자가 볼 만한 것을 골라 보여 주는 장치인 추천 시스템의 연구에서도 이런 고리가 닫히는 방식이 확인된다. Chaney, Stewart, Engelhardt의 모의실험에서는 시스템이 자기 추천의 영향을 받은 사용자의 자료로 학습하자 사용자의 행동이 더 획일적으로 변했고 시스템의 쓸모는 늘지 않았다.[^51] Anderson 연구진이 분석한 Spotify 청취에서도 추천을 따라 듣는 쪽은 다양성이 낮았고, 다양해진 사용자는 스스로 골라 듣는 쪽으로 옮겨 간 사람들이었다.[^52] Bommasani 연구진은 모델을 같은 문제로 견주는 시험인 공정성 벤치마크에서 학습 데이터를 공유하면 결과가 같아지는 정도가 꾸준히 커진다고 보고했다. 파운데이션 모델, 곧 여러 용도에 쓰려고 크게 학습한 범용 모델에서는 결과가 엇갈렸고, 공유 자체보다 모델을 어떻게 맞췄느냐가 더 크게 작용했다.[^53] Sourati 연구진은 의견 논문에서 모델이 지배적인 문체를 반영하고 강화하며, 모두가 같은 모델에 기댈수록 수렴이 커진다고 논증했다.[^54]
 
 고리의 극단은 Ⅱ-5에서 본 모델 붕괴다. 실제 속도는 사람이 쓴 자료가 얼마나 섞이는지에 달려 있다.
 
@@ -704,7 +712,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 1. 확산 모델의 계보
 
-확산 모델은 그림에 잡음을 단계적으로 섞었다가 그 과정을 거꾸로 되돌리며 새 그림을 만드는 방식이다. Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 더하고 그 역과정을 학습하는 방법을 제안했다.[^55] Song과 Ermon은 2019년에 여러 잡음 수준에서 데이터 분포의 기울기를 추정하는 별도의 계열을 내놓았다.[^56] Ho, Jain, Abbeel은 2020년에 잡음 제거 확산 확률 모델을 발표했다.[^57] Song 연구진은 2021년에 두 계열이 확률 미분방정식이라는 하나의 틀에 들어간다는 것을 보였다.[^58]
+확산 모델은 그림에 잡음을 단계적으로 섞었다가 그 과정을 거꾸로 되돌리며 새 그림을 만드는 방식이다. Sohl-Dickstein 연구진은 2015년에 이 방식의 원형을 제안했다.[^55] Song과 Ermon은 2019년에 같은 목표에 다른 길로 가는 계열을 내놓았고,[^56] Ho, Jain, Abbeel은 2020년에 이를 실용적인 이미지 생성 수준으로 끌어올렸다.[^57] Song 연구진은 2021년에 두 계열이 하나의 수학 틀로 합쳐진다는 것을 보였다.[^58]
 
 이어 텍스트-이미지 시스템이 잇따라 나왔다. Rombach 연구진의 잠재 확산 논문은 2021년 12월 20일 arXiv에 올라왔다.[^59] DALL·E 2의 사전 공개본이 2022년 4월 13일, Imagen의 사전 공개본이 2022년 5월 23일에 이어졌다. Stable Diffusion은 2022년 8월 22일 공개되었다(그림 5).[^60][^61]
 
