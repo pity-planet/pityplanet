@@ -53,3 +53,15 @@ body{overflow-x:clip}
 .shaft .sh-a .ascw pre{color:var(--fg)}
 .shaft .sh-a .ascw svg{stroke:var(--fg)}
 .shaft .sh-f{font-family:'MagPx',sans-serif;-webkit-font-smoothing:none}
+
+/* slow drift only: no flicker, no strobing, nothing faster than a few px per second */
+@media(prefers-reduced-motion:no-preference){
+.shaft .sh-a .ascw>pre,.shaft .sh-a .ascw>svg{animation:sh-drift 46s ease-in-out infinite alternate}
+.shaft .sh-n{animation:sh-float 11s ease-in-out infinite alternate}
+.shaft .sh-g{animation:sh-tag 24s ease-in-out infinite alternate}
+.shaft .sh-t{animation:sh-title 16s ease-in-out infinite alternate}
+}
+@keyframes sh-drift{from{translate:0 0}to{translate:-72px 6px}}
+@keyframes sh-float{from{translate:0 0}to{translate:0 -22px}}
+@keyframes sh-tag{from{translate:0 0}to{translate:14px 0}}
+@keyframes sh-title{from{translate:0 0}to{translate:-10px 0}}
