@@ -23,6 +23,8 @@ date: 2026-12-12
 === ko
 ## Ⅰ. 무엇을 세었나
 
+이 기록은 「온스테이지 이후의 인디 공연 유통」에 딸린 기사다. 그 글이 다룬 온스테이지의 운영 방식과 종료 사유는 되풀이하지 않고, 회차 수와 연표를 공개 자료로 다시 세어 보탠다.
+
 > [질문] 이 기록은 무엇을 어떤 기준으로 세었는가?
 
 온스테이지의 마지막 영상은 2023년 11월 16일에 올라간 페퍼톤스 편이다.[^1] 같은 날 서비스가 끝났고, 네이버문화재단(이하 재단)은 13년 동안 650여 팀을 소개했으며 영상은 2,700여 편이라고 밝혔다.[^2] 이 두 숫자는 보도마다 되풀이되지만 해마다 몇 회가 올라갔는지, 어느 해에 무엇이 새로 생겼는지를 한 장에 모은 표는 없었다. 이 기록은 공개된 자료로 그 표를 만들고자 한다.
@@ -245,6 +247,8 @@ date: 2026-12-12
 
 === en
 ## I. What Was Counted
+
+This record accompanies “Indie Live Distribution After Onstage.” It does not repeat how Onstage worked or why it ended, and adds a recount of episodes and a timeline from public material.
 
 > [Question] What does this record count, and by what standard?
 
