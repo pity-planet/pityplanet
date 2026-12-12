@@ -41,7 +41,7 @@ date: 2026-12-12
 <p class="src">자료: 시밀러웹 추정. 2026년 1월은 1월 7일 기준이고 7월은 2026년 7월 기준 일간 이용자다. 전 세계 iOS·안드로이드 앱 기준이며 웹은 포함하지 않았다. 막대 길이는 1억 5,000만 명을 끝으로 한다.[^2][^3]</p>
 </figure>
 
-엑스의 대안으로 주목받은 블루스카이(Bluesky)는 사정이 다르다. 시밀러웹 자료를 인용한 테크크런치(TechCrunch)에 따르면 블루스카이 모바일 앱의 분기 평균 월간 이용자는 2024년 4분기 약 2,210만 명에서 2026년 2분기 약 1,070만 명으로 절반 가까이 줄었다. 등록 계정은 공개 통계로 약 4,600만 개다.[^3] 가입한 사람과 지금 쓰는 사람 사이에 두 배 이상의 간격이 있다.
+트위터 안의 프로젝트로 출발한 소셜 서비스로 엑스의 대안으로 주목받은 블루스카이(Bluesky)는 사정이 다르다. 시밀러웹 자료를 인용한 테크크런치(TechCrunch)에 따르면 블루스카이 모바일 앱의 분기 평균 월간 이용자는 2024년 4분기 약 2,210만 명에서 2026년 2분기 약 1,070만 명으로 절반 가까이 줄었다. 등록 계정은 공개 통계로 약 4,600만 개다.[^3] 가입한 사람과 지금 쓰는 사람 사이에 두 배 이상의 간격이 있다.
 
 한국의 숫자는 또 다르다. 아이지에이웍스(IGAWorks)의 모바일인덱스로 2025년 1월과 11월을 견주면 스레드의 월간 이용자는 480만 명에서 587만 명으로 22.3% 늘었고, 엑스도 667만 명에서 719만 명으로 7.8% 늘었다.[^4] 세계 추정치와 한국 앱 통계는 기간이 달라서 곧바로 견줄 수 없다. 그래도 한국에서 엑스가 줄었다는 근거는 이 자료에 없다. 이 글이 한국의 이동을 따로 보려는 첫째 이유다.
 
@@ -552,7 +552,7 @@ After Twitter changed owners on October 27, 2022, more than a million sign-ups p
 <p class="src">Source: Similarweb estimates. January is as of January 7 and July is daily users in July 2026. Global iOS and Android apps only; the web is not included. The bars end at 150 million.[^2][^3]</p>
 </figure>
 
-Bluesky, the much-discussed alternative to X, tells a different story. According to TechCrunch, citing Similarweb, the quarterly average of monthly users of its mobile app fell by nearly half, from about 22.1 million in the fourth quarter of 2024 to about 10.7 million in the second quarter of 2026. Public statistics show about 46 million registered accounts.[^3] The gap between people who signed up and people who still use the service is more than twofold.
+Bluesky, a social service that began as a project inside Twitter and became a much-discussed alternative to X, tells a different story. According to TechCrunch, citing Similarweb, the quarterly average of monthly users of its mobile app fell by nearly half, from about 22.1 million in the fourth quarter of 2024 to about 10.7 million in the second quarter of 2026. Public statistics show about 46 million registered accounts.[^3] The gap between people who signed up and people who still use the service is more than twofold.
 
 Korean numbers differ again. IGAWorks' Mobile Index, comparing January and November 2025, shows Threads' monthly users rising 22.3% from 4.80 million to 5.87 million, and X rising 7.8% from 6.67 million to 7.19 million.[^4] The global estimates and the Korean app statistics cover different periods and cannot be set side by side. Still, nothing in this data shows X shrinking in Korea. That is the first reason this study looks at Korea separately.
 
