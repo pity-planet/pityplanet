@@ -94,16 +94,15 @@ def build_html(iss, pages):
         rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{esc(c["name"])}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
         toc.append(f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></div><ol class="tch">{rows}</ol></li>')
         short = esc(title).replace('"', '')
+        css_pages += f'''
+@page a{i}:left{{margin:24mm 27mm 26mm 21mm;@top-left{{content:".webwobble · {num}호";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+@page a{i}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+'''
         sect = ''
         for k, c in enumerate(chs, 1):
-            rh = (c['roman'] + '. ' if c['roman'] else '') + c['name']
-            rh = esc(rh).replace('"', '')
-            css_pages += f'''
-@page a{i}c{k}:left{{margin:24mm 27mm 26mm 21mm;@top-left{{content:".webwobble · {num}호 · {short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
-@page a{i}c{k}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{rh}";font:700 8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
-'''
             num_html = f'<span class="num">{c["roman"]}</span>' if c['roman'] else ''
-            sect += f'''<section class="abody" style="page:a{i}c{k}"><h2 class="ch{'' if c['roman'] else ' plain'}"><span class="cl">{c["label"]}</span>{num_html}<span class="cht">{esc(c["name"])}</span></h2>{c["html"]}</section>'''
+            sect += f'''<h2 class="ch{'' if c['roman'] else ' plain'}"><span class="cl">{c["label"]}</span>{num_html}<span class="cht">{esc(c["name"])}</span></h2>{c["html"]}'''
+        sect = f'<section class="abody" style="page:a{i}">{sect}</section>'
         exc = f.get('excerpt_ko', '')
         pull = f'<blockquote class="opull">{esc(exc)}</blockquote>' + (f'<p class="ocap">{esc(f.get("caption_ko", ""))}</p>' if f.get('caption_ko') else '') if exc else ''
         body.append(f'''
@@ -244,13 +243,14 @@ i{font-style:normal}
 .tg i{color:#000;font-weight:700}
 
 /* ---- body */
-.abody{break-before:page;break-after:page;columns:2;column-gap:9mm;column-fill:auto;orphans:2;widows:2}
+.abody{break-before:page;columns:2;column-gap:9mm;orphans:2;widows:2}
 .abody p{margin:0 0 .55em;text-align:justify;text-align-last:left;hyphens:manual}
 .abody p.kw{column-span:all;font:8.25pt/1.7 Px;margin:0 0 5mm;border-bottom:.6pt solid #000;padding-bottom:3mm}
 .abody p.kw span{font-weight:700;margin-right:3mm}
-.abody h2.ch{column-span:all;position:relative;display:flex;align-items:center;gap:7mm;margin:0 0 9mm;padding:0;background:#000;color:#F7F3EA;min-height:36mm;break-after:avoid;break-inside:avoid}
+.abody h2.ch:first-child{margin-top:0}
+.abody h2.ch{column-span:all;position:relative;display:flex;align-items:center;gap:7mm;margin:10mm 0 6mm;padding:0;background:#000;color:#F7F3EA;min-height:30mm;break-inside:avoid}
 .ch .cl{position:absolute;left:5mm;top:3.2mm;font:700 8.25pt/1 Px;letter-spacing:.06em}
-.ch .num{flex:none;width:36mm;text-align:center;font:700 56pt/1 Px;padding:8mm 0 3mm;border-right:1.4pt solid #F7F3EA}
+.ch .num{flex:none;width:32mm;text-align:center;font:700 48pt/1 Px;padding:7mm 0 2.5mm;border-right:1.4pt solid #F7F3EA}
 .ch .cht{font:700 24pt/1.25 Px;padding:6mm 6mm 3mm 0;text-wrap:balance}
 .ch.plain .cht{padding-left:6mm}
 .abody h3{font:700 10.4pt/1.45 Px;margin:1.5em 0 .55em;padding-top:1.8mm;border-top:.7pt solid #000;break-after:avoid;break-inside:avoid;page-break-after:avoid}
