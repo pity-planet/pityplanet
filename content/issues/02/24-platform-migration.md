@@ -205,7 +205,7 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 <figure class="plate" id="ph1">
 <img src="img/24-twitter-app.jpg" data-print="photo/issue01/print/24-twitter-app_print_gray.jpg" alt="카페 탁자 위에서 한 손으로 든 스마트폰에 트위터 시작 화면이 떠 있다" loading="lazy">
 <figcaption><b>사진 1</b> 스마트폰의 트위터 앱 시작 화면. 2016년 3월.</figcaption>
-<p class="src">사진: freestocks.org, 2016년 3월 7일. 출처: Flickr, 사진 번호 25314591330. CC0.</p>
+<p class="src">사진: freestocks.org, 2016년 3월 7일. 출처: Flickr 사진 번호 25314591330, 위키미디어 커먼즈 ‘Welcome to Twitter (25314591330).jpg’. CC0.</p>
 </figure>
 
 서비스마다 집계 기관과 기준이 달라서 표 2는 숫자를 한 줄로 세우지 않고 서비스별로 가장 최근 값을 적었다.
@@ -730,7 +730,7 @@ How much of the migration set off this way remains as of December 2026, and wher
 <figure class="plate" id="ph1">
 <img src="img/24-twitter-app.jpg" data-print="photo/issue01/print/24-twitter-app_print_gray.jpg" alt="A hand holding a smartphone over a café table, showing the Twitter start screen" loading="lazy">
 <figcaption><b>Photo 1</b> The start screen of the Twitter app on a smartphone, March 2016.</figcaption>
-<p class="src">Photo: freestocks.org, 7 March 2016. Source: Flickr photo 25314591330. CC0.</p>
+<p class="src">Photo: freestocks.org, 7 March 2016. Source: Flickr photo 25314591330, Wikimedia Commons “Welcome to Twitter (25314591330).jpg”. CC0.</p>
 </figure>
 
 Services are counted by different bodies on different bases, so Table 2 does not rank the numbers on one line and gives each service's most recent figure.
