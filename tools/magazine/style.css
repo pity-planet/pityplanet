@@ -339,3 +339,22 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF3D00;outline-offset:3p
 .art-text p{text-align:justify;text-justify:inter-character;text-align-last:left;hyphens:none}
 html[lang=ko] .art-text p{word-break:break-all;line-break:strict;overflow-wrap:anywhere}
 .art-text blockquote p,.art-text td p{text-align:left}
+
+/* text size control */
+.fsz{display:flex;align-items:baseline;gap:6px;margin:0 0 28px;padding-bottom:10px;border-bottom:1px solid var(--k);font-family:'MagPx','MagKR',sans-serif}
+.fsz .fl{font-size:11px;color:#4a4944;margin-right:auto}
+.fsz button{font:inherit;line-height:1;background:none;border:1px solid transparent;color:#0B0B0B;padding:4px 8px;cursor:pointer;min-width:34px;min-height:34px}
+.fsz button:nth-of-type(1){font-size:12px}.fsz button:nth-of-type(2){font-size:16px}.fsz button:nth-of-type(3){font-size:22px}
+.fsz button[aria-pressed=true]{background:#0B0B0B;color:#F7F3EA}
+.fsz button:hover{border-color:#0B0B0B}
+html[data-fs=s][lang=ko] .art-text{font-size:16px}
+html[data-fs=l][lang=ko] .art-text{font-size:21px}
+html[data-fs=s][lang=en] .art-text{font-size:17px}
+html[data-fs=l][lang=en] .art-text{font-size:22px}
+@media(max-width:760px){
+ html[data-fs=s][lang=ko] .art-text{font-size:15.5px}
+ html[data-fs=l][lang=ko] .art-text{font-size:20px}
+ html[data-fs=s][lang=en] .art-text{font-size:16px}
+ html[data-fs=l][lang=en] .art-text{font-size:21px}
+}
+@media print{.fsz{display:none}}

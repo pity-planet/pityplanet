@@ -258,7 +258,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
     og = og or 'mag/img/og.png'
     ogm = f'<meta property="og:image" content="{SITE}{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{og}"><meta name="twitter:title" content="{esc(t)}"><meta name="twitter:description" content="{esc(d_en)}">'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<script>document.documentElement.className='js';(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
+<script>document.documentElement.className='js';try{{var _f=localStorage.getItem('ww_fs');if(_f==='s'||_f==='l')document.documentElement.setAttribute('data-fs',_f)}}catch(e){{}};(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
@@ -450,7 +450,7 @@ def page_article(issue, i, B='../../../'):
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i)}</div></header>{cover}
-<div class="in art-body"><div class="art-text"><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
+<div class="in art-body"><div class="art-text"><div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 
