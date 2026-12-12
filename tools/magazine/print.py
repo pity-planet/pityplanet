@@ -435,6 +435,10 @@ i{font-style:normal}
 sup.fn{font:700 6.4pt/0 Px;vertical-align:super;color:#FF3D00}
 sup.fn a{color:#FF3D00;text-decoration:none}
 sup.fn+sup.fn:before{content:','}
+figure.video{break-inside:avoid;margin:3mm 0 4mm;padding:2mm 0;border-top:1.4pt solid #000;border-bottom:.5pt solid #000}
+figure.video .vbox{display:none}
+figure.video figcaption{font:8.4pt/1.6 Mj;overflow-wrap:anywhere}
+figure.video figcaption b{font:700 8.25pt Px;margin-right:2mm}
 aside.term{break-inside:avoid;margin:3mm 0 4mm;padding:2mm 0 2.4mm;border-top:1.4pt solid #000;border-bottom:.5pt solid #000;font:8.4pt/1.6 Mj}
 aside.term b{display:block;font:700 8.25pt Px;margin-bottom:1mm}
 
