@@ -2,7 +2,7 @@
 title_en: Pages That Disappear, and Who Keeps Them
 title_ko: 사라지는 웹 페이지와 그것을 보관하는 곳
 dek_en: Four in ten pages from 2013 no longer open. The copies that remain sit with a few libraries and one nonprofit, and the nonprofit has been in court.
-dek_ko: 2013년 웹 페이지 열에 넷은 이제 열리지 않는다. 남은 사본은 도서관 몇 곳과 비영리 단체 하나가 맡고 있고, 그 단체는 법정에 섰다.
+dek_ko: 열리지 않는 페이지 38%. 사본을 맡은 곳은 도서관 몇 곳과 비영리 단체 하나이고, 그 단체는 재판을 받았다.
 cover_en: Pages from 2013 that no longer open, 38%
 cover_ko: 2013년 웹 페이지의 38%가 열리지 않는다
 tag_en: Note
