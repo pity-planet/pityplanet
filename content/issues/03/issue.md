@@ -1,6 +1,8 @@
 ---
 title_en: Issue 03
 title_ko: 3호
+name_ko: 행정통합과 문패; 법이 이름을 바꿔도 대문에 그대로 걸린 이름
+name_en: Administrative Merger and the Nameplate; The Name Still Hanging on the Gate After the Law Changed It
 theme_en: Names and Institutions
 theme_ko: 이름과 제도
 date: 2027.01

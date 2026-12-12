@@ -1,6 +1,8 @@
 ---
 title_en: Issue 02
 title_ko: 2호
+name_ko: 서비스 종료와 안부; 문 닫은 곳에 남은 사람들이 서로 묻는 말
+name_en: Service Shutdowns and Check-Ins; What People Left at a Closed Place Ask Each Other
 theme_en: After the Window Closed
 theme_ko: 창구가 닫힌 뒤
 date: 2026.12
