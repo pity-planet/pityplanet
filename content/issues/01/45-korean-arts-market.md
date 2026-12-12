@@ -472,7 +472,7 @@ date: 2026-12-12
 
 변화의 방향이 눈에 띈다. 티켓 판매 수입은 3.2% 늘었는데 대관 수입은 35.4%, 공연 외 사업 수입은 50.0% 늘었고 작품 판매와 출연료는 3.5%, 기타 공연 사업은 27.2% 줄었다. 공연장과 단체가 공연이 아닌 쪽에서 버는 수입이 빠르게 커지고 있다. 이 조사는 온라인으로 2025년 8월 11일부터 10월 2일까지 진행되었고 표본오차는 공연장 ±6.0%포인트, 단체 ±3.5%포인트다. 공연장과 단체의 규모별 차이는 보도에 없다.
 
-한국문화관광연구원이 예술기업 24명을 면담하고 65개 사를 설문한 연구는 이 수입 구조의 바탕을 보여 준다.[^38] 응답한 예술기업은 대부분 직원이 10명 미만이고, 연구진은 코로나19 이후 현장 관객이 이전 수준으로 회복되지 못한 데다 인구 감소로 수도권 밖의 공연 수요가 줄고 있다고 적는다. 표본이 작아 전체 공연단체로 일반화할 수는 없다. 그래도 티켓 밖의 수입이 빠르게 커지는 현상이 작은 단체가 관객만으로 버티기 어려운 구조와 맞물려 있다는 해석에 근거를 준다.
+한국문화관광연구원이 예술기업 24명을 면담하고 65개 사를 설문한 연구는 이 수입 구조의 바탕을 보여 준다.[^38] 응답한 65개 사 가운데 55개 사(84.6%)가 직원 10명 미만이고(102쪽), 연구진은 코로나19 이후 현장 관객이 이전 수준으로 회복되지 못한 데다 인구 감소로 수도권 밖의 공연 수요가 줄고 있다고 적는다(123쪽). 표본이 작아 전체 공연단체로 일반화할 수는 없다. 그래도 티켓 밖의 수입이 빠르게 커지는 현상이 작은 단체가 관객만으로 버티기 어려운 구조와 맞물려 있다는 해석에 근거를 준다.
 
 ### 3. 기업의 미술·전시 지원이 27.7% 줄었다
 
@@ -639,7 +639,7 @@ date: 2026-12-12
 35. 문화체육관광부. 「예술인 활동 3년 전보다 소득과 계약체결률 모두 증가」(2024 예술인 실태조사 결과 보도자료). 2025.3.6. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21689
 36. 경향신문. 「소수가 소득 독점하는 연예계 '슈퍼스타경제학' 갈수록 심화」. 2017.10.17.
 37. 아시아경제. "Performing Arts Market Size Reaches 1.5259 Trillion Won in 2024, Up 7.3% from 2023"(2025 공연예술 실태조사 보도). 2025.12.29. https://view.asiae.co.kr/en/article/2025122911094705401
-38. 한국문화관광연구원. 『예술의 가치와 영향 2: 예술기업을 중심으로』. 정책연구 2024-06. 2024. https://www.kcti.re.kr
+38. 한국문화관광연구원. 『예술의 가치와 영향 2: 예술기업을 중심으로』. 정책연구 2024-06. 2024. https://doi.org/10.16937/kcti.rep.2024.e16
 39. 미국 주예술기관협의회(NASAA) Pam Breaux. *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
 40. HM Government(영국 정부). "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
 41. 장훈·노영순. 『지역 문화통계체계 구축방안 연구』. 한국문화관광연구원 정책연구 2022-03. 2022. https://www.kcti.re.kr
@@ -1078,7 +1078,7 @@ The 2025 Performing Arts Survey put the performing-arts market of 2024 at 1.5259
 
 The direction of change stands out. Ticket income rose 3.2%, but rental income rose 35.4% and non-performance business 50.0%, while sales of works and fees fell 3.5% and other performance business fell 27.2%. Venues and organisations are earning fast-growing income from things other than performance. The survey was run online from August 11 to October 2, 2025, with sampling error of ±6.0 points for venues and ±3.5 for organisations. The press report has no breakdown by size.
 
-A study by the Korea Culture and Tourism Institute, based on interviews with 24 arts entrepreneurs and a survey of 65 firms, shows the ground under this income structure.[^38] Most of the arts firms that responded have fewer than ten employees, and the authors write that live audiences have not returned to their earlier level since COVID-19 while population decline is reducing demand for performance outside the capital area. The sample is small and cannot be generalised to all performing organisations. It does support the reading that the fast growth of income from outside ticket sales is tied to a structure in which small organisations cannot live on audiences alone.
+A study by the Korea Culture and Tourism Institute, based on interviews with 24 arts entrepreneurs and a survey of 65 firms, shows the ground under this income structure.[^38] Of the 65 firms that responded, 55 (84.6%) have fewer than ten employees (p. 102), and the authors write that live audiences have not returned to their earlier level since COVID-19 while population decline is reducing demand for performance outside the capital area (p. 123). The sample is small and cannot be generalised to all performing organisations. It does support the reading that the fast growth of income from outside ticket sales is tied to a structure in which small organisations cannot live on audiences alone.
 
 ### 3. Corporate support for art and exhibitions fell 27.7%
 
@@ -1241,7 +1241,7 @@ The study has limits. Statistics with different definitions were read side by si
 35. MCST. "Artists' income and contract rates both up from three years ago" (press release on the 2024 Survey of Artists). 2025.3.6. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21689
 36. Kyunghyang Shinmun. "Superstar economics deepens in entertainment as a few take the income". 2017.10.17.
 37. Asia Business Daily. "Performing Arts Market Size Reaches 1.5259 Trillion Won in 2024, Up 7.3% from 2023" (report on the 2025 Performing Arts Survey). 2025.12.29. https://view.asiae.co.kr/en/article/2025122911094705401
-38. Korea Culture and Tourism Institute. The Value and Impact of Arts 2: Focusing on Arts Companies. Policy Research 2024-06. 2024. https://www.kcti.re.kr
+38. Korea Culture and Tourism Institute. The Value and Impact of Arts 2: Focusing on Arts Companies. Policy Research 2024-06. 2024. https://doi.org/10.16937/kcti.rep.2024.e16
 39. NASAA (Pam Breaux). *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
 40. HM Government. "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
 41. Jang Hoon and Roh Young-soon. A Study on the Establishment of a Regional Cultural Statistics System. Korea Culture and Tourism Institute, Policy Research 2022-03. 2022. https://www.kcti.re.kr
