@@ -2,7 +2,7 @@
 title_en: How Communities Move
 title_ko: 커뮤니티는 어떻게 이사하는가
 dek_en: From Twitter to Mastodon, from X to Threads, from V LIVE to Weverse. A study of the routes people have taken since 2022, drawn from migration research and Korean data.
-dek_ko: 트위터에서 마스토돈으로, 엑스에서 스레드로, 브이라이브에서 위버스로. 2022년 이후 사람들이 옮겨 간 길을 이동 연구와 한국 자료로 따진다.
+dek_ko: 트위터에서 마스토돈으로, 엑스에서 스레드로, 브이라이브에서 위버스로 사람들이 옮겨 간 길을, 2022년 이후의 이동 연구와 한국 자료로 따진다.
 cover_en: Bluesky users, 22.1 million to 10.7 million
 cover_ko: 블루스카이 이용자 2,210만에서 1,070만으로
 tag_en: Research

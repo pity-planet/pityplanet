@@ -2,9 +2,9 @@
 title_en: How Short Video and Memes Spread and Fade
 title_ko: 숏폼과 밈은 어떻게 퍼지고 사라지는가
 dek_en: The feed, the habit of imitation, the jump to music, and where AI video and regulation stand at the end of 2026
-dek_ko: 추천 피드와 모방의 구조, 음원으로의 전이, 2026년 말의 AI 영상과 규제
+dek_ko: 추천 피드가 모방을 퍼뜨리는 구조, 숏폼 유행이 음원으로 옮겨 가는 과정, 2026년 말의 AI 영상과 규제를 따진다.
 cover_en: YouTube Shorts leads Korean short-form use at 93.4%
-cover_ko: 숏폼 이용 플랫폼 1위 유튜브 쇼츠 93.4%
+cover_ko: 숏폼 이용 플랫폼 1위는 유튜브 쇼츠로, 93.4%다
 tag_en: Research
 tag_ko: 연구
 section: 연구

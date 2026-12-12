@@ -4,7 +4,7 @@ title_ko: 온스테이지 이후의 인디 공연 유통
 dek_en: A window that presented one act a week for thirteen years closed. Who took over its work?
 dek_ko: 13년 동안 매주 한 팀을 소개하던 창구가 닫힌 뒤, 그 일을 누가 나눠 맡았는가
 cover_en: Share who saw indie shows, 27.5% to 15.4%
-cover_ko: 인디 공연을 본 비율 27.5%에서 15.4%로
+cover_ko: 인디 공연을 본 비율이 27.5%에서 15.4%로 줄었다
 tag_en: Research
 tag_ko: 연구
 section: 연구

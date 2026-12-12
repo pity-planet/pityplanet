@@ -2,7 +2,7 @@
 title_en: Whose Share Is the Subscription Fee?
 title_ko: 구독료는 누구 몫인가
 dek_en: Reading streaming payout models. Pro-rata, user-centric, artist-centric. How three ways of dividing the same subscription fee treat a small act, and what Korea has actually adopted.
-dek_ko: 스트리밍 정산 방식 읽기. 비례배분, 이용자 중심, 아티스트 중심. 같은 구독료를 나누는 세 가지 방식이 작은 음악가에게 어떻게 다르게 닿는지, 한국에서는 무엇이 실제로 도입되었는지 따져 본다.
+dek_ko: 같은 구독료를 나누는 세 가지 방식, 곧 비례배분과 이용자 중심과 아티스트 중심이 작은 음악가에게 어떻게 다르게 닿는지, 한국에서는 무엇이 실제로 도입되었는지 따져 본다.
 cover_en: 6,565 won against 257 won, same two listeners
 cover_ko: 같은 두 사람, 6,565원과 257원
 tag_en: Note
