@@ -193,7 +193,7 @@ Whether the two layers really separate is not yet visible. Acerbi and Stubbersfi
 
 ### 1. Tools change how people write
 
-Doshi and Hauser ran an online experiment in which 293 writers wrote short stories and 600 evaluators rated them. Writers were assigned to no AI idea, one AI idea, or up to five. With one idea, novelty rose 5.4% and usefulness 3.7% against writers without AI. With up to five, novelty rose 8.1% and usefulness 9.0% (Figure 3). The stories also grew more similar to the AI ideas and to the average of the other stories in the same condition. The authors called it a social dilemma. Each writer gains, and the range of new content across writers narrows.
+Doshi and Hauser ran an online experiment in which 293 writers wrote short stories and 600 evaluators rated them. Writers were assigned to no AI idea, one AI idea, or up to five. Against writers without AI, one idea raised novelty by 5.4% and usefulness by 3.7%, and up to five ideas raised them by 8.1% and 9.0% (Figure 3). Yet the stories also grew more similar to the AI ideas and to the average of the other stories in the same condition. The authors called it a social dilemma. Each writer gains, and the range of new content across writers narrows.
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Rise in story ratings with AI ideas, against writers without AI (%)</figcaption>
@@ -206,7 +206,7 @@ Doshi and Hauser ran an online experiment in which 293 writers wrote short stori
 <p class="src">Source: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). Bars end at 10. Ratings by 600 evaluators of 293 stories.</p>
 </figure>
 
-Other studies add detail. Padmakumar and He had people write argumentative essays with GPT-3, with InstructGPT or with no model. Diversity dropped with InstructGPT, which was tuned on human feedback, and not with GPT-3. The loss came from the text the model contributed. Kirk and colleagues found that tuning with human feedback improved generalization to new inputs and substantially reduced output diversity compared with simpler tuning. Agarwal, Naaman and Vashistha had 118 people from India and the United States write with and without AI suggestions. The suggestions raised efficiency more for Americans and led Indian participants to adopt Western styles. Jiang and colleagues built Infinity-Chat from 26,000 open-ended queries and 31,250 human annotations. One model repeated itself across similar prompts, and different models gave strikingly similar answers. They called this the Artificial Hivemind.
+Other studies in Table 4 point the same way, though they test different things. Tuning a model on human feedback narrowed output in two of them (Padmakumar and He; Kirk et al.), writing suggestions pulled Indian participants toward Western style (Agarwal et al.), and different models gave strikingly similar answers to open questions, a result Jiang and colleagues called the Artificial Hivemind. Two cautions apply. Most of the tasks are short writing tasks, and the Padmakumar and He comparison uses a single pair of models.
 
 <p class="tcap" id="tab4"><b>Table 4</b> Studies of homogenization</p>
 
@@ -573,7 +573,7 @@ AI를 집단무의식이라 부를 때 생기는 착각은 둘째 겹을 첫째 
 
 ### 1. 도구가 쓰는 방식을 바꾼다
 
-Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기를 쓰고 평가자 600명이 평가했다. 작가는 AI 아이디어를 받지 않는 조건, 한 개 받는 조건, 최대 다섯 개 받는 조건에 배정되었다. 한 개를 받은 조건에서는 AI 없이 쓴 이야기보다 새로움이 5.4%, 유용성이 3.7% 올랐다. 다섯 개까지 받은 조건에서는 새로움이 8.1%, 유용성이 9.0% 올랐다(그림 3). 이야기는 AI 아이디어와, 같은 조건의 다른 이야기들의 평균과 더 비슷해졌다. 저자들은 이를 사회적 딜레마라고 불렀다. 작가 각자는 이득을 보는데 작가들 사이의 새로운 내용의 폭은 좁아진다.
+Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기를 쓰고 평가자 600명이 평가했다. 작가는 AI 아이디어를 받지 않는 조건, 한 개 받는 조건, 최대 다섯 개 받는 조건에 배정되었다. AI 없이 쓴 이야기와 견주면 한 개를 받은 조건은 새로움이 5.4%, 유용성이 3.7% 올랐고, 다섯 개까지 받은 조건은 새로움이 8.1%, 유용성이 9.0% 올랐다(그림 3). 그런데 이야기는 AI 아이디어와, 같은 조건의 다른 이야기들과 더 비슷해졌다. 저자들은 이를 사회적 딜레마라고 불렀다. 작가 각자는 이득을 보는데 작가들 사이의 새로운 내용의 폭은 좁아진다.
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> AI 아이디어를 받은 이야기의 평가 상승폭, AI 없는 조건 대비 (%)</figcaption>
@@ -586,7 +586,7 @@ Doshi와 Hauser는 온라인 실험을 했다. 작가 293명이 짧은 이야기
 <p class="src">자료: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). 막대 길이는 10을 끝으로 한다. 평가자 600명이 이야기 293편을 평가했다.</p>
 </figure>
 
-다른 연구들이 세부를 더한다. Padmakumar와 He는 참가자에게 GPT-3, InstructGPT, 또는 모델 없이 논증 에세이를 쓰게 했다. 사람의 피드백으로 조정한 InstructGPT와 쓸 때 다양성이 줄었고 GPT-3와 쓸 때는 줄지 않았다. 줄어든 부분은 모델이 보탠 글에서 나왔다. Kirk 연구진은 사람의 피드백으로 조정하면 처음 보는 입력에 더 잘 대응하지만 출력의 다양성은 더 단순한 조정보다 크게 줄어든다는 것을 보였다. Agarwal, Naaman, Vashistha는 인도와 미국의 참가자 118명에게 AI 제안이 있을 때와 없을 때 글을 쓰게 했다. 제안은 미국인에게 효율 이득을 더 크게 주었고, 인도 참가자가 서구식 문체를 따르게 했다. Jiang 연구진은 열린 질의 2만 6천 개와 사람의 주석 3만 1,250개로 Infinity-Chat을 만들었다. 한 모델은 비슷한 요청에 같은 답을 되풀이했고, 서로 다른 모델은 놀랄 만큼 비슷한 답을 내놓았다. 이를 Artificial Hivemind라 불렀다.
+표 4에 모은 다른 연구들도 같은 방향을 가리키지만 시험한 것은 서로 다르다. 사람 피드백으로 모델을 조정하면 출력이 좁아졌고(Padmakumar와 He, Kirk 외), 글쓰기 제안은 인도 참가자를 서구식 문체로 끌었으며(Agarwal 외), 서로 다른 모델이 열린 질문에 놀랄 만큼 비슷한 답을 내놓았다. Jiang 연구진은 이를 Artificial Hivemind라 불렀다. 주의할 점이 둘 있다. 과제 대부분이 짧은 글쓰기이고, Padmakumar와 He의 비교는 모델 한 쌍에 기댄다.
 
 <p class="tcap" id="tab4"><b>표 4</b> 동질화를 다룬 연구</p>
 
