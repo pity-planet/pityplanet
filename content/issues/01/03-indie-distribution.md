@@ -1,8 +1,8 @@
 ---
 title_en: Indie Live Distribution After Onstage
 title_ko: 온스테이지 이후의 인디 공연 유통
-dek_en: A study of the jobs Onstage held, the gap left after it closed, and who fills it
-dek_ko: 온스테이지가 맡던 기능과 종료 뒤 공백, 이를 채우는 곳에 관한 연구
+dek_en: A window that presented one act a week for thirteen years closed. Who took over its work?
+dek_ko: 13년 동안 매주 한 팀을 소개하던 창구가 닫힌 뒤, 그 일을 누가 나눠 맡았는가
 cover_en: Indie show attendance, 27.5% to 15.4%
 cover_ko: 인디 공연 관람 27.5%에서 15.4%로
 tag_en: Research
