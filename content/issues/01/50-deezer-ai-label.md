@@ -2,7 +2,7 @@
 title_en: Reading Deezer's AI Label
 title_ko: [확인] AI 곡 표시, 정확히 뭘 알려 주나
 dek_en: What a tag on a song tells listeners, and what it leaves out.
-dek_ko: 라벨이 붙으면 추천에서 빠진다. 거기까지가 정해진 일이다.
+dek_ko: 디저는 AI 생성 표시가 붙은 곡을 추천에서 제외하고 2026년 10월에는 검색에서 숨기는 스위치를 예고했는데, 이 표시가 무엇을 정하고 무엇을 정하지 않는지 공개 문서로 따진다.
 cover_en: 90,000 tracks a day, 1 to 3% of streams
 cover_ko: 하루 9만 곡, 재생의 1~3%
 tag_en: Note

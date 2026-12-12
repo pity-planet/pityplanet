@@ -2,7 +2,7 @@
 title_en: How Short Video and Memes Spread and Fade
 title_ko: [분석] 그 밈, 어디서 와서 어디로 갔나
 dek_en: The feed, the habit of imitation, the jump to music, and where AI video and regulation stand at the end of 2026.
-dek_ko: 추천, 모방, 재가공, 음원. 쇼츠 이용률 93.4%의 나라에서 유행이 도는 길.
+dek_ko: 숏폼 이용 플랫폼 1위인 유튜브 쇼츠(93.4%)의 피드에서 밈이 추천과 모방과 재가공을 거쳐 음원으로 옮겨 가는 과정을 따진다.
 cover_en: YouTube Shorts leads Korean short-form use at 93.4%
 cover_ko: 숏폼 이용 플랫폼 1위는 유튜브 쇼츠로, 93.4%다
 tag_en: Research

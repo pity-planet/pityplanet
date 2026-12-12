@@ -2,7 +2,7 @@
 title_en: Personal Sites Open Again
 title_ko: [근황] 홈페이지 다시 만드는 사람들
 dek_en: The number of sites Neocities reports grew from 43,500 in 2015 to more than 1.5 million in January 2026. Who is building them, what pushed them there, and why finding them is the harder part.
-dek_ko: 4만 3,500곳에서 150만 곳. 네오시티즈 11년.
+dek_ko: 네오시티즈의 사이트 수는 2015년 4월 약 4만 3,500곳에서 2026년 1월 150만 곳을 넘었다.
 cover_en: Neocities sites, January 2026: 1,500,000+
 cover_ko: 네오시티즈 사이트가 2026년 1월 150만 곳을 넘었다
 tag_en: Note
