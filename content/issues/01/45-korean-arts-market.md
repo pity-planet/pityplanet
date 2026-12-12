@@ -85,6 +85,12 @@ date: 2026-12-12
 
 > [질문] 2025년 공연 판매액 18.8% 증가는 무엇이 만들었고, 2026년에는 왜 방향이 두 번 바뀌었는가?
 
+<figure class="plate" id="ph1">
+<img src="img/45-sac.jpg" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="서울 예술의전당 오페라하우스 외관" loading="lazy">
+<figcaption><b>사진 1</b> 서울 예술의전당. 2011년 7월.</figcaption>
+<p class="src">사진: Jirka Matousek, 2011년 7월 7일. 출처: Flickr, 사진 번호 8405546773. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1024×683이라 인쇄 때는 작게 싣는다.</p>
+</figure>
+
 ### 1. 판매액 1조 7,326억 원은 예매수와 단가가 함께 올렸다
 
 2025년 한국 공연 시장은 23,608건의 공연이 136,579회 열리고 2,478만 매가 예매되어 1조 7,326억 원의 티켓 판매액이 생겼다. 표 1은 2021년 이후의 흐름이다. 2022년부터 2025년까지 판매액은 연평균 19.0% 늘었다(필자 계산). 2021년 4,000억 원에서 4.3배가 되었다.
@@ -702,6 +708,12 @@ With that frame in hand, the first thing to check is the size of the whole marke
 ## Ⅲ. The performance market
 
 > [Question] What produced the 18.8% rise in 2025 performance sales, and why did the direction change twice in 2026?
+
+<figure class="plate" id="ph1">
+<img src="img/45-sac.jpg" data-print="photo/issue01/print/45-sac_print_gray.jpg" alt="Exterior of the Seoul Arts Center opera house" loading="lazy">
+<figcaption><b>Photo 1</b> The Seoul Arts Center, July 2011.</figcaption>
+<p class="src">Photo: Jirka Matousek, 7 July 2011. Source: Flickr photo 8405546773. CC BY 2.0. The print edition is converted to black and white; the source is 1024×683, so it should run small in print.</p>
+</figure>
 
 ### 1. Sales of 1.7326 trillion won came from more tickets and higher prices
 

@@ -309,6 +309,12 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 
 > [질문] 청년의 정치적 유보를 누가, 어떤 언어와 조직으로 채우는가?
 
+<figure class="plate" id="ph1">
+<img src="img/15-assembly.jpg" data-print="photo/issue01/print/15-assembly_print_gray.jpg" alt="서울 여의도 국회의사당의 돔 지붕 건물 전경" loading="lazy">
+<figcaption><b>사진 1</b> 서울 여의도의 국회의사당. 2014년 4월.</figcaption>
+<p class="src">사진: Jean & Nathalie, 2014년 4월 6일. 출처: Flickr, 사진 번호 30289065554. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1023×768이라 인쇄 때는 작게 싣는다.</p>
+</figure>
+
 앞의 두 장은 청년층 안쪽의 태도와 행태를 다루었다. 이 장은 시선을 바깥으로 돌려, 그 태도를 받아 안은 정당과 시민사회, 동원 네트워크가 어떤 모습이었는지 본다. 특정 정당은 평가하지 않고 연구에서 확인된 범위에서 정치의 작동 방식과 청년의 정치 경험이 어긋난 지점을 짚는다.
 
 ### 1. 대표되지 않는다는 경험
@@ -730,6 +736,12 @@ Three hypotheses come out of this classification. First, users with low interest
 ## V. Political Failure and the Structure of Mobilization
 
 > [Question] Who fills young people's political postponement, and with what language and organization?
+
+<figure class="plate" id="ph1">
+<img src="img/15-assembly.jpg" data-print="photo/issue01/print/15-assembly_print_gray.jpg" alt="The domed National Assembly building in Yeouido, Seoul" loading="lazy">
+<figcaption><b>Photo 1</b> The National Assembly building in Yeouido, Seoul, April 2014.</figcaption>
+<p class="src">Photo: Jean & Nathalie, 6 April 2014. Source: Flickr photo 30289065554. CC BY 2.0. The print edition is converted to black and white; the source is 1023×768, so it should run small in print.</p>
+</figure>
 
 The two preceding chapters dealt with attitudes and behavior inside the youth population. This chapter turns outward to see what parties, civil society and mobilizing networks did with those attitudes. The aim is not to grade a particular party. It is to mark, within what research has confirmed, where the way politics works and young people's political experience failed to meet.
 
