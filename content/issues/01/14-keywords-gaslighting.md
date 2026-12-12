@@ -85,6 +85,8 @@ date: 2026-12-12
 | 사회학 | 불평등한 관계에서 상대를 '비현실적' 환경에 놓음 | 스위트 2019 | 면접 |
 | 형사 | 심리적 지배가 범죄 행위를 지시하는 경우의 인과 | 2023도6086 등 | 판결 |
 
+다섯 가지 용법은 서로 다른 것을 재면서도 한 가지를 공통으로 남긴다. 피해자가 자기 지각과 판단을 믿는 힘이 약해진다는 점이다. 그렇다면 이 약화는 어떤 심리적 작동으로 설명되며, 그 설명은 어떤 증거 위에 서 있는가. 다음 장은 이 물음에서 시작한다.
+
 ## Ⅲ. 심리적 작동은 무엇인가
 
 > [질문] 앞 장의 정의에서 공통으로 남는 것은 자기 지각과 판단을 믿는 힘이 약해지는 과정이다. 이 과정은 어떤 심리적 작동으로 설명되며, 설명의 증거는 어디까지인가?
@@ -232,6 +234,8 @@ date: 2026-12-12
 
 한국의 온라인 담론에서는 가스라이팅이라는 말과 함께 관계를 끊는 말이 같은 무리로 쓰인다. 해로운 관계에서 벗어나라는 조언은 피해자에게 실제로 필요한 때가 있다. 문제는 조언이 일반화될 때 생긴다. 모든 불편한 관계가 끊어야 할 관계처럼 보이게 되면, 갈등을 조정하는 대화는 시도되기도 전에 판정으로 넘어간다. 이는 사회학의 틀로 보면 관계의 책임을 개인이 감당하는 방식의 하나이며, 앞 글에서 다룬 유형 언어가 사람을 분류해 관계를 줄이는 방식과 같은 방향을 가리킨다. 다만 이 연결은 이 글의 해석이고, 한국의 관계 단절 경향을 직접 측정한 자료가 있어야 확인된다.
 
+보도와 법정에서 이 말은 사건을 설명하는 틀이 되었다. 그러나 사건이 되지 못한 채 일상에 머무는 피해가 훨씬 많을 것이고, 그 피해를 겪은 사람에게 이 말이 어떤 역할을 하는지는 보도 분석만으로는 보이지 않는다. 다음 장은 정부 조사를 통해 법정과 보도의 바깥을 본다.
+
 ## Ⅴ. 사람들은 이 말을 어디에 쓰는가
 
 > [질문] 법정과 보도의 바깥, 곧 피해를 겪는 사람의 일상에서 이 말은 어떤 역할을 하는가? 정부 조사는 이 역할을 두고 무엇을 보여 주는가?
@@ -315,6 +319,8 @@ date: 2026-12-12
 앞의 자료가 보여 주는 구조를 구체적으로 가늠하기 위해, 아래에 이 글이 구성한 세 가지 예시 장면을 둔다. 실제 사건이 아니며 표 2의 기준을 적용해 보기 위한 것이다.
 
 첫째, 연인 사이에서 한쪽이 약속을 어길 때마다 상대에게 "네가 말을 안 했다"고 하는 경우를 생각해 보자. 한두 번이라면 기억의 불일치로 설명된다. 같은 말이 수개월 되풀이되고, 그 사이 상대가 친구들과의 연락을 줄이며 "내가 예민한가"를 자주 묻게 되었다면, 반복성과 판단 약화의 두 조건이 맞는다. 둘째, 직장에서 상사가 구두로 지시한 일을 나중에 지시한 적 없다고 하는 경우다. 이때 지시 기록이 있다면 문제는 확인 가능한 사실의 부정이고, 기록 없이 평가와 승진을 쥔 사람이 이를 되풀이한다면 위계가 판단 약화를 거드는 구조다. 셋째, 가족 안에서 폭력을 겪은 일을 "네가 과장한다"로 덮는 경우다. 피해를 입은 사람이 기댈 곳이 가족뿐이라면 이 말은 곧 해석적 불의가 된다. 세 장면에서 공통으로 필요한 것은 반복되는 패턴과 그 패턴을 가능하게 하는 권력의 비대칭이다.
+
+정부 조사는 피해를 겪고도 말하지 않는 사람이 늘고 있음을 보여 주었다. 이름이 필요한 사람이 많은 사회에서 이 말은 이미 일상어가 되었고, 그 사이에 학계와 제도와 사전은 이 말을 어떻게 다루고 있는가. 다음 장은 그 현황을 본다.
 
 ## Ⅵ. 현황: 2024~2026년
 
@@ -460,6 +466,8 @@ Table 1 sets out the five uses of the word that this piece keeps apart.
 | Philosophical | Repeated signals that the other's reactions lack standing | Abramson 2014 | Conceptual analysis |
 | Sociological | Placing the other in a "surreal" environment within unequal relationships | Sweet 2019 | Interviews |
 | Criminal | Causation where psychological domination directs criminal acts | Supreme Court 2023do6086 and others | Judgments |
+
+The five uses measure different things yet leave one point in common: the victim's power to trust her own perception and judgment weakens. By what psychological operation is that weakening explained, and on what evidence does the explanation stand? The next chapter begins from this question.
 
 ## III. What Is the Psychological Operation?
 
@@ -608,6 +616,8 @@ What readers of a gaslighting story receive is a label of victim and perpetrator
 
 In Korean online discourse the word gaslighting is used in the same bundle as words for ending relationships. Advice to leave a harmful relationship is sometimes truly needed by victims. The problem arises when the advice is generalized. Once every uncomfortable relationship looks like one to be cut off, the conversation that would mediate a conflict moves to verdict before it is tried. In sociological terms this is one way of making the individual bear responsibility for relationships, and it points the same way as the language of types in the previous piece, which sorted people and reduced relationships. This link is the piece's own interpretation, and confirming it would require data that directly measure tendencies to cut off relationships in Korea.
 
+In reporting and in court the word became a frame for explaining cases. But far more harm probably stays in daily life without becoming a case, and what the word does for those who suffer it cannot be seen from news analysis alone. The next chapter looks outside courtrooms and reporting through government surveys.
+
 ## V. What Do People Use the Word For?
 
 > [Question] Outside courtrooms and reporting, in the daily life of those who suffer harm, what role does the word play? What do government surveys show about that role?
@@ -691,6 +701,8 @@ In a June 2026 survey by Gapjil 119, 32.1% reported workplace harassment. That s
 To gauge the structure the data suggest, three constructed scenes are set out below. They are not real cases and serve to apply the criteria of Table 2.
 
 First, take a couple in which one partner, each time an appointment is broken, tells the other "you never told me." Once or twice, this is explained as a mismatch of memory. If the same words recur over months, and meanwhile the other cuts down contact with friends and keeps asking "am I too sensitive?", the two conditions of repetition and weakened judgment are met. Second, at work a superior denies having given an oral instruction. If a record of the instruction exists, the matter is denial of a checkable fact; if there is none, and a person holding evaluation and promotion repeats it, the hierarchy helps weaken judgment. Third, within a family a person's experience of violence is covered over with "you exaggerate." If the person has nowhere but the family to depend on, the phrase becomes hermeneutical injustice itself. What the three scenes share is a repeated pattern, not a single utterance, and the asymmetry of power that makes the pattern possible.
+
+Government surveys showed a growing number of people who experience harm and say nothing. In a society with many people who need a name, the word has already become everyday language, and the next chapter asks how scholarship, institutions, and dictionaries are treating it now.
 
 ## VI. The Present, 2024 to 2026
 
