@@ -74,7 +74,7 @@ date: 2026-12-12
 
 설문에 따르면 전문 뮤지션의 연간 수입에서 공연이 차지하는 몫은 49%였고 녹음은 3%였다(Webster et al. 2018; Behr et al. 2019에서 재인용). 홀트(Holt 2010)는 이 변화를 길게 설명한다. 네트워크 디지털 미디어가 퍼지면서 음악 산업에서 라이브가 경제적 중심이 되었고 공연 티켓 가격의 성격도 바뀌었다는 것이다. 이 연구가 확인하려는 것은 이 흐름이 한국의 인디 음악에서 어떻게 나타나는지다.
 
-### 2. 플랫폼화와 알고리즘 큐레이션
+### 2. 알고리즘이 큐레이터가 될 때
 
 니보르그와 포엘(Nieborg and Poell 2018)은 문화 생산의 플랫폼화를 시장 구조, 거버넌스, 인프라의 세 측면에서 분석한다. 이들은 문화 생산이 소수의 강력한 플랫폼에 점점 의존하게 되는 현상을 플랫폼 의존이라 부르고, 플랫폼에서 유통되는 문화 상품이 모듈화되고 이용자 데이터에 따라 끊임없이 수정되는 성질을 우발성(contingency)이라 부른다. 플랫폼의 큐레이션과 가격 정책이 갑자기 바뀌면 제작자는 이에 맞춰야 하고, 그 결과 제작자의 자율성과 경제적 지속 가능성이 흔들린다고 주장한다.
 
@@ -115,7 +115,7 @@ date: 2026-12-12
 
 돈은 현장에 모이고 노출은 영상과 스트리밍에 모인다. 두 곳을 잇는 공통 장치는 표에 없다.
 
-### 3. 비대칭의 의미
+### 3. 돈은 현장에, 노출은 영상에
 
 표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지 종료 사유에서 재단이 한 말도 이와 맞닿는다. 누구나 쉽게 영상을 만들 수 있게 되었다는 것이다(뉴시스 2023.10.13). 그러나 공연을 여는 비용은 그대로다. 임대료와 인건비, 음향 장비는 영상 앱이 대신하지 못한다. 한국음악레이블산업협회 회장이 공연장 감소와 인건비 상승을 어려움의 이유로 꼽은 것도 이 맥락이다(뉴스저널리즘 2025.2.27). 발견은 싸지고 현장은 비싸진 셈이다. 청중이 싼 쪽에 머물고 비싼 쪽으로 건너오지 않는 것은 자연스러운 결과일 수 있다고 추정한다.
 
@@ -125,7 +125,7 @@ date: 2026-12-12
 
 이 장은 공개된 통계와 보도로 인디 공연 유통의 현재를 시장, 공연장, 뮤지션, 관객, 지원의 순서로 정리한다. 마지막 절에서 확인하지 못한 것을 따로 적는다.
 
-### 1. 시장: 커지는 판과 대형 공연
+### 1. 1조 7,326억 원의 시장
 
 한국예술경영지원센터의 KOPIS 결산에 따르면 2025년 공연 시장의 티켓 판매액은 1조 7,326억 원으로 전년의 1조 4,589억 원보다 18.8% 늘었다. 티켓 판매는 약 2,477만 매로 10.8% 늘었다(아시아투데이 2026.3.11). 총액을 판매 매수로 나누면 한 장당 약 7만 원으로 계산된다. 대중음악의 판매액은 9,817억 원으로 29.0% 늘어 뮤지컬의 4,989억 원을 두 배 가까이 앞섰다. 3분기 시장을 다룬 보도는 1만 석 이상의 대형 공연이 많았다는 점을 원인으로 짚었다. 이 분석은 연간 증가에 그대로 옮길 수 있는 것은 아니다(아시아경제 2025.10.29). 판매액의 82.7%는 수도권에서 나왔다.
 
@@ -142,7 +142,7 @@ date: 2026-12-12
 
 같은 공연 시장 안에서 한쪽은 표를 구하지 못해 웃돈을 주고 다른 쪽은 객석을 채우지 못한다.
 
-### 2. 공연장: 법적 지위와 점검
+### 2. 춤추면 영업정지
 
 라이브 클럽은 대부분 식품위생법상 일반음식점으로 영업한다. 1999년 식품위생법령 개정으로 일반음식점에서 가수와 연주자의 공연이 가능해졌다(사이드뷰 2026.11.30). 일반음식점에서는 손님이 춤을 출 수 없다. 춤이 가능한 업종은 유흥주점과 공연장이다. 유흥주점은 매출의 13%에 해당하는 추가 세금이 붙고 청소년이 출입할 수 없다. 공연장으로 등록하려면 연 90일 이상 또는 30일 연속 공연해야 한다(서울경제 2026.11). 마포구는 2015년 안전시설 등 기준을 갖춘 일반음식점에서 객석 내 춤을 허용하는 조례를 만들었다(아시아경제 2026.12.3).
 
@@ -164,7 +164,7 @@ date: 2026-12-12
 
 공연장의 수와 영업 상태에 가장 가까운 숫자는 과거 보도뿐이다. 한국공연장협회 자료를 인용한 보도에 따르면 2021년 서울 마포구의 라이브 클럽 80여 곳 가운데 10여 곳이 폐업을 결정했고 50곳 이상이 약 1년간 운영을 멈추었다(뉴스저널리즘 2025.2.27). 코로나19 때인 2020년에 홍대에서만 416건의 공연이 취소되었고 팔지 못한 티켓만 약 20억 원이었다는 협회 집계도 있다(코리아중앙데일리 2021.1.26). 2026년 6월에는 홍대의 공연장 클럽온에어가 건물 사정으로 7월부터 무기한 휴지에 들어간다고 밝혔다(코리아헤럴드 2026.6.12).
 
-### 3. 뮤지션의 소득
+### 3. 예술인 75.7%의 월수입
 
 2024 예술인 실태조사는 전국 예술인 5,059명을 대상으로 했고 기준 연도는 2023년이다. 예술 활동으로 번 수입이 연 1,200만 원, 곧 월 100만 원 미만인 예술인이 75.7%였다. 예술 활동 수입이 없다는 응답은 31%였다. 평균 연 수입은 1,055만 원이다(뉴시스 2025.3.6). 조사의 대상은 예술인 전체여서 대중음악이나 인디 뮤지션은 따로 묻지 않았다.
 
@@ -179,7 +179,7 @@ date: 2026-12-12
 
 영국 센서스와 견주면 구성이 다르다. 영국에서는 전문 뮤지션의 연간 수입에서 공연이 49%, 녹음이 3%를 차지했다(Behr et al. 2019). 한국에는 같은 방식으로 수입의 출처를 나눈 자료가 없다. 공연과 영상, 스트리밍이 각각 수입에 얼마나 기여하는지 알 수 없다는 뜻이다.
 
-### 4. 관객의 선택
+### 4. 27.5%에서 15.4%로
 
 한국콘텐츠진흥원의 2024년 음악 이용자 조사에서 주 1회 이상 음악을 듣는 사람은 86.1%였다(S저널). 이 조사를 인용한 보도에 따르면 이용 수단은 음원 스트리밍이 65.8%, 온라인 동영상 사이트가 61.6%로 가장 높았다. 오프라인 음악공연은 14.2%였다.
 
@@ -207,7 +207,7 @@ date: 2026-12-12
 <p class="src">자료: 한국콘텐츠진흥원, 2024 음악 이용자 조사. 뉴스저널리즘(2025.2.27) 보도 인용. 막대 길이는 30%를 끝으로 한다.</p>
 </figure>
 
-### 5. 지원: 예산과 민간 후원
+### 5. 802억 원 예산안과 카카오창작재단
 
 문체부의 대중음악 예산은 2025년 약 302억 원에서 2026년 579억 원으로 늘었고, 2027년 안은 802억 원으로 38.5% 늘어난다(이투데이 2026.9.16). 2027년 안에는 인디음악 생태계 조성에 160억 원이 새로 잡혔다. 세부는 인디음악 허브(가칭) 80억 원, 지역 인디음악 축제 30억 원, 다른 장르와의 협업 30억 원, 해외 진출 지원 20억 원이다. 지역 공연 지원은 53억 원에서 113억 원으로, 선정 개소는 20곳에서 70곳으로 늘어난다. 국회 심의 전의 안이며 확정된 금액이 아니다.
 
@@ -248,7 +248,7 @@ date: 2026-12-12
 
 재단은 영상 공개에 그치지 않고 오프라인 공연과 음원 제작도 지원했으며 수익금을 전액 뮤지션에게 돌려준다고 설명했다. 공개 자료에서 제작비, 출연료, 선정 기준은 찾지 못했다.
 
-### 2. 규모
+### 2. 650팀, 2,700편
 
 2020년 10주년 때 온스테이지는 540여 팀을 소개했고 영상은 1,600편이었다. 누적 조회는 2억 회를 넘었다. 종료 때는 650여 팀에 2,700여 편이었다.
 
@@ -271,7 +271,7 @@ date: 2026-12-12
 
 매주 한 편이면 3년에 150편 남짓이다. 실제 증가분은 그 일곱 배가 넘는다. 종료 보도는 기획 프로젝트 영상도 함께 보관한다고 적었다. 정규 회차 밖의 영상이 많았다는 뜻이다. 2020년 보도에 따르면 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 강아솔, 백예린, 박문치다. 국악, 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
 
-### 3. 맡았던 기능
+### 3. 한 곳이 맡던 다섯 가지 일
 
 온스테이지는 한 곳에서 다섯 가지 일을 했다. 이것은 공개된 운영 방식에서 끌어낸 필자의 분석이며 재단이 밝힌 내용은 아니다.
 
@@ -279,11 +279,11 @@ date: 2026-12-12
 
 이 다섯 기능은 앞 장의 네 단계 가운데 발견, 검증, 기록과 확산에 걸친다. 현장 단계에는 직접 닿지 않았다. 재단이 오프라인 공연을 지원했다고 하나 그 규모는 공개되지 않았다.
 
-### 4. 종료 사유
+### 4. 왜 끝냈나
 
 재단은 13년 사이 라이브 영상 플랫폼이 여럿 생겼고 누구나 쉽게 영상을 만들어 팬과 직접 만날 수 있게 되었다고 밝혔다(뉴시스 2023.10.13). 다른 보도는 유튜브의 성장을 이유로 들며 재단이 숨은 음악을 지원하는 소임을 다했다고 설명했다고 전한다(데일리안 2023). 같은 보도는 재단이 새 사업을 검토 중이라고 적었다.
 
-### 5. 온스테이지를 어떻게 평가할 것인가
+### 5. 매주 한 팀의 힘과 한계
 
 온스테이지는 인디를 얼마나 비췄는가? 힘은 규칙성에서 나왔다고 필자는 본다. 매주 한 팀이라는 약속은 팬이 습관으로 찾아올 이유가 되었다. 출연하는 팀에게는 선택받았다는 신호가 되었다. 13년 동안 약속이 지켜졌고 650여 팀이라는 수는 그 결과다. 규칙성에는 한계도 있다. 650팀을 13년으로 나누면 한 해 50팀 안팎이다. 인디 뮤지션이 3,168팀이라는 집계와 견주면 선택에서 빠진 팀이 훨씬 많다(뉴스저널리즘 2025.2.27). 온스테이지는 재단이 고른 일부를 비추는 창이었다. 인디 전체를 비춘 것으로 보기는 어렵다.
 
@@ -308,11 +308,11 @@ date: 2026-12-12
 
 타이니 데스크는 2008년 사우스 바이 사우스웨스트에서 관객 소음 때문에 노래가 들리지 않아 답답해한 NPR 직원들이 한 가수에게 사무실 책상에서 부르라고 농담한 일에서 시작했다. 한 달 뒤 실제로 녹화했고 첫해에는 10회 정도였다. KEXP는 시애틀 라디오 방송국이 스튜디오 라이브를 영상으로 올린다. 운영비의 큰 부분을 청취자 기부가 댄다. 예전 보도로는 약 절반이었다. 오디오트리와 컬러스는 광고와 판매에 기대는 회사다. 컬러스의 창업자는 돌파 직전의 아티스트를 고른다고 했다.
 
-### 2. 영상의 효과 분석
+### 2. 영상을 올리면 팔로어가 느나
 
 세션 영상이 아티스트에게 도움이 되는지를 다룬 학술 논문은 이번 조사에서 찾지 못했다. 타이데스크를 다룬 연구도 취향 체계를 분석한 석사논문 한 편 정도였다(뉴멕시코대 2019). 그래서 이 장은 비교의 참고로만 쓴다. 효과를 본 자료도 업계 분석에 그친다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다. 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다. 이 자료는 업계 분석이며 학술 문헌은 아니다.
 
-### 3. 해외 사례에서 읽을 점
+### 3. 세 가지 공통점
 
 세 가지를 읽을 수 있다. 첫째, 이 채널들은 한 공간과 한 형식을 되풀이한다. 타이니 데스크는 사무실 책상 앞을, 컬러스는 단출한 방을, 온스테이지는 한 번에 찍는 원테이크를 택했다. 되풀이되는 형식이 채널의 얼굴이 된다. 둘째, 돈의 출처가 다르다. 공영 방송, 청취자 후원, 광고와 판매가 각각 재원이다. 온스테이지의 재원은 기업 재단이었다. 기업 재단의 후원은 그 기업의 결정에 좌우된다. 청취자 후원이나 공영 구조에는 다른 위험이 있다. 셋째, 효과는 팀마다 다르다. 차트메트릭의 결과는 같은 형식의 채널이라도 영향이 크게 달랐음을 보여 준다.
 
@@ -336,7 +336,7 @@ date: 2026-12-12
 
 플랫폼화 이론이 여기에 던지는 물음은 하나다. 세션 영상이 유튜브라는 단일 플랫폼에 올라가면 추천과 수익 정책의 변경이 채널과 뮤지션 모두에게 닿는다. 온스테이지가 한 재단에 의존했다면 이후의 채널은 한 플랫폼에 의존한다. 의존의 대상이 바뀌었을 뿐 의존은 사라지지 않았다는 해석이다.
 
-### 3. 스트리밍 정산: 비례배분과 이용자 중심
+### 3. 스트리밍 수익은 어떻게 나뉘나
 
 국내 스트리밍 정산은 대부분 비례배분이다. 전체 이용료와 전체 재생 수를 하나의 풀로 모은 뒤 곡마다 재생 비중대로 나눈다. 아시아경제(2025.12.15)의 설명에 따르면 수익의 약 65%는 권리자 쪽에, 약 35%는 플랫폼에 돌아간다. 권리자 몫은 음반 제작자 48.25%, 저작자 10.5%, 실연자 6.25%로 나뉜다.
 
@@ -556,7 +556,7 @@ This frame gives the present study two things. One is a view of venues as an int
 
 In the survey, live performance accounted for 49% of a professional musician's annual income and recording for 3% (Webster et al. 2018, cited in Behr et al. 2019). Holt (2010) explains the change at length: as networked digital media spread, live music became the economic center of the music industry and the nature of concert ticket prices changed. What this study wants to check is how that trend appears in Korean indie music.
 
-### 2. Platformization and algorithmic curation
+### 2. When an algorithm becomes the curator
 
 Nieborg and Poell (2018) analyze the platformization of cultural production in terms of market structure, governance and infrastructure. They call the growing dependence of cultural production on a few powerful platforms platform dependence, and the quality of cultural goods that are modular and continually revised according to user data contingency. When a platform suddenly changes its curation or pricing, producers must adapt, and their autonomy and economic sustainability are shaken.
 
@@ -597,7 +597,7 @@ Table 1 sets out where money and exposure pass for each participant. It is read 
 
 Money gathers at the live show and exposure gathers in video and streaming. The table shows no common device that joins the two.
 
-### 3. What the asymmetry means
+### 3. Money at the show, exposure in the video
 
 The asymmetry in Table 1 relates to where costs sit. The cost of making video has fallen. The foundation's stated reason for closing Onstage points the same way: anyone can now make video easily (Newsis 2023.10.13). The cost of opening a show has not changed. Rent, wages and sound equipment cannot be replaced by a video app. The head of the Korea Music Label Industry Association named the decline in venues and rising labor costs as hardships in the same context (News Journalism 2025.2.27). Discovery became cheap and the live show became expensive. It may be a natural result that audiences stay on the cheap side and do not cross to the expensive one. This is the author's estimate.
 
@@ -607,7 +607,7 @@ A counter-reading is possible. Video was a means of promotion leading to the sho
 
 This chapter sets out the present state of indie live distribution from public statistics and reports, in the order of market, venues, musicians, audiences and support. The last section lists what could not be confirmed.
 
-### 1. Market: a growing field and large concerts
+### 1. A 1.7326 trillion won market
 
 According to the KOPIS year-end report of the Korea Arts Management Service, ticket sales in the 2025 performance market were 1,732.6 billion won, up 18.8% from 1,458.9 billion won the year before. About 24.77 million tickets were sold, up 10.8% (Asia Today 2026.3.11). Dividing the total by the number of tickets gives about 70,000 won a ticket; this is the author's calculation. Popular music sold 981.7 billion won, up 29.0% and nearly double musicals at 498.9 billion won. A report on the third-quarter market named many concerts of 10,000 seats or more as the cause; that analysis cannot simply be carried over to the full-year rise (Asia Economy 2025.10.29). The capital region accounted for 82.7% of sales.
 
@@ -624,7 +624,7 @@ The amended Performance Act passed the National Assembly on January 29, 2026 and
 
 In the same market one side pays a premium for tickets it cannot get and the other cannot fill seats.
 
-### 2. Venues: legal status and inspections
+### 2. Dance, and be suspended
 
 Most live clubs operate as general restaurants under the Food Sanitation Act. A 1999 revision of the Act's enforcement decree made performances by singers and players possible in general restaurants (Sideview 2026.11.30). Guests may not dance in a general restaurant. The business types in which dancing is allowed are entertainment bars and performance venues. Entertainment bars carry an additional tax of 13% of sales and cannot admit minors. To register as a performance venue a place must stage shows on at least 90 days a year or 30 consecutive days (Seoul Economic Daily 2026.11). In 2015 Mapo District made an ordinance allowing dancing in the seating area of general restaurants that meet safety facility standards (Asia Economy 2026.12.3).
 
@@ -646,7 +646,7 @@ Mapo's inquiry asks whether unregistered live clubs count as performance venues 
 
 The nearest figures on venue numbers and operating status are older reports. Citing Korea Performing Arts Venue Association data, a report said that in 2021 about 10 of more than 80 live clubs in Seoul's Mapo District decided to close and more than 50 stopped operating for about a year (News Journalism 2025.2.27). The association also counted 416 canceled shows in Hongdae alone in 2020, during Covid-19, with about 2 billion won of unsold tickets (Korea JoongAng Daily 2021.1.26). In June 2026 the Hongdae venue Club On-Air announced an indefinite hiatus from July because of the building's circumstances (Korea Herald 2026.6.12).
 
-### 3. Musicians' income
+### 3. The monthly pay of 75.7% of artists
 
 The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the reference year. Of these, 75.7% earned less than 12 million won a year, or 1 million won a month, from artistic work, and 31% reported no income from it. Mean annual income was 10.55 million won (Newsis 2025.3.6). The survey covers artists in general and did not ask about popular music or indie musicians separately.
 
@@ -661,7 +661,7 @@ The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the refer
 
 The composition differs from the UK census. In the UK, live performance made up 49% of a professional musician's annual income and recording 3% (Behr et al. 2019). Korea has no data that divides income by source in the same way, so how much performance, video and streaming each contribute is unknown.
 
-### 4. Audience choices
+### 4. From 27.5% to 15.4%
 
 In the Korea Creative Content Agency's 2024 music user survey, 86.1% listened to music at least once a week (S Journal). According to a report citing the survey, the most common means were music streaming at 65.8% and online video sites at 61.6%. Offline concerts were 14.2%.
 
@@ -689,7 +689,7 @@ The same report said the share of offline-concert goers who saw indie shows such
 <p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey, cited from News Journalism (2025.2.27). Bar length ends at 30%.</p>
 </figure>
 
-### 5. Support: budgets and private sponsorship
+### 5. An 80.2 billion won budget and the Kakao foundation
 
 The ministry's popular-music budget rose from about 30.2 billion won in 2025 to 57.9 billion in 2026, and the 2027 proposal is 80.2 billion, up 38.5% (Etoday 2026.9.16). The 2027 proposal newly allots 16 billion won to building an indie music ecosystem: 8 billion for an indie music hub (working name), 3 billion for regional indie festivals, 3 billion for collaboration with other genres and 2 billion for overseas expansion. Support for regional performance rises from 5.3 billion to 11.3 billion won, and the number of selected sites from 20 to 70. This is a proposal before National Assembly review, not a fixed amount.
 
@@ -730,7 +730,7 @@ The format changed several times. In August 2018 it switched to a single continu
 
 The foundation said it supported offline shows and music production beyond releasing video, and returned all proceeds to the musicians. Production cost, appearance fees and selection criteria could not be found in public sources.
 
-### 2. Scale
+### 2. 650 acts, 2,700 videos
 
 At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 1,600 videos. Cumulative views exceeded 200 million. At closing it stood at more than 650 acts and more than 2,700 videos.
 
@@ -753,7 +753,7 @@ At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 
 
 One video a week would be a little over 150 in three years. The actual increase is more than seven times that. The closing report said project videos were archived with the rest, which means many videos fell outside the regular episodes. According to a 2020 report, the video with Leenalchi and the Ambiguous Dance Company passed 4.08 million views. The representative guests named in the closing report were Leenalchi, Jambinai, Hyukoh, Jannabi, Se So Neon, Beenzino, Kang Asol, Baek Yerin and Park Moonchi. Gugak, blues, world music and hip-hop were gathered in one program.
 
-### 3. Functions it held
+### 3. Five jobs in one place
 
 Onstage did five jobs in one place. This is the author's analysis drawn from its public operation, not something the foundation stated.
 
@@ -761,11 +761,11 @@ First, discovery. The foundation picked one act a week and that choice was the i
 
 Of the four stages in the previous chapter these five span discovery, vetting, and record and spread. Onstage did not touch the live stage directly. The foundation said it supported offline shows, but their scale was not disclosed.
 
-### 4. Reasons for closing
+### 4. Why it closed
 
 The foundation said that over thirteen years several live-video platforms had appeared and anyone could easily make video and meet fans directly (Newsis 2023.10.13). Another report cites the growth of YouTube and says the foundation described its mission of supporting hidden music as fulfilled (Dailian 2023). The same report said the foundation was considering a new program.
 
-### 5. How to assess Onstage
+### 5. One act a week: strength and limit
 
 The author sees Onstage's strength as coming from regularity. How much of indie did it actually light up? The promise of one act a week gave fans a reason to return as a habit and gave the acts a signal that they had been chosen. The promise held for thirteen years, and the count of more than 650 acts is its result. Regularity has limits too. Dividing 650 acts by thirteen years gives about 50 a year. Against a count of 3,168 indie musician teams, far more were left out (News Journalism 2025.2.27). Onstage was a window onto a selection made by the foundation. It is hard to regard it as a view of the whole of indie.
 
@@ -790,11 +790,11 @@ Several overseas channels do the same job. Table 4 compares them from public sou
 
 Tiny Desk began in 2008 at South by Southwest, when NPR staff, frustrated that a singer could not be heard over the crowd, joked that she should play at a desk in their office. They recorded it a month later, and the first year had about ten episodes. KEXP is a Seattle radio station that posts studio live sessions as video, and listener donations cover a large part of the running cost, about half in older reports. Audiotree and COLORS are companies that rely on advertising and sales. COLORS' founder said he picks artists on the verge of a breakthrough.
 
-### 2. The effect of video
+### 2. Does posting a video raise followers?
 
 No academic paper on whether session video helps the artist turned up in this survey; the only Tiny Desk study found was a master's thesis on its taste system (University of New Mexico 2019). This chapter is therefore used only as a reference for comparison, and the effect data below are industry analysis. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change. The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
 
-### 3. What to read from overseas cases
+### 3. Three things in common
 
 Three points can be read. First, these channels repeat one space and one format. Tiny Desk chose the front of an office desk, COLORS a plain room, Onstage a single continuous take. The repeated format becomes the channel's face. Second, the sources of money differ: public broadcasting, listener donations, and advertising and sales. Onstage's funding was a corporate foundation, whose sponsorship depends on the decisions of that company. Listener funding and public structures carry other risks. Third, effects differ by act. Chartmetric's results show that even channels with the same format had very different impact.
 
@@ -818,7 +818,7 @@ Evidence that indie session channels have grown could not be confirmed in this s
 
 Platformization theory asks one thing here. When session video goes onto a single platform, YouTube, changes in recommendation and revenue policy reach both channels and musicians. If Onstage depended on one foundation, later channels depend on one platform. The object of dependence changed and the dependence did not go away.
 
-### 3. Streaming settlement: pro rata and user-centric
+### 3. How streaming income is divided
 
 Most domestic streaming settlement is pro rata. All fees and all plays go into one pool, and each song is paid by its share of plays. According to Asia Economy (2025.12.15), about 65% of revenue goes to rights holders and about 35% to the platform. The rights-holder share divides into 48.25% for record producers, 10.5% for authors and 6.25% for performers.
 

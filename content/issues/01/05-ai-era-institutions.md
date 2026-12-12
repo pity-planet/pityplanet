@@ -92,13 +92,13 @@ date: 2026-12-12
 
 ## Ⅳ. 2026년의 현황
 
-### 1. 통합특별시의 출범과 조직
+### 1. 7월 1일 0시의 통합특별시
 
 민형배 통합시장은 장관급이며 서울특별시장에 준하는 지위를 갖고, 차관급 부시장을 4명까지 둘 수 있다. 시의회는 91명이다. 출범 때 조직은 4실 7본부 24국이었고(경향신문 2026.7.1) 8월에 입법예고된 개편안은 4실 8본부 27국이다. 부시장 체계는 행정문화, 균형발전, 기본사회, 산업경제로 정해졌고 문화체육 업무는 광주 청사에 있는 행정문화부시장이 맡는다. 관련 조직으로 문화도시예술본부가 언급된다(남도일보 2026.8, 전라일보 2026.8). 문체부 장관과 통합시장은 문화, 체육, 관광 분야 정책 협력을 정례화하는 방향을 논의했다(글로벌뉴스통신 2026).
 
 특별법에는 통합 전 각 지역이 받던 문화예술 지원 수준을 유지하고 강화하는 '불이익 배제의 원칙'이 들어 있고, 아시아문화중심도시 조성 사업이 그 예로 언급된다(경향신문 2026.3.2). 조항 원문과 문화재단의 통합 여부는 확인하지 못했다.
 
-### 2. 문화 기반
+### 2. 인구 100만 명당 미술관 9.78개
 
 광주는 2023년 인구 100만 명당 문화기반시설이 54.51개로 특별시와 광역시 8곳 가운데 세종 다음인 2위였다. 미술관은 100만 명당 9.78개로 2위인 서울의 4.56개보다 많았다(남도일보 2024.10.21). 광주시는 아시아문화중심도시 20년 성과로 2006년부터 2024년까지 문화기반시설이 약 3배로 늘고 이용자가 591만 명에서 733만 명으로 81% 늘었다고 밝혔다(남도일보 2026.4.29). 그림 1은 시설 종류별 2024년 수를 보인다.
 
@@ -117,7 +117,7 @@ date: 2026-12-12
 
 시설 총량은 접근을 보장하지 않는다. 2025 지방문화원 실태조사를 쓴 보도에서 전남 문화원 22곳 가운데 올해 여수, 나주, 광양, 화순, 장흥, 장성, 신안의 7곳이 국비 지원 사업에서 제외되었다(남도일보 2026.10.19). 2024년 국민문화예술활동조사에서 직접 관람률은 63.0%로 역대 최고였지만 대도시와 읍·면 지역의 격차는 15.5%포인트로 전년의 10.7%포인트보다 벌어졌다. 이 수치는 전국 자료다. 전남 읍면의 값은 확인하지 못했다.
 
-### 3. 예술인의 소득
+### 3. 월 67만 원
 
 2024년 예술인 실태조사(2025년 3월 발표)에서 2023년 예술인 1인당 평균 연소득은 1,055만 원이었고 국민 평균 2,554만 원의 41.3%였다. 분야별로 건축은 4,261만 원, 만화는 2,684만 원, 방송·연예는 2,485만 원이었고 음악은 901만 원, 무용 802만 원, 미술 603만 원, 문학 454만 원, 사진 334만 원이었다. 예술 경력 단절의 주된 이유는 수입 부족으로 65.5%였다(서울신문 2025.3.7).
 
@@ -142,11 +142,11 @@ date: 2026-12-12
 
 음악, 미술, 문학처럼 AI 결과물과 직접 겹치는 분야가 낮은 소득 쪽에 모여 있다. 유네스코의 전망이 맞다면 가장 약한 분야가 가장 먼저 흔들린다.
 
-### 4. 비엔날레
+### 4. 만족도 85.0%의 비엔날레
 
 제16회 광주비엔날레는 주제를 '너는 네 삶을 바꿔야 한다'로 하여 43개 팀의 작가가 300여 점을 선보였다. 설문 1,220건에서 종합 만족도는 85.0%였고 내국인 84.2%, 외국인 90.4%였다(남도일보 2026.11.17). 큰 행사는 만족도를 얻고도 창작자의 소득에는 닿지 못할 수 있다. 관람객 수가 기관이 스스로 보여 주는 성과의 전부라는 점이 이 글의 출발이다.
 
-### 5. 제도 환경
+### 5. AI 기본법이 시행된 뒤
 
 2026년 1월 22일 AI 기본법이 시행되었다. 보도는 이를 시행 기준 첫 포괄적 AI 법령이라고 전했으나 EU AI법은 2024년 8월에 발효해 단계적으로 적용 중이다. 생성형 AI 결과물 표기 같은 투명성 의무는 1년 이상의 계도기간이 있어 과태료 부과가 미뤄져 있다(코리아넷뉴스 2026, 법무법인 신김 2026.2.11). 문체부와 한국저작권위원회는 2026년 2월에 82쪽의 『생성형 인공지능의 저작물 학습에 대한 공정이용 안내서』를 내었다(김·장 법률사무소 2026). 정부는 1월 28일 공공누리에 '제0유형'과 'AI유형'을 신설했다. 제0유형은 상업 이용과 변경이 가능하고 출처 표시 의무도 없다. AI유형은 기존 조건을 유지하면서 AI 학습 용도로는 자유롭게 쓰게 한다(머니투데이 2026.1.28). 2월 26일에는 온라인에 공개된 저작물에 옵트아웃을 두고 거부 표시가 없으면 선사용 후보상 원칙을 적용하는 방향으로 법을 고치겠다고 밝혔다(머니투데이 2026.2.26). 이는 계획이고 법은 바뀌지 않았다.
 
@@ -154,7 +154,7 @@ date: 2026-12-12
 
 AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. 국가AI컴퓨팅센터 유치는 무산되었고 국가 NPU 센터가 확정되었다(KBC 2025.12.3). 이후 보도에서 국가 AI컴퓨팅센터는 전남 해남 기업도시에 착공되었다(네이트뉴스 2026.8.3). AI집적단지 2단계는 2026년부터 5년간 약 6,000억 원이다(전자신문 2025.11.24). 문화 쪽 AI 예산은 이 자료들에서 확인되지 않는다. 산업 예산 1,597억 원에 견주어 문화 분야의 AI 기준과 보호 예산이 따로 있다는 근거는 없다.
 
-### 6. 국제 동향
+### 6. 유네스코의 24% 전망
 
 유네스코 보고서는 120여 개국의 자료를 쓰며 창작자 수입의 35%가 디지털에서 나온다고 했다. 2018년의 17%에서 두 배가 된 수치다. 문화에 대한 직접 공공 재정은 세계 평균 GDP의 0.6% 아래이고 줄고 있다(UNESCO 2026). 같은 수치를 CISAC이 위탁한 연구도 냈다. 이 연구는 5년 누적 손실을 약 220억 유로로 추정하고, AI 관련 음악과 영상 수익이 약 30억 유로에서 640억 유로로 늘 수 있다고 보았다(CISAC 2024). 전망치이고 실제 손실이 아니다.
 
@@ -164,9 +164,9 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 전남 시군별 문화예산, 전남 예술인의 소득, 통합특별시의 문화 분야 특례 조항, 문화재단의 통합 여부, 문화 분야 AI 예산은 확인하지 못했다. 이 항목은 제안의 첫 해 사업에서 조사하도록 넣었다.
 
-## Ⅴ. 문화예술의 소임
+## Ⅴ. 기억, 판단, 만남
 
-### 1. 소임을 한정하는 이유
+### 1. 나열하면 모든 일을 하는 곳이 된다
 
 문화예술의 소임을 길게 나열하면 기관은 모든 것을 하는 곳이 된다. 필자는 AI가 들어온 뒤에도 기관이 맡아야 한다고 보는 소임을 세 가지로 좁힌다. 기억, 판단, 만남이다.
 
@@ -176,13 +176,13 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 만남은 사람이 사람을 직접 보고 듣는 자리를 여는 일이다. 전시장, 공연장, 마을 문화센터가 그 자리다. 2024년 국민문화예술활동조사에서 직접 관람률이 63.0%로 높아졌다는 사실은 사람들이 여전히 직접 가서 본다는 뜻으로 읽힌다. 다만 대도시와 읍면 사이 격차가 벌어졌으므로 만남의 기회는 고르지 않다.
 
-### 2. 기관의 위기 지점
+### 2. 소득이 낮은 창작자와 AI 도구
 
 기관의 위기는 기관이 위 세 소임에 쓰는 자원이 줄어드는 곳에 있다. 소득이 낮은 창작자가 AI 도구를 쓰면 생산 비용은 줄지만 시장 가격도 같이 내려갈 수 있다. 유네스코 전망이 보여 주는 방향이다. 지원금에 기대는 비율이 높은 지역 예술에서는 이 압력이 더 직접 닿는다. 광주 동구 조사에서 필요한 지원으로 지원금 규모 확대를 꼽은 비율이 62.7%인 것과 맞물린다.
 
 기관 내부에도 위기가 있다. 큰 행사는 자동 해설과 번역에서 비용을 줄일 수 있는데, 그 돈이 사람 매개자의 자리를 없애는 쪽으로 쓰이면 만남이 줄어든다. 창작자 보수로 돌리는 선택도 가능하다. 기관이 미리 정해 두지 않으면 이 선택은 예산 사정에 따라 그때그때 결정된다.
 
-### 3. 기능과 소임의 대응
+### 3. 다섯 기능은 어느 소임을 받치나
 
 보호는 소임 셋에 따로 들어 있지 않다. 필자는 보호를 기억과 판단을 지키는 사람의 생활을 지키는 일로 둔다. 기록을 남기는 사람과 낯선 것을 고르는 사람이 일을 그만두면 두 소임은 기관에 남지 않는다. 표 2는 다섯 기능과 세 소임, 이 글의 네 전략이 어떻게 이어지는지 보인다.
 
@@ -198,17 +198,17 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ## Ⅵ. 전남광주의 브랜딩
 
-### 1. 현황
+### 1. 700만 원짜리 임시 CI 공모
 
 통합특별시는 2026년 4월 21일부터 5월 17일까지 28일 동안 임시 CI를 전국에서 공모했다. 총상금은 700만 원이었고 응모작에는 전라도 천년의 역사와 통합의 의미, 5·18 민주화운동과 광주정신, 대동정신, AI·에너지·반도체 같은 첨단 산업과 농어업의 비전, 아시아문화중심도시의 정체성이 반영되어야 했다(경향신문 2026.4.21, 서울신문 2026.4.21). 정식 CI는 조례 제정을 포함해 최소 6개월이 걸린다는 전망이었다. 광주관광공사는 6월 11일부터 24일까지 광주·전남 통합 관광 브랜드 슬로건을 공모했다.
 
 공모 요건에 들어간 요소는 일곱 가지가 넘는다. 한 상징에 모든 것을 넣으라는 요구다. 앞서 광주의 기존 브랜드 슬로건이 공무원에게도 알려지지 않았다는 보도가 있었다(무등일보 2021.4.22). 요소를 많이 넣은 상징이 오래 쓰이기 어렵다는 경험이 이미 있다.
 
-### 2. 과제
+### 2. 상징이 먼저인가, 사업이 먼저인가
 
 브랜드의 과제는 세 가지다. 첫째, 상징과 사업의 순서다. 이름이 먼저 정해지고 사업이 따라가면 이름이 사업을 제약한다. 안홀트의 논점대로 도시가 하는 일이 쌓여 브랜드가 되려면 일의 기준이 먼저 있어야 한다(Anholt 2007). 둘째, 광주 중심의 자료다. 이 글의 근거도 광주 쪽으로 기울어 있고, 전남 시군의 기록은 부족하다. 통합 브랜드가 광주의 이름을 넓히는 데 그치면 전남 22개 시군의 몫은 줄어든다. 셋째, AI와 문화의 연결이다. 특별법의 특례와 임시 CI 요건에 AI와 문화가 함께 들어 있다. 이 연결이 구호에 머물지 않으려면 기관이 AI를 쓰는 기준에서 문화의 몫이 확인되어야 한다.
 
-### 3. 원칙
+### 3. 네 가지 원칙
 
 필자는 브랜딩의 원칙을 네 가지로 제안한다.
 
@@ -485,13 +485,13 @@ The author sees the gap in three layers. A gap of rules: no one has set what an 
 
 ## Ⅳ. The situation in 2026
 
-### 1. The special city and its organization
+### 1. The special city at midnight on July 1
 
 Mayor Min Hyung-bae holds ministerial rank, with a status comparable to the mayor of Seoul. The city may appoint four deputy mayors at vice-ministerial rank and the council has 91 members. The organization at launch was four offices, seven headquarters and 24 bureaus (Kyunghyang 2026.7.1). A reorganization notified in August makes it four offices, eight headquarters and 27 bureaus. The deputy mayors' lines are administration and culture, balanced development, basic society and industry and economy. Culture and sport fall to the deputy mayor for administration and culture, seated in the Gwangju office, and a Culture City and Arts Headquarters is mentioned among the related bodies (Namdo Ilbo 2026.8; Jeolla Ilbo 2026.8). The culture minister and the mayor discussed making cooperation on culture, sport and tourism regular (Global News Agency 2026).
 
 The special act writes in a no-disadvantage principle, under which the level of cultural and arts support each area received before the merger is kept and strengthened, with the Asian Culture Hub City project given as an example (Kyunghyang 2026.3.2). The text of the clause and the fate of the two culture foundations were not confirmed.
 
-### 2. Cultural base
+### 2. 9.78 museums per million people
 
 In 2023 Gwangju had 54.51 cultural facilities per million people, second among the eight special and metropolitan cities after Sejong. Art museums stood at 9.78 per million against 4.56 for second-ranked Seoul (Namdo Ilbo 2024.10.21). The city says that from 2006 to 2024 its cultural facilities roughly tripled and users rose 81%, from 5.91 million to 7.33 million (Namdo Ilbo 2026.4.29). Figure 1 shows the 2024 count by type.
 
@@ -510,7 +510,7 @@ The Asia Culture Center opened in 2015 and has drawn an average of 1.85 million 
 
 Total stock does not secure access. In a report using the 2025 local culture center survey, seven of Jeonnam's 22 local culture centers, in Yeosu, Naju, Gwangyang, Hwasun, Jangheung, Jangseong and Sinan, got no national funding this year (Namdo Ilbo 2026.10.19). In the 2024 National Survey of Cultural Activities direct attendance reached a record 63.0%, yet the gap between large cities and rural townships widened to 15.5 points from 10.7. That figure is national. A Jeonnam township value was not found.
 
-### 3. Artists' income
+### 3. 670,000 won a month
 
 In the 2024 Artists Survey, released March 2025, the mean annual income of an artist in 2023 was 10.55 million won, or 41.3% of the national mean of 25.54 million. By field, architecture earned 42.61 million, comics 26.84 million and broadcasting and entertainment 24.85 million, while music earned 9.01 million, dance 8.02 million, fine art 6.03 million, literature 4.54 million and photography 3.34 million. Lack of income was the main reason for career breaks at 65.5% (Seoul Shinmun 2025.3.7).
 
@@ -535,11 +535,11 @@ The Dong District survey shows the same problem closer up. Respondents with crea
 
 Fields that overlap directly with AI output, such as music, fine art and literature, cluster at the low end. If UNESCO's projection holds, the weakest fields shake first.
 
-### 4. The Biennale
+### 4. A Biennale with 85.0% satisfaction
 
 The 16th Gwangju Biennale, titled "You Must Change Your Life," showed about 300 works by 43 artists or teams. In a survey of 1,220 responses overall satisfaction was 85.0%, 84.2% among Koreans and 90.4% among foreigners (Namdo Ilbo 2026.11.17). A large event can win satisfaction and still not reach creators' income. That attendance is the one result an institution shows for itself is where this article starts.
 
-### 5. The institutional setting
+### 5. After the AI Basic Act
 
 The AI Basic Act took effect on 22 January 2026 and was reported as the first comprehensive AI statute to take effect, though the EU AI Act entered into force in August 2024 and is applying in stages. Transparency duties such as labeling generated output have a grace period of at least a year that postpones fines (Korea.net News 2026; Shin & Kim 2026.2.11). In February 2026 the Ministry and the Korea Copyright Commission issued an 82-page fair use guide on training generative AI on copyrighted works (Kim & Chang 2026). On 28 January the government added "Type 0" and an "AI type" to the Public Nuri licenses. Type 0 allows commercial use and modification without attribution. The AI type keeps existing conditions but frees the work for AI training (Money Today 2026.1.28). On 26 February it said it would amend the law to give works posted online an opt-out and to apply a use-first, compensate-later rule where no opt-out is marked (Money Today 2026.2.26). That is a plan, and the law has not changed.
 
@@ -547,7 +547,7 @@ The part of this that reaches local institutions is Public Nuri. When an institu
 
 On the industry side, Gwangju fixed an AI budget of 159.7 billion won for 2026. The bid for the national AI computing center failed and a national NPU center was confirmed (KBC 2025.12.3). A later report has the national AI computing center breaking ground at Haenam's enterprise city in Jeonnam (Nate News 2026.8.3). The second phase of the AI cluster is about 600 billion won over five years from 2026 (Electronic Times 2025.11.24). A culture-side AI budget does not appear in these sources. No evidence was found that culture has its own budget for AI rules and protection beside the industrial 159.7 billion won.
 
-### 6. International trends
+### 6. UNESCO's 24% forecast
 
 The UNESCO report uses data from over 120 countries and says digital sources make up 35% of creators' income, double the 17% of 2018. Direct public funding for culture is under 0.6% of GDP worldwide and falling (UNESCO 2026). A CISAC-commissioned study put the same projections at 24% for music and 21% for audiovisual, estimated cumulative losses of about 22 billion euros over five years, and saw AI-related music and audiovisual revenue rising from about 3 billion to 64 billion euros (CISAC 2024). These are projections, not measured losses.
 
@@ -557,9 +557,9 @@ Arts Council England published *Responsible AI in Practice* in June 2025. It set
 
 County-level cultural budgets in Jeonnam, the income of Jeonnam artists, any culture-specific exemption in the special act, the fate of the culture foundations, and any culture-side AI budget could not be confirmed. These are written into the first-year projects as things to find out.
 
-## Ⅴ. The mission of culture
+## Ⅴ. Memory, judgement, encounter
 
-### 1. Why narrow it
+### 1. A long list makes an institution do everything
 
 A long list of missions turns an institution into a body that does everything. The author narrows the mission an institution should still hold after AI arrives to three: memory, judgment and encounter.
 
@@ -569,13 +569,13 @@ Judgment is choosing what to fund, show and keep for long. A recommendation syst
 
 Encounter is opening places where people see and hear one another directly. Galleries, halls and neighborhood centers are those places. That direct attendance reached 63.0% in 2024 reads as people still going in person. The widening gap between large cities and townships shows the chance to meet is uneven.
 
-### 2. Where the institution's crisis lies
+### 2. Low-income creators and AI tools
 
 The crisis is in the resources institutions spend on those three missions. If a creator on low income uses AI tools, production cost falls, and so may the market price. That is the direction of UNESCO's projection. In regional art that leans on grants, the pressure lands more directly. It fits the 62.7% in the Dong District survey who asked for larger grants.
 
 There is also a crisis inside institutions. Large events can cut cost with automated guides and translation. If the saving removes human mediators, encounters shrink. The saving could instead go to creators' fees. Unless the institution decides in advance, the choice is made case by case as budgets allow.
 
-### 3. Functions and missions
+### 3. Which mission each of the five functions holds up
 
 Protection is not among the three missions. The author treats protection as safeguarding the lives of the people who keep memory and exercise judgment. If those who keep records and those who pick the unfamiliar stop working, the two missions no longer stay with an institution. Table 2 shows how the five functions, the three missions and the four strategies join.
 
@@ -591,17 +591,17 @@ Protection is not among the three missions. The author treats protection as safe
 
 ## Ⅵ. Branding Jeonnam-Gwangju
 
-### 1. Present state
+### 1. A 7 million won call for a temporary CI
 
 From 21 April to 17 May 2026, 28 days, the city invited the public to submit a temporary logo, with a total prize of 7 million won. Entries had to reflect a thousand years of Jeolla history and the meaning of union, the May 18 uprising, the Gwangju spirit and the spirit of communal solidarity, the future of AI, energy and semiconductors alongside farming and fishing, and the identity of an Asian culture hub (Kyunghyang 2026.4.21; Seoul Shinmun 2026.4.21). The official logo was expected to take at least six months including an ordinance. The Gwangju tourism organization ran a slogan call for a joint tourism brand from 11 to 24 June.
 
 The brief lists more than seven elements. It asks one symbol to hold all of them. A 2021 report noted that the city's official slogan, chosen in 2005, was found nowhere and was confused with the mayor's motto by the officer in charge (Mudeung Ilbo 2021.4.22). There is already experience that a symbol loaded with elements does not last.
 
-### 2. Tasks
+### 2. Symbol first, or projects first?
 
 There are three. The first is the order of symbol and projects. If the name is fixed first and projects follow, the name constrains the projects. For a brand to be the sum of what a city does, as Anholt argued, standards of work must come first (Anholt 2007). The second is the weight on Gwangju. The evidence here also leans to Gwangju, and records of Jeonnam counties are thin. If the joint brand only widens Gwangju's name, the share of Jeonnam's 22 counties shrinks. The third is linking AI and culture. The special act's exemptions and the temporary logo brief both put AI and culture together. For the link not to stay a slogan, culture's share must be visible in the standards by which institutions use AI.
 
-### 3. Principles
+### 3. Four principles
 
 Four principles.
 
