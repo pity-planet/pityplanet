@@ -149,8 +149,8 @@ def build_html(iss, pages):
         rec_l = rec_r = ''
         if kind in ('record', 'interview'):  # pages inside 연구 without a divider: tinted paper, an orange band at the outer edge
             lab_ = '기록 · RECORD' if kind == 'record' else '대화 · CONVERSATION'
-            rec_l = f'background:#FFF0EA;@left-middle{{content:"{lab_}";writing-mode:vertical-rl;text-align:center;background:#FF3D00;color:#fff;font:700 8pt Px;width:8mm;margin-left:0}}'
-            rec_r = f'background:#FFF0EA;@right-middle{{content:"{lab_}";writing-mode:vertical-rl;text-align:center;background:#FF3D00;color:#fff;font:700 8pt Px;width:8mm}}'
+            rec_l = f'background:#FFF0EA;@left-middle{{content:"{lab_}";writing-mode:vertical-rl;text-align:center;background:#FF3D00;color:#fff;font:700 8pt Px;width:8mm;margin-left:0;margin-right:12mm}}'
+            rec_r = f'background:#FFF0EA;@right-middle{{content:"{lab_}";writing-mode:vertical-rl;text-align:center;background:#FF3D00;color:#fff;font:700 8pt Px;width:8mm;margin-left:12mm}}'
         if kind == 'column':  # the closing column: light writing on the spot colour
             rec_l = rec_r = 'background:#FF3D00;'
         css_pages += f"""

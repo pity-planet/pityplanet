@@ -141,7 +141,7 @@ def spread_visual(slug, a, i, side, ctx):
         cr = f.get('image_credit_ko') or f.get('image_credit_en', '')
         cr = re.split(r'\. (?:Duotone|Source)', cr)[0]
         return (f'<img src="file://{src}" alt="" style="left:0;top:0;width:216mm;height:281mm;object-fit:cover;filter:grayscale(1) contrast(1.15)">'
-                f'<div class="ds-cap" style="left:15mm;bottom:12mm;max-width:150mm;background:{PAPER};color:#000;padding:2mm 3mm">{esc(cr)}</div>')
+                f'<div class="ds-cap" style="left:15mm;bottom:12mm;max-width:150mm;background:{PAPER};color:#000;padding:4mm 5mm">{esc(cr)}</div>')
     if slug == 'gwangju-names':
         # the name under erasure: printed, then crossed, still legible
         return ('<div style="left:18mm;top:86mm;font:400 35mm/1 Mj;letter-spacing:-.02em;white-space:nowrap">광주광역시</div>'
@@ -227,7 +227,7 @@ CSS += r'''
 .abody h2.ch.compact .num{display:inline;width:auto;height:auto;margin:0 3mm 0 0;padding:0;background:none;color:#FF3D00;font:700 18pt/1 Px}
 .abody h2.ch.compact .cht{display:inline;font:700 15pt/1.3 Px}
 /* term box: low, inside the column, a thin orange rule instead of a box */
-aside.term{margin:2.4mm 0 3mm;padding:0 0 0 3mm;border:0;border-left:1.2pt solid #FF3D00;font:8.2pt/1.6 Mj}
+aside.term{margin:2.4mm 0 3mm;padding:0 0 0 5mm;border:0;border-left:1.2pt solid #FF3D00;font:8.2pt/1.6 Mj}
 aside.term b{display:inline;font:700 8pt Px;margin:0 2mm 0 0}
 '''
 CSS += r'''
@@ -240,7 +240,7 @@ CSS += r'''
 '''
 CSS += r'''
 /* record and interview: no divider, no opener spread; an orange band head takes the top half of the first page */
-.bhead{column-span:all;width:100%;box-sizing:border-box;margin:0 0 8mm;background:#FF3D00;color:#000;min-height:118mm;padding:6mm 7mm 6mm;display:flex;flex-direction:column;box-decoration-break:clone}
+.bhead{column-span:all;width:100%;box-sizing:border-box;margin:0 0 8mm;background:#FF3D00;color:#000;min-height:118mm;padding:9mm 10mm 10mm;display:flex;flex-direction:column;box-decoration-break:clone}
 .bhead .bh-lab{font:700 8.25pt Px;letter-spacing:.1em;color:#fff}
 .bhead .bh-mid{margin-top:auto}
 .bhead h1{font:700 30pt/1.15 Px;margin:0 0 4mm;word-break:keep-all;text-wrap:balance}
@@ -270,7 +270,7 @@ CSS += r'''
 .k-interview .tfig,.k-interview figure,.k-interview .tw,.k-interview .bhead,.k-note.g1 .nhead,.k-note.g1 figure,.k-note.g1 .tw{margin-right:-38mm}
 .k-article h2.ch.compact,.k-interview h2.ch.compact{margin-right:0}
 /* side notes: term boxes and the source lines under figures sit in the margin column */
-.k-article aside.term,.k-interview aside.term,.k-note.g1 aside.term{float:right;clear:right;width:33mm;margin:1mm -38mm 3mm 0;padding:0 0 0 2.5mm;font:7.8pt/1.6 Mj}
+.k-article aside.term,.k-interview aside.term,.k-note.g1 aside.term{float:right;clear:right;width:33mm;margin:1mm -38mm 3mm 0;padding:0 0 0 4mm;font:7.8pt/1.6 Mj}
 .k-article aside.term b,.k-interview aside.term b{display:block;margin:0 0 1mm}
 .k-article blockquote.wide{font-size:19pt}
 /* feature: wide single column, larger type, pictures across the block */
@@ -279,9 +279,9 @@ CSS += r'''
 .k-feature figure,.k-feature .tw,.k-feature h2.ch{margin-left:-15mm;margin-right:-15mm}
 .k-feature figure img{width:100%;height:auto}
 /* notes: two columns of 6 */
-.abody.k-note{columns:2;column-gap:4mm}
+.abody.k-note{columns:2;column-gap:9mm}
 /* records: three columns of 4, tables across */
-.abody.k-record{columns:2;column-gap:6mm}
+.abody.k-record{columns:2;column-gap:10mm}
 .k-record p,.k-record li{font-size:9.4pt;line-height:1.7}
 .k-record .tw,.k-record .tfig,.k-record figure,.k-record h2.ch{column-span:all}
 /* closing column: one column, large type */
@@ -322,3 +322,6 @@ CAT_LINE = {
 CSS += '.toc.R{height:auto;display:block}\n.toc.R li.ta1{break-inside:avoid}\n.toc.R .tsec{break-after:avoid}\n.toc.R .tocth{break-after:avoid}\n'
 # opening essay: 18 entries on two pages (it was 3 + 15 and the second page cut off everything after entry 10)
 CSS += '.op .oi{margin:0 0 4mm}\n.toc.R li.ta1{padding:3mm 0 2.6mm}\n.toc.R .tocth{margin:3mm 0 5mm}\n'
+# colour grounds keep text well inside (adviser: columns and text too tight on tinted pages)
+CSS += '.bhead .osum{grid-template-columns:18mm 1fr;gap:0 6mm}\n.bhead .odek,.bhead .osum p{max-width:none}\n'
+CSS += '.c-list{width:64mm;font:7.4pt/1.45 Px;padding:4mm 5mm}\n.c-list li{margin:0 0 .9mm}\n'
