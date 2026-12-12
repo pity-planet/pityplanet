@@ -319,9 +319,11 @@ date: 2026-12-12
 
 ### 6. 이 연습이 놓이는 조건
 
-이 다섯 조건에는 전제가 있다. 하루의 시간 일부를 스스로 정할 수 있어야 한다. 돌봄과 노동으로 하루가 채워진 사람에게는 정해진 시간에 정해진 행위를 하는 일부터 쉽지 않다. 이 점에서 이 글의 연습은 시간과 주의를 어느 정도 스스로 쓸 수 있는 사람의 이야기로 읽힐 수 있으며, 그런 한계를 안은 제안임을 밝혀 둔다. 다만 돌봄과 노동 자체가 승복의 대상이 될 수 있다는 점은 열려 있다. 설거지와 빨래가 이미 몰입의 조건을 갖춘 행위이기 때문이다. 이 가능성은 이 글이 읽은 문헌에서 직접 확인되지 않았다.
+이 다섯 조건에는 전제가 있다. 하루의 시간 일부를 스스로 정할 수 있어야 한다. 돌봄과 노동으로 하루가 채워진 사람에게는 정해진 시간에 정해진 행위를 하는 일부터 쉽지 않다. 이 점에서 이 글의 연습은 시간과 주의를 어느 정도 스스로 쓸 수 있는 사람의 이야기로 읽힐 수 있으며, 그런 한계를 안은 제안임을 밝혀 둔다. 다만 돌봄과 노동 자체가 승복의 대상이 될 수 있다는 점은 열려 있다. 설거지와 빨래가 이미 몰입의 조건을 갖춘 행위이기 때문이다. 이 가능성은 돌봄과 노동의 현장을 다룬 연구가 뒷받침해야 하는 가설로 남는다. 다음 장은 지금까지의 논의를 처음의 질문에 비추어 정리한다.
 
 ## Ⅷ. 결론
+
+> [질문] 이야기를 요구하는 일상에서, 이야기성 없는 하루는 가능하며 어떻게 연습할 수 있는가?
 
 이 글은 이야기를 요구하는 일상에서 이야기성 없는 하루가 가능한지를 세 질문으로 읽었다.
 
@@ -677,9 +679,11 @@ This essay does not forbid telling stories. A person who has been through hardsh
 
 ### 6. The Conditions This Practice Assumes
 
-These five conditions have a premise: that one can decide part of one's day for oneself. For someone whose day is filled with care and labor, doing a set action at a set time is hard to begin with. In this respect the practice in this essay can be read as addressed to people who have some time and attention of their own to spend, and it is offered with that limit acknowledged. It remains open, however, that care and labor themselves may become objects of acquiescence, since washing dishes and doing laundry are already actions that meet the conditions for flow. This possibility has not been directly confirmed in the literature read here.
+These five conditions have a premise: that one can decide part of one's day for oneself. For someone whose day is filled with care and labor, doing a set action at a set time is hard to begin with. In this respect the practice in this essay can be read as addressed to people who have some time and attention of their own to spend, and it is offered with that limit acknowledged. It remains open, however, that care and labor themselves may become objects of acquiescence, since washing dishes and doing laundry are already actions that meet the conditions for flow. This possibility remains a hypothesis that research on care and labor settings would have to support. The next chapter gathers the argument and returns to the opening question.
 
 ## VIII. Conclusion
+
+> [Question] In an everyday life that demands stories, is a day without narrativity possible, and how can it be practiced?
 
 The essay read the question of whether a day without narrativity is possible, in an everyday life that demands stories, through three questions.
 
