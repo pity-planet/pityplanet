@@ -416,6 +416,63 @@ CAPTIONS.update({
 HYUKOH_DURS = [287, 382, 275, 507, 278, 280, 140, 379, 253, 243, 503, 293, 338, 245]  # from the review's track list
 
 
+# ---------------------------------------------------------------- 79 Tagore, For the Flame of Life: rain, one streak a letter
+# (date as decimal year, words in the English version, 1 = the two June 1892 letters), the 78 letters of Glimpses of Bengal
+TAGORE_LETTERS = [
+    (1885.792,146,0),(1887.542,300,0),(1888.458,184,0),(1890.458,630,0),(1891.458,321,0),(1891.458,337,0),
+    (1891.042,485,0),(1891.125,722,0),(1891.125,188,0),(1891.125,179,0),(1891.458,266,0),(1891.458,449,0),
+    (1891.458,559,0),(1891.458,347,0),(1891.458,179,0),(1891.542,471,0),(1891.625,496,0),(1891.708,332,0),
+    (1891.792,552,0),(1891.792,293,0),(1891.792,269,0),(1892.042,432,0),(1892.292,278,0),(1892.375,157,0),
+    (1892.375,120,0),(1892.375,780,0),(1892.375,470,0),(1892.375,186,0),(1892.458,208,0),(1892.458,204,0),
+    (1892.458,565,1),(1892.458,320,0),(1892.458,213,0),(1892.458,192,0),(1892.458,127,0),(1892.458,344,1),
+    (1892.625,315,0),(1892.875,316,0),(1892.958,213,0),(1892.958,330,0),(1893.125,200,0),(1893.125,239,0),
+    (1893.125,234,0),(1893.208,255,0),(1893.375,227,0),(1893.375,321,0),(1893.375,155,0),(1893.375,299,0),
+    (1893.542,326,0),(1893.542,394,0),(1893.542,232,0),(1893.542,113,0),(1893.625,432,0),(1893.625,278,0),
+    (1894.125,181,0),(1894.125,184,0),(1894.208,393,0),(1894.208,447,0),(1894.208,350,0),(1894.458,357,0),
+    (1894.625,256,0),(1894.625,352,0),(1894.625,207,0),(1894.625,250,0),(1894.708,252,0),(1894.708,320,0),
+    (1894.708,199,0),(1894.792,316,0),(1894.792,180,0),(1894.792,273,0),(1894.958,244,0),(1895.125,416,0),
+    (1895.125,201,0),(1895.125,297,0),(1895.542,209,0),(1895.625,200,0),(1895.792,388,0),(1895.958,272,0),
+]
+
+
+def rain(W=160, H=11):
+    """Letters of Glimpses of Bengal as rain: one streak per letter in date order, one column each, the length following
+    the words in the English letter; the two June 1892 letters (Asarh, postmaster) in orange."""
+    L = sorted(TAGORE_LETTERS)
+    mw = max(w for _, w, _ in L)
+    x0 = (W - 2 * len(L)) // 2 + 1
+    G = [[(' ', '')] * W for _ in range(H)]
+    first = {}
+    for n, (t, w, hi) in enumerate(L):
+        c = x0 + 2 * n
+        first.setdefault(int(t), c)
+        ln = 1 + round((w / mw) ** .5 * (H - 4))
+        for y in range(ln):
+            G[y][c] = ('|' if y < ln - 1 else '.', 'hi' if hi else '')
+    for x in range(W):
+        if G[H - 2][x][0] == ' ': G[H - 2][x] = ('~', '')
+    lab = [' '] * W
+    for yr, c in first.items():
+        if yr < 1891 and yr != 1885: continue
+        txt = str(yr) if yr != 1885 else '1885~90'
+        for k, ch in enumerate(txt):
+            if c + k < W: lab[c + k] = ch
+    out = []
+    for y in range(H - 1):
+        runs = []
+        for ch, k in G[y]:
+            if runs and runs[-1][1] == k: runs[-1] = (runs[-1][0] + ch, k)
+            else: runs.append((ch, k))
+        out.append(runs)
+    out.append([(''.join(lab), '')])
+    return _pre(out, 'rai')
+
+
+CAPTIONS['tagore-flame-of-life'] = (
+    'Drawing: rain. One streak for each of the 78 letters in Glimpses of Bengal, set side by side in date order from 1885 to 1895, its length following the words in the letter. The two orange streaks are the June 1892 letters about the first day of Asarh and about the postmaster.',
+    '그림: 비. 『Glimpses of Bengal』 편지 78통을 날짜순으로 한 통에 한 줄씩 1885년부터 1895년까지 나란히 세웠고, 줄기의 길이는 편지의 단어 수를 따른다. 주황 둘은 1892년 6월의 편지로, 하나는 아사르 첫날을 쓴 편지고 하나는 우체국장이 찾아온 날의 편지다.')
+
+
 def _years(text, y0, y1):
     from collections import Counter
     return Counter(int(y) for y in re.findall(r'(?<!\d)((?:19|20)\d\d)(?!\d)', text) if y0 <= int(y) <= y1)
@@ -433,5 +490,6 @@ def for_article(slug, a):
         pre = waveform(_years(body, 1996, 2026), 1996)
     elif slug == 'knats-great-day-newcastle': pre = bridges()
     elif slug == 'hyukoh-33': pre = thirty_three(HYUKOH_DURS)
+    elif slug == 'tagore-flame-of-life': pre = rain()
     else: return _for_article_base(slug, a)
     return (pre,) + CAPTIONS[slug]
