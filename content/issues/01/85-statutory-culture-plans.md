@@ -706,7 +706,7 @@ date: 2026-12-12
 
 ### 2. 쟁점과 변수
 
-세 가지가 후속 계획의 모양을 바꿀 수 있다. 첫째, 예산이다. 문체부 2027년 예산은 9조 6,307억 원으로 22.6% 늘지만 증가분의 36.6%는 청년문화예술패스 한 사업이다.[^16] 늘어난 돈이 계획에 묶인 사업으로 가는지, 계획 밖의 새 사업으로 가는지에 따라 앞선 장에서 본 집행 편차의 방향이 달라진다. 둘째, 기관 개편이다. 문체부 산하 공공기관 17곳을 7곳으로 줄이는 개혁이 2026년 9월 발표되었고, 국악방송과 전통공연예술진흥재단 통합도 추진된다.[^16]
+세 가지가 후속 계획의 모양을 바꿀 수 있다. 첫째, 예산이다. 문체부 2027년 예산은 9조 6,307억 원으로 22.6% 늘지만 증가분의 36.6%는 청년문화예술패스 한 사업이다.[^16] 늘어난 돈이 계획에 묶인 사업으로 가는지, 계획 밖의 새 사업으로 가는지에 따라 앞선 장에서 본 집행 편차의 방향이 달라진다. 둘째, 기관 개편이다. 문체부 산하 문체부 소관 공공기관 8곳을 줄이는 기능개혁이 2026년 9월 발표되었고, 국악방송과 전통공연예술진흥재단 통합도 추진된다.[^16]
 
 계획의 집행기관이 합쳐지면 계획이 요구하는 수립 주체와 평가 단위도 바뀐다. 셋째, 지방 행정의 변화다. 2026년 7월 전남광주통합특별시가 출범해 광주와 전남이 한 광역 단위가 되었고, 광역 단위로 평가받는 도서관 계획, 지역문화진흥 기본계획, 시행계획의 단위가 바뀐다.[^32] 인공지능은 도서관 계획에서 이미 AI 활용 도서관서비스가 우수 평가를 받은 과제로 들어와 있다.[^30]
 
@@ -1837,7 +1837,7 @@ The table gathers the thirty plans ending in 2026–2028 with their successors, 
 
 ### 2. Issues and variables
 
-Three variables could change their shape. The 2027 MCST budget rises 22.6% to 9.6307 trillion won, but 36.6% of the increase is one programme, the Youth Culture Pass, so it matters whether new money reaches plan-linked projects.[^6] The cut of 17 MCST public bodies to 7 announced in September 2026 and the planned merger of the Gugak broadcaster and the traditional performing arts foundation change who issues and who is evaluated.[^6] And the unified Jeonnam-Gwangju special city, which began in July 2026, changes the unit of metropolitan evaluation.[^23]
+Three variables could change their shape. The 2027 MCST budget rises 22.6% to 9.6307 trillion won, but 36.6% of the increase is one programme, the Youth Culture Pass, so it matters whether new money reaches plan-linked projects.[^6] The reduction of 8 MCST public bodies announced in September 2026 and the planned merger of the Gugak broadcaster and the traditional performing arts foundation change who issues and who is evaluated.[^6] And the unified Jeonnam-Gwangju special city, which began in July 2026, changes the unit of metropolitan evaluation.[^23]
 
 ### 3. Scenarios
 

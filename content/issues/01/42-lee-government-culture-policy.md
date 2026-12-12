@@ -468,13 +468,13 @@ draft: true
 
 ### 2. 집행이 정하는 몫
 
-돈이 늘어도 쓰이는 몫은 따로 정해진다. 청년문화예술패스의 2027년 확정 예산은 6,855억 원이다.[^1] 집행률이 2024년의 24.9%와 2025년의 39.0% 사이에 머문다면 쓰이는 돈은 1,707억~2,673억 원이고 남는 돈은 4,182억~5,148억 원이다.(필자 계산) 2026년의 27.2%는 8월 말 수치여서 연말에는 더 오를 수 있으므로 계산에는 앞의 두 해를 썼다.[^6] 남는 돈은 2027년 학교예술강사 국고 안 312억 원의 13배에서 16배다. 그 312억 원은 2023년 574.7억 원의 54.3%여서, 2023년 수준으로 되돌리려면 84% 더 늘려야 한다.(필자 계산)[^6] 한쪽에서는 쓰이지 않을 돈이 쌓이고, 다른 쪽에서는 이미 자리 잡은 사업이 줄어든 채로 남는다.
+돈이 늘어도 쓰이는 몫은 따로 정해진다. 청년문화예술패스의 2027년 확정 예산은 6,855억 원이다.[^1] 집행률이 2024년의 24.9%와 2025년의 39.0% 사이에 머문다면 쓰이는 돈은 1,707억~2,673억 원이고 남는 돈은 4,182억~5,148억 원이다.(필자 계산) 2026년의 27.2%는 8월 말 수치여서 연말에는 더 오를 수 있으므로 계산에는 앞의 두 해를 썼다.[^6] 남는 돈은 2027년 학교예술강사 국고 안 312억 원의 13배에서 16배 남짓이다. 그 312억 원은 2023년 574.7억 원의 54.3%여서, 2023년 수준으로 되돌리려면 84% 더 늘려야 한다.(필자 계산)[^6] 한쪽에서는 쓰이지 않을 돈이 쌓이고, 다른 쪽에서는 이미 자리 잡은 사업이 줄어든 채로 남는다.
 
 콘텐츠 쪽은 펀드가 같은 문제를 안고 있다. K-콘텐츠 펀드 출자는 2027년에 5,795억 원이 되지만,[^66] 자펀드가 결성된 첫 해의 실제 투자 비율은 2020년 22.8%에서 2025년 6.3%로 내려갔다.[^55] 출자가 투자 속도를 앞서는 간격이 좁혀지지 않으면 2028년 이후 펀드의 미집행 잔액이 다음 쟁점이 된다.
 
 ### 3. 2027년 전후에 끝나는 계획
 
-표 4의 공백은 이미 끝난 계획에서 났다. 앞으로 끝나는 계획이 같은 길을 가는지는 2026~2028년에 가려진다. 계획 기간이 2022~2026년인 출판문화산업 진흥 계획과 제5차 인쇄문화산업 진흥 계획은 2026년에 끝났다.[^69][^70] 2027년에는 제2차 문화진흥 기본계획, 제1차 예술인 복지정책 기본계획, 제2차 문화예술교육 종합계획이 끝난다.[^39][^34][^54] 후속 계획이 기간이 시작되는 해에 서지 못하면 표 4에 줄이 더 늘어난다. 이재명 정부 시기의 계획 세 건이 기간이 시작되고 6개월에서 10개월이 지나 발표되었다는 사실이 그 가능성의 근거다.
+표 4의 공백은 이미 끝난 계획에서 났다. 앞으로 끝나는 계획이 같은 길을 가는지는 2026~2028년에 가려진다. 계획 기간이 2022~2026년인 출판문화산업 진흥 계획과 제5차 인쇄문화산업 진흥 계획은 2026년에 끝난다.[^69][^70] 2027년에는 제2차 문화진흥 기본계획, 제1차 예술인 복지정책 기본계획, 제2차 문화예술교육 종합계획이 끝난다.[^39][^34][^54] 후속 계획이 기간이 시작되는 해에 서지 못하면 표 4에 줄이 더 늘어난다. 이재명 정부 시기의 계획 세 건이 기간이 시작되고 6개월에서 10개월이 지나 발표되었다는 사실이 그 가능성의 근거다.
 
 문화예술교육 종합계획은 참여율을 11.4%에서 25%로 올린다는 목표를 달고 있다. 후속 계획은 학교예술강사 국고가 77.3% 줄어든 기간의 성과를 먼저 설명해야 한다. 기관 쪽에도 변수가 있다. 개편안대로라면 문체부 소관 공공기관 8곳이 줄고, 제3차 지역문화진흥기본계획이 역할을 강화하겠다고 한 지역문화진흥원은 다른 기관과 합쳐진다.[^7][^8] 문화예술진흥법 전면개정안도 국회에 올라 있다.[^9] 이 둘은 2028년 이후 계획을 집행할 주체를 바꿀 수 있다. 계획을 새로 세우는 시점과 기관을 고치는 시점이 겹치면 계획이 늦어질 위험이 커진다.
 
@@ -1009,13 +1009,13 @@ The National Fiscal Management Plan 2026–2030 grows the culture, sports and to
 
 ### 2. The share that execution decides
 
-Even as money grows, the share that gets spent is settled separately. The settled 2027 budget for the Youth Culture Pass is 685.5 billion won.[^1] If execution stays between 24.9% in 2024 and 39.0% in 2025, the money spent is 170.7 to 267.3 billion won and the money left over is 418.2 to 514.8 billion (author's calculation). The 27.2% of 2026 is an end-of-August figure and may rise by year-end, so the calculation uses the first two years.[^6] The money left over is 13 to 16 times the proposed 2027 national funding of 31.2 billion won for school arts instructors. That 31.2 billion is 54.3% of the 57.47 billion of 2023, and restoring the 2023 level would take another 84% (author's calculation).[^6] On one side money piles up that will not be spent, and on the other a programme that had settled in remains reduced.
+Even as money grows, the share that gets spent is settled separately. The settled 2027 budget for the Youth Culture Pass is 685.5 billion won.[^1] If execution stays between 24.9% in 2024 and 39.0% in 2025, the money spent is 170.7 to 267.3 billion won and the money left over is 418.2 to 514.8 billion (author's calculation). The 27.2% of 2026 is an end-of-August figure and may rise by year-end, so the calculation uses the first two years.[^6] The money left over is a little over 13 to 16 times the proposed 2027 national funding of 31.2 billion won for school arts instructors. That 31.2 billion is 54.3% of the 57.47 billion of 2023, and restoring the 2023 level would take another 84% (author's calculation).[^6] On one side money piles up that will not be spent, and on the other a programme that had settled in remains reduced.
 
 In content, the fund has the same problem. Investment in the K-Content Fund rises to 579.5 billion won in 2027,[^66] but the share actually invested in the first year after a sub-fund is formed fell from 22.8% in 2020 to 6.3% in 2025.[^55] If the gap by which commitments outrun investment does not close, the unspent balance of the fund becomes the next issue after 2028.
 
 ### 3. Plans that end around 2027
 
-The gaps in Table 4 arose in plans that have already ended. Whether the plans now ending follow the same path will be decided between 2026 and 2028. The publishing culture industry plan and the Fifth Printing Culture Industry Promotion Plan, both covering 2022–2026, ended in 2026.[^69][^70] In 2027 the Second Culture Promotion Plan, the First Artist Welfare Policy Plan and the Second Arts and Culture Education Plan end.[^39][^34][^54] If successors do not stand in the year their period begins, Table 4 gains more rows. Three plans of the Lee government were announced six to ten months after their periods began, which is the ground for that possibility.
+The gaps in Table 4 arose in plans that have already ended. Whether the plans now ending follow the same path will be decided between 2026 and 2028. The publishing culture industry plan and the Fifth Printing Culture Industry Promotion Plan, both covering 2022–2026, end in 2026.[^69][^70] In 2027 the Second Culture Promotion Plan, the First Artist Welfare Policy Plan and the Second Arts and Culture Education Plan end.[^39][^34][^54] If successors do not stand in the year their period begins, Table 4 gains more rows. Three plans of the Lee government were announced six to ten months after their periods began, which is the ground for that possibility.
 
 The arts and culture education plan carries a goal of raising participation from 11.4% to 25%. Its successor will have to explain first the results of a period in which national funding for school arts instructors fell 77.3%. Institutions add a variable. Under the reform plan eight public bodies under the MCST are cut, and the regional culture agency, whose role the Third Regional Culture Promotion Plan says it will strengthen, is merged with other bodies.[^7][^8] The full revision of the Culture and Arts Promotion Act is also before the Assembly.[^9] Both can change who carries out plans after 2028. If the time of drawing up new plans coincides with the time of reforming institutions, the risk of delay grows.
 
