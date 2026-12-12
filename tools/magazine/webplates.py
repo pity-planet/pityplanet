@@ -76,3 +76,8 @@ CSS += """
 CSS += """
 @media(max-width:700px){.top .in{height:auto!important;flex-wrap:wrap;padding-top:6px;padding-bottom:2px}.top nav{order:3;flex:0 0 100%;margin-left:0;overflow-x:auto;gap:4px 16px}.top nav a:first-child{display:inline-flex!important}#lg{margin-left:auto}}
 """
+
+CSS += """
+.summary .sb .sp{display:block;margin:0 0 .8em}
+.summary .sb .sp:last-child{margin-bottom:0}
+"""

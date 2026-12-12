@@ -176,11 +176,11 @@ def build_html(iss, pages):
             lab_ = {'record': '기록 · RECORD', 'interview': '대화 · CONVERSATION', 'column': esc(tag)}[kind]
             nhead = (f'<header class="bhead {kind}"><div class="bh-lab">{lab_}</div><div class="bh-mid"><h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>'
                      f'<p class="oby">{num}호 · {esc(author)} · ARTICLE {i:02d}</p></div>'
-                     f'<div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div></header>')
+                     f'<div class="osum"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div></header>')
         if kind == 'note':
             nhead = (f'<header class="nhead"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>'
                      f'<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>'
-                     f'<div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div></header>')
+                     f'<div class="osum"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div></header>')
         sect = f'<section class="abody{" L note" if kind in ("note", "record", "interview", "column") else ""}{" k-" + (kind or "article")}{" g1" if f.get("grid") == "1" else ""}" style="page:a{i}"{f' data-fill="{i - 1}"' if kind in ("note", "record", "interview", "column") else ""}>{nhead}{endmark(sect, i)}</section>'
         ql = re.search(r'<blockquote[^>]*>(.*?)</blockquote>', sect, re.S)
         quote = re.sub(r'<[^>]+>', '', ql.group(1)).strip() if ql else B.g(f, 'cover', 'ko')
@@ -192,9 +192,9 @@ def build_html(iss, pages):
         mid = (q_r + f'<div class="dr-mid"><h1 style="font-size:20pt">{esc(title)}</h1><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p></div>') if q_r else f"""
     <div class="dr-mid"><h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>
     <p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>
-    <div class="osum" style="margin-top:8mm"><span class="slab">요약</span><p>{esc(summ)}</p></div></div>"""
+    <div class="osum" style="margin-top:8mm"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div></div>"""
         if q_r:
-            mid += f'<div class="osum" style="margin-top:6mm"><span class="slab">요약</span><p>{esc(summ)}</p></div>'
+            mid += f'<div class="osum" style="margin-top:6mm"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div>'
         dob = f"""
 <section class="full L dob" data-fill="{i - 1}">{P.spread_visual(a['slug'], a, i, 'L', ctx) or P.quote_visual(quote, i, title)}</section>
 <section class="full opener-r">{vis_r}<div class="dr"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>{mid}</div></section>"""
@@ -904,6 +904,7 @@ def keyword_matrix(arts):
 
 
 def first_sentences(t, n):
+    t = B.sum_flat(t)
     parts = re.split(r'(?<=[다\.])\s+', (t or '').strip())
     return ' '.join(parts[:n])
 

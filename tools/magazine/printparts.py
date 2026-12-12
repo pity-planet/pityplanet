@@ -343,3 +343,4 @@ def quote_visual(quote, i, title):
     return (f'<div style="left:22mm;right:34mm;top:96mm;border-top:2.4pt solid {O}"></div>'
             f'<div style="left:22mm;right:34mm;top:104mm;font:400 {size}pt/1.65 Mj;word-break:keep-all">{esc(q)}</div>'
             f'<div class="ds-cap" style="left:22mm;bottom:15mm"><b style="color:{O}">{i:02d}</b> {esc(title)}</div>')
+CSS += '.osum p+p{margin-top:2.2mm}\n'

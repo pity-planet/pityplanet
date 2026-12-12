@@ -47,6 +47,15 @@ def ihd(fm):
     KO_HD.update(' '.join(issue_parts(fm, 'ko')[1:]) + issue_name(fm, 'ko'))
     return bi(issue_html(fm, 'en'), issue_html(fm, 'ko'))
 
+def sum_paras(t):
+    """요약문 문단 나누기: front matter 한 줄의 글자 \\n, 실제 줄바꿈, 빈 줄 모두 문단 구분"""
+    t = (t or '').replace('\\n', '\n')
+    return [x.strip() for x in re.split(r'\n+', t) if x.strip()]
+
+
+def sum_flat(t): return ' '.join(sum_paras(t))
+
+
 def hd(en, ko):
     KO_HD.update(ko)
     return bi(esc(en), esc(ko))
@@ -758,7 +767,7 @@ def page_article(issue, i, B='../../../'):
     byline = catchip + '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
     sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
     if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
-    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se).replace(chr(10), '<br><br>'), esc(sk).replace(chr(10), '<br><br>'))}</p></aside>' if sk else ''
+    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><div class="sb">{bi(''.join(f'<span class="sp">{esc(x)}</span>' for x in sum_paras(se)), ''.join(f'<span class="sp">{esc(x)}</span>' for x in sum_paras(sk)))}</div></aside>' if sk else ''
     # editor's pull quote (excerpt_*) with optional caption/source line (caption_*); empty fields print nothing
     xk, xe = fm.get('excerpt_ko', ''), fm.get('excerpt_en', '') or fm.get('excerpt_ko', '')
     ck, ce = fm.get('caption_ko', ''), fm.get('caption_en', '') or fm.get('caption_ko', '')
