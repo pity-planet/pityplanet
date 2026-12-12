@@ -87,6 +87,12 @@ date: 2026-12-12
 
 6월 30일 이후의 광주에서 이 열병이 보인 곳은 현판과 표지판이다. 내려온 '광주광역시' 현판이 어디에 놓였는지는 알려지지 않았다. 데리다의 조건대로라면 아카이브는 장소가 정해져야 생기고, 그 현판은 아직 장소를 얻지 못한 물건이다. 표지판은 반대로 숫자가 남아 있다. 전남광주는 이름을 바꿔야 하는 간판과 도로·관광·하천·공공시설 안내표지판을 2만5,276개로 파악했고, 6월에 교체를 시작해 7월 24일까지 1,640개(6.5%)를 정비했다.[^10] 남은 것은 2만3,636개이고 정비는 내년 6월까지 이어질 계획이다.[^10] 정비한 표지판에는 아직 통합시 공식 상징이 들어가지 않았다. 상징은 9월 중 확정될 예정이라 일부는 다시 바꿔야 할 수 있다.[^10] 10월 6일 보도에는 출범 석 달이 지난 나주시 남평읍 안내 표지판에 여전히 '전라남도'와 'Jeollanam-do'가 적혀 있다.[^11] 7월 1일에 법에서 없어진 이름이 길 위에는 몇 달 더 남아 있다.
 
+<figure class="plate" id="ph2">
+<img src="img/00-gwangju-street.jpg" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="광주 시내 도로변에 선 화물차. 번호판에 광주라는 글자가 보이고 뒤로 상가 간판이 이어진다" loading="lazy">
+<figcaption><b>사진 2</b> 광주 시내 도로변. 화물차 번호판에 ‘광주’가 적혀 있다. 2011년 8월.</figcaption>
+<p class="src">사진: Jirka Matousek, 2011년 8월 5일. 출처: Flickr, 사진 번호 8415331992. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1024×683이라 인쇄 때는 작게 싣는다.</p>
+</figure>
+
 
 ## Ⅳ. 5·18 법률의 문구
 
@@ -246,6 +252,12 @@ Addenda Articles 7 and 10 do exactly this. The law fixed which new name a docume
 The book's title comes from the French *mal d'archive*. The phrase *en mal de* can mean suffering from something and also longing for it. Derrida describes the fever as chasing the archive at the very place where it slips away, never resting, repeating, wanting to return to the beginning.[^9]
 
 In Gwangju after 30 June the fever shows in the signboards. No one has said where the removed "Gwangju Metropolitan City" board was put. By Derrida's condition an archive exists only once it has a place, and that board has not yet been given one. For the signs there are numbers. The new city counted 25,276 signboards and road, tourism, river and public-facility signs that need a new name. It began replacing them in June and by 24 July had done 1,640, or 6.5%.[^10] The remaining 23,636 are to be finished by next June.[^10] The signs already replaced carry no official city symbol yet. The symbol was due to be fixed in September, so some may be replaced twice.[^10] A report of 6 October shows a sign for Namphyeong-eup in Naju, three months after the launch, still reading "Jeollanam-do".[^11] A name that ended in the statute on 1 July stayed on the road for months longer.
+
+<figure class="plate" id="ph2">
+<img src="img/00-gwangju-street.jpg" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="A lorry parked on a Gwangju street, its number plate reading Gwangju, with shop signs behind" loading="lazy">
+<figcaption><b>Photo 2</b> A street in Gwangju. The lorry's number plate reads “Gwangju”, August 2011.</figcaption>
+<p class="src">Photo: Jirka Matousek, 5 August 2011. Source: Flickr photo 8415331992. CC BY 2.0. The print edition is converted to black and white; the source is 1024×683, so it should run small in print.</p>
+</figure>
 
 
 ## IV. One phrase in the May 18 laws
