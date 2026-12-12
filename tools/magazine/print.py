@@ -140,7 +140,8 @@ def build_html(iss, pages):
             num_html = f'<span class="num">{c["roman"]}</span>' if c['roman'] else ''
             lab = f'{c["label"]} / {nrom:02d}' if c['roman'] else c['label']
             strip = ascii_slice(a, c['n'], nrom, i) if c['roman'] else ''
-            sect += f'''<h2 class="ch{'' if c['roman'] else ' plain'}"><span class="cl">{lab}</span>{num_html}<span class="cht">{esc(c["name"])}</span>{strip}</h2>{c["html"]}'''
+            brk = ' brk' if (i, k) in BRK else ''
+            sect += f'''<h2 class="ch{'' if c['roman'] else ' plain'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{esc(c["name"])}</span>{strip}</h2>{c["html"]}'''
         sect = f'<section class="abody" style="page:a{i}">{sect}</section>'
         exc = f.get('excerpt_ko', '')
         pull = f'<blockquote class="opull">{esc(exc)}</blockquote>' + (f'<p class="ocap">{esc(f.get("caption_ko", ""))}</p>' if f.get('caption_ko') else '') if exc else ''
@@ -295,6 +296,7 @@ i{font-style:normal}
 .abody p.kw{column-span:all;font:8.25pt/1.7 Px;margin:0 0 5mm;border-bottom:.6pt solid #000;padding-bottom:3mm}
 .abody p.kw span{font-weight:700;margin-right:3mm}
 .abody h2.ch:first-child{margin-top:0}
+.abody h2.ch.brk{break-before:page;margin-top:0}
 .abody h2.ch{column-span:all;position:relative;display:flex;align-items:center;gap:7mm;margin:10mm 0 6mm;padding:0;background:#000;color:#F7F3EA;min-height:30mm;break-inside:avoid}
 .ch .cl{position:absolute;left:5mm;top:3.2mm;font:700 8.25pt/1 Px;letter-spacing:.06em}
 .ch .num{flex:none;width:32mm;text-align:center;font:700 48pt/1 Px;padding:7mm 0 2.5mm;border-right:1.4pt solid #F7F3EA}
@@ -576,6 +578,35 @@ def render_file(work, name, pdf):
         pg.pdf(path=pdf, prefer_css_page_size=True, print_background=True); b.close()
 
 
+BRK = set()  # chapters (article, k) whose head would sit low on a page: start them on a new page instead
+LOW_HEAD_MM = 125  # a chapter label lower than this (from the page bottom, incl. bleed) leaves too little room under the head
+
+
+def low_heads(pdf, iss, found):
+    """Chapter heads that landed in the lower part of a page. Typesetting rule: a chapter head needs room for its first lines."""
+    from pypdf import PdfReader
+    r = PdfReader(pdf)
+    low = set()
+    labels = {}
+    for i, a in enumerate(iss['arts'], 1):
+        for k, c in enumerate(article_chapters(a), 1):
+            labels[(i, c['label'].replace(' ', ''))] = (i, k)
+    starts = sorted((pn, i) for (i, k), pn in ((key, v) for key, v in found.items() if key != 'colo') if k == 0)
+    mm = 72 / 25.4
+    for pn, pg in enumerate(r.pages, 1):
+        art = max((i for st, i in starts if st <= pn), default=0)
+        bits = []
+        pg.extract_text(visitor_text=lambda t, cm, tm, fd, fs: bits.append((t, tm[5] * cm[3] + cm[5] if cm else tm[5])))
+        for j, (t, y) in enumerate(bits):
+            if 'CHAPTER' not in t: continue
+            run = re.sub(r'\s+', '', ''.join(b[0] for b in bits[j:j + 4]))
+            m = re.search(r'CHAPTER\d\d', run)
+            if m and (art, m.group(0)) in labels and y < LOW_HEAD_MM * mm:
+                key = labels[(art, m.group(0))]
+                low.add(key)
+    return low
+
+
 def find_pages(pdf, iss):
     """First page of every article {(i,0)} and chapter {(i,k)}; found from the markers printed on those pages."""
     from pypdf import PdfReader
@@ -681,15 +712,17 @@ def main():
     try:
         make_cover(work)
         pages = {}
-        for npass in (1, 2):
+        for npass in range(1, 7):
             h = build_html(iss, pages)
             make_fonts(work, h)
             tmp = os.path.join(work, f'p{npass}.pdf')
             render(work, h, tmp)
             found, total = find_pages(tmp, iss)
-            print(f'pass {npass}: {total} pages, article pages {found}')
-            if found == pages: break
+            low = low_heads(tmp, iss, found) - BRK
+            print(f'pass {npass}: {total} pages, low chapter heads moved to a new page: {sorted(low)}')
+            if found == pages and not low: break
             pages = found
+            BRK.update(low)
         # stranded headings found by the lint get a column break; re-render (max 3 rounds) until clean
         import print_lint
         for rnd in range(3):
