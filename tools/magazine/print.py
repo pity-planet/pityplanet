@@ -112,7 +112,7 @@ def build_html(iss, pages):
         toc.append(f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></div><ol class="tch">{rows}</ol></li>')
         short = esc(title).replace('"', '')
         css_pages += f'''
-@page a{i}:left{{margin:24mm 27mm 26mm 21mm;@top-left{{content:".webwobble · {num}호";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+@page a{i}:left{{margin:24mm 27mm 26mm 21mm;@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
 @page a{i}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
 '''
         sect = ''
@@ -148,7 +148,7 @@ def build_html(iss, pages):
     return f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>.webwobble {num}호</title><style>{css}</style></head><body>
 <section class="cover">
   <div class="c-issue"><b>ISSUE {num}</b><span>{esc(date)}</span></div>
-  <div class="c-logo"><span class="o">.web</span>wobble</div>
+  <div class="c-logo"><img src="logo_reverse.svg" alt=".webwobble"></div>
   <div class="c-theme"><b>{esc(theme)}</b><span>{esc(theme_en).upper()}</span></div>
   <div class="c-tags">{cover_tags}</div>
   <ul class="c-list">{cover_list}</ul>
@@ -175,7 +175,7 @@ def build_html(iss, pages):
   </dl>
 </section>
 <section class="back">
-  <div class="b-logo"><span class="o">.web</span>wobble</div>
+  <div class="b-logo"><img src="logo_reverse.svg" alt=".webwobble"></div>
   <div class="b-url">pity-planet.github.io/pityplanet</div>
   {ascii_print(104, 14, 99, 'flow', FLOW)}
 </section>
@@ -212,7 +212,8 @@ i{font-style:normal}
 .cover>*{position:absolute}
 .c-issue{left:15mm;top:15mm;background:#000;color:#F7F3EA;padding:3.2mm 4mm 3.4mm;font:700 15pt/1.3 Px;display:flex;gap:6mm;align-items:baseline}
 .c-issue span{font:400 11pt Px}
-.c-logo{left:15mm;right:15mm;top:42mm;background:#000;color:#F7F3EA;font:800 53pt/1 Unb;padding:7mm 6mm 8mm;letter-spacing:-.02em;white-space:nowrap}
+.c-logo{left:15mm;right:15mm;top:42mm;background:#000;padding:8mm 7mm 8mm}
+.c-logo img{display:block;width:100%;height:auto}
 .c-theme{left:15mm;bottom:78mm;background:#F7F3EA;color:#000;padding:5mm 7mm 6mm}
 .c-theme b{display:block;font:700 46pt/1.1 Px}
 .c-theme span{display:block;font:700 11pt/1.2 Px;margin-top:3mm;letter-spacing:.04em}
@@ -350,7 +351,8 @@ figure.chart .src{font:6.9pt/1.55 Mj;margin:3mm 0 0;text-align:left}
 /* ---- back cover */
 .back{page:back;break-before:page;position:relative;width:216mm;height:281mm;background:#000;color:#F7F3EA;overflow:hidden}
 .back>*{position:absolute}
-.b-logo{left:27mm;top:100mm;font:800 40pt/1 Unb;letter-spacing:-.02em}
+.b-logo{left:27mm;top:100mm;width:120mm}
+.b-logo img{display:block;width:100%;height:auto}
 .b-url{left:27mm;top:128mm;font:9.9pt Px}
 .back .asc{left:24mm;bottom:30mm;width:168mm}
 .back .asc pre{color:#F7F3EA}
@@ -382,6 +384,11 @@ def make_fonts(work, html_text):
 
 
 def make_cover(work):
+    t = open(os.path.join(ROOT, 'brand', 'logo', 'webwobble_wordmark_color.svg'), encoding='utf-8').read()
+    t = re.sub(r'width="7428" height="1042"', 'width="128" height="18"', t, count=1)  # 34 mm wide for the running head
+    open(os.path.join(work, 'logo_small.svg'), 'w', encoding='utf-8').write(t)
+    for n, f in (('logo_reverse.svg', 'webwobble_wordmark_reverse.svg'), ('logo_color.svg', 'webwobble_wordmark_color.svg')):
+        shutil.copy(os.path.join(ROOT, 'brand', 'logo', f), os.path.join(work, n))
     import numpy as np
     from PIL import Image
     p = os.path.join(work, '_ps.png')
@@ -407,6 +414,14 @@ def render(work, html_text, pdf):
         b.close()
 
 
+def render_file(work, name, pdf):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch(args=['--no-sandbox'], **({'executable_path': os.environ['WW_CHROME']} if os.environ.get('WW_CHROME') else {}))
+        pg = b.new_page(); pg.goto('file://' + os.path.join(work, name)); pg.wait_for_timeout(200)
+        pg.pdf(path=pdf, prefer_css_page_size=True, print_background=True); b.close()
+
+
 def find_pages(pdf, iss):
     """First page of every article {(i,0)} and chapter {(i,k)}; found from the markers printed on those pages."""
     from pypdf import PdfReader
@@ -425,16 +440,26 @@ def find_pages(pdf, iss):
             mark = c['label'].replace(' ', '')
             for pi in range(starts[i], end):
                 if mark in txt[pi - 1]: found[(i, k)] = pi; break
+    for pi, t in enumerate(txt, 1):
+        if '판권' in t and '제호' in t and pi > max(starts.values(), default=0): found['colo'] = pi; break
     return found, len(txt)
 
 
-def finish(pdf_in, pdf_out, screen_out, title):
+def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
     from pypdf import PdfReader, PdfWriter
     from pypdf.generic import RectangleObject
     r = PdfReader(pdf_in); w = PdfWriter()
     for pg in r.pages: w.add_page(pg)
     if len(w.pages) % 2:  # back cover must fall on an even page: blank leaf before it
         w.insert_blank_page(width=w.pages[0].mediabox.width, height=w.pages[0].mediabox.height, index=len(w.pages) - 1)
+    if logo_pdf and body_pages:  # running-head logo, stamped as vector on every body page
+        from pypdf import Transformation
+        for pn in body_pages:
+            pg = w.pages[pn - 1]
+            lg = PdfReader(logo_pdf).pages[0]
+            x = (21 if pn % 2 == 0 else 27) * MM
+            y = float(pg.mediabox.top) - 21 * MM
+            pg.merge_transformed_page(lg, Transformation().translate(x, y))
     d = BLEED * MM
     for pg in w.pages:
         mb = pg.mediabox
@@ -476,7 +501,15 @@ def main():
             if found == pages: break
             pages = found
         num = iss['num']
-        finish(tmp, os.path.join(OUT, f'webwobble-{num}.pdf'), os.path.join(OUT, f'webwobble-{num}-screen.pdf'), f'.webwobble {num}호')
+        body = []
+        n_art = len(iss['arts'])
+        for i in range(1, n_art + 1):
+            end = pages.get((i + 1, 0), pages.get('colo', total + 1))
+            body += list(range(pages[(i, 0)] + 1, end))
+        lp = os.path.join(work, 'logo_head.pdf')
+        open(os.path.join(work, 'logo_head.html'), 'w').write('<style>@page{size:34mm 5mm;margin:0}body{margin:0}img{display:block;width:34mm}</style><img src="logo_color.svg">')
+        render_file(work, 'logo_head.html', lp)
+        finish(tmp, os.path.join(OUT, f'webwobble-{num}.pdf'), os.path.join(OUT, f'webwobble-{num}-screen.pdf'), f'.webwobble {num}호', body, lp)
         print('wrote', os.path.join(OUT, f'webwobble-{num}.pdf'))
     finally:
         if not os.environ.get('WW_KEEP'): shutil.rmtree(work, ignore_errors=True)
