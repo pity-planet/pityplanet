@@ -410,7 +410,7 @@ date: 2026-12-12
 
 첫째, 라이브 클럽의 센서스를 실시한다. 근거는 현황 장에서 확인한 빈칸이다. 제도 논의가 한창인데 대상이 되는 공연장의 수와 영업 형태, 대관료와 소득 구조를 보여 주는 통계가 없다. 영국 센서스는 하루의 관찰과 온라인 설문을 결합해 정책 담당자에게 보여 줄 자료를 만들었다(Behr et al. 2019). 예상되는 반론은 조사 비용이다. 영국은 연구자가 무료 도구를 공개했으므로 이를 바탕으로 시작할 수 있다.
 
-둘째, 영상과 예매를 잇는다. 세션 영상 아래에 가까운 공연의 예매 링크를 붙이고 영상 조회와 예매를 한 이용자 단위로 세는 방법을 정한다. 근거는 라이브클럽데이와 트랙제로의 사례다. 온라인 소개와 현장 공연을 묶은 사업에서 관객이 늘었다. 예상되는 반론은 링크를 눌러 실제로 표를 사는 사람이 극히 적을 것이라는 점이다. 맞는 지적이다. 그래서 먼저 재 보아야 한다. 몇 개월의 시범으로 클릭과 예매를 세어 보면 영상이 공연장에 얼마나 도움이 되는지 처음으로 숫자로 말할 수 있다.
+둘째, 영상과 예매를 잇는다. 세션 영상 아래에 가까운 공연의 예매 링크를 붙이고 영상 조회와 예매를 한 이용자 단위로 세는 방법을 정한다. 근거는 라이브클럽데이와 트랙제로의 사례다. 트랙제로는 멜론이 1,000여 아티스트를 소개해 온 코너로 2025년 4월에 3주년을 맞았다(다음뉴스 2025.4.23). 온라인 소개와 현장 공연을 묶은 사업에서 관객이 늘었다. 예상되는 반론은 링크를 눌러 실제로 표를 사는 사람이 극히 적을 것이라는 점이다. 맞는 지적이다. 그래서 먼저 재 보아야 한다. 몇 개월의 시범으로 클릭과 예매를 세어 보면 영상이 공연장에 얼마나 도움이 되는지 처음으로 숫자로 말할 수 있다.
 
 셋째, 영상 제작을 공연장에 둔다. 온스테이지는 한 스튜디오에서 만들었다. 소극장에 간단한 촬영 설비를 두고 공연을 그대로 담으면 공연장이 영상 자산을 갖게 된다. 근거는 앞 절의 구조 진단이다. 2027년 안에서 지역 공연 지원은 70곳으로 늘어나므로 그 예산의 일부를 설비와 촬영에 쓸 수 있는지 검토할 만하다. 예상되는 반론은 소극장이 촬영과 편집 인력을 감당하기 어렵다는 것이다. 설비를 지원하고 편집을 공동 작업으로 돌리는 방법을 생각할 수 있다. 예산 판단은 소관 부처의 몫이다.
 
@@ -886,7 +886,7 @@ The proposals below are drawn from the facts this study confirmed. Their effects
 
 First, run a census of live clubs. The ground is the blank confirmed in the situation chapter. While the policy debate is at its height, there are no statistics on the number of venues in question, their business forms, rental fees or income structure. The UK census combined a day of observation with an online survey to produce data for policymakers (Behr et al. 2019). The expected objection is survey cost. Since the UK researchers released free tools, a start can be made from them.
 
-Second, link video to ticketing. Put a booking link for a nearby show under session video, and decide how to count video views and bookings at the level of one user. The ground is the cases of Live Club Day and Track Zero, where programs joining online introduction with live shows saw audiences grow. The expected objection is that very few people will click and actually buy. That is fair, so measure first. A pilot of a few months counting clicks and bookings would give the first numbers on how much video helps venues.
+Second, link video to ticketing. Put a booking link for a nearby show under session video, and decide how to count video views and bookings at the level of one user. The ground is the cases of Live Club Day and Track Zero (Melon's feature introducing some 1,000 artists, which marked its third anniversary in April 2025; Daum News 2025.4.23), where programs joining online introduction with live shows saw audiences grow. The expected objection is that very few people will click and actually buy. That is fair, so measure first. A pilot of a few months counting clicks and bookings would give the first numbers on how much video helps venues.
 
 Third, put video production in venues. Onstage worked from one studio. If small theaters had simple filming gear and recorded shows as they are, venues would hold video assets. The ground is the structural diagnosis in the previous section. Since regional performance support rises to 70 sites in the 2027 proposal, it is worth examining whether part of that budget can go to gear and filming. The expected objection is that small theaters cannot manage filming and editing staff. Supporting the gear and sharing the editing work is one way. Budget decisions belong to the responsible ministry.
 
