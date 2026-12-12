@@ -546,11 +546,11 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
             res = pg['/Resources'].get_object()
             if '/XObject' not in res: res[NameObject('/XObject')] = DictionaryObject()
             res['/XObject'].get_object()[NameObject('/WWLogo')] = fref
-            x = (21 if pn % 2 == 0 else 27) * MM; y = float(pg.mediabox.top) - 21 * MM
+            x = (44 if pn % 2 == 0 else 22) * MM; y = float(pg.mediabox.top) - 26 * MM  # spec: logo 34 mm wide, left edge of the text block, 24 mm from the top
             st = DecodedStreamObject(); st.set_data(f'q 1 0 0 1 {x:.2f} {y:.2f} cm /WWLogo Do Q'.encode())
             old = pg.raw_get('/Contents')
-            arr = ArrayObject(list(old.get_object())) if isinstance(old.get_object(), ArrayObject) else ArrayObject([old])
-            arr.append(w._add_object(st))
+            q0 = DecodedStreamObject(); q0.set_data(b'q'); q1 = DecodedStreamObject(); q1.set_data(b'Q')  # Chrome leaves its flip transform open
+            arr = ArrayObject([w._add_object(q0)] + (list(old.get_object()) if isinstance(old.get_object(), ArrayObject) else [old]) + [w._add_object(q1), w._add_object(st)])
             pg[NameObject('/Contents')] = arr
     d = BLEED * MM
     for pg in w.pages:
@@ -560,7 +560,6 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
         pg.trimbox = RectangleObject([x0 + d, y0 + d, x1 - d, y1 - d])
     w.add_metadata({'/Title': title, '/Author': '.webwobble', '/Creator': 'tools/magazine/print.py', '/Producer': '.webwobble',
                     '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
-    w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
     for pg in w.pages: pg.compress_content_streams()
     with open(pdf_out, 'wb') as f: w.write(f)
     marks_out = pdf_out.replace('.pdf', '-marks.pdf')
@@ -585,7 +584,7 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
         np_.merge_page(mk)
         wm.add_page(np_)
     wm.add_metadata({'/Title': title + ' (crop marks)', '/Author': '.webwobble', '/CreationDate': 'D:20261212000000Z', '/ModDate': 'D:20261212000000Z'})
-    wm.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    wm.compress_identical_objects(remove_duplicates=True)
     with open(marks_out, 'wb') as f: wm.write(f)
     s = PdfWriter()
     r2 = PdfReader(pdf_out)
