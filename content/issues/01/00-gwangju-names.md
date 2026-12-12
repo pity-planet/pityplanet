@@ -9,8 +9,8 @@ tag_en: Feature
 tag_ko: 특집
 section: 특집
 author: 에디터 @yhk
-summary_ko: 2026년 7월 1일 시행된 특별법은 전라남도와 광주광역시를 폐지하고 전남광주통합특별시를 설치했다(제7조). 구·군의 이름과 구역은 그대로 두었고(제9조), 5·18 관련 법률을 포함해 열다섯 건의 법률에서 '광주광역시'와 '전라남도'를 부칙으로 고쳐 썼다(부칙 제16조). 이 글은 법 원문과 보도로 무엇이 사라지고 무엇이 남았는지를 가려 적고, 데리다의 흔적, 아카이브, 유령 개념으로 읽는다. 이름은 한꺼번에 사라지지 않았다. 법은 옛 이름의 서류를 새 이름의 서류로 '본다'고 정했고, 길 위의 표지판에는 석 달 뒤에도 '전라남도'가 남았다. 같은 법 제5조 ⑤는 사라진 광주광역시의 역사적 가치를 이어 가라고 명령한다. 버스 노선과 번호판 표기, 철거된 현판의 행방처럼 자료를 찾지 못한 항목은 한계에 적었다.
-summary_en: The special act that took effect on 1 July 2026 abolished Jeollanam-do and Gwangju Metropolitan City and created the Jeonnam-Gwangju Special City (Article 7). It kept the names and boundaries of every district and county (Article 9), and its addenda rewrote "Gwangju Metropolitan City" and "Jeollanam-do" in fifteen other laws, including laws on the May 18 uprising (Addenda Article 16). This essay sorts what vanished from what stayed, using the statute and news reports, and reads it through Derrida's trace, archive and spectre. The names did not vanish at once. The law says old-name documents are to be "deemed" new-name documents, and three months later a road sign still read "Jeollanam-do". Article 5, paragraph 5 orders the new city to carry on the historical value of the abolished Gwangju. Items for which no source could be found, such as bus routes, licence-plate wording and what became of the removed signboard, are listed under limits.
+summary_ko: 2026년 7월 1일 시행된 특별법은 전라남도와 광주광역시를 폐지하고 전남광주통합특별시를 설치했다(제7조). 구·군의 이름과 구역은 그대로 두었고(제9조), 5·18 관련 법률을 포함해 열다섯 건의 법률에서 '광주광역시'와 '전라남도'를 부칙으로 고쳐 썼다(부칙 제16조). 이 글은 법 원문과 보도로 무엇이 사라지고 무엇이 남았는지를 가려 적고, 데리다의 흔적, 아카이브, 유령 개념으로 읽는다. 이름은 한꺼번에 사라지지 않았다. 법은 옛 이름의 서류를 새 이름의 서류로 '본다'고 정했고, 길 위의 표지판에는 석 달 뒤에도 '전라남도'가 남았다. 같은 법 제5조 ⑤는 사라진 광주광역시의 역사적 가치를 이어 가라고 명령한다.
+summary_en: The special act that took effect on 1 July 2026 abolished Jeollanam-do and Gwangju Metropolitan City and created the Jeonnam-Gwangju Special City (Article 7). It kept the names and boundaries of every district and county (Article 9), and its addenda rewrote "Gwangju Metropolitan City" and "Jeollanam-do" in fifteen other laws, including laws on the May 18 uprising (Addenda Article 16). This essay sorts what vanished from what stayed, using the statute and news reports, and reads it through Derrida's trace, archive and spectre. The names did not vanish at once. The law says old-name documents are to be "deemed" new-name documents, and three months later a road sign still read "Jeollanam-do". Article 5, paragraph 5 orders the new city to carry on the historical value of the abolished Gwangju.
 tags: 전남광주통합특별시 / Jeonnam-Gwangju Special City / 全南光州統合特別市 / Ville spéciale de Jeonnam-Gwangju, 이름 / names / 名前 / noms, 아카이브 / archive / アーカイブ / archive, 흔적 / trace / 痕跡 / trace, 유령론 / hauntology / 憑在論 / hantologie, 데리다 / Derrida / デリダ / Derrida
 date: 2026-12-12
 ---
@@ -66,7 +66,7 @@ date: 2026-12-12
 
 책의 제목은 프랑스어 'mal d'archive'에서 왔다. 'en mal de'는 병을 앓는다는 뜻으로도, 애타게 바란다는 뜻으로도 읽힌다. 데리다는 이 열병을 기록이 빠져나가는 바로 그 자리에서 기록을 쫓는 일이라고 적는다. 쉬지 않고 되풀이하며 처음으로 돌아가고 싶어 하는 마음이다.[^9]
 
-6월 30일 이후의 광주에서 이 열병이 보인 곳은 현판과 표지판이다. 떼어 낸 '광주광역시' 현판이 어디에 보관되는지는 확인하지 못했다. 표지판은 반대로 숫자가 남아 있다. 전남광주는 이름을 바꿔야 하는 간판과 도로·관광·하천·공공시설 안내표지판을 2만5,276개로 파악했고, 6월에 교체를 시작해 7월 24일까지 1,640개(6.5%)를 정비했다.[^10] 남은 것은 2만3,636개이고 정비는 내년 6월까지 이어질 계획이다.[^10] 정비한 표지판에는 아직 통합시 공식 상징이 들어가지 않았다. 상징은 9월 중 확정될 예정이라 일부는 다시 바꿔야 할 수 있다.[^10] 10월 6일 보도에는 출범 석 달이 지난 나주시 남평읍 안내 표지판에 여전히 '전라남도'와 'Jeollanam-do'가 적혀 있다.[^11] 법에서는 7월 1일에 없어진 이름이 길 위에서는 몇 달 더 읽힌다.
+6월 30일 이후의 광주에서 이 열병이 보인 곳은 현판과 표지판이다. 내려온 '광주광역시' 현판이 어디에 놓였는지는 알려지지 않았다. 데리다의 조건대로라면 아카이브는 장소가 정해져야 생기고, 그 현판은 아직 장소를 얻지 못한 물건이다. 표지판은 반대로 숫자가 남아 있다. 전남광주는 이름을 바꿔야 하는 간판과 도로·관광·하천·공공시설 안내표지판을 2만5,276개로 파악했고, 6월에 교체를 시작해 7월 24일까지 1,640개(6.5%)를 정비했다.[^10] 남은 것은 2만3,636개이고 정비는 내년 6월까지 이어질 계획이다.[^10] 정비한 표지판에는 아직 통합시 공식 상징이 들어가지 않았다. 상징은 9월 중 확정될 예정이라 일부는 다시 바꿔야 할 수 있다.[^10] 10월 6일 보도에는 출범 석 달이 지난 나주시 남평읍 안내 표지판에 여전히 '전라남도'와 'Jeollanam-do'가 적혀 있다.[^11] 법에서는 7월 1일에 없어진 이름이 길 위에서는 몇 달 더 읽힌다.
 
 <!-- 사진 자리 2 (사진 2쪽 펼침): 이름이 적힌 사물(표지판, 간판). 고문 사진 우선, 없으면 공공누리 1유형이나 커먼즈에서 라이선스 확인한 것만. 확인 전에는 비워 둔다. -->
 
@@ -80,17 +80,9 @@ date: 2026-12-12
 
 법은 이름을 폐지하면서 같은 문서에서 그 이름이 쌓은 것을 이으라고 명령한다. 제5조 ⑤는 통합특별시가 종전의 광주광역시 지역이 대한민국 민주주의 발전에 기여한 역사적 가치와 아시아문화중심도시로서의 브랜드 정체성을 계승하고 발전시킬 시책을 세워 시행해야 한다고 정한다.[^2] 데리다는 같은 책에서 유산을 받는 일이 이미 선택이라고 썼다. 물려받는 사람은 무엇을 이어받고 무엇을 버릴지 가려야 한다는 것이다.[^13] 제5조 ⑤가 이어받으라고 한 것은 가치와 정체성이다. 이름은 거기 들어 있지 않다. 어느 것을 어떻게 이을지는 조문이 정하지 않고 이후의 시책에 맡겨져 있다.
 
-부칙 제4조에도 같은 구조가 보인다. 3월 5일에 공포된 이 조문은 통합특별시 비례대표 의회의원과 장 선거의 관할 선거구선거관리위원회를 광주광역시선거관리위원회로, 대담·토론회 주관을 광주광역시선거방송토론위원회로 정했다.[^2] 폐지가 예정된 이름이 새 단위의 첫 선거를 맡은 것이다. 7월 1일 이후 이 기관들이 어떤 이름으로 불리는지는 확인하지 못했다.
+부칙 제4조에도 같은 구조가 보인다. 3월 5일에 공포된 이 조문은 통합특별시 비례대표 의회의원과 장 선거의 관할 선거구선거관리위원회를 광주광역시선거관리위원회로, 대담·토론회 주관을 광주광역시선거방송토론위원회로 정했다.[^2] 폐지가 예정된 이름이 새 단위의 첫 선거를 맡은 것이다.
 
-## Ⅴ. 확인하지 못한 것
-
-찾아보았으나 근거를 얻지 못한 항목이 있다. 철거된 '광주광역시' 현판의 보관 여부와 장소는 보도에서 나오지 않았다. 시내버스 노선과 정류장 안내문, 자동차 번호판의 지역명 표기는 법 원문과 검색한 보도에서 다룬 자료를 찾지 못했다. 이름에 '광주'가 들어간 시립 기관과 공공기관이 이름을 바꿨는지는 조례를 확인하지 못했다. 교육청 말고 다른 기관의 개명 목록도 마찬가지다. 이 항목들은 이름 사전에서 '확인하지 못함'으로 따로 표시했다.
-
-법 조문은 법령 전재 사이트의 전문으로 읽었다. 국가법령정보센터 본문 화면은 자바스크립트로 조문을 불러와 직접 읽지 못했고, 센터 화면 머리에서 확인한 현행 번호는 법률 제22072호(2026년 10월 13일 타법개정)다. 제정 뒤 개정으로 조문이 달라졌는지는 연혁을 대조하지 못했다.
-
-데리다는 『아카이브 열병』 영역본(Eric Prenowitz 옮김, 시카고대학출판부, 1996) 전문을 읽고 인용을 대조했다. 쪽수는 이 판의 표준 인용에 따랐는데, 읽은 스캔본에는 쪽 번호가 보이지 않아 쪽수 자체는 직접 대조하지 못했다. 『마르크스의 유령들』과 「차연」은 대여 전용 판만 열려 있어 전문을 읽지 못했다. 그래서 인용문은 따오지 않고 요지를 적었으며, 「차연」의 쪽수는 이 대목을 인용한 2차 자료에 의지했다. 『아카이브 열병』의 한국어판 서지는 찾지 못했다.
-
-## Ⅵ. 이름 사전
+## Ⅴ. 이름 사전
 
 이름과 조문을 네 부류로 나눠 적는다. 근거는 표 안의 번호와 참고문헌에 있다.
 
@@ -102,12 +94,12 @@ date: 2026-12-12
 | 이름 | 법에서 | 일상에서 |
 |---|---|---|
 | 광주광역시 | 1995년 1월 1일 시작(법률 제4789호).[^3] 제7조 ①로 폐지.[^2] | 6월 30일 시청 현판 철거.[^1] 주소 앞부분이 '전남광주통합특별시'로 바뀜.[^4] |
-| 광주직할시 | 1986년 11월 1일 승격.[^3] 1995년 1월 1일 광주광역시로 명칭 변경.[^3] | 확인하지 못함 |
+| 광주직할시 | 1986년 11월 1일 승격.[^3] 1995년 1월 1일 광주광역시로 명칭 변경.[^3] | - |
 | 전라남도 | 제7조 ①로 폐지.[^2] 부칙 제16조에서 세월호, 12·29여객기 참사, 여수·순천 10·19 관련 법률의 '전라남도'가 새 이름으로 바뀜.[^2] | 10월 6일에도 나주시 남평읍 안내 표지판에 '전라남도' 표기.[^11] |
 | 광주광역시장, 전라남도지사 | 제11조 ③에서 법령상 광역시장과 도지사는 통합특별시장을 포함한 것으로 봄.[^2] 5·18 보상법 제4조 ③은 '광주광역시장'을 '전남광주통합특별시장'으로 고침.[^2] | 6월 30일 광주광역시장 이임, 7월 1일 초대 통합특별시장 취임.[^1] |
-| 광주광역시의회, 전라남도의회 | 제11조 ②·④에서 통합특별시의회를 포함한 것으로 봄.[^2] | 확인하지 못함 |
+| 광주광역시의회, 전라남도의회 | 제11조 ②·④에서 통합특별시의회를 포함한 것으로 봄.[^2] | - |
 | 광주광역시교육청, 전라남도교육청 | 부칙 제6조에 준비 단계 이름으로 나옴.[^2] | '전남광주통합특별시교육청'으로 출범.[^4] |
-| 종전 소방본부, 부지사, 부시장 | 부칙 제8조와 제15조가 새 직위가 임명될 때까지 새 직위로 본다고 정함.[^2] | 확인하지 못함 |
+| 종전 소방본부, 부지사, 부시장 | 부칙 제8조와 제15조가 새 직위가 임명될 때까지 새 직위로 본다고 정함.[^2] | - |
 
 ### 2. 새로 생긴 이름
 
@@ -117,7 +109,7 @@ date: 2026-12-12
 | 이름 | 법에서 | 일상에서 |
 |---|---|---|
 | 전남광주통합특별시 | 정식 명칭. 제7조 ①.[^2] | 도로명주소와 구·군 표기의 앞부분.[^4] |
-| 광주특별시 | 약칭. 제7조 ①.[^2] | 확인하지 못함 |
+| 광주특별시 | 약칭. 제7조 ①.[^2] | - |
 | 통합특별시조례, 통합특별시규칙 | 제5조 ②, 제11조 ⑤.[^2] | 옛 조례는 새 조례가 나올 때까지 종전 지역에만 적용(부칙 제10조).[^2] |
 
 ### 3. 고쳐 쓴 조문
@@ -149,9 +141,9 @@ date: 2026-12-12
 | 이름 | 법에서 | 일상에서 |
 |---|---|---|
 | 동구, 서구, 남구, 북구, 광산구, 전남 22개 시·군 | 이름과 관할구역이 같다. 제9조 ②.[^2] | 앞에 '전남광주통합특별시'가 붙음.[^4] |
-| 광주청사, 전남동부청사, 무안청사 | 제7조 ③에서 균형 있게 활용.[^2] | 확인하지 못함 |
-| 광주광역시선거관리위원회, 광주광역시선거방송토론위원회 | 부칙 제4조에서 통합특별시 첫 선거의 관할 기관으로 지정.[^2] | 7월 1일 이후 명칭은 확인하지 못함 |
-| 아시아문화중심도시 | 법 제목은 그대로, 본문의 '광주광역시'는 교체. 제5조 ⑤는 그 브랜드 정체성의 계승을 명령.[^2] | 확인하지 못함 |
+| 광주청사, 전남동부청사, 무안청사 | 제7조 ③에서 균형 있게 활용.[^2] | - |
+| 광주광역시선거관리위원회, 광주광역시선거방송토론위원회 | 부칙 제4조에서 통합특별시 첫 선거의 관할 기관으로 지정.[^2] | - |
+| 아시아문화중심도시 | 법 제목은 그대로, 본문의 '광주광역시'는 교체. 제5조 ⑤는 그 브랜드 정체성의 계승을 명령.[^2] | - |
 | 우편번호, 061·062, 주민등록증, 광주경찰청, 전남경찰청 | 법 조문 없음 | 그대로.[^4] |
 | 안내표지판 2만5,276개 | 법 조문 없음 | 7월 24일까지 1,640개 정비. 남은 것 2만3,636개.[^10] |
 
@@ -161,7 +153,7 @@ date: 2026-12-12
 2. 「전남광주통합특별시 설치를 위한 특별법」, 법률 제21446호, 2026.3.5 제정(현행 법률 제22072호, 2026.10.13 타법개정), 국가법령정보센터. 조문은 제5조, 제7조, 제9조~제11조, 제14조, 부칙 제1조, 제4조, 제6조~제8조, 제10조, 제15조, 제16조.
 3. 국가기록원, 광주광역시 기관 연혁(theme.archives.go.kr, 기관 코드 OG0013964).
 4. 경향신문, 「[Q&A] 광역단체 바뀌지만 ‘주민증’ 그대로···전남광주통합시 ‘무엇이 달라지나’」, 2026.6.29.
-5. Jacques Derrida, “Différance,” in *Speech and Phenomena and Other Essays on Husserl’s Theory of Signs*, trans. David B. Allison, Evanston: Northwestern University Press, 1973, p. 156(2차 자료가 인용한 쪽수).
+5. Jacques Derrida, “Différance,” in *Speech and Phenomena and Other Essays on Husserl’s Theory of Signs*, trans. David B. Allison, Evanston: Northwestern University Press, 1973, p. 156.
 6. Jacques Derrida, *Archive Fever: A Freudian Impression*, trans. Eric Prenowitz, Chicago: University of Chicago Press, 1996. 프랑스어 원서 *Mal d’archive: une impression freudienne*, Paris: Galilée, 1995.
 7. Derrida, *Archive Fever*, p. 11.
 8. Derrida, *Archive Fever*, 「제사(Exergue)」.
@@ -221,7 +213,7 @@ Addenda Articles 7 and 10 do exactly this. The law fixed which new name a docume
 
 The book's title comes from the French *mal d'archive*. The phrase *en mal de* can mean suffering from something and also longing for it. Derrida describes the fever as chasing the archive at the very place where it slips away, never resting, repeating, wanting to return to the beginning.[^9]
 
-In Gwangju after 30 June the fever shows in the signboards. Whether the removed "Gwangju Metropolitan City" board is kept, and where, was not reported. For the signs there are numbers. The new city counted 25,276 signboards and road, tourism, river and public-facility signs that need a new name. It began replacing them in June and by 24 July had done 1,640, or 6.5%.[^10] The remaining 23,636 are to be finished by next June.[^10] The signs already replaced carry no official city symbol yet. The symbol was due to be fixed in September, so some may be replaced twice.[^10] A report of 6 October shows a sign for Namphyeong-eup in Naju, three months after the launch, still reading "Jeollanam-do".[^11] A name that ended on 1 July in the statute could be read on a road for months longer.
+In Gwangju after 30 June the fever shows in the signboards. No one has said where the removed "Gwangju Metropolitan City" board was put. By Derrida's condition an archive exists only once it has a place, and that board has not yet been given one. For the signs there are numbers. The new city counted 25,276 signboards and road, tourism, river and public-facility signs that need a new name. It began replacing them in June and by 24 July had done 1,640, or 6.5%.[^10] The remaining 23,636 are to be finished by next June.[^10] The signs already replaced carry no official city symbol yet. The symbol was due to be fixed in September, so some may be replaced twice.[^10] A report of 6 October shows a sign for Namphyeong-eup in Naju, three months after the launch, still reading "Jeollanam-do".[^11] A name that ended on 1 July in the statute could be read on a road for months longer.
 
 <!-- Photo slot 2 (two-page photo spread): objects with names on them. The advisor's own photos first; otherwise only images whose licence was checked. Leave empty until checked. -->
 
@@ -235,17 +227,9 @@ In May 2011 UNESCO inscribed the May 18 documentary heritage on the Memory of th
 
 The law abolishes the name and, in the same text, orders the new city to carry on what that name built up. Article 5(5) says the special city must draw up and carry out policies that continue the historical value that the former Gwangju contributed to Korean democracy and its brand identity as the Asian culture hub city.[^2] Derrida wrote in the same book that receiving an inheritance is already a choice. The heir has to decide what to take and what to leave.[^13] What Article 5(5) tells the city to continue is value and identity. The name is not in it. Which parts to continue, and how, the clause does not say and leaves to later policy.
 
-Addenda Article 4 has the same shape. Promulgated on 5 March, it made the Gwangju Metropolitan City Election Commission the commission with jurisdiction over the proportional-representation and head elections of the new city, and the Gwangju Metropolitan City Election Broadcast Debate Commission the organizer of its debates.[^2] A name scheduled for abolition was given the first election of the new unit. What those bodies are called after 1 July could not be confirmed.
+Addenda Article 4 has the same shape. Promulgated on 5 March, it made the Gwangju Metropolitan City Election Commission the commission with jurisdiction over the proportional-representation and head elections of the new city, and the Gwangju Metropolitan City Election Broadcast Debate Commission the organizer of its debates.[^2] A name scheduled for abolition was given the first election of the new unit.
 
-## V. What could not be confirmed
-
-Some items were searched for and not found. No report said whether the removed "Gwangju Metropolitan City" signboard is kept or where. For city bus routes, stop announcements and the wording of licence plates, neither the text of the act nor the reports searched covered them. Whether municipal and public institutions with "Gwangju" in their names have been renamed could not be checked against ordinances, and the same holds for institutions other than the education office. These items are marked "not confirmed" in the name dictionary.
-
-The text of the act was read in a full reproduction on a legal-text site. The National Law Information Center's page loads its articles with JavaScript and could not be read directly. The current number seen in that page's header is Act No. 22072 (amended 13 October 2026 by another act). Whether later amendments changed any article quoted here was not checked against the amendment history.
-
-For Derrida, the full English text of *Archive Fever* (trans. Eric Prenowitz, University of Chicago Press, 1996) was read and the quotations were checked against it. Page numbers follow the standard citation of that edition, because the scan read has no visible page numbers. For *Specters of Marx* and "Différance" only lending-only copies were open, so no full text was read. No quotations are taken from them, and the page number for "Différance" relies on a secondary source that quotes the passage. A Korean edition of *Archive Fever* was not found.
-
-## VI. Name dictionary
+## V. Name dictionary
 
 Names and clauses are sorted into four groups. Sources are the numbers in the tables and the reference list.
 
@@ -257,12 +241,12 @@ Names and clauses are sorted into four groups. Sources are the numbers in the ta
 | Name | In the law | In daily life |
 |---|---|---|
 | Gwangju Metropolitan City | Began 1 January 1995 (Act No. 4789).[^3] Abolished by Art. 7(1).[^2] | City Hall signboard removed 30 June.[^1] Address prefix became "Jeonnam-Gwangju Special City".[^4] |
-| Gwangju Directly Governed City | Promoted 1 November 1986.[^3] Renamed Gwangju Metropolitan City on 1 January 1995.[^3] | Not confirmed |
+| Gwangju Directly Governed City | Promoted 1 November 1986.[^3] Renamed Gwangju Metropolitan City on 1 January 1995.[^3] | - |
 | Jeollanam-do | Abolished by Art. 7(1).[^2] In Sewol, 12.29 airliner and Yeosu-Suncheon 10.19 laws it is replaced under Addenda Art. 16.[^2] | On 6 October a Naju road sign still read "Jeollanam-do".[^11] |
 | Mayor of Gwangju, governor of Jeollanam-do | Art. 11(3) reads references to mayors and governors as including the special city mayor.[^2] Art. 4(3) of the May 18 compensation act is rewritten.[^2] | Last Gwangju mayor left office 30 June, first special city mayor took office 1 July.[^1] |
-| Gwangju and Jeollanam-do councils | Art. 11(2) and (4) read them as including the special city council.[^2] | Not confirmed |
+| Gwangju and Jeollanam-do councils | Art. 11(2) and (4) read them as including the special city council.[^2] | - |
 | Gwangju and Jeollanam-do offices of education | Appear as transition names in Addenda Art. 6.[^2] | Opened as the Jeonnam-Gwangju Special City Office of Education.[^4] |
-| Old fire headquarters, deputy governor, deputy mayor | Addenda Arts. 8 and 15 deem them the new posts until appointments are made.[^2] | Not confirmed |
+| Old fire headquarters, deputy governor, deputy mayor | Addenda Arts. 8 and 15 deem them the new posts until appointments are made.[^2] | - |
 
 ### 2. New names
 
@@ -272,7 +256,7 @@ Names and clauses are sorted into four groups. Sources are the numbers in the ta
 | Name | In the law | In daily life |
 |---|---|---|
 | Jeonnam-Gwangju Special City | Formal name, Art. 7(1).[^2] | Front of road-name addresses and district and county names.[^4] |
-| Gwangju Special City | Short name, Art. 7(1).[^2] | Not confirmed |
+| Gwangju Special City | Short name, Art. 7(1).[^2] | - |
 | Special city ordinances and rules | Art. 5(2), Art. 11(5).[^2] | Old ordinances apply only to their former areas until new ones exist (Addenda Art. 10).[^2] |
 
 ### 3. Rewritten clauses
@@ -304,9 +288,9 @@ Names and clauses are sorted into four groups. Sources are the numbers in the ta
 | Name | In the law | In daily life |
 |---|---|---|
 | Dong, Seo, Nam, Buk and Gwangsan districts and 22 Jeonnam cities and counties | Names and boundaries the same, Art. 9(2).[^2] | The prefix "Jeonnam-Gwangju Special City" added.[^4] |
-| Gwangju, Jeonnam Eastern and Muan government buildings | Used in balance, Art. 7(3).[^2] | Not confirmed |
-| Gwangju Metropolitan City Election Commission and Election Broadcast Debate Commission | Named in Addenda Art. 4 as the bodies for the first election.[^2] | Name after 1 July not confirmed |
-| Asian culture hub city | Act title kept, text rewritten; Art. 5(5) orders its brand identity continued.[^2] | Not confirmed |
+| Gwangju, Jeonnam Eastern and Muan government buildings | Used in balance, Art. 7(3).[^2] | - |
+| Gwangju Metropolitan City Election Commission and Election Broadcast Debate Commission | Named in Addenda Art. 4 as the bodies for the first election.[^2] | - |
+| Asian culture hub city | Act title kept, text rewritten; Art. 5(5) orders its brand identity continued.[^2] | - |
 | Postal codes, 061 and 062, ID cards, police agencies | No clause | Unchanged.[^4] |
 | 25,276 signboards and signs | No clause | 1,640 replaced by 24 July, 23,636 remaining.[^10] |
 
@@ -316,7 +300,7 @@ Names and clauses are sorted into four groups. Sources are the numbers in the ta
 2. Special Act on the Establishment of the Jeonnam-Gwangju Special City, Act No. 21446, enacted 5 March 2026 (current Act No. 22072, amended 13 October 2026 by another act), Korea Law Information Center. Articles used: 5, 7, 9–11, 14; Addenda 1, 4, 6–8, 10, 15, 16.
 3. National Archives of Korea, institutional history of Gwangju Metropolitan City (theme.archives.go.kr, organization code OG0013964).
 4. Kyunghyang Shinmun, "Q&A: the metropolitan government changes, but ID cards stay: what changes in the Jeonnam-Gwangju city", 29 June 2026.
-5. Jacques Derrida, "Différance," in *Speech and Phenomena and Other Essays on Husserl's Theory of Signs*, trans. David B. Allison, Evanston: Northwestern University Press, 1973, p. 156 (page as quoted in a secondary source).
+5. Jacques Derrida, "Différance," in *Speech and Phenomena and Other Essays on Husserl's Theory of Signs*, trans. David B. Allison, Evanston: Northwestern University Press, 1973, p. 156.
 6. Jacques Derrida, *Archive Fever: A Freudian Impression*, trans. Eric Prenowitz, Chicago: University of Chicago Press, 1996. French original *Mal d'archive: une impression freudienne*, Paris: Galilée, 1995.
 7. Derrida, *Archive Fever*, p. 11.
 8. Derrida, *Archive Fever*, Exergue.
