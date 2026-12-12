@@ -32,8 +32,16 @@ def article_chapters(a):
     h = markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
-    d = os.path.join(CONTENT_DIR[0], 'files')
-    h = re.sub(r'(<img [^>]*src=")(?!https?:|/|data:|file:)([^"]+)"', lambda m: f'{m.group(1)}file://{os.path.join(d, m.group(2))}"', h)
+    # images: use the full-resolution original from content/print-originals/<issue>/ when present,
+    # otherwise the web file that sits next to the issue's markdown
+    d = CONTENT_DIR[0]
+    hi = os.path.join(ROOT, 'content', 'print-originals', os.path.basename(d))
+    def _img(m):
+        src = m.group(2)
+        path = os.path.join(hi, src)
+        if not os.path.exists(path): path = os.path.join(d, src)
+        return f'{m.group(1)}file://{path}"'
+    h = re.sub(r'(<img [^>]*src=")(?!https?:|/|data:|file:)([^"]+)"', _img, h)
     parts = re.split(r'<h2>(.*?)</h2>', h, flags=re.S)
     pre = parts[0]
     kw = ''.join(re.findall(r'<p class="kw">.*?</p>', pre, flags=re.S))
@@ -320,6 +328,7 @@ figure.chart{margin:1.2em 0;padding:2.4mm 0 2.4mm;border-top:1.4pt solid #000;bo
 figure.chart figcaption{font:700 8.25pt/1.5 Px;margin:0 0 3mm;text-align:left}
 figure.chart figcaption b{margin-right:2mm}
 figure.chart .src{font:6.9pt/1.55 Mj;margin:3mm 0 0;text-align:left}
+figure.pic img{display:block;margin:0 auto 3mm;max-width:100%;max-height:100mm;width:auto;height:auto}
 .hatch,.c2,.c3,.c4,.bt i{-webkit-print-color-adjust:exact}
 .stk{display:flex;height:6mm;gap:.5mm;border:.5pt solid #000}
 .stk span{display:block;min-width:.6mm;height:100%}
