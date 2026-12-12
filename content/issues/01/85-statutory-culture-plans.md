@@ -168,7 +168,7 @@ date: 2026-12-12
 <text x="510.5" y="159.1" text-anchor="middle" fill="currentColor">1.06</text>
 <text x="634.9" y="102.8" text-anchor="middle" fill="currentColor">1.17</text>
 </svg>
-<p class="src">자료: 같은 호 「늘어난 돈의 모양」 표 2(문체부 연도별 예산 보도자료, 국회예산정책처).</p>
+<p class="src">자료: 같은 호 「늘어난 문화예산은 어디로 갔나」 표 2(문체부 연도별 예산 보도자료, 국회예산정책처).</p>
 </figure>
 
 
@@ -1135,7 +1135,7 @@ date: 2026-12-12
 13. 문화체육관광부, 「3월 31일부터 「문화기본법」시행돼」, 보도자료, 2014.3.27.
 14. 「지역문화진흥법」, 법률 제21447호(2026.3.5 타법개정), 제6조. 국가법령정보센터, law.go.kr.
 15. 「문화다양성의 보호와 증진에 관한 법률」, 법률 제12691호로 제정(2014.5.28, 시행 2014.11.29), 제6조. 국가법령정보센터, law.go.kr.
-16. 본지 1호, 「늘어난 돈의 모양, 이재명 정부 문화정책을 앞선 정부와 견주다」 표 2·표 3(문체부 연도별 예산 보도자료와 국회예산정책처 분야별 재원배분 분석에서 정리).
+16. 본지 1호, 「늘어난 문화예산은 어디로 갔나, 이재명 정부 문화정책을 앞선 정부와 견주다」 표 2·표 3(문체부 연도별 예산 보도자료와 국회예산정책처 분야별 재원배분 분석에서 정리).
 17. 국회예산정책처, 『2024회계연도 결산 위원회별 분석』(교육위원회·문화체육관광위원회), 문화체육관광부·국가유산청 소관 세출·기금 결산, nabo.go.kr (fid=33318676).
 18. 정책브리핑, 「한국영화산업 발전계획」 보도, 2019.10.14, korea.kr (newsId=156355472).
 19. 국회예산정책처, 「영화산업 육성정책·사업 평가」, 2026.11.16, nabo.go.kr (analysisView.do?idx=9550).
@@ -1368,7 +1368,7 @@ MCST's share of total government spending rose from 1.01% in 2009 to 1.42% in 20
 <text x="510.5" y="159.1" text-anchor="middle" fill="currentColor">1.06</text>
 <text x="634.9" y="102.8" text-anchor="middle" fill="currentColor">1.17</text>
 </svg>
-<p class="src">Source: Table 2 of 'The Shape of the Extra Money' in this issue (MCST budget releases, NABO).</p>
+<p class="src">Source: Table 2 of 'Where Did the Extra Culture Budget Go?' in this issue (MCST budget releases, NABO).</p>
 </figure>
 
 
@@ -2242,7 +2242,7 @@ Press reports attributed the delay of the second Culture Promotion Basic Plan to
 3. 국가기록원, 「문예중흥 5개년계획」 주제 해설, archives.go.kr.
 4. 서울신문, 문화발전 10개년계획 보도, 1990.6.27, seoul.co.kr/news/1990/06/27/19900627005004.
 5. 국가기록원, 「문화재 보존·관리·활용 기본계획」 주제 해설, archives.go.kr.
-6. 본지 1호, 「늘어난 돈의 모양, 이재명 정부 문화정책을 앞선 정부와 견주다」 표 2·표 3(문체부 연도별 예산 보도자료와 국회예산정책처 분야별 재원배분 분석에서 정리).
+6. 본지 1호, 「늘어난 문화예산은 어디로 갔나, 이재명 정부 문화정책을 앞선 정부와 견주다」 표 2·표 3(문체부 연도별 예산 보도자료와 국회예산정책처 분야별 재원배분 분석에서 정리).
 7. 국회예산정책처, 『2024회계연도 결산 위원회별 분석』(교육위원회·문화체육관광위원회), 문화체육관광부·국가유산청 소관 세출·기금 결산, nabo.go.kr (fid=33318676).
 8. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
 9. 정책브리핑, 「한국영화산업 발전계획」 보도, 2019.10.14, korea.kr (newsId=156355472).

@@ -1,6 +1,6 @@
 ---
-title_en: "The Shape of the Extra Money: Lee Jae-myung's Cultural Policy Against Its Predecessors"
-title_ko: 늘어난 돈의 모양, 이재명 정부 문화정책을 앞선 정부와 견주다
+title_en: "Where Did the Extra Culture Budget Go? Lee Jae-myung's Cultural Policy Against Its Predecessors"
+title_ko: 늘어난 문화예산은 어디로 갔나, 이재명 정부 문화정책을 앞선 정부와 견주다
 dek_en: The 2027 culture budget rises 22.6% to 9.6307 trillion won, but 36.6% of the increase is one programme, the Youth Culture Pass.
 dek_ko: 문화체육관광부 2027년 예산은 22.6% 늘어 9조 6,307억 원이 되지만, 증가분의 36.6%는 청년문화예술패스 한 사업이다.
 cover_en: 36.6% of the increase is one programme
