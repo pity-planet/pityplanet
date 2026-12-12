@@ -1,6 +1,6 @@
 ---
-title_en: "The Conditions of Far-Right Turn Among the MZ Generation"
-title_ko: MZ세대 극우화의 조건
+title_en: Politics Without Politics: The State and Conditions of Far-Right Turn Among the MZ Generation
+title_ko: 정치 없는 정치: MZ세대 극우화의 실태와 조건
 dek_en: 25.9% of young men were classified as far-right, yet only 10% of young men call themselves far-right.
 dek_ko: 청년 남성의 25.9%는 극우 성향으로 분류됐지만, 스스로 극우라고 답한 청년 남성은 10%였다.
 cover_en: Classified far-right 25.9%, self-described 10%
@@ -14,6 +14,7 @@ category_ko: 철학
 category_en: Philosophy
 order: 3
 author: 에디터 @yhk
+draft: true
 summary_ko: 2024년 12월의 비상계엄, 2025년 1월의 서울서부지법 난입, 같은 해 대통령선거를 거치며 청년, 특히 청년 남성이 극우화되고 있는지를 두고 2026년에 결론이 서로 다른 연구가 나왔다. 이 글은 세 연구와 선행 문헌을 대조해 MZ세대 극우화의 실태와 경로, 조건을 분석한다. 방법은 문헌 연구이고, 현황, 철학적 분석, 온라인 행태, 정치적 실패와 동원 구조, 쟁점, 전망을 차례로 본다. 결론은 세 가지다. 첫째, 이념 자기 규정과 투표에서는 청년 남녀의 차이가 작지만 약자 배제와 폭력 수용성으로 재면 청년 남성의 25.9%가 극우로 분류되고, 보수 집단 안의 극우 비율은 청년과 장년이 거의 같으며, 스스로 극우라고 답한 청년 남성은 10%뿐이다. 둘째, 이념을 내세우지 않는 상태(비-이데올로기)에서 구조적 불안과 대표되지 않는 경험, 정치를 소음으로 보는 유보, 공정성의 선택적 읽기, 유머와 생중계를 거쳐 극우적 태도가 커지는 경로를 가설로 세운다. 셋째, 극우가 보수 정당 안에서 자랐다는 분석을 함께 보면 청년은 이미 조직된 흐름이 닿는 대상일 수 있고, 그 경로는 약자 포용의 저변과 정치를 이야기할 관계가 있는 곳에서 닫힌다.
 summary_en: Studies published in 2026 reached different conclusions on whether young Koreans, young men in particular, are turning far-right after the martial law of December 2024, the break-in at the Seoul Western District Court in January 2025 and that year's presidential election. This article sets three studies against earlier literature to analyze the state, routes and conditions of far-right turn among the MZ generation. The method is a literature study that moves through the present situation, philosophical analysis, online behavior, political failure and mobilization, current disputes and outlook. It reaches three conclusions. First, young men and women differ little in ideological self-labelling and voting, but measured by exclusion of the vulnerable and acceptance of violence 25.9% of young men are classified as far-right, the far-right share within the conservative group is nearly the same for young and middle-aged men, and only 10% of young men call themselves far-right. Second, the article sets out as a hypothesis a route, in a state where no ideology is declared (non-ideology), from structural insecurity, the experience of not being represented, postponement that treats politics as noise, selective readings of fairness, humor and live streaming to growing far-right attitudes. Third, read with the analysis that the far right grew inside a conservative party, young people may be the object that an already organized current reaches, and the route closes where the base of inclusion for the vulnerable and relationships in which to talk about politics exist.
 tags: 극우화 / far-right turn / 極右化 / radicalisation d'extrême droite / MZ세대 / MZ generation / MZ世代 / génération MZ / 비-이데올로기 / non-ideology / 非イデオロギー / non-idéologie / 정치혐오 / political disaffection / 政治嫌悪 / désaffection politique / 냉소 / cynicism / 冷笑 / cynisme / 밈 / meme / ミーム / mème / 알고리즘 / algorithm / アルゴリズム / algorithme / 라이브 스트리밍 / live streaming / ライブ配信 / diffusion en direct / 능력주의 / meritocracy / 能力主義 / méritocratie / 관계적 밀도 / relational density / 関係的密度 / densité relationnelle / 청년 남성 / young men / 若い男性 / jeunes hommes
@@ -22,7 +23,7 @@ date: 2026-12-12
 === ko
 <p class="kw"><span>주제어</span> MZ세대, 극우화, 정치혐오, 비-이데올로기, 보수화, 냉소, 밈과 유머, 온라인 커뮤니티, 라이브 스트리밍, 관계적 밀도</p>
 
-## Ⅰ. 관심 없다는 청년
+## Ⅰ. 서론
 
 > [질문] 정치에 관심이 없다고 말하는 세대에서, 어떻게 가장 날 선 정치적 행동이 나오는가?
 
@@ -57,11 +58,7 @@ date: 2026-12-12
 | 극우화 | 약자 배제, 폭력 용인, 민주적 절차를 믿지 않는 태도가 강해지는 것 | 어떤 기준으로 재는가 |
 | 비-이데올로기 | 이념 범주에 자신을 두기를 거부하거나 미루는 태도 | 이념의 부재인가, 다른 방식으로 작동하는 이념인가 |
 
-극우의 정의는 정치학자 카스 무데(Cas Mudde)의 구분을 빌린다. 무데는 극우(far right)를 급진우파(radical right)와 극단우파(extreme right)로 나눈다. 두 쪽 모두 토착주의*(nativism), 권위주의, 포퓰리즘**을 특징으로 삼는다. 급진우파는 국민주권과 다수결은 받아들이되 소수자의 권리, 법치, 권력분립 같은 자유민주주의의 요소는 거부하고, 극단우파는 국민주권과 다수결 자체를 부정한다.[^7] 이 구분은 보수적인 정책 선호와 극우적 태도를 갈라 보는 데 쓸모가 있다. 복지를 줄이자는 주장이나 안보를 강조하는 입장은 보수이지만 극우는 아니다. 김창환·최성수는 서구의 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 바탕에 있을 가능성이 높다고 보는데, 이 점은 Ⅱ장에서 다시 다룬다.
-
-[*] 자기 민족이나 국민 집단이 먼저라고 보아 이민자와 소수자를 밀어내는 태도다.
-
-[**] '순수한 국민'과 '부패한 엘리트'를 맞세워 정치를 설명하는 방식이다.
+극우의 정의는 정치학자 카스 무데(Cas Mudde)의 구분을 빌린다. 무데는 극우(far right)를 급진우파(radical right)와 극단우파(extreme right)로 나눈다. 두 쪽 모두 토착주의(nativism), 권위주의, 포퓰리즘을 특징으로 삼는다. 급진우파는 국민주권과 다수결은 받아들이되 소수자의 권리, 법치, 권력분립 같은 자유민주주의의 요소는 거부하고, 극단우파는 국민주권과 다수결 자체를 부정한다.[^7] 이 구분은 보수적인 정책 선호와 극우적 태도를 갈라 보는 데 쓸모가 있다. 복지를 줄이자는 주장이나 안보를 강조하는 입장은 보수이지만 극우는 아니다. 김창환·최성수는 서구의 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 바탕에 있을 가능성이 높다고 보는데, 이 점은 Ⅱ장에서 다시 다룬다.
 
 <aside class="term"><b>극우(far right)</b> 정치학에서는 급진우파와 극단우파를 아우르는 우산 용어다. 급진우파는 선거와 다수결의 틀 안에서 활동하되 소수자 보호와 법치 같은 자유민주주의의 요소를 약하게 하려 하고, 극단우파는 민주주의의 근본 원리인 국민주권을 부정한다. 어느 쪽이든 '순수한 우리'와 '그 밖의 사람들'을 가르는 데서 출발한다는 점이 공통이다.</aside>
 
@@ -256,9 +253,7 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 
 한국에서 유튜브는 뉴스를 접하는 주된 경로다. 로이터저널리즘연구소의 『디지털 뉴스 리포트 2025』 한국 편에서 매주 유튜브로 뉴스를 본다는 응답은 50%였다.[^28] 이 경로에서 알고리즘이 어떤 역할을 하는지는 연구마다 결과가 다르다.
 
-박한우와 박세정은 한국의 보수 언론과 진보 언론이 올린 유튜브 영상의 추천 영상과 댓글을 응용프로그램 인터페이스(API)로 모아 분석했다. 보수 언론과 진보 언론 양쪽의 추천 영상 가운데 절반 가까이가 원래 영상과 내용이 비슷했고, 필터 버블*은 진보 언론 쪽이 보수 언론 쪽보다 약했다. 진보 언론이 추천한 영상의 30% 이상이 전통 언론사 영상이었고 보수 언론에서는 25%였다.[^29] 반면 미국에서 이루어진 자연 실험에서는 필터 버블식 추천에 짧게 노출된 것만으로는 이용자의 정치 태도가 눈에 띄게 양극화되지 않았다.[^30] 이 연구의 저자들은 장기 노출이나 취약한 소수의 이용자에게서 생기는 효과를 배제하지 못한다고 밝힌다.
-
-[*] 추천 알고리즘이 취향에 맞는 정보만 계속 보여 주어 다른 정보와 멀어지는 현상이다.
+박한우와 박세정은 한국의 보수 언론과 진보 언론이 올린 유튜브 영상의 추천 영상과 댓글을 응용프로그램 인터페이스(API)로 모아 분석했다. 보수 언론과 진보 언론 양쪽의 추천 영상 가운데 절반 가까이가 원래 영상과 내용이 비슷했고, 필터 버블은 진보 언론 쪽이 보수 언론 쪽보다 약했다. 진보 언론이 추천한 영상의 30% 이상이 전통 언론사 영상이었고 보수 언론에서는 25%였다.[^29] 반면 미국에서 이루어진 자연 실험에서는 필터 버블식 추천에 짧게 노출된 것만으로는 이용자의 정치 태도가 눈에 띄게 양극화되지 않았다.[^30] 이 연구의 저자들은 장기 노출이나 취약한 소수의 이용자에게서 생기는 효과를 배제하지 못한다고 밝힌다.
 
 두 연구를 함께 읽으면 알고리즘이 이용자를 극우로 이끈다고 단정할 근거는 없다. 이용자의 선택, 플랫폼의 추천 구조, 콘텐츠 생산자의 전략이 상호작용한다. 박한우·박세정의 연구는 한국 보수 언론 쪽 추천이 더 닫혀 있다는 가능성을 시사하지만, 극우 콘텐츠를 따로 분류해 잰 연구가 아니어서 청년이 극우 콘텐츠에 닿는 경로를 읽어 낼 수는 없다.
 
@@ -309,12 +304,6 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 
 > [질문] 청년의 정치적 유보를 누가, 어떤 언어와 조직으로 채우는가?
 
-<figure class="plate" id="ph1">
-<img src="img/15-assembly.jpg" data-print="photo/issue01/print/15-assembly_print_gray.jpg" alt="서울 여의도 국회의사당의 돔 지붕 건물 전경" loading="lazy">
-<figcaption><b>사진 1</b> 서울 여의도의 국회의사당. 2014년 4월.</figcaption>
-<p class="src">사진: Jean & Nathalie, 2014년 4월 6일. 출처: Flickr, 사진 번호 30289065554. CC BY 2.0. 인쇄판은 흑백으로 처리했다. 원본이 1023×768이라 인쇄 때는 작게 싣는다.</p>
-</figure>
-
 앞의 두 장은 청년층 안쪽의 태도와 행태를 다루었다. 이 장은 시선을 바깥으로 돌려, 그 태도를 받아 안은 정당과 시민사회, 동원 네트워크가 어떤 모습이었는지 본다. 특정 정당은 평가하지 않고 연구에서 확인된 범위에서 정치의 작동 방식과 청년의 정치 경험이 어긋난 지점을 짚는다.
 
 ### 1. 대표되지 않는다는 경험
@@ -357,7 +346,7 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 | ④ 해석의 유입 | 공정성의 선택적 읽기, 약자를 향한 적대, 반젠더 담론 | 노기우·이현우, Chung 등 | 공정성 기준 논의의 공론화 |
 | ⑤ 재조직화 | 온라인 공동체, 생중계, 인플루언서, 정당 내 극우 | 모슬러, Jeong, 구정우 등 | 다양한 관점과의 접촉 |
 
-이 경로에서 가장 중요한 이행은 ③에서 ④로 넘어가는 대목이다. 정치적 판단을 미루는 사람이 모두 극우로 가는 것은 아니고, 같은 유보 상태에서 진보적 가치로 가는 사람도 유보를 이어 가는 사람도 있으므로, 연구의 핵심은 공백 자체보다 그 공백을 누가, 어떤 언어와 조직으로 채우는가에 있다. 이 경로를 같은 해에 나온 연구들이 서로 다르게 읽었다면 그 갈림이 어디서 생기는지 따져 볼 차례이고, Ⅵ장이 이를 다룬다.
+이 경로에서 가장 중요한 이행인 ③에서 ④로 넘어가는 대목에서, 정치적 판단을 미루는 사람이 모두 극우로 가는 것은 아니고, 같은 유보 상태에서 진보적 가치로 가는 사람도 유보를 이어 가는 사람도 있으므로, 연구의 핵심은 공백 자체보다 그 공백을 누가, 어떤 언어와 조직으로 채우는가에 있다. 이 경로를 같은 해에 나온 연구들이 서로 다르게 읽었다면 그 갈림이 어디서 생기는지 따져 볼 차례이고, Ⅵ장이 이를 다룬다.
 
 ## Ⅵ. 2026년 12월의 쟁점
 
@@ -373,7 +362,7 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 
 넷째, 세대로 읽을 것인가다. 김창환·최성수는 청년 남성의 보수화가 20여 년 이어진 현상이라고 했고, 장민욱·양승훈은 보수 정당 투표가 늘어도 이념의 우경화·극우화로 단정할 근거는 부족하다고 했다.[^4][^6] 투표의 이동과 이념의 이동은 다른 층위이며, 이 글이 비-이데올로기라고 부른 상태는 두 층위가 어긋나는 자리이고, 이 어긋남이 앞으로 어느 쪽으로 풀릴지가 Ⅶ장의 물음이다.
 
-## Ⅶ. 세 가지 시나리오
+## Ⅶ. 전망
 
 > [질문] 이념을 정하지 않은 다수는 앞으로 어느 쪽으로 움직이는가?
 
@@ -396,9 +385,13 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 | 공정성 담론 | 배타적 경쟁과 특권 의식 | 구조적 불평등의 공론화 |
 | 정치교육 | 이념 낙인과 진영 논리 | 비판적 판단과 토론 |
 
-김창환·최성수는 서구 극우가 반이민을 중심으로 형성된 데 비해 한국에서는 약자에게 비우호적인 태도가 근저에 있을 가능성이 높다고 보고, 극우를 가르는 기준이 약자를 대하는 태도라면 극우의 확산을 막는 과제는 약자 포용의 저변을 넓히는 문제로 모인다고 썼다.[^12] 장민욱·양승훈의 분석을 합치면 대응의 방향은 두 가지다. 약자를 대하는 태도를 건드리는 제도와 담론의 일관성, 그리고 정치를 이야기할 수 있는 관계를 만드는 일이다. 기존 정치의 언어를 유보 상태의 사람들에게 다시 주입하는 것은 길이 되지 못하고, 사람들이 공동의 문제를 발견하고 다른 사람과 관계를 맺으며 자신의 경험을 공적인 언어로 말할 환경이 먼저이며, 이 점을 모아 결론에서 이 글의 질문에 답한다.
+극우를 가르는 선이 약자를 대하는 태도에 놓여 있다면(Ⅱ장), 확산을 막는 일은 약자 포용의 저변을 넓히는 문제로 모인다.[^12] 여기에 장민욱·양승훈의 분석을 합치면 대응의 방향은 약자를 대하는 태도를 건드리는 제도와 담론의 일관성, 그리고 정치를 이야기할 수 있는 관계를 만드는 일, 두 가지로 정리된다. 기존 정치의 언어를 유보 상태의 사람들에게 다시 주입하는 방식은 길이 되지 못하고, 사람들이 공동의 문제를 발견하고 다른 사람과 관계를 맺으며 자신의 경험을 공적인 언어로 말할 환경이 먼저 있어야 한다.
 
-## Ⅷ. 지금 말할 수 있는 것
+이 전망이 앞의 세 질문에 어떤 답을 주는지는 결론에서 한꺼번에 정리한다.
+
+## Ⅷ. 결론
+
+> [질문] 지금의 자료로 청년 극우화를 어디까지 말할 수 있는가?
 
 이 글은 MZ세대의 극우화를 세 질문으로 읽었다.
 
@@ -454,7 +447,7 @@ KGSS 자료를 더 분석하면 청년 남성의 보수화는 21세기 내내 �
 === en
 <p class="kw"><span>Keywords</span> MZ generation, far-right turn, political disaffection, non-ideology, conservative shift, cynicism, memes and humor, online communities, live streaming, relational density</p>
 
-## I. Young people who say they do not care
+## I. Introduction
 
 > [Question] How can the sharpest political action come from a generation that says it takes no interest in politics?
 
@@ -737,12 +730,6 @@ Three hypotheses come out of this classification. First, users with low interest
 
 > [Question] Who fills young people's political postponement, and with what language and organization?
 
-<figure class="plate" id="ph1">
-<img src="img/15-assembly.jpg" data-print="photo/issue01/print/15-assembly_print_gray.jpg" alt="The domed National Assembly building in Yeouido, Seoul" loading="lazy">
-<figcaption><b>Photo 1</b> The National Assembly building in Yeouido, Seoul, April 2014.</figcaption>
-<p class="src">Photo: Jean & Nathalie, 6 April 2014. Source: Flickr photo 30289065554. CC BY 2.0. The print edition is converted to black and white; the source is 1023×768, so it should run small in print.</p>
-</figure>
-
 The two preceding chapters dealt with attitudes and behavior inside the youth population. This chapter turns outward to see what parties, civil society and mobilizing networks did with those attitudes. The aim is not to grade a particular party. It is to mark, within what research has confirmed, where the way politics works and young people's political experience failed to meet.
 
 ### 1. The Experience of Not Being Represented
@@ -785,7 +772,7 @@ Putting the above together, this article arranges in five steps the route by whi
 | ④ Inflow of interpretation | Selective reading of fairness, hostility to the vulnerable, anti-gender discourse | Roh and Lee; Chung and colleagues | Public debate on the standard of fairness |
 | ⑤ Reorganization | Online communities, live streams, influencers, far right inside parties | Mosler; Jeong; Koo and colleagues | Contact with varied views |
 
-The most important transition on this route is the one from ③ to ④. Not everyone who postpones political judgement goes to the far right, and from the same state some move to progressive values and some continue to postpone, so the core of the research is less the gap itself than who fills it, and with what language and organization. If studies from the same year read this route differently, the next step is to see where the readings part, and Chapter VI takes that up.
+At the most important transition on this route, the one from ③ to ④, not everyone who postpones political judgement goes to the far right, and from the same state some move to progressive values and some continue to postpone, so the core of the research is less the gap itself than who fills it, and with what language and organization. If studies from the same year read this route differently, the next step is to see where the readings part, and Chapter VI takes that up.
 
 ## VI. The Issues of December 2026
 
@@ -801,7 +788,7 @@ Third, whether the online world is a cause or a channel. There are experimental 
 
 Fourth, whether to read by generation. Kim and Choi say young men's conservative shift has continued for some twenty years, and Jang and Yang say that even if votes for conservative parties rise, grounds are insufficient to conclude that ideology has shifted right or far right.[^4][^6] A shift in votes and a shift in ideology are different layers, and the state this article calls non-ideology is where the two layers come apart, and which way they resolve is the question of Chapter VII.
 
-## VII. Three scenarios
+## VII. Outlook
 
 > [Question] In which direction will the majority that has not decided on an ideology move?
 
@@ -824,9 +811,13 @@ Scenario C is the formation of new political subjects. Political cynicism does n
 | Fairness discourse | Exclusive competition and sense of privilege | Public debate on structural inequality |
 | Political education | Ideological stigma and camp logic | Critical judgement and debate |
 
-Kim and Choi judge that, where Western far-right orientation formed around anti-immigration, in Korea hostility toward the vulnerable is likely the base, and that if the line dividing the far right is attitude toward the vulnerable rather than acceptance of procedural democracy, the task of stopping the spread of far-right orientation comes down to widening the base of inclusion for the vulnerable.[^12] Combined with Jang and Yang's analysis, the direction of response is twofold: consistency of the institutions and discourse that touch attitudes toward the vulnerable, and making relationships in which politics can be talked about. Feeding the language of existing politics back to people in postponement does not open a way, and an environment where people find common problems, form relationships with others and put their experience into public language comes first, which the conclusion gathers into an answer to this article's question.
+If the line dividing the far right lies in attitude toward the vulnerable (Chapter II), stopping its spread comes down to widening the base of inclusion for the vulnerable.[^12] Adding Jang and Yang's analysis, the direction of response settles into two things: consistency of the institutions and discourse that touch attitudes toward the vulnerable, and making relationships in which politics can be talked about. Feeding the language of existing politics back to people in postponement does not open a way, and an environment must come first in which people find common problems, form relationships with others and put their experience into public language.
 
-## VIII. What can be said now
+What this outlook says to the three questions above is gathered in the conclusion.
+
+## VIII. Conclusion
+
+> [Question] What can the present data say about youth far-right turn, and what can they not say?
 
 This article read the far-right turn of the MZ generation through three questions.
 
