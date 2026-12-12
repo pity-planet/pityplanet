@@ -381,6 +381,9 @@ body{font:9.2pt/1.8 Ser,Mj,serif}
 /* chapter head: 16 mm of air before, orange numeral, black name, slice of the opener drawing */
 .abody h2.ch{margin:16mm 0 8mm;border-top:0;padding-top:0;gap:0 6mm;align-items:flex-end}
 .abody h2.ch:first-child{margin-top:4mm}
+.abody h2.ch{break-before:page}
+.abody h2.ch:first-child{break-before:auto;margin-top:4mm}
+.abody h2.ch + p, .abody h2.ch + .asc{break-before:avoid}
 .ch .cl{color:var(--o);font:700 7.5pt/1 Px;letter-spacing:.08em;padding:0 0 3mm;border-bottom:.5pt solid #000}
 .ch .num{background:none;color:var(--o);width:auto;min-width:22mm;height:auto;justify-content:flex-start;margin:5mm 0 0;font:700 64pt/.8 Px}
 .ch .cht{font:700 21pt/1.25 Px;padding:0 0 1mm}
