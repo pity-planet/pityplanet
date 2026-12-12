@@ -32,7 +32,7 @@ date: 2026-12-12
 
 이 연구는 'MZ세대와 전남광주'라는 제목으로 시작하지만 MZ세대를 분석 대상으로 삼지 않는다. 이 말이 어떻게 생겼고 어디까지 쓸 수 있는지는 Ⅱ장에서 따져 보고, 그 뒤로는 20대, 30대, 19~34세처럼 나이 범위가 밝혀진 집단의 숫자를 쓴다. 청년이 떠나고, 일하고, 살고, 즐기는 모습을 통합 첫해의 자료로 한자리에 놓고 읽는 것이 목적이다.
 
-지금 이 연구를 하는 데는 시점의 이유도 있다. 2025년 인구이동 통계가 나온 지 열 달 남짓 지났고, 국회예산정책처(이하 예산정책처)의 지역인구전망 2026~2045가 11월에 나왔다.[^7] 12월 3일에는 문화체육관광부(이하 문체부)가 2027년 예산을 확정하면서 청년문화예술패스(이하 패스)의 예산을 361억 원에서 6,855억 원으로 늘렸다.[^8] 통합특별시는 청년 기본 조례와 2027~2031년 청년정책 기본계획을 아직 만들고 있다. 청년을 어떻게 부르고 어디까지를 청년으로 볼지가 정해지는 바로 그 달에 이 글을 쓴다.
+지금 이 연구를 하는 데는 시점의 이유도 있다. 2025년 인구이동 통계가 나온 지 열 달 남짓 지났고, 국회예산정책처(이하 예산정책처)의 지역인구전망 2026~2045가 11월에 나왔다.[^7] 12월 3일에는 문화체육관광부(이하 문체부)가 2027년 예산을 확정하면서 청년문화예술패스(이하 패스)의 예산을 361억 원에서 6,855억 원으로 늘렸다.[^8] 통합특별시는 청년 기본 조례와 2027~2031년 청년정책 기본계획을 아직 만들고 있다.
 
 ### 2. 연구 질문
 
@@ -72,7 +72,7 @@ date: 2026-12-12
 
 ### 2. MZ의 나이 범위
 
-이름을 만든 쪽의 정의를 2026년 나이로 바꾸면 22세에서 46세까지다. 스물다섯 해에 걸친 출생연도를 한 세대로 본 셈이다. 퓨리서치의 구분을 그대로 합치면 14세에서 45세가 된다. 한국리서치가 2022년에 18세 이상 1,000명에게 물었을 때 사람들이 생각하는 MZ세대의 나이는 평균 16.1세에서 30.7세였다.[^4] 이름을 만든 쪽, 이름을 가져온 쪽, 이름으로 불리는 쪽이 각자 다른 나이를 떠올린다. 그림 1은 이 연구가 다루는 나이 구간을 한 축에 놓은 것이다.
+이름을 만든 쪽의 정의를 2026년 나이로 바꾸면 22세에서 46세까지다. 스물다섯 해에 걸친 출생연도를 한 세대로 본 셈이다. 퓨리서치의 구분을 그대로 합치면 14세에서 45세가 된다. 한국리서치가 2022년에 18세 이상 1,000명에게 물었을 때 사람들이 생각하는 MZ세대의 나이는 평균 16.1세에서 30.7세였다.[^4] 그림 1은 이 연구가 다루는 나이 구간을 한 축에 놓은 것이다.
 
 <figure class="chart" id="fig1">
 <figcaption><b>그림 1</b> 청년과 MZ의 나이 범위, 2026년 나이 (세)</figcaption>
@@ -135,13 +135,13 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 통합특별시는 광주의 5개 자치구와 전남의 22개 시군을 품는다. 전체 인구는 약 320만 명이고, 19~34세 청년은 2026년 11월 현재 52만 9,719명으로 16.8%다.[^2]
 
-2025년 9월 한 인구 포럼에서 광주의 청년 인구가 2020년 41만 4,000명에서 2024년 36만 9,000명으로 줄고 전체에서 차지하는 비중이 28.6%에서 26.2%로 내렸다고 발표되었다. 이 숫자의 청년 나이 구간은 밝혀지지 않았다.[^15] 예산정책처가 2026년 11월에 낸 지역인구전망은 이 흐름이 이어질 것으로 본다. 광주의 인구는 2045년까지 17.4% 줄어 17개 시도 가운데 감소율이 가장 크고, 전남은 11.6% 줄며, 두 지역을 합친 감소율 14.2%는 전국 평균 5.6%의 두 배 반이다.[^7] 출범한 도시는 청년 수가 줄어드는 지역 둘이 합쳐진 것이다.
+2025년 9월 한 인구 포럼에서 광주의 청년 인구가 2020년 41만 4,000명에서 2024년 36만 9,000명으로 줄고 전체에서 차지하는 비중이 28.6%에서 26.2%로 내렸다고 발표되었다. 이 숫자의 청년 나이 구간은 밝혀지지 않았다.[^15] 예산정책처가 2026년 11월에 낸 지역인구전망은 이 흐름이 이어질 것으로 본다. 광주의 인구는 2045년까지 17.4% 줄어 17개 시도 가운데 감소율이 가장 크고, 전남은 11.6% 줄며, 두 지역을 합친 감소율 14.2%는 전국 평균 5.6%의 두 배 반이다.[^7]
 
 ### 2. 광주와 전남 사이의 청년 이동 1만 1,788명
 
 통합은 청년 이동의 숫자를 읽는 방식도 바꾼다. 광주연구원이 2024년 자료로 계산한 바로는 광주에서 전남으로 옮겨 간 청년이 1만 1,788명이고 전남에서 광주로 옮겨 온 청년이 1만 2,175명이어서, 두 지역 사이에서는 광주가 387명을 더 받았다.[^16] 이 이동은 통합 전에는 시도 경계를 넘는 이동이었고, 통합 뒤에는 한 도시 안에서 주소를 옮긴 것이 된다. 같은 해 광주의 청년은 6,005명이 순유출이었다. 전남과의 이동에서 얻은 387명을 빼면 나머지 지역과의 순이동은 -6,392명이다(필자 계산). 통합 뒤의 청년 순유출 숫자는 이 6,392명에 가까운 값에서 출발한다.
 
-전체 연령으로 보면 방향이 다르다. 2025년 상반기에 광주에서 가장 많은 순유출이 향한 곳은 전남이었고 서울, 경기, 충남, 인천이 뒤를 이었다.[^15] 기간과 연령이 달라 앞의 숫자와 맞대어 계산하지는 않지만, 광주에서 전남으로 가는 사람은 전 연령에서 더 많고 청년에서는 반대였다는 점은 남는다. 통합특별시의 2026년 이후 순이동률은 통합 전 두 지역의 시계열과 같은 기준이 아니다. 이 연구는 2025년까지는 광주와 전남을 따로 읽고, 2026년 이후 값이 나오면 합산 기준임을 밝혀야 한다고 본다.
+전체 연령으로 보면 방향이 다르다. 2025년 상반기에 광주에서 가장 많은 순유출이 향한 곳은 전남이었고 서울, 경기, 충남, 인천이 뒤를 이었다.[^15] 기간과 연령이 달라 앞의 숫자와 맞대어 계산하지는 않지만, 전 연령에서는 광주에서 전남으로 가는 사람이 더 많았고, 청년에서는 그 반대였다. 통합특별시의 2026년 이후 순이동률은 통합 전 두 지역의 시계열과 같은 기준이 아니다. 이 연구는 2025년까지는 광주와 전남을 따로 읽고, 2026년 이후 값이 나오면 합산 기준임을 밝혀야 한다고 본다.
 
 <aside class="term"><b>순이동률</b> 한 해 동안 어떤 지역에 들어온 사람 수에서 나간 사람 수를 뺀 값을 그 지역의 인구로 나눈 비율이다. 20대 순이동률 -3.0%는 20대 100명당 3명 꼴로 나간 사람이 들어온 사람보다 많았다는 뜻이다. 마이너스는 빠져나감, 플러스는 들어옴이다.</aside>
 
@@ -170,7 +170,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 연령별 값은 보도로 전해진다. 광주의 20대 순이동률은 -3.0%이고 전남은 -3.1%다. 광주는 30대(-1.6%)와 40~50대(-0.7%)에서도 순유출이었다. 전남은 30대 이상에서는 순유입이었다. 광주의 한 해 전입은 16만 3,000명이고 전출은 17만 7,000명으로 약 1만 4,000명이 순유출이며, 호남권 전체의 순유출은 1만 6,000명이다. 2025년 12월 한 달만 보아도 광주는 전입 1만 2,992명, 전출 1만 5,015명으로 2,023명이 순유출이었고 전남은 901명이 순유입이었다.[^19]
 
-전남 안의 차이도 크다. 2025년 전국 228개 시군구 가운데 순유입률이 가장 높은 곳은 전남 신안군(10.8%)이고, 목포시는 -3.4%로 전남에서 가장 높은 순유출률이면서 전국 기초자치단체 가운데 세 번째로 높았다.[^19] 이 값들은 전 연령의 것이어서 청년의 이동은 아니지만, 전남이라는 하나의 이름이 이동의 방향이 반대인 곳들을 품고 있음을 보여 준다.
+전남 안의 차이도 크다. 2025년 전국 228개 시군구 가운데 순유입률이 가장 높은 곳은 전남 신안군(10.8%)이고, 목포시는 -3.4%로 전남에서 가장 높은 순유출률이면서 전국 기초자치단체 가운데 세 번째로 높았다.[^19] 이 값들은 전 연령의 것이어서 청년의 이동은 아니지만, 전남 안에도 순유입인 곳과 순유출인 곳이 함께 있다.
 
 전국 전입 사유에서는 주택이 33.7%로 가장 많고 가족 25.9%, 직업 21.4%가 뒤를 잇는다.[^6] 이 순서는 전 연령의 전입을 센 것이어서 20대의 이동 사유와는 다를 수 있다.
 
@@ -235,7 +235,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 비교 도시 가운데 청년이 순유입인 곳은 인천(+1.39%), 서울(+0.37%), 대전(+0.02%) 셋이고 울산(-0.47%), 대구(-1.03%), 부산(-1.13%)은 순유출이다. 광주의 값은 대구와 부산보다도 낮다. 광주연구원은 2050년 광주의 인구를 120만 명 안팎으로 내다본다.[^16]
 
-떠나는 이유는 직업이 가장 크다. 광주 청년의 전출 사유는 직업(취업·이직) 46.9%, 가족(결혼·동거) 24.8%, 교육 12.4%, 주택 7.7%다(그림 3).[^16] 합이 91.8%이고 나머지 8.2%는 그 밖의 사유다. 위 전국 값과 대상이 달라 맞대어 비교하지는 않지만, 광주를 떠나는 청년에게 직업이 첫째 사유라는 점은 분명하다.
+떠나는 이유는 직업이 가장 크다. 광주 청년의 전출 사유는 직업(취업·이직) 46.9%, 가족(결혼·동거) 24.8%, 교육 12.4%, 주택 7.7%다(그림 3).[^16] 합이 91.8%이고 나머지 8.2%는 그 밖의 사유다. 위 전국 값과 대상이 달라 맞대어 비교하지는 않는다.
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 광주 청년의 전출 사유 (%)</figcaption>
@@ -257,7 +257,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 ### 5. 서울을 향한 동경과 보수적인 문화
 
-숫자가 이유를 말해 주지는 않는다. 송유진은 지방 출신 4년제 대학 졸업자인 20~30대 35명을 면접했다. 수도권으로 옮긴 가장 큰 이유는 일자리였고, 서울을 동경하는 마음과 지역의 보수적인 문화에서 느낀 답답함이 더해졌다. 머문 사람의 이유는 경제적 비용과 가족 가까이에 있는 일이었다. 옮긴 사람은 서울 토박이와의 격차를, 머문 사람은 자녀가 지역 출신이라는 이유로 뒤처질 것을 걱정했다. 연구자는 두 불안의 밑바닥에 '지역 출신'이라는 정체성이 있다고 본다.[^23]
+숫자만으로는 이유를 알 수 없다. 송유진은 지방 출신 4년제 대학 졸업자인 20~30대 35명을 면접했다. 수도권으로 옮긴 가장 큰 이유는 일자리였고, 서울을 동경하는 마음과 지역의 보수적인 문화에서 느낀 답답함이 더해졌다. 머문 사람의 이유는 경제적 비용과 가족 가까이에 있는 일이었다. 옮긴 사람은 서울 토박이와의 격차를, 머문 사람은 자녀가 지역 출신이라는 이유로 뒤처질 것을 걱정했다. 연구자는 두 불안의 밑바닥에 '지역 출신'이라는 정체성이 있다고 본다.[^23]
 
 여성 청년의 이동은 따로 읽을 만하다. 정의솔과 황경란은 충북의 20~30대 여성 24명(지속 거주 13명, 이주 11명)을 면접해, 떠나는 이유가 괜찮은 일자리의 부재, 성차별적 조직문화, 청년 정책과 실제 필요 사이의 어긋남에 있다고 밝혔다. 이 연구는 청년 정책이 결혼과 출산을 정상 경로로 가정한 틀에 서 있어서 다양한 삶의 경로를 담지 못한다고 비판한다.[^24] 광주·전남을 대상으로 같은 설계의 면접 연구는 이 글이 살핀 범위에 없으므로, 충북의 결과는 전남광주에서 확인할 가설로만 쓴다.
 
@@ -285,7 +285,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 실업률로 보면 2025년 12월 광주가 5.9%로 17개 시도 중 3위, 전남이 6.4%로 2위였고, 전국 평균은 4.1%였다. 같은 해 전 연령 고용률은 광주 66.5%로 대구 다음으로 낮았고 전남은 70.4%로 높은 편이었다.[^26]
 
-한 광역 숫자 안에 큰 차이가 들어 있다. 국가데이터처의 2025년 하반기 지역별고용조사에서 15~29세 고용률은 광주 서구 41.8%, 남구 34.3%이고 전남 완도 62.7%, 담양 19.0%였다(그림 5).[^27] 같은 도시 안의 구 사이가 7.5%포인트, 같은 도에서 시군 사이가 3.3배다. 고용률은 일자리의 질을 보여 주지 않는다. 농어촌 군의 높은 고용률이 청년에게 원하던 일자리가 있다는 뜻인지는 이 값만으로 알 수 없다.
+한 광역 숫자 안에 큰 차이가 들어 있다. 국가데이터처의 2025년 하반기 지역별고용조사에서 15~29세 고용률은 광주 서구 41.8%, 남구 34.3%이고 전남 완도 62.7%, 담양 19.0%였다(그림 5).[^27] 같은 도시 안의 구 사이가 7.5%포인트, 같은 도에서 시군 사이가 3.3배다. 고용률로는 일자리의 질을 알 수 없다. 농어촌 군의 높은 고용률이 청년에게 원하던 일자리가 있다는 뜻인지는 이 값만으로 알 수 없다.
 
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 15~29세 고용률, 2025년 하반기 (%)</figcaption>
@@ -306,7 +306,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 광주시는 19~34세의 무주택 청년으로 중위소득 60% 이하, 재산 1억 2,200만 원 이하인 경우에 월 최대 20만 원을 최장 24개월까지 지원한다. 2026년 대상은 약 1,900명이고 이 사업은 한시 사업에서 계속 사업으로 바뀌었다.[^31] 2025년에는 신청자가 두 배로 늘어 5월부터 지원을 일시 중단했고, 시는 국비 33억 6,000만 원을 추가로 확보했다고 밝혔지만 재개 시점은 하반기로만 알렸다.[^32]
 
-주거는 광주 청년의 전출 사유에서 7.7%로 작은 몫이다. 월세 지원 신청자가 두 배로 늘어 예산이 먼저 바닥났다는 사실은, 떠나지 않고 남은 청년에게 집세가 부담이라는 점을 보여 준다. 남은 쪽의 숫자는 이동 통계에 잡히지 않는다.
+주거는 광주 청년의 전출 사유에서 7.7%로 작은 몫이다. 월세 지원 신청자가 두 배로 늘어 예산이 먼저 바닥났으니, 떠나지 않고 남은 청년에게도 집세는 부담이다. 남은 쪽의 숫자는 이동 통계에 잡히지 않는다.
 
 2025년 9월 포럼에서 소개된 청년 설문은 광주에 정착할 조건으로 일자리(75%), 주거(42%), 복지(27.4%)를 꼽았다고 전한다.[^15] 복수 응답 여부와 응답 대상은 소개된 자료에 나오지 않는다.
 
@@ -351,7 +351,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 <p class="src">자료: 예산정책처, 지역인구전망 2026~2045.[^7] 지역 개발 사업의 효과는 반영되지 않았다. 실선은 광주, 점선은 전남이다.</p>
 </figure>
 
-2045년에는 이 도시 인구의 절반 안팎만 15~64세다. 그해 20대가 되는 사람은 2016~2025년에 태어나 이미 이 세상에 있다. 청년을 붙잡는 정책은 이 코호트의 크기 안에서 효과를 낸다.
+2045년에는 이 도시 인구의 절반 안팎만 15~64세다. 그해 20대가 되는 사람은 2016~2025년에 태어나 이미 이 세상에 있다.
 
 
 ## Ⅵ. 여가와 문화
@@ -447,7 +447,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 <p class="src">자료: 문체부, 2024 국민문화예술활동조사 부록 표 2(복수 응답, 15세 이상 전체).[^9] 표본은 서울 1,186명, 광주 458명, 전남 523명이다.</p>
 </figure>
 
-광주의 표본은 458명이어서 단순 무작위 표본을 가정하면 전체 관람률의 오차 범위가 ±4%포인트 안팎이다(필자 계산). 장르별로는 표본이 더 작다. 광주에서 영화를 본 사람은 281명이지만 대중음악·연예는 44명, 연극과 미술전시회는 각 16명, 뮤지컬은 5명이다. 서울은 영화 735명, 대중음악·연예 203명, 연극 116명, 뮤지컬 121명이다.[^9] 광주의 뮤지컬 1.0%는 다섯 사람의 응답이어서, 이 값으로는 장르 사이의 방향만 읽는다. 영화관은 전국에 있고 연극과 뮤지컬을 올리는 극장은 서울에 모여 있어서, 2025년 공연 티켓 판매액의 82.7%가 수도권에서 나왔다.[^33] 같은 호의 시장 연구가 다룬 광주의 공연 티켓 판매액은 283억 7,250만 원으로 전국의 1.64%이고, 그 70.8%가 대중음악이다.[^33] 이 조사는 사는 곳으로 지역을 나누므로 광주 사람이 서울에서 본 공연도 광주의 값에 들어 있다. 그래도 광주의 연극과 뮤지컬 관람률이 서울의 일부에 그친다는 점은 공급이 얇은 곳에서 관람도 얇은 모습과 겹친다.
+광주의 표본은 458명이어서 단순 무작위 표본을 가정하면 전체 관람률의 오차 범위가 ±4%포인트 안팎이다(필자 계산). 장르별로는 표본이 더 작다. 광주에서 영화를 본 사람은 281명이지만 대중음악·연예는 44명, 연극과 미술전시회는 각 16명, 뮤지컬은 5명이다. 서울은 영화 735명, 대중음악·연예 203명, 연극 116명, 뮤지컬 121명이다.[^9] 광주의 뮤지컬 1.0%는 다섯 사람의 응답이어서, 이 값으로는 장르 사이의 방향만 읽는다. 영화관은 전국에 있고 연극과 뮤지컬을 올리는 극장은 서울에 모여 있어서, 2025년 공연 티켓 판매액의 82.7%가 수도권에서 나왔다.[^33] 같은 호의 시장 연구가 다룬 광주의 공연 티켓 판매액은 283억 7,250만 원으로 전국의 1.64%이고, 그 70.8%가 대중음악이다.[^33] 이 조사는 사는 곳으로 지역을 나누므로 광주 사람이 서울에서 본 공연도 광주의 값에 들어 있다. 그래도 광주에서 연극과 뮤지컬을 본 비율이 서울의 일부에 그친 것은 극장 공급이 적은 것과 같은 방향이다.
 
 관람이 이루어진 곳도 같은 조사표에 있다. 거주하는 광역시·도 안에서 본 비율은 광주 거주자가 영화 100%(281명), 대중음악·연예 92.7%(44명)이고, 전남 거주자는 영화 78.1%(241명), 대중음악·연예 56.2%(75명), 미술전시회 34.7%(17명)다.[^9] 전남 거주자의 영화 관람 가운데 21.9%, 대중음악·연예 관람 가운데 43.8%가 전남 밖에서 이루어졌다는 뜻이다. 조사표에 도착지는 나오지 않는다. 이 가운데 광주에서 이루어진 관람은 통합 전에는 다른 시도의 소비였고 통합 뒤에는 한 도시 안의 소비가 된다.
 
@@ -471,15 +471,15 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 <p class="src">자료: 한국문화예술위원회 자료를 분석한 국회의원실 발표.[^35] 막대 길이는 100%를 끝으로 한다.</p>
 </figure>
 
-2024년에 영화가 제외되어 있던 첫해에는 지역 차이가 작았다. 뮤지컬 이용 비중이 수도권 40.9%, 비수도권 41.1%였다.[^34] 영화가 들어오고 비수도권의 횟수 상한이 수도권의 두 배로 열린 2026년에는 지역 차이가 커졌다. 이 숫자가 취향을 보여 주는지, 제도가 열어 준 길을 보여 주는지는 결제 자료만으로 가를 수 없다.
+2024년에 영화가 제외되어 있던 첫해에는 지역 차이가 작았다. 뮤지컬 이용 비중이 수도권 40.9%, 비수도권 41.1%였다.[^34] 영화가 들어오고 비수도권의 횟수 상한이 수도권의 두 배로 열린 2026년에는 지역 차이가 커졌다. 이 비중이 청년의 취향에서 나왔는지 제도가 영화를 열어 준 데서 나왔는지는 결제 자료만으로 가를 수 없다.
 
 패스에 들어가는 돈은 곧 커진다. 문체부는 2027년 예산을 확정하며 패스를 361억 원에서 6,855억 원으로 늘렸다. 정부안은 7,925억 원이었고, 대상을 19~34세로 넓혀 매년 지급하며 수혜 인원을 약 28만 명에서 643만 명으로 늘리고 1인당 지원액을 수도권 10만 원, 비수도권 15만 원으로 두었다.[^13][^8] 정부안 산출내역의 비수도권 1인당 15만 원을 통합특별시의 19~34세 52만 9,719명 전원에게 곱하면 약 795억 원이다(필자 계산). 2025년 광주의 공연 티켓 판매액 283억 7,250만 원의 2.8배다.[^33] 패스는 공연만이 아니라 영화와 도서, 전시에도 쓰이고 이 도시 안에서만 쓰이지도 않으며 신청하지 않는 청년도 있으므로 이 곱셈은 크기를 가늠하는 눈금으로만 쓴다.
 
 ### 4. K-ART의 연 900만 원, 120명
 
-패스가 청년을 관객으로 부르는 제도라면 K-ART 청년창작자지원사업은 청년을 창작자로 부르는 제도다. 광주문화재단 사업 안내에 따르면 1986년 1월 1일 이후 출생한 39세 이하의 순수예술 원천창작 예술가 개인이 대상이고, 광주에서 120명을 뽑아 1인당 연 900만 원을 2년간 준다. 2026~2027년은 시범사업이며 문체부, 문예위, 한국문화관광연구원, 통합특별시, 광주문화재단이 함께 추진한다. 지원 분야는 문학, 시각예술, 공연예술(연극·무용·음악·전통예술), 다원·융복합예술이다.[^36] 한 해 총액은 10억 8,000만 원이다(필자 계산).
+청년을 창작자로 지원하는 제도로는 K-ART 청년창작자지원사업이 있다. 광주문화재단 사업 안내에 따르면 1986년 1월 1일 이후 출생한 39세 이하의 순수예술 원천창작 예술가 개인이 대상이고, 광주에서 120명을 뽑아 1인당 연 900만 원을 2년간 준다. 2026~2027년은 시범사업이며 문체부, 문예위, 한국문화관광연구원, 통합특별시, 광주문화재단이 함께 추진한다. 지원 분야는 문학, 시각예술, 공연예술(연극·무용·음악·전통예술), 다원·융복합예술이다.[^36] 한 해 총액은 10억 8,000만 원이다(필자 계산).
 
-두 제도가 부르는 청년이 다르다. 패스의 이용은 영화와 콘서트로 75%가 모이고, K-ART는 대상을 순수예술 원천창작으로 한정하고 분야 목록에 영화와 대중음악을 적지 않았다. 소비는 대중예술 쪽으로 쏠리고 생산 지원은 순수예술 쪽에 놓여서, 청년이 보는 장르와 지원받아 만드는 장르가 다르다. 음악, 영상, 웹처럼 대중예술 분야에서 일하는 청년 창작자의 수와 소득은 이 글이 쓴 자료에 없다.
+두 제도가 지원하는 장르는 다르다. 패스의 이용은 영화와 콘서트로 75%가 모이고, K-ART는 대상을 순수예술 원천창작으로 한정해 분야 목록에 영화와 대중음악이 없다. 음악, 영상, 웹처럼 대중예술 분야에서 일하는 청년 창작자의 수와 소득은 이 글이 쓴 자료에 없다.
 
 ## Ⅶ. 2026년 12월의 쟁점
 
@@ -489,7 +489,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 22개 시군 가운데 목포, 여수, 순천, 나주, 광양의 5개 시와 무안군, 모두 6곳이 39세를 상한으로 갖는다. 이 6곳의 40~45세 주민은 기본 조례상 청년의 지위를 잃고, 이들이 받던 중소기업 장기근속 장려금과 취업 청년 주거수당, 희망디딤돌통장 같은 사업이 영향을 받는다. 영향을 받는 인원은 보도에 나오지 않는다. 조례안에는 다른 법령이나 조례, 개별 사업의 성격에 따라 나이를 달리 정할 수 있다는 예외 조항이 있고, 어느 사업이 예외에 해당하는지는 적혀 있지 않다.[^5] 이 조례안이 통과하면 기존 청년 관련 조례 5개가 폐지되고, 5년 단위 청년정책 계획과 주거, 구직, 건강, 부채 회복 지원이 조례에 담긴다.[^37] 광남신문은 이 내용을 두고 보성의 42세는 청년이고 순천의 같은 나이는 청년이 아니라고 요약했다.[^38]
 
-이 조례안은 Ⅱ장에서 본 나이 구간의 문제가 지방 정책으로 옮겨 온 모습이다. 청년의 상한을 올리면 같은 재원을 나누는 사람이 늘고, 상한을 낮추면 나이 든 청년이 지원에서 빠진다. 인구감소지역은 청년 수가 적어서 상한을 높게 두는 이유가 될 수 있다. 어느 쪽이 맞는지는 사업별 예산과 대상 인원이 함께 공개되어야 판단할 수 있다.
+Ⅱ장에서 본 나이 구간의 문제가 이 조례안에서는 지방 정책의 문제로 나타난다. 청년의 상한을 올리면 같은 재원을 나누는 사람이 늘고, 상한을 낮추면 나이 든 청년이 지원에서 빠진다. 인구감소지역은 청년 수가 적어서 상한을 높게 두는 이유가 될 수 있다. 어느 쪽이 맞는지는 사업별 예산과 대상 인원이 함께 공개되어야 판단할 수 있다.
 
 ### 2. 청년정책 94개 사업과 기본계획 워크숍
 
@@ -499,7 +499,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 ### 3. 2027년 초에 나올 통계
 
-통합 첫해의 숫자는 앞선 해의 일정으로 보면 2027년 1월부터 차례로 나온다. 2025년 국내인구이동통계는 2026년 1월 29일에 발표되었고, 2025년 하반기 지역별고용조사의 시군구 값은 2월 24일에 보도되었다.[^6][^27] 2026년분이 같은 시기에 나온다면 이 글이 읽은 지표를 통합 뒤의 값으로 다시 놓을 수 있다. 읽을 자리는 정해져 있다. 광주와 전남을 합친 청년 순이동률은 19~34세와 19~39세로 함께 보고, 청년 고용률은 구와 군 사이의 격차까지 보며, 패스는 결제 건수의 영화 비중과 지역의 공연 판매액을 한 표에 놓는다.
+통합 첫해의 숫자는 앞선 해의 일정으로 보면 2027년 1월부터 차례로 나온다. 2025년 국내인구이동통계는 2026년 1월 29일에 발표되었고, 2025년 하반기 지역별고용조사의 시군구 값은 2월 24일에 보도되었다.[^6][^27] 2026년분이 같은 시기에 나온다면 이 글이 읽은 지표를 통합 뒤의 값으로 다시 놓을 수 있다. 이때 광주와 전남을 합친 청년 순이동률은 19~34세와 19~39세로 함께 보고, 청년 고용률은 구와 군 사이의 격차까지 보며, 패스는 결제 건수의 영화 비중과 지역의 공연 판매액을 한 표에 놓는다.
 
 청년발전기금과 청년특화구역은 재량 조항이어서, 실제로 만들어지고 지정되는지는 법 시행 뒤 첫 예산에서 드러난다.
 
@@ -509,13 +509,13 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 이 글의 숫자들은 'MZ세대'라는 한 이름으로 요약되지 않는다. 20대의 순이동률은 광주 -3.0%, 전남 -3.1%로 같은 방향이지만 30대에서는 광주가 -1.6%이고 전남은 순유입으로 돌아선다. 고용률은 같은 광주 안에서 서구와 남구가 7.5%포인트 벌어지고, 같은 전남 안에서 완도와 담양이 3.3배 벌어진다. 문화 향유에서도 광주는 영화로는 서울과 같고 뮤지컬로는 서울의 10분의 1이다.
 
-신진욱과 조은혜가 세대 담론을 두고 한 지적, 곧 세대 균열이 고용, 소득, 복지, 정치성향에서 서로 다른 모양이라는 말은 전남광주의 자료에서도 확인된다.[^14] 같은 광주가 인구 이동에서는 17개 시도의 맨 아래에 있고 영화 관람에서는 서울과 같은 자리에 있다.
+신진욱과 조은혜가 세대 담론을 두고 한 지적, 곧 세대 균열이 고용, 소득, 복지, 정치성향에서 서로 다른 모양이라는 말은 전남광주의 자료에서도 확인된다.[^14]
 
 ### 2. 제안
 
 첫째, 통계의 기준을 정한다. 통합특별시는 조례로 청년의 나이를 정하더라도 청년기본법의 19~34세 구간의 값을 함께 공표해야 한다. 그래야 서울과 다른 시도의 값, 통합 전 광주와 전남의 시계열과 이어 읽을 수 있다. 광주와 전남 사이의 이동이 도시 안의 이동이 되었으므로, 통합 전후를 잇는 환산 값도 한 번은 공표되어야 한다.
 
-둘째, 조례의 나이 기준을 사업별로 열어 두려면 예외 조항에 해당하는 사업의 목록과 대상 인원, 예산을 조례와 함께 내놓아야 한다. 40~45세 주민이 어떤 사업에서 빠지는지가 입법예고 단계에서 보이지 않는 것은 의견을 낼 근거가 부족하다는 뜻이다.
+둘째, 조례의 나이 기준을 사업별로 열어 두려면 예외 조항에 해당하는 사업의 목록과 대상 인원, 예산을 조례와 함께 내놓아야 한다. 40~45세 주민이 어떤 사업에서 빠지는지가 입법예고 단계에서 보이지 않아, 의견을 낼 근거가 부족하다.
 
 셋째, 문화는 소비와 생산을 한 도시의 계획 안에서 맞물려야 한다. 패스의 결제를 지역별, 장르별로 공개하고, 그 돈이 지역의 공연과 전시로 얼마나 돌아오는지 추적하면 특별법 제325조 제1항이 말한 문화 시설의 확충이 어디에서 필요한지가 숫자로 나온다. 청년 창작자 지원은 순수예술에 한정하지 않고 청년이 실제로 일하는 대중예술 분야의 실태조사부터 시작할 수 있다.
 
@@ -531,7 +531,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 떠나지 않은 청년의 생활에서 지표는 나뉜다. 월세 지원은 신청자가 두 배로 늘어 일시 중단되었고, 문화 향유에서 전국의 20대는 10명 가운데 9명이 영화를 보았고, 광주 시민의 영화 관람률은 서울과 같았지만 뮤지컬 관람률은 서울의 10분의 1이었다. 패스의 영화 비중은 광주 77.5%로 서울보다 13%포인트 남짓 높았고, 청년 창작자를 돕는 K-ART는 순수예술 분야의 120명에게 연 900만 원을 준다.
 
-통합특별시는 특별법으로 청년의 정주 조건에 일자리, 주거, 기초생활인프라와 함께 문화 시설을 적었다. 청년의 나이를 몇 살까지로 둘지는 12월의 조례안이, 사업과 금액이 무엇이 될지는 2027~2031년의 기본계획이 정한다. MZ세대라는 이름을 걷어 내면 20대와 30대, 구와 군, 관객과 창작자로 나뉜 숫자들이 남는다. 2026년 연간 인구이동과 고용 통계, 확정된 청년 기본 조례와 기본계획이 나오면 이 글의 값을 통합 뒤의 값으로 다시 놓고 읽을 수 있다.
+통합특별시는 특별법으로 청년의 정주 조건에 일자리, 주거, 기초생활인프라와 함께 문화 시설을 적었다. 청년의 나이를 몇 살까지로 둘지는 12월의 조례안이, 사업과 금액이 무엇이 될지는 2027~2031년의 기본계획이 정한다. 2026년 연간 인구이동과 고용 통계, 확정된 청년 기본 조례와 기본계획이 나오면 이 글의 값을 통합 뒤의 값으로 다시 놓고 읽을 수 있다.
 
 ## 참고문헌
 
@@ -589,7 +589,7 @@ The word for these people was unsteady over the same period. "MZ generation" fir
 
 This study begins under the title "The MZ Generation and Jeonnam-Gwangju," but it does not take the MZ generation as its object of analysis. Chapter II examines how the term arose and how far it can be used. After that, the figures are those of groups whose age ranges are stated: people in their twenties, in their thirties, or aged 19 to 34. The aim is to read, in one place and with data from the first year of the merger, how young people leave, work, live and spend their leisure.
 
-The timing is also the reason for the study. About ten months have passed since the 2025 migration statistics came out, and the National Assembly Budget Office (hereafter the Budget Office) published its Regional Population Projections 2026–2045 in November.[^7] On 3 December the Ministry of Culture, Sports and Tourism (hereafter the Ministry of Culture) finalized its 2027 budget and raised the budget of the Youth Culture and Arts Pass (hereafter the Pass) from 36.1 billion to 685.5 billion won.[^8] The Special City is still drafting its basic ordinance on youth and its Basic Plan for Youth Policy 2027–2031. This is being written in the very month in which it is decided what young people will be called and where youth ends.
+The timing is also the reason for the study. About ten months have passed since the 2025 migration statistics came out, and the National Assembly Budget Office (hereafter the Budget Office) published its Regional Population Projections 2026–2045 in November.[^7] On 3 December the Ministry of Culture, Sports and Tourism (hereafter the Ministry of Culture) finalized its 2027 budget and raised the budget of the Youth Culture and Arts Pass (hereafter the Pass) from 36.1 billion to 685.5 billion won.[^8] The Special City is still drafting its basic ordinance on youth and its Basic Plan for Youth Policy 2027–2031.
 
 ### 2. Research Questions
 
@@ -629,7 +629,7 @@ The age range of "youth" differs from source to source. The Framework Act on You
 
 ### 2. Age Ranges of the MZ Label
 
-Converted into ages in 2026, the definition of the people who coined the name runs from 22 to 46, so twenty-five birth years are treated as one generation. Adding up the Pew divisions as they stand gives 14 to 45. When Hankook Research asked 1,000 adults in 2022, the ages people associated with the MZ generation ranged from an average of 16.1 to 30.7.[^4] The side that made the name, the side that borrowed it, and the side that is called by it each picture a different age. Figure 1 puts the age ranges used in this study on a single axis.
+Converted into ages in 2026, the definition of the people who coined the name runs from 22 to 46, so twenty-five birth years are treated as one generation. Adding up the Pew divisions as they stand gives 14 to 45. When Hankook Research asked 1,000 adults in 2022, the ages people associated with the MZ generation ranged from an average of 16.1 to 30.7.[^4] Figure 1 puts the age ranges used in this study on a single axis.
 
 <figure class="chart" id="fig1">
 <figcaption><b>Figure 1</b> Age ranges used for “youth” and “MZ”, age in 2026</figcaption>
@@ -692,13 +692,13 @@ This study accepts the criticism and sets two principles. "MZ generation" is use
 
 The Special City takes in five autonomous districts of Gwangju and twenty-two cities and counties of Jeonnam. Its total population is about 3.2 million, and its population aged 19 to 34 was 529,719 in November 2026, or 16.8%.[^2]
 
-At a population forum in September 2025 it was reported that Gwangju's youth population fell from 414,000 in 2020 to 369,000 in 2024, and that its share of the total fell from 28.6% to 26.2%. The age range used for youth in these figures was not stated.[^15] The Budget Office's Regional Population Projections, published in November 2026, expect this trend to continue. Gwangju's population is projected to fall 17.4% by 2045, the largest decline among the 17 provinces and metropolitan cities, and Jeonnam's by 11.6%; the combined decline of 14.2% is two and a half times the national average of 5.6%.[^7] The city that was launched is a merger of two regions whose youth populations are shrinking.
+At a population forum in September 2025 it was reported that Gwangju's youth population fell from 414,000 in 2020 to 369,000 in 2024, and that its share of the total fell from 28.6% to 26.2%. The age range used for youth in these figures was not stated.[^15] The Budget Office's Regional Population Projections, published in November 2026, expect this trend to continue. Gwangju's population is projected to fall 17.4% by 2045, the largest decline among the 17 provinces and metropolitan cities, and Jeonnam's by 11.6%; the combined decline of 14.2% is two and a half times the national average of 5.6%.[^7]
 
 ### 2. Youth Moves Between Gwangju and Jeonnam: 11,788
 
 The merger also changes how migration figures are read. According to the Gwangju Institute's calculations from 2024 data, 11,788 young people moved from Gwangju to Jeonnam and 12,175 moved from Jeonnam to Gwangju, so that between the two regions Gwangju took in a net 387.[^16] Before the merger these moves crossed a provincial boundary; after it, they are a change of address within one city. In the same year Gwangju's youth had a net outflow of 6,005. Subtracting the 387 gained in exchange with Jeonnam leaves a net movement of -6,392 with the rest of the country (author's calculation). The youth net outflow of the merged city starts from a value close to this 6,392.
 
-For all ages the direction differs. In the first half of 2025, the largest net outflow from Gwangju went to Jeonnam, followed by Seoul, Gyeonggi, South Chungcheong and Incheon.[^15] Because the period and ages differ, this is not set against the figure above, but a point remains: for all ages more people go from Gwangju to Jeonnam, while for young people it was the other way round. The Special City's net migration rates from 2026 onward are not on the same basis as the time series of the two former regions. This study reads Gwangju and Jeonnam separately up to 2025 and holds that values from 2026 must state that they are on a combined basis.
+For all ages the direction differs. In the first half of 2025, the largest net outflow from Gwangju went to Jeonnam, followed by Seoul, Gyeonggi, South Chungcheong and Incheon.[^15] Because the period and ages differ, this is not set against the figure above, but for all ages more people go from Gwangju to Jeonnam, while for young people it was the other way round. The Special City's net migration rates from 2026 onward are not on the same basis as the time series of the two former regions. This study reads Gwangju and Jeonnam separately up to 2025 and holds that values from 2026 must state that they are on a combined basis.
 
 <aside class="term"><b>Net migration rate</b> The number of people who moved into a region in a year, minus the number who moved out, divided by the region's population. A net migration rate of -3.0% for people in their twenties means that, per 100 people in their twenties, three more left than arrived. A minus sign means outflow and a plus sign means inflow.</aside>
 
@@ -727,7 +727,7 @@ In 2025, 6,118,000 people changed address within or across provincial lines, a m
 
 Age-specific values reach us through press reports. Gwangju's net migration rate in the twenties is -3.0% and Jeonnam's is -3.1%. Gwangju also had a net outflow in the thirties (-1.6%) and in the forties and fifties (-0.7%). Jeonnam had a net inflow in the thirties and above. Gwangju's annual inflow was 163,000 and its outflow 177,000, a net outflow of about 14,000, and the net outflow for the whole Honam region was 16,000. In December 2025 alone, Gwangju had 12,992 arrivals and 15,015 departures, a net outflow of 2,023, while Jeonnam had a net inflow of 901.[^19]
 
-Differences within Jeonnam are also large. Of the 228 cities, counties and districts in the country in 2025, the one with the highest net inflow rate was Sinan County in Jeonnam (10.8%), while Mokpo had a rate of -3.4%, the highest net outflow rate in Jeonnam and the third highest among local governments nationwide.[^19] These values are for all ages and do not describe young people, but they show that the single name Jeonnam covers places where the direction of movement is opposite.
+Differences within Jeonnam are also large. Of the 228 cities, counties and districts in the country in 2025, the one with the highest net inflow rate was Sinan County in Jeonnam (10.8%), while Mokpo had a rate of -3.4%, the highest net outflow rate in Jeonnam and the third highest among local governments nationwide.[^19] These values are for all ages and do not describe young people, but Jeonnam contains places with net inflow and places with net outflow.
 
 Nationwide, housing is the most common reason for moving in, at 33.7%, followed by family at 25.9% and work at 21.4%.[^6] This order counts moves of all ages, and the reasons given by people in their twenties may differ.
 
@@ -792,7 +792,7 @@ A population impact assessment study published by the Gwangju Institute in Decem
 
 Among the comparison cities, those with a youth net inflow are three: Incheon (+1.39%), Seoul (+0.37%) and Daejeon (+0.02%); Ulsan (-0.47%), Daegu (-1.03%) and Busan (-1.13%) have a net outflow. Gwangju's value is lower than those of Daegu and Busan. The Gwangju Institute projects Gwangju's population in 2050 at around 1.2 million.[^16]
 
-The largest reason for leaving is work. Among the reasons Gwangju's young people gave for moving out, work (employment and job change) was 46.9%, family (marriage and cohabitation) 24.8%, education 12.4% and housing 7.7% (Figure 3).[^16] These add up to 91.8%, and the other 8.2% is other reasons. The target differs from the national values above, so the two are not compared directly, but it is clear that work is the first reason for young people leaving Gwangju.
+The largest reason for leaving is work. Among the reasons Gwangju's young people gave for moving out, work (employment and job change) was 46.9%, family (marriage and cohabitation) 24.8%, education 12.4% and housing 7.7% (Figure 3).[^16] These add up to 91.8%, and the other 8.2% is other reasons. The target differs from the national values above, so the two are not compared directly.
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Reasons Gwangju’s young people give for leaving (%)</figcaption>
@@ -814,7 +814,7 @@ Academic research also says that the reasons for moving differ by age. Lee Chan-
 
 ### 5. Longing for Seoul and a Conservative Culture
 
-Numbers do not give reasons. Song Yu-jin interviewed 35 people in their twenties and thirties who graduated from four-year universities and came from the provinces. The main reason for moving to the capital region was work, joined by longing for Seoul and a stifling feeling about the conservative culture of their home regions. Those who stayed gave economic cost and living near family as their reasons. Those who moved worried about the gap with native Seoulites, and those who stayed worried that their children would fall behind because they came from the region. The researcher sees an identity as someone "from the provinces" underneath both anxieties.[^23]
+Numbers alone cannot give the reasons. Song Yu-jin interviewed 35 people in their twenties and thirties who graduated from four-year universities and came from the provinces. The main reason for moving to the capital region was work, joined by longing for Seoul and a stifling feeling about the conservative culture of their home regions. Those who stayed gave economic cost and living near family as their reasons. Those who moved worried about the gap with native Seoulites, and those who stayed worried that their children would fall behind because they came from the region. The researcher sees an identity as someone "from the provinces" underneath both anxieties.[^23]
 
 The movement of young women deserves separate reading. Jeong Ui-sol and Hwang Gyeong-ran interviewed 24 women in their twenties and thirties in North Chungcheong (13 who kept living there and 11 who moved away) and found that the reasons for leaving lay in the absence of decent jobs, a sexist organizational culture, and a mismatch between youth policy and actual needs. The study criticizes youth policy for standing on a framework that assumes marriage and childbirth as the normal path and so cannot hold a variety of life paths.[^24] An interview study of the same design for Gwangju and Jeonnam is outside the range of literature this study examined, so the North Chungcheong results are used only as a hypothesis to be tested in Jeonnam-Gwangju.
 
@@ -842,7 +842,7 @@ The youth employment rate published by the labor offices is normally the share o
 
 On the unemployment rate, in December 2025 Gwangju's 5.9% was third among the 17 and Jeonnam's 6.4% second, against a national average of 4.1%. The employment rate for all ages that year was 66.5% in Gwangju, the lowest after Daegu, while Jeonnam's 70.4% was on the high side.[^26]
 
-Large differences sit inside a single metropolitan figure. In the Ministry of Data and Statistics' Regional Employment Survey for the second half of 2025, the employment rate for ages 15 to 29 was 41.8% in Gwangju's Seo District and 34.3% in Nam District, and 62.7% in Jeonnam's Wando and 19.0% in Damyang (Figure 5).[^27] Between districts in the same city the gap is 7.5 percentage points, and between counties in the same province it is 3.3-fold. An employment rate does not show the quality of the jobs. Whether a high employment rate in a rural county means young people have the jobs they wanted cannot be known from this value alone.
+Large differences sit inside a single metropolitan figure. In the Ministry of Data and Statistics' Regional Employment Survey for the second half of 2025, the employment rate for ages 15 to 29 was 41.8% in Gwangju's Seo District and 34.3% in Nam District, and 62.7% in Jeonnam's Wando and 19.0% in Damyang (Figure 5).[^27] Between districts in the same city the gap is 7.5 percentage points, and between counties in the same province it is 3.3-fold. An employment rate cannot tell the quality of the jobs. Whether a high employment rate in a rural county means young people have the jobs they wanted cannot be known from this value alone.
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Employment rate aged 15–29, second half of 2025 (%)</figcaption>
@@ -863,7 +863,7 @@ The universities, which are the entrance through which young people come into Gw
 
 Gwangju City supports young people aged 19 to 34 who own no home, with income at or below 60% of the median and assets of 122 million won or less, with up to 200,000 won a month for up to 24 months. The 2026 target is about 1,900 people, and the program has changed from a temporary one to a continuing one.[^31] In 2025 the number of applicants doubled and support was suspended from May; the city said it had secured an additional 3.36 billion won in national funds, but gave only "the second half" as the time of resumption.[^32]
 
-Housing is a small share of the reasons Gwangju's young people give for leaving, at 7.7%. The fact that applicants for rent support doubled and the programme was paused shows that rent is a burden for young people who stayed. The numbers on the side that stays are not caught in migration statistics.
+Housing is a small share of the reasons Gwangju's young people give for leaving, at 7.7%. Because applicants for rent support doubled and the programme was paused, rent is evidently a burden for young people who stayed too. The numbers on the side that stays are not caught in migration statistics.
 
 A youth survey introduced at the September 2025 forum reports that the conditions for settling in Gwangju were jobs (75%), housing (42%) and welfare (27.4%).[^15] The introduced material does not say whether multiple answers were allowed or who was surveyed.
 
@@ -908,7 +908,7 @@ In the Budget Office's Regional Population Projections, the share of the populat
 <p class="src">Source: NABO, Regional Population Projections 2026–2045.[^7] Effects of regional development projects are not included. Solid line: Gwangju; dashed line: Jeonnam.</p>
 </figure>
 
-In 2045, only about half of this city's population will be aged 15 to 64. The people who will be in their twenties that year were born in 2016–2025 and are already in the world. A policy of holding on to young people takes effect within the size of this cohort.
+In 2045, only about half of this city's population will be aged 15 to 64. The people who will be in their twenties that year were born in 2016–2025 and are already in the world.
 
 
 ## VI. Leisure and Culture
@@ -1004,7 +1004,7 @@ By genre, Gwangju and Seoul part ways. Film is the same, 63.0% in Gwangju and 63
 <p class="src">Source: MCST, 2024 National Survey on Cultural and Arts Activities, appendix Table 2 (multiple responses, all respondents aged 15 and over).[^9] Samples: Seoul 1,186, Gwangju 458, Jeonnam 523.</p>
 </figure>
 
-Gwangju's sample is 458 people, so, assuming a simple random sample, the margin of error on the overall attendance rate is around ±4 percentage points (author's calculation). By genre the samples are smaller. In Gwangju 281 people saw a film, but 44 attended popular music and entertainment, 16 each theatre and art exhibitions, and 5 a musical. In Seoul it was 735 for film, 203 for popular music and entertainment, 116 for theatre and 121 for musicals.[^9] Gwangju's 1.0% for musicals rests on the answers of five people, so the direction between genres says more than the size of any one number. Cinemas are everywhere in the country, while the theatres that stage plays and musicals are concentrated in Seoul, and 82.7% of performance ticket sales in 2025 came from the capital region.[^33] The market study in the same issue puts Gwangju's performance ticket sales at 28.3725 billion won, 1.64% of the national total, and 70.8% of that is popular music.[^33] Because this survey divides regions by place of residence, performances that people from Gwangju saw in Seoul are also included in Gwangju's values. Even so, the fact that Gwangju's attendance at theatre and musicals is only a fraction of Seoul's overlaps with the picture of thin attendance where supply is thin.
+Gwangju's sample is 458 people, so, assuming a simple random sample, the margin of error on the overall attendance rate is around ±4 percentage points (author's calculation). By genre the samples are smaller. In Gwangju 281 people saw a film, but 44 attended popular music and entertainment, 16 each theatre and art exhibitions, and 5 a musical. In Seoul it was 735 for film, 203 for popular music and entertainment, 116 for theatre and 121 for musicals.[^9] Gwangju's 1.0% for musicals rests on the answers of five people, so the direction between genres says more than the size of any one number. Cinemas are everywhere in the country, while the theatres that stage plays and musicals are concentrated in Seoul, and 82.7% of performance ticket sales in 2025 came from the capital region.[^33] The market study in the same issue puts Gwangju's performance ticket sales at 28.3725 billion won, 1.64% of the national total, and 70.8% of that is popular music.[^33] Because this survey divides regions by place of residence, performances that people from Gwangju saw in Seoul are also included in Gwangju's values. Even so, Gwangju's low attendance at theatre and musicals goes in the same direction as its thin supply of theatres.
 
 Where attendance took place is in the same survey tables. The share seen inside the home metropolitan city or province was, for Gwangju residents, 100% for film (281 people) and 92.7% for popular music and entertainment (44 people), and for Jeonnam residents 78.1% for film (241 people), 56.2% for popular music and entertainment (75 people) and 34.7% for art exhibitions (17 people).[^9] That means that 21.9% of Jeonnam residents' film attendance and 43.8% of their popular music and entertainment attendance took place outside Jeonnam. The tables do not give the destinations. Attendance that took place in Gwangju was consumption outside the province before the merger and becomes consumption within one city after it.
 
@@ -1028,15 +1028,15 @@ According to an announcement by a lawmaker's office that analyzed ARKO data, of 
 <p class="src">Source: analysis of Arts Council Korea data by a National Assembly member’s office.[^35] Bars end at 100%.</p>
 </figure>
 
-In the first year, 2024, when film was excluded, regional differences were small. The share of musical use was 40.9% in the capital region and 41.1% outside it.[^34] In 2026, when film came in and the cap on bookings outside the capital region opened to twice that of the capital region, regional differences grew. Whether these numbers show taste or the path the system opened cannot be decided from payment data alone.
+In the first year, 2024, when film was excluded, regional differences were small. The share of musical use was 40.9% in the capital region and 41.1% outside it.[^34] In 2026, when film came in and the cap on bookings outside the capital region opened to twice that of the capital region, regional differences grew. Whether this share came from young people's taste or from the system opening film to them cannot be decided from payment data alone.
 
 The size of the money is about to grow. When it finalized the 2027 budget, the Ministry of Culture raised the Pass from 36.1 billion to 685.5 billion won. The government proposal was 792.5 billion won, extended the target to ages 19 to 34 with annual payments, raised the number of beneficiaries from about 280,000 to 6.43 million, and set the support per person at 100,000 won in the capital region and 150,000 won outside it.[^13][^8] Multiplying the 150,000 won per person outside the capital region in the government proposal's breakdown by all 529,719 people aged 19 to 34 in the Special City gives about 79.5 billion won (author's calculation). That is 2.8 times Gwangju's 2025 performance ticket sales of 28.3725 billion won.[^33] The Pass is also used for films, books and exhibitions, not only performances, it is not spent only within this city, and some young people will not apply, so this multiplication is used only as a scale for gauging size.
 
 ### 4. K-ART: 9 Million Won a Year, 120 People
 
-If the Pass is a system that calls young people to be audiences, the K-ART Young Creators Support Program is one that calls them to be creators. According to the program guide of the Gwangju Cultural Foundation, it targets individual fine-arts artists doing original creation, born on or after 1 January 1986 and aged 39 or under, and in Gwangju selects 120 of them and gives each 9 million won a year for two years. 2026–2027 is a pilot, pursued jointly by the Ministry of Culture, ARKO, the Korea Culture and Tourism Institute, the Special City and the Gwangju Cultural Foundation. The fields supported are literature, visual art, performing arts (theatre, dance, music and traditional arts) and interdisciplinary and convergence arts.[^36] The total per year is 1.08 billion won (author's calculation).
+The K-ART Young Creators Support Program supports young people as creators. According to the program guide of the Gwangju Cultural Foundation, it targets individual fine-arts artists doing original creation, born on or after 1 January 1986 and aged 39 or under, and in Gwangju selects 120 of them and gives each 9 million won a year for two years. 2026–2027 is a pilot, pursued jointly by the Ministry of Culture, ARKO, the Korea Culture and Tourism Institute, the Special City and the Gwangju Cultural Foundation. The fields supported are literature, visual art, performing arts (theatre, dance, music and traditional arts) and interdisciplinary and convergence arts.[^36] The total per year is 1.08 billion won (author's calculation).
 
-The young people the two systems call are different. Pass use gathers 75% in film and concerts, while K-ART limits its target to original creation in the fine arts and does not list film or popular music among its fields. Consumption leans toward popular art while support for production sits on the side of the fine arts, so what Gwangju's young people watch and what they are helped to make lie in different genres. The number and income of young creators working in popular art fields such as music, video and the web are not in the data this study used.
+The two systems support different genres. Pass use gathers 75% in film and concerts, while K-ART limits its target to original creation in the fine arts and does not list film or popular music among its fields. The number and income of young creators working in popular art fields such as music, video and the web are not in the data this study used.
 
 ## VII. The Issues of December 2026
 
@@ -1046,7 +1046,7 @@ The draft Jeonnam-Gwangju Special Metropolitan City Youth Basic Ordinance, propo
 
 Of the 22 cities and counties, the five cities of Mokpo, Yeosu, Suncheon, Naju and Gwangyang and Muan County, six places in all, have an upper limit of 39. Residents aged 40 to 45 in these six lose their status as youth under the basic ordinance, and programs they have been receiving, such as the long-service incentive for small and medium-sized enterprises, the housing allowance for employed youth and the Hope Stepping Stone account, are affected. The number of people affected does not appear in press reports. The draft ordinance has an exception clause allowing age to be set differently according to other laws or ordinances or the nature of an individual program, and which programs fall under the exception is not written down.[^5] If the draft passes, five existing youth-related ordinances will be abolished, and five-year youth policy plans and support for housing, job-seeking, health and debt recovery will be put into the ordinance.[^37] The Gwangnam Daily summarized this by saying that a 42-year-old in Boseong is young and a person of the same age in Suncheon is not.[^38]
 
-This draft ordinance is the problem of age ranges seen in Chapter II moving into local policy. Raising the upper limit for youth increases the number of people sharing the same funds, and lowering it takes older youth out of support. Depopulation areas have few young people, which can be a reason to set a high upper limit. Which side is right can be judged only when the budget and the target number of people for each program are made public together.
+The problem of age ranges seen in Chapter II reappears in this draft ordinance as a matter of local policy. Raising the upper limit for youth increases the number of people sharing the same funds, and lowering it takes older youth out of support. Depopulation areas have few young people, which can be a reason to set a high upper limit. Which side is right can be judged only when the budget and the target number of people for each program are made public together.
 
 ### 2. 94 Youth Programs and the Basic Plan Workshop
 
@@ -1056,23 +1056,23 @@ The budget and the date of confirmation for the basic plan have not been set. On
 
 ### 3. Statistics Due in Early 2027
 
-Going by the previous year's schedule, the first-year figures of the merged city will come out in order from January 2027. The 2025 Domestic Migration Statistics were announced on 29 January 2026, and the district-level values of the Regional Employment Survey for the second half of 2025 were reported on 24 February.[^6][^27] If the 2026 figures come out at the same time, the indicators read in this study can be set again as values for the merged city. The places to read are already fixed. The combined youth net migration rate of Gwangju and Jeonnam should be reported for both ages 19–34 and 19–39, the youth employment rate should be seen down to the gap between districts and counties, and for the Pass the film share of payments and the region's performance sales should be put in one table.
+Going by the previous year's schedule, the first-year figures of the merged city will come out in order from January 2027. The 2025 Domestic Migration Statistics were announced on 29 January 2026, and the district-level values of the Regional Employment Survey for the second half of 2025 were reported on 24 February.[^6][^27] If the 2026 figures come out at the same time, the indicators read in this study can be set again as values for the merged city. The combined youth net migration rate of Gwangju and Jeonnam should be reported for both ages 19–34 and 19–39, the youth employment rate should be seen down to the gap between districts and counties, and for the Pass the film share of payments and the region's performance sales should be put in one table.
 
-The special act made only Article 325, paragraph 1 a duty. The other articles end in "may," so whether the Youth Development Fund is actually created and whether youth special zones are designated will show in the first budget after the act takes effect. The line between duty and discretion is in the articles, and performance is in the budget documents.
+The special act made only Article 325, paragraph 1 a duty. The other articles end in "may," so whether the Youth Development Fund is actually created and whether youth special zones are designated will show in the first budget after the act takes effect.
 
 ## VIII. Discussion
 
 ### 1. Numbers That Split Under One Name
 
-The numbers in this study are not summarized by the single name "MZ generation." The net migration rate in the twenties is -3.0% in Gwangju and -3.1% in Jeonnam, the same direction, but in the thirties Gwangju is at -1.6% while Jeonnam turns to net inflow. Employment rates differ by 7.5 percentage points between Seo and Nam districts inside Gwangju, and 3.3-fold between Wando and Damyang inside Jeonnam. In cultural participation too, Gwangju equals Seoul in film and is a tenth of Seoul in musicals. The name "youth" cannot be used as a single number without erasing these differences.
+The numbers in this study are not summarized by the single name "MZ generation." The net migration rate in the twenties is -3.0% in Gwangju and -3.1% in Jeonnam, the same direction, but in the thirties Gwangju is at -1.6% while Jeonnam turns to net inflow. Employment rates differ by 7.5 percentage points between Seo and Nam districts inside Gwangju, and 3.3-fold between Wando and Damyang inside Jeonnam. In cultural participation too, Gwangju equals Seoul in film and is a tenth of Seoul in musicals.
 
-What Shin and Cho observed about generational discourse, that generational cleavages take different shapes in employment, income, welfare and political orientation, is also confirmed in the data on Jeonnam-Gwangju.[^14] The same Gwangju is at the bottom of the 17 provinces and cities in migration and in the same place as Seoul in film attendance. Depending on which indicator is chosen, the picture of the city changes, and so does the picture of the young people in it.
+What Shin and Cho observed about generational discourse, that generational cleavages take different shapes in employment, income, welfare and political orientation, is also confirmed in the data on Jeonnam-Gwangju.[^14]
 
 ### 2. Proposals
 
 First, fix the basis of the statistics. Even if the Special City sets the age of youth by ordinance, it should also publish values for the 19-to-34 range of the Framework Act on Youth. Only then can they be read against Seoul and other provinces and against the time series of pre-merger Gwangju and Jeonnam. Because movement between Gwangju and Jeonnam has become movement within a city, a conversion value that links the periods before and after the merger should also be published once.
 
-Second, to keep the age standard of the ordinance open by program, the list of programs that fall under the exception clause, with their target numbers and budgets, should be released together with the ordinance. That it cannot be seen at the stage of public notice which programs people aged 40 to 45 will be dropped from means that there is too little ground on which to give opinions.
+Second, to keep the age standard of the ordinance open by program, the list of programs that fall under the exception clause, with their target numbers and budgets, should be released together with the ordinance. Because it cannot be seen at the stage of public notice which programs people aged 40 to 45 will be dropped from, there is too little ground on which to give opinions.
 
 Third, culture should interlock consumption and production in one city plan. If Pass payments are published by region and genre, and how much of that money returns to local performances and exhibitions is tracked, the numbers will show where the expansion of cultural facilities named in Article 325, paragraph 1 is needed. Support for young creators need not be limited to the fine arts, and can begin with a survey of conditions in the popular art fields where young people actually work.
 
@@ -1088,7 +1088,7 @@ In 2025 Gwangju was the city with the lowest net outmigration rate (-1.0%) of th
 
 In the lives of the young people who did not leave, the indicators divide. Applicants for rent support doubled and the programme was paused; in cultural participation, nine in ten people in their twenties nationwide had seen a film, and Gwangju residents' film attendance rate was the same as Seoul's but their musical attendance rate was a tenth of Seoul's. The film share of Pass payments was 77.5% in Gwangju, a little over 13 percentage points above Seoul, and K-ART, which helps young creators, gives 120 people in the fine arts 9 million won a year.
 
-In the special act, the Special City wrote cultural facilities alongside jobs, housing and basic living infrastructure as the conditions for young people to settle. How old a youth can be is decided by the December draft ordinance, and what programs and amounts there will be by the Basic Plan 2027–2031. Once the name MZ generation is removed, what remains are numbers divided into the twenties and the thirties, districts and counties, audiences and creators. When the annual 2026 migration and employment statistics, the confirmed Youth Basic Ordinance and the Basic Plan come out, the values in this study can be read again as values of the merged city.
+In the special act, the Special City wrote cultural facilities alongside jobs, housing and basic living infrastructure as the conditions for young people to settle. How old a youth can be is decided by the December draft ordinance, and what programs and amounts there will be by the Basic Plan 2027–2031. When the annual 2026 migration and employment statistics, the confirmed Youth Basic Ordinance and the Basic Plan come out, the values in this study can be read again as values of the merged city.
 
 ## References
 
