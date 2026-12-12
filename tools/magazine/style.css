@@ -384,3 +384,12 @@ html[lang=ko] .art-text h4{font-family:'MagKR','MagSerif',sans-serif;letter-spac
 .art-text h2,.art-text h3,.art-text h4,.art-text .tcap,.art-text figcaption{break-after:avoid}
 .art-text p{word-break:keep-all;line-break:strict;overflow-wrap:break-word}
 .art-text h3+p,.art-text h4+p{break-before:avoid}
+
+/* footnote numbers and term boxes */
+.art-text sup.fn{font-family:'MagPx','MagKR',sans-serif;font-size:.68em;line-height:0;vertical-align:super;margin:0 .05em 0 .12em}
+.art-text sup.fn a{color:var(--a);text-decoration:none;padding:0 .12em;font-weight:700}
+.art-text sup.fn+sup.fn:before{content:',';margin-right:.05em}
+.art-text li:target{background:rgba(255,61,0,.12)}
+.art-text .fnb{font-family:'MagPx','MagKR',sans-serif;color:var(--a);text-decoration:none;margin-left:.4em}
+.art-text aside.term{margin:1.6em 0;padding:14px 18px 14px;border-top:2px solid var(--k);border-bottom:1px solid var(--k);font-size:.94em;line-height:1.75;break-inside:avoid}
+.art-text aside.term b{display:block;font-family:'MagPx','MagKR',sans-serif;font-size:13px;margin-bottom:6px;color:var(--a)}

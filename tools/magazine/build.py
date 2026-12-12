@@ -445,6 +445,27 @@ def page_issue(issue, B='../../'):
     return fix(h + body, B)
 
 
+def notes(h, lang):
+    """`[^n]` -> superscript number linking to item n of the numbered reference list (and back)."""
+    seen = {}
+    def mk(m):
+        n = m.group(1); seen[n] = seen.get(n, 0) + 1
+        return f'<sup class="fn"><a href="#ref-{lang}-{n}" id="fnr-{lang}-{n}-{seen[n]}" aria-label="참고문헌 {n}">{n}</a></sup>'
+    h = re.sub(r'\[\^(\d+)\]', mk, h)
+    m = re.search(r'(<h2[^>]*>(?:(?!</h2>).)*?(?:참고문헌|References)(?:(?!</h2>).)*?</h2>.*?)(<ol[^>]*>)(.*?)(</ol>)', h, re.S)
+    if m:
+        k = [0]
+        def li(x):
+            k[0] += 1; i = k[0]
+            return f'<li id="ref-{lang}-{i}">'
+        items = re.sub(r'<li>', li, m.group(3))
+        items = re.sub(r'</li>', lambda x: '</li>', items)
+        parts = items.split('</li>')
+        parts = [p + (f' <a class="fnb" href="#fnr-{lang}-{j}-1" aria-label="본문으로">↑</a>' if (p.strip() and str(j) in seen) else '') for j, p in enumerate(parts, 1)]
+        h = h[:m.start(3)] + '</li>'.join(parts) + h[m.end(3):]
+    return h
+
+
 def anchor(h, lang):
     k = [0]
     def f(m):
@@ -511,7 +532,7 @@ def page_article(issue, i, B='../../../'):
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True)}</div></header>{cover}
-<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(md(a['en'], issue['num']), 'en')}</div><div class="ko">{anchor(md(a['ko'], issue['num']), 'ko')}</div></div></div>
+<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div></div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 

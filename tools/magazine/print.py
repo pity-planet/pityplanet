@@ -35,7 +35,7 @@ BREAK_H3 = set()  # headings the lint found stranded at a column end; they get a
 
 def article_chapters(a):
     """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
-    h = glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables']))
+    h = B.notes(glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])), 'ko')
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
     # images: use the full-resolution original from content/print-originals/<issue>/ when present,
@@ -323,7 +323,16 @@ i{font-style:normal}
 .abody hr{border:0;border-top:.5pt solid #000;margin:1em 0}
 .refs{font-size:7.6pt;line-height:1.55;overflow-wrap:anywhere}
 .refs p,.refs li{text-align:left;padding-left:1.2em;text-indent:-1.2em;margin-bottom:.35em}
-.refs ol,.refs ul{list-style:none;padding:0}
+.refs ol,.refs ul{list-style:none;padding:0;counter-reset:r}
+.refs ol>li{counter-increment:r}
+.refs ol>li:before{content:counter(r) '.';display:inline-block;width:1.6em;margin-left:-1.6em;font:700 7.2pt Px;color:#FF3D00}
+.refs ol>li{padding-left:1.6em;text-indent:0}
+.fnb{display:none}
+sup.fn{font:700 6.4pt/0 Px;vertical-align:super;color:#FF3D00}
+sup.fn a{color:#FF3D00;text-decoration:none}
+sup.fn+sup.fn:before{content:','}
+aside.term{break-inside:avoid;margin:3mm 0 4mm;padding:2mm 0 2.4mm;border-top:1.4pt solid #000;border-bottom:.5pt solid #000;font:8.4pt/1.6 Mj}
+aside.term b{display:block;font:700 8.25pt Px;margin-bottom:1mm}
 
 /* tables */
 .tfig{column-span:all;break-inside:avoid;page-break-inside:avoid;margin:3mm 0 5mm}
