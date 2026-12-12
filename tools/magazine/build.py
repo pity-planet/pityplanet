@@ -253,7 +253,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FF3D00'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''
 
 
 def nav(B):
@@ -541,6 +541,7 @@ def main():
         for a in iss['arts']:
             og_image(os.path.join(ROOT, 'mag', 'img', f"og-{iss['num']}-{a['slug']}.png"), art_title(a, 'en'), f"No.{int(iss['num']):02d}  {a['fm'].get('date', '')}")
     import webgen; webgen.strip(os.path.join(ROOT, 'mag', 'img', 'wg-strip.png'))
+    write('mag/figure.css', open(os.path.join(HERE, 'figure.css'), encoding='utf-8').read())
     write('mag/ticker.css', open(os.path.join(HERE, 'ticker.css'), encoding='utf-8').read())
     write('mag/logo.css', open(os.path.join(HERE, 'logo.css'), encoding='utf-8').read())
     write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())

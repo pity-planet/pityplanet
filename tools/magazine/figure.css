@@ -1,0 +1,26 @@
+/* research-report parts inside articles: abstract, figures, table captions */
+.art-text .abs{border-top:2px solid var(--k);border-bottom:1px solid var(--k);padding:18px 0 16px;margin:0 0 2.6em}
+.art-text .abs p{margin:0 0 .8em}
+.art-text .abs .abs-h,.art-text .abs .kw span{font-family:'MagPx','MagKR',sans-serif;font-size:12px;letter-spacing:0;color:var(--k);margin:0 0 10px}
+.art-text .abs .kw{margin:0;font-size:.92em;color:var(--m)}
+.art-text .abs .kw span{margin:0 10px 0 0;display:inline}
+.art-text .tcap{font-family:'MagPx','MagKR',sans-serif;font-size:12px;margin:2.4em 0 -1.6em;color:var(--k)}
+.art-text .tcap b,.art-text .chart figcaption b{color:var(--a);font-weight:700;margin-right:8px}
+.art-text .chart{margin:2.4em 0;padding:14px 0 12px;border-top:2px solid var(--k);border-bottom:1px solid var(--k)}
+.art-text .chart figcaption{font-family:'MagPx','MagKR',sans-serif;font-size:12px;line-height:1.5;margin:0 0 14px;color:var(--k)}
+.art-text .chart .src{font-family:'MagPx','MagKR',sans-serif;font-size:11px;line-height:1.6;color:var(--m);margin:12px 0 0}
+.art-text .stk{display:flex;gap:2px;height:30px}
+.art-text .stk span{display:block;min-width:2px}
+.art-text .c1{background:#FF3D00}.art-text .c2{background:#F2A68C}.art-text .c3{background:#0B0B0B}.art-text .c4{background:#A8A6A0}
+.art-text .lg{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-family:'MagPx','MagKR',sans-serif;font-size:12px}
+.art-text .lg li{margin:0;padding:0;display:flex;align-items:center;gap:8px}
+.art-text .lg li:before{display:none}
+.art-text .lg i{width:12px;height:12px;flex:none}
+.art-text .lg b{margin-left:auto;font-weight:700}
+.art-text .bars{display:grid;gap:8px}
+.art-text .br{display:grid;grid-template-columns:minmax(84px,30%) 1fr 52px;align-items:center;gap:10px;font-family:'MagPx','MagKR',sans-serif;font-size:12px}
+.art-text .br .bt{height:16px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--l) calc(25% - 1px) 25%)}
+.art-text .br .bt i{display:block;height:100%;background:var(--k)}
+.art-text .br.hi .bt i{background:var(--a)}
+.art-text .br b{text-align:right;font-weight:700}
+@media(max-width:600px){.art-text .lg{grid-template-columns:1fr}}
