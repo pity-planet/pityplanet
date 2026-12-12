@@ -240,6 +240,13 @@ import asciiart
 import charts
 import xmap
 import ridge
+import asciikit
+
+
+def kit_html(a):
+    r = asciikit.for_article(a['slug'], a)
+    if not r: return ''
+    return f'<figure class="akw">{r[0]}<figcaption>{bi(esc(r[1]), esc(r[2]))}</figcaption></figure>'
 
 
 def xmap_html():
@@ -609,7 +616,7 @@ def page_article(issue, i, B='../../../'):
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}</div></header>{cover}
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
@@ -694,7 +701,7 @@ def fonts(body_text=''):
     gtxt = ''.join(sorted(set(body_text) | KO_HD)) + ''.join(chr(c) for c in range(0x20, 0x7F)) + '·→←↗'
     sub(os.path.join(src, 'Galmuri11.ttf'), os.path.join(d, 'Galmuri11.woff2'), text=gtxt)
     sub(os.path.join(src, 'Galmuri11-Bold.ttf'), os.path.join(d, 'Galmuri11Bold.woff2'), text=gtxt)
-    sub(os.path.join(src, 'GalmuriMono11.ttf'), os.path.join(d, 'GalmuriMono11.woff2'), text=''.join(chr(c) for c in range(0x20, 0x7F)))
+    sub(os.path.join(src, 'GalmuriMono11.ttf'), os.path.join(d, 'GalmuriMono11.woff2'), text=''.join(chr(c) for c in range(0x20, 0x7F)) + ''.join(sorted(asciikit.USED)))
     shutil.copy(os.path.join(src, 'Galmuri-OFL.txt'), os.path.join(d, 'OFL-Galmuri.txt'))
     for a, b in (('Unb-OFL.txt', 'OFL-Unbounded.txt'), ('IT-OFL.txt', 'OFL-InterTight.txt'), ('NKR-OFL.txt', 'OFL-NotoSansKR.txt'), ('SS-OFL.txt', 'OFL-SourceSerif4.txt'), ('NSK-OFL.txt', 'OFL-NotoSerifKR.txt')):
         shutil.copy(os.path.join(src, a), os.path.join(d, b))
