@@ -1,5 +1,5 @@
 ---
-title_en: A Film Born on a Bulletin Board, All About Lily Chou-Chou
+title_en: "All About Lily Chou-Chou, a Film Born on a Bulletin Board"
 title_ko: 「릴리 슈슈의 모든 것」, 게시판에서 태어난 영화
 dek_en: Shunji Iwai began the story as an internet novel in 2000. On screen, posts from a fan board cut into scenes of bullying in a provincial junior high.
 dek_ko: 이와이 슌지는 2000년에 이 이야기를 인터넷 소설로 먼저 시작했다. 화면에서는 지방 중학교의 괴롭힘 장면 사이로 팬 게시판의 글이 끼어든다.
