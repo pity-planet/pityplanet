@@ -43,7 +43,7 @@ def article_chapters(a):
     h = ''.join(seg if seg.startswith('<svg') else _nb(seg) for seg in re.split(r'(<svg\b.*?</svg>)', h, flags=re.S))
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = B.space_cards(h)
-    h = B.charts.reform(h, a['slug'])
+    h = B.charts.extra(B.charts.reform(h, a['slug']), a['slug'])
     h = re.sub(r'(<p class="tcap"[^>]*>(?:(?!</p>).)*</p>)\s*(<div class="tw">(?:(?!</div>).)*</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
     # images: use the full-resolution original from content/print-originals/<issue>/ when present,
     # otherwise the web file that sits next to the issue's markdown

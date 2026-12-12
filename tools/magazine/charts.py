@@ -23,6 +23,10 @@ FORMS = {
     'korean-arts-market': ['columns', 'dumbbell', 'dot', 'line', 'columns', 'treemap', 'line', 'dot', 'dot'],
     'venue-year': ['stack', 'ring'],
     'ai-era-institutions': ['dumbbell', 'dot'],
+    'politics-without-politics': ['dot', 'columns', 'squares'],
+    'short-form-meme-circulation': ['dot', 'columns', 'slope', 'dumbbell', 'squares', 'ring'],
+    'platform-migration': ['slope', 'columns'],
+    'mz-generation-jeonnam-gwangju': ['stack', 'dot', 'columns', 'columns', 'dot'],
 }
 REF = re.compile(r'평균|average|mean|overall|인구|population', re.I)  # rows drawn as a reference line, not a mark
 
@@ -391,3 +395,116 @@ def reform(h, slug):
         new = whole[:bm.start()] + f'<div class="wwc wwc-{forms[i]}">{s}</div>' + tail
         return new.replace('<figure class="chart"', f'<figure class="chart cvf"', 1)
     return re.sub(r'<figure class="chart"[^>]*>.*?</figure>', _fig, h, flags=re.S)
+
+
+# ------------------------------------------------------------------ figures drawn from an article's own tables
+# (art direction, quality audit 12/12: every piece gets at least one chart; values are the table's, unchanged)
+def _cells(tbl):
+    rows = []
+    for tr in re.findall(r'<tr>(.*?)</tr>', tbl, re.S):
+        rows.append([_t(c) for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S)])
+    return rows
+
+
+def _fig(no, cap, body, h, uid, label, src, ko):
+    lab = f'그림 {no}' if ko else f'Figure {no}'
+    return (f'<figure class="chart cvf" id="figx{no}"><figcaption><b>{lab}</b> {cap}</figcaption>'
+            f'<div class="wwc">{svg(body, h, uid, label)}</div><p class="src">{src}</p></figure>')
+
+
+def x_timeline(h, ko):
+    """25: every entry of the two tables as a dot on one time axis, a row per field."""
+    rows = []
+    for tbl in re.findall(r'<table>.*?</table>', h, re.S):
+        for r in _cells(tbl)[1:]:
+            m = re.match(r'(\d{4})\.(\d{1,2})\.(\d{1,2})', r[0]) if r else None
+            if m and len(r) > 1: rows.append((int(m.group(1)) + (int(m.group(2)) - 1) / 12 + (int(m.group(3)) - 1) / 365, r[1]))
+    if len(rows) < 5: return h
+    fields = []
+    for _, f in rows:
+        if f not in fields: fields.append(f)
+    L, R, top, rh = 110, W - 12, 26, 22
+    x = lambda t: L + (R - L) * (t - 2025) / 2
+    b = [tx(L, 14, '2025', 10, weight=700), tx((L + R) / 2, 14, '2026', 10, weight=700),
+         f'<line x1="{(L + R) / 2:.1f}" y1="18" x2="{(L + R) / 2:.1f}" y2="{top + rh * len(fields):.0f}" stroke="{K}" stroke-width=".6"/>']
+    for q in range(1, 8):
+        if q != 4: b.append(f'<line x1="{L + (R - L) * q / 8:.1f}" y1="20" x2="{L + (R - L) * q / 8:.1f}" y2="{top + rh * len(fields):.0f}" stroke="{K}" stroke-width=".3" stroke-dasharray="1 3"/>')
+    for k, f in enumerate(fields):
+        y = top + rh * k + rh / 2
+        b.append(tx(L - 8, y + 4, html.escape(f), 10.5, 'end'))
+        b.append(f'<line x1="{L}" y1="{y:.1f}" x2="{R}" y2="{y:.1f}" stroke="{K}" stroke-width=".4"/>')
+        for t, ff in rows:
+            if ff == f:
+                hi = f in ('예산', 'Budget')
+                b.append(f'<circle cx="{x(t):.1f}" cy="{y:.1f}" r="4.2" fill="{O if hi else K}" stroke="#fff" stroke-width="1"/>')
+    H = top + rh * len(fields) + 8
+    cap = '분야별로 본 항목 35개, 2025~2026' if ko else 'The 35 entries by field, 2025–2026'
+    src = ('자료: 이 연표의 표. 점 하나가 항목 하나이고, 주황은 예산 항목이다. 세로 점선은 분기.' if ko else
+           'Source: the tables of this timeline. One dot is one entry; budget entries are orange. Dotted lines mark quarters.')
+    fig = _fig(1, cap.replace('35', str(len(rows))), ''.join(b), H, 'x25t', cap, src, ko)
+    k = h.find('<h2')
+    k2 = h.find('<h2', k + 1)  # after the reading guide, before the first year
+    return h[:k2] + fig + h[k2:] if k2 > 0 else h
+
+
+def x_payout(h, ko):
+    """55: table 1 as two stacked bars, 13,000 won each, the small act in orange."""
+    m = re.search(r'<p class="tcap" id="tab1">.*?</p>\s*(?:<div class="tw">)?<table>.*?</table>(?:</div>)?', h, re.S)
+    if not m: return h
+    rows = _cells(re.search(r'<table>.*?</table>', m.group(0), re.S).group(0))
+    head, data = rows[0], rows[1:]
+    L, R, bh = 120, W - 12, 34
+    b = []
+    for k, r in enumerate(data):
+        y = 18 + k * (bh + 34)
+        s, i, tot = num(r[1])[0], num(r[2])[0], num(r[3])[0]
+        ws = (R - L) * s / tot
+        b.append(tx(L - 8, y + bh / 2 + 4, html.escape(r[0]), 11, 'end', 700))
+        b.append(f'<rect x="{L}" y="{y}" width="{ws:.1f}" height="{bh}" fill="{K}"/>')
+        b.append(f'<rect x="{L + ws + 1:.1f}" y="{y}" width="{max(R - L - ws - 1, 1.5):.1f}" height="{bh}" fill="{O}"/>')
+        b.append(tx(L + 6, y + bh / 2 + 4, f'{html.escape(head[1])} {r[1]}', 10.5, fill='#fff'))
+        lx = L + ws + 6 if R - L - ws > 120 else R
+        b.append(tx(lx, y + bh + 14, f'{html.escape(head[2])} {r[2]}', 10.5, 'start' if lx < R else 'end', 700, O))
+    H = 18 + len(data) * (bh + 34)
+    cap = '같은 두 구독자의 13,000원이 나뉘는 모양 (원)' if ko else 'How the same two subscribers\' 13,000 won is split (won)'
+    src = '자료: 표 1(가상의 예).' if ko else 'Source: Table 1 (a hypothetical example).'
+    fig = _fig(1, cap, ''.join(b), H, 'x55p', cap, src, ko)
+    return h[:m.end()] + fig + h[m.end():]
+
+
+def x_names(h, ko):
+    """00: the three names on one time axis, from tables 2 and 3 and the text (1986.11.1, 1995.1.1, 2026.7.1)."""
+    m = re.search(r'<p class="tcap" id="tab2">.*?</p>\s*(?:<div class="tw">)?<table>.*?</table>(?:</div>)?', h, re.S)
+    if not m: return h
+    spans = ([('광주직할시', 1986 + 10 / 12, 1995, K), ('광주광역시', 1995, 2026.5, O), ('전남광주통합특별시', 2026.5, 2027, K)] if ko else
+             [('Gwangju Directly Governed City', 1986 + 10 / 12, 1995, K), ('Gwangju Metropolitan City', 1995, 2026.5, O), ('Jeonnam-Gwangju Special City', 2026.5, 2027, K)])
+    L, R = 16, W - 16
+    x = lambda t: L + (R - L) * (t - 1986) / (2027 - 1986)
+    b = []
+    for k, (n, a, e, c) in enumerate(spans):
+        y = 14 + k * 40
+        b.append(f'<rect x="{x(a):.1f}" y="{y}" width="{max(x(e) - x(a) - 1, 3):.1f}" height="16" fill="{c}"/>')
+        ax = x(a) if k < 2 else x(e)
+        b.append(tx(ax, y + 30, html.escape(n), 10.5, 'start' if k < 2 else 'end', 700, c))
+    for yv, lab in ((1986 + 10 / 12, '1986.11.1'), (1995, '1995.1.1'), (2026.5, '2026.7.1')):
+        b.append(f'<line x1="{x(yv):.1f}" y1="8" x2="{x(yv):.1f}" y2="128" stroke="{K}" stroke-width=".4" stroke-dasharray="2 2"/>')
+        b.append(tx(x(yv), 142, lab, 10, 'middle' if yv < 2020 else 'end'))
+    H = 150
+    cap = '광주의 광역 이름이 바뀐 날' if ko else 'The days Gwangju\'s name changed'
+    src = ('자료: 표 2, 표 3과 본문. 광주광역시는 1995년 1월 1일부터 2026년 6월 30일까지 쓰였다.' if ko else
+           'Source: Tables 2 and 3 and the text. Gwangju Metropolitan City was in use from 1 January 1995 to 30 June 2026.')
+    fig = _fig(1, cap, ''.join(b), H, 'x00n', cap, src, ko)
+    return h[:m.end()] + fig + h[m.end():]
+
+
+EXTRA = {'record-timeline-2025-2026': x_timeline, 'streaming-payouts': x_payout, 'gwangju-names': x_names}
+
+
+def extra(h, slug):
+    f = EXTRA.get(slug)
+    if not f: return h
+    ko = bool(re.search(r'[가-힣]', re.sub(r'<[^>]+>', '', h)[:400]))
+    try:
+        return f(h, ko)
+    except Exception:
+        return h

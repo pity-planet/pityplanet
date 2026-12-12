@@ -212,7 +212,7 @@ def md(text, num):
     h = re.sub(r'<h2>(.*?)</h2>', _ch, h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = space_cards(h)
-    h = charts.reform(h, CUR_SLUG)
+    h = charts.extra(charts.reform(h, CUR_SLUG), CUR_SLUG)
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
 
