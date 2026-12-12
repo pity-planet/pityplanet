@@ -39,19 +39,19 @@ date: 2026-12-12
 
 > [질문] 이 앨범은 왜 지금 머큐리 프라이즈의 후보가 되었는가?
 
-머큐리 프라이즈의 후보 명단에 재즈 앨범이 오른 것은 처음이 아니다. 1996년에는 코트니 파인(Courtney Pine)의 〈Modern Day Jazz Stories〉가, 1998년에는 존 서먼(John Surman)의 〈Proverbs and Songs〉가, 1999년에는 데니스 뱁티스트(Denys Baptiste)의 〈Be Where You Are〉가 후보에 들었다.[^9] 1997년에는 로니 사이즈 앤 리프라젠트(Roni Size & Reprazent)의 〈New Forms〉가 상을 받았는데, 이 앨범은 드럼 앤 베이스 음반이고 두 장에 걸쳐 139분 54초에 이른다.[^10] 재즈 연주 집단이 직접 상을 받은 것은 2023년 에즈라 컬렉티브(Ezra Collective)의 〈Where I'm Meant To Be〉가 처음이고, 위키백과는 이를 31년 역사에서 재즈 팀의 첫 수상으로 적는다.[^11] 냇츠의 후보 지명은 이 목록의 가장 새로운 항목이다(그림 1).
+머큐리 프라이즈의 후보 명단에 재즈 앨범이 오른 것은 처음이 아니다. 위키백과의 머큐리 프라이즈 항목에 따르면 1996년에는 코트니 파인(Courtney Pine)의 〈Modern Day Jazz Stories〉가, 1998년에는 존 서먼(John Surman)의 〈Proverbs and Songs〉가, 1999년에는 데니스 뱁티스트(Denys Baptiste)의 〈Be Where You Are〉가 후보에 들었다.[^9] 1997년에는 로니 사이즈 앤 리프라젠트(Roni Size & Reprazent)의 〈New Forms〉가 드럼 앤 베이스 음반으로 상을 받았다.[^10] 재즈 연주 집단이 직접 상을 받은 것은 2023년 에즈라 컬렉티브(Ezra Collective)의 〈Where I'm Meant To Be〉가 처음이고, 이는 1992년에 상이 생긴 뒤 재즈 팀의 첫 수상으로 보도되었다.[^11] 냇츠의 후보 지명은 이 흐름의 가장 새로운 항목이다(그림 1).
 
 <figure class="chart" id="fig1">
-<figcaption><b>그림 1</b> 머큐리 프라이즈의 재즈 관련 후보와 수상 사례</figcaption>
+<figcaption><b>그림 1</b> 머큐리 프라이즈의 재즈·드럼 앤 베이스 관련 수상과 후보</figcaption>
 <svg viewBox="0 0 640 234" role="img" aria-label="머큐리 프라이즈와 재즈 후보·수상 사례" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="14" width="56" height="26" fill="#000"/><text x="36.0" y="32.0" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1996</text><text x="76.0" y="25.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Courtney Pine</text><text x="76.0" y="37.0" font-size="10" text-anchor="start" fill="#444">Modern Day Jazz Stories</text><text x="632.0" y="31.0" font-size="11" text-anchor="end" fill="#000">후보</text><line x1="76" y1="44" x2="632" y2="44" stroke="#000" stroke-opacity=".15"/><rect x="8" y="50" width="56" height="26" fill="#FF3D00"/><text x="36.0" y="68.0" font-size="13" text-anchor="middle" fill="#000" font-weight="700">1997</text><text x="76.0" y="61.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Roni Size &amp; Reprazent</text><text x="76.0" y="73.0" font-size="10" text-anchor="start" fill="#444">New Forms (drum and bass)</text><text x="632.0" y="67.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">수상</text><line x1="76" y1="80" x2="632" y2="80" stroke="#000" stroke-opacity=".15"/><rect x="8" y="86" width="56" height="26" fill="#000"/><text x="36.0" y="104.0" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1998</text><text x="76.0" y="97.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">John Surman</text><text x="76.0" y="109.0" font-size="10" text-anchor="start" fill="#444">Proverbs and Songs</text><text x="632.0" y="103.0" font-size="11" text-anchor="end" fill="#000">후보</text><line x1="76" y1="116" x2="632" y2="116" stroke="#000" stroke-opacity=".15"/><rect x="8" y="122" width="56" height="26" fill="#000"/><text x="36.0" y="140.0" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1999</text><text x="76.0" y="133.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Denys Baptiste</text><text x="76.0" y="145.0" font-size="10" text-anchor="start" fill="#444">Be Where You Are</text><text x="632.0" y="139.0" font-size="11" text-anchor="end" fill="#000">후보</text><line x1="76" y1="152" x2="632" y2="152" stroke="#000" stroke-opacity=".15"/><rect x="8" y="158" width="56" height="26" fill="#FF3D00"/><text x="36.0" y="176.0" font-size="13" text-anchor="middle" fill="#000" font-weight="700">2023</text><text x="76.0" y="169.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Ezra Collective</text><text x="76.0" y="181.0" font-size="10" text-anchor="start" fill="#444">Where I&#x27;m Meant To Be</text><text x="632.0" y="175.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">재즈 팀 첫 수상</text><line x1="76" y1="188" x2="632" y2="188" stroke="#000" stroke-opacity=".15"/><rect x="8" y="194" width="56" height="26" fill="#FF3D00"/><text x="36.0" y="212.0" font-size="13" text-anchor="middle" fill="#000" font-weight="700">2026</text><text x="76.0" y="205.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Knats</text><text x="76.0" y="217.0" font-size="10" text-anchor="start" fill="#444">A Great Day in Newcastle</text><text x="632.0" y="211.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">후보</text><line x1="76" y1="224" x2="632" y2="224" stroke="#000" stroke-opacity=".15"/></svg>
-<p class="src">자료: 위키백과 Mercury Prize, New Forms, Ezra Collective 항목, 냇츠는 Radio X의 2026년 후보 목록. 목록은 재즈로 분류되는 앨범과 재즈 계열 앨범 가운데 확인되는 것만 올렸다.</p>
+<p class="src">자료: 위키백과 Mercury Prize 항목, NME, d-n-b.co.uk, Radio X의 2026년 후보 목록. 재즈 계열 후보와 수상, 냇츠의 후보 지명을 추렸다.</p>
 </figure>
 
 2026년의 후보 열두 장에는 폴 매카트니와 올리비아 딘, 레이, 플로렌스 앤 더 머신, 데이브, 제이드, 스웨이드 같은 이름이 함께 있었다.[^12] 이 목록에 아홉 곡짜리 재즈 앨범이 들어 있었다는 사실은, 팀이 스스로 선을 그은 방식과 이어서 읽을 때 의미가 생긴다. 마셜 구는 미국까지 건너온 영국 재즈가 지금껏 런던 중심이었다고 쓰고 나서, 냇츠는 그 대화를 바꾸려는 팀이라고 소개했다.[^13] 우드워드는 게오르디 재즈라는 이름이 약간 반항적인 말이었다고 하면서, 런던 중심의 영국 재즈 신과 자신들을 갈라놓는 방법이었고, 록의 영향이 더 크며 조금 더 무겁고 이야기가 더 많다고 설명했다.[^12]
 
 시상식이 뉴캐슬의 유틸리타 아레나에서 열렸다는 점도 이 앨범이 읽히는 맥락의 일부다. 클래시는 이 앨범이 후보에 오른 시점에 맞추어 팀에게 뉴캐슬 안내를 청해 실었고,[^14] 우드워드는 뉴캐슬 유나이티드 구단 매체에서 자기들이 뉴캐슬에 관한 곡 〈Wor Jackie〉를 뉴캐슬의 아레나에서 연주하게 된다는 것이 너무 직설적이어서 놀랍다고 말했다.[^12] 한편 킬즈비는 이런 대형 행사가 지역에서 열리는 것이 사업에는 도움이 되어도 풀뿌리 음악계에는 실제로 하는 일이 없다고 말했는데, 청소년기에 학교 밴드와 음악 수업의 덕을 보았지만 최근 몇 해 동안 음악 교육과 청소년 클럽이 서서히 깎여 나가고 있다는 이야기가 이어졌다.[^15] 영예와 지역의 형편을 같은 자리에서 말하는 이 대목은, 앨범이 공동체를 앞세우는 방식과 같은 태도로 읽힌다.
 
-같은 해 10월에는 의회 재즈 어워드의 재즈 앙상블 부문 수상자로 냇츠가 발표되었다고 위키백과가 정리한다.[^16] 머큐리 프라이즈와 별개로, 영국 재즈계 안에서도 이 팀이 그해의 앙상블로 꼽혔다는 뜻이다.
+같은 해 10월에는 의회 재즈 어워드의 재즈 앙상블 부문 수상자로 냇츠가 발표되었다고 위키백과의 냇츠 항목이 정리한다.[^16] 머큐리 프라이즈와 별개로 영국 재즈계 안에서도 이 팀이 그해의 앙상블로 꼽혔다는 뜻이다.
 
 ## 두 사람과 이름
 
@@ -88,13 +88,13 @@ date: 2026-12-12
 
 이 절은 필자의 해석이며, 비교의 근거가 되는 사실은 각각 출처를 달았다.
 
-가장 먼저 밍거스다. 위키백과는 찰스 밍거스(Charles Mingus)가 〈Pithecanthropus Erectus〉(1956)와 〈Mingus Ah Um〉(1959), 빅 밴드를 쓴 〈The Black Saint and the Sinner Lady〉(1963) 같은 앨범으로 포스트 밥을 개척했고, 여덟 명에서 열 명 안팎의 유동적인 편성인 재즈 워크숍(Jazz Workshop)을 이끌었다고 정리한다.[^21] 냇츠가 밍거스를 영향원으로 꼽은 것은 사실이고, 위키백과의 냇츠 항목도 밍거스와 마일스 데이비스를 핵심 영향으로 적는다.[^16] 겹쳐 읽을 수 있는 지점은 두 가지다. 하나는 중심에 작곡가 겸 베이시스트가 있다는 점이다. 밍거스가 베이스를 들고 편성을 이끌었듯 냇츠에서는 베이시스트 우드워드가 곡의 틀을 짠다. 릴 리뷰스는 우드워드를 베이시스트이자 주된 작곡가로 소개했다.[^22] 다른 하나는 곡의 크기다. 〈Black Saint〉가 빅 밴드를 쓴 대규모 작업이었다면, 냇츠의 앨범은 스무 명 안팎의 연주자를 아홉 곡에 나누어 배치했다. 다만 이것은 규모의 닮음일 뿐, 곡의 구조나 소리가 닮았다는 근거는 아니다.
+가장 먼저 밍거스다. 우드워드는 밍거스와 허비 행콕을 들으며 자랐다고 했고, 클래시의 기사는 팀의 영향원이 마일스와 밍거스에서 시작한다고 적었다.[^17][^14] 겹쳐 읽을 수 있는 지점은 중심에 작곡가 겸 베이시스트가 있다는 점이다. 밍거스는 베이스를 들고 편성을 이끈 사람이고, 냇츠에서는 베이시스트 우드워드가 곡의 틀을 짠다. 릴 리뷰스는 우드워드를 베이시스트이자 주된 작곡가로 소개했다.[^21] 규모도 겹친다. 냇츠의 앨범은 스무 명 안팎의 연주자를 아홉 곡에 나누어 배치했다. 다만 이것은 구도의 닮음이지 곡의 구조나 소리가 닮았다는 근거는 아니다.
 
-토터스와의 거리는 클래시의 특집 기사가 이름을 직접 적었다는 데서 출발한다. 위키백과에 따르면 토터스는 1990년 시카고에서 결성된 포스트 록 밴드이고, 크라우트록과 덥, 미니멀 음악, 일렉트로니카, 재즈를 섞었으며, 베이스 둘과 타악기 연주자 셋이 드럼과 비브라폰, 마림바를 오가는 편성이 눈에 띄었다. 재즈 색이 가장 짙은 앨범은 1998년의 〈TNT〉로 평가된다.[^23] 포스트 록이 록 악기로 재즈의 어법과 전자 음악의 짜임을 가져왔다면, 냇츠는 재즈 악기로 록의 힘과 드럼 앤 베이스의 리듬을 가져왔다고 정리할 수 있다. 출발점은 서로 반대편에 있지만 가운데서 만나는 자리가 비슷하다. 클래시의 기사는 토터스를 마일스·밍거스와 드럼 앤 베이스 프로그래밍 사이에 놓았다.[^14]
+토터스와의 거리는 클래시의 특집 기사가 이름을 직접 적었다는 데서 출발한다. 클래시는 팀의 영향원이 마일스와 밍거스에서 시카고의 토터스, 드럼 앤 베이스 프로그래밍으로 이어진다고 적었다.[^14] 포스트 록이 록 악기로 재즈의 어법과 전자 음악의 짜임을 가져왔다면, 냇츠는 재즈 악기로 록의 힘과 드럼 앤 베이스의 리듬을 가져왔다고 정리할 수 있다. 출발점은 서로 반대편에 있지만 가운데서 만나는 자리가 비슷하다는 것이 필자의 해석이다.
 
-로니 사이즈 쪽의 연결은 우드워드의 가족사에 있다. 우드워드는 아버지 디제이 세븐이 드럼 앤 베이스를 틀었고 그 음반들이 재즈 샘플에서 나왔기 때문에 재즈에 들어오게 되었다고 말했다.[^17] 〈New Forms〉가 1997년에 머큐리 프라이즈를 받아 드럼 앤 베이스가 영국 대중음악의 한 갈래로 인정받았고, 이 갈래에서는 훵크와 재즈 음반의 브레이크비트를 잘라 쓰는 일이 흔했다.[^24] 냇츠의 재즈는 이 샘플의 출처로 거슬러 올라간 세대의 음악이라고 읽을 수 있다. 마셜 구는 샘플로 재즈에 들어온 사정이 미국식 스윙이나 펑크의 리듬 바탕이 없는 영국 재즈가 여러 갈래에서 재료를 끌어오는 방식과 맞아떨어진다고 평했다.[^13]
+로니 사이즈 쪽의 연결은 우드워드의 가족사에 있다. 우드워드는 아버지 디제이 세븐이 드럼 앤 베이스를 틀었고 그 음반들이 재즈 샘플에서 나왔기 때문에 재즈에 들어오게 되었다고 말했다.[^17] 〈New Forms〉가 1997년에 상을 받은 일은 드럼 앤 베이스가 상의 무대에 오른 장면이었다.[^10] 냇츠의 재즈는 이 샘플의 출처로 거슬러 올라간 세대의 음악이라고 읽을 수 있다. 마셜 구는 샘플로 재즈에 들어온 사정이 미국식 스윙이나 펑크의 리듬 바탕이 없는 영국 재즈가 여러 갈래에서 재료를 끌어오는 방식과 맞아떨어진다고 평했다.[^13]
 
-록 쪽의 이름은 블랙 미디다. 위키백과에 따르면 블랙 미디는 2017년에 시작해 2019년 6월 21일 〈Schlagenheim〉, 2021년 5월 26일 〈Cavalcade〉, 2022년 7월 15일 〈Hellfire〉를 냈고 2024년 8월에 무기한 활동 중단에 들어갔다. 그 뒤 그립은 솔로 앨범 〈The New Sound〉를 냈다.[^25][^26] 엘레치는 블랙 미디의 팬이었으며 록의 요소가 앨범에 훨씬 더 많은 것을 더해 주었다고 말했고, 그립이 스튜디오에서 녹음 과정을 이끌며 제안한 것들이 자신들에게 스튜디오에서 처신하는 법을 알려 주었다고도 했다.[^15] 블랙 미디가 재즈 바깥에서 재즈의 어법을 빌렸다면, 그 프로듀서는 재즈 안쪽으로 록의 제작 방식을 들여왔다. 이 방향 전환은 앨범의 소리 질감이 영국 재즈의 보통 음반과 다르게 들린다는 평자들의 말을 설명해 주는 후보 가운데 하나다.
+록 쪽의 이름은 블랙 미디다. 노이즈멜트는 그립을 블랙 미디의 전 프런트맨이라 부르며 엘레치가 그의 라이브 밴드에서 가끔 드럼을 친다고 썼다.[^19] 엘레치는 블랙 미디의 팬이었으며 록의 요소가 앨범에 훨씬 더 많은 것을 더해 주었다고 말했고, 그립이 스튜디오에서 녹음 과정을 이끌며 제안한 것들이 자신들에게 스튜디오에서 처신하는 법을 알려 주었다고도 했다.[^15] 블랙 미디가 재즈 바깥에서 재즈의 어법을 빌렸다면, 그 프로듀서는 재즈 안쪽으로 록의 제작 방식을 들여왔다. 이 방향 전환은 앨범의 소리 질감이 영국 재즈의 보통 음반과 다르게 들린다는 평자들의 말을 설명해 주는 후보 가운데 하나다.
 
 ## 시가 들어온 뒤
 
@@ -102,7 +102,7 @@ date: 2026-12-12
 
 쿠퍼 롭슨(Cooper Robson)은 낭독 시인이고, 본업은 영국 국민보건서비스(NHS)의 데이터 분석가다.[^12] 롭슨은 스스로를 침실에서 글을 쓰는 시인일 뿐이라고 소개했다.[^12] (본업이 데이터를 읽는 일인 사람이 앨범의 첫 곡을 연다.) 우드워드는 롭슨이 참여하고 나서 모든 것이 바뀌었다고 말했다.[^2] 여러 소개글은 우드워드가 오래 써 온 연주곡들에 이때 비로소 주제와 이야기가 생겼다고 설명한다.[^2][^18] 롭슨은 앨범의 구조를 한 문장으로 말했다. 인사로 시작해 작별로 끝나고, 그 사이의 모든 것이 게오르디라는 것이다.[^12]
 
-이 설계가 곡 배치에 그대로 드러난다. 첫 곡 〈7 Bridges to Burn〉은 롭슨의 낭독이 이끄는 2분 44초짜리 소품이다.[^27] 클래시는 이 곡에서 롭슨이 성미가 급한 인물 하나를 그린다고 썼고, 호른과 현이 쌓이고 피아노가 받치는 연주는 달콤한 감상에 가깝다고 했다.[^6] 팔 아웃은 같은 곡을 어느 동네 청년을 다룬 우스운 일화로 읽었으며, 플루트 선율이 호른과 피아노 모티프로 넘어간다고 적었다.[^7] 마셜 구(Marshall Gu)는 롭슨이 아서(Arthur), 스트라바(Strava), 차바(charva), 발라클라바(ballet-clava) 같은 말로 운을 맞춘다고 옮겼고, 우드워드가 이 도입부를 라흐마니노프풍의 낭만적인 발상으로 설명했다고 전했다.[^13]
+이 설계가 곡 배치에 그대로 드러난다. 첫 곡 〈7 Bridges to Burn〉은 롭슨의 낭독이 이끄는 2분 44초짜리 소품이다.[^22] 클래시는 이 곡에서 롭슨이 성미가 급한 인물 하나를 그린다고 썼고, 호른과 현이 쌓이고 피아노가 받치는 연주는 달콤한 감상에 가깝다고 했다.[^6] 팔 아웃은 같은 곡을 어느 동네 청년을 다룬 우스운 일화로 읽었으며, 플루트 선율이 호른과 피아노 모티프로 넘어간다고 적었다.[^7] 마셜 구(Marshall Gu)는 롭슨이 아서(Arthur), 스트라바(Strava), 차바(charva), 발라클라바(ballet-clava) 같은 말로 운을 맞춘다고 옮겼고, 우드워드가 이 도입부를 라흐마니노프풍의 낭만적인 발상으로 설명했다고 전했다.[^13]
 
 이 낭독은 뉴캐슬 바깥의 청자에게 이중의 문턱이다. 시의 재미가 말씨와 지역의 낱말에 기대어 있기 때문이다. 한국어 독자에게는 이 문턱이 한 겹 더 있다. 시를 따라가지 못하는 청자는 곡 제목과 연주자의 증언, 평자의 요약으로 내용을 짐작하게 되고, 이 글의 곡별 설명도 같은 근거에 기댄다. 우드워드가 앨범의 목표로 뉴캐슬이 최고라는 단순한 칭송을 넘어 더 둥글고 입체적인 뉴캐슬의 모습을 담는 일을 들었다는 점은 낭독이 맡은 몫을 짐작하게 한다.[^12]
 
@@ -117,27 +117,27 @@ date: 2026-12-12
 
 > [질문] 제목과 표지는 어떤 사진을 불러오는가?
 
-앨범 제목과 표지는 아트 케인(Art Kane)\*이 1958년에 찍은 사진 〈A Great Day in Harlem〉을 가져온다. 이 사진은 1958년 8월 12일 뉴욕 할렘의 이스트 126번가 17번지 앞에 재즈 연주자 57명이 모여 찍은 단체 사진이고, 《에스콰이어》 1959년 1월호 가운데 면에 실렸다.[^28] 냇츠의 표지에는 연주자 대신 밴드와 가족, 간호사, 화가, 개를 산책시키는 사람들이 타인 다리 벽화 앞에 서 있다.[^12] 우드워드는 표지가 모든 것을 한 꾸러미로 묶어 준다고 말했다.[^12] 재즈 역사에서 한 세대의 연주자를 한 장면에 모은 사진의 형식을 빌려 한 동네의 사람들을 모은 것이므로, 이 표지는 앨범이 연주자의 이름보다 지역 공동체를 앞세우려 한다는 신호로 읽을 수 있다. 우드워드가 최근 인터뷰에서 커뮤니티가 매우 단단하다고 말한 것과도 맞는다.[^12]
+앨범 제목과 표지는 아트 케인(Art Kane)\*이 1958년에 찍은 사진 〈A Great Day in Harlem〉을 가져온다. 이 사진은 1958년 《에스콰이어》를 위해 찍은 것이고, 아트 블레이키, 카운트 베이시, 델로니어스 몽크, 디지 길레스피, 찰스 밍거스, 소니 롤린스 같은 재즈 연주자들이 담겼다.[^19] 냇츠의 표지에는 연주자 대신 밴드와 가족, 간호사, 화가, 개를 산책시키는 사람들이 타인 다리 벽화 앞에 서 있다.[^12] 우드워드는 표지가 모든 것을 한 꾸러미로 묶어 준다고 말했다.[^12] 재즈 역사에서 한 세대의 연주자를 한 장면에 모은 사진의 형식을 빌려 한 동네의 사람들을 모은 것이므로, 이 표지는 앨범이 연주자의 이름보다 지역 공동체를 앞세우려 한다는 신호로 읽을 수 있다. 우드워드가 최근 인터뷰에서 커뮤니티가 매우 단단하다고 말한 것과도 맞는다.[^12]
 
-[\*] 아트 케인: 미국의 사진작가다. 〈A Great Day in Harlem〉은 그의 대표작으로, 사진 속 연주자는 57명이다.[^28]
+[\*] 아트 케인: 미국의 사진작가다. 〈A Great Day in Harlem〉은 1958년 《에스콰이어》를 위해 찍은 그의 사진이다.[^19]
 
 ## 앞의 세 곡
 
 > [질문] 앨범은 첫머리에서 무엇을 보여 주는가?
 
-두 번째 곡 〈Gainsborough Grove〉는 1분 50초이고, 한 서평은 이 곡을 2분이 채 안 되는 호른 중심의 곡이라고 적었다.[^27][^8] 마셜 구는 엘레치의 드럼 위로 극적인 호른이 나오고 곡 중간에 하드 밥으로 바뀐다고 쓰면서, 선율이 영화 〈위플래시〉의 〈Caravan〉 마지막 장면을 닮았다고 했다.[^13] 클래시는 이 곡이 첫 앨범과 닮았지만 더 크고 웅장하다고 했고, 팔 아웃은 어두운 누 재즈로 시작해 점점 느슨하고 흥겨워져 뉴캐슬의 경기날 분위기를 떠올리게 한다고 썼다.[^6][^7] 같은 곡에 하드 밥이라는 이름과 누 재즈라는 이름, 첫 앨범의 연장이라는 평이 함께 붙었다는 사실은 1분 50초 안에 장르의 경계가 여러 번 지나간다는 뜻으로 읽힌다.
+두 번째 곡 〈Gainsborough Grove〉는 1분 50초이고, 한 서평은 이 곡을 2분이 채 안 되는 호른 중심의 곡이라고 적었다.[^22][^8] 마셜 구는 엘레치의 드럼 위로 극적인 호른이 나오고 곡 중간에 하드 밥으로 바뀐다고 쓰면서, 선율이 영화 〈위플래시〉의 〈Caravan〉 마지막 장면을 닮았다고 했다.[^13] 클래시는 이 곡이 첫 앨범과 닮았지만 더 크고 웅장하다고 했고, 팔 아웃은 어두운 누 재즈로 시작해 점점 느슨하고 흥겨워져 뉴캐슬의 경기날 분위기를 떠올리게 한다고 썼다.[^6][^7] 같은 곡에 하드 밥이라는 이름과 누 재즈라는 이름, 첫 앨범의 연장이라는 평이 함께 붙었다는 사실은 1분 50초 안에 장르의 경계가 여러 번 지나간다는 뜻으로 읽힌다.
 
-세 번째 곡 〈Wor Jackie〉는 앨범에서 가장 먼저 공개된 곡이고 가장 많이 설명된 곡이다. 제목의 워 재키(Wor Jackie)는 우리 재키라는 뜻의 게오르디 표현이고, 가리키는 사람은 뉴캐슬 유나이티드의 공격수였던 재키 밀번(Jackie Milburn)\*이다.[^29] 우드워드는 이 곡을 북동부 탄광 산업을 읽던 시기에 썼고, 위험한 일을 하는 광부들 사이의 공동체 의식에 놀랐으며, 그 이야기를 대표할 인물로 밀번이 알맞다고 생각했다고 말했다.[^2][^30] 원래는 어두운 행진곡 같은 것으로 구상했다는 말도 했다.[^30]
+세 번째 곡 〈Wor Jackie〉는 앨범에서 가장 먼저 공개된 곡이고 가장 많이 설명된 곡이다. 제목의 워 재키(Wor Jackie)는 우리 재키라는 뜻의 게오르디 표현이고, 가리키는 사람은 뉴캐슬 유나이티드의 공격수이자 광부였던 재키 밀번(Jackie Milburn)\*이다.[^7][^13] 우드워드는 이 곡을 북동부 탄광 산업을 읽던 시기에 썼고, 위험한 일을 하는 광부들 사이의 공동체 의식에 놀랐으며, 그 이야기를 대표할 인물로 밀번이 알맞다고 생각했다고 말했다.[^2][^23] 원래는 어두운 행진곡 같은 것으로 구상했다는 말도 했다.[^23]
 
-[\*] 재키 밀번: 1924년 노섬벌랜드의 애싱턴에서 태어난 축구 선수다. 아버지는 인근 탄광의 석탄 채굴공이었다. 1943년 뉴캐슬 유나이티드에 들어가 1951년, 1952년, 1955년 FA컵 우승을 함께했고, 경기장 세인트 제임스 파크 바깥에 동상이 서 있다.[^29]
+[\*] 재키 밀번: 뉴캐슬의 축구 선수이자 광부로 소개된다. 팔 아웃은 그를 이 도시가 낳은 최고의 센터 포워드로 꼽는 편집자의 말을 전한다.[^7]
 
-이 곡은 앨범에서 우드워드가 처음으로 메시앙의 선법\*을 작곡의 수단으로 삼아 본 곡으로 소개되었다.[^30] 노이즈멜트의 필자는 우드워드가 이 곡과 〈Carpet Doctor〉에서 메시앙의 3선법을 쓰고 베이스로 연주한다고 설명했다고 전하며, 〈Azure Blues〉에서는 다장조 위에 내림 마단조 3화음을 겹쳐 놓은 짜임을 메시앙답다고 짚는다.[^19] 3선법은 온음 하나와 반음 둘을 되풀이해 한 옥타브에 아홉 음을 두는 음계이고,[^31] 음정이 대칭으로 묶여 있어 열두 번을 옮기기 전에 같은 음 집합이 되돌아온다.[^31] 같은 필자는 메시앙의 〈La bouscarle〉와 존 콜트레인의 〈Giant Steps〉를 같은 종류의 구조로 든다. 이 비교는 필자의 것이다. 우드워드가 구상했다는 행진곡의 규칙적인 걸음 위에 이런 음계가 놓였다는 점이 이 곡의 설계로 읽힌다.
+이 곡은 앨범에서 우드워드가 처음으로 메시앙의 선법\*을 작곡의 수단으로 삼아 본 곡으로 소개되었다.[^23] 노이즈멜트의 필자는 우드워드가 이 곡과 〈Carpet Doctor〉에서 메시앙의 3선법을 쓰고 베이스로 연주한다고 설명했다고 전하며, 〈Azure Blues〉에서는 다장조 위에 내림 마단조 3화음을 겹쳐 놓은 짜임을 메시앙답다고 짚는다.[^19] 노이즈멜트는 3선법을 아홉 음으로 이루어진 대칭적인 음 집합이라고 설명하며, 네 번 옮기면 같은 모양이 되풀이된다고 적는다.[^19] 같은 필자는 메시앙의 〈La bouscarle〉와 존 콜트레인의 〈Giant Steps〉를 같은 종류의 구조로 든다. 이 비교는 필자의 것이다. 우드워드가 구상했다는 행진곡의 규칙적인 걸음 위에 이런 음계가 놓였다는 점이 이 곡의 설계로 읽힌다.
 
-[\*] 메시앙의 선법: 프랑스 작곡가 올리비에 메시앙(Olivier Messiaen)이 정리한 일곱 가지 음계다. 음정이 대칭으로 묶여 있어 열두 번 옮기기 전에 같은 음 집합이 되돌아온다는 점에서 한정된 이조의 선법이라 불린다. 저서는 《나의 음악 언어의 기법》이다.[^31]
+[\*] 메시앙의 선법: 프랑스 작곡가 올리비에 메시앙(Olivier Messiaen)이 쓴 한정된 이조의 선법이다. 3선법은 아홉 음으로 이루어진 대칭적인 음 집합이어서 네 번 옮기면 같은 모양이 되풀이된다.[^19]
 
-곡의 흐름은 한 뉴스레터 필자가 시간대별로 적어 놓았다. 짧은 낭독 도입 아래로 드럼이 깔리고, 1분 30초 전후에 베이스가 앞으로 나오며, 3분이 갓 지나서 호른이 돌아오고, 4분 15초쯤 모든 악기와 목소리가 한데 모였다가 6분이 되기 전에 페이드아웃된다.[^8] 곡의 길이는 5분 41초다.[^27] 마셜 구에 따르면 킬즈비가 앞서고 우드워드에게 베이스 솔로를 넘기며, 다른 소개글은 솔로를 우드워드와 테너 색소폰의 조지 존슨(George Johnson)이 맡는다고 적었다.[^13][^30] 
+곡의 흐름은 한 뉴스레터 필자가 시간대별로 적어 놓았다. 짧은 낭독 도입 아래로 드럼이 깔리고, 1분 30초 전후에 베이스가 앞으로 나오며, 3분이 갓 지나서 호른이 돌아오고, 4분 15초쯤 모든 악기와 목소리가 한데 모였다가 6분이 되기 전에 페이드아웃된다.[^8] 곡의 길이는 5분 41초다.[^22] 마셜 구에 따르면 킬즈비가 앞서고 우드워드에게 베이스 솔로를 넘기며, 다른 소개글은 솔로를 우드워드와 테너 색소폰의 조지 존슨(George Johnson)이 맡는다고 적었다.[^13][^23] 
 
-뮤직비디오는 사이먼 월드론(Simon Waldron)이 연출했다. 디렉터스 라이브러리의 소개에 따르면 이 영상은 밴드가 밀번과 오래전에 죽은 뉴캐슬 광부들의 혼과 교신하는 내용을 상상한다.[^32]
+뮤직비디오는 사이먼 월드론(Simon Waldron)이 연출했다. 디렉터스 라이브러리의 소개에 따르면 이 영상은 밴드가 밀번과 오래전에 죽은 뉴캐슬 광부들의 혼과 교신하는 내용을 상상한다.[^24]
 
 <figure class="video" id="vid1"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/HZfD2EjD04k" title="Knats - Wor Jackie (Official Video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>영상 1</b> 냇츠, 〈Wor Jackie〉 공식 뮤직비디오. 냇츠 공식 채널. <span class="vurl">https://www.youtube.com/watch?v=HZfD2EjD04k</span></figcaption></figure>
 
@@ -145,29 +145,29 @@ date: 2026-12-12
 
 > [질문] 가운데 세 곡은 앨범에서 어떤 구실을 하는가?
 
-네 번째 곡 〈Messy-In〉은 5분 41초이고, 제목은 메시앙(Messiaen)의 이름을 비튼 말장난으로 읽힌다고 마셜 구가 썼다.[^27][^13] 같은 평자는 크레디트에 그립의 기타가 올라 있는데도 이 곡에서 그의 연주를 가려내기 어렵다고 적었다. 컬트 팔로잉은 이 곡을 앨범에서 비교적 부드러운 대목으로, 릴 리뷰스(Reel Reviews)는 으스대는 맛과 날카로운 연주와 뜻밖의 전개가 한꺼번에 있는 곡으로 읽었다.[^20][^22] 두 평은 같은 곡을 서로 다른 온도로 묘사하는데, 곡이 5분 41초로 길어 한 곡 안에 부드러운 대목과 힘을 쓰는 대목이 함께 들어갈 수 있었기 때문으로 보인다.
+네 번째 곡 〈Messy-In〉은 5분 41초이고, 제목은 메시앙(Messiaen)의 이름을 비튼 말장난으로 읽힌다고 마셜 구가 썼다.[^22][^13] 같은 평자는 크레디트에 그립의 기타가 올라 있는데도 이 곡에서 그의 연주를 가려내기 어렵다고 적었다. 컬트 팔로잉은 이 곡을 앨범에서 비교적 부드러운 대목으로, 릴 리뷰스(Reel Reviews)는 으스대는 맛과 날카로운 연주와 뜻밖의 전개가 한꺼번에 있는 곡으로 읽었다.[^20][^21] 두 평은 같은 곡을 서로 다른 온도로 묘사하는데, 곡이 5분 41초로 길어 한 곡 안에 부드러운 대목과 힘을 쓰는 대목이 함께 들어갈 수 있었기 때문으로 보인다.
 
-다섯 번째 곡 〈Azure Blues〉는 5분 9초다.[^27] 컬트 팔로잉은 이 곡을 놀랍다고 썼고, 자신이 들어 본 현대 재즈 가운데 가장 훌륭한 곡의 하나라고까지 했다.[^20] 이 평은 앨범에 별 다섯 개를 준 평이고, 평자가 이 곡을 앨범의 중심으로 삼았다는 점이 눈에 띈다. 한편 클래시와 팔 아웃은 다음 곡을 앨범에서 가장 뛰어난 곡으로 꼽았다.[^6][^7]
+다섯 번째 곡 〈Azure Blues〉는 5분 9초다.[^22] 컬트 팔로잉은 이 곡을 놀랍다고 썼고, 자신이 들어 본 현대 재즈 가운데 가장 훌륭한 곡의 하나라고까지 했다.[^20] 이 평은 앨범에 별 다섯 개를 준 평이고, 평자가 이 곡을 앨범의 중심으로 삼았다는 점이 눈에 띈다. 한편 클래시와 팔 아웃은 다음 곡을 앨범에서 가장 뛰어난 곡으로 꼽았다.[^6][^7]
 
-여섯 번째 곡 〈Bigg Market Scrappa〉는 첫 곡과 같은 2분 44초로 앨범에서 둘째로 짧다.[^27] 빅 마켓(Bigg Market)은 뉴캐슬 도심의 옛 시장 거리이고 술집이 몰린 밤 문화로 알려진 곳이다. 클래시는 이 곡을 유독하게 남성성을 다룬 이야기로 읽었으며, 구슬픈 호른 아래로 박력 있고 거친 베이스 라인이 뛴다고 적었다.[^6] 컬트 팔로잉은 어수선한 밤과 구슬픈 아침이 떠오른다고 했다.[^20] 이 곡이 가운데에 놓인 배치가 눈에 띈다. 길이가 5분을 넘는 〈Wor Jackie〉, 〈Messy-In〉, 〈Azure Blues〉 세 곡 뒤에 3분 안쪽의 곡이 오고, 다시 5분에 가까운 〈Carpet Doctor〉가 이어진다. 앨범에는 3분 아래의 곡이 세 곡 있으며 첫 곡, 둘째 곡, 여섯째 곡이다. 이 짧은 곡들은 긴 곡들 사이의 경첩 구실을 한다고 볼 수 있지만, 이것은 곡 길이에서 나온 추측이고 팀이 그렇게 설계했다고 밝힌 자료는 없다.
+여섯 번째 곡 〈Bigg Market Scrappa〉는 첫 곡과 같은 2분 44초로 앨범에서 둘째로 짧다.[^22] 빅 마켓(Bigg Market)은 뉴캐슬 도심의 옛 시장 거리이고 술집이 몰린 밤 문화로 알려진 곳이다. 클래시는 이 곡을 유독하게 남성성을 다룬 이야기로 읽었으며, 구슬픈 호른 아래로 박력 있고 거친 베이스 라인이 뛴다고 적었다.[^6] 컬트 팔로잉은 어수선한 밤과 구슬픈 아침이 떠오른다고 했다.[^20] 이 곡이 가운데에 놓인 배치가 눈에 띈다. 길이가 5분을 넘는 〈Wor Jackie〉, 〈Messy-In〉, 〈Azure Blues〉 세 곡 뒤에 3분 안쪽의 곡이 오고, 다시 5분에 가까운 〈Carpet Doctor〉가 이어진다. 앨범에는 3분 아래의 곡이 세 곡 있으며 첫 곡, 둘째 곡, 여섯째 곡이다. 이 짧은 곡들은 긴 곡들 사이의 경첩 구실을 한다고 볼 수 있지만, 이것은 곡 길이에서 나온 추측이고 팀이 그렇게 설계했다고 밝힌 자료는 없다.
 
 ## 뒤의 세 곡
 
 > [질문] 뒤의 세 곡은 앨범을 어떻게 닫는가?
 
-일곱 번째 곡 〈Carpet Doctor〉는 그립이 참여한 곡으로 표기되며 길이는 4분 54초다.[^1][^27] 팔 아웃은 이 곡이 출소 이후의 삶을 다루고 우드워드의 가족에게서 영감을 얻었다고 썼다.[^7] 마셜 구는 이 곡이 앨범에서 가장 노골적으로 록에 가까우며 그립의 기타로 열린다고 했고, 컬트 팔로잉은 위협적인 분위기의 연주곡으로 들으면서도 재즈의 기본에서 벗어나지 않는다고 평했다.[^13][^20] 크레디트에서 그립의 이름이 곡 제목 옆에 직접 붙은 곡은 이 곡 하나이고, 앞서 본 대로 〈Messy-In〉에서는 한 평자가 그의 연주를 가려내기 어렵다고 썼다.[^13]
+일곱 번째 곡 〈Carpet Doctor〉는 그립이 참여한 곡으로 표기되며 길이는 4분 54초다.[^1][^22] 팔 아웃은 이 곡이 출소 이후의 삶을 다루고 우드워드의 가족에게서 영감을 얻었다고 썼다.[^7] 마셜 구는 이 곡이 앨범에서 가장 노골적으로 록에 가까우며 그립의 기타로 열린다고 했고, 컬트 팔로잉은 위협적인 분위기의 연주곡으로 들으면서도 재즈의 기본에서 벗어나지 않는다고 평했다.[^13][^20] 크레디트에서 그립의 이름이 곡 제목 옆에 직접 붙은 곡은 이 곡 하나이고, 앞서 본 대로 〈Messy-In〉에서는 한 평자가 그의 연주를 가려내기 어렵다고 썼다.[^13]
 
-여덟 번째 곡 〈Never Gonna Be A Boxer〉는 6분 12초로 앨범에서 가장 길다.[^27] 두 번째 싱글로 나왔고, 보도자료는 노동계급 동네의 유독한 남성성 문화에서 영감을 얻은 곡이라고 설명한다.[^1][^33] 밴드는 이 곡을 단지에서 싸움질을 하고 체육관에서 권투를 하는 젊은이의 해학적인 이야기라고 소개했다.[^3] 카일 맥파젠(Kyle Macfadzean)이 연출한 뮤직비디오는 흑백 느와르 풍이고, 우드워드와 엘레치가 공단 지대에서 맨주먹으로 싸우는 장면과 타인 다리 앞에서 연주하는 장면을 교차한다.[^33] 릴 리뷰스는 이 곡을 앨범의 심장이라고 불렀고, 편곡이 먼저 청자를 끌어들이고 이야기가 나중까지 남는다고 평했다.[^22]
+여덟 번째 곡 〈Never Gonna Be A Boxer〉는 6분 12초로 앨범에서 가장 길다.[^22] 두 번째 싱글로 나왔고, 보도자료는 노동계급 동네의 유독한 남성성 문화에서 영감을 얻은 곡이라고 설명한다.[^1][^25] 밴드는 이 곡을 단지에서 싸움질을 하고 체육관에서 권투를 하는 젊은이의 해학적인 이야기라고 소개했다.[^3] 카일 맥파젠(Kyle Macfadzean)이 연출한 뮤직비디오는 흑백 느와르 풍이고, 우드워드와 엘레치가 공단 지대에서 맨주먹으로 싸우는 장면과 타인 다리 앞에서 연주하는 장면을 교차한다.[^25] 릴 리뷰스는 이 곡을 앨범의 심장이라고 불렀고, 편곡이 먼저 청자를 끌어들이고 이야기가 나중까지 남는다고 평했다.[^21]
 
 <figure class="video" id="vid2"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/49ksAtJFVdg" title="Knats - Never Gonna Be A Boxer (Official Video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>영상 2</b> 냇츠, 〈Never Gonna Be A Boxer〉 공식 뮤직비디오. 냇츠 공식 채널. <span class="vurl">https://www.youtube.com/watch?v=49ksAtJFVdg</span></figcaption></figure>
 
-아홉 번째 곡 〈Farewell Johnny Miner〉는 5분 41초의 마지막 곡이다.[^27] 에드 피크퍼드(Ed Pickford)가 쓴 광산 폐쇄 항의 민요를 냇츠가 다시 만든 것이고, 마셜 구에 따르면 피크퍼드는 광부의 아들이어서 〈Wor Jackie〉와 이어진다.[^13] 라인 오브 베스트 핏의 소개글은 이 곡이 1960년대 BBC가 더럼의 광부들과 한 인터뷰를 끌어 쓴다고 적었다.[^3] 앨범은 동네 청년의 낭독으로 열려 광부에게 작별을 고하는 곡으로 닫히고, 그 사이의 곡들은 술집의 밤과 출소 뒤의 삶과 체육관의 싸움을 다루므로, 한 지역의 생활이 노동의 기억에 둘러싸인 모양이 된다.
+아홉 번째 곡 〈Farewell Johnny Miner〉는 5분 41초의 마지막 곡이다.[^22] 에드 피크퍼드(Ed Pickford)가 쓴 광산 폐쇄 항의 민요를 냇츠가 다시 만든 것이고, 마셜 구에 따르면 피크퍼드는 광부의 아들이어서 〈Wor Jackie〉와 이어진다.[^13] 라인 오브 베스트 핏의 소개글은 이 곡이 1960년대 BBC가 더럼의 광부들과 한 인터뷰를 끌어 쓴다고 적었다.[^3] 앨범은 동네 청년의 낭독으로 열려 광부에게 작별을 고하는 곡으로 닫히고, 그 사이의 곡들은 술집의 밤과 출소 뒤의 삶과 체육관의 싸움을 다루므로, 한 지역의 생활이 노동의 기억에 둘러싸인 모양이 된다.
 
 ## 아홉 곡의 길이로 읽는 배치
 
 > [질문] 곡의 길이는 앨범의 배치를 두고 무엇을 말해 주는가?
 
-곡 길이를 초 단위로 더하면 앨범의 총 길이는 40분 36초이고, 곡당 평균은 4분 31초다.[^27] 이 숫자는 짧은 곡과 긴 곡이 어떻게 나뉘는지를 보면 더 쓸모가 있다. 3분 아래의 곡은 〈7 Bridges to Burn〉(2분 44초), 〈Gainsborough Grove〉(1분 50초), 〈Bigg Market Scrappa〉(2분 44초) 세 곡으로, 합쳐 7분 18초이고 전체의 18퍼센트다. 5분을 넘는 곡은 다섯 곡이며 합쳐 28분 24초로 전체의 70퍼센트에 이른다. 나머지 한 곡인 〈Carpet Doctor〉(4분 54초)만 두 무리의 사이에 있다(그림 3).
+곡 길이를 초 단위로 더하면 앨범의 총 길이는 40분 36초이고, 곡당 평균은 4분 31초다.[^22] 이 숫자는 짧은 곡과 긴 곡이 어떻게 나뉘는지를 보면 더 쓸모가 있다. 3분 아래의 곡은 〈7 Bridges to Burn〉(2분 44초), 〈Gainsborough Grove〉(1분 50초), 〈Bigg Market Scrappa〉(2분 44초) 세 곡으로, 합쳐 7분 18초이고 전체의 18퍼센트다. 5분을 넘는 곡은 다섯 곡이며 합쳐 28분 24초로 전체의 70퍼센트에 이른다. 나머지 한 곡인 〈Carpet Doctor〉(4분 54초)만 두 무리의 사이에 있다(그림 3).
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 아홉 곡의 길이, 주황색은 3분 아래의 짧은 곡</figcaption>
@@ -177,7 +177,7 @@ date: 2026-12-12
 
 짧은 곡 셋이 놓인 자리를 보면 앨범이 어떤 호흡으로 짜였는지 드러난다. 첫 곡과 둘째 곡은 연이어 나와 앨범의 처음 4분 34초를 채우고, 그 뒤로 〈Wor Jackie〉, 〈Messy-In〉, 〈Azure Blues〉 세 곡이 5분이 넘는 길이로 이어져 21분 5초까지 16분 31초를 차지한다. 이 가운데 〈Azure Blues〉는 15분 56초에 시작해 21분 5초에 끝나므로, 앨범의 한가운데인 20분 18초가 이 곡 안에 놓인다. 컬트 팔로잉이 이 곡을 현대 재즈 가운데 가장 훌륭한 곡의 하나라고 부르며 앨범의 중심으로 삼은 것은, 곡의 길이로 보아도 앨범의 한가운데를 지나는 곡을 중심으로 꼽았다.[^20] 이 일치는 우연일 수 있고, 팀이 배치를 그렇게 설계했다는 자료는 없다.
 
-여섯째 곡 〈Bigg Market Scrappa〉가 짧은 곡이면서 가장 많은 평자의 선택을 받았다는 점도 눈에 띈다. 클래시와 팔 아웃이 이 곡을 앨범에서 가장 좋은 곡으로 꼽았다.[^6][^7] 평자가 곡을 고르는 기준이 길이는 아니었다는 뜻이다. 필자의 추측으로는, 2분 44초 안에 인물과 거리와 밤의 이야기가 들어 있고 호른과 베이스의 대비가 또렷해서 글로 옮기기 쉬운 곡이었을 것이다. 반대로 가장 긴 〈Never Gonna Be A Boxer〉는 6분 12초를 이야기에 쓴다. 릴 리뷰스는 이 곡에서 편곡이 먼저 청자를 끌어들이고 이야기가 나중에 남는다고 썼는데, 긴 길이가 이야기의 전개를 받치는 자리로 읽힌다.[^22]
+여섯째 곡 〈Bigg Market Scrappa〉가 짧은 곡이면서 가장 많은 평자의 선택을 받았다는 점도 눈에 띈다. 클래시와 팔 아웃이 이 곡을 앨범에서 가장 좋은 곡으로 꼽았다.[^6][^7] 평자가 곡을 고르는 기준이 길이는 아니었다는 뜻이다. 필자의 추측으로는, 2분 44초 안에 인물과 거리와 밤의 이야기가 들어 있고 호른과 베이스의 대비가 또렷해서 글로 옮기기 쉬운 곡이었을 것이다. 반대로 가장 긴 〈Never Gonna Be A Boxer〉는 6분 12초를 이야기에 쓴다. 릴 리뷰스는 이 곡에서 편곡이 먼저 청자를 끌어들이고 이야기가 나중에 남는다고 썼는데, 긴 길이가 이야기의 전개를 받치는 자리로 읽힌다.[^21]
 
 ## 도시와 동네
 
@@ -189,7 +189,7 @@ date: 2026-12-12
 <p class="src">사진: Wilka Hudson, 2008년 9월 4일. 출처: Wikimedia Commons, ‘Newcastle Quayside with bridges.jpg’. CC BY 2.0.</p>
 </figure>
 
-앨범은 뉴캐슬의 구체적인 장소와 사물로 가득하다. 뉴캐슬 유나이티드의 구단 매체에 실린 인터뷰는 이 앨범이 구단과 탄광, 스토티(stottie)라 불리는 빵, 빅 마켓을 언급한다고 적었다.[^12] 우드워드는 세인트 제임스 파크 근처에서 자랐고, 밴드는 구단의 새 아디다스 오리지널스 제품군의 모델로 서기도 했다.[^12] 앨범 제목과 표지, 첫 곡의 낭독과 마지막 곡의 광부 노래는 모두 같은 도시를 가리키지만, 지역을 칭송하는 방식은 한결같지 않다. 〈Bigg Market Scrappa〉와 〈Never Gonna Be A Boxer〉는 이 도시의 폭력과 남성성을 다루고, 〈Carpet Doctor〉는 출소 이후의 삶을 다룬다.[^6][^7][^33]
+앨범은 뉴캐슬의 구체적인 장소와 사물로 가득하다. 뉴캐슬 유나이티드의 구단 매체에 실린 인터뷰는 이 앨범이 구단과 탄광, 스토티(stottie)라 불리는 빵, 빅 마켓을 언급한다고 적었다.[^12] 우드워드는 세인트 제임스 파크 근처에서 자랐고, 밴드는 구단의 새 아디다스 오리지널스 제품군의 모델로 서기도 했다.[^12] 앨범 제목과 표지, 첫 곡의 낭독과 마지막 곡의 광부 노래는 모두 같은 도시를 가리키지만, 지역을 칭송하는 방식은 한결같지 않다. 〈Bigg Market Scrappa〉와 〈Never Gonna Be A Boxer〉는 이 도시의 폭력과 남성성을 다루고, 〈Carpet Doctor〉는 출소 이후의 삶을 다룬다.[^6][^7][^25]
 
 지역 음악계에 관한 멤버들의 말은 신중하다. 킬즈비는 자신이 운이 좋았다고 하면서 예술 부문이 천천히 깎여 나가고 있다고 말했고, 머큐리 프라이즈 후보가 사업에는 도움이 되어도 풀뿌리 음악계에는 실제로 도움이 되지 않는다고 했다.[^15] 엘레치는 다음 작업에서는 아직 가 보지 않은 영역으로 얼마나 멀리 갈 수 있는지 보겠다고 했다.[^15] 앨범은 미국 SXSW 데뷔 직후에 나왔고, 팀은 첫 단독 투어와 영국 밖 공연을 이 시기에 처음 했다.[^1][^15]
 
@@ -222,9 +222,9 @@ date: 2026-12-12
 
 > [질문] 평가는 어디에서 엇갈렸는가?
 
-평가는 대체로 호의적이었다. 피치포크의 아치 포드(Archie Forde)는 7.7점을 주면서 이 팀이 연주자로서도, 영국 재즈의 범위를 넘는 작곡을 하는 집단으로서도 뛰어나다고 평했다.[^1] 가디언의 올리브 포메시(Olive Pometsey)는 재즈가 넓고 다채롭다고 했고, 모조(Mojo)는 별 다섯 중 넷을 주었다.[^1] 라인 오브 베스트 핏은 연말 결산에서 이 앨범을 39위에 올리며, 펑크라는 이름표는 이 음악의 사려 깊고 영혼이 깃든 면을 가린다고 지적했다.[^34] 반면 앞서 말한 뉴스레터는 다운비트 평자의 별 두 개가 유럽의 평가가 대체로 별 넷 안팎이라는 것과 갈린다고 전한다.[^8] 다운비트 평은 이 뉴스레터를 거친 전언이어서 근거가 약하므로 평가가 엇갈렸다는 사실만 적어 둔다.
+평가는 대체로 호의적이었다. 피치포크의 아치 포드(Archie Forde)는 7.7점을 주면서 이 팀이 연주자로서도, 영국 재즈의 범위를 넘는 작곡을 하는 집단으로서도 뛰어나다고 평했다.[^1] 가디언의 올리브 포메시(Olive Pometsey)는 재즈가 넓고 다채롭다고 했고, 모조(Mojo)는 별 다섯 중 넷을 주었다.[^1] 라인 오브 베스트 핏은 연말 결산에서 이 앨범을 39위에 올리며, 펑크라는 이름표는 이 음악의 사려 깊고 영혼이 깃든 면을 가린다고 지적했다.[^26] 반면 앞서 말한 뉴스레터는 다운비트 평자의 별 두 개가 유럽의 평가가 대체로 별 넷 안팎이라는 것과 갈린다고 전한다.[^8] 다운비트 평은 이 뉴스레터를 거친 전언이어서 근거가 약하므로 평가가 엇갈렸다는 사실만 적어 둔다.
 
-곡별 호평을 모아 보면 눈에 띄는 대목이 하나 있다. 클래시와 팔 아웃은 〈Bigg Market Scrappa〉를, 컬트 팔로잉은 〈Azure Blues〉를, 릴 리뷰스는 〈Never Gonna Be A Boxer〉를 중심으로 꼽았다.[^6][^7][^20][^22] 앨범에서 가장 좋은 곡을 두고 평자마다 다른 곡을 꼽는 것은 중심이 되는 곡이 없다는 뜻일 수 있고, 아홉 곡이 서로 다른 방향에서 도시를 비추기 때문일 수도 있다. 이 글은 후자에 무게를 둔다. 앨범의 방법이 한 곡의 완성도보다 곡들이 맺는 관계에 있다고 보기 때문이다. 다만 그 관계를 온전히 읽으려면 낭독의 내용을 알아야 하고, 그 부분은 뉴캐슬 바깥의 청자가 가장 많이 놓치는 부분이다.
+곡별 호평을 모아 보면 눈에 띄는 대목이 하나 있다. 클래시와 팔 아웃은 〈Bigg Market Scrappa〉를, 컬트 팔로잉은 〈Azure Blues〉를, 릴 리뷰스는 〈Never Gonna Be A Boxer〉를 중심으로 꼽았다.[^6][^7][^20][^21] 앨범에서 가장 좋은 곡을 두고 평자마다 다른 곡을 꼽는 것은 중심이 되는 곡이 없다는 뜻일 수 있고, 아홉 곡이 서로 다른 방향에서 도시를 비추기 때문일 수도 있다. 이 글은 후자에 무게를 둔다. 앨범의 방법이 한 곡의 완성도보다 곡들이 맺는 관계에 있다고 보기 때문이다. 다만 그 관계를 온전히 읽으려면 낭독의 내용을 알아야 하고, 그 부분은 뉴캐슬 바깥의 청자가 가장 많이 놓치는 부분이다.
 
 
 평점을 한자리에 놓고 보면 호평의 폭이 드러난다. 만점으로 환산했을 때 컬트 팔로잉이 100, 팔 아웃이 90, 클래시와 모조가 80, 피치포크가 77이다. 뉴스레터를 거쳐 전해진 다운비트의 평만 40으로 크게 아래에 있다(그림 4).[^13][^7][^6][^1][^20][^8]
@@ -235,7 +235,7 @@ date: 2026-12-12
 <p class="src">자료: 각 매체 리뷰, Nick Loss-Eaton Media 보도자료의 평 발췌, Amplify 뉴스레터. 평점 척도가 다른 매체를 같은 길이로 맞췄으므로 소수점 이하 차이는 해석하지 않는다.</p>
 </figure>
 
-비교의 방식에서도 평자들은 갈린다. 팔 아웃은 이 앨범을 리틀 심즈의 〈Sometimes I Might Be Introvert〉에 견주어, 시와 관현악이 하나의 언어로 쓰인 선언문이라고 읽으면서 리틀 심즈가 한 개인의 내면을 파고들었다면 냇츠는 시선을 바깥과 북쪽으로 돌렸다고 했다.[^7] 리틀 심즈의 그 앨범은 2022년 머큐리 프라이즈 수상작이다.[^9] 이 비교는 평자 한 사람의 청취에서 나온 것이고, 팀이 영향을 인정한 기록은 없다.
+비교의 방식에서도 평자들은 갈린다. 팔 아웃은 이 앨범을 리틀 심즈의 〈Sometimes I Might Be Introvert〉에 견주어, 시와 관현악이 하나의 언어로 쓰인 선언문이라고 읽으면서 리틀 심즈가 한 개인의 내면을 파고들었다면 냇츠는 시선을 바깥과 북쪽으로 돌렸다고 했다.[^7] 리틀 심즈의 그 앨범은 2022년 머큐리 프라이즈 수상작이다.[^27] 이 비교는 평자 한 사람의 청취에서 나온 것이고, 팀이 영향을 인정한 기록은 없다.
 
 마셜 구의 글은 반대쪽의 비교를 준다. 그는 첫 앨범이 협업과 양식이 번갈아 드나드는 회전문처럼 초점이 흐렸고, 두 번째 앨범은 뉴캐슬의 문화와 사람과 이야기를 드러내는 데 초점이 맞춰져 있다고 평했다. 건반의 샌드로 샤고로드스키와 기타리스트 톰 포드는 첫 앨범에도 있었는데, 〈Gainsborough Grove〉에서는 두 사람의 믹스가 낮게 잡혀 곡의 퓨전 색이 억제된다는 설명도 같은 글에 있다.[^13] 이 평은 앨범이 소리 쪽에서도 일부러 덜어 냈다는 근거로 읽을 수 있다.
 
@@ -244,10 +244,10 @@ date: 2026-12-12
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 냇츠 연표, 2020~2027</figcaption>
 <svg viewBox="0 0 640 230" role="img" aria-label="냇츠 연표 2020~2027" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg"><line x1="14" y1="115.0" x2="626" y2="115.0" stroke="#000" stroke-width="2"/><line x1="48.0" y1="115.0" x2="48.0" y2="69.0" stroke="#000" stroke-width="1.2"/><circle cx="48.0" cy="115.0" r="5" fill="#000"/><text x="48.0" y="39.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2020</text><text x="48.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">듀오로 시작</text><text x="48.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">스튜디오를 빌려 작곡</text><line x1="116.0" y1="115.0" x2="116.0" y2="161.0" stroke="#000" stroke-width="1.2"/><circle cx="116.0" cy="115.0" r="5" fill="#000"/><text x="116.0" y="175.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2022</text><text x="116.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">킬즈비 합류</text><line x1="184.0" y1="115.0" x2="184.0" y2="69.0" stroke="#000" stroke-width="1.2"/><circle cx="184.0" cy="115.0" r="5" fill="#000"/><text x="184.0" y="39.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2025.2</text><text x="184.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">첫 앨범 〈Knats〉</text><text x="184.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">롭슨이 오프닝</text><line x1="252.0" y1="115.0" x2="252.0" y2="161.0" stroke="#000" stroke-width="1.2"/><circle cx="252.0" cy="115.0" r="5" fill="#000"/><text x="252.0" y="175.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2026.1.9</text><text x="252.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">신작 발표</text><line x1="320.0" y1="115.0" x2="320.0" y2="69.0" stroke="#FF3D00" stroke-width="1.2"/><circle cx="320.0" cy="115.0" r="5" fill="#FF3D00"/><text x="320.0" y="39.0" font-size="11" text-anchor="middle" fill="#FF3D00" font-weight="700">2026.5.1</text><text x="320.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">발매</text><text x="320.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">A Great Day in Newcastle</text><line x1="388.0" y1="115.0" x2="388.0" y2="161.0" stroke="#FF3D00" stroke-width="1.2"/><circle cx="388.0" cy="115.0" r="5" fill="#FF3D00"/><text x="388.0" y="175.0" font-size="11" text-anchor="middle" fill="#FF3D00" font-weight="700">2026.7.30</text><text x="388.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">머큐리 후보</text><text x="388.0" y="202.0" font-size="9.5" text-anchor="middle" fill="#444">열두 장 중 하나</text><line x1="456.0" y1="115.0" x2="456.0" y2="69.0" stroke="#FF3D00" stroke-width="1.2"/><circle cx="456.0" cy="115.0" r="5" fill="#FF3D00"/><text x="456.0" y="39.0" font-size="11" text-anchor="middle" fill="#FF3D00" font-weight="700">2026.10.22</text><text x="456.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">시상식</text><text x="456.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">레이 수상</text><line x1="524.0" y1="115.0" x2="524.0" y2="161.0" stroke="#000" stroke-width="1.2"/><circle cx="524.0" cy="115.0" r="5" fill="#000"/><text x="524.0" y="175.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2026.11.20</text><text x="524.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">Coal for Christmas</text><text x="524.0" y="202.0" font-size="9.5" text-anchor="middle" fill="#444">크리스마스 싱글</text><line x1="592.0" y1="115.0" x2="592.0" y2="69.0" stroke="#000" stroke-width="1.2"/><circle cx="592.0" cy="115.0" r="5" fill="#000"/><text x="592.0" y="39.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2027.4</text><text x="592.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">런던·뉴캐슬 공연</text><text x="592.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">4월 2~3일</text></svg>
-<p class="src">자료: When The Horn Blows, Far Out, Newcastle United 구단 매체, Radio X, Official Charts, All Music Magazine, 위키백과 Knats 항목. 2020년과 2022년은 연 단위로만 확인된다.</p>
+<p class="src">자료: When The Horn Blows, Far Out, Newcastle United 구단 매체, Radio X, Official Charts, All Music Magazine. 2020년과 2022년은 연 단위로만 확인된다.</p>
 </figure>
 
-팀은 앨범 이후에도 같은 세계를 이어 간다. 11월 20일에 낸 크리스마스 싱글 〈Coal For Christmas〉에는 옐로 데이즈(Yellow Days)로 활동하는 조지 판 덴 브룩(George van den Broek)이 노래했고, 1984년 광부 파업 때 광부 가족이 보낸 성탄절을 다룬다.[^35] 2027년 4월 2일에는 런던의 빌리지 언더그라운드, 4월 3일에는 뉴캐슬의 보일러 숍에서 공연이 잡혀 있다.[^35] 머큐리 프라이즈 시상식에서 팀은 롭슨과 함께 〈Wor Jackie〉를 연주했고, 그 영상은 BBC 뮤직 채널에 올라 있다.[^36]
+팀은 앨범 이후에도 같은 세계를 이어 간다. 11월 20일에 낸 크리스마스 싱글 〈Coal For Christmas〉에는 옐로 데이즈(Yellow Days)로 활동하는 조지 판 덴 브룩(George van den Broek)이 노래했고, 1984년 광부 파업 때 광부 가족이 보낸 성탄절을 다룬다.[^28] 2027년 4월 2일에는 런던의 빌리지 언더그라운드, 4월 3일에는 뉴캐슬의 보일러 숍에서 공연이 잡혀 있다.[^28] 머큐리 프라이즈 시상식에서 팀은 롭슨과 함께 〈Wor Jackie〉를 연주했고, 그 영상은 BBC 뮤직 채널에 올라 있다.[^29]
 
 ## 참고문헌
 
@@ -260,8 +260,8 @@ date: 2026-12-12
 7. Maddi Fearn. 「Knats – A Great Day in Newcastle」(영어). Far Out. 2026년 5월 7일. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/
 8. Joel Newman. 「A Great Day in Newcastle」(영어). Amplify: Journeys in Jazz. 2026년 5월 27일. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle
 9. 「Mercury Prize」(영어). Wikipedia. https://en.wikipedia.org/wiki/Mercury_Prize
-10. 「New Forms」(영어). Wikipedia. https://en.wikipedia.org/wiki/New_Forms
-11. 「Ezra Collective」(영어). Wikipedia. https://en.wikipedia.org/wiki/Ezra_Collective
+10. 「New Forms: Roni Size, Reprazent and the 1997 Mercury Prize」(영어). d-n-b.co.uk. https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize
+11. 「Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'」(영어). NME. https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841
 12. Newcastle United. 「Stan Woodward and Cooper Robson of Knats: Mercury Prize interview」(영어). https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview
 13. Marshall Gu. 「Knats」(영어). Free City Rhymes. https://freecityrhymes.substack.com/p/knats
 14. Clash. 「Knats Present Their Guide To Newcastle」(영어). https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/
@@ -271,22 +271,15 @@ date: 2026-12-12
 18. Prescription Music PR. 「Knats announce new album ‘A Great Day In Newcastle’ produced by and featuring Geordie Greep」(영어). https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep
 19. Loick Tyson. 「Knats Are the Best Band in Britain」(영어). Noisemelt. https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain
 20. Ewan Gleadow. 「Knats – A Great Day in Newcastle Review」(영어). Cult Following. 2026년 5월 1일. https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/
-21. 「Charles Mingus」(영어). Wikipedia. https://en.wikipedia.org/wiki/Charles_Mingus
-22. Frank Wilkins. 「Stories from the North: Knats’ A Great Day In Newcastle (2026)」(영어). Reel Reviews. 2026년 7월 6일. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album
-23. 「Tortoise (band)」(영어). Wikipedia. https://en.wikipedia.org/wiki/Tortoise_(band)
-24. 「Jungle music」(영어). Wikipedia. https://en.wikipedia.org/wiki/Jungle_music
-25. 「Black Midi」(영어). Wikipedia. https://en.wikipedia.org/wiki/Black_Midi
-26. 「Geordie Greep」(영어). Wikipedia. https://en.wikipedia.org/wiki/Geordie_Greep
-27. Apple Music. 「A Great Day In Newcastle」 곡 목록과 곡 길이(영어). https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579
-28. 「A Great Day in Harlem」(영어). Wikipedia. https://en.wikipedia.org/wiki/A_Great_Day_in_Harlem
-29. 「Jackie Milburn」(영어). Wikipedia. https://en.wikipedia.org/wiki/Jackie_Milburn
-30. 「ORGAN THING: Well Knats and their Jazz is always worth checking out…」(영어). Organ Thing. 2026년 1월 9일. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/
-31. 「Modes of limited transposition」(영어). Wikipedia. https://en.wikipedia.org/wiki/Modes_of_limited_transposition
-32. Directors' Library. 「'Wor Jackie' Knats」(영어). 2026년 2월. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/
-33. Prescription Music PR. 「Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’」(영어). https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer
-34. The Line of Best Fit. 「The Best Albums of 2026 Ranked」(영어). https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked
-35. All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026년 11월 20일. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
-36. BBC Music. 「Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026」(영어). YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY
+21. Frank Wilkins. 「Stories from the North: Knats’ A Great Day In Newcastle (2026)」(영어). Reel Reviews. 2026년 7월 6일. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album
+22. Apple Music. 「A Great Day In Newcastle」 곡 목록과 곡 길이(영어). https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579
+23. 「ORGAN THING: Well Knats and their Jazz is always worth checking out…」(영어). Organ Thing. 2026년 1월 9일. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/
+24. Directors' Library. 「'Wor Jackie' Knats」(영어). 2026년 2월. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/
+25. Prescription Music PR. 「Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’」(영어). https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer
+26. The Line of Best Fit. 「The Best Albums of 2026 Ranked」(영어). https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked
+27. 「Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'」(영어). NME. https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258
+28. All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026년 11월 20일. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
+29. BBC Music. 「Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026」(영어). YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY
 
 === en
 <p class="kw"><span>Keywords</span> Knats, Geordie jazz, spoken word, Messiaen's modes, Mercury Prize, Newcastle</p>
@@ -307,17 +300,19 @@ Reviews came earlier. Pitchfork gave it 7.7 out of 10, Clash gave 8, and Far Out
 
 > [Question] Why was this album shortlisted for the Mercury Prize now?
 
-Jazz is not new to the Mercury Prize shortlist. Courtney Pine's Modern Day Jazz Stories was nominated in 1996, John Surman's Proverbs and Songs in 1998 and Denys Baptiste's Be Where You Are in 1999.[^9] Roni Size & Reprazent won in 1997 with New Forms, a drum and bass record that runs 139 minutes 54 seconds over two discs.[^10] A jazz ensemble itself won only in 2023, when Ezra Collective took the prize for Where I'm Meant To Be, which Wikipedia calls the first jazz win in the prize's 31-year history.[^11] Knats are the newest entry on that list (Figure 1).
+Jazz is not new to the Mercury Prize shortlist. According to Wikipedia's Mercury Prize entry, Courtney Pine's Modern Day Jazz Stories was nominated in 1996, John Surman's Proverbs and Songs in 1998 and Denys Baptiste's Be Where You Are in 1999.[^9] In 1997 Roni Size & Reprazent won with New Forms, a drum and bass record.[^10] A jazz ensemble itself won only in 2023, when Ezra Collective took the prize for Where I'm Meant To Be, reported as the first jazz act to win since the prize began in 1992.[^11] Knats are the newest entry on that line (Figure 1).
 
 <figure class="chart" id="fig1">
-<figcaption><b>Figure 1</b> Jazz-related nominees and winners at the Mercury Prize</figcaption>
+<figcaption><b>Figure 1</b> Jazz and drum and bass at the Mercury Prize</figcaption>
 <svg viewBox="0 0 640 234" role="img" aria-label="Jazz-related nominees and winners at the Mercury Prize" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="14" width="56" height="26" fill="#000"/><text x="36.0" y="32.0" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1996</text><text x="76.0" y="25.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Courtney Pine</text><text x="76.0" y="37.0" font-size="10" text-anchor="start" fill="#444">Modern Day Jazz Stories</text><text x="632.0" y="31.0" font-size="11" text-anchor="end" fill="#000">nominee</text><line x1="76" y1="44" x2="632" y2="44" stroke="#000" stroke-opacity=".15"/><rect x="8" y="50" width="56" height="26" fill="#FF3D00"/><text x="36.0" y="68.0" font-size="13" text-anchor="middle" fill="#000" font-weight="700">1997</text><text x="76.0" y="61.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Roni Size &amp; Reprazent</text><text x="76.0" y="73.0" font-size="10" text-anchor="start" fill="#444">New Forms (drum and bass)</text><text x="632.0" y="67.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">winner</text><line x1="76" y1="80" x2="632" y2="80" stroke="#000" stroke-opacity=".15"/><rect x="8" y="86" width="56" height="26" fill="#000"/><text x="36.0" y="104.0" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1998</text><text x="76.0" y="97.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">John Surman</text><text x="76.0" y="109.0" font-size="10" text-anchor="start" fill="#444">Proverbs and Songs</text><text x="632.0" y="103.0" font-size="11" text-anchor="end" fill="#000">nominee</text><line x1="76" y1="116" x2="632" y2="116" stroke="#000" stroke-opacity=".15"/><rect x="8" y="122" width="56" height="26" fill="#000"/><text x="36.0" y="140.0" font-size="13" text-anchor="middle" fill="#fff" font-weight="700">1999</text><text x="76.0" y="133.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Denys Baptiste</text><text x="76.0" y="145.0" font-size="10" text-anchor="start" fill="#444">Be Where You Are</text><text x="632.0" y="139.0" font-size="11" text-anchor="end" fill="#000">nominee</text><line x1="76" y1="152" x2="632" y2="152" stroke="#000" stroke-opacity=".15"/><rect x="8" y="158" width="56" height="26" fill="#FF3D00"/><text x="36.0" y="176.0" font-size="13" text-anchor="middle" fill="#000" font-weight="700">2023</text><text x="76.0" y="169.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Ezra Collective</text><text x="76.0" y="181.0" font-size="10" text-anchor="start" fill="#444">Where I&#x27;m Meant To Be</text><text x="632.0" y="175.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">first jazz act to win</text><line x1="76" y1="188" x2="632" y2="188" stroke="#000" stroke-opacity=".15"/><rect x="8" y="194" width="56" height="26" fill="#FF3D00"/><text x="36.0" y="212.0" font-size="13" text-anchor="middle" fill="#000" font-weight="700">2026</text><text x="76.0" y="205.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">Knats</text><text x="76.0" y="217.0" font-size="10" text-anchor="start" fill="#444">A Great Day in Newcastle</text><text x="632.0" y="211.0" font-size="11" text-anchor="end" fill="#000" font-weight="700">nominee</text><line x1="76" y1="224" x2="632" y2="224" stroke="#000" stroke-opacity=".15"/></svg>
-<p class="src">Sources: Wikipedia entries for the Mercury Prize, New Forms and Ezra Collective; Radio X for the 2026 shortlist.</p>
+<p class="src">Sources: Wikipedia's Mercury Prize entry, NME, d-n-b.co.uk, Radio X for the 2026 shortlist. Jazz-related nominees and winners are charted, with Knats' nomination.</p>
 </figure>
 
 The 2026 shortlist also held Paul McCartney, Olivia Dean, RAYE, Florence and the Machine, Dave, JADE and Suede.[^12] A nine-track jazz album on that list reads differently once the line the band drew for itself is added. Marshall Gu wrote that UK jazz reaching the United States had been London-centred and described Knats as a band trying to change that conversation.[^13] Woodward called the term Geordie jazz a slightly rebellious way of separating the group from the London-centred scene, adding that it is more rock-influenced, a bit heavier and has more storytelling.[^12]
 
-The ceremony was held at Newcastle's Utilita Arena. Clash ran a Newcastle guide by the band as the ceremony approached,[^14] and Woodward told the club's own media that playing Wor Jackie, a song about Newcastle history, in a Newcastle arena felt almost too on-the-nose.[^12] Kilsby was more guarded: a national event in the region brings business but does little for the grassroots scene, and music education and youth clubs have been eroding.[^15] Wikipedia lists the band as winner of Jazz Ensemble of the Year at the 2026 Parliamentary Jazz Awards.[^16]
+The ceremony was held at Newcastle's Utilita Arena. Clash ran a Newcastle guide by the band as the ceremony approached,[^14] and Woodward told the club's own media that playing Wor Jackie, a song about Newcastle history, in a Newcastle arena felt almost too on-the-nose.[^12] Kilsby was more guarded: a national event in the region brings business but does little for the grassroots scene, and music education and youth clubs have been eroding.[^15]
+
+In October of that year, Wikipedia's Knats entry says, Knats were announced as winners of the jazz ensemble category at the Parliamentary Jazz Awards.[^16] Apart from the Mercury Prize, the group was also singled out as an ensemble within British jazz.
 
 ## Two players and a name
 
@@ -339,9 +334,9 @@ Clash's feature sums the group's influences up as running from Miles and Mingus 
 
 The distance from London jazz is a line the group draws itself. Woodward said they are part of the British jazz scene but do not play London jazz.[^17] Newcastle United's club site describes Geordie jazz as more rock-influenced, heavier and more story-driven than London's UK jazz scene.[^12] Elechi, a former black midi fan, said the rock influence adds much more to the record.[^15] Cult Following called Carpet Doctor a menacing instrumental that recalls the scene that grew up around the Windmill, a Brixton venue, a link that overlaps with Greep's name on the track.[^20]
 
-The clearest classical reference is Messiaen. Noisemelt writes that Woodward has spoken at length about the inspiration and that the group uses modes of limited transposition*.[^19] It also notes that Robson's recitation grew out of Newcastle's poetry scene and that the last track is a 1960s folk song.[^19] The comparisons critics reach for should be kept apart from the influences the group names. Clash cites Ken Loach, Cult Following Pulp's The Hymn of the North, Marshall Gu Whiplash and Far Out Arctic Monkeys; these are comparisons from listening, and the group has not acknowledged them as influences.[^6][^20][^13][^7]
+The clearest classical reference is Messiaen. Noisemelt writes that Woodward has spoken at length about the inspiration and that the group uses modes of limited transposition\*.[^19] It also notes that Robson's recitation grew out of Newcastle's poetry scene and that the last track is a 1960s folk song.[^19] The comparisons critics reach for should be kept apart from the influences the group names. Clash cites Ken Loach, Cult Following Pulp's The Hymn of the North, Marshall Gu Whiplash and Far Out Arctic Monkeys; these are comparisons from listening, and the group has not acknowledged them as influences.[^6][^20][^13][^7]
 
-[*] The seven scales catalogued by the French composer Olivier Messiaen. Their intervals are grouped symmetrically, so each can be transposed fewer than twelve times before it repeats.
+[\*] Modes of limited transposition: scales devised by the French composer Olivier Messiaen. Mode 3 is a symmetrical set of nine notes that repeats after four transpositions.[^19]
 
 
 Figure 2 gathers the influence relations established so far. Boxes on the left are influences that members or profiles state; dashed boxes on the right are comparisons critics reached for. The two sides are drawn apart because a critic's comparison is not an admission of influence by the band.
@@ -356,13 +351,13 @@ Figure 2 gathers the influence relations established so far. Boxes on the left a
 
 This subsection is the writer's interpretation; the facts it leans on carry their own sources.
 
-Mingus first. Wikipedia credits Charles Mingus with pioneering post-bop on Pithecanthropus Erectus (1956) and Mingus Ah Um (1959), with big-band work such as The Black Saint and the Sinner Lady (1963), and with the rotating eight-to-ten-piece Jazz Workshop.[^21] Knats name Mingus among their influences.[^16] Two points overlap. A composer-bassist sits at the centre of both, and Reel Reviews describes Woodward as the bassist and principal composer.[^22] And both work at scale, since Knats spread some twenty players over nine tracks. That is a likeness of size, not evidence of similar structure.
+Mingus first. Woodward said he grew up on Mingus and Herbie Hancock, and Clash wrote that the band's influences start from Miles and Mingus.[^17][^14] The overlap is a composer-bassist at the centre: Mingus led bands from the bass, and Reel Reviews describes Woodward as the bassist and principal composer.[^21] Scale overlaps too, since Knats spread some twenty players over nine tracks. That is a likeness of layout, not evidence of similar structure.
 
-Clash named Tortoise directly. Wikipedia describes Tortoise as a Chicago post-rock band formed in 1990 that blends krautrock, dub, minimalism, electronica and jazz, with two bassists and three percussionists, and calls TNT (1998) arguably its most jazz-inflected album.[^23] Post-rock brought jazz phrasing to rock instruments; Knats bring rock force and drum and bass rhythm to jazz instruments. The starting points are opposite and the meeting ground is similar. Clash placed Tortoise between Miles and Mingus on one side and drum and bass programming on the other.[^14]
+Clash named Tortoise directly, writing that the band's influences run from Miles and Mingus to Chicago's Tortoise and drum and bass programming.[^14] Post-rock brought jazz phrasing to rock instruments; Knats bring rock force and drum and bass rhythm to jazz instruments. The starting points are opposite and the meeting ground is similar, which is the writer's reading.
 
-The Roni Size link runs through Woodward's family. His father DJ Se7en played drum and bass, and Woodward says those records came from jazz samples, which is how he came to jazz.[^17] When New Forms won in 1997, drum and bass, which often sampled breakbeats from funk and jazz records, had its Mercury moment.[^24] Knats can be read as a generation that went back to the source of the samples. Marshall Gu notes that UK jazz, lacking an American swing or funk base, borrows widely.[^13]
+The Roni Size link runs through Woodward's family. His father DJ Se7en played drum and bass, and Woodward says those records came from jazz samples, which is how he came to jazz.[^17] New Forms winning in 1997 put drum and bass on the Mercury stage.[^10] Knats can be read as a generation that went back to the source of the samples. Marshall Gu notes that UK jazz, lacking an American swing or funk base, borrows widely.[^13]
 
-On the rock side stands black midi. Wikipedia dates the band 2017 to 2024 and lists Schlagenheim (21 June 2019), Cavalcade (26 May 2021) and Hellfire (15 July 2022), followed by an indefinite hiatus in August 2024 and Greep's solo album The New Sound.[^25][^26] Elechi, a former fan, says the rock element adds a great deal, and that watching Greep lead in the studio taught the group how to conduct themselves there.[^15] If black midi borrowed jazz idiom from outside jazz, their former frontman brought rock production habits into jazz from inside. That turn is one candidate explanation for why critics hear a texture unlike the usual UK jazz record.
+On the rock side stands black midi. Noisemelt calls Greep the former frontman of black midi and notes that Elechi occasionally drums in his live band.[^19] Elechi, a former fan, says the rock element adds a great deal, and that watching Greep lead in the studio taught the group how to conduct themselves there.[^15] If black midi borrowed jazz idiom from outside jazz, their former frontman brought rock production habits into jazz from inside. That turn is one candidate explanation for why critics hear a texture unlike the usual UK jazz record.
 
 ## After the poet came
 
@@ -370,7 +365,7 @@ On the rock side stands black midi. Wikipedia dates the band 2017 to 2024 and li
 
 Cooper Robson is a spoken-word poet who works as a data analyst for the NHS.[^12] Woodward said that when Robson got involved, everything changed.[^2] Several introductions describe instrumentals written earlier that now had stories attached.[^2][^18] Robson summed up the structure himself: it says hello, it says goodbye, and everything in the middle is Geordie.[^12]
 
-The sequencing shows that design. The first track, 7 Bridges to Burn, is a 2:44 piece led by Robson's recitation.[^27] Clash heard him sketching a short-tempered character over horns, strings and piano; Far Out read it as a funny vignette about a local lad, with a flute line leading into a horn and piano motif.[^6][^7] Marshall Gu notes Robson rhyming Arthur, Strava, charva and ballet-clava, and reports Woodward calling the opening a Rachmaninoff-style romantic idea.[^13]
+The sequencing shows that design. The first track, 7 Bridges to Burn, is a 2:44 piece led by Robson's recitation.[^22] Clash heard him sketching a short-tempered character over horns, strings and piano; Far Out read it as a funny vignette about a local lad, with a flute line leading into a horn and piano motif.[^6][^7] Marshall Gu notes Robson rhyming Arthur, Strava, charva and ballet-clava, and reports Woodward calling the opening a Rachmaninoff-style romantic idea.[^13]
 
 The recitation is a double threshold for listeners outside Newcastle, since its pleasure rests on accent and local words, and Korean readers face one more layer. A listener who cannot follow the verse must rely on titles, the players' accounts and critics' summaries, and the track notes below rest on the same evidence. Woodward named as the album's aim a fuller, rounder picture of Newcastle that goes beyond a plain "it's the best", which suggests what the recitation is for.[^12]
 
@@ -385,23 +380,23 @@ Robson sums up the frame: it introduces itself as the young lad down the way and
 
 > [Question] Which photograph do the title and cover call up?
 
-The title and cover borrow from Art Kane\*'s 1958 photograph A Great Day in Harlem, a group portrait of 57 jazz musicians taken on 12 August 1958 in front of 17 East 126th Street in Harlem and run as the centrefold of Esquire's January 1959 issue.[^28] On the Knats cover, in place of the musicians stand the band with family, nurses, artists and dog walkers in front of a Tyne Bridge mural.[^12] Woodward said the cover wraps it all up in one package.[^12] Taking the form of a picture that gathered a generation of players and filling it with a neighbourhood's people reads as a sign that the album puts local community ahead of individual names, and it matches Woodward's remark in a recent interview that the community is so strong.[^12]
+The title and cover borrow from Art Kane\*'s 1958 photograph A Great Day in Harlem, taken for Esquire in 1958 and showing jazz players such as Art Blakey, Count Basie, Thelonious Monk, Dizzy Gillespie, Charles Mingus and Sonny Rollins.[^19] On the Knats cover, in place of the musicians stand the band with family, nurses, artists and dog walkers in front of a Tyne Bridge mural.[^12] Woodward said the cover wraps it all up in one package.[^12] Taking the form of a picture that gathered a generation of players and filling it with a neighbourhood's people reads as a sign that the album puts local community ahead of individual names, and it matches Woodward's remark in a recent interview that the community is so strong.[^12]
 
-[\*] Art Kane: an American photographer. A Great Day in Harlem is his best-known work, and it shows 57 musicians.[^12]
+[\*] Art Kane: an American photographer. A Great Day in Harlem is his 1958 photograph for Esquire.[^19]
 
 ## The first three tracks
 
 > [Question] What does the album show in its opening?
 
-Track two, Gainsborough Grove, runs 1:50, and one review calls it a horn-driven piece under two minutes.[^27][^8] Gu hears dramatic horns over Elechi's drums and a switch to hard bop halfway, with a melody that recalls the Caravan finale of Whiplash.[^13] Clash found it close to the debut but bigger; Far Out heard dark nu-jazz loosening into something joyful, like a match day.[^6][^7] Critics gave one short piece three genre names, which says something about it.
+Track two, Gainsborough Grove, runs 1:50, and one review calls it a horn-driven piece under two minutes.[^22][^8] Gu hears dramatic horns over Elechi's drums and a switch to hard bop halfway, with a melody that recalls the Caravan finale of Whiplash.[^13] Clash found it close to the debut but bigger; Far Out heard dark nu-jazz loosening into something joyful, like a match day.[^6][^7] Critics gave one short piece three genre names, which says something about it.
 
-Track three, Wor Jackie, is the first single and the most explained. The title is Geordie for "our Jackie", and the man is Jackie Milburn*, the Newcastle United forward.[^29] Woodward wrote it while reading about the North East coal industry, was struck by the solidarity among pitmen, and thought Milburn the right figure for the story; he first meant it as a moody sort of march.[^2][^30] Milburn was born in 1924 in Ashington, where his father cut coal; he joined Newcastle United in 1943, won the FA Cup in 1951, 1952 and 1955, and has a statue outside St James' Park.[^29]
+Track three, Wor Jackie, is the first single and the most explained. The title is Geordie for "our Jackie", and the man is Jackie Milburn\*, the Newcastle United forward and miner.[^7][^13] Woodward wrote it while reading about the North East coal industry, was struck by the solidarity among pitmen, and thought Milburn the right figure for the story; he first meant it as a moody sort of march.[^2][^23]
 
-[*] A footballer born in Ashington, Northumberland, in 1924. His father was a coal miner at a nearby colliery. He joined Newcastle United in 1943.
+[\*] Jackie Milburn: a Newcastle footballer and former miner. Far Out relays an editor's view that he was the city's finest centre forward.[^7]
 
-It is described as Woodward's first attempt at composing with Messiaen's modes.[^30] The modes are symmetrical scales that can be transposed only a limited number of times before the same set of notes returns.[^31] Noisemelt's writer reports that Woodward used Messiaen's third mode on this song and on Carpet Doctor, played on bass, and points to a superimposition of an E-flat minor triad over C major on Azure Blues as Messiaen-like.[^19] The third mode repeats a tone and two semitones to put nine notes in an octave,[^31] and because its intervals are grouped symmetrically the same set of notes returns before twelve transpositions are used up.[^31] The same writer cites Messiaen's La bouscarle and Coltrane's Giant Steps as structures of a similar kind; that comparison is the writer's own. A regular march and a symmetrical scale in one piece is the design the song shows.
+It is described as Woodward's first attempt at composing with Messiaen's modes.[^23] Noisemelt's writer reports that Woodward used Messiaen's third mode on this song and on Carpet Doctor, played on bass, and points to a superimposition of an E-flat minor triad over C major on Azure Blues as Messiaen-like.[^19] Noisemelt describes the third mode as a symmetrical nine-note collection that repeats after four transpositions.[^19] The same writer cites Messiaen's La bouscarle and Coltrane's Giant Steps as structures of a similar kind; that comparison is the writer's own. A regular march and a symmetrical scale in one piece is the design the song shows.
 
-One listener charted its course: drums under a short spoken intro, bass forward near 1:30, horns back just after 3:00, everything together near 4:15, a fade before six minutes. It runs 5:41.[^27][^8] Gu has Kilsby leading and handing a bass solo to Woodward; another source gives the solos to Woodward and the tenor saxophonist George Johnson.[^13][^30] Simon Waldron directed the video, in which the band communes with the spirits of Milburn and long-dead Newcastle miners.[^32]
+One listener charted its course: drums under a short spoken intro, bass forward near 1:30, horns back just after 3:00, everything together near 4:15, a fade before six minutes. It runs 5:41.[^22][^8] Gu has Kilsby leading and handing a bass solo to Woodward; another source gives the solos to Woodward and the tenor saxophonist George Johnson.[^13][^23] Simon Waldron directed the video, in which the band communes with the spirits of Milburn and long-dead Newcastle miners.[^24]
 
 <figure class="video" id="vid1"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/HZfD2EjD04k" title="Knats - Wor Jackie (Official Video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>Video 1</b> Knats, Wor Jackie, official video. Official Knats channel. <span class="vurl">https://www.youtube.com/watch?v=HZfD2EjD04k</span></figcaption></figure>
 
@@ -409,9 +404,9 @@ One listener charted its course: drums under a short spoken intro, bass forward 
 
 > [Question] What role do the middle three tracks play on the album?
 
-Track four, Messy-In (5:41), carries a title Gu reads as a play on Messiaen's name; he adds that Greep is credited with guitar here yet hard to pick out.[^27][^13] Cult Following hears a softer stretch; Reel Reviews hears swagger, sharp playing and surprises.[^20][^22] The long form lets one track hold both.
+Track four, Messy-In (5:41), carries a title Gu reads as a play on Messiaen's name; he adds that Greep is credited with guitar here yet hard to pick out.[^22][^13] Cult Following hears a softer stretch; Reel Reviews hears swagger, sharp playing and surprises.[^20][^21] The long form lets one track hold both.
 
-Track five, Azure Blues (5:09), moved Cult Following to call it among the finest modern jazz the reviewer had heard, in a five-star review whose enthusiasm should be weighed accordingly.[^27][^20] Clash and Far Out chose the next track instead.[^6][^7]
+Track five, Azure Blues (5:09), moved Cult Following to call it among the finest modern jazz the reviewer had heard, in a five-star review whose enthusiasm should be weighed accordingly.[^22][^20] Clash and Far Out chose the next track instead.[^6][^7]
 
 Track six, Bigg Market Scrappa (2:44), is named for a street in central Newcastle known for night-time drinking. Clash reads it as a story of toxic masculinity, with mournful horns over a throbbing, lairy bass line; Cult Following hears messy nights and mournful mornings.[^6][^20] Its placement is notable. After three tracks over five minutes comes one under three, then the nearly five-minute Carpet Doctor. Three tracks fall under three minutes, the first, second and sixth, and they may work as hinges between longer pieces. That is an inference from lengths, not something the group has said.
 
@@ -419,19 +414,19 @@ Track six, Bigg Market Scrappa (2:44), is named for a street in central Newcastl
 
 > [Question] How do the last three tracks close the album?
 
-Track seven, Carpet Doctor (4:54), credits Greep as a featured player.[^1][^27] Far Out says it deals with life after prison and drew on Woodward's family; Gu calls it the most openly rock track, opened by Greep's guitar; Cult Following hears a menacing instrumental that stays within jazz fundamentals.[^7][^13][^20] That the producer steps forward on one track only is telling.
+Track seven, Carpet Doctor (4:54), credits Greep as a featured player.[^1][^22] Far Out says it deals with life after prison and drew on Woodward's family; Gu calls it the most openly rock track, opened by Greep's guitar; Cult Following hears a menacing instrumental that stays within jazz fundamentals.[^7][^13][^20] That the producer steps forward on one track only is telling.
 
-Track eight, Never Gonna Be A Boxer (6:12), is the longest and the second single.[^27] The release ties it to working-class toxic masculinity; the band calls it a tongue-in-cheek story of a lad scrapping on the estate and boxing in the gym.[^3][^33] Kyle Macfadzean's black-and-white noir video cuts Woodward and Elechi fighting bare-knuckle on an industrial estate against the band playing in front of the Tyne Bridge.[^33] Reel Reviews calls the track the album's heart.[^22]
+Track eight, Never Gonna Be A Boxer (6:12), is the longest and the second single.[^22] The release ties it to working-class toxic masculinity; the band calls it a tongue-in-cheek story of a lad scrapping on the estate and boxing in the gym.[^3][^25] Kyle Macfadzean's black-and-white noir video cuts Woodward and Elechi fighting bare-knuckle on an industrial estate against the band playing in front of the Tyne Bridge.[^25] Reel Reviews calls the track the album's heart.[^21]
 
 <figure class="video" id="vid2"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/49ksAtJFVdg" title="Knats - Never Gonna Be A Boxer (Official Video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>Video 2</b> Knats, Never Gonna Be A Boxer, official video. Official Knats channel. <span class="vurl">https://www.youtube.com/watch?v=49ksAtJFVdg</span></figcaption></figure>
 
-Track nine, Farewell Johnny Miner (5:41), reworks Ed Pickford's folk song against pit closures; Pickford was a miner's son, which links it back to Wor Jackie.[^27][^13] An earlier announcement says it draws on a 1960s BBC interview with Durham miners.[^3] The album begins with a miner's story and ends with a farewell to miners, and the songs between concern pubs, prison and the gym, so a regional life is framed by the memory of labour.
+Track nine, Farewell Johnny Miner (5:41), reworks Ed Pickford's folk song against pit closures; Pickford was a miner's son, which links it back to Wor Jackie.[^22][^13] An earlier announcement says it draws on a 1960s BBC interview with Durham miners.[^3] The album begins with a miner's story and ends with a farewell to miners, and the songs between concern pubs, prison and the gym, so a regional life is framed by the memory of labour.
 
 ## Reading the sequence by track length
 
 > [Question] What do track lengths say about the album's sequence?
 
-Added second by second, the album runs 40:36, an average of 4:31 per track.[^27] Three tracks run under three minutes, 7 Bridges to Burn (2:44), Gainsborough Grove (1:50) and Bigg Market Scrappa (2:44), totalling 7:18 or 18 percent. Five tracks run over five minutes and total 28:24, or 70 percent. Only Carpet Doctor (4:54) sits between the two groups (Figure 3).
+Added second by second, the album runs 40:36, an average of 4:31 per track.[^22] Three tracks run under three minutes, 7 Bridges to Burn (2:44), Gainsborough Grove (1:50) and Bigg Market Scrappa (2:44), totalling 7:18 or 18 percent. Five tracks run over five minutes and total 28:24, or 70 percent. Only Carpet Doctor (4:54) sits between the two groups (Figure 3).
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Lengths of the nine tracks; orange marks tracks under three minutes</figcaption>
@@ -441,7 +436,7 @@ Added second by second, the album runs 40:36, an average of 4:31 per track.[^27]
 
 The first two tracks fill the first 4:34. Wor Jackie, Messy-In and Azure Blues then each run over five minutes and take the album to 21:05. Azure Blues starts at 15:56 and ends at 21:05, so the exact midpoint of the album, 20:18, falls inside it. Cult Following picked that track as the album's centre.[^20] The coincidence may be accidental; no source says the sequence was designed this way.
 
-Bigg Market Scrappa is short yet the most-cited pick. Clash and Far Out both named it the album's best track.[^6][^7] My guess is that a 2:44 song holding a character, a street and a night, with a clear horn-and-bass contrast, is easy to write about. The longest track, Never Gonna Be A Boxer at 6:12, spends its time on narrative; Reel Reviews says the arrangement draws the listener in first and the story stays afterwards.[^22]
+Bigg Market Scrappa is short yet the most-cited pick. Clash and Far Out both named it the album's best track.[^6][^7] My guess is that a 2:44 song holding a character, a street and a night, with a clear horn-and-bass contrast, is easy to write about. The longest track, Never Gonna Be A Boxer at 6:12, spends its time on narrative; Reel Reviews says the arrangement draws the listener in first and the story stays afterwards.[^21]
 
 ## City and neighbourhood
 
@@ -453,7 +448,7 @@ Bigg Market Scrappa is short yet the most-cited pick. Clash and Far Out both nam
 <p class="src">Photo: Wilka Hudson, 4 September 2008. Source: Wikimedia Commons, “Newcastle Quayside with bridges.jpg”. CC BY 2.0.</p>
 </figure>
 
-The album is full of specific Newcastle places and things. An interview on Newcastle United's club site says the record refers to the club, the coal mines, the bread known as the stottie, and the Bigg Market.[^12] Woodward grew up near St James' Park, and the band also modelled the club's new adidas Originals range.[^12] The title and cover, the recitation on the first track and the miners' song on the last all point to the same city, but the way the region is praised is not uniform. Bigg Market Scrappa and Never Gonna Be A Boxer deal with the city's violence and masculinity, and Carpet Doctor with life after prison.[^6][^7][^33]
+The album is full of specific Newcastle places and things. An interview on Newcastle United's club site says the record refers to the club, the coal mines, the bread known as the stottie, and the Bigg Market.[^12] Woodward grew up near St James' Park, and the band also modelled the club's new adidas Originals range.[^12] The title and cover, the recitation on the first track and the miners' song on the last all point to the same city, but the way the region is praised is not uniform. Bigg Market Scrappa and Never Gonna Be A Boxer deal with the city's violence and masculinity, and Carpet Doctor with life after prison.[^6][^7][^25]
 
 The members' remarks about the local music scene are cautious. Kilsby said he was lucky and that the arts have been slowly eroding, and that a Mercury nomination brings more business but does not actually help the grassroots scene.[^15] Elechi said that next they have a completely different uncharted territory to see how far they can go.[^15] The album came out right after the group's US debut at SXSW, and the first headline tour and first gigs outside the UK came in this period.[^1][^15]
 
@@ -484,9 +479,9 @@ The interpretation has limits. A writer who cannot follow the recitation can har
 
 > [Question] Where did the reviews diverge?
 
-Reception was mostly warm. Archie Forde of Pitchfork praised the players and compositions that reach beyond UK jazz; The Guardian's Olive Pometsey called the jazz sprawling and eclectic; Mojo gave four of five.[^1] The Line of Best Fit placed it 39th in its year-end list and said "punk" misses the record's thoughtful, soulful side.[^34] The two-star DownBeat verdict is known only second-hand, so only the disagreement is recorded here.[^8]
+Reception was mostly warm. Archie Forde of Pitchfork praised the players and compositions that reach beyond UK jazz; The Guardian's Olive Pometsey called the jazz sprawling and eclectic; Mojo gave four of five.[^1] The Line of Best Fit placed it 39th in its year-end list and said "punk" misses the record's thoughtful, soulful side.[^26] The two-star DownBeat verdict is known only second-hand, so only the disagreement is recorded here.[^8]
 
-Praise for individual tracks scatters. Clash and Far Out favour Bigg Market Scrappa, Cult Following Azure Blues, Reel Reviews Never Gonna Be A Boxer.[^6][^7][^20][^22] That could mean the album has no centre, or that nine tracks light the city from different angles. This article leans toward the second, because the method lies in how tracks relate. Reading those relations fully requires the verse, and the verse is what listeners outside Newcastle miss most.
+Praise for individual tracks scatters. Clash and Far Out favour Bigg Market Scrappa, Cult Following Azure Blues, Reel Reviews Never Gonna Be A Boxer.[^6][^7][^20][^21] That could mean the album has no centre, or that nine tracks light the city from different angles. This article leans toward the second, because the method lies in how tracks relate. Reading those relations fully requires the verse, and the verse is what listeners outside Newcastle miss most.
 
 
 Put side by side, the scores show the spread. Rescaled to a hundred, Cult Following gives 100, Far Out 90, Clash and Mojo 80 and Pitchfork 77, while the DownBeat score, relayed through a newsletter, sits far below at 40 (Figure 4).[^13][^7][^6][^1][^20][^8]
@@ -497,17 +492,17 @@ Put side by side, the scores show the spread. Rescaled to a hundred, Cult Follow
 <p class="src">Sources: each outlet's review, review excerpts in the Nick Loss-Eaton Media release, the Amplify newsletter. Scales differ by outlet, so differences of a point are not interpreted.</p>
 </figure>
 
-Critics also split on what to compare it with. Far Out set it beside Little Simz's Sometimes I Might Be Introvert, a statement in which poetry and orchestration become one language, adding that Simz turns inward while Knats turn outward and northward.[^7] Little Simz's album won the 2022 Mercury Prize.[^9] The comparison is one critic's listening and no admitted influence exists. Marshall Gu finds the debut unfocused, a revolving door of collaborations and styles, and the second laser-focused on Newcastle's culture, people and stories; he adds that on Gainsborough Grove the keyboard and guitar are mixed low, which reins in the fusion.[^13]
+Critics also split on what to compare it with. Far Out set it beside Little Simz's Sometimes I Might Be Introvert, a statement in which poetry and orchestration become one language, adding that Simz turns inward while Knats turn outward and northward.[^7] Little Simz's album won the 2022 Mercury Prize.[^27] The comparison is one critic's listening and no admitted influence exists. Marshall Gu finds the debut unfocused, a revolving door of collaborations and styles, and the second laser-focused on Newcastle's culture, people and stories; he adds that on Gainsborough Grove the keyboard and guitar are mixed low, which reins in the fusion.[^13]
 
 Set out in time, the activity bunches into a single year. The debut came in February 2025, and the second album's announcement, release, shortlisting, ceremony and winter single all fall between January and November 2026 (Figure 5).
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Knats timeline, 2020 to 2027</figcaption>
 <svg viewBox="0 0 640 230" role="img" aria-label="Knats timeline 2020-2027" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg"><line x1="14" y1="115.0" x2="626" y2="115.0" stroke="#000" stroke-width="2"/><line x1="48.0" y1="115.0" x2="48.0" y2="69.0" stroke="#000" stroke-width="1.2"/><circle cx="48.0" cy="115.0" r="5" fill="#000"/><text x="48.0" y="39.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2020</text><text x="48.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">Duo begins</text><text x="48.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">rented studio</text><line x1="116.0" y1="115.0" x2="116.0" y2="161.0" stroke="#000" stroke-width="1.2"/><circle cx="116.0" cy="115.0" r="5" fill="#000"/><text x="116.0" y="175.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2022</text><text x="116.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">Kilsby joins</text><line x1="184.0" y1="115.0" x2="184.0" y2="69.0" stroke="#000" stroke-width="1.2"/><circle cx="184.0" cy="115.0" r="5" fill="#000"/><text x="184.0" y="39.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2025.2</text><text x="184.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">Debut album</text><text x="184.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">Robson opens</text><line x1="252.0" y1="115.0" x2="252.0" y2="161.0" stroke="#000" stroke-width="1.2"/><circle cx="252.0" cy="115.0" r="5" fill="#000"/><text x="252.0" y="175.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2026.1.9</text><text x="252.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">Album announced</text><line x1="320.0" y1="115.0" x2="320.0" y2="69.0" stroke="#FF3D00" stroke-width="1.2"/><circle cx="320.0" cy="115.0" r="5" fill="#FF3D00"/><text x="320.0" y="39.0" font-size="11" text-anchor="middle" fill="#FF3D00" font-weight="700">2026.5.1</text><text x="320.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">Release</text><text x="320.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">A Great Day in Newcastle</text><line x1="388.0" y1="115.0" x2="388.0" y2="161.0" stroke="#FF3D00" stroke-width="1.2"/><circle cx="388.0" cy="115.0" r="5" fill="#FF3D00"/><text x="388.0" y="175.0" font-size="11" text-anchor="middle" fill="#FF3D00" font-weight="700">2026.7.30</text><text x="388.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">Mercury shortlist</text><text x="388.0" y="202.0" font-size="9.5" text-anchor="middle" fill="#444">one of twelve</text><line x1="456.0" y1="115.0" x2="456.0" y2="69.0" stroke="#FF3D00" stroke-width="1.2"/><circle cx="456.0" cy="115.0" r="5" fill="#FF3D00"/><text x="456.0" y="39.0" font-size="11" text-anchor="middle" fill="#FF3D00" font-weight="700">2026.10.22</text><text x="456.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">Ceremony</text><text x="456.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">RAYE wins</text><line x1="524.0" y1="115.0" x2="524.0" y2="161.0" stroke="#000" stroke-width="1.2"/><circle cx="524.0" cy="115.0" r="5" fill="#000"/><text x="524.0" y="175.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2026.11.20</text><text x="524.0" y="189.0" font-size="11" text-anchor="middle" fill="#000">Coal for Christmas</text><text x="524.0" y="202.0" font-size="9.5" text-anchor="middle" fill="#444">festive single</text><line x1="592.0" y1="115.0" x2="592.0" y2="69.0" stroke="#000" stroke-width="1.2"/><circle cx="592.0" cy="115.0" r="5" fill="#000"/><text x="592.0" y="39.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700">2027.4</text><text x="592.0" y="53.0" font-size="11" text-anchor="middle" fill="#000">London, Newcastle</text><text x="592.0" y="66.0" font-size="9.5" text-anchor="middle" fill="#444">2-3 April</text></svg>
-<p class="src">Sources: When The Horn Blows, Far Out, Newcastle United, Radio X, Official Charts, All Music Magazine, Wikipedia. 2020 and 2022 are known only to the year.</p>
+<p class="src">Sources: When The Horn Blows, Far Out, Newcastle United, Radio X, Official Charts, All Music Magazine. 2020 and 2022 are known only to the year.</p>
 </figure>
 
-The group continues the same world. Coal For Christmas, released on 20 November with George van den Broek of Yellow Days singing, concerns mining families' Christmas during the 1984 strike; shows are set for 2 April 2027 at Village Underground in London and 3 April at the Boiler Shop in Newcastle.[^35] At the Mercury ceremony the group played Wor Jackie with Robson, and the video is on the BBC Music channel.[^36]
+The group continues the same world. Coal For Christmas, released on 20 November with George van den Broek of Yellow Days singing, concerns mining families' Christmas during the 1984 strike; shows are set for 2 April 2027 at Village Underground in London and 3 April at the Boiler Shop in Newcastle.[^28] At the Mercury ceremony the group played Wor Jackie with Robson, and the video is on the BBC Music channel.[^29]
 
 ## References
 
@@ -520,8 +515,8 @@ The group continues the same world. Coal For Christmas, released on 20 November 
 7. Maddi Fearn. "Knats – A Great Day in Newcastle". Far Out. 7 May 2026. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/
 8. Joel Newman. "A Great Day in Newcastle". Amplify: Journeys in Jazz. 27 May 2026. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle
 9. "Mercury Prize". Wikipedia. https://en.wikipedia.org/wiki/Mercury_Prize
-10. "New Forms". Wikipedia. https://en.wikipedia.org/wiki/New_Forms
-11. "Ezra Collective". Wikipedia. https://en.wikipedia.org/wiki/Ezra_Collective
+10. "New Forms: Roni Size, Reprazent and the 1997 Mercury Prize". d-n-b.co.uk. https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize
+11. "Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'". NME. https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841
 12. Newcastle United. "Stan Woodward and Cooper Robson of Knats: Mercury Prize interview". https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview
 13. Marshall Gu. "Knats". Free City Rhymes. https://freecityrhymes.substack.com/p/knats
 14. Clash. "Knats Present Their Guide To Newcastle". https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/
@@ -531,19 +526,12 @@ The group continues the same world. Coal For Christmas, released on 20 November 
 18. Prescription Music PR. "Knats announce new album 'A Great Day In Newcastle' produced by and featuring Geordie Greep". https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep
 19. Loick Tyson. "Knats Are the Best Band in Britain". Noisemelt. https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain
 20. Ewan Gleadow. "Knats – A Great Day in Newcastle Review". Cult Following. 1 May 2026. https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/
-21. "Charles Mingus". Wikipedia. https://en.wikipedia.org/wiki/Charles_Mingus
-22. Frank Wilkins. "Stories from the North: Knats' A Great Day In Newcastle (2026)". Reel Reviews. 6 July 2026. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album
-23. "Tortoise (band)". Wikipedia. https://en.wikipedia.org/wiki/Tortoise_(band)
-24. "Jungle music". Wikipedia. https://en.wikipedia.org/wiki/Jungle_music
-25. "Black Midi". Wikipedia. https://en.wikipedia.org/wiki/Black_Midi
-26. "Geordie Greep". Wikipedia. https://en.wikipedia.org/wiki/Geordie_Greep
-27. Apple Music. "A Great Day In Newcastle", track list and lengths. https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579
-28. "A Great Day in Harlem". Wikipedia. https://en.wikipedia.org/wiki/A_Great_Day_in_Harlem
-29. "Jackie Milburn". Wikipedia. https://en.wikipedia.org/wiki/Jackie_Milburn
-30. Organ Thing. "Well Knats and their Jazz is always worth checking out…". 9 January 2026. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/
-31. "Modes of limited transposition". Wikipedia. https://en.wikipedia.org/wiki/Modes_of_limited_transposition
-32. Directors' Library. "'Wor Jackie' Knats". February 2026. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/
-33. Prescription Music PR. "Newcastle trailblazers Knats share new video for 'Never Gonna Be A Boxer'". https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer
-34. The Line of Best Fit. "The Best Albums of 2026 Ranked". https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked
-35. All Music Magazine. "Knats share new festive single 'Coal For Christmas' following Mercury Prize shortlisting". 20 November 2026. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
-36. BBC Music. "Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026". YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY
+21. Frank Wilkins. "Stories from the North: Knats' A Great Day In Newcastle (2026)". Reel Reviews. 6 July 2026. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album
+22. Apple Music. "A Great Day In Newcastle", track list and lengths. https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579
+23. Organ Thing. "Well Knats and their Jazz is always worth checking out…". 9 January 2026. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/
+24. Directors' Library. "'Wor Jackie' Knats". February 2026. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/
+25. Prescription Music PR. "Newcastle trailblazers Knats share new video for 'Never Gonna Be A Boxer'". https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer
+26. The Line of Best Fit. "The Best Albums of 2026 Ranked". https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked
+27. "Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'". NME. https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258
+28. All Music Magazine. "Knats share new festive single 'Coal For Christmas' following Mercury Prize shortlisting". 20 November 2026. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
+29. BBC Music. "Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026". YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY
