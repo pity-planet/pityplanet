@@ -408,8 +408,8 @@ i{font-style:normal}
 .refs p,.refs li{text-align:left;padding-left:1.2em;text-indent:-1.2em;margin-bottom:.35em}
 .refs ol,.refs ul{list-style:none;padding:0;counter-reset:r}
 .refs ol>li{counter-increment:r}
-.refs ol>li:before{content:counter(r) '.';display:inline-block;width:1.6em;margin-left:-1.6em;font:700 7.2pt Px;color:#FF3D00}
-.refs ol>li{padding-left:1.6em;text-indent:0}
+.refs ol>li:before{content:counter(r) '.';display:inline-block;width:7mm;margin-left:-7mm;white-space:nowrap;font:700 7.2pt Px;color:#FF3D00}
+.refs ol>li{padding-left:7mm;text-indent:0}
 .nb{white-space:nowrap}
 .fnb{display:none}
 sup.fn{font:700 6.4pt/0 Px;vertical-align:super;color:#FF3D00}
@@ -623,9 +623,12 @@ JUSTIFY_JS = """() => {
     const hasGap = w => w.nextSibling && w.nextSibling.nodeType === 3 && w.nextSibling.data.startsWith(' ');
     lines.slice(0, -1).forEach(L => {
       const right = Math.max(...L.map(i => R[i].right));
+      const left = Math.min(...L.map(i => R[i].left));
       const slack = target - right - 0.4;
       const gaps = L.slice(0, -1).filter(i => hasGap(words[i]));
-      if (slack > 0 && gaps.length) { gaps.forEach(i => words[i].style.marginRight = (slack / gaps.length) + 'px'); n++; }
+      const fill = (right - left) / (target - left);
+      const cap = parseFloat(cs.fontSize) * 0.55;  // widest extra gap allowed per word space
+      if (slack > 0 && gaps.length && fill > 0.72 && slack / gaps.length <= cap) { gaps.forEach(i => words[i].style.marginRight = (slack / gaps.length) + 'px'); n++; }
     });
   });
   return n;
