@@ -41,7 +41,7 @@ The central question is how archetype-like patterns and a shared sense of the ti
 
 ### 3. Method and scope
 
-This is a literature review. Theories come from primary works or standard records. AI evidence is limited to papers in journals and conference proceedings, with arXiv preprints marked as such. No new experiment was run, and every number is a value reported in the original paper. Chapter Ⅱ gathers 2025–2026 figures from surveys, company statements as relayed by the press, court records and official guidelines, and says which is which. Technical terms are explained where they first appear. In this report homogenization means that the output of different people or models grows alike, and a feedback loop is a cycle in which a result returns as a cause and strengthens the same direction.
+This is a literature review. Theories come from primary works or standard records. AI evidence is limited to papers in journals and conference proceedings, with preprints posted to the open repository arXiv marked as such. No new experiment was run, and every number is a value reported in the original paper. Chapter Ⅱ gathers 2025–2026 figures from surveys, company statements as relayed by the press, court records and official guidelines, and says which is which. Technical terms are explained where they first appear. In this report homogenization means that the output of different people or models grows alike, and a feedback loop is a cycle in which a result returns as a cause and strengthens the same direction.
 
 Some passages state the author's own judgment. They are marked "the author's view" and are kept apart from findings. Section Ⅷ lists the limits of the evidence. One of them is that few studies measured Korean directly.
 
@@ -49,7 +49,7 @@ Some passages state the author's own judgment. They are marked "the author's vie
 
 ### 1. Eight hundred million weekly users
 
-Generative AI became an everyday tool within a few years. OpenAI's chief executive said at its developer event in October 2025 that ChatGPT had reached 800 million weekly users. It is a company figure and has not been verified outside.[^3]
+Generative AI became an everyday tool within a few years. OpenAI's chief executive said at its developer event in October 2025 that ChatGPT, its conversational AI service, had reached 800 million weekly users. It is a company figure and has not been verified outside.[^3]
 
 Survey figures are lower and more careful. In a Pew Research Center survey of February to March 2025 (5,123 adults), 34% of US adults had used ChatGPT, and 58% of those aged 18 to 29. In February 2026 the figure was 44%. The 2026 survey also asked about other chatbots, so its wording differs from the earlier one.[^4] In Korea, the Ministry of Science and ICT's 2025 Internet Usage Survey (released March 31, 2026; 22,671 households, 50,750 people) found that 44.5% had used generative AI, up 11.2 points from 33.3% the year before. Paid subscribers were 7.9%. Among services used, ChatGPT was named by 41.8% and Gemini by 9.8% (Figure 1).[^5]
 
@@ -79,19 +79,19 @@ When more people use the tools, the mix of what gets published changes. The stre
 <p class="src">Source: Deezer statements as reported by Engadget (Apr. 2026) and DJ Mag. The September 2025 value was reported as fully AI-generated tracks, and definitions may differ between dates. Bars end at 50%.[^6]</p>
 </figure>
 
-Web text points the same way. Graphite estimated the share of newly published English articles judged AI-written, using Common Crawl data. It passed half around November 2024, and a follow-up covering data to March 2026 found it hovering around half since early 2025. The same analysis found that 86% of articles shown in Google Search were written by people. Detector accuracy is disputed, so the values should be read as estimates. Estimates for academic papers appear in Ⅴ-2.[^7]
+Web text points the same way. Graphite estimated the share of newly published English articles judged AI-written, using Common Crawl, a public archive of web pages. It passed half around November 2024, and a follow-up covering data to March 2026 found it hovering around half since early 2025. The same analysis found that 86% of articles shown in Google Search were written by people. Detector accuracy is disputed, so the values should be read as estimates. Estimates for academic papers appear in Ⅴ-2.[^7]
 
 A word has appeared for this. The Merriam-Webster dictionary chose slop as its 2025 word of the year, and defines it as low-quality digital content produced in quantity with AI.[^8]
 
-### 3. The year the AI Basic Act took effect
+### 3. The year the Framework Act on Artificial Intelligence took effect
 
-Korea put its AI Basic Act into force on January 22, 2026. Output of generative AI must be marked as AI-made, and deepfakes, meaning realistic fake video and voice made with AI, must carry a mark people can recognize when they are hard to tell from reality. Fines go up to 30 million won, and there is a grace period of at least one year.[^9] Article 50 of the EU AI Act carries transparency duties including marking of generated content, and law-firm commentary reports that it applies from August 2, 2026. A draft code of practice for implementing it was published in January 2026. Platforms moved earlier.[^10] Spotify said on September 25, 2025 that it had removed more than 75 million spam tracks over the previous 12 months, and announced a spam filter, limits on unauthorized voice imitation and support for a disclosure standard (DDEX) for AI use.[^11]
+Korea put its Framework Act on the Development of Artificial Intelligence and Establishment of Trust (hereafter the AI Basic Act) into force on January 22, 2026. Output of generative AI must be marked as AI-made, and deepfakes, meaning realistic fake video and voice made with AI, must carry a mark people can recognize when they are hard to tell from reality. Fines go up to 30 million won, and there is a grace period of at least one year.[^9] Article 50 of the EU AI Act carries transparency duties including marking of generated content, and law-firm commentary reports that it applies from August 2, 2026. A draft code of practice for implementing it was published in January 2026. Platforms moved earlier.[^10] Spotify said on September 25, 2025 that it had removed more than 75 million spam tracks over the previous 12 months, and announced a spam filter, limits on unauthorized voice imitation and support for a disclosure standard for AI use from DDEX, the music industry's digital data exchange body.[^11]
 
 <p class="tcap" id="tab1"><b>Table 1</b> Legal and platform responses to AI-generated material</p>
 
 | Actor | Date | Content |
 |---|---|---|
-| Korea's AI Basic Act[^9] | In force Jan. 22, 2026 | Duty to mark output, human-recognizable marks for deepfakes, fines up to 30 million won, grace period of one year or more |
+| Korea's Framework Act on the Development of AI and Establishment of Trust[^9] | In force Jan. 22, 2026 | Duty to mark output, human-recognizable marks for deepfakes, fines up to 30 million won, grace period of one year or more |
 | EU AI Act, Article 50[^10] | Applies Aug. 2, 2026 | Marking of generated content and transparency duties, draft code of practice published |
 | Spotify[^11] | Announced Sept. 25, 2025 | More than 75 million spam tracks removed, spam filter, limits on voice imitation, support for an AI disclosure standard |
 
@@ -109,7 +109,7 @@ Model collapse is the process in which AI trained again and again on AI output k
 
 ### 6. Pictures that became elevator music
 
-The same pattern has been measured in images. Hintze and colleagues reported in Patterns in December 2025 an automated loop in which LLaVA described a picture drawn by Stable Diffusion XL and the description was drawn again. Across 700 runs the pictures converged from different starting points on 12 dominant motifs.[^18] The authors called the result visual elevator music. The convergence held when the model pair was changed. Press coverage names a stormy lighthouse and a gothic cathedral among the motifs.
+The same pattern has been measured in images. Hintze and colleagues reported in Patterns in December 2025 an automated loop in which the image-description model LLaVA described a picture drawn by the image generator Stable Diffusion XL and the description was drawn again. Across 700 runs the pictures converged from different starting points on 12 dominant motifs.[^18] The authors called the result visual elevator music. The convergence held when the model pair was changed. Press coverage names a stormy lighthouse and a gothic cathedral among the motifs.
 
 ## Ⅲ. Theories
 
@@ -170,13 +170,13 @@ This looks like the old question, since separately built things come to resemble
 
 ### 2. The stories GPT-4 wrote
 
-Xu and colleagues at Microsoft Research asked GPT-4 and LLaMA-3 to write stories again and again. The stories reused the same plot elements across generations, while the elements of human-written stories were rarely echoed. The paper was published in PNAS in 2025.[^36]
+Xu and colleagues at Microsoft Research asked OpenAI's GPT-4 and Meta's LLaMA-3 to write stories again and again. The stories reused the same plot elements across generations, while the elements of human-written stories were rarely echoed. The paper was published in the Proceedings of the National Academy of Sciences (PNAS) in 2025.[^36]
 
 Acerbi and Stubbersfield ran a transmission-chain experiment on ChatGPT-3, the design in which one person retells a story to the next. Like humans, the model passed on some kinds of content better than others. These were content consistent with gender stereotypes, social content, negative content, threat-related content and biologically counterintuitive content.[^37] The authors suggest this reflects how common such content is in the training data. Here a human attractor of the kind Sperber described is visibly present in a model.[^31]
 
 Perez and colleagues made models retell text to one another in a chain. The texts drifted toward attractor states, more strongly when the instruction was open-ended and more strongly for toxicity than for length. The result depended on the starting text, the instruction, and the model and its size.[^38]
 
-### 3. A model that resembles WEIRD societies
+### 3. A model that resembles Western, wealthy societies
 
 Bianchi and colleagues examined Stable Diffusion and DALL·E with everyday prompts, the instructions given to a model. Prompts for basic traits and social roles gave images that treated whiteness as the ideal, occupation prompts amplified racial and gender gaps, and object prompts reflected American norms. The stereotypes persisted when users asked for counter-stereotypical images.[^39]
 
@@ -429,7 +429,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 3. 연구 방법과 범위
 
-이 보고서는 문헌 연구다. 이론은 1차 저작이나 표준 서지를 따랐다. AI 근거는 학술지와 학회 논문집에 실린 논문으로 한정하고, arXiv 사전 공개본은 그렇게 표시했다. 새 실험은 하지 않았고 인용한 수치는 모두 원 논문이 보고한 값이다. Ⅱ장은 2025~2026년 수치를 조사 통계, 언론이 전한 회사 발표, 판결, 정부 지침으로 나누어 모으고 어느 것인지 밝혔다. 전문 용어는 처음 나올 때 풀어 썼다. 이 글에서 동질화는 서로 다른 사람이나 모델의 결과물이 서로 닮아 가는 일이고, 되먹임 고리는 결과가 다시 원인으로 돌아와 같은 방향을 더 키우는 순환이다.
+이 보고서는 문헌 연구다. 이론은 1차 저작이나 표준 서지를 따랐다. AI 근거는 학술지와 학회 논문집에 실린 논문으로 한정하고, 논문 공개 사이트 arXiv에 올라온 사전 공개본은 그렇게 표시했다. 새 실험은 하지 않았고 인용한 수치는 모두 원 논문이 보고한 값이다. Ⅱ장은 2025~2026년 수치를 조사 통계, 언론이 전한 회사 발표, 판결, 정부 지침으로 나누어 모으고 어느 것인지 밝혔다. 전문 용어는 처음 나올 때 풀어 썼다. 이 글에서 동질화는 서로 다른 사람이나 모델의 결과물이 서로 닮아 가는 일이고, 되먹임 고리는 결과가 다시 원인으로 돌아와 같은 방향을 더 키우는 순환이다.
 
 필자의 판단이 들어간 대목은 '필자의 견해'라고 밝혀서 연구 결과와 구분했고, 근거의 한계는 Ⅷ에 모았다. 한국어로 직접 잰 연구가 드물다는 점도 그 한계에 든다.
 
@@ -437,7 +437,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 1. 주간 이용자 8억 명
 
-생성형 AI는 짧은 기간에 일상의 도구가 되었다. OpenAI의 최고경영자는 2025년 10월 개발자 행사에서 ChatGPT의 주간 이용자가 8억 명에 이르렀다고 밝혔다. 회사가 발표한 수치이고 외부에서 검증된 값은 아니다.[^3]
+생성형 AI는 짧은 기간에 일상의 도구가 되었다. OpenAI의 최고경영자는 2025년 10월 개발자 행사에서 대화형 AI 서비스 ChatGPT의 주간 이용자가 8억 명에 이르렀다고 밝혔다. 회사가 발표한 수치이고 외부에서 검증된 값은 아니다.[^3]
 
 조사 기관의 수치는 더 낮고 더 조심스럽다. 미국 퓨리서치센터의 2025년 2~3월 조사(표본 5,123명)에서 ChatGPT를 써 본 미국 성인은 34%였고, 18~29세는 58%였다. 2026년 2월 조사에서는 44%였지만 다른 챗봇도 함께 물어서 앞선 조사와 문항이 다르다.[^4] 한국은 과학기술정보통신부의 「2025 인터넷이용실태조사」(2026년 3월 31일 발표, 2만 2,671가구, 5만 750명)에서 생성형 AI를 써 본 비율이 44.5%였고, 이는 전년의 33.3%보다 11.2%포인트 높다. 유료 구독은 7.9%이고, 이용한 서비스는 ChatGPT가 41.8%, Gemini가 9.8%였다(그림 1).[^5]
 
@@ -467,20 +467,20 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 <p class="src">자료: Deezer 발표, Engadget(2026.4)과 DJ Mag 보도 인용. 2025년 9월 값은 완전히 AI가 만든 곡 기준으로 보도되었고 정의는 시점마다 다를 수 있다. 막대 길이는 50%를 끝으로 한다.[^6]</p>
 </figure>
 
-웹의 글도 비슷한 방향이다. Graphite는 Common Crawl 자료에서 새로 올라온 영어 기사 가운데 AI가 쓴 것으로 판정된 비중을 추정했다. 2024년 11월 무렵 절반을 넘었고, 2026년 3월까지를 다룬 후속 분석에서는 2025년 초 이후 절반 안팎에서 더 늘지 않았다. 같은 분석에서 구글 검색에 노출된 기사의 86%는 사람이 쓴 글이었다. 탐지 도구의 정확도를 두고 논란이 있어서 이 값은 추정치로 읽어야 한다. 학술 논문에서의 추정은 Ⅴ-2에서 다룬다.[^7]
+웹의 글도 비슷한 방향이다. Graphite는 웹을 통째로 긁어 모은 공개 자료 Common Crawl에서 새로 올라온 영어 기사 가운데 AI가 쓴 것으로 판정된 비중을 추정했다. 2024년 11월 무렵 절반을 넘었고, 2026년 3월까지를 다룬 후속 분석에서는 2025년 초 이후 절반 안팎에서 더 늘지 않았다. 같은 분석에서 구글 검색에 노출된 기사의 86%는 사람이 쓴 글이었다. 탐지 도구의 정확도를 두고 논란이 있어서 이 값은 추정치로 읽어야 한다. 학술 논문에서의 추정은 Ⅴ-2에서 다룬다.[^7]
 
 이런 흐름을 가리키는 말도 생겼다. 미국의 메리엄웹스터 사전은 2025년 올해의 단어로 슬롭(slop)을 골랐다. 사전은 이를 AI로 대량 생산된 저품질의 디지털 콘텐츠로 풀이한다.[^8]
 
-### 3. AI 기본법이 시행되던 해
+### 3. 인공지능 기본법이 시행되던 해
 
-한국은 2026년 1월 22일 AI기본법을 시행했다. 생성형 AI 결과물에는 AI가 만들었다는 표시를 해야 하고, 실제와 구분하기 어려운 딥페이크, 곧 AI로 만든 진짜 같은 가짜 영상과 음성은 사람이 알아볼 수 있게 표시해야 한다. 과태료는 최대 3천만 원이며 적어도 1년의 계도 기간이 있다.[^9] 유럽연합 AI법의 제50조는 생성물 표시를 포함한 투명성 의무를 담고 있고 2026년 8월 2일부터 적용되는 것으로 법률 사무소 해설이 전한다. 기계가 읽는 표시 의무는 이미 시장에 나온 시스템에 한해 2026년 12월 2일까지 유예되었다는 해설도 있다. 이행 지침인 행동강령은 2026년 1월에 초안이 공개되었다. 플랫폼은 먼저 움직였다.[^10] Spotify는 2025년 9월 25일 지난 12개월 동안 스팸 트랙 7,500만 개 이상을 지웠다고 밝히고, 스팸 필터와 허락 없는 음성 모방 제한, AI 사용을 알리는 공개 표준(DDEX) 지원을 발표했다.[^11]
+한국은 2026년 1월 22일 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(이하 AI기본법)을 시행했다. 생성형 AI 결과물에는 AI가 만들었다는 표시를 해야 하고, 실제와 구분하기 어려운 딥페이크, 곧 AI로 만든 진짜 같은 가짜 영상과 음성은 사람이 알아볼 수 있게 표시해야 한다. 과태료는 최대 3천만 원이며 적어도 1년의 계도 기간이 있다.[^9] 유럽연합 인공지능법(EU AI Act) 제50조는 생성물 표시를 포함한 투명성 의무를 담고 있고 2026년 8월 2일부터 적용되는 것으로 법률 사무소 해설이 전한다. 기계가 읽는 표시 의무는 이미 시장에 나온 시스템에 한해 2026년 12월 2일까지 유예되었다는 해설도 있다. 이행 지침인 행동강령은 2026년 1월에 초안이 공개되었다. 플랫폼은 먼저 움직였다.[^10] Spotify는 2025년 9월 25일 지난 12개월 동안 스팸 트랙 7,500만 개 이상을 지웠다고 밝히고, 스팸 필터와 허락 없는 음성 모방 제한, AI 사용을 알리는 음악 업계의 디지털 데이터 교환 표준(DDEX) 지원을 발표했다.[^11]
 
 <p class="tcap" id="tab1"><b>표 1</b> AI 생성물에 대한 제도와 플랫폼의 대응</p>
 
 | 주체 | 시기 | 내용 |
 |---|---|---|
-| 한국 AI기본법[^9] | 2026.1.22 시행 | 결과물 표시 의무, 딥페이크는 사람이 알아볼 표시, 과태료 최대 3천만 원, 계도 기간 1년 이상 |
-| EU AI법 제50조[^10] | 2026.8.2 적용 | 생성물 표시와 투명성 의무, 행동강령 초안 공개 |
+| 한국 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법[^9] | 2026.1.22 시행 | 결과물 표시 의무, 딥페이크는 사람이 알아볼 표시, 과태료 최대 3천만 원, 계도 기간 1년 이상 |
+| 유럽연합 인공지능법 제50조[^10] | 2026.8.2 적용 | 생성물 표시와 투명성 의무, 행동강령 초안 공개 |
 | Spotify[^11] | 2025.9.25 발표 | 스팸 트랙 7,500만 개 이상 제거, 스팸 필터, 음성 모방 제한, AI 공개 표준 지원 |
 
 ### 4. 15억 달러 합의
@@ -497,7 +497,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ### 6. 엘리베이터 음악이 된 그림
 
-이미지에서도 같은 현상이 측정되었다. Hintze 연구진은 2025년 12월 Patterns에 실은 논문에서 Stable Diffusion XL이 그린 그림을 LLaVA가 글로 설명하고 그 설명으로 다시 그리게 하는 순환을 자동으로 돌렸다. 700번의 순환은 서로 다른 출발점에서도 12가지 주된 소재로 모였다. 저자들은 이를 시각적 엘리베이터 음악이라 불렀고, 모델 쌍을 바꿔도 수렴은 유지되었다. 보도된 소재의 예는 폭풍 속의 등대와 고딕 성당이다.[^18]
+이미지에서도 같은 현상이 측정되었다. Hintze 연구진은 2025년 12월 Patterns에 실은 논문에서 그림 생성 모델 Stable Diffusion XL이 그린 그림을 이미지 설명 모델 LLaVA가 글로 설명하고 그 설명으로 다시 그리게 하는 순환을 자동으로 돌렸다. 700번의 순환은 서로 다른 출발점에서도 12가지 주된 소재로 모였다. 저자들은 이를 시각적 엘리베이터 음악이라 불렀고, 모델 쌍을 바꿔도 수렴은 유지되었다. 보도된 소재의 예는 폭풍 속의 등대와 고딕 성당이다.[^18]
 
 ## Ⅲ. 이론적 배경
 
@@ -558,17 +558,17 @@ Huh, Cheung, Wang, Isola는 신경망의 내부 지도가 서로 닮아 간다�
 
 ### 2. GPT-4가 쓴 이야기
 
-Microsoft Research의 Xu 연구진은 GPT-4와 LLaMA-3에 이야기를 거듭 쓰게 했다. 모델의 이야기는 여러 번 써도 같은 줄거리 요소를 되풀이했지만, 사람이 쓴 이야기의 요소는 거의 되풀이되지 않았다. 2025년 PNAS에 실린 연구다.[^36]
+Microsoft Research의 Xu 연구진은 OpenAI의 언어 모델 GPT-4와 Meta의 LLaMA-3에 이야기를 거듭 쓰게 했다. 모델의 이야기는 여러 번 써도 같은 줄거리 요소를 되풀이했지만, 사람이 쓴 이야기의 요소는 거의 되풀이되지 않았다. 2025년 미국국립과학원회보(PNAS)에 실린 연구다.[^36]
 
 Acerbi와 Stubbersfield는 ChatGPT-3에 전달 사슬 실험을 했다. 한 사람이 들은 이야기를 다음 사람에게 다시 들려주는 방식이다. 모델은 사람처럼 어떤 내용을 더 잘 전했다. 성별 고정관념에 맞는 내용, 사회적 내용, 부정적 내용, 위협과 관련된 내용, 생물학적으로 직관을 어기는 내용이다. 저자들은 학습 데이터에 그런 내용이 흔해서일 수 있다고 본다.[^37] 스퍼버가 말한 사람의 끌개가 모델 안에서 그대로 드러난 사례다.[^31]
 
 Perez 연구진은 모델들이 글을 서로 이어서 다시 쓰게 했다. 글은 끌개 상태 쪽으로 흘렀다. 지시가 열려 있을수록 끌림이 강했고, 길이보다 독성에서 더 강했다. 결과는 처음 글, 지시, 모델, 모델 크기에 따라 달랐다.[^38]
 
-### 3. WEIRD 사회를 닮은 모델
+### 3. 서구 부유 사회를 닮은 모델
 
 Bianchi 연구진은 Stable Diffusion과 DALL·E를 일상적인 지시문(프롬프트)으로 살폈다. 기본 성질과 사회적 역할을 묻는 지시문에서는 백인을 이상형으로 삼는 그림이 나왔다. 직업을 묻는 지시문은 인종과 성별 격차를 키웠고, 사물을 묻는 지시문은 미국의 규범을 반영했다. 고정관념을 거스르는 그림을 달라고 해도 고정관념은 남았다.[^39]
 
-Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주었다. 인지 과제에서 모델은 서구적이고 교육 수준이 높고 산업화되고 부유한 민주 사회, 곧 WEIRD 사회의 사람들과 가장 비슷했다.[^40] 그 사회에서 멀수록 닮음이 줄었다(r = −.70). Henrich, Heine, Norenzayan은 이런 집단이 인류 안에서 통계적으로 예외적인 경우가 많음을 이미 보였다.[^41] Bender 연구진은 대규모 웹 데이터가 인구를 고르게 대표하지 않는다고 지적했다.[^42]
+Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주었다. 인지 과제에서 모델은 서구적이고 교육 수준이 높고 산업화되고 부유한 민주 사회, 곧 Western, Educated, Industrialized, Rich, Democratic의 머리글자를 딴 WEIRD 사회의 사람들과 가장 비슷했다.[^40] 그 사회에서 멀수록 닮음이 줄었다(r = −.70). Henrich, Heine, Norenzayan은 이런 집단이 인류 안에서 통계적으로 예외적인 경우가 많음을 이미 보였다.[^41] Bender 연구진은 대규모 웹 데이터가 인구를 고르게 대표하지 않는다고 지적했다.[^42]
 
 ### 4. 두 겹
 
