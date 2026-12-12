@@ -252,3 +252,186 @@ def ruler(first, last, per=5):
     for k, p in enumerate(ps):
         if p % 50 == 0: nums += ' ' * (k - len(nums)) + str(p)
     return _pre([nums, [(ticks, 'hi')], [(ticks.replace('+', ' '), 'hi')]], 'rul')
+
+
+# ================================================================ .play reviews (web heads, print openers)
+import math as _m
+import random as _r
+
+
+def phone_chat(rows=(('l', 9), ('r', 5), ('l', 12), ('l', 7), ('r', 3), ('l', 10)), W=34):
+    """75 Personal Shopper: a phone screen, the messages blacked out in shade blocks, the last one still being typed."""
+    L = ['╭' + '─' * (W // 2) + '╮', [('│', ''), (pad('    ▔▔▔▔', W), ''), ('│', '')], '│' + ' ' * W + '│']
+    for side, n in rows:
+        bub = '▒' * n
+        b_top, b_mid, b_bot = '╭' + '─' * n + '╮', '│' + bub + '│', '╰' + '─' * n + '╯'
+        for part in (b_top, b_mid, b_bot):
+            s = (' ' + part) if side == 'l' else (' ' * (W - width(part) - 1) + part)
+            L.append([('│', ''), (pad(s, W), ''), ('│', '')])
+        L.append('│' + ' ' * W + '│')
+    for part, k in (('╭' + '─' * 4 + '╮', ''), ('│', ''), ('╰' + '─' * 4 + '╯', '')):
+        if part == '│':
+            L.append([('│ │', ''), ('●●●', 'hi'), ('│', ''), (' ' * (W - 1 - width('│●●●│')), ''), ('│', '')])
+        else:
+            L.append([('│', ''), (pad(' ' + part, W), ''), ('│', '')])
+    L += ['│' + ' ' * W + '│', '╰' + '─' * (W // 2) + '╯']
+    return _pre(L, 'phn')
+
+
+def field(W=72, H=16, seed=4):
+    """76 Lily Chou-Chou: reply markers of a board thread above, a field of grass bent one way by the wind below."""
+    rnd = _r.Random(seed)
+    L = []
+    for k in range(5):  # a thread: each reply quotes the one before
+        L.append([(' ' * (2 * k) + '>>' * (k + 1), 'hi'), (' ' + '_' * rnd.randint(8, 22), '')])
+    L.append('')
+    horizon = 6
+    for r in range(H - horizon):
+        dens = .18 + .8 * r / (H - horizon - 1)
+        lean = '/' if r % 3 else '|'
+        row = ''.join((lean if rnd.random() < .7 else '\\' if rnd.random() < .3 else '|') if rnd.random() < dens else ' ' for _ in range(W))
+        L.append(row)
+    return _pre(L, 'fld')
+
+
+def crate(names, W=66):
+    """77 Shibuya-kei: a record-shop bin seen from the front, index tabs for the names the review follows, sleeves behind."""
+    L = []
+    x = 2
+    tabs, line = [], ''
+    for k, n in enumerate(names):
+        t = f'┌ {n} ┐'
+        tabs.append((x, t, k))
+        x += width(t) + 3
+    rows_tab = [' ' * W]
+    s = ''
+    for x0, t, k in tabs:
+        s = pad(s, x0) + t
+    L.append([(s, 'hi')])
+    for r in range(9):  # sleeves, leaning back, one character a sleeve
+        L.append(''.join('│' if (c + r) % 2 == 0 else ' ' for c in range(W // 2)))
+    L.append('▀' * (W // 2))
+    return _pre(L, 'crt')
+
+
+def waveform(counts, y0, W=None, H=7):
+    """78 Korean post-rock: how often each year is named in the review, drawn as a mirrored audio waveform, one column a year."""
+    m = max(counts.values()) or 1
+    yrs = list(range(y0, max(counts) + 1))
+    up, dn = [], []
+    for h in range(H, 0, -1):
+        up.append(''.join(('█' if counts.get(y, 0) / m * H >= h else ' ') for y in yrs))
+    for h in range(1, H + 1):
+        dn.append(''.join(('▓' if counts.get(y, 0) / m * H >= h else ' ') for y in yrs))
+    axis = ''.join('┼' if y % 10 == 0 else '─' for y in yrs)
+    lab = ''
+    for k, y in enumerate(yrs):
+        if y % 10 == 0 or y == yrs[0] or y == yrs[-1]:
+            lab = pad(lab, 2 * k) + str(y)
+    return _pre([[(u, '')] for u in up] + [[(axis, 'hi')]] + [[(d, '')] for d in dn] + [lab], 'wav')
+
+
+def bridges(n=7, W=84):
+    """90 Knats: seven bridges over one river, each a different span, for the opening track's title."""
+    H = 9
+    G = [[' '] * W for _ in range(H)]
+    deck = 5
+    span = W // n
+    for k in range(n):
+        x0, x1 = k * span + 1, (k + 1) * span - 1
+        mid, half = (x0 + x1) / 2, (x1 - x0) / 2
+        kind = k % 4
+        for x in range(x0, x1 + 1):
+            G[deck][x] = '='
+            t = (x - mid) / half
+            if kind == 0:  # arch above the deck, hangers down to it
+                y = deck - 4 * (1 - t * t)
+                yi = min(deck - 1, max(0, round(y)))
+                G[yi][x] = '_' if abs(t) < .35 else ('/' if t < 0 else '\\')
+                if x % 3 == 0:
+                    for yy in range(yi + 1, deck): G[yy][x] = '|'
+            elif kind == 1:  # arch below the deck
+                y = round(deck + 3 * (1 - t * t))
+                if deck < y < H - 1: G[y][x] = '_' if abs(t) < .5 else ('\\' if t < 0 else '/')
+            elif kind == 2:  # piers
+                if x % 4 == 0:
+                    for y in range(deck + 1, H - 1): G[y][x] = '|'
+            else:  # truss
+                if deck - 2 >= 0: G[deck - 2][x] = '-'
+                G[deck - 1][x] = '/' if x % 2 else '\\'
+    for x in range(W):
+        G[H - 1][x] = '~'
+    return _pre([[(''.join(r), 'hi' if i == H - 1 else '')] for i, r in enumerate(G)], 'brg')
+
+
+DIG = {'3': ['#####', '    #', '    #', ' ####', '    #', '    #', '#####']}
+
+
+def thirty_three(durs, long_from=480, cell=(3, 2)):
+    """91 Hyukoh <33>: the numeral 33 in big type; its cells, in reading order, are handed out to the 14 tracks by length,
+    each cell carrying its track number; the two tracks over 8 minutes in orange."""
+    cw, ch = cell
+    mask = []
+    for r in range(7):
+        for rr in range(ch):
+            line = ''
+            for d in '33':
+                line += ''.join(c * cw for c in DIG[d][r]) + ' ' * cw
+            mask.append(line)
+    slots = [(y, x) for y, row in enumerate(mask) for x in range(0, len(row), 2) if row[x] == '#']
+    tot = sum(durs)
+    owner, acc, k = [], 0, 0
+    for s in range(len(slots)):
+        while k < len(durs) - 1 and (s + .5) / len(slots) * tot > acc + durs[k]:
+            acc += durs[k]; k += 1
+        owner.append(k)
+    G = [[(' ', '')] * (len(mask[0]) // 2 + 1) for _ in mask]
+    for (y, x), o in zip(slots, owner):
+        G[y][x // 2] = (f'{o + 1:02d}', 'hi' if durs[o] > long_from else '')
+    out = []
+    for row in G:
+        runs = []
+        for t, c in row:
+            t = t if len(t) == 2 else '  '
+            if runs and runs[-1][1] == c: runs[-1] = (runs[-1][0] + t, c)
+            else: runs.append((t, c))
+        out.append(runs)
+    return _pre(out, 'n33')
+
+
+CAPTIONS.update({
+    'personal-shopper': ('Drawing: a phone conversation with the words blacked out. The last bubble is still being typed.',
+                         '그림: 글자를 지운 휴대전화 대화. 마지막 말풍선은 아직 입력 중이다.'),
+    'lily-chou-chou': ('Drawing: a board thread, each reply quoting the one before, over a field of grass bent by the wind.',
+                       '그림: 앞 글을 인용하며 이어지는 게시판 답글과 바람에 한쪽으로 누운 풀밭.'),
+    'shibuya-kei-edge': ('Drawing: a record-shop bin. The index tabs are the names this review follows most: Fishmans, Polaris, Flipper\'s Guitar, Happy End.',
+                         '그림: 레코드 가게 진열대. 칸막이 이름은 이 글이 가장 많이 따라가는 이름인 피쉬만즈, 폴라리스, 플리퍼스 기타, 핫피 엔도다.'),
+    'korean-post-rock': ('Drawing: a mirrored waveform, one column per year from 1996 to 2026. The height is how often the review names that year.',
+                         '그림: 위아래로 대칭인 파형. 1996년부터 2026년까지 한 해가 한 칸이고, 높이는 이 글이 그 해를 적은 횟수다.'),
+    'knats-great-day-newcastle': ('Drawing: seven bridges over one river, after the opening track, 7 Bridges to Burn.',
+                                  '그림: 강 하나에 걸린 다리 일곱. 첫 곡 〈7 Bridges to Burn〉의 제목에서 가져왔다.'),
+    'hyukoh-33': ('Drawing: the numeral 33. Its cells are shared out to the 14 tracks by length, 73 minutes in all, and carry each track\'s number. The two tracks over 8 minutes are orange.',
+                  '그림: 숫자 33. 그 칸을 14곡에 곡 길이대로 나눠 주고 곡 번호를 적었다. 모두 73분이고, 8분이 넘는 두 곡은 주황이다.'),
+})
+HYUKOH_DURS = [287, 382, 275, 507, 278, 280, 140, 379, 253, 243, 503, 293, 338, 245]  # from the review's track list
+
+
+def _years(text, y0, y1):
+    from collections import Counter
+    return Counter(int(y) for y in re.findall(r'(?<!\d)((?:19|20)\d\d)(?!\d)', text) if y0 <= int(y) <= y1)
+
+
+_for_article_base = for_article
+
+
+def for_article(slug, a):
+    if slug == 'personal-shopper': pre = phone_chat()
+    elif slug == 'lily-chou-chou': pre = field()
+    elif slug == 'shibuya-kei-edge': pre = crate(['FISHMANS', 'POLARIS', "FLIPPER'S GUITAR", 'HAPPY END'])
+    elif slug == 'korean-post-rock':
+        body = re.sub(r'\n\d+\. .*', '', a.get('ko', ''))  # names in the text, not in the reference list
+        pre = waveform(_years(body, 1996, 2026), 1996)
+    elif slug == 'knats-great-day-newcastle': pre = bridges()
+    elif slug == 'hyukoh-33': pre = thirty_three(HYUKOH_DURS)
+    else: return _for_article_base(slug, a)
+    return (pre,) + CAPTIONS[slug]
