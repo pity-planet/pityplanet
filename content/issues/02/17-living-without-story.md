@@ -27,6 +27,12 @@ date: 2026-12-12
 
 > [질문] 하루와 한 해를 이야기로 정리해 보여 주는 장치가 일상이 된 때에, 이야기 없이 사는 일은 가능한가?
 
+<figure class="plate" id="ph1">
+<img src="img/17-street.jpg" data-print="photo/issue01/print/17-street_print_gray.jpg" alt="간판이 이어진 상가 거리와 지나가는 차량" loading="lazy">
+<figcaption><b>사진 1</b> 간판이 이어진 상가 거리. 2025년 6월.</figcaption>
+<p class="src">사진: @yhk, 2025년 6월 25일.</p>
+</figure>
+
 ### 1. 문제 제기
 
 2025년 12월 3일 스포티파이는 연말 결산 서비스 '랩트(Wrapped)'를 열었다.[^1] 이용자가 한 해 동안 들은 음악을 가장 많이 들은 가수, 곡, 장르, 들은 시간 같은 화면 여러 장으로 묶어 주는 서비스이고, 회사는 지금과 같은 모양의 랩트가 2015년에 시작되었다고 밝혔다. 이 서비스를 받으려면 한 해에 30초 넘게 들은 곡이 30곡 이상이고 가수가 다섯 명 이상이어야 한다. 2025년판에는 이용자를 여섯 개 '클럽' 가운데 하나로 분류해 주는 화면과, 가장 기억할 만한 청취일을 인공지능이 골라 보고서로 만들어 주는 화면(영어를 쓰는 일부 시장에서만 제공)이 들어갔고, 회사는 이 결과를 이용자의 이야기로 부르며 나누라고 권했다.[^1] 이틀 뒤 업계 매체는 첫 24시간 안에 2억 명이 넘는 이용자가 결산 화면을 열었다는 회사 발표를 전했다.[^2]
@@ -388,6 +394,12 @@ date: 2026-12-12
 ## I. Introduction
 
 > [Question] Now that devices that sum up a day or a year as a story have become part of everyday life, is it still possible to live without a story?
+
+<figure class="plate" id="ph1">
+<img src="img/17-street.jpg" data-print="photo/issue01/print/17-street_print_gray.jpg" alt="A shopping street lined with signs, with cars passing" loading="lazy">
+<figcaption><b>Photo 1</b> A shopping street lined with signs, June 2025.</figcaption>
+<p class="src">Photo: @yhk, 25 June 2025.</p>
+</figure>
 
 ### 1. The Problem
 

@@ -29,6 +29,12 @@ date: 2026-12-12
 
 2026년 6월에 나온 로이터저널리즘연구소*(Reuters Institute for the Study of Journalism, 이하 로이터연구소)의 『디지털 뉴스 리포트 2026』에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었다. 48개 시장 9만 7,520명을 조사했더니 뉴스를 얻는 길로 이 네트워크를 꼽은 사람이 54%로, 뉴스 사이트·앱(51%)을 앞섰다. TV는 52%였다.[^1] 온라인 뉴스 영상을 매주 보는 사람은 77%였다. 같은 연구소의 2025년 보고서에서는 소셜 영상으로 뉴스를 매주 본다는 비율이 2020년 52%에서 65%로 올라 있었다.[^2]
 
+<figure class="plate" id="ph1">
+<img src="img/22-shutter-text.jpg" data-print="photo/issue01/print/22-shutter-text_print_gray.jpg" alt="내려진 셔터에 손글씨로 주차금지 24시라고 쓰여 있다" loading="lazy">
+<figcaption><b>사진 1</b> 셔터에 손으로 쓴 ‘주차금지 24시’. 2025년 5월.</figcaption>
+<p class="src">사진: @yhk, 2025년 5월 26일.</p>
+</figure>
+
 [*] 옥스퍼드대학교에 속한 언론 연구 기관으로, 해마다 나라별 디지털 뉴스 이용 조사를 발표한다.
 
 한국도 다르지 않다. 문화체육관광부와 한국콘텐츠진흥원(이하 콘진원)이 전국 10세 이상 6,554명을 면접 조사한 『2025 콘텐츠 이용행태 조사』에서 숏폼을 본다는 응답은 58.6%였고, 이용 플랫폼으로는 유튜브 쇼츠가 93.4%로 가장 많이 꼽혔다.[^3][^4] 이 글에서 숏폼은 길이가 1분 안팎인 세로형 영상을 말한다.
@@ -476,6 +482,12 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 ### 1. The problem
 
 In June 2026 the Reuters Institute for the Study of Journalism* (hereafter the Reuters Institute) published its *Digital News Report 2026*, and for the first time social media and video networks became the largest online gateway to news. Across 48 markets and 97,520 respondents, 54% used them for news, ahead of news sites and apps at 51%. Television stood at 52%.[^1] Seventy-seven percent watched online news video every week. The institute's 2025 report had already shown that the share watching news in social video each week rose from 52% in 2020 to 65% in 2025.[^2]
+
+<figure class="plate" id="ph1">
+<img src="img/22-shutter-text.jpg" data-print="photo/issue01/print/22-shutter-text_print_gray.jpg" alt="A lowered shutter with the handwritten words No Parking, 24 hours" loading="lazy">
+<figcaption><b>Photo 1</b> “No parking, 24 hours” written by hand on a shutter, May 2025.</figcaption>
+<p class="src">Photo: @yhk, 26 May 2025.</p>
+</figure>
 
 [*] A journalism research institute at the University of Oxford that publishes a country-by-country survey of digital news use every year.
 

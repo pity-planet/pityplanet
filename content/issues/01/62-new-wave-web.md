@@ -27,6 +27,12 @@ date: 2026-12-12
 
 개인 사이트가 다시 늘고 있다는 말은 흔하지만, 무엇이 어떻게 늘었는지는 흐릿하게 쓰이는 일이 많다. 이 글은 세 가지를 묻고자 한다. 왜 하필 지금인가? 네오시티즈, 인디웹, 디지털 정원, 스몰 웹 검색처럼 한 줄에 놓이는 사례들은 같은 흐름인가, 저마다 다른 동기인가? 한국에서 개인 사이트는 어디에 서 있는가?
 
+<figure class="plate" id="ph1">
+<img src="img/62-handmade-sign.jpg" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="손으로 꾸민 가게 간판과 장식이 달린 낡은 건물 앞면" loading="lazy">
+<figcaption><b>사진 1</b> 손으로 꾸민 가게 간판. 2025년 7월.</figcaption>
+<p class="src">사진: @yhk, 2025년 7월 24일.</p>
+</figure>
+
 출발점은 숫자다. 네오시티즈(Neocities)는 누구나 무료로 사이트를 열 수 있는 호스팅* 서비스다. 운영자 카일(Kyle)은 서비스를 연 지 일주일쯤 된 2013년 5월 28일에 사이트가 1,600곳 넘게 만들어졌다고 적었고,[^1] 2015년 4월에는 약 4만 3,500곳이었으며,[^2] 2026년 1월에는 네오시티즈가 150만 곳 넘는 사이트가 있다고 썼다.[^3] 모두 개설된 사이트의 수이고, 그중 몇 곳이 읽히고 갱신되는지는 나와 있지 않다.
 
 [*] 사이트 파일을 올려 두고 인터넷에 내보내 주는 서버 공간을 빌려 주는 일이다.
@@ -151,6 +157,12 @@ date: 2026-12-12
 ## Three questions
 
 It is common to say that personal sites are growing again, but what has grown, and how, is often left vague. This note asks three things. Why now? Do the cases that tend to be listed together, Neocities, the IndieWeb, digital gardens and small-web search, belong to one movement, or do they answer different motives? And where do personal sites stand in Korea?
+
+<figure class="plate" id="ph1">
+<img src="img/62-handmade-sign.jpg" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="The front of an old building with a hand-decorated shop sign" loading="lazy">
+<figcaption><b>Photo 1</b> A hand-decorated shop sign, July 2025.</figcaption>
+<p class="src">Photo: @yhk, 24 July 2025.</p>
+</figure>
 
 The starting point is a number. Neocities is a hosting service that lets anyone open a website for free. Its operator, Kyle, wrote on 28 May 2013, about a week after launch, that more than 1,600 sites had been made,[^1] in April 2015 there were about 43,500,[^2] and in January 2026 Neocities wrote that it hosts more than 1.5 million.[^3] These are counts of opened sites. How many are read or kept updated is not stated.
 
