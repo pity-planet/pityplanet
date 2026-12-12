@@ -36,7 +36,7 @@ BREAK_H3 = set()  # headings the lint found stranded at a column end; they get a
 
 def article_chapters(a):
     """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
-    h = B.notes(B.rq(glue(markdown.markdown(a['ko'], extensions=['sane_lists', 'tables']))), 'ko')
+    h = B.notes(B.rq(glue(markdown.markdown(B.gloss_pre(a['ko']), extensions=['sane_lists', 'tables']))), 'ko')
     # numbers are atomic: justification may not open gaps between their digits
     # (not inside <svg>: an HTML <span> there ends the svg for the parser and every shape after it is lost)
     _nb = lambda t: re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', t)
@@ -518,6 +518,10 @@ body{font:9.2pt/1.8 Ser,Mj,serif}
 .ch.plain .cl{color:#000}
 .abody h3{font:700 10pt/1.5 Px;border-top:.5pt solid #000;padding-top:2mm;margin:1.8em 0 .6em}
 /* body quotes are the author's questions: orange bar, larger serif */
+.abody p.gloss{font:8pt/1.65 Px;margin:-.2em 0 .7em;padding-left:3mm;text-indent:-3mm}
+.abody p.gloss b{margin-right:1.2mm}
+.abody .gm,.abody sup.gref{color:var(--o);font-weight:700}
+.abody sup.gref{font-size:.8em;vertical-align:baseline;position:relative;top:-.1em}
 .abody blockquote.rq{border-left:0;padding:3.2mm 0 3.6mm;margin:1.6em 0;border-top:1.6pt solid var(--o);border-bottom:.6pt solid #000;font:700 11pt/1.6 Px;break-inside:avoid;column-span:none}
 .abody blockquote.rq:before{content:'\2192';display:block;color:var(--o);font:700 13pt/1 Px;margin-bottom:1.6mm}
 .abody blockquote{border-left:2pt solid var(--o);padding:.1em 0 .1em 4mm;margin:1.2em 0;font:10.6pt/1.7 Mj}

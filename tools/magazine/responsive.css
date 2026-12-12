@@ -40,8 +40,8 @@
  html[data-fs="1"][lang=en] .art-text{font-size:21px}html[data-fs="3"][lang=en] .art-text{font-size:25px}html[data-fs="4"][lang=en] .art-text{font-size:28px}
 }
 
-/* ---- 2. Ticker: slower (one lap 480s), reserves space, smaller on short screens ---- */
-.tk{animation-duration:480s}
+/* ---- 2. Ticker: slower (one lap 960s), reserves space, smaller on short screens ---- */
+.tk{animation-duration:960s}
 body{padding-bottom:calc(32px + env(safe-area-inset-bottom))}
 html{scroll-padding-bottom:48px}
 @media(orientation:landscape) and (max-height:900px){

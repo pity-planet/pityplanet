@@ -138,29 +138,57 @@ def major_chapters(h):
     return set(cand[:max(1, len(lens) // 2)])
 
 
+def rq(h):
+    """`> [질문] ...` / `> [Question] ...` becomes the question block (orange rule, arrow); a plain `>` stays a quotation."""
+    return re.sub(r'<blockquote>(\s*)<p>\[(?:질문|Question)\]\s*', r'<blockquote class="rq">\1<p>', h)
+
+
+def _put_gref(para, n, st):
+    """Turn the first unpaired run of n asterisks that follows a letter into a term marker. Runs that pair up as
+    markdown emphasis (an opening run after a space, a closing run after a word) are left alone, so `확산 모델*은` works."""
+    stack, hit = [], None
+    for m in re.finditer(r'\*+', para):
+        a, b, k = m.start(), m.end(), len(m.group(0))
+        before = para[a - 1] if a else ' '
+        after = para[b] if b < len(para) else ' '
+        if (before.isspace() or before in '([\u201c\u2018\u300c') and not after.isspace():
+            stack.append(k); continue
+        if before.isspace():
+            continue
+        if k in stack:
+            stack.remove(k); continue
+        if k == n and hit is None:
+            hit = (a, b)
+    if not hit:
+        return para
+    return para[:hit[0]] + '<sup class="gref">' + st + '</sup>' + para[hit[1]:]
+
+
 def gloss_pre(text):
     """Term notes: write `용어*` in a paragraph and put `[*] 용어: 설명` lines right below it (`**` for a second one).
     The marker becomes a small orange sup, the note a small grey line under the paragraph."""
-    out = []
+    text = text.replace('\\*', '*')  # authors write the star escaped (`용어\*`, `[\*] ...`)
+    out, body = [], None
     for blk in re.split(r'\n[ \t]*\n', text):
         lines = [l for l in blk.split('\n') if l.strip()]
-        if out and lines and all(re.match(r'\[\*{1,3}\]\s*\S', l) for l in lines):
-            prev, notes = out[-1], []
+        if body is not None and lines and all(re.match(r'\[\*{1,3}\]\s*\S', l) for l in lines):
+            notes = []
             for l in lines:
-                m = re.match(r'\[(\*{1,3})\]\s*(.+)$', l); n = len(m.group(1)); body = m.group(2)
-                tm = re.match(r'(.+?)\s*[:：]\s*(.+)$', body)
-                term, desc = (tm.group(1), tm.group(2)) if tm else ('', body)
+                m = re.match(r'\[(\*{1,3})\]\s*(.+)$', l); n = len(m.group(1)); rest = m.group(2)
+                tm = re.match(r'(.+?)\s*[:\uff1a]\s*(.+)$', rest)
+                term, desc = (tm.group(1), tm.group(2)) if tm else ('', rest)
                 st = '&#42;' * n
-                prev = re.sub(r'(?<![\*\s])\*{%d}(?!\*)(?=[\s.,;:)\]”’」』]|$)' % n, '<sup class="gref">' + st + '</sup>', prev, count=1)
+                out[body] = _put_gref(out[body], n, st)
                 notes.append('<p class="gloss"><span class="gm">' + st + '</span>' + ('<b>' + term + '</b> ' if term else '') + desc + '</p>')
-            out[-1] = prev; out.append('\n'.join(notes))
+            out.append('\n'.join(notes))
         else:
             out.append(blk)
+            body = len(out) - 1 if (lines and not lines[0].startswith(('#', '<', '|', '>', '-', '1.'))) else None
     return '\n\n'.join(out)
 
 
 def md(text, num):
-    h = glue(markdown.markdown(gloss_pre(text), extensions=['sane_lists','tables']))
+    h = rq(glue(markdown.markdown(gloss_pre(text), extensions=['sane_lists','tables'])))
     # Chapters: Roman-numeral h2s if present, otherwise every h2 except reference lists.
     roman = bool(re.search(r'<h2>[\u2160-\u216B]\.', h))
     cnt = [0]
