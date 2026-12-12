@@ -8,7 +8,7 @@ cover_ko: 인디 공연을 본 비율 27.5%에서 15.4%로
 tag_en: Research
 tag_ko: 연구
 author: 에디터 @yhk
-summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 이 연구는 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 한 틀에서 본다. 먼저 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나눈다. 다음으로 2025~2026년의 시장, 공연장, 소득, 관객, 지원 현황을 정리하고, 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 이어서 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악 등 최근 쟁점이 이 구조를 어떻게 바꾸는지 따진다. 결과를 보면 공연 시장은 커졌지만 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로(보도 인용) 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능은 이어받은 곳을 찾지 못했다. 이에 라이브 클럽 센서스, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 다만 조사 수치는 보도에서 인용했고 영상 시청이 공연 관람으로 이어졌는지 보여 주는 자료는 찾지 못했다.
+summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 이 연구는 한 틀에서 본다. 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나누고, 2025~2026년의 시장과 공연장, 소득, 관객, 지원 현황 위에서 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악이 이 구조를 어떻게 바꾸는지도 따진다. 공연 시장은 커졌는데 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로(보도 인용) 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능의 후계는 찾지 못했다. 라이브 클럽 센서스, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 영상 시청이 공연 관람으로 이어졌는지는 자료가 없어 가리지 못했다.
 summary_en: In autumn 2026 a live club suspension and inspections, an AI-made song at No. 1 on a chart, and the third anniversary of Onstage's closing arrived together. This study looks in one frame at which stretch of the route by which indie music reaches its audience is empty. Drawing on ecology and platformization research, it first divides distribution into four stages: discovery, vetting, live show and record. It then sets out the 2025-2026 situation in the market, venues, income, audiences and support, and compares the five jobs Onstage held in one place with overseas session channels. Next it weighs how recent issues, including the legal status of live clubs, session channels, streaming settlement, short video and AI music, change this structure. The live market grew, yet the share seeing indie shows fell from 27.5% in 2022 to 15.4% in 2024 (as reported in the press), and money gathers at the live show while exposure gathers in video, with few devices joining the two. The jobs passed to several hands, but this study found no one who has taken over a person picking one act a week and presenting it. The study therefore proposes a live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video, and a rebuilt window for discovery. Survey figures were cited from press reports, and no data were found on whether watching video led to attending shows.
 tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
 date: 2026-12-12
@@ -152,11 +152,11 @@ date: 2026-12-12
 
 마포구의 질의는 미등록 라이브 클럽이 공연법상 공연장에 해당하는지, 법령 개정 전의 행정처리 기준, 과태료 부과와 감경 기준, 공연장 등록 매뉴얼 개선, 안전관리와 지자체의 책임 범위를 묻는 내용이다. 구는 제도 개선 논의 중이라는 이유로 위반 판단이나 과태료 부과를 미룰 수 없다는 입장이다. 법적 정의와 시설 기준, 영업 허용 범위는 아직 정해지지 않았다(데일리연합 2026.11.20).
 
-공연장의 수와 영업 상태를 보여 주는 전국 통계는 확인하지 못했다. 가장 가까운 숫자는 과거 보도다. 한국공연장협회 자료를 인용한 보도에 따르면 2021년 서울 마포구의 라이브 클럽 80여 곳 가운데 10여 곳이 폐업을 결정했고 50곳 이상이 약 1년간 운영을 멈추었다(뉴스저널리즘 2025.2.27). 코로나19 때인 2020년에 홍대에서만 416건의 공연이 취소되었고 팔지 못한 티켓만 약 20억 원이었다는 협회 집계도 있다(코리아중앙데일리 2021.1.26). 2026년 6월에는 홍대의 공연장 클럽온에어가 건물 사정으로 7월부터 무기한 휴지에 들어간다고 밝혔다(코리아헤럴드 2026.6.12).
+공연장의 수와 영업 상태에 가장 가까운 숫자는 과거 보도뿐이다. 한국공연장협회 자료를 인용한 보도에 따르면 2021년 서울 마포구의 라이브 클럽 80여 곳 가운데 10여 곳이 폐업을 결정했고 50곳 이상이 약 1년간 운영을 멈추었다(뉴스저널리즘 2025.2.27). 코로나19 때인 2020년에 홍대에서만 416건의 공연이 취소되었고 팔지 못한 티켓만 약 20억 원이었다는 협회 집계도 있다(코리아중앙데일리 2021.1.26). 2026년 6월에는 홍대의 공연장 클럽온에어가 건물 사정으로 7월부터 무기한 휴지에 들어간다고 밝혔다(코리아헤럴드 2026.6.12).
 
 ### 3. 뮤지션의 소득
 
-2024 예술인 실태조사는 전국 예술인 5,059명을 대상으로 했고 기준 연도는 2023년이다. 예술 활동으로 번 수입이 연 1,200만 원, 곧 월 100만 원 미만인 예술인이 75.7%였다. 예술 활동 수입이 없다는 응답은 31%였다. 평균 연 수입은 1,055만 원이다(뉴시스 2025.3.6). 대중음악만 따로 뽑은 수치는 확인하지 못했다. 조사의 대상은 예술인 전체이고 인디 뮤지션만 따로 묻지 않았다.
+2024 예술인 실태조사는 전국 예술인 5,059명을 대상으로 했고 기준 연도는 2023년이다. 예술 활동으로 번 수입이 연 1,200만 원, 곧 월 100만 원 미만인 예술인이 75.7%였다. 예술 활동 수입이 없다는 응답은 31%였다. 평균 연 수입은 1,055만 원이다(뉴시스 2025.3.6). 조사의 대상은 예술인 전체여서 대중음악이나 인디 뮤지션은 따로 묻지 않았다.
 
 <figure class="chart" id="fig2">
 <figcaption><b>그림 2</b> 예술인의 예술 활동 수입 분포 (%)</figcaption>
@@ -226,7 +226,7 @@ date: 2026-12-12
 
 ### 6. 확인하지 못한 현황
 
-현황을 정리하며 가장 먼저 드러난 것은 빈칸이다. 전국과 홍대의 라이브 클럽 수, 연도별 개업과 폐업 건수, 소규모 공연장의 평균 대관료와 티켓 가격, 인디 공연만의 매출과 관객 수는 공개 통계에서 찾지 못했다. KOPIS는 공연 건수와 판매액을 장르별로 집계하지만 인디나 소규모 공연장을 따로 구분한 값은 확인하지 못했다. 영국은 2017년에 센서스를 실시해 공연장 수와 위협 요인, 뮤지션의 수입 구조를 숫자로 내놓았다(Behr et al. 2019). 한국에서는 법적 지위 논쟁이 격해지는 지금까지도 논쟁의 대상이 되는 공연장이 몇 곳인지 알 수 없다. 이 빈칸은 제안의 한 축이 된다.
+현황을 정리하며 가장 먼저 드러난 것은 빈칸이다. 전국과 홍대의 라이브 클럽 수, 연도별 개업과 폐업 건수, 소규모 공연장의 평균 대관료와 티켓 가격, 인디 공연만의 매출과 관객 수는 공개 통계에서 찾지 못했다. KOPIS는 공연 건수와 판매액을 장르별로 집계하지만 인디나 소규모 공연장은 구분하지 않는다. 영국은 2017년에 센서스를 실시해 공연장 수와 위협 요인, 뮤지션의 수입 구조를 숫자로 내놓았다(Behr et al. 2019). 한국에서는 법적 지위 논쟁이 격해지는 지금까지도 논쟁의 대상이 되는 공연장이 몇 곳인지 알 수 없다. 이 빈칸은 제안의 한 축이 된다.
 
 ## Ⅴ. 온스테이지
 
@@ -259,7 +259,7 @@ date: 2026-12-12
 <p class="src">자료: 아시아경제 영문판(2020.9.29), 뉴시스(2023.10.13). 2023년 값은 "2700여 편"이다. 막대 길이는 3,000편을 끝으로 한다.</p>
 </figure>
 
-매주 한 편이면 3년에 150편 남짓이다. 실제 증가분은 그 일곱 배가 넘는다. 종료 보도는 기획 프로젝트 영상도 함께 보관한다고 적었다. 정규 회차 밖의 영상이 많았다는 뜻이다. 구성비는 확인하지 못했다. 2020년 보도에 따르면 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 강아솔, 백예린, 박문치다. 국악, 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
+매주 한 편이면 3년에 150편 남짓이다. 실제 증가분은 그 일곱 배가 넘는다. 종료 보도는 기획 프로젝트 영상도 함께 보관한다고 적었다. 정규 회차 밖의 영상이 많았다는 뜻이다. 2020년 보도에 따르면 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 강아솔, 백예린, 박문치다. 국악, 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
 
 ### 3. 맡았던 기능
 
@@ -300,7 +300,7 @@ date: 2026-12-12
 
 ### 2. 영상의 효과
 
-세션 영상이 아티스트에게 도움이 되는지를 본 자료는 적다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다. 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다. 이 자료는 업계 분석이며 학술 문헌은 아니다.
+세션 영상이 아티스트에게 도움이 되는지를 다룬 학술 논문은 이번 조사에서 찾지 못했다. 타이데스크를 다룬 연구도 취향 체계를 분석한 석사논문 한 편 정도였다(뉴멕시코대 2019). 그래서 이 장은 비교의 참고로만 쓴다. 효과를 본 자료도 업계 분석에 그친다. 차트메트릭은 2019년 알앤비 아티스트의 영상 공개 전후 일주일을 비교했다. 컬러스 아티스트 10명 중 9명이 스포티파이 팔로어가 늘었고 평균 3.5% 늘었다. 타이니 데스크는 13명 가운데 4명만 뚜렷한 변화가 있었다. 표본이 작고 같은 시기의 투어나 홍보를 따로 가릴 수 없어 일반화하기 어렵다. 이 자료는 업계 분석이며 학술 문헌은 아니다.
 
 ### 3. 해외 사례에서 읽을 점
 
@@ -343,7 +343,7 @@ date: 2026-12-12
 
 대안으로 이용자 중심 정산이 논의된다. 각 이용자의 구독료를 그 이용자가 들은 곡에만 나누는 방식이다. 같은 기사는 디저가 2023년에 도입했고 국내에서도 2020년에 한 플랫폼이 시도했다고 적는다. 업계 전반으로 퍼지지는 않았다.
 
-이 쟁점은 인디 뮤지션의 소득 구조와 이어진다. 영국 연구에서 전문 뮤지션의 연간 수입 가운데 녹음은 3%에 그쳤다(Behr et al. 2019). 한국에서도 스트리밍이 수입의 중심이 되기 어렵다면 공연이 더 중요해진다. 다만 한국의 수입 구성 자료가 없어 이 추정은 확인하지 못했다.
+이 쟁점은 인디 뮤지션의 소득 구조와 이어진다. 영국 연구에서 전문 뮤지션의 연간 수입 가운데 녹음은 3%에 그쳤다(Behr et al. 2019). 한국에서도 스트리밍이 수입의 중심이 되기 어렵다면 공연이 더 중요해진다. 다만 한국에는 수입 구성 자료가 없어 추정에 그친다.
 
 ### 4. 숏폼과 알고리즘 발견
 
@@ -355,13 +355,13 @@ date: 2026-12-12
 
 2026년 11월 13일 멜론 톱100에서 작곡과 노래를 인공지능이 맡은 곡이 1위에 올랐다. 가사는 제작팀이 썼고 곡은 2주 넘게 1위를 지켰다(경향신문 2026.11.29). 같은 보도에 따르면 디토뮤직이 9월에 112개국 독립 뮤지션 5,039명에게 물은 조사에서 47%가 제작에 인공지능을 쓴다고 답했고, 타이달은 12월 9일부터 완전한 인공지능 생성곡의 신규 등록을 막기로 했다. 한국대중음악산업협회는 11월 24일 표시와 공정한 정산 기준을 요구했다(경향신문 2026.11.29). 이 수치들은 이 한 건의 보도에 의존하며 원 조사와 대조하지 못했다.
 
-정산이 비례배분이라면 대량 업로드와 재생 부풀리기는 사람이 만든 곡의 몫을 줄일 수 있다(경향신문 2026.11.29). 인디 뮤지션에게는 두 가지 영향이 겹친다. 도구를 쓰는 쪽이기도 하고 몫을 잃을 수 있는 쪽이기도 하다. 인디 뮤지션이 받는 직접적인 영향을 분석한 자료는 찾지 못했다.
+정산이 비례배분이라면 대량 업로드와 재생 부풀리기는 사람이 만든 곡의 몫을 줄일 수 있다(경향신문 2026.11.29). 인디 뮤지션에게는 두 가지 영향이 겹친다. 도구를 쓰는 쪽이기도 하고 몫을 잃을 수 있는 쪽이기도 하다.
 
 이 쟁점이 현장 공연의 가치를 높일 수 있다는 가설이 있다. 곡의 출처가 모호해질수록 사람이 앞에서 연주하는 공연이 확인 가능한 경험으로 남기 때문이다. 홀트(2010)가 말한 라이브의 경제적 중심성과도 맞닿는다. 그러나 이는 가설이고 이번 조사에서 뒷받침하는 자료는 없다.
 
 ### 6. 팬 플랫폼과 페스티벌
 
-팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다(MTN 2026.4.6 등). 인디 뮤지션의 입점 조건과 수수료, 인디 팀의 이용 규모는 확인하지 못했다. 팬과 직접 만나는 수익 경로가 대형 기획사에 집중되어 있을 가능성이 있으나 증거는 없다.
+팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다(MTN 2026.4.6 등). 인디 뮤지션의 입점 조건과 이용 규모는 알려진 바 없다. 팬과 직접 만나는 수익 경로가 대형 기획사에 집중되어 있을 가능성이 있으나 증거는 없다.
 
 페스티벌은 가격 정보가 확인되었다. 예매 안내 기준으로 대형 페스티벌의 1일권은 10만 원대 초중반이었다. 한 페스티벌은 개최 열흘 전에 취소되었다. 라인업의 쏠림이나 인디 팀의 출연료를 다룬 분석은 찾지 못했다. 이 두 쟁점은 후속 조사가 필요하다.
 
@@ -628,11 +628,11 @@ In the second half of 2026 this structure blew up. Table 2 sets out the public r
 
 Mapo's inquiry asks whether unregistered live clubs count as performance venues under the Performance Act, how to handle cases before the law changes, the criteria for imposing and reducing fines, improvement of the venue registration manual, and the scope of safety management and local-government responsibility. The district holds that it cannot postpone judging violations or imposing fines on the ground that the system is under discussion. The legal definition, facility standards and permitted scope of business are still undecided (Daily Yeonhap 2026.11.20).
 
-No national statistics on the number and operating status of venues could be confirmed. The nearest figures are older reports. Citing Korea Performing Arts Venue Association data, a report said that in 2021 about 10 of more than 80 live clubs in Seoul's Mapo District decided to close and more than 50 stopped operating for about a year (News Journalism 2025.2.27). The association also counted 416 canceled shows in Hongdae alone in 2020, during Covid-19, with about 2 billion won of unsold tickets (Korea JoongAng Daily 2021.1.26). In June 2026 the Hongdae venue Club On-Air announced an indefinite hiatus from July because of the building's circumstances (Korea Herald 2026.6.12).
+The nearest figures on venue numbers and operating status are older reports. Citing Korea Performing Arts Venue Association data, a report said that in 2021 about 10 of more than 80 live clubs in Seoul's Mapo District decided to close and more than 50 stopped operating for about a year (News Journalism 2025.2.27). The association also counted 416 canceled shows in Hongdae alone in 2020, during Covid-19, with about 2 billion won of unsold tickets (Korea JoongAng Daily 2021.1.26). In June 2026 the Hongdae venue Club On-Air announced an indefinite hiatus from July because of the building's circumstances (Korea Herald 2026.6.12).
 
 ### 3. Musicians' income
 
-The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the reference year. Of these, 75.7% earned less than 12 million won a year, or 1 million won a month, from artistic work, and 31% reported no income from it. Mean annual income was 10.55 million won (Newsis 2025.3.6). A figure for popular music alone could not be confirmed. The survey covers artists in general and did not ask about indie musicians separately.
+The 2024 Artists Survey covered 5,059 artists nationwide, with 2023 as the reference year. Of these, 75.7% earned less than 12 million won a year, or 1 million won a month, from artistic work, and 31% reported no income from it. Mean annual income was 10.55 million won (Newsis 2025.3.6). The survey covers artists in general and did not ask about popular music or indie musicians separately.
 
 <figure class="chart" id="fig2">
 <figcaption><b>Figure 2</b> Distribution of artists' income from artistic work (%)</figcaption>
@@ -735,7 +735,7 @@ At its tenth anniversary in 2020 Onstage had introduced more than 540 acts with 
 <p class="src">Source: Asia Economy English edition (2020.9.29), Newsis (2023.10.13). The 2023 value is "over 2,700". Bar length ends at 3,000 videos.</p>
 </figure>
 
-One video a week would be a little over 150 in three years. The actual increase is more than seven times that. The closing report said project videos were archived with the rest, which means many videos fell outside the regular episodes. The proportion could not be confirmed. According to a 2020 report, the video with Leenalchi and the Ambiguous Dance Company passed 4.08 million views. The representative guests named in the closing report were Leenalchi, Jambinai, Hyukoh, Jannabi, Se So Neon, Beenzino, Kang Asol, Baek Yerin and Park Moonchi. Gugak, blues, world music and hip-hop were gathered in one program.
+One video a week would be a little over 150 in three years. The actual increase is more than seven times that. The closing report said project videos were archived with the rest, which means many videos fell outside the regular episodes. According to a 2020 report, the video with Leenalchi and the Ambiguous Dance Company passed 4.08 million views. The representative guests named in the closing report were Leenalchi, Jambinai, Hyukoh, Jannabi, Se So Neon, Beenzino, Kang Asol, Baek Yerin and Park Moonchi. Gugak, blues, world music and hip-hop were gathered in one program.
 
 ### 3. Functions it held
 
@@ -776,7 +776,7 @@ Tiny Desk began in 2008 at South by Southwest, when NPR staff, frustrated that a
 
 ### 2. The effect of video
 
-Little data exists on whether session video helps the artist. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change. The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
+No academic paper on whether session video helps the artist turned up in this survey; the only Tiny Desk study found was a master's thesis on its taste system (University of New Mexico 2019). This chapter is therefore used only as a reference for comparison, and the effect data below are industry analysis. Chartmetric compared the week before and after video release for R&B artists in 2019. Nine of ten COLORS artists gained Spotify followers, by 3.5% on average. For Tiny Desk, only four of 13 showed a clear change. The sample is small and concurrent tours or promotion cannot be separated, so it is hard to generalize. This is industry analysis, not academic literature.
 
 ### 3. What to read from overseas cases
 
@@ -831,7 +831,7 @@ There are limits. The names at the top of the chart seem to be acts with long ca
 
 On November 13, 2026 a song whose composition and singing were done by artificial intelligence took No. 1 on Melon's Top 100. The production team wrote the lyrics, and the song held No. 1 for more than two weeks (Kyunghyang Shinmun 2026.11.29). The same report says that in a September survey by Ditto Music of 5,039 independent musicians in 112 countries, 47% said they use AI in production, and that Tidal would block new registration of fully AI-generated songs from December 9. The Korea Popular Music Industry Association demanded labeling and fair settlement standards on November 24 (Kyunghyang Shinmun 2026.11.29). These figures rest on that single report and were not checked against the original surveys.
 
-If settlement is pro rata, mass uploads and inflated plays can reduce the share of songs made by people (Kyunghyang Shinmun 2026.11.29). Two effects overlap for indie musicians: they are both users of the tools and possible losers of share. No material analyzing the direct effect on indie musicians was found.
+If settlement is pro rata, mass uploads and inflated plays can reduce the share of songs made by people (Kyunghyang Shinmun 2026.11.29). Two effects overlap for indie musicians: they are both users of the tools and possible losers of share.
 
 There is a hypothesis that this issue could raise the value of live performance. As the source of a song grows vague, a person playing in front of you remains a verifiable experience. This also fits the economic centrality of live music Holt (2010) described. But it is a hypothesis, and this survey found no data to support it.
 
