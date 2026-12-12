@@ -27,7 +27,7 @@ date: 2026-12-12
 
 > [질문] 판이 커졌다는 말과 지역 시장이 꺾였다는 말은 어떻게 같은 해에 함께 참일 수 있는가?
 
-### 1. 문제 제기
+### 1. 판이 커진 해에 지역 시장은 줄었다
 
 2026년 가을에 문화예술 시장을 말하는 숫자 세 개가 가까운 시기에 나왔다. 예술경영지원센터는 2월에 낸 보고서에서 2025년 공연 티켓 판매액이 1조 7,326억 원으로 전년보다 18.8% 늘었다고 집계했다.[^1] 문화체육관광부(이하 문체부)와 예술경영지원센터가 낸 2026 미술시장조사는 2025년 미술시장을 6,382억 원으로 보았다. 전년보다 3.8% 커졌지만 2022년의 8,066억 원에는 20.9% 못 미친다.[^2] 11월 초에 보도된 2026년 3분기 공연시장 분석은 전국 판매액이 전년 같은 분기보다 7.5% 줄었고 수도권 밖은 약 36.7% 줄었다고 전했다.[^3]
 
@@ -43,24 +43,9 @@ date: 2026-12-12
 
 ### 3. 방법과 자료
 
-방법은 공개된 원자료와 정부 조사를 읽고 지표마다 정의와 한계를 적는 문헌 연구다. 중심 자료는 예술경영지원센터가 공연예술통합전산망(KOPIS)의 전산 발권 데이터 201개 연계기관분을 분석해 낸 『2025년 공연시장 티켓판매 현황 분석 보고서』이다.[^1] 지역별과 장르별 값은 모두 이 보고서의 표에서 가져왔다. 데이터는 2026년 2월 2일에 추출되었고 공연일자 기준이다. 미술, 영화, 독서, 관람, 예술인 소득, 예산 확정치는 해당 기관이 낸 보고서와 보도자료를 기준으로 삼았고, 후원, 공연단체, 콘텐츠 산업, 예산 정부안은 보도로 알려진 값을 썼다. 표 1은 숫자마다 기준 자료가 무엇인지 보여 준다.
+방법은 공개된 원자료와 정부 조사를 읽고 지표마다 정의와 한계를 적는 문헌 연구다. 중심 자료는 예술경영지원센터가 공연예술통합전산망(KOPIS)의 전산 발권 데이터 201개 연계기관분을 분석해 낸 『2025년 공연시장 티켓판매 현황 분석 보고서』이다.[^1] 지역별과 장르별 값은 모두 이 보고서의 표에서 가져왔다. 데이터는 2026년 2월 2일에 추출되었고 공연일자 기준이다. 미술, 영화, 독서, 관람, 예술인 소득, 예산 확정치는 해당 기관이 낸 보고서와 보도자료를 기준으로 삼았고, 후원, 공연단체, 콘텐츠 산업, 예산 정부안은 보도로 알려진 값을 썼다.
 
-<p class="tcap" id="tab1"><b>표 1</b> 자료와 확인 수준</p>
-
-| 영역 | 자료 | 기준 | 기준 자료 성격 |
-|---|---|---|---|
-| 공연 연간 | 예술경영지원센터, 2025년 공연시장 티켓판매 현황 분석 보고서 | 2025.1~12, 공연일자 기준 | 기관 보고서 |
-| 공연 2026 | 예술경영지원센터 상반기·3분기 보고서 | 2026 상반기, 3분기 | 보도 |
-| 미술 | 문체부·예술경영지원센터, 2026 미술시장조사(보고서 183쪽) | 2025년 거래 | 기관 보고서 |
-| 미술 경매 | 한국미술시가감정협회·아트프라이스 연말 결산 | 2025년 8개 경매사 | 보도 |
-| 관람 | 문체부·한국문화관광연구원, 2025년 국민문화예술활동조사 | 2025년 | 기관 보도자료 |
-| 독서 | 문체부, 2025년 국민 독서실태 조사 | 2025.9.1~11.5 조사 | 기관 보도자료 |
-| 영화 | 영화진흥위원회, 2025년 한국 영화산업 결산 | 2025년 | 기관 보고서 |
-| 콘텐츠 산업 | 한국콘텐츠진흥원, 2025년 4분기 및 연간 동향 보고서 | 2025년 | 보도 |
-| 예술인 | 문체부, 2024 예술인 실태조사 | 2023년 소득 | 기관 보도자료 |
-| 공연단체 | 문체부·예술경영지원센터, 2025 공연예술 실태조사 | 2024년 | 보도 |
-| 후원 | 한국메세나협회, 2025년 기업의 문화예술 지원 현황 조사 | 2025년 | 보도 |
-| 예산 | 문체부 2027년도 예산 확정 보도자료(정부안은 보도 인용) | 2026.12.3 | 기관 보도자료 |
+자료마다 기준이 다르다. 미술은 문체부와 예술경영지원센터의 『2026 미술시장조사』(2025년 거래, 183쪽)를, 영화는 영화진흥위원회의 『2025년 한국 영화산업 결산』을 기준으로 삼았다. 관람은 문체부와 한국문화관광연구원의 2025년 국민문화예술활동조사, 독서는 문체부의 2025년 국민 독서실태 조사(2025년 9월 1일~11월 5일 조사), 예술인 소득은 문체부의 2024 예술인 실태조사(2023년 소득)의 보도자료를 읽었다. 예산은 문체부가 2026년 12월 3일에 낸 2027년도 예산 확정 보도자료이고 정부안은 보도를 인용했다. 2026년 상반기와 3분기 공연 값, 한국콘텐츠진흥원의 콘텐츠 산업 동향, 한국미술시가감정협회와 아트프라이스의 경매 결산, 2025 공연예술 실태조사, 한국메세나협회의 기업 지원 조사는 보도로 알려진 값이다.
 
 서로 다른 기관이 정의를 달리해 낸 숫자이므로 합산하지 않는다. 한 해의 증감을 나란히 세우는 데까지만 쓴다. 광주 인구와 같은 보조 수치는 해당 지방정부와 행정안전부 발표를 인용했다.
 
@@ -100,11 +85,11 @@ date: 2026-12-12
 
 > [질문] 2025년 공연 판매액 18.8% 증가는 무엇이 만들었고, 2026년에는 왜 방향이 두 번 바뀌었는가?
 
-### 1. 규모와 성장
+### 1. 판매액 1조 7,326억 원은 예매수와 단가가 함께 올렸다
 
-2025년 한국 공연 시장은 23,608건의 공연이 136,579회 열리고 2,478만 매가 예매되어 1조 7,326억 원의 티켓 판매액이 생겼다. 표 2는 2021년 이후의 흐름이다. 2022년부터 2025년까지 판매액은 연평균 19.0% 늘었다(필자 계산). 2021년 4,000억 원에서 4.3배가 되었다.
+2025년 한국 공연 시장은 23,608건의 공연이 136,579회 열리고 2,478만 매가 예매되어 1조 7,326억 원의 티켓 판매액이 생겼다. 표 1은 2021년 이후의 흐름이다. 2022년부터 2025년까지 판매액은 연평균 19.0% 늘었다(필자 계산). 2021년 4,000억 원에서 4.3배가 되었다.
 
-<p class="tcap" id="tab2"><b>표 2</b> 공연 시장 5개년 (2021~2025)</p>
+<p class="tcap" id="tab1"><b>표 1</b> 공연 시장 5개년 (2021~2025)</p>
 
 | 연도 | 공연 건수 | 티켓 예매수(만 매) | 티켓 판매액(억 원) | 1매당 평균(원) |
 |---|---|---|---|---|
@@ -130,11 +115,11 @@ date: 2026-12-12
 
 달력으로 보면 판매액은 12월에 2,301억 원으로 연간의 13.3%가 몰리고, 가장 낮은 2월은 865억 원이다. 연말에 몰리는 구조는 2024년과 같았다. 공급은 11월에 이미 늘기 시작해 12월에 건수와 회차가 모두 최고였다.
 
-### 2. 장르별 구성
+### 2. 대중예술이 판매액의 59.9%를 만든다
 
-표 3은 장르별로 판매액과 단가를 비교한다. 대중음악이 9,817억 원으로 전체의 56.7%이고 뮤지컬이 4,989억 원이다. 둘을 합치면 85.4%다. 대중음악, 서커스·마술, 대중무용을 묶은 대중예술은 공연 건수의 23.7%, 회차의 13.2%이지만 판매액의 59.9%를 차지한다. 회차당 판매액을 계산하면 대중예술이 약 5,770만 원, 나머지 장르가 약 590만 원으로 9.8배 차이가 난다(필자 계산).
+표 2는 장르별로 판매액과 단가를 비교한다. 대중음악이 9,817억 원으로 전체의 56.7%이고 뮤지컬이 4,989억 원이다. 둘을 합치면 85.4%다. 대중음악, 서커스·마술, 대중무용을 묶은 대중예술은 공연 건수의 23.7%, 회차의 13.2%이지만 판매액의 59.9%를 차지한다. 회차당 판매액을 계산하면 대중예술이 약 5,770만 원, 나머지 장르가 약 590만 원으로 9.8배 차이가 난다(필자 계산).
 
-<p class="tcap" id="tab3"><b>표 3</b> 2025년 장르별 티켓 판매</p>
+<p class="tcap" id="tab2"><b>표 2</b> 2025년 장르별 티켓 판매</p>
 
 | 장르 | 판매액(억 원) | 전년 대비 | 예매수(만 매) | 1매당 평균(원) | 유료 예매 비율 |
 |---|---|---|---|---|---|
@@ -149,9 +134,9 @@ date: 2026-12-12
 
 장르마다 공급과 수요의 모양이 다르다. 연극은 공연 건수가 19.0% 늘었는데 예매수는 4.6%, 판매액은 5.7% 늘어 공급이 수요를 앞질렀다. 클래식은 예매수가 1.2% 늘었고 판매액이 17.2% 줄었으며 1매당 평균이 18.2% 내렸다. 예술경영지원센터는 무료나 저가 공연의 비중이 높아졌기 때문이라고 해석한다. 국악도 예매수가 8.3% 늘고 판매액이 3.8% 줄었다. 뮤지컬은 건수가 13.9% 늘고 판매액이 7.2% 늘어 1매당 평균이 1.6% 내렸다.
 
-비용병의 관점으로 보면 단가가 2만 원대에 머무는 클래식과 연극, 1만 원 안팎인 국악은 인건비 상승을 입장료로 옮기기 어려운 구조에 있다. 부족분은 공공 지원이나 대관 수입, 단원의 다른 일이 메워야 한다. 이 부분은 제작비 자료로 확인한 것이 아니라 이론에서 끌어온 해석이다. 장르별 제작비 자료는 이 연구에 없다.
+비용병의 관점으로 보면 단가가 2만 원대에 머무는 클래식과 연극, 1만 원 안팎인 국악은 인건비 상승을 입장료로 옮기기 어려운 구조에 있다. 부족분은 공공 지원이나 대관 수입, 단원의 다른 일이 메워야 한다. 이 부분은 이론에서 끌어온 해석이고 장르별 제작비 자료는 이 연구에 없다.
 
-### 3. 단가와 쏠림
+### 3. 단가가 오르고 상위 공연에 몰린다
 
 평균 단가의 상승은 모든 장르에서 같지 않다. 해외 공연자의 내한 공연은 건수가 24.4% 줄었는데 예매수가 37.8%, 판매액이 106.4% 늘어 2,762억 원이 되었다. 한 번 열릴 때 파는 표가 늘고 값도 높다는 뜻이다. 판매액 1위는 고양종합운동장 주경기장(43,000석)에서 열린 콜드플레이 내한 공연이었다.[^1]
 
@@ -182,9 +167,9 @@ date: 2026-12-12
 
 2026년 상반기 판매액은 약 8,095억 원으로 전년 동기보다 8.9% 늘어 5년 연속 성장이었다. 평균 단가는 70,963원이다. 연극 판매액이 759억 원으로 105.0% 늘어 두 배가 된 것이 눈에 띈다. 1,000~5,000석 규모의 대형 연극 작품이 이끌었다고 보도되었다. 상위 10개 공연의 점유율은 21.2%로 전년 상반기보다 4.0%포인트 낮아졌다. 수도권의 판매액 비중은 81.0%로 4.4%포인트 낮아졌고 부산 +147.9%, 대전 +70.2%, 광주 +52.4%, 강원 +50.6%로 지역 증가율이 컸다.[^17]
 
-3분기에는 방향이 뒤집혔다. 전국 판매액은 약 4,274억 원으로 7.5% 줄었고 예매수도 약 625만 매로 4.6% 줄었다. 수도권의 판매액 비중은 83.8%로 7.5%포인트 올랐다.[^3][^18] 표 4는 세 시점을 모았다.
+3분기에는 방향이 뒤집혔다. 전국 판매액은 약 4,274억 원으로 7.5% 줄었고 예매수도 약 625만 매로 4.6% 줄었다. 수도권의 판매액 비중은 83.8%로 7.5%포인트 올랐다.[^3][^18] 표 3은 세 시점을 모았다.
 
-<p class="tcap" id="tab4"><b>표 4</b> 2025년과 2026년의 방향</p>
+<p class="tcap" id="tab3"><b>표 3</b> 2025년과 2026년의 방향</p>
 
 | 시점 | 판매액 | 전년 동기 대비 | 수도권 판매 비중 |
 |---|---|---|---|
@@ -206,7 +191,7 @@ date: 2026-12-12
 
 > [질문] 수도권의 판매액 비중이 인구 비중보다 이만큼 높은 격차는 어디서 생기는가?
 
-### 1. 공급과 수요의 간격
+### 1. 표는 공연보다 더 한곳에서 팔린다
 
 수도권(서울, 경기, 인천)의 인구는 2025년 말 2,608만 명으로 전국 5,111만 명의 51.0%다.[^19] 공연 시장에서 수도권의 몫은 지표마다 다르다. 공연 건수는 63.1%, 회차는 76.8%, 예매수는 76.4%, 판매액은 82.7%다. 그림 3은 인구에서 판매액까지 몫이 올라가는 모양을 보여 준다.
 
@@ -228,13 +213,13 @@ date: 2026-12-12
 
 수도권 안에서도 이동이 있다. 서울의 판매액 비중은 65.1%에서 60.6%로 내려갔다. 대신 경기가 8.7%에서 14.5%로, 인천이 5.2%에서 7.6%로 올랐다. 경기 판매액은 1,279억 원에서 2,513억 원으로 96.5% 늘었고 인천은 761억 원에서 1,310억 원으로 72.1% 늘었다. 상위 20개 가운데 콜드플레이, 블랙핑크, 오아시스가 모두 고양종합운동장 주경기장에서 열렸다. 문체부는 경기와 인천의 증가를 공연 인프라 확충과 대형 공연 증가의 결과로 설명했다.[^21] 서울이 내준 4.5%포인트보다 경기와 인천이 더 늘어(8.2%포인트) 수도권 밖의 몫은 21.0%에서 17.3%로 줄었다.
 
-### 2. 비수도권의 거점
+### 2. 비수도권에서는 부산과 대구가 앞선다
 
 비수도권 판매액은 부산이 1,017억 원으로 가장 크고 대구 566억 원, 광주 284억 원, 대전 266억 원, 경남 156억 원이 뒤를 잇는다. 공연 건수는 대구가 1,422건, 부산이 1,381건으로 비슷한데 판매액은 부산이 1.8배다. 1매당 평균을 계산하면 부산이 약 78,500원, 대구가 약 55,000원이다. 예술경영지원센터는 판매액이 큰 지역일수록 단가가 높은 공연이 많았다고 풀이한다.
 
 광주는 예매수가 45만 611매로 경남(44만 4,090매)과 비슷하지만 판매액은 약 127억 원 많다. 반대 방향도 있다. 강원은 예매수가 10.1%, 판매액이 49.6% 줄었다. 예매수보다 판매액이 크게 줄었다는 것은 같은 관객이 더 싼 공연을 본 변화라고 보고서는 읽는다.
 
-### 3. 수도권 비중의 5년
+### 3. 수도권 비중은 3년 연속 올랐다
 
 그림 4는 수도권의 판매액 비중을 5년으로 늘려 보여 준다. 2021년 79.9%에서 2022년 76.3%로 내려갔다가 2023년 77.5%, 2024년 79.1%, 2025년 82.7%로 3년 연속 올랐다(필자 계산). 2022년이 바닥이었고 이후 3년 동안 대형 공연이 수도권에 몰리면서 비중이 올랐다고 읽을 수 있다. 이 해석은 필자의 것이다. 2022년의 바닥이 어떤 공연에서 나왔는지는 이 보고서 표에 나와 있지 않다.
 
@@ -270,11 +255,11 @@ date: 2026-12-12
 
 > [질문] 전국 판매액의 1.64%를 가진 광주는 어떤 구성으로 움직이고, 전남은 무엇이 다른가?
 
-### 1. 규모
+### 1. 광주는 전국 판매액의 1.64%다
 
 광주의 2025년 공연 티켓 판매액은 283억 7,250만 원이다. 전국 판매액의 1.64%다. 같은 해 광주의 공연 건수는 560건으로 전국의 2.4%, 회차는 2,111회로 1.5%다. 광주 인구는 2025년 5월에 약 139만 명으로 내려왔고[^24] 2025년 말 전국 주민등록 인구는 5,111만 명이므로 인구 비중은 2.7% 안팎이다. 시점이 달라 근사값이지만, 공급은 인구에 가깝고 판매액은 그보다 낮다. 1인당 판매액으로 환산하면 광주가 약 20,400원, 전국이 약 33,900원으로 광주는 전국의 60% 수준이다(필자 계산).
 
-<p class="tcap" id="tab5"><b>표 5</b> 광주와 전남의 공연 시장</p>
+<p class="tcap" id="tab4"><b>표 4</b> 광주와 전남의 공연 시장</p>
 
 | 구분 | 연도 | 공연 건수 | 회차 | 예매수 | 판매액(억 원) | 1매당 평균(원) |
 |---|---|---|---|---|---|---|
@@ -300,7 +285,7 @@ date: 2026-12-12
 
 광주의 판매액은 2023년 165억 원에서 2024년 300억 원으로 한 해에 82% 늘었고 2025년에 5.6% 줄었다. 2023년과 비교하면 2년 새 72% 커졌다. 같은 기간 전국 판매액은 36.5% 늘었다. 전남은 판매액이 62억 원으로 전국의 0.36%이고 예매수는 1.03%다. 1매당 평균이 약 24,400원으로 전국 평균의 35% 수준이어서 무료나 저가 공연의 비중이 큰 시장으로 보인다. 이 해석은 단가에서 끌어낸 추정이다. 광주와 전남을 합치면 2025년 판매액은 전국의 2.0%다.
 
-### 2. 구성
+### 2. 광주 판매액의 70.8%는 대중음악이다
 
 광주 판매액의 구성은 대중음악 쪽으로 기울어 있다. 그림 6은 2025년 장르별 판매액이다. 대중음악이 200억 9,267만 원으로 70.8%, 뮤지컬이 48억 8,315만 원으로 17.2%다. 전국에서 대중음악이 56.7%를 차지하는 것과 비교하면 광주는 14%포인트 더 높다. 나머지 장르를 모두 합쳐도 약 12%다.
 
@@ -341,7 +326,7 @@ date: 2026-12-12
 
 > [질문] 6,382억 원으로 돌아선 미술 시장은 어디가 끌었고, 시장의 중간은 어떻게 되었는가?
 
-### 1. 국내 시장
+### 1. 6,382억 원, 2년 연속 감소 뒤의 반등
 
 2026 미술시장조사는 2025년 국내 미술시장을 6,382억 원으로 집계했다. 전년의 6,151억 원보다 3.8% 늘었다. 2022년 8,066억 원, 2023년 6,928억 원, 2024년 6,151억 원으로 2년 연속 줄었다가 돌아선 해다. 2022년 정점과 비교하면 아직 20.9% 낮다.[^2]
 
@@ -356,9 +341,9 @@ date: 2026-12-12
 <p class="src">자료: 문체부·예술경영지원센터, 2026 미술시장조사, 13년간 거래 규모 추이.[^2] 막대 길이는 1조 원을 끝으로 한다.</p>
 </figure>
 
-구성에는 한 줄로 읽히지 않는 면이 있다. 표 6에서 경매는 1,449억 원으로 20.3% 늘었고 화랑은 3,680억 원으로 6.1% 늘었다. 아트페어의 현장 판매액은 2,035억 원으로 6.4% 줄었다. 공공 기관(건축물 미술작품, 미술은행, 미술관)의 구입은 다른 영역과 겹치는 부분을 뺀 값이 1,370억 원이고 10.1% 줄었다. 영역별 판매액은 서로 겹쳐 더하면 전체보다 커진다. 중복을 뺀 전체 6,382억 원에서 공공 구입을 빼면 민간 유통은 5,012억 원이며, 2024년의 4,627억 원에서 8.3% 늘었다(필자 계산). 공공 구입의 감소가 전체 증가율을 3.8%로 낮춘 것이다.[^2][^25]
+구성에는 한 줄로 읽히지 않는 면이 있다. 표 5에서 경매는 1,449억 원으로 20.3% 늘었고 화랑은 3,680억 원으로 6.1% 늘었다. 아트페어의 현장 판매액은 2,035억 원으로 6.4% 줄었다. 공공 기관(건축물 미술작품, 미술은행, 미술관)의 구입은 다른 영역과 겹치는 부분을 뺀 값이 1,370억 원이고 10.1% 줄었다. 영역별 판매액은 서로 겹쳐 더하면 전체보다 커진다. 중복을 뺀 전체 6,382억 원에서 공공 구입을 빼면 민간 유통은 5,012억 원이며, 2024년의 4,627억 원에서 8.3% 늘었다(필자 계산). 공공 구입의 감소가 전체 증가율을 3.8%로 낮춘 것이다.[^2][^25]
 
-<p class="tcap" id="tab6"><b>표 6</b> 2025년 국내 미술시장의 구성</p>
+<p class="tcap" id="tab5"><b>표 5</b> 2025년 국내 미술시장의 구성</p>
 
 | 구분 | 거래액(억 원) | 전년 대비 | 작품 수 | 작품 수 증감 |
 |---|---|---|---|---|
@@ -373,7 +358,7 @@ date: 2026-12-12
 
 작품 수는 3.1% 줄었고 금액은 3.8% 늘었으므로 작품당 평균 거래액이 약 1,502만 원으로 7.1% 올랐다. 경매에서는 작품당 평균이 약 913만 원에서 1,262만 원으로 38% 올랐다. 팔린 작품 수가 줄고 금액이 늘었다면 비싼 작품이 거래를 끌었다는 뜻이다. 작품 수가 많은 쪽은 중저가이므로 거래의 허리가 가늘어졌다고 읽을 수 있다. 이 해석은 필자의 것이다.
 
-### 2. 경매와 아트페어
+### 2. 경매가 끌고 아트페어는 줄었다
 
 경매 쪽 다른 집계도 같은 방향이다. 한국미술시가감정협회와 아트프라이스는 국내 8개 경매사의 순수미술 낙찰총액을 약 1,405억 원으로 집계해 전년 1,151억 원보다 22.1% 늘었다고 12월 29일 발표했다. 낙찰률은 53.4%로 3년 가운데 가장 높았으나 출품작은 약 4,600점 줄어 18,339점이었다. 연간 최고 낙찰가는 샤갈의 '꽃다발' 94억 원으로 국내 경매 사상 최고가였고 해외 작가가 3년 만에 연간 1위를 차지했다.[^26] 이 1,405억 원은 조사의 경매 1,449억 원과 대상 범위가 달라 숫자가 같지 않다.
 
@@ -385,7 +370,7 @@ date: 2026-12-12
 
 광주비엔날레는 2026년 9월 5일에 개막해 11월 15일까지 열린다.[^29] 이 행사가 지역 화랑의 판매로 이어진다는 자료는 없다. 광주를 포함한 지역별 화랑 수와 거래액은 이 연구에 없다.
 
-### 3. 해외와 견주기
+### 3. 해외 시장에서도 비싼 쪽이 끌었다
 
 아트 바젤(스위스에서 열리는 국제 미술 장터)과 스위스 은행 UBS가 낸 2026년 세계 미술시장 보고서는 2025년 세계 판매액을 596억 달러로 추산했고 전년보다 4% 늘었다고 했다. 화랑이 348억 달러(+2%), 공개 경매가 207억 달러(+9%)다. 국가별로는 미국이 260억 달러로 44%, 영국이 105억 달러로 18%, 중국이 85억 달러로 14%다. 가격대별로는 1,000만 달러 이상이 30%, 100만 달러 이상이 21% 늘었고 5만 달러 미만은 2% 줄었다. 온라인 판매는 92억 달러로 2019년 이후 가장 낮았다.[^30]
 
@@ -401,7 +386,7 @@ date: 2026-12-12
 
 > [질문] 공연 판매액이 늘어난 해에 관람률, 독서율, 극장 매출은 왜 함께 줄었는가?
 
-### 1. 관람률
+### 1. 관람률이 60.2%로 2.8%포인트 내렸다
 
 문체부와 한국문화관광연구원이 12월 26일 낸 2025년 국민문화예술활동조사에서 문화예술행사 직접 관람률은 60.2%로 전년보다 2.8%포인트 내렸다. 연간 관람 횟수는 2.4회로 0.2회 줄었다. 영화 관람률이 50.6%로 6.4%포인트 내려 전체를 끌어내렸고 대중음악·연예는 15%, 미술은 7.7%로 2.1%포인트 올랐으며 뮤지컬은 5.8%였다.[^32] 인터넷 등으로 보는 간접 관람률은 72.0%로 0.4%포인트 올랐다.
 
@@ -418,13 +403,13 @@ date: 2026-12-12
 
 이 숫자를 공연 판매액과 같이 놓으면 어긋나 보인다. 판매액은 18.8% 늘었는데 뮤지컬 관람률은 전년의 6.4%에서 5.8%로 내려갔다(전년 값은 2024년 조사 보도에서 가져왔다). 관람률은 한 해에 한 번이라도 본 사람의 비율이어서 관람 횟수와 지출액은 담지 않는다. 판매액이 늘고 관람 인구의 비율이 줄었다면 같은 사람이 더 비싼 표를 샀거나 관람이 소수의 팬층에 모였을 가능성이 있다. 이 추정은 서로 다른 두 자료를 이어 붙인 것이다. KOPIS에는 구매자 수가 없어서 한 사람이 몇 장을 샀는지 확인할 수 없다. 미술도 관람률은 2.1%포인트 올랐는데 시장의 거래 작품 수는 3.1% 줄어 두 숫자가 따로 움직였다.
 
-### 2. 영화
+### 2. 극장 매출이 12.4% 줄었다
 
 영화진흥위원회의 결산 보고서에 따르면 2025년 극장 매출은 1조 470억 원으로 12.4% 줄었고 관객은 1억 609만 명으로 13.8% 줄었다. 한국영화는 매출이 4,191억 원으로 39.4%, 관객이 4,358만 명으로 39.0% 줄었다. 한국영화 점유율은 매출 기준 40.0%, 관객 기준 41.1%로 각각 17.8%포인트, 17.0%포인트 내려갔다. 코로나 시기를 빼면 한국영화 매출은 2009년 이후, 관객은 2005년 이후 가장 낮다. 외국 영화는 매출이 6,279억 원으로 24.7% 늘었다.[^6]
 
 극장 수는 547곳으로 23곳 줄고 스크린은 3,154개로 142개 줄었다. 특별관 스크린은 1,232개로 80개 늘었고 3D·IMAX(입체 상영과 초대형 화면 상영) 같은 특수상영 매출은 1,110억 원으로 46.3% 늘었다. 영화 전체가 12.4% 줄어드는 동안 특별한 관람 환경에 돈을 내는 영화만 늘었다. 총매출을 관객으로 나누면 한 장 약 9,870원이다(필자 계산). 공연에서 단가가 오르고 쏠림이 커진 방향과 닮았다. TV VOD(주문형 영상) 매출은 1,381억 원으로 18.7% 줄어 3년 연속 감소했다. 영화 시장이 OTT(인터넷으로 영상을 보내 주는 서비스)로 옮겨 갔다고 단정할 자료는 결산 보고서에 없다.
 
-### 3. 독서
+### 3. 성인 독서율이 38.5%로 내려갔다
 
 문체부의 2025년 국민 독서실태 조사에서 성인의 연간 종합독서율은 종이책, 전자책, 오디오북을 합쳐 38.5%로 2023년보다 4.5%포인트 내려 43.0%에서 38.5%가 되었고, 평균 독서량은 2.4권으로 1.5권 줄었다. 20대만 75.3%로 0.8%포인트 올랐다. 20대의 전자책 독서율은 59.4%로 종이책 45.1%를 넘는다. 소득 수준에 따라 차이도 컸다. 월소득 200만 원 미만의 독서율은 13.4%, 500만 원 이상은 56.1%다. 독서를 방해하는 이유로 성인의 24.3%가 책 이외의 다른 매체와 콘텐츠를 꼽았다.[^7]
 
@@ -434,16 +419,16 @@ date: 2026-12-12
 
 한국콘텐츠진흥원의 2025년 연간 동향 보고서는 콘텐츠산업 전체 매출을 161조 4,839억 원으로 집계했다. 전년보다 2.6% 늘었고 수출은 149억 5,820만 달러로 5.9% 늘었다. 부문별로는 음악 매출이 15.8%, 지식정보가 7.8%, 만화가 7.4%, 애니메이션이 6.8% 늘었고 광고는 1.7%, 방송은 1.3%, 출판은 1.2% 줄었다. 음악 수출은 32.4% 늘었다. 보고서는 음악의 성장을 주요 기획사의 매출 확대와 공연 시장의 회복에서 찾았다. 2025년 4분기에 생성형 AI를 도입한 콘텐츠 기업은 32.1%였고 게임이 70.0%, 애니메이션이 51.6%였다.[^34]
 
-표 7은 이 장까지의 숫자를 한 장에 모은다. 정의가 다른 숫자라 비교의 단위는 증감 방향뿐이다.
+표 6은 이 장까지의 숫자를 한 장에 모은다. 정의가 다른 숫자라 비교의 단위는 증감 방향뿐이다.
 
-<p class="tcap" id="tab7"><b>표 7</b> 2025년 부문별 증감 방향</p>
+<p class="tcap" id="tab6"><b>표 6</b> 2025년 부문별 증감 방향</p>
 
 | 부문 | 지표 | 2025년 값 | 전년 대비 |
 |---|---|---|---|
 | 공연 | 티켓 판매액 | 1조 7,326억 원 | +18.8% |
-| 음악 | 음악산업 매출 | 금액 미확인 | +15.8% |
+| 음악 | 음악산업 매출 | 보도에 금액 없음 | +15.8% |
 | 미술 | 미술시장 규모 | 6,382억 원 | +3.8% |
-| 출판 | 콘텐츠산업 출판 매출 | 금액 미확인 | -1.2% |
+| 출판 | 콘텐츠산업 출판 매출 | 보도에 금액 없음 | -1.2% |
 | 출판 | 72개 출판사 매출 | 4조 8,530억 원 | -1.3% |
 | 영화 | 극장 매출 | 1조 470억 원 | -12.4% |
 | 영화 | 한국영화 매출 | 4,191억 원 | -39.4% |
@@ -457,7 +442,7 @@ date: 2026-12-12
 
 > [질문] 커진 시장의 몫은 예술인의 소득과 기업 후원에 닿는가?
 
-### 1. 예술인의 소득
+### 1. 예술인의 창작 소득은 연 1,055만 원이다
 
 2024년 예술인 실태조사는 문체부와 한국문화관광연구원이 2025년 3월 6일 발표했고 소득의 기준 연도는 2023년이다. 예술인 한 사람이 예술 창작 활동으로 번 평균 연소득은 1,055만 원으로 3년 전의 695만 원보다 360만 원 늘었다. 예술인 가구의 평균 총소득은 4,590만 원으로 국민 가구소득 평균 6,762만 원보다 약 2,200만 원 적다. 예술 창작 활동 개인 소득이 연 1,200만 원 미만인 예술인은 75.7%이고, 소득이 없는 예술인은 31.0%였다.[^35]
 
@@ -481,23 +466,25 @@ date: 2026-12-12
 
 이 숫자는 멩제르와 애빙이 설명한 구조와 같은 모양이다. 두 자료는 연도가 달라 직접 비교할 수 없다. 예술인 소득은 2023년, 판매액 증가는 2025년이다. 그래도 판매액의 56.7%가 대중음악이고 이 장르의 매출은 소수의 대형 공연에 몰려 있다는 사실을 고려하면, 시장이 커진 몫이 예술인 평균 소득에 닿는 경로가 좁다고 추정할 수 있다. 2016년 소득 기준의 오래된 보도지만 국세청 자료로 본 상위 1%의 수입 점유가 배우 47.3%, 가수 52.0%였다는 기록도 같은 방향이다.[^36] 현재 값을 확인한 자료는 아니다.
 
-### 2. 공연단체와 공연장의 수입
+### 2. 공연장과 단체는 대관과 공연 외 사업에서 번다
 
 2025년 공연예술 실태조사는 2024년 공연예술 시장 규모를 1조 5,259억 원으로 보았다. 2023년의 1조 4,223억 원보다 7.3% 컸다. 공연장 가동률은 51.5%로 3.0%포인트 내려갔다. 조사 대상 공연장과 단체의 수입 구성은 티켓 판매 43.8%, 작품 판매와 출연료 21.6%, 공연장 대관 17.9%, 공연 외 사업 7.7%, 기타 수입 4.9%, 기타 공연 사업 4.1%다.[^37] 이 조사의 시장 규모와 KOPIS의 판매액은 정의가 달라 같은 해에도 값이 다르다.
 
 변화의 방향이 눈에 띈다. 티켓 판매 수입은 3.2% 늘었는데 대관 수입은 35.4%, 공연 외 사업 수입은 50.0% 늘었고 작품 판매와 출연료는 3.5%, 기타 공연 사업은 27.2% 줄었다. 공연장과 단체가 공연이 아닌 쪽에서 버는 수입이 빠르게 커지고 있다. 이 조사는 온라인으로 2025년 8월 11일부터 10월 2일까지 진행되었고 표본오차는 공연장 ±6.0%포인트, 단체 ±3.5%포인트다. 공연장과 단체의 규모별 차이는 보도에 없다.
 
-### 3. 기업 후원
+한국문화관광연구원이 예술기업 24명을 면담하고 65개 사를 설문한 연구는 이 수입 구조의 바탕을 보여 준다.[^38] 응답한 예술기업은 대부분 직원이 10명 미만이고, 연구진은 코로나19 이후 현장 관객이 이전 수준으로 회복되지 못한 데다 인구 감소로 수도권 밖의 공연 수요가 줄고 있다고 적는다. 표본이 작아 전체 공연단체로 일반화할 수는 없다. 그래도 티켓 밖의 수입이 빠르게 커지는 현상이 작은 단체가 관객만으로 버티기 어려운 구조와 맞물려 있다는 해석에 근거를 준다.
+
+### 3. 기업의 미술·전시 지원이 27.7% 줄었다
 
 한국메세나협회의 2025년 기업 문화예술 지원 현황 조사에서 매출 상위 500대 기업과 기업 출연 재단 등 737곳의 지원 총액은 1,968억 7,900만 원으로 7.4% 줄었다. 3년 만의 감소다.[^31] 이 장의 후원 수치는 협회 발표를 전한 보도에서 가져왔다. 후원에 참여한 기업은 728곳으로 24% 늘고 지원 건수는 2,392건으로 28.5% 늘었다. 총액이 줄고 건수가 늘었으므로 건당 규모가 작아졌다. 2024년 건수를 증가율에서 거슬러 계산하면 건당 지원액은 약 1억 1,400만 원에서 약 8,200만 원으로 내려갔다(필자 계산).
 
 분야별로는 공연장과 미술관 같은 인프라가 1,106억 원으로 7.9%, 미술·전시가 27.7%, 교육이 9.8%, 클래식이 4.8% 줄었다. 창작 뮤지컬이 85.2%, 연극이 27%, 영상·미디어가 20.2%, 비주류·다원예술이 11% 늘었으나 이 네 분야는 각각 총액의 4%에 못 미쳐 전체 흐름을 바꾸지 못했다. 기업의 35.2%는 K컬처(한국 대중문화) 산업의 성장이 지원 예산을 늘렸다고 답했다.[^31]
 
-### 4. 2027년 예산
+### 4. 2027년 예산은 9조 6,307억 원으로 확정되었다
 
-문체부 2027년 예산은 12월 3일 9조 6,307억 원으로 확정되었다. 9월의 정부안 9조 6,345억 원보다 38억 원 적고, 2026년 본예산 7조 8,555억 원보다 1조 7,752억 원(22.6%) 늘었다. 정부안 기준으로 정부 총지출 증가율 12.8%의 약 두 배였다.[^5] 문체부 예산이 9조 원을 넘기는 첫 해다. 문화·예술 부문은 3조 8,012억 원으로 42.6% 늘었고 정부안의 3조 8,545억 원(44.6%)보다 533억 원 적다.[^4] 표 8은 이 가운데 시장과 일하는 사람에게 닿는 항목이다.
+문체부 2027년 예산은 12월 3일 9조 6,307억 원으로 확정되었다. 9월의 정부안 9조 6,345억 원보다 38억 원 적고, 2026년 본예산 7조 8,555억 원보다 1조 7,752억 원(22.6%) 늘었다. 정부안 기준으로 정부 총지출 증가율 12.8%의 약 두 배였다.[^5] 문체부 예산이 9조 원을 넘기는 첫 해다. 문화·예술 부문은 3조 8,012억 원으로 42.6% 늘었고 정부안의 3조 8,545억 원(44.6%)보다 533억 원 적다.[^4] 표 7은 이 가운데 시장과 일하는 사람에게 닿는 항목이다.
 
-<p class="tcap" id="tab8"><b>표 8</b> 문화체육관광부 2027년 예산의 주요 항목</p>
+<p class="tcap" id="tab7"><b>표 7</b> 문화체육관광부 2027년 예산의 주요 항목</p>
 
 | 항목 | 2026년 | 2027년 정부안(9월) | 2027년 확정(12월) |
 |---|---|---|---|
@@ -539,11 +526,11 @@ date: 2026-12-12
 
 ### 4. 측정의 공백
 
-미국은 예술과 문화 활동의 경제 규모를 국내총생산의 4.2%, 1조 1,700억 달러(2023년)로 집계했고 실질 기준 6.6% 성장했다고 밝혀 왔다.[^38] 위성계정은 문화 산업의 규모를 국민계정 바깥에서 따로 모으는 통계다. 그러나 미국 상무부 경제분석국이 2026년 2월에 이 위성계정을 정기 생산하지 않겠다고 발표했다.[^38] 연방 의회가 근거 법을 만들어 두지 않아 정부 재량으로 중단할 수 있었다는 설명이다. 영국 정부는 3월 26일자로 갱신된 답변서에서 아트 카운슬 잉글랜드를 다룬 독립 검토의 권고를 모두 받아들이겠다고 하고, 지역 의사결정 구조를 개선하며 기금 주기를 최대 5년으로 하겠다고 밝혔다.[^39]
+미국은 예술과 문화 활동의 경제 규모를 국내총생산의 4.2%, 1조 1,700억 달러(2023년)로 집계했고 실질 기준 6.6% 성장했다고 밝혀 왔다.[^39] 위성계정은 문화 산업의 규모를 국민계정 바깥에서 따로 모으는 통계다. 그러나 미국 상무부 경제분석국이 2026년 2월에 이 위성계정을 정기 생산하지 않겠다고 발표했다.[^39] 연방 의회가 근거 법을 만들어 두지 않아 정부 재량으로 중단할 수 있었다는 설명이다. 영국 정부는 3월 26일자로 갱신된 답변서에서 아트 카운슬 잉글랜드를 다룬 독립 검토의 권고를 모두 받아들이겠다고 하고, 지역 의사결정 구조를 개선하며 기금 주기를 최대 5년으로 하겠다고 밝혔다.[^40]
 
 한국의 공연 통계는 「공연법」 제4조가 공연 정보 제공을 의무로 해서 2019년 6월 이후 비교적 정확하다.[^1] 미술은 문체부의 시장조사가, 극장은 영화진흥위원회가, 독서는 문체부의 별도 조사가 따로 낸다. 같은 해에 이 영역들을 한 표에 놓으려면 필자가 이 연구에서 한 것처럼 보도와 보고서를 일일이 모아야 한다. 정의가 다른 통계들을 이어 보는 한 곳의 편람이 없다는 점은 이 연구의 한계이기도 하다.
 
-지역 단위로 내려가면 공백은 더 크다. 한국문화관광연구원이 2022년에 조사한 결과 지방자치단체 가운데 문화통계를 생산하고 관리하는 곳은 45.9%였고, 문화통계 전담 인력을 둔 기관은 15.7%였다.[^40] 지역문화현황통계를 빼면 지역 단위의 공식 문화통계가 따로 없어서 지역 사이의 비교도 어렵다고 연구진은 진단한다. 광주와 전남을 통합 단위로 읽어야 하는 이후의 상황에서 이 공백은 더 눈에 띌 것이다.
+지역 단위로 내려가면 공백은 더 크다. 한국문화관광연구원이 2022년에 조사한 결과 지방자치단체 가운데 문화통계를 생산하고 관리하는 곳은 45.9%였고, 문화통계 전담 인력을 둔 기관은 15.7%였다.[^41] 지역문화현황통계를 빼면 지역 단위의 공식 문화통계가 따로 없어서 지역 사이의 비교도 어렵다고 연구진은 진단한다. 광주와 전남을 통합 단위로 읽어야 하는 이후의 상황에서 이 공백은 더 눈에 띌 것이다.
 
 쟁점을 짚어 보면 예산의 방향이 시장 구조와 맞물리는 지점이 보인다. 다음 장은 지금까지의 숫자를 모아 시장을 하나의 그림으로 읽고 제안을 낸다.
 
@@ -555,7 +542,7 @@ date: 2026-12-12
 
 공연, 미술, 영화에서 같은 모양이 보인다. 공연에서는 1만 석 이상 공연장이 건수의 0.7%로 판매액의 30.7%를 만들고 1~300석 공연장은 회차의 58.7%로 판매액의 5.2%를 만든다. 미술에서는 경매 작품 수가 13.0% 줄었는데 금액이 20.3% 늘었고, 세계 시장에서 1,000만 달러 이상 판매가 30% 늘 때 5만 달러 미만은 2% 줄었다. 영화에서는 전체 매출이 12.4% 줄 때 특별관 매출이 46.3% 늘었다. 값이 높고 경험이 크고 규모가 큰 쪽이 자라고 값이 낮고 규모가 작은 쪽은 제자리거나 줄었다.
 
-이것은 로젠이 말한 승자 쏠림의 한국 판이라고 부를 만하다. 필자는 한국 문화예술 시장이 하나의 시장이 아니라 두 개로 갈라진 구조라고 해석한다. 하나는 초대형 공연장과 경매와 특별관이 있는 시장이고, 하나는 소극장과 중저가 작품과 일반 상영관이 있는 시장이다. 앞의 시장에서 성장률은 대중음악 29.0%, 1만 석 이상 공연장 41.2%, 경매 20.3%, 특별관 46.3%로 모두 두 자릿수다. 이 해석은 필자의 것이다. 두 시장을 가르는 경계가 어디인지, 사람들이 두 시장을 어떻게 오가는지는 이 자료로 알 수 없다.
+이것은 로젠이 말한 승자 쏠림의 한국 판이라고 부를 만하다. 필자는 한국 문화예술 시장을 두 개로 갈라진 구조로 읽는다. 하나는 초대형 공연장과 경매와 특별관이 있는 시장이고, 하나는 소극장과 중저가 작품과 일반 상영관이 있는 시장이다. 앞의 시장에서 성장률은 대중음악 29.0%, 1만 석 이상 공연장 41.2%, 경매 20.3%, 특별관 46.3%로 모두 두 자릿수다. 이 해석은 필자의 것이다. 두 시장을 가르는 경계가 어디인지, 사람들이 두 시장을 어떻게 오가는지는 이 자료로 알 수 없다.
 
 ### 2. 읽을 때 조심할 것
 
@@ -650,9 +637,10 @@ date: 2026-12-12
 35. 문화체육관광부. 「예술인 활동 3년 전보다 소득과 계약체결률 모두 증가」(2024 예술인 실태조사 결과 보도자료). 2025.3.6. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21689
 36. 경향신문. 「소수가 소득 독점하는 연예계 '슈퍼스타경제학' 갈수록 심화」. 2017.10.17.
 37. 아시아경제. "Performing Arts Market Size Reaches 1.5259 Trillion Won in 2024, Up 7.3% from 2023"(2025 공연예술 실태조사 보도). 2025.12.29. https://view.asiae.co.kr/en/article/2025122911094705401
-38. 미국 주예술기관협의회(NASAA) Pam Breaux. *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
-39. HM Government(영국 정부). "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
-40. 장훈·노영순. 『지역 문화통계체계 구축방안 연구』. 한국문화관광연구원 정책연구 2022-03. 2022. https://www.kcti.re.kr
+38. 한국문화관광연구원. 『예술의 가치와 영향 2: 예술기업을 중심으로』. 정책연구 2024-06. 2024. https://www.kcti.re.kr
+39. 미국 주예술기관협의회(NASAA) Pam Breaux. *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
+40. HM Government(영국 정부). "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
+41. 장훈·노영순. 『지역 문화통계체계 구축방안 연구』. 한국문화관광연구원 정책연구 2022-03. 2022. https://www.kcti.re.kr
 
 === en
 <p class="kw"><span>Keywords</span> arts market, ticket sales, capital-area concentration, Gwangju and Jeonnam, art market, attendance, artists' income, cost disease, demand subsidy</p>
@@ -661,7 +649,7 @@ date: 2026-12-12
 
 > [Question] How can 'the market grew' and 'the regional market fell' both be true in the same year?
 
-### 1. The problem
+### 1. The market grew in a year when the regional market shrank
 
 Three numbers about Korea's arts market arrived within weeks of each other in the autumn of 2026. In its annual report, published in February, the Korea Arts Management Service (KAMS) counted 1.7326 trillion won in performing-arts ticket sales for 2025, up 18.8%.[^1] The Ministry of Culture, Sports and Tourism (MCST) and KAMS released the 2026 Art Market Survey, which put the domestic art market in 2025 at 638.2 billion won. That is 3.8% above the year before and still 20.9% below the 806.6 billion won of 2022.[^2] In early November, coverage of the third-quarter performing-arts report said national ticket sales were 7.5% lower than a year earlier, and sales outside the capital area about 36.7% lower.[^3]
 
@@ -677,22 +665,7 @@ The study answers three questions. First, in 2025 and 2026, what changes in comp
 
 The method is a documentary review of published primary data and government surveys, with the definition and limits of every indicator written down. The core source is KAMS's *2025 Performing Arts Market Ticket Sales Report*, based on electronic ticketing data from 201 linked institutions in the Korea Performing Arts Box Office Information System (KOPIS).[^1] Every regional and genre figure for performance comes from the tables of this report. The data were extracted on February 2, 2026, and are organised by performance date. For art, film, reading, attendance, artists' income and the settled budget, the agency's own report or press release is the basis. For corporate support, performing-arts organisations, the content industry and the budget proposal, the figures are those reported in the press. Table 1 shows the basis for each figure.
 
-<p class="tcap" id="tab1"><b>Table 1</b> Sources and level of verification</p>
-
-| Area | Source | Basis | Basis type |
-|---|---|---|---|
-| Performance, annual | KAMS, 2025 Performing Arts Market Ticket Sales Report | Jan–Dec 2025, by performance date | Agency report |
-| Performance, 2026 | KAMS first-half and third-quarter reports | H1 and Q3 2026 | Press |
-| Art | MCST and KAMS, 2026 Art Market Survey (183-page report) | Transactions in 2025 | Agency report |
-| Art auctions | Korea Art Appraisal Association and Art Price, year-end review | Eight auction houses, 2025 | Press |
-| Attendance | MCST and Korea Culture and Tourism Institute, 2025 National Survey of Arts and Cultural Activities | 2025 | Agency press release |
-| Reading | MCST, 2025 National Reading Survey | Fieldwork Sep 1–Nov 5, 2025 | Agency press release |
-| Film | Korean Film Council, 2025 Korean Film Industry Review | 2025 | Agency report |
-| Content industry | Korea Creative Content Agency, 2025 Q4 and annual trend report | 2025 | Press |
-| Artists | MCST, 2024 Survey of Artists | Income in 2023 | Agency press release |
-| Performing-arts organisations | MCST and KAMS, 2025 Performing Arts Survey | 2024 | Press |
-| Corporate support | Korea Mecenat Association, 2025 survey | 2025 | Press |
-| Budget | MCST press release on the settled 2027 budget (the proposal is cited from the press) | 2026.12.3 | Agency press release |
+The sources differ in kind. For art the basis is the 2026 Art Market Survey of the MCST and KAMS (2025 transactions, 183 pages), and for film the Korean Film Council's 2025 Korean Film Industry Review. Attendance comes from the press release on the 2025 National Survey of Arts and Cultural Activities by the MCST and the Korea Culture and Tourism Institute, reading from the MCST's 2025 National Reading Survey (fieldwork from September 1 to November 5, 2025), and artists' income from the press release on the MCST's 2024 Survey of Artists (income in 2023). The budget is the MCST press release of December 3, 2026 on the settled 2027 budget, with the government proposal cited from the press. The performance figures for the first half and third quarter of 2026, the content-industry trend of the Korea Creative Content Agency, the year-end auction review of the Korea Art Appraisal Association and Art Price, the 2025 Performing Arts Survey and the Korea Mecenat Association's survey of corporate support are figures known from press reports.
 
 Because different agencies define their numbers differently, the figures are not added together. They are lined up only to compare the direction of change in a given year. Where this study calculates a value itself, such as a population share or a price decomposition, the formula is given in the text and marked as the author's calculation.
 
@@ -728,11 +701,11 @@ With that frame in hand, the first thing to check is the size of the whole marke
 
 > [Question] What produced the 18.8% rise in 2025 performance sales, and why did the direction change twice in 2026?
 
-### 1. Scale and growth
+### 1. Sales of 1.7326 trillion won came from more tickets and higher prices
 
-In 2025 there were 23,608 productions and 136,579 performances, 24.78 million tickets booked and 1.7326 trillion won in ticket sales. Table 2 shows the path since 2021. From 2022 to 2025 sales grew by 19.0% a year on average (author's calculation), and the 2025 total is 4.3 times that of 2021, when it was 400 billion won.
+In 2025 there were 23,608 productions and 136,579 performances, 24.78 million tickets booked and 1.7326 trillion won in ticket sales. Table 1 shows the path since 2021. From 2022 to 2025 sales grew by 19.0% a year on average (author's calculation), and the 2025 total is 4.3 times that of 2021, when it was 400 billion won.
 
-<p class="tcap" id="tab2"><b>Table 2</b> The performance market, 2021–2025</p>
+<p class="tcap" id="tab1"><b>Table 1</b> The performance market, 2021–2025</p>
 
 | Year | Productions | Tickets booked (10,000) | Ticket sales (100 million won) | Average per ticket (won) |
 |---|---|---|---|---|
@@ -758,11 +731,11 @@ The 273.8 billion won added in 2025 came from a 10.8% rise in tickets booked and
 
 By month, December alone brought 230.1 billion won, 13.3% of the year, and February, the lowest, 86.5 billion. The year-end peak was the same in 2024. Supply began to rise in November, and December had the most productions and performances.
 
-### 2. Genres
+### 2. Popular entertainment makes 59.9% of sales
 
-Table 3 compares sales and price by genre. Popular music made 981.7 billion won, 56.7% of the total, and musicals 498.9 billion. Together they hold 85.4%. Popular entertainment, which groups popular music, circus and magic, and popular dance, was 23.7% of productions and 13.2% of performances yet 59.9% of sales. Sales per performance come to about 57.7 million won for popular entertainment and about 5.9 million for everything else, a gap of 9.8 times (author's calculation).
+Table 2 compares sales and price by genre. Popular music made 981.7 billion won, 56.7% of the total, and musicals 498.9 billion. Together they hold 85.4%. Popular entertainment, which groups popular music, circus and magic, and popular dance, was 23.7% of productions and 13.2% of performances yet 59.9% of sales. Sales per performance come to about 57.7 million won for popular entertainment and about 5.9 million for everything else, a gap of 9.8 times (author's calculation).
 
-<p class="tcap" id="tab3"><b>Table 3</b> Ticket sales by genre, 2025</p>
+<p class="tcap" id="tab2"><b>Table 2</b> Ticket sales by genre, 2025</p>
 
 | Genre | Sales (100 million won) | Change | Tickets (10,000) | Average per ticket (won) | Paid share of bookings |
 |---|---|---|---|---|---|
@@ -779,7 +752,7 @@ Supply and demand take a different shape in each genre. Theatre had 19.0% more p
 
 Through the lens of cost disease, classical music and theatre, with prices in the mid-20,000s of won, and traditional music at around 10,000, sit where rising labour costs are hard to pass on to ticket prices. Public support, rental income or the players' other work has to cover the gap. This is an interpretation drawn from theory, and the study has no production-cost data for these genres.
 
-### 3. Price and concentration
+### 3. Prices rise and sales gather in the top productions
 
 The rise in price is not even across genres. Concerts and shows by foreign artists fell 24.4% in number but grew 37.8% in tickets and 106.4% in sales, to 276.2 billion won. Each event sold more tickets at higher prices. The top seller of the year was Coldplay at the Goyang Stadium main ground (43,000 seats).[^1]
 
@@ -808,9 +781,9 @@ These figures fit Rosen's superstar structure. The bigger the hall, the more peo
 
 In the first half of 2026 ticket sales were about 809.5 billion won, up 8.9% on the same period, the fifth straight year of growth. The average price was 70,963 won. Theatre sales more than doubled to 75.9 billion won, up 105.0%, led by large productions of 1,000 to 5,000 seats. The top ten productions' share was 21.2%, 4.0 points lower than a year before. The capital area's share of sales fell 4.4 points to 81.0%, with growth of 147.9% in Busan, 70.2% in Daejeon, 52.4% in Gwangju and 50.6% in Gangwon [^17]
 
-In the third quarter the direction reversed. National sales were about 427.4 billion won, down 7.5%, and about 6.25 million tickets were booked, down 4.6%. The capital area's share of sales rose 7.5 points to 83.8% [^3][^18]. Table 4 gathers the three points in time.
+In the third quarter the direction reversed. National sales were about 427.4 billion won, down 7.5%, and about 6.25 million tickets were booked, down 4.6%. The capital area's share of sales rose 7.5 points to 83.8% [^3][^18]. Table 3 gathers the three points in time.
 
-<p class="tcap" id="tab4"><b>Table 4</b> The direction of 2025 and 2026</p>
+<p class="tcap" id="tab3"><b>Table 3</b> The direction of 2025 and 2026</p>
 
 | Period | Sales | Change from a year earlier | Capital-area share of sales |
 |---|---|---|---|
@@ -828,7 +801,7 @@ If the increase gathered in large productions and popular entertainment, the pla
 
 > [Question] Where does the gap between the capital area's share of sales and its share of population come from?
 
-### 1. The gap between supply and demand
+### 1. Tickets are sold in fewer places than shows are staged
 
 The capital area (Seoul, Gyeonggi and Incheon) had 26.08 million residents at the end of 2025, 51.0% of the national 51.12 million [^19]. Its share in the performance market depends on the measure. It holds 63.1% of productions, 76.8% of performances, 76.4% of tickets booked and 82.7% of sales. Figure 3 shows the share rising from population to sales.
 
@@ -850,13 +823,13 @@ A study of local performing-arts groups by the Korea Culture and Tourism Institu
 
 There is movement inside the capital area too. Seoul's share of sales fell from 65.1% to 60.6%, while Gyeonggi rose from 8.7% to 14.5% and Incheon from 5.2% to 7.6%. Gyeonggi's sales went from 127.9 billion to 251.3 billion won, up 96.5%, and Incheon's from 76.1 billion to 131.0 billion, up 72.1%. Coldplay, Blackpink and Oasis, all among the top twenty, played the Goyang Stadium main ground. The ministry explained the Gyeonggi and Incheon gains by new performance infrastructure and more large-scale shows [^21]. Seoul gave up 4.5 points, Gyeonggi and Incheon gained 8.2, and the share of the rest of the country fell from 21.0% to 17.3%.
 
-### 2. Regional hubs
+### 2. Outside the capital area, Busan and Daegu lead
 
 Outside the capital area Busan is largest at 101.7 billion won, followed by Daegu with 56.6 billion, Gwangju 28.4 billion, Daejeon 26.6 billion and Gyeongnam 15.6 billion. Daegu (1,422) and Busan (1,381) had a similar number of productions, but Busan's sales are 1.8 times larger. The average per ticket is about 78,500 won in Busan and about 55,000 in Daegu. KAMS reads this as places with higher sales having more high-priced shows.
 
 Gwangju booked 450,611 tickets, close to Gyeongnam's 444,090, yet its sales are about 12.7 billion won higher. The reverse happened in Gangwon, where tickets booked fell 10.1% and sales fell 49.6%. When sales fall much faster than tickets, the report reads it as the same audience watching cheaper shows.
 
-### 3. Five years of the capital-area share
+### 3. The capital-area share has risen for three years
 
 Figure 4 extends the capital-area share of sales over five years. It was 79.9% in 2021, fell to 76.3% in 2022, and rose to 77.5%, 79.1% and 82.7% in the three years after (author's calculation). One reading is that 2022 was the floor and large shows have concentrated in the capital since. That reading is the author's, and the tables in the report do not show which shows made the 2022 floor.
 
@@ -888,11 +861,11 @@ If the capital area's share is this large, we need to know what shape the market
 
 > [Question] By what composition does Gwangju, with 1.64% of national sales, move, and how does Jeonnam differ?
 
-### 1. Scale
+### 1. Gwangju holds 1.64% of national sales
 
 Gwangju's performance ticket sales in 2025 were 28.37 billion won, 1.64% of the national total. It had 560 productions, 2.4% of the country's, and 2,111 performances, 1.5%. The city's population dropped to about 1.39 million in May 2025 [^24], and with a national registered population of 51.12 million at the end of the year, its share is around 2.7%. The dates differ, so this is an approximation, but supply sits close to the population share and sales fall below it. Per head, Gwangju's sales are about 20,400 won against about 33,900 nationally, 60% of the national figure (author's calculation).
 
-<p class="tcap" id="tab5"><b>Table 5</b> The performance market in Gwangju and Jeonnam</p>
+<p class="tcap" id="tab4"><b>Table 4</b> The performance market in Gwangju and Jeonnam</p>
 
 | Area | Year | Productions | Performances | Tickets booked | Sales (100 million won) | Average per ticket (won) |
 |---|---|---|---|---|---|---|
@@ -918,7 +891,7 @@ Gwangju's performance ticket sales in 2025 were 28.37 billion won, 1.64% of the 
 
 Gwangju's sales rose 82% in one year, from 16.5 billion won in 2023 to 30.1 billion in 2024, and fell 5.6% in 2025. Over the two years since 2023 they grew 72%, while national sales grew 36.5%. Jeonnam's sales of 6.2 billion won are 0.36% of the national total, and its tickets booked 1.03%. Its average per ticket of about 24,400 won is 35% of the national average, which suggests a large share of free or cheap shows. That is an inference from price. Gwangju and Jeonnam together make 2.0% of national sales in 2025.
 
-### 2. Composition
+### 2. Popular music is 70.8% of Gwangju's sales
 
 Gwangju's sales lean toward popular music. Figure 6 shows the 2025 genres. Popular music made 20.09 billion won, 70.8%, and musicals 4.88 billion, 17.2%. Nationally popular music is 56.7%, so Gwangju sits 14 points higher. All the other genres together make about 12%.
 
@@ -959,7 +932,7 @@ One field cannot describe a regional market in full. The next chapter takes the 
 
 > [Question] What led the art market's return to 638.2 billion won, and what happened to the middle of the market?
 
-### 1. The domestic market
+### 1. 638.2 billion won, a rebound after two years of decline
 
 The 2026 Art Market Survey counted the domestic art market in 2025 at 638.2 billion won, 3.8% above the 615.1 billion of 2024. It followed 806.6 billion in 2022, 692.8 billion in 2023 and 615.1 billion in 2024, so it is the first rise after two years of decline. It is still 20.9% below the 2022 peak.[^2]
 
@@ -974,9 +947,9 @@ The 2026 Art Market Survey counted the domestic art market in 2025 at 638.2 bill
 <p class="src">Source: MCST and KAMS, 2026 Art Market Survey, 13-year trend of transaction volume.[^2] Bar length ends at 1 trillion won.</p>
 </figure>
 
-The composition does not read in one line. In Table 6, auctions rose 20.3% to 144.9 billion won and galleries rose 6.1% to 368.0 billion won. On-site art-fair sales fell 6.4% to 203.5 billion won. Purchases by public bodies (public-building art, the Art Bank and museums) came to 137.0 billion won after removing overlaps with other channels, and fell 10.1%. Sales by channel overlap, so adding them gives more than the total. Taking public purchases from the overlap-free total of 638.2 billion won leaves private distribution at 501.2 billion won, up 8.3% from 462.7 billion won in 2024 (author's calculation). The fall in public purchases held the overall rise to 3.8%.[^2][^25]
+The composition does not read in one line. In Table 5, auctions rose 20.3% to 144.9 billion won and galleries rose 6.1% to 368.0 billion won. On-site art-fair sales fell 6.4% to 203.5 billion won. Purchases by public bodies (public-building art, the Art Bank and museums) came to 137.0 billion won after removing overlaps with other channels, and fell 10.1%. Sales by channel overlap, so adding them gives more than the total. Taking public purchases from the overlap-free total of 638.2 billion won leaves private distribution at 501.2 billion won, up 8.3% from 462.7 billion won in 2024 (author's calculation). The fall in public purchases held the overall rise to 3.8%.[^2][^25]
 
-<p class="tcap" id="tab6"><b>Table 6</b> Composition of the domestic art market, 2025</p>
+<p class="tcap" id="tab5"><b>Table 5</b> Composition of the domestic art market, 2025</p>
 
 | Channel | Sales (100 million won) | Change | Works sold | Change in works |
 |---|---|---|---|---|
@@ -991,7 +964,7 @@ Of the 203.5 billion won in art-fair sales, 199.9 billion won was sold by galler
 
 Works sold fell 3.1% while value rose 3.8%, so the average value per work rose 7.1% to about 15.02 million won. At auctions the average per work rose 38%, from about 9.13 million to 12.62 million won. If fewer works sell for more money, expensive works drove the trade, and cheaper works, which are the bulk by number, mean the middle of the market has thinned. That reading is the author's.
 
-### 2. Auctions and art fairs
+### 2. Auctions led and art fairs fell
 
 Another count of auctions points the same way. The Korea Art Appraisal Association and Art Price reported on December 29 that eight domestic auction houses sold about 140.5 billion won of fine art in 2025, up 22.1% from 115.1 billion. The sell-through rate was 53.4%, the highest of three years, but lots offered fell by about 4,600 to 18,339. The top price of the year was Chagall's *Bouquet* at 9.4 billion won, the highest ever at a Korean auction, and a foreign artist topped the annual ranking for the first time in three years [^26]. The 140.5 billion won differs from the survey's 144.9 billion for auctions because the scope is different.
 
@@ -999,7 +972,7 @@ Art-fair attendance grew. In September 2025 the international art fairs Kiaf and
 
 The Gwangju Biennale opened on September 5, 2026 and runs to November 15 [^29]. No data show that it leads to sales at local galleries. This study has no figures on the number or sales of galleries by region, Gwangju included.
 
-### 3. Comparing with the world
+### 3. The expensive end led the world market too
 
 The 2026 report by Art Basel (the Swiss art fair) and the Swiss bank UBS estimated global sales in 2025 at 59.6 billion dollars, up 4%. Dealers sold 34.8 billion (+2%) and public auctions 20.7 billion (+9%). The United States had 26.0 billion dollars, 44%, the United Kingdom 10.5 billion, 18%, and China 8.5 billion, 14%. Sales above 10 million dollars rose 30% and above 1 million rose 21%, while those below 50,000 fell 2%. Online sales were 9.2 billion dollars, the lowest since 2019 [^30].
 
@@ -1013,7 +986,7 @@ In the art market, too, money gathered in the upper trades. We then need to ask 
 
 > [Question] Why did attendance, reading and cinema revenue fall together in a year when performance sales rose?
 
-### 1. Attendance
+### 1. The attendance rate fell 2.8 points to 60.2%
 
 In the 2025 National Survey of Arts and Cultural Activities, released by the MCST and the Korea Culture and Tourism Institute on December 26, the rate of attending cultural events in person was 60.2%, down 2.8 points. Attendances per person fell by 0.2 to 2.4. Film dropped 6.4 points to 50.6% and pulled the total down. Popular music and entertainment stood at 15%, art rose 2.1 points to 7.7%, and musicals were 5.8%.[^32] Indirect viewing, through the internet and other media, rose 0.4 points to 72.0%.
 
@@ -1030,13 +1003,13 @@ In the 2025 National Survey of Arts and Cultural Activities, released by the MCS
 
 Set beside ticket sales, these figures seem to disagree. Sales rose 18.8% while the musical attendance rate went from 6.4% the year before to 5.8% (the earlier value is from press reports on the 2024 survey). The attendance rate is the share of people who went at least once in a year, so it does not capture how often they went or how much they spent. If sales rose while the share of people attending fell, the same people may have bought more expensive tickets, or attendance may have gathered in a smaller body of fans. That is an inference stitched from two sources. KOPIS has no count of buyers, so how many tickets one person bought cannot be seen. Art shows a similar split: its attendance rate rose 2.1 points while the number of works sold in the market fell 3.1%.
 
-### 2. Film
+### 2. Cinema revenue fell 12.4%
 
 According to the Korean Film Council's annual review, theatrical revenue in 2025 was 1.047 trillion won, down 12.4%, and admissions were 106.09 million, down 13.8%. Korean films earned 419.1 billion won, down 39.4%, and drew 43.58 million viewers, down 39.0%. Their share was 40.0% of revenue and 41.1% of admissions, down 17.8 and 17.0 points. Leaving the pandemic aside, Korean-film revenue is the lowest since 2009 and admissions the lowest since 2005. Foreign films rose 24.7% to 627.9 billion won.[^6]
 
 There were 547 cinemas, 23 fewer, and 3,154 screens, 142 fewer. Special-format screens rose to 1,232, and their revenue rose 46.3% to 111.0 billion won. While film as a whole fell 12.4%, only the part that sells a special viewing environment grew. Dividing revenue by admissions gives about 9,870 won a ticket (author's calculation). The direction resembles the rise in price and concentration in live performance. TV video-on-demand revenue was 138.1 billion won, down 18.7%, the third straight annual fall. The report offers nothing that would show the film market has moved to streaming.
 
-### 3. Reading
+### 3. The adult reading rate fell to 38.5%
 
 In the MCST's 2025 National Reading Survey the adult annual reading rate, counting print, e-books and audiobooks, was 38.5%, 4.5 points below 2023, from 43.0% to 38.5%, and the average number of books read fell by 1.5 to 2.4. Only those in their twenties rose, by 0.8 points to 75.3%. Their e-book reading rate, 59.4%, is above print at 45.1%. Income made a large difference: the reading rate was 13.4% for people earning under 2 million won a month and 56.1% for those earning over 5 million. Among adults, 24.3% named other media and content as an obstacle to reading.[^7]
 
@@ -1046,16 +1019,16 @@ Publishers' sales were weak as well. The 72 publishers analysed by the Korean Pu
 
 The Korea Creative Content Agency's annual trend report for 2025 put total content-industry revenue at 161.4839 trillion won, up 2.6%, and exports at 14.9582 billion dollars, up 5.9%. By sector, music revenue rose 15.8%, knowledge information 7.8%, comics 7.4% and animation 6.8%, while advertising fell 1.7%, broadcasting 1.3% and publishing 1.2%. Music exports grew 32.4%. The report traced music's growth to larger sales at the major entertainment agencies and the recovery of live performance. In the fourth quarter of 2025, 32.1% of content businesses had adopted generative AI, 70.0% in games and 51.6% in animation.[^34]
 
-Table 7 gathers the figures of this chapter and the last. Because definitions differ, the only thing compared is the direction of change.
+Table 6 gathers the figures of this chapter and the last. Because definitions differ, the only thing compared is the direction of change.
 
-<p class="tcap" id="tab7"><b>Table 7</b> Direction of change by sector, 2025</p>
+<p class="tcap" id="tab6"><b>Table 6</b> Direction of change by sector, 2025</p>
 
 | Sector | Indicator | 2025 value | Change on prior year |
 |---|---|---|---|
 | Performance | Ticket sales | 1.7326 trillion won | +18.8% |
-| Music | Music industry revenue | amount not confirmed | +15.8% |
+| Music | Music industry revenue | not reported | +15.8% |
 | Art | Art market size | 638.2 billion won | +3.8% |
-| Publishing | Content-industry publishing revenue | amount not confirmed | -1.2% |
+| Publishing | Content-industry publishing revenue | not reported | -1.2% |
 | Publishing | Sales of 72 publishers | 4.853 trillion won | -1.3% |
 | Film | Theatrical revenue | 1.047 trillion won | -12.4% |
 | Film | Korean-film revenue | 419.1 billion won | -39.4% |
@@ -1069,7 +1042,7 @@ If the number of consumers fell while sales rose, we must ask whether anything o
 
 > [Question] Does the larger share of the market reach artists' income and corporate support?
 
-### 1. Artists' income
+### 1. An artist earns 10.55 million won a year from creative work
 
 The 2024 Survey of Artists was released by the MCST and the Korea Culture and Tourism Institute on March 6, 2025, and its income year is 2023. An artist's average annual income from creative work was 10.55 million won, up 3.6 million from 6.95 million three years earlier. An artist household's average total income was 45.9 million won, about 22 million below the 67.62 million average of all households. Of artists, 75.7% earned under 12 million won a year from creative work and 31.0% earned nothing from it.[^35]
 
@@ -1093,23 +1066,25 @@ Full-time artists are 52.5%, down 2.6 points in three years, and 61.7% of them a
 
 These figures have the shape that Menger and Abbing described. The two sources cover different years and cannot be compared directly: income is for 2023, the rise in sales for 2025. Still, 56.7% of ticket sales is popular music, and revenue in that genre gathers in a few large shows, so it is reasonable to infer that the path by which the market's growth reaches an artist's average income is narrow. An older report, based on income in 2016, found that the top 1% earned 47.3% of actors' income and 52.0% of singers' from National Tax Service data [^36], which points the same way, though it is not a current value.
 
-### 2. The income of venues and organisations
+### 2. Venues and organisations earn from hire and non-performance work
 
 The 2025 Performing Arts Survey put the performing-arts market of 2024 at 1.5259 trillion won, 7.3% above 1.4223 trillion in 2023. The venue operating rate fell 3.0 points to 51.5%. Income of the surveyed venues and organisations came 43.8% from tickets, 21.6% from sales of works and appearance fees, 17.9% from venue rental, 7.7% from non-performance business, 4.9% from other income and 4.1% from other performance business [^37]. The survey's market size and the KOPIS sales have different definitions and so differ even for the same year.
 
 The direction of change stands out. Ticket income rose 3.2%, but rental income rose 35.4% and non-performance business 50.0%, while sales of works and fees fell 3.5% and other performance business fell 27.2%. Venues and organisations are earning fast-growing income from things other than performance. The survey was run online from August 11 to October 2, 2025, with sampling error of ±6.0 points for venues and ±3.5 for organisations. The press report has no breakdown by size.
 
-### 3. Corporate support
+A study by the Korea Culture and Tourism Institute, based on interviews with 24 arts entrepreneurs and a survey of 65 firms, shows the ground under this income structure.[^38] Most of the arts firms that responded have fewer than ten employees, and the authors write that live audiences have not returned to their earlier level since COVID-19 while population decline is reducing demand for performance outside the capital area. The sample is small and cannot be generalised to all performing organisations. It does support the reading that the fast growth of income from outside ticket sales is tied to a structure in which small organisations cannot live on audiences alone.
+
+### 3. Corporate support for art and exhibitions fell 27.7%
 
 In the Korea Mecenat Association's 2025 survey, 737 firms, including the 500 largest by sales and corporate foundations, gave 196.879 billion won, down 7.4%, the first fall in three years.[^31] The support figures in this chapter come from press reports of the association's announcement. The number of supporting firms rose 24% to 728 and the number of grants 28.5% to 2,392. With the total down and the count up, the average grant became smaller. Working back from the growth rate to the 2024 count, the average grant fell from about 114 million to about 82 million won (author's calculation).
 
 By field, infrastructure such as venues and museums fell 7.9% to 110.6 billion won, art and exhibitions 27.7%, education 9.8% and classical music 4.8%. Creative musicals rose 85.2%, theatre 27%, film and media 20.2% and non-mainstream and multi-genre arts 11%, but each of these four is under 4% of the total and did not change the overall movement. Of the firms, 35.2% said the growth of the K-culture industry had raised their support budgets.[^31]
 
-### 4. The 2027 budget
+### 4. The 2027 budget is settled at 9.6307 trillion won
 
-The MCST's 2027 budget was settled on December 3 at 9.6307 trillion won. That is 3.8 billion below the September proposal of 9.6345 trillion and 1.7752 trillion above the 2026 budget of 7.8555 trillion, a rise of 22.6%. On the proposal, this was about twice the 12.8% growth of total government spending.[^5] It is the first time the ministry's budget passes 9 trillion. The culture and arts area is 3.8012 trillion, up 42.6%, and 53.3 billion below the proposal's 3.8545 trillion (up 44.6%).[^4] Table 8 shows the items that reach the market and the people who work in it.
+The MCST's 2027 budget was settled on December 3 at 9.6307 trillion won. That is 3.8 billion below the September proposal of 9.6345 trillion and 1.7752 trillion above the 2026 budget of 7.8555 trillion, a rise of 22.6%. On the proposal, this was about twice the 12.8% growth of total government spending.[^5] It is the first time the ministry's budget passes 9 trillion. The culture and arts area is 3.8012 trillion, up 42.6%, and 53.3 billion below the proposal's 3.8545 trillion (up 44.6%).[^4] Table 7 shows the items that reach the market and the people who work in it.
 
-<p class="tcap" id="tab8"><b>Table 8</b> Main items in the Ministry of Culture, Sports and Tourism 2027 budget</p>
+<p class="tcap" id="tab7"><b>Table 7</b> Main items in the Ministry of Culture, Sports and Tourism 2027 budget</p>
 
 | Item | 2026 | 2027 proposal (Sep) | 2027 settled (Dec) |
 |---|---|---|---|
@@ -1147,11 +1122,11 @@ Gwangju and Jeonnam became one special city in 2026, and the third-quarter perfo
 
 ### 4. Gaps in measurement
 
-The United States put the economic size of arts and culture at 4.2% of GDP, 1.17 trillion dollars in 2023, and reported real growth of 6.6%. Then, in February 2026, the Bureau of Economic Analysis of the US Department of Commerce announced that it would stop regular production of this satellite account [^38]. The account had no statute behind it, so the executive could end it at will. On March 26 the UK government, in a response updated that day, said it would accept every recommendation of the independent review of Arts Council England, improve regional decision-making structures and fund in rounds of up to five years [^39].
+The United States put the economic size of arts and culture at 4.2% of GDP, 1.17 trillion dollars in 2023, and reported real growth of 6.6%. Then, in February 2026, the Bureau of Economic Analysis of the US Department of Commerce announced that it would stop regular production of this satellite account [^39]. The account had no statute behind it, so the executive could end it at will. On March 26 the UK government, in a response updated that day, said it would accept every recommendation of the independent review of Arts Council England, improve regional decision-making structures and fund in rounds of up to five years [^40].
 
 Korea's performance statistics are fairly accurate from June 2019 because Article 4 of the Performance Act obliges the supply of ticketing data [^1]. Art comes from an MCST market survey, cinema from the Korean Film Council and reading from a separate MCST survey. To put these areas in one table for one year, as this study does, someone has to collect reports and press coverage one by one. The lack of a single handbook that joins statistics with different definitions is a limit of this study as well.
 
-Below the national level the gap is wider. In a 2022 survey by the Korea Culture and Tourism Institute, 45.9% of local governments produced and managed cultural statistics, and 15.7% of institutions had staff dedicated to them.[^40] The authors judge that, apart from the regional cultural status statistics, there are no official cultural statistics at the local level, which makes comparison between regions difficult. When Gwangju and Jeonnam have to be read as one unit, this gap will become more visible.
+Below the national level the gap is wider. In a 2022 survey by the Korea Culture and Tourism Institute, 45.9% of local governments produced and managed cultural statistics, and 15.7% of institutions had staff dedicated to them.[^41] The authors judge that, apart from the regional cultural status statistics, there are no official cultural statistics at the local level, which makes comparison between regions difficult. When Gwangju and Jeonnam have to be read as one unit, this gap will become more visible.
 
 Reading the issues shows where the budget's direction meets the market's structure. The next chapter gathers the figures into one picture and makes proposals.
 
@@ -1163,7 +1138,7 @@ Reading the issues shows where the budget's direction meets the market's structu
 
 The same shape shows in performance, art and film. In performance, venues of 10,000 seats or more, 0.7% of productions, make 30.7% of sales, while venues of 1 to 300 seats, 58.7% of performances, make 5.2%. In art, the number of works sold at auction fell 13.0% while the value rose 20.3%, and in the world market sales above 10 million dollars grew 30% while those below 50,000 fell 2%. In film, special-format revenue rose 46.3% while total revenue fell 12.4%. What is expensive, large and rich in experience grows, and what is cheap and small stands still or shrinks.
 
-It can be called the Korean form of the winner-take-most structure Rosen described. The author reads the Korean arts market as two markets, not one. One has very large halls, auctions and special-format screens, the other small theatres, mid- and low-priced works and ordinary screens. In the first, growth rates are in double digits: 29.0% for popular music, 41.2% for venues of 10,000 seats or more, 20.3% for auctions and 46.3% for special-format screens. This reading is the author's. Where the line between the two markets runs, and how people move between them, these data cannot say.
+It can be called the Korean form of the winner-take-most structure Rosen described. The author reads the Korean arts market as a structure split into two markets. One has very large halls, auctions and special-format screens, the other small theatres, mid- and low-priced works and ordinary screens. In the first, growth rates are in double digits: 29.0% for popular music, 41.2% for venues of 10,000 seats or more, 20.3% for auctions and 46.3% for special-format screens. This reading is the author's. Where the line between the two markets runs, and how people move between them, these data cannot say.
 
 ### 2. Cautions in reading
 
@@ -1258,7 +1233,8 @@ The study has limits. Statistics with different definitions were read side by si
 35. MCST. "Artists' income and contract rates both up from three years ago" (press release on the 2024 Survey of Artists). 2025.3.6. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21689
 36. Kyunghyang Shinmun. "Superstar economics deepens in entertainment as a few take the income". 2017.10.17.
 37. Asia Business Daily. "Performing Arts Market Size Reaches 1.5259 Trillion Won in 2024, Up 7.3% from 2023" (report on the 2025 Performing Arts Survey). 2025.12.29. https://view.asiae.co.kr/en/article/2025122911094705401
-38. NASAA (Pam Breaux). *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
-39. HM Government. "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
-40. Jang Hoon and Roh Young-soon. A Study on the Establishment of a Regional Cultural Statistics System. Korea Culture and Tourism Institute, Policy Research 2022-03. 2022. https://www.kcti.re.kr
+38. Korea Culture and Tourism Institute. The Value and Impact of Arts 2: Focusing on Arts Companies. Policy Research 2024-06. 2024. https://www.kcti.re.kr
+39. NASAA (Pam Breaux). *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
+40. HM Government. "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
+41. Jang Hoon and Roh Young-soon. A Study on the Establishment of a Regional Cultural Statistics System. Korea Culture and Tourism Institute, Policy Research 2022-03. 2022. https://www.kcti.re.kr
 
