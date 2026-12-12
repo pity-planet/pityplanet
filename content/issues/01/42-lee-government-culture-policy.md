@@ -33,7 +33,7 @@ draft: true
 
 그런데 3년 앞의 숫자는 반대로 움직였다. 문체부 예산은 2022년 7조 3,968억 원에서 2025년 7조 672억 원으로 4.5% 줄었고, 같은 기간 정부 총지출은 607.7조 원에서 673.3조 원으로 10.8% 늘었다.[^3][^4][^2] 정부 지출에서 문체부가 차지하는 몫은 1.22%에서 1.05%로 내려갔다. 그 몫이 다시 1.17%까지 올라온 것이 2027년 예산이다. 한 번의 큰 증액이 몇 해의 후퇴를 메우는지, 그 증액이 어떤 사업에 실려 있는지가 이 글이 던지는 첫 질문이다.
 
-지금 이 글을 쓰는 이유는 판단 자료가 한꺼번에 나왔기 때문이다. 국회예산정책처는 2026년 7월에 2025회계연도 결산 분석을, 10월에 2027년도 예산안 분석을 냈다.[^5][^6] 9월 3일에는 문체부 산하 공공기관 17곳을 7곳으로 줄이는 기능개혁안이 나왔고, 12일 뒤에는 제3차 지역문화진흥기본계획이 나왔다.[^7][^8] 10월 28일에는 문화예술진흥법 전면개정안을 두고 토론회가 열렸다.[^9]
+지금 이 글을 쓰는 이유는 판단 자료가 한꺼번에 나왔기 때문이다. 국회예산정책처는 2026년 7월에 2025회계연도 결산 분석을, 10월에 2027년도 예산안 분석을 냈다.[^5][^6] 9월 3일에는 문체부 소관 공공기관 8곳을 줄이는 기능개혁안이 나왔고, 12일 뒤에는 제3차 지역문화진흥기본계획이 나왔다.[^7][^8] 10월 28일에는 문화예술진흥법 전면개정안을 두고 토론회가 열렸다.[^9]
 
 ### 2. 입장과 연구 질문
 
@@ -133,7 +133,7 @@ draft: true
 
 윤석열 정부의 첫 예산인 2023년은 8.9% 줄었다. 비중은 1.06%로 내려가 2025년까지 1.05~1.06%에 있었다. 2022년 대비 2025년 문체부 예산은 4.5% 줄었는데 정부 총지출은 10.8% 늘었다. 보수 정부를 비판할 때 가장 먼저 드는 근거가 이 수치지만, 이 감액을 예술 지원 삭감이라고 읽는 것은 절반만 맞다. 이유는 다음 항에서 본다.
 
-이재명 정부의 2026년은 11.2%, 2027년은 22.6% 늘렸다. 2027년 비중 1.17%는 윤석열 정부 3년에 비하면 0.11~0.12%포인트 높지만 문재인 정부 5년 평균(1.24%)보다 낮고, 박근혜 정부 마지막 두 해(1.42%)와는 0.25%포인트 떨어져 있다. 2027년 정부안은 국세수입이 584.4조 원으로 194.2조 원, 49.8% 늘어난다고 보고 짠 것이다.[^23] 증액의 일부는 문화정책의 선택이고 일부는 세수 전망이 만든 것이다.
+이재명 정부의 2026년은 11.2%, 2027년은 22.6% 늘렸다. 2027년 비중 1.17%는 윤석열 정부 3년에 비하면 0.11~0.12%포인트 높지만 문재인 정부 5년 평균(1.24%)보다 낮고, 박근혜 정부 마지막 두 해(1.42%)와는 0.25%포인트 떨어져 있다. 2027년 정부안은 국세수입이 584.4조 원으로 2026년 본예산(390.2조 원)보다 194.2조 원, 49.8% 늘어난다고 보고 짠 것이다.[^23] 증액의 일부는 문화정책의 선택이고 일부는 세수 전망이 만든 것이다.
 
 ### 2. 2023년 감액은 무엇이었나
 
@@ -337,7 +337,7 @@ draft: true
 
 ### 3. 예술경영지원센터, 한국콘텐츠진흥원, 지역문화진흥원과 개편안
 
-2026년 9월 3일 정부는 공공기관 기능 개혁에서 문체부 산하 17곳을 7곳으로 줄이겠다고 밝혔다. 예술경영지원센터와 공예·디자인 분야 일부 기능, 국립박물관문화재단, 국립문화공간재단은 한국문화예술산업진흥원(가칭)으로, 지역문화진흥원과 한국문화예술교육진흥원, 한국문화정보원, 한복 관련 센터 등은 한국문화진흥원으로 합쳐진다. 국악방송과 전통공연예술진흥재단은 국악문화산업진흥원이 된다. 고용은 승계한다고 했다.[^7] 이 보도에는 한예위와 예술인복지재단, 한국콘텐츠진흥원이 나오지 않는다.
+2026년 9월 3일 정부는 관계부처 합동으로 공공기관 기능개혁 추진방안을 발표했고, 이 가운데 문체부 소관 공공기관은 8곳이 줄어든다. 예술경영지원센터와 공예·디자인 분야 일부 기능, 국립박물관문화재단, 국립문화공간재단은 한국문화예술산업진흥원(가칭)으로, 지역문화진흥원과 한국문화예술교육진흥원 등은 한국문화진흥원 체계로 합쳐진다. 국악방송과 전통공연예술진흥재단은 국악문화산업진흥원(가칭)이 된다.[^7] 이 보도에는 한예위와 예술인복지재단, 한국콘텐츠진흥원이 나오지 않는다.
 
 12일 뒤인 9월 15일 문체부는 제3차 지역문화진흥기본계획(2026~2030)을 냈다. 4대 전략 16개 과제를 두고 기초지자체가 문화기본권 보장 계획을 세워 다년 정책협약을 맺게 하며, 임의 규정인 지역문화진흥기금을 강행 규정으로 바꾸는 방안을 검토하고 지역문화진흥원의 역할을 강화한다고 했다.[^8] 보도자료에는 예산 숫자가 없고 지역문화진흥원이 개편안에서 다른 기관과 합쳐진다는 언급도 없다. 역할 강화와 통합이 어떻게 양립하는지는 두 문서 어디에도 적혀 있지 않다.
 
@@ -345,7 +345,7 @@ draft: true
 
 ### 4. 국립아시아문화전당과 광주
 
-광주의 처지는 두 숫자로 요약된다. 문체부의 문화·예술·체육·관광 국고보조금은 광주에서 2022년 831억 원, 2023년 609억 원, 2024년 341억 원으로 3년간 59% 줄었고 17개 시·도 가운데 하위 6위였다. 같은 자료에서 최대는 경기도의 3,356억 원이고 최소는 세종의 223억 원이다.[^62] 2026년 10월 22일 행정안전위원회 국정감사에서는 국립아시아문화전당 관련 지자체 보조사업의 집행률이 32%라는 지적이 나왔다. 문화전당 건립과 운영에 들어간 국비 비율은 97.2%이고 아시아문화중심도시 조성 사업 규모는 5.3조 원이며, 민형배 광주시장은 국비 보조율을 50%에서 70%로 올려야 하고 특별법 개정이 필요하다고 말했다.[^63] 아시아문화중심도시 특별회계의 2027년 안 지출은 1,072억 원으로 2026년 추경 1,152억 원보다 6.9% 적다.[^6]
+광주의 처지는 두 숫자로 요약된다. 문체부의 문화·예술·체육·관광 국고보조금은 광주에서 2022년 831억 원, 2023년 609억 원, 2024년 341억 원으로 3년간 59% 줄었고 17개 시·도 가운데 하위 6위였다. 같은 자료에서 최대는 경기도의 3,356억 원이고 최소는 세종의 223억 원이다.[^62] 2026년 2월 23일 문화체육관광위원회에서 민형배 의원은 2004년 이후 국비 투입이 조성사업 계획의 32%에 그쳤고 남은 70%, 약 9,382억 원을 2028년 계획 시한까지 쓰기는 사실상 불가능하다며 사업 기간을 5년 늘리는 특별법 개정을 요구했다. 문체부 장관은 연장을 검토해야 한다고 답했다.[^63] 아시아문화중심도시 특별회계의 2027년 안 지출은 1,072억 원으로 2026년 추경 1,152억 원보다 6.9% 적다.[^6]
 
 ## Ⅷ. 최근 현황과 쟁점, 2026~2027
 
@@ -464,7 +464,7 @@ draft: true
 
 ### 1. 재정 경로, 2027년에 몰린 증가
 
-국가재정운용계획 2026~2030은 문화·체육·관광 분야(국가유산 포함)를 2026년 9조 6,420억 원에서 2030년 14조 2,114억 원으로 키운다. 연평균 증가율은 10.2%이고 문화예술 부문은 12.3%다.[^2] 그런데 이 증가의 큰 몫은 2027년 한 해에 있다. 2027년 정부안 11조 6,099억 원은 2026년 본예산 9조 6,442억 원보다 20.4% 많다. 2027년 안을 출발점으로 2030년까지 세 해만 보면 연평균 증가율은 7.0%이고, 해마다 8.8%, 7.1%, 5.0%로 낮아진다.(필자 계산) 계획의 경로는 2027년의 높은 출발점을 지켜야 닿고, 그 뒤 증가율은 둔화한다. 출발점이 국회에서 깎이거나 세수가 빗나가면 2030년 숫자가 먼저 흔들린다. 2027년 안은 국세수입이 194.2조 원, 49.8% 늘어 584.4조 원이 된다는 전망 위에 서 있다.[^23] 2030년 분야 비중 1.41%도 국정과제의 2%에는 미치지 못한다.[^2] 두 숫자는 정의가 달라 직접 견줄 수 없다는 점을 Ⅴ장에서 짚었다.
+국가재정운용계획 2026~2030은 문화·체육·관광 분야(국가유산 포함)를 2026년 9조 6,420억 원에서 2030년 14조 2,114억 원으로 키운다. 연평균 증가율은 10.2%이고 문화예술 부문은 12.3%다.[^2] 그런데 이 증가의 큰 몫은 2027년 한 해에 있다. 2027년 정부안 11조 6,099억 원은 2026년 본예산 9조 6,442억 원보다 20.4% 많다. 2027년 안을 출발점으로 2030년까지 세 해만 보면 연평균 증가율은 7.0%이고, 해마다 8.8%, 7.1%, 5.0%로 낮아진다.(필자 계산) 계획의 경로는 2027년의 높은 출발점을 지켜야 닿고, 그 뒤 증가율은 둔화한다. 출발점이 국회에서 깎이거나 세수가 빗나가면 2030년 숫자가 먼저 흔들린다. 2027년 안은 국세수입이 2026년 본예산보다 194.2조 원, 49.8% 늘어 584.4조 원이 된다는 전망 위에 서 있다.[^23] 2030년 분야 비중 1.41%도 국정과제의 2%에는 미치지 못한다.[^2] 두 숫자는 정의가 달라 직접 견줄 수 없다는 점을 Ⅴ장에서 짚었다.
 
 ### 2. 집행이 정하는 몫
 
@@ -476,7 +476,7 @@ draft: true
 
 표 4의 공백은 이미 끝난 계획에서 났다. 앞으로 끝나는 계획이 같은 길을 가는지는 2026~2028년에 가려진다. 계획 기간이 2022~2026년인 출판문화산업 진흥 계획과 제5차 인쇄문화산업 진흥 계획은 2026년에 끝났다.[^69][^70] 2027년에는 제2차 문화진흥 기본계획, 제1차 예술인 복지정책 기본계획, 제2차 문화예술교육 종합계획이 끝난다.[^39][^34][^54] 후속 계획이 기간이 시작되는 해에 서지 못하면 표 4에 줄이 더 늘어난다. 이재명 정부 시기의 계획 세 건이 기간이 시작되고 6개월에서 10개월이 지나 발표되었다는 사실이 그 가능성의 근거다.
 
-문화예술교육 종합계획은 참여율을 11.4%에서 25%로 올린다는 목표를 달고 있다. 후속 계획은 학교예술강사 국고가 77.3% 줄어든 기간의 성과를 먼저 설명해야 한다. 기관 쪽에도 변수가 있다. 개편안대로라면 공공기관 17곳이 7곳으로 줄고, 제3차 지역문화진흥기본계획이 역할을 강화하겠다고 한 지역문화진흥원은 다른 기관과 합쳐진다.[^7][^8] 문화예술진흥법 전면개정안도 국회에 올라 있다.[^9] 이 둘은 2028년 이후 계획을 집행할 주체를 바꿀 수 있다. 계획을 새로 세우는 시점과 기관을 고치는 시점이 겹치면 계획이 늦어질 위험이 커진다.
+문화예술교육 종합계획은 참여율을 11.4%에서 25%로 올린다는 목표를 달고 있다. 후속 계획은 학교예술강사 국고가 77.3% 줄어든 기간의 성과를 먼저 설명해야 한다. 기관 쪽에도 변수가 있다. 개편안대로라면 문체부 소관 공공기관 8곳이 줄고, 제3차 지역문화진흥기본계획이 역할을 강화하겠다고 한 지역문화진흥원은 다른 기관과 합쳐진다.[^7][^8] 문화예술진흥법 전면개정안도 국회에 올라 있다.[^9] 이 둘은 2028년 이후 계획을 집행할 주체를 바꿀 수 있다. 계획을 새로 세우는 시점과 기관을 고치는 시점이 겹치면 계획이 늦어질 위험이 커진다.
 
 ## Ⅺ. 결론과 한계
 
@@ -496,7 +496,7 @@ draft: true
 4. 문화체육관광부. 보도자료(2025년도 예산 확정). 2024.12.11. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21535
 5. 국회예산정책처. 『2025회계연도 결산 위원회별 분석』(교육위원회·문화체육관광위원회). 2026.7. https://www.nabo.go.kr
 6. 국회예산정책처. 『2027년도 예산안 위원회별 분석』(교육위원회·문화체육관광위원회). 2026.10. https://www.nabo.go.kr
-7. 뉴시스. 문체부 산하 공공기관 기능 개혁 보도. 2026.9.3.
+7. 이투데이. 문체부 소관 공공기관 8개 감축…문화예술·체육 기능 재편(공공기관 기능개혁 추진방안 보도). 2026.9.3. https://www.etoday.co.kr/news/view/2621516
 8. 문화체육관광부. 보도자료(제3차 지역문화진흥기본계획 2026~2030). 2026.9.15. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22720
 9. 서울경제. 문화예술진흥법 전면개정안 정책토론회 보도. 2026.10.28.
 10. 문화체육관광부. 보도자료(2027년도 예산안). 2026.9.4. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22686
@@ -552,7 +552,7 @@ draft: true
 60. 문화체육관광부. 보도자료(제4차 도서관발전종합계획 2025년 평가). 2026.4.10. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22335
 61. 문화체육관광부. 보도자료(제3차 박물관 및 미술관 진흥 기본계획 2024~2028). 2024.12.26. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21571
 62. 아시아경제(영문). 광주 문화·예술·체육·관광 국고보조금 감소 보도. 2025.10.1.
-63. 뉴스핌. 행정안전위원회 광주청사 국정감사 보도(국립아시아문화전당). 2026.10.22.
+63. 트윅24. 민형배 의원 "아시아문화중심도시 사업 5년 연장해야"(문화체육관광위원회 질의 보도). 2026.2.23. https://www.twig24.com/news/local_gj/2026/02/23/20260223500140
 64. 배승주. 「문화예술경영 관점으로 본 문화이용권사업의 지대추구론적 분석」. 『경영과 정보연구』 38(3): 151–170. 2019.
 65. 박관태. 「청년들의 문화 수요와 향유 지원에 관한 탐색적 연구: 서울시 청년문화예술패스를 중심으로」. 서울연구원 작은연구 좋은서울 24-10. 2024.
 66. 머니투데이방송(MTN). 2027년도 K-콘텐츠 펀드 출자 확정 보도. 2026.12.8.
@@ -574,7 +574,7 @@ On 3 December 2026 the Ministry of Culture, Sports and Tourism (MCST) announced 
 
 Three years earlier the numbers had moved the other way. The MCST budget fell from 7.3968 trillion won in 2022 to 7.0672 trillion in 2025, down 4.5%, while total government spending rose from 607.7 trillion to 673.3 trillion, up 10.8%.[^3][^4][^2] The ministry's share of spending dropped from 1.22% to 1.05%. The 2027 budget lifts it back to 1.17%. This essay starts from two questions: how much of that earlier decline one large increase repays, and which programmes the increase is loaded onto.
 
-The timing is practical. The National Assembly Budget Office (NABO) published its settlement analysis for fiscal 2025 in July and its 2027 budget analysis in October.[^5][^6] On 3 September the government announced a reform that would cut 17 public bodies under the MCST to seven, and twelve days later the ministry issued the Third Regional Culture Promotion Plan.[^7][^8] On 28 October a symposium discussed a full rewrite of the Culture and Arts Promotion Act.[^9]
+The timing is practical. The National Assembly Budget Office (NABO) published its settlement analysis for fiscal 2025 in July and its 2027 budget analysis in October.[^5][^6] On 3 September the government announced a reform that would cut eight public bodies under the MCST, and twelve days later the ministry issued the Third Regional Culture Promotion Plan.[^7][^8] On 28 October a symposium discussed a full rewrite of the Culture and Arts Promotion Act.[^9]
 
 ### 2. Position and questions
 
@@ -674,7 +674,7 @@ The Moon government cut 7.7% in its first budget, 2018. Sport, shorn of Pyeongch
 
 The Yoon government's first budget, 2023, fell 8.9%. The share dropped to 1.06% and stayed at 1.05–1.06% through 2025. From 2022 to 2025 the MCST budget fell 4.5% while government spending rose 10.8%. This is the figure most often used against the conservative government, but reading the cut as a cut in arts support is only half right, as the next section shows.
 
-The Lee Jae-myung government raised the budget 11.2% in 2026 and 22.6% in 2027. The 2027 share of 1.17% is 0.11 to 0.12 points above the Yoon years but below the Moon average of 1.24%, and 0.25 points short of the Park government's last two years at 1.42%. The 2027 proposal assumed that national tax revenue would rise by 194.2 trillion won, or 49.8%, to 584.4 trillion.[^23] Part of the increase is a cultural policy choice and part is a revenue forecast.
+The Lee Jae-myung government raised the budget 11.2% in 2026 and 22.6% in 2027. The 2027 share of 1.17% is 0.11 to 0.12 points above the Yoon years but below the Moon average of 1.24%, and 0.25 points short of the Park government's last two years at 1.42%. The 2027 proposal assumed that national tax revenue would rise by 194.2 trillion won, or 49.8%, over the 2026 original budget of 390.2 trillion, to 584.4 trillion.[^23] Part of the increase is a cultural policy choice and part is a revenue forecast.
 
 ### 2. What the 2023 cut was
 
@@ -878,7 +878,7 @@ The NABO report does not explain why the approval rate fell from 70.4% to 31.0%.
 
 ### 3. The Korea Arts Management Service, the Korea Creative Content Agency, the regional culture agency and the reform plan
 
-On 3 September 2026 the government announced a public-sector reform that would cut 17 bodies under the MCST to seven. The Korea Arts Management Service, some crafts and design functions, the National Museum Foundation and the National Cultural Space Foundation would merge into a Korea Arts Industry Promotion Agency (provisional name). The Korea Regional Cultural Promotion Agency, the Korea Arts and Culture Education Service, the Korea Culture Information Service and a hanbok centre, among others, would merge into a Korea Culture Promotion Agency. Gugak Broadcasting and a traditional performing arts foundation would become a gugak culture-industry agency. Employment would carry over.[^7] The report does not mention ARKO, the Artists Welfare Foundation or the content agency.
+On 3 September 2026 the government announced, jointly across ministries, a public-sector functional reform plan under which eight bodies under the MCST are cut. The Korea Arts Management Service, some crafts and design functions, the National Museum Foundation and the National Cultural Space Foundation would merge into a Korea Arts Industry Promotion Agency (provisional name). The Korea Regional Cultural Promotion Agency, the Korea Arts and Culture Education Service, among others, would merge into a Korea Culture Promotion Agency. Gugak Broadcasting and a traditional performing arts foundation would become a gugak culture-industry agency. [^7] The report does not mention ARKO, the Artists Welfare Foundation or the content agency.
 
 Twelve days later, on 15 September, the ministry issued the Third Regional Culture Promotion Plan (2026–2030). It sets 16 tasks under four strategies, asks each basic local government to write a plan for cultural rights and sign multi-year policy agreements, considers turning the optional regional culture fund into a mandatory one, and strengthens the role of the regional culture agency.[^8] The release gives no budget figure and does not say that the agency is to be merged. How a strengthened role and a merger fit together is not stated in either document.
 
@@ -886,7 +886,7 @@ A full rewrite of the Culture and Arts Promotion Act was introduced in July 2026
 
 ### 4. The Asia Culture Center and Gwangju
 
-Gwangju's position comes down to two figures. National subsidies for culture, arts, sport and tourism went from 83.1 billion won in 2022 to 60.9 billion in 2023 and 34.1 billion in 2024, down 59% in three years and sixth from the bottom among 17 provinces. The largest recipient in the same data was Gyeonggi at 335.6 billion won and the smallest Sejong at 22.3 billion.[^62] At the Interior and Safety Committee's audit of 22 October 2026, members noted that the execution rate of local-government subsidy projects tied to the Asia Culture Center was 32%. National money was 97.2% of the construction and operating cost of the complex, the Asia culture city project was worth 5.3 trillion won, and Gwangju Mayor Min Hyung-bae said the national subsidy rate should rise from 50% to 70%, which requires amending the special act.[^63] The special account for the Asia culture city is proposed to spend 107.2 billion won in 2027, 6.9% below the 2026 supplementary figure of 115.2 billion.[^6]
+Gwangju's position comes down to two figures. National subsidies for culture, arts, sport and tourism went from 83.1 billion won in 2022 to 60.9 billion in 2023 and 34.1 billion in 2024, down 59% in three years and sixth from the bottom among 17 provinces. The largest recipient in the same data was Gyeonggi at 335.6 billion won and the smallest Sejong at 22.3 billion.[^62] On 23 February 2026, in the Culture, Sports and Tourism Committee, Rep. Min Hyung-bae said national funding had reached only 32% of the plan since 2004 and that spending the remaining 70%, about 938.2 billion won, by the 2028 planning deadline was practically impossible, and he asked for a special-act amendment extending the project by five years. The minister replied that an extension should be considered.[^63] The special account for the Asia culture city is proposed to spend 107.2 billion won in 2027, 6.9% below the 2026 supplementary figure of 115.2 billion.[^6]
 
 ## VIII. Current state and issues, 2026–2027
 
@@ -1005,7 +1005,7 @@ The earlier chapters read what has already happened. This one pushes the same fi
 
 ### 1. The fiscal path, with growth packed into 2027
 
-The National Fiscal Management Plan 2026–2030 grows the culture, sports and tourism field (heritage included) from 9.6420 trillion won in 2026 to 14.2114 trillion won in 2030. The average annual rate is 10.2%, and for the arts and culture component 12.3%.[^2] But much of this growth sits in 2027 alone. The 2027 government proposal of 11.6099 trillion won is 20.4% above the 2026 budget of 9.6442 trillion. Taking the proposal as the starting point and looking only at the three years to 2030, the average annual rate is 7.0%, falling year by year to 8.8%, 7.1% and 5.0% (author's calculation). The path is reached only if the high starting point of 2027 holds, and growth slows after it. If the starting point is cut in the Assembly or revenue disappoints, the 2030 figure is the first to waver. The 2027 proposal rests on a forecast that national tax revenue rises by 194.2 trillion won, or 49.8%, to 584.4 trillion.[^23] The 2030 field share of 1.41% also falls short of the 2% in the national agenda; the two figures are defined differently and cannot be compared directly, as Chapter V noted.[^2]
+The National Fiscal Management Plan 2026–2030 grows the culture, sports and tourism field (heritage included) from 9.6420 trillion won in 2026 to 14.2114 trillion won in 2030. The average annual rate is 10.2%, and for the arts and culture component 12.3%.[^2] But much of this growth sits in 2027 alone. The 2027 government proposal of 11.6099 trillion won is 20.4% above the 2026 budget of 9.6442 trillion. Taking the proposal as the starting point and looking only at the three years to 2030, the average annual rate is 7.0%, falling year by year to 8.8%, 7.1% and 5.0% (author's calculation). The path is reached only if the high starting point of 2027 holds, and growth slows after it. If the starting point is cut in the Assembly or revenue disappoints, the 2030 figure is the first to waver. The 2027 proposal rests on a forecast that national tax revenue rises by 194.2 trillion won, or 49.8%, over the 2026 original budget, to 584.4 trillion.[^23] The 2030 field share of 1.41% also falls short of the 2% in the national agenda; the two figures are defined differently and cannot be compared directly, as Chapter V noted.[^2]
 
 ### 2. The share that execution decides
 
@@ -1017,7 +1017,7 @@ In content, the fund has the same problem. Investment in the K-Content Fund rise
 
 The gaps in Table 4 arose in plans that have already ended. Whether the plans now ending follow the same path will be decided between 2026 and 2028. The publishing culture industry plan and the Fifth Printing Culture Industry Promotion Plan, both covering 2022–2026, ended in 2026.[^69][^70] In 2027 the Second Culture Promotion Plan, the First Artist Welfare Policy Plan and the Second Arts and Culture Education Plan end.[^39][^34][^54] If successors do not stand in the year their period begins, Table 4 gains more rows. Three plans of the Lee government were announced six to ten months after their periods began, which is the ground for that possibility.
 
-The arts and culture education plan carries a goal of raising participation from 11.4% to 25%. Its successor will have to explain first the results of a period in which national funding for school arts instructors fell 77.3%. Institutions add a variable. Under the reform plan the public bodies are cut from 17 to 7, and the regional culture agency, whose role the Third Regional Culture Promotion Plan says it will strengthen, is merged with other bodies.[^7][^8] The full revision of the Culture and Arts Promotion Act is also before the Assembly.[^9] Both can change who carries out plans after 2028. If the time of drawing up new plans coincides with the time of reforming institutions, the risk of delay grows.
+The arts and culture education plan carries a goal of raising participation from 11.4% to 25%. Its successor will have to explain first the results of a period in which national funding for school arts instructors fell 77.3%. Institutions add a variable. Under the reform plan eight public bodies under the MCST are cut, and the regional culture agency, whose role the Third Regional Culture Promotion Plan says it will strengthen, is merged with other bodies.[^7][^8] The full revision of the Culture and Arts Promotion Act is also before the Assembly.[^9] Both can change who carries out plans after 2028. If the time of drawing up new plans coincides with the time of reforming institutions, the risk of delay grows.
 
 ## XI. Conclusion and limits
 
@@ -1037,7 +1037,7 @@ The limits are these. Scale is compared on MCST total expenditure, which differs
 4. MCST. Press release on the settled 2025 budget. 2024.12.11. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21535
 5. NABO. Fiscal 2025 Settlement Analysis by Committee (Education and Culture, Sports and Tourism Committees). 2026.7. https://www.nabo.go.kr
 6. NABO. 2027 Budget Analysis by Committee (Education and Culture, Sports and Tourism Committees). 2026.10. https://www.nabo.go.kr
-7. Newsis. Report on the functional reform of public bodies under the MCST. 2026.9.3.
+7. Etoday. Eight bodies under the MCST to be cut, arts and sports functions reorganised (report on the public-sector functional reform plan). 2026.9.3. https://www.etoday.co.kr/news/view/2621516
 8. MCST. Press release on the Third Regional Culture Promotion Plan 2026–2030. 2026.9.15. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22720
 9. Seoul Economic Daily. Report on the policy symposium on the full revision of the Culture and Arts Promotion Act. 2026.10.28.
 10. MCST. Press release on the proposed 2027 budget. 2026.9.4. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22686
@@ -1093,7 +1093,7 @@ The limits are these. Scale is compared on MCST total expenditure, which differs
 60. MCST. Press release on the 2025 review of the Fourth Library Development Plan. 2026.4.10. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22335
 61. MCST. Press release on the Third Museum and Art Museum Promotion Plan 2024–2028. 2024.12.26. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21571
 62. Asia Economy (English edition). Report on the fall in national culture, arts, sport and tourism subsidies to Gwangju. 2025.10.1.
-63. Newspim. Report on the Interior and Safety Committee audit held in Gwangju (Asia Culture Center). 2026.10.22.
+63. TWIG24. Rep. Min Hyung-bae: the Asia Culture Center City project should be extended five years (report on questioning in the Culture, Sports and Tourism Committee). 2026.2.23. https://www.twig24.com/news/local_gj/2026/02/23/20260223500140
 64. Bae Seung-ju. "A Rent-Seeking Analysis of the Culture Voucher Programme from the Perspective of Arts Management." Management and Information Studies 38(3): 151–170. 2019.
 65. Park Gwan-tae. "An Exploratory Study of Youth Demand for Culture and Support for Its Enjoyment: The Seoul Youth Culture Pass." Seoul Institute, Small Research Good Seoul 24-10. 2024.
 66. MTN. Report on the settled 2027 K-content fund contributions. 2026.12.8.
