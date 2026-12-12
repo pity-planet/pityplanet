@@ -100,7 +100,7 @@ date: 2026-12-12
 
 ### 4. 행복 순위
 
-2026년 세계행복보고서에서 한국은 147개국 가운데 67위였다. 서울경제는 한국의 순위가 2024년 보고서의 52위에서 2025년 58위, 2026년 67위로 내려갔다고 전했다.[^5] 이 보고서의 점수는 0에서 10까지의 삶의 만족도 응답을 바탕으로 한다. 순위의 하락은 설문 조사의 한 지표이고, 그 원인을 이 글이 설명할 수는 없다.
+2026년 세계행복보고서에서 한국은 147개국 가운데 67위였다. 2026년 보고서의 표(2023~2025년 3년 평균)에서 한국의 삶의 평가는 6.040점이었다. 같은 보고서의 시계열 자료에서 한국의 순위는 2024년 보고서의 52위에서 2025년 보고서의 58위, 2026년 보고서의 67위로 내려갔다.[^5] 이 보고서의 점수는 0에서 10까지의 삶의 만족도 응답을 바탕으로 한다. 순위의 하락은 설문 조사의 한 지표이고, 그 원인을 이 글이 설명할 수는 없다.
 
 ### 5. 최근 쟁점
 
@@ -110,7 +110,7 @@ date: 2026-12-12
 
 ### 6. 세 장치가 공유하는 전제
 
-연말 결산과 기록 장치, 갓생은 운영 방식이 다르지만 두 가지 전제를 나눈다. 지나간 시간은 요약되어 한 사람의 성장으로 읽혀야 하고, 그 성장의 끝에는 더 나은 상태, 곧 행복이 있어야 한다는 전제다. 이는 필자의 해석이다. 그러나 이 전제들이 낯설지 않은 까닭은, 철학과 심리학이 오래전부터 비슷한 주장을 해 왔기 때문이다. 다음 장은 그 주장의 내용과 반론을 읽는다.
+연말 결산과 기록 장치, 갓생은 운영 방식이 다르지만 두 가지 전제를 나눈다. 지나간 시간은 요약되어 한 사람의 성장으로 읽혀야 하고, 그 성장의 끝에는 더 나은 상태, 곧 행복이 있어야 한다는 전제다. 그러나 이 전제들이 낯설지 않은 까닭은, 철학과 심리학이 오래전부터 비슷한 주장을 해 왔기 때문이다. 다음 장은 그 주장의 내용과 반론을 읽는다.
 
 ## Ⅲ. 삶은 이야기여야 하는가
 
@@ -210,7 +210,7 @@ date: 2026-12-12
 
 헝가리 출신 미국 심리학자 미하이 칙센트미하이(Mihaly Csikszentmihalyi)는 1990년 『몰입』에서 사람들이 가장 좋은 경험을 한다고 보고하는 때가 목표가 분명하고, 하는 일의 결과가 곧바로 눈에 보이고, 과제의 어려움과 자기 실력이 균형을 이룰 때이며, 이때 자기를 의식하는 마음이 줄어든다고 설명했다.[^31] 앞 장의 말로 하면, 이야기를 짓고 평가하는 자기가 잠잠해지는 상태다.
 
-칙센트미하이와 르페브르가 1989년에 낸 연구에는 흥미로운 어긋남이 있다. 연구진은 성인 노동자 78명을 일주일 동안 경험표집법*으로 추적하며 지금 하는 일과 기분을 답하게 했다. 경험의 질은 일하는 중인지 쉬는 중인지보다 몰입 여부에 더 크게 좌우되었고, 몰입은 쉴 때보다 일할 때 훨씬 자주 보고되었다. 그럼에도 참가자들은 일할 때보다 쉴 때 더 의욕이 난다고 답했다.[^32] 이 결과는 사람들이 행위가 주는 충족을 겪으면서도, 어떤 때가 좋은 때인지는 따로 가지고 있는 믿음에 따라 말한다는 뜻으로 읽을 수 있다. 겪는 자기와 기억하며 평가하는 자기의 어긋남이 여기서도 나타난다. 이는 필자의 해석이며 저자들의 설명은 아니다.
+칙센트미하이와 르페브르가 1989년에 낸 연구에는 흥미로운 어긋남이 있다. 연구진은 성인 노동자 78명을 일주일 동안 경험표집법*으로 추적하며 지금 하는 일과 기분을 답하게 했다. 경험의 질은 일하는 중인지 쉬는 중인지보다 몰입 여부에 더 크게 좌우되었고, 몰입은 쉴 때보다 일할 때 훨씬 자주 보고되었다. 그럼에도 참가자들은 일할 때보다 쉴 때 더 의욕이 난다고 답했다.[^32] 이 결과는 사람들이 행위가 주는 충족을 겪으면서도, 어떤 때가 좋은 때인지는 따로 가지고 있는 믿음에 따라 말한다는 뜻으로 읽을 수 있다. 겪는 자기와 기억하며 평가하는 자기의 어긋남이 여기서도 나타난다.
 
 [*] 경험표집법: 참가자에게 무작위 시각에 알림을 보내 그때 무엇을 하고 있고 기분이 어떤지 묻는 방법. 나중에 떠올려 답하는 설문과 달리 기억의 왜곡이 적다고 본다.
 
@@ -234,9 +234,9 @@ date: 2026-12-12
 
 로마 황제 마르쿠스 아우렐리우스(Marcus Aurelius)는 『명상록』 2권 14절에서 이렇게 쓴다. 삼천 년을 산다 해도 사람은 지금 사는 삶 말고 다른 삶을 잃지 않고, 지금 잃는 삶 말고 다른 삶을 살지 않으며, 과거도 미래도 잃을 수 없다. 갖고 있지 않은 것은 빼앗길 수 없기 때문이다.[^38] 이 글의 말로 하면, 쌓아 가는 이야기의 어느 장면에도 속하지 않는 지금이 삶의 전부라는 생각이다.
 
-13세기 일본의 선승 도겐(道元)은 『현성공안』에서 불도를 배우는 것은 자기를 배우는 것이고, 자기를 배우는 것은 자기를 잊는 것이며, 자기를 잊는 것은 온갖 것이 나를 실현해 주는 일이라고 썼다. 번역자에 따라 '실현'을 '증명'이라고도 옮긴다.[^39] 자기를 잊는다는 말은 자기에 관한 줄거리를 붙들지 않을 때 눈앞의 일이 행위로서 온전히 드러난다는 뜻으로 읽을 수 있다. 이 읽기는 필자의 해석이며, 선 전통 안에서 이 구절은 훨씬 깊은 수행의 맥락에 놓여 있다.
+13세기 일본의 선승 도겐(道元)은 『현성공안』에서 불도를 배우는 것은 자기를 배우는 것이고, 자기를 배우는 것은 자기를 잊는 것이며, 자기를 잊는 것은 온갖 것이 나를 실현해 주는 일이라고 썼다. 번역자에 따라 '실현'을 '증명'이라고도 옮긴다.[^39] 자기를 잊는다는 말은 자기에 관한 줄거리를 붙들지 않을 때 눈앞의 일이 행위로서 온전히 드러난다는 뜻으로 읽을 수 있다. 선 전통 안에서 이 구절은 훨씬 깊은 수행의 맥락에 놓여 있다.
 
-### 5. 겹치는 자리와 어긋나는 자리
+### 5. 네 갈래가 겹치는 곳
 
 네 갈래는 형이상학이 서로 다르다. 아리스토텔레스는 행위의 완결성을 존재의 구조로 풀었고, 나머지 셋은 수련과 훈련의 실천에 무게를 두었다. 이 차이를 지우고 하나로 합치면 어느 쪽도 정확히 읽을 수 없다.
 
@@ -344,7 +344,7 @@ date: 2026-12-12
 2. Dredge, Stuart. “Spotify Wrapped 2025 attracted over 200m users in first day.” Music Ally. 2025.12.5. https://musically.com/2025/12/05/spotify-wrapped-2025-attracted-over-200m-users-in-first-day/
 3. Apple. “Apple launches Journal app, a new app for reflecting on everyday moments.” Apple Newsroom. 2023.12. https://www.apple.com/newsroom/2023/12/apple-launches-journal-app-a-new-app-for-reflecting-on-everyday-moments/
 4. 심형준. 「‘갓생살기’라는 의례화된 행동의 출현과 변화, 그리고 그 시사점」. 『종교연구』 83(3). 2023. 27~56쪽. https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003039275
-5. Hyun, Soo-ah. “South Korea's Happiness Ranking Falls to 67th for Third Consecutive Year.” Seoul Economic Daily. 2026.3.19. (2026 World Happiness Report 보도) https://en.sedaily.com/society/2026/03/19/south-koreas-happiness-ranking-falls-to-67th-for-third
+5. Helliwell, John F., Lara B. Aknin, Haifang Huang, Mariano Rojas, Shun Wang, Vicente Guerra, and Adam Danyluk. “International Evidence on Happiness and Social Media.” In World Happiness Report 2026, ch. 2. 순위표(Republic of Korea 67위, 6.040)와 시계열 자료 WHR26_Data_Figure_2.1.xlsx. https://worldhappiness.report/ed/2026/ doi:10.18724/whr-db0f-2b39
 6. Annabell, Taylor, and Nina Vindum Rasmussen. “An algorithmic event: The celebration and critique of Spotify Wrapped.” New Media & Society (2025). https://doi.org/10.1177/14614448251391301
 7. Valiati, Vanessa Amália Dalpizol, Ludmila Lupinacci, and Felipe Bonow Soares. “Wrap your head around it: algorithmic self-making and performances of taste on Spotify Wrapped.” Information, Communication & Society (2026). https://doi.org/10.1080/1369118x.2026.2647352
 8. Song, Inhwa, Kwangyoung Lee, and Janghee Cho. “Constructing Everyday Well-Being: Insights from God-Saeng (God生) for Personal Informatics.” CHI Conference on Human Factors in Computing Systems (CHI ’26). 2026. https://doi.org/10.1145/3772318.3790766
@@ -462,7 +462,7 @@ The researchers did not judge god-saeng to be bad, and participants also drew st
 
 ### 4. The Happiness Ranking
 
-In the 2026 World Happiness Report, Korea ranked 67th among 147 countries. Seoul Economic Daily reported that Korea's rank fell from 52nd in the 2024 report to 58th in 2025 and 67th in 2026.[^5] The report's scores are based on responses about life satisfaction on a scale of 0 to 10. A fall in rank is one indicator from a survey, and this essay cannot explain its cause.
+In the 2026 World Happiness Report, Korea ranked 67th among 147 countries. The report's table (three-year average, 2023–2025) gives Korea a life evaluation of 6.040. In the report's time-series data, Korea's rank fell from 52nd in the 2024 report to 58th in the 2025 report and 67th in the 2026 report.[^5] The report's scores are based on responses about life satisfaction on a scale of 0 to 10. A fall in rank is one indicator from a survey, and this essay cannot explain its cause.
 
 ### 5. Recent Points of Dispute
 
@@ -472,7 +472,7 @@ Of these, the first two bear directly on this essay's argument, because whether 
 
 ### 6. The Premise the Devices Share
 
-Year-end recaps, recording devices and god-saeng operate differently but share two premises. Elapsed time must be summarized and read as a person's growth, and at the end of that growth there must be a better state, that is, happiness. This is the author's interpretation. These premises seem familiar because philosophy and psychology have made similar claims for a long time. The next chapter reads those claims and the objections to them.
+Year-end recaps, recording devices and god-saeng operate differently but share two premises. Elapsed time must be summarized and read as a person's growth, and at the end of that growth there must be a better state, that is, happiness. These premises seem familiar because philosophy and psychology have made similar claims for a long time. The next chapter reads those claims and the objections to them.
 
 ## III. Must a Life Be a Story?
 
@@ -572,7 +572,7 @@ The idea that action itself gives fulfillment led, in modern psychology, to rese
 
 The Hungarian-born American psychologist Mihaly Csikszentmihalyi explained in Flow (1990) that people report their best experiences when goals are clear, feedback on what they are doing comes at once, and the difficulty of the task is balanced with their skill, and that self-consciousness diminishes at such times.[^31] In terms of the previous chapter, the self that composes and evaluates the story falls quiet.
 
-A 1989 study by Csikszentmihalyi and LeFevre contains an interesting mismatch. The researchers followed 78 adult workers for a week with experience sampling*, asking what they were doing and how they felt. The quality of experience depended more on whether a person was in flow than on whether they were working or at leisure, and flow was reported far more often at work than at leisure. Yet participants said they were more motivated at leisure than at work.[^32] The result can be read to mean that people experience the fulfillment action gives, while saying which times are good according to beliefs they hold separately. The mismatch between the experiencing self and the remembering, evaluating self appears here too. This is the author's interpretation and not the authors' own explanation.
+A 1989 study by Csikszentmihalyi and LeFevre contains an interesting mismatch. The researchers followed 78 adult workers for a week with experience sampling*, asking what they were doing and how they felt. The quality of experience depended more on whether a person was in flow than on whether they were working or at leisure, and flow was reported far more often at work than at leisure. Yet participants said they were more motivated at leisure than at work.[^32] The result can be read to mean that people experience the fulfillment action gives, while saying which times are good according to beliefs they hold separately. The mismatch between the experiencing self and the remembering, evaluating self appears here too.
 
 [*] Experience sampling: A method of sending participants an alert at random times to ask what they are doing and how they feel at that moment. Unlike a survey answered by recalling afterward, it is thought to have less distortion from memory.
 
@@ -596,9 +596,9 @@ The Stoic* philosopher Epictetus, of ancient Rome, opens the Enchiridion by sepa
 
 The Roman emperor Marcus Aurelius writes in Meditations 2.14 that even if one were to live three thousand years, no one loses any life other than the one they now live, nor lives any other than the one they now lose, and that a person can lose neither past nor future, since no one can be deprived of what they do not have.[^38] In this essay's terms, the thought is that the present, which belongs to no scene of an accumulating story, is the whole of life.
 
-The thirteenth-century Japanese Zen master Dōgen wrote in the Genjōkōan that to study the Buddha Way is to study the self, to study the self is to forget the self, and to forget the self is to be actualized by the myriad things. Translators sometimes render "actualized" as "verified."[^39] Forgetting the self can be read to mean that when one does not hold on to a plot about oneself, the task before one appears fully as action. This reading is the author's, and within the Zen tradition the passage sits in a far deeper context of practice.
+The thirteenth-century Japanese Zen master Dōgen wrote in the Genjōkōan that to study the Buddha Way is to study the self, to study the self is to forget the self, and to forget the self is to be actualized by the myriad things. Translators sometimes render "actualized" as "verified."[^39] Forgetting the self can be read to mean that when one does not hold on to a plot about oneself, the task before one appears fully as action. Within the Zen tradition the passage sits in a far deeper context of practice.
 
-### 5. Where They Overlap and Where They Differ
+### 5. Where the Four Strands Overlap
 
 The four strands differ in metaphysics. Aristotle explained the completeness of action as a structure of being, and the other three put their weight on practices of discipline and training. Erasing these differences and merging them into one would leave none of them accurately read.
 
@@ -704,7 +704,7 @@ Some things remain unconfirmed. Whether year-end recaps actually change users' l
 2. Dredge, Stuart. “Spotify Wrapped 2025 attracted over 200m users in first day.” Music Ally. December 5, 2025. https://musically.com/2025/12/05/spotify-wrapped-2025-attracted-over-200m-users-in-first-day/
 3. Apple. “Apple launches Journal app, a new app for reflecting on everyday moments.” Apple Newsroom. December 2023. https://www.apple.com/newsroom/2023/12/apple-launches-journal-app-a-new-app-for-reflecting-on-everyday-moments/
 4. Shim, Hyoung-june. “The Emergence of and Changes in the Ritualized Behavior Referred to as ‘God-saeng-sal-gi’ and Related Implications” (in Korean). Journal of Religious Studies [Jonggyo Yeongu] 83(3) (2023): 27–56. https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003039275
-5. Hyun, Soo-ah. “South Korea's Happiness Ranking Falls to 67th for Third Consecutive Year.” Seoul Economic Daily. March 19, 2026 (reporting the 2026 World Happiness Report). https://en.sedaily.com/society/2026/03/19/south-koreas-happiness-ranking-falls-to-67th-for-third
+5. Helliwell, John F., Lara B. Aknin, Haifang Huang, Mariano Rojas, Shun Wang, Vicente Guerra, and Adam Danyluk. “International Evidence on Happiness and Social Media.” In World Happiness Report 2026, ch. 2. Ranking table (Republic of Korea, 67th, 6.040) and time-series data WHR26_Data_Figure_2.1.xlsx. https://worldhappiness.report/ed/2026/ doi:10.18724/whr-db0f-2b39
 6. Annabell, Taylor, and Nina Vindum Rasmussen. “An algorithmic event: The celebration and critique of Spotify Wrapped.” New Media & Society (2025). https://doi.org/10.1177/14614448251391301
 7. Valiati, Vanessa Amália Dalpizol, Ludmila Lupinacci, and Felipe Bonow Soares. “Wrap your head around it: algorithmic self-making and performances of taste on Spotify Wrapped.” Information, Communication & Society (2026). https://doi.org/10.1080/1369118x.2026.2647352
 8. Song, Inhwa, Kwangyoung Lee, and Janghee Cho. “Constructing Everyday Well-Being: Insights from God-Saeng (God生) for Personal Informatics.” CHI Conference on Human Factors in Computing Systems (CHI ’26). 2026. https://doi.org/10.1145/3772318.3790766
