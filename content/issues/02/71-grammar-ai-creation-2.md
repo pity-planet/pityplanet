@@ -1,6 +1,6 @@
 ---
 title_en: Creative Grammar in the Age of AI; A Genre-Centred Analysis 2
-title_ko: AI 시대의 창작 문법; 장르 중심 분석 2
+title_ko: "[연재_AI 시대의 창작 문법; 장르 중심 분석] 2회, 시간 예술과 복합 예술"
 dek_en: When anyone can make things, who builds a language of their own?
 dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
 cover_en: How picture and sound, word and body, and editing and technology became grammar
@@ -13,7 +13,7 @@ topic: 문화
 category_ko: 문화
 category_en: Culture
 category: culture
-order: 12
+order: 4
 author: 에디터 @yhk
 summary_ko: 1회가 샤프트 사례와 건축, 조각의 문법을 확인한 데 이어, 2회는 시각예술과 음악, 문학과 공연예술, 영화와 미디어예술에서 문법을 바꾼 창작자를 같은 방식으로 견준다.\n그림과 소리, 말과 몸, 편집과 기술이 차례로 문법의 재료가 되는 과정을 따라가며, 각 창작자가 어떤 규칙을 어기고 어떤 제약을 새 규칙으로 삼았는지 기관 자료와 작가 본인의 발언, 공개된 해설로 확인한다.\n만화와 비디오게임, 열 가지 예술의 공통점은 3회에서 이어진다.
 summary_en: Following Part 1, which checked the SHAFT case and the grammar of architecture and sculpture, Part 2 compares creators who changed grammar in visual art and music, literature and the performing arts, and film and media art in the same way.\nIt follows how picture and sound, word and body, and editing and technology become the material of grammar in turn, and checks from institutional material, the artists' own remarks and published commentary which rules each creator broke and which constraints became new rules.\nComics and video games, and what the ten arts share, continue in Part 3.

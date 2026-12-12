@@ -1,6 +1,6 @@
 ---
 title_en: "Trauma: How Pain Becomes a Concept"
-title_ko: "트라우마, 고통이 개념으로 팽창하는 과정"
+title_ko: "[연재_세계를 설명하는 키워드들] 트라우마, 고통이 개념으로 팽창하는 과정"
 dek_en: In a 2023 Seoul survey 98.8% reported a potentially traumatic event, but only about 9% were judged likely to have PTSD.
 dek_ko: 2023년 서울 시민 조사에서 외상 사건을 겪은 사람은 98.8%였으나 평가를 거친 뒤 장애 가능성이 있는 사람은 약 9%였다.
 cover_en: 98.8% to 9%
@@ -13,7 +13,7 @@ topic: 철학
 category_ko: 문화
 category_en: Culture
 category: culture
-order: 19
+order: 4
 author: 에디터 @yhk
 summary_ko: 트라우마는 몸의 상처를 뜻하던 말에서 출발해 1980년 외상 후 스트레스 장애라는 진단명이 되었고, 지금은 회식 다음 날의 불쾌한 기억에서 재난 생존자의 증상까지 한 단어로 쓰인다. 이 글은 이 말이 어떤 계보에서 범위를 넓혀 왔는지와, 넓어진 말이 사람을 돕는 도구에서 설명을 흐리는 함정으로 바뀌는 지점을 밝히고자 한다.\n해즐럼의 개념 팽창 논의와 진단 기준 A의 개정사를 따라 개념의 이력을 정리하고, 심리학에서는 사건 자체보다 평가와 대처가 반응을 정한다는 점, 대부분의 사람이 회복한다는 점, 이름이 위안과 기대를 함께 준다는 점, 사건 뒤의 관계와 화면으로 접하는 충격이 미치는 영향을 차례로 살핀다.\n한국에서는 세월호와 이태원, 비상계엄과 광주의 5·18 트라우마센터를 사례로 들고, 2023년 서울 시민 1,000명 조사에서 외상 사건을 겪은 사람 98.8%, 선별 양성 236명, 평가를 거친 가능성 90명으로 이어지는 거리를 읽는다. 2024년 12월 계엄 이후 응답자의 66.2%가 트라우마를 경험했다고 답한 조사는 임상 진단과 다른 질문의 답임을 구분한다.\n끝으로 개념의 확장이 인정의 진전이기도 하다는 반례와 자료의 한계를 짚고, 충격과 반응과 증상을 나누어 말하자는 제안으로 논의를 맺는다.
 summary_en: Trauma began as a word for bodily wounds, became the diagnosis of PTSD in 1980, and now covers everything from a bad memory after a company dinner to the symptoms of disaster survivors. This study traces how its range widened and where a concept that helps people turns into a trap. In a 2023 Seoul survey 98.8% reported a potentially traumatic event, 236 screened positive and 90 were judged likely cases.

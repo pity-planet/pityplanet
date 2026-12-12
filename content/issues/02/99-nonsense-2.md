@@ -13,7 +13,7 @@ topic: 헛소리
 category_ko: 헛소리
 category_en: Nonsense
 category: nonsense
-order: 11
+order: 14
 author: 에디터 @yhk
 summary_ko: 쉬는 날에도 쉰 것 같지 않은 까닭을 따져 보는 글이다. 혼자 방에 앉아 있게 했더니 일부 참가자가 전기 충격을 스스로 택했다는 실험이 한쪽에 있고, 혼자 생각하는 시간이 그리 나쁘지 않았다는 반론이 다른 쪽에 있다.\n2014년 서울광장의 멍때리기 대회는 아무것도 안 하는 일에 심사 기준이 붙으면 잘하는 사람과 못하는 사람이 생긴다는 점을 보여 주고, 쉬는 뇌도 쉬지 않는다는 뇌과학 연구가 이 장면의 배경으로 놓인다.\n시간을 돈으로 셈하는 오래된 말버릇, 쉼을 재고 배우고 전시하게 되는 흐름, 취미마저 장비와 기록과 공유의 순서를 밟는 사정이 쉬는 시간의 죄책감을 키운다고 짚는다. 글은 제목이 틀렸다고 인정하고 끝난다.
 summary_en: This column looks lightly at why a day off does not feel like rest, along three lines. In one experiment some participants chose to give themselves electric shocks rather than sit alone in a room, and the reading that people prefer doing something to doing nothing is met by the reply that sitting and thinking was not that bad. The 2014 Space Out Competition at Seoul Plaza shows that once judging rules are attached to doing nothing, there are people who do it well and people who do it badly, and neuroscience that finds the resting brain is not resting stands behind the scene. An old habit of counting time as money, and the sequence of gear, records and sharing that follows a hobby, feed the guilt over idle hours. The column ends by admitting that its title is wrong.

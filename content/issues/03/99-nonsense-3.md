@@ -13,7 +13,7 @@ topic: 헛소리
 category_ko: 헛소리
 category_en: Nonsense
 category: nonsense
-order: 11
+order: 14
 author: 에디터 @yhk
 summary_ko: 작은 행복을 기록하는 일이 소소하지 않은 수고를 요구하게 된 사정에서 출발한다. 소확행은 1986년 무라카미 하루키의 수필집에서 나온 말로 2017년 트렌드 책이 한국에 소개했고, 이름이 붙은 뒤로는 챙겨야 할 목록이 되었다.\n모든 일에 의미를 붙이는 습관을 의미를 묻지 않는 놀이와 수집의 오래된 자리에 견주어 본다. 허버트 사이먼이 1956년에 만든 만족화라는 말과 이후 연구는 최선을 찾는 사람이 결과는 더 좋아도 만족은 낮을 수 있음을 보여 준다.\n괜찮다는 말이 한국어에서 거절과 승낙과 평가를 겸한다는 점을 빌려 중간 의견이 대화에서 의견으로 쳐지지 않는 사정을 짚고, 적당히 친한 사이의 쓸모와 적당히 싫어하는 자유를 이야기한다. 글은 연재 제목에 든 소고라는 말로 끝난다.
 summary_en: Starting from the fact that recording a small happiness now takes effort that is not small, this column looks lightly at the habit of attaching meaning to everything and at the value of "good enough." The Korean term for small but certain happiness comes from a 1986 essay collection by Haruki Murakami and was introduced to Korea by a 2017 trend book, after which it became a list to be kept up. Herbert Simon's 1956 term satisficing and later studies show that people who look for the best can get better results yet feel less satisfied. Using the fact that the Korean word for "fine" serves as refusal, consent and verdict at once, the column notes how a middling opinion fails to count as an opinion in conversation. It ends on the word in the series title, which also names a small drum.
