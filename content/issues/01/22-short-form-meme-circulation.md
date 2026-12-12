@@ -64,7 +64,7 @@ date: 2026-12-12
 
 ### 1. 밈
 
-밈(meme)이라는 말은 리처드 도킨스가 1976년 『이기적 유전자』에서 만들었다. 유전자가 몸에서 몸으로 복제되듯 노래 한 소절, 유행하는 말투, 옷 입는 방식이 사람의 머리에서 머리로 복제된다고 보고 그 단위에 이름을 붙였다.[^16] 이 단어가 인터넷에서 새 쓰임을 얻었다. 리모어 시프먼(Limor Shifman)은 디지털 밈을 서로 닮은 여러 변형의 묶음으로 보자고 했고, 한 밈을 이루는 요소를 내용, 형식, 태도의 세 차원으로 나누어 분석하는 틀을 제안했다.[^7] 내용은 무엇을 말하는가, 형식은 어떻게 만들어졌는가, 태도는 만든 사람이 그 내용과 어떤 거리를 두는가를 가리킨다. 이 틀을 따르면 어떤 영상이 밈인지는 따라 만든 다른 영상들과의 관계로 정해진다.
+서론의 질문에 답하려면 먼저 밈과 숏폼, 추천 피드를 어떤 개념으로 읽어 왔는지부터 짚어야 한다. 밈(meme)이라는 말은 리처드 도킨스가 1976년 『이기적 유전자』에서 만들었다. 유전자가 몸에서 몸으로 복제되듯 노래 한 소절, 유행하는 말투, 옷 입는 방식이 사람의 머리에서 머리로 복제된다고 보고 그 단위에 이름을 붙였다.[^16] 이 단어가 인터넷에서 새 쓰임을 얻었다. 리모어 시프먼(Limor Shifman)은 디지털 밈을 서로 닮은 여러 변형의 묶음으로 보자고 했고, 한 밈을 이루는 요소를 내용, 형식, 태도의 세 차원으로 나누어 분석하는 틀을 제안했다.[^7] 내용은 무엇을 말하는가, 형식은 어떻게 만들어졌는가, 태도는 만든 사람이 그 내용과 어떤 거리를 두는가를 가리킨다. 이 틀을 따르면 어떤 영상이 밈인지는 따라 만든 다른 영상들과의 관계로 정해진다.
 
 <aside class="term"><b>밈</b> 사람들이 서로 따라 하고 바꿔 가며 퍼뜨리는 문화의 단위. 한 편의 영상보다는 그 영상을 닮은 수많은 변형이 만드는 흐름을 가리킨다. 챌린지 춤, 유행하는 효과음, 같은 틀에 말만 바꿔 넣는 자막 영상이 모두 해당한다.</aside>
 
@@ -90,7 +90,7 @@ date: 2026-12-12
 
 ### 1. 한국
 
-콘진원 조사에서 숏폼 이용자가 가장 많이 쓰는 플랫폼은 유튜브 쇼츠다. 이용률은 쇼츠가 93.4%였고, 인스타그램 릴스가 30.9%, 틱톡이 21.1%, 네이버 클립이 6.7%였다. 합이 100%를 넘으므로 복수 응답이다.[^4] 숏폼 연구의 상당수가 틱톡을 중심에 두는 것과 달리 한국에서 가장 널리 쓰이는 플랫폼은 유튜브 쇼츠다. 한국에서 밈이 퍼지는 길도 상당 부분 쇼츠를 지날 것이다.
+개념을 갖추었으니 밈이 실제로 어디를 지나가는지를 본다. 콘진원 조사에서 숏폼 이용자가 가장 많이 쓰는 플랫폼은 유튜브 쇼츠다. 이용률은 쇼츠가 93.4%였고, 인스타그램 릴스가 30.9%, 틱톡이 21.1%, 네이버 클립이 6.7%였다. 합이 100%를 넘으므로 복수 응답이다.[^4] 숏폼 연구의 상당수가 틱톡을 중심에 두는 것과 달리 한국에서 가장 널리 쓰이는 플랫폼은 유튜브 쇼츠다. 한국에서 밈이 퍼지는 길도 상당 부분 쇼츠를 지날 것이다.
 
 <figure class="chart" id="fig1">
 <figcaption><b>그림 1</b> 한국 숏폼 이용 플랫폼별 이용률 (%)</figcaption>
@@ -163,7 +163,7 @@ date: 2026-12-12
 
 ### 1. 피드는 무엇을 보고 고르는가
 
-플랫폼이 추천 원리를 공개해도 실제 동작은 바깥에서 확인하기 어렵다. 그래서 연구자들은 가짜 계정을 여러 개 만들어 정해진 행동을 시키고 피드가 어떻게 달라지는지를 기록한다.
+이용 현황은 이용자가 어디에서 보는지를 알려 줄 뿐, 무엇이 눈앞에 놓이는지는 알려 주지 않는다. 그 답은 유통 구조에 있다. 플랫폼이 추천 원리를 공개해도 실제 동작은 바깥에서 확인하기 어렵다. 그래서 연구자들은 가짜 계정을 여러 개 만들어 정해진 행동을 시키고 피드가 어떻게 달라지는지를 기록한다.
 
 <aside class="term"><b>가짜 계정 감사</b> 연구자가 실제 이용자처럼 보이는 계정을 여러 개 만들어 같은 앱에서 정해진 행동을 시키고, 피드에 무엇이 뜨는지 기록해 알고리즘의 동작을 추정하는 방법. 영어로는 '삭 퍼핏(sock puppet) 감사'라 한다. 실제 이용자의 기록을 볼 수 없을 때 쓴다.</aside>
 
@@ -214,7 +214,7 @@ Lee와 Kim은 2025년 논문에서 원본과 재가공 영상을 모두 본 경�
 
 ### 1. 한정된 주의와 짧아지는 수명
 
-밈이 얼마나 오래 사는지를 직접 잰 연구는 틱톡 밖에 더 많다. 그 구조를 먼저 읽어 두면 숏폼에서 일어나는 일을 해석하기 쉽다.
+유통 구조가 밈을 퍼뜨리는 방식을 보았으니 이제 퍼진 밈이 얼마나 버티는지를 묻는다. 밈이 얼마나 오래 사는지를 직접 잰 연구는 틱톡 밖에 더 많다. 그 구조를 먼저 읽어 두면 숏폼에서 일어나는 일을 해석하기 쉽다.
 
 Weng 등은 2012년 『사이언티픽 리포트(Scientific Reports)』 논문에서, 사람들이 받는 정보 중 일부에만 주의를 줄 수 있는 세계를 모형으로 만들었다. 이 모형에서는 몇 개의 밈만 크게 퍼지고 대부분은 퍼지지 않으며, 밈마다 인기와 지속 기간이 크게 다르다. 이 차이는 밈의 내용이 가진 가치를 가정하지 않고도 주의의 경쟁과 네트워크 구조만으로 설명되었고, 결과는 트위터 자료와 일치했다.[^13] 다시 말해 어떤 밈의 성공에는 내용의 재미 말고도 같은 시간에 다른 콘텐츠와 벌이는 주의 경쟁이 크게 작용할 수 있다.
 
@@ -261,7 +261,7 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 ### 1. 상위 10% 곡이 틱톡 영상 제작의 96%를 차지한다
 
-숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다.[^9]
+수명이 짧은 밈 가운데 일부는 사라지기 전에 다른 시장으로 옮겨 간다. 숏폼의 인기가 가장 분명하게 다른 시장으로 옮겨 가는 곳은 음악이다. Harper가 짚은 대로 틱톡은 음악이 기업의 홍보 언어와 앱 화면의 중심에 놓인 플랫폼이다. 같은 소리를 쓰는 영상이 한꺼번에 쌓이면서 이름 없는 이용자들의 놀이가 곡의 인지도를 끌어올린다. Harper는 이런 집단 창작 가운데 우스꽝스러운 신기한 작품이 큰 정서적 울림을 얻는 경우가 많다고 보았다.[^9]
 
 Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아 두 플랫폼의 인기곡이 어떻게 다른지, 서로에게 어떤 영향을 주는지 분석했다. 메이저 음반사의 비중과 장르, 콘텐츠 특성이 두 플랫폼의 인기곡에서 뚜렷이 달랐고, 스포티파이의 인기가 틱톡보다 앞설 수 있다는 증거도 일부 있었다.[^43] 틱톡에서 뜬 곡이 스포티파이로 간다는 통념과 순서가 거꾸로인 경우가 있다는 뜻이다.
 
@@ -294,7 +294,7 @@ Winkler 등의 자료에서 상위 10%가 영상 제작의 96%를 차지했으�
 
 ### 1. 올해의 단어가 브레인 롯에서 슬롭으로 옮겨 갔다
 
-옥스퍼드가 2024년 '브레인 롯'을 고르고 이듬해 메리엄웹스터가 '슬롭'을 골랐다는 사실은 위에서 보았다. 메리엄웹스터는 슬롭을 AI로 대량 생산하는 저품질 디지털 콘텐츠로 정의하고, 한 해 동안 쏟아진 터무니없는 영상과 쓸모없는 AI 글을 이유로 들었다. 두려움보다 조롱의 어조로 AI를 대하는 말이라고도 설명했다.[^6]
+지금까지는 사람이 만든 영상을 전제로 구조를 읽었다. 2025~2026년에는 그 전제가 흔들렸다. 옥스퍼드가 2024년 '브레인 롯'을 고르고 이듬해 메리엄웹스터가 '슬롭'을 골랐다는 사실은 위에서 보았다. 메리엄웹스터는 슬롭을 AI로 대량 생산하는 저품질 디지털 콘텐츠로 정의하고, 한 해 동안 쏟아진 터무니없는 영상과 쓸모없는 AI 글을 이유로 들었다. 두려움보다 조롱의 어조로 AI를 대하는 말이라고도 설명했다.[^6]
 
 ### 2. AI 슬롭의 규모
 
@@ -339,7 +339,7 @@ AI는 밈을 만드는 비용만 바꾸지 않는다. Kang과 Lou는 2022년 틱
 
 ### 1. 중독 설계를 겨냥한 규제
 
-규제가 손대는 곳은 영상이 나오는 방식이다.
+AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손대는 곳은 영상이 나오는 방식이다.
 
 <p class="tcap" id="tab3"><b>표 3</b> 숏폼 유통 설계를 겨냥한 규제와 소유 구조 변화, 2025~2026년</p>
 
@@ -502,7 +502,7 @@ The design has limits. Platforms do not release their viewing and recommendation
 
 ### 1. Memes
 
-Richard Dawkins coined "meme" in *The Selfish Gene* in 1976. Just as genes copy from body to body, he argued, a tune, a catchphrase or a way of dressing copies from mind to mind, and the unit deserved a name.[^16] The word later found a new use online. Limor Shifman proposed treating a digital meme as a group of similar variants, not a single video or picture, and offered a way to analyse the members of such a group along three dimensions: content, form and stance.[^7] Content is what is said, form is how it is made, and stance is the distance its maker keeps from the content. On this view whether a clip is a meme depends on its relation to the other clips made after it.
+To answer the opening question, we first need the concepts that earlier research has used for memes, short video and feeds. Richard Dawkins coined "meme" in *The Selfish Gene* in 1976. Just as genes copy from body to body, he argued, a tune, a catchphrase or a way of dressing copies from mind to mind, and the unit deserved a name.[^16] The word later found a new use online. Limor Shifman proposed treating a digital meme as a group of similar variants, not a single video or picture, and offered a way to analyse the members of such a group along three dimensions: content, form and stance.[^7] Content is what is said, form is how it is made, and stance is the distance its maker keeps from the content. On this view whether a clip is a meme depends on its relation to the other clips made after it.
 
 <aside class="term"><b>Meme</b> A unit of culture that people copy, alter and pass on. It refers less to one video than to the stream of variants that resemble it: a challenge dance, a sound that catches on, a caption template in which only the words change.</aside>
 
@@ -528,7 +528,7 @@ When the centre of the feed moves from friends and subscriptions to the algorith
 
 ### 1. Korea
 
-In the KOCCA survey, YouTube Shorts is the platform short-form users reach for most. Use stood at 93.4% for Shorts, 30.9% for Instagram Reels, 21.1% for TikTok and 6.7% for Naver Clip. The total passes 100%, so respondents could name several.[^4] Much international research puts TikTok at the centre, but in Korea the most widely used platform is Shorts. The route by which memes spread in Korea probably passes largely through Shorts.
+With the concepts in place, we can ask where memes actually travel. In the KOCCA survey, YouTube Shorts is the platform short-form users reach for most. Use stood at 93.4% for Shorts, 30.9% for Instagram Reels, 21.1% for TikTok and 6.7% for Naver Clip. The total passes 100%, so respondents could name several.[^4] Much international research puts TikTok at the centre, but in Korea the most widely used platform is Shorts. The route by which memes spread in Korea probably passes largely through Shorts.
 
 <figure class="chart" id="fig1">
 <figcaption><b>Figure 1</b> Use of short-form platforms in Korea (%)</figcaption>
@@ -601,7 +601,7 @@ Read together, these figures describe two layers of short-form circulation. In o
 
 ### 1. What the feed looks at
 
-Even when a platform publishes its principles, how its recommender behaves is hard to check from outside. Researchers therefore create many fake accounts, give them set behaviours, and record how the feed changes.
+Usage figures say where people watch but not what is put in front of them. The answer lies in the structure of circulation. Even when a platform publishes its principles, how its recommender behaves is hard to check from outside. Researchers therefore create many fake accounts, give them set behaviours, and record how the feed changes.
 
 <aside class="term"><b>Sock-puppet audit</b> A method in which researchers create accounts that look like real users, have them behave in set ways in the same app, and record what appears in the feed, in order to infer how the algorithm works. It is used when real users' records cannot be seen.</aside>
 
@@ -652,7 +652,7 @@ Kangwoo Lee and Hun Kim surveyed users who had seen both originals and re-edits.
 
 ### 1. Limited attention and shrinking lives
 
-Studies that measure directly how long memes live lie mostly outside TikTok. Reading their structure first makes it easier to interpret what happens in short video.
+Having seen how circulation spreads a meme, we now ask how long it holds. Studies that measure directly how long memes live lie mostly outside TikTok. Reading their structure first makes it easier to interpret what happens in short video.
 
 Lilian Weng and colleagues built a model in 2012 in *Scientific Reports* of a world where people can attend to only part of the information they receive. In it a few memes go viral and most do not, and popularity and persistence vary hugely among memes. Competition for attention and the structure of the network explained that variation without assuming that some ideas have greater intrinsic value, and the predictions matched Twitter data.[^13] The success of a given meme may owe much to its competition for attention with other content at the same moment, and not only to how funny it is.
 
@@ -699,7 +699,7 @@ Variation changes how a life runs. The dictionary site listed "six-sendy" and "4
 
 ### 1. The top 10% of songs take 96% of TikTok creations
 
-Music is where short video's popularity most clearly moves into another market. As Harper notes, TikTok is a platform with music at the centre of its corporate promotion and its screen. When videos using the same sound pile up, the play of unnamed users lifts a song's recognition. She finds that among such collective creations, odd novelty pieces often gain great emotional resonance.[^9]
+Some memes move to another market before their short lives end. Music is where short video's popularity most clearly moves into another market. As Harper notes, TikTok is a platform with music at the centre of its corporate promotion and its screen. When videos using the same sound pile up, the play of unnamed users lifts a song's recognition. She finds that among such collective creations, odd novelty pieces often gain great emotional resonance.[^9]
 
 Na Ta and colleagues collected two years of daily hit-song charts from TikTok and Spotify and analysed how the hits differ and how each platform influences the other. Major-label share, genre and content features differed clearly between the hits of the two platforms, and there was some evidence that popularity on Spotify can precede popularity on TikTok.[^43] In some cases the order runs opposite to the common belief that a song rises on TikTok and then moves to Spotify.
 
@@ -732,7 +732,7 @@ What moves out of short video is not only songs. In the KOCCA survey above, 33.3
 
 ### 1. The word of the year moved from brain rot to slop
 
-Oxford picked "brain rot" in 2024 and Merriam-Webster picked "slop" the next year. Merriam-Webster defined slop as low-quality digital content produced in quantity with AI, citing the absurd videos and junk AI writing of the year, and said the word takes a mocking tone toward AI more than a fearful one.[^6]
+So far the structure has been read on the assumption that people make the videos. In 2025 and 2026 that assumption wavered. Oxford picked "brain rot" in 2024 and Merriam-Webster picked "slop" the next year. Merriam-Webster defined slop as low-quality digital content produced in quantity with AI, citing the absurd videos and junk AI writing of the year, and said the word takes a mocking tone toward AI more than a fearful one.[^6]
 
 ### 2. Scale
 
@@ -777,7 +777,7 @@ The seeking side has begun to change too. In the Reuters Institute's 2026 report
 
 ### 1. Rules aimed at addictive design
 
-Regulation now reaches the way video arrives.
+As AI-made content filled feeds, the regulatory debate sped up. Regulation now reaches the way video arrives.
 
 <p class="tcap" id="tab3"><b>Table 3</b> Rules and ownership changes aimed at the design of short-form circulation, 2025 and 2026</p>
 
