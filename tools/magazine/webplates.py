@@ -1,0 +1,48 @@
+"""Web versions of the print opener plates (typographic and colour-field spreads from printparts.spread_visual).
+The print page is 216 x 281 mm; here the same layout scales with the column width (container query units)."""
+import re
+import html
+
+MM = 100 / 216  # cqw per mm
+
+
+def _mm(m):
+    return f'{float(m.group(1)) * MM:.3f}cqw'
+
+
+def _pt(m):
+    return f'{float(m.group(1)) * 0.3528 * MM:.3f}cqw'
+
+
+def plate(a):
+    """Return (html, caption) for an article's opener plate, or ('', '') when print uses plain paper or a photograph."""
+    fm = a['fm']
+    if fm.get('image'): return '', ''
+    import printparts as PP
+    import print as PR  # lazy: print.py imports build
+    ctx = dict(ascii=lambda *x: '', cap=lambda slug: '', chs=PR.article_chapters)
+    try:
+        v = PP.spread_visual(a['slug'], a, 0, 'L', ctx)
+    except Exception:
+        return '', ''
+    if not v.strip(): return '', ''
+    caps = re.findall(r'<div class="ds-cap"[^>]*>(.*?)</div>', v, flags=re.S)
+    v = re.sub(r'<div class="ds-cap"[^>]*>.*?</div>', '', v, flags=re.S)
+    v = re.sub(r'(-?\d*\.?\d+)mm', _mm, v)
+    v = re.sub(r'(\d*\.?\d+)pt', _pt, v)
+    v = v.replace('font-family="Px"', 'font-family="Galmuri11, monospace"')
+    cap = ' '.join(html.unescape(re.sub('<[^>]+>', '', c)).strip() for c in caps)
+    return f'<div class="plate-in" aria-hidden="true">{v}</div>', html.escape(cap)
+
+
+CSS = '''
+.art-plate{margin:0 0 2rem;max-width:var(--plate-w,34rem)}
+.plate-in{position:relative;aspect-ratio:216/281;container-type:inline-size;overflow:hidden;background:#F7F3EA;border:1px solid #000}
+.plate-in>*{position:absolute}
+.plate-in .big{font-family:Unbounded,sans-serif;font-weight:700;letter-spacing:-.06em;line-height:.78;white-space:nowrap;color:#FF3D00}
+.plate-in .vert{writing-mode:vertical-rl;font:700 4.9cqw/1.15 Galmuri11,monospace;color:#FF3D00;white-space:nowrap}
+.plate-in .tl{left:6.94cqw;right:6.94cqw;top:13.9cqw;bottom:13.9cqw}
+.plate-in .tl svg{width:100%;height:100%}
+.plate-in svg{overflow:visible}
+.art-plate figcaption{font:.78rem/1.6 Galmuri11,monospace;margin-top:.6rem}
+'''

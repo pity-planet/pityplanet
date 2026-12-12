@@ -539,6 +539,12 @@ def page_article(issue, i, B='../../../'):
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
     ccap = bi(esc(fm.get('image_credit_en', '')), esc(fm.get('image_credit_ko', ''))) if fm.get('image_credit_en') or fm.get('image_credit_ko') else ''
     cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt="{esc(fm.get("image_alt", ""))}">' + (f'<figcaption>{ccap}</figcaption>' if ccap else '') + '</figure>' if fm.get('image') else ''
+    if not cover:
+        try:
+            import webplates
+            _pl, _pc = webplates.plate(a)
+            if _pl: cover = f'<figure class="art-plate">{_pl}' + (f'<figcaption>{_pc}</figcaption>' if _pc else '') + '</figure>'
+        except Exception as e: print('plate skipped', a['slug'], e)
     dt = esc(fm.get('date', '').replace('-', '.'))
     bl = [dt] if dt else []
     bl.append(bi(f"Issue {int(issue['num']):02d}", f"{int(issue['num']):02d}호"))
@@ -687,7 +693,8 @@ def main():
     for p, s in pages.items(): write(p, s.replace('@@CANON@@', SITE + (p[:-10] if p.endswith('index.html') else p)))
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     for f in ('favicon.svg', 'favicon_32.png', 'favicon_192.png'): shutil.copy(os.path.join(HERE, 'logo', f), os.path.join(ROOT, 'mag', 'img', f))
-    write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read())
+    import webplates
+    write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read() + webplates.CSS)
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
     write('mag/mag.js', open(os.path.join(HERE, 'script.js'), encoding='utf-8').read())
