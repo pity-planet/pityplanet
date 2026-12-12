@@ -1,0 +1,12 @@
+{
+ "repo": "pity-planet/pityplanet",
+ "repo_id": "R_kgDOWIzz7Q",
+ "category": "Comments",
+ "category_id": "",
+ "mapping": "pathname",
+ "strict": "0",
+ "reactions_enabled": "1",
+ "emit_metadata": "0",
+ "input_position": "top",
+ "theme": "light"
+}

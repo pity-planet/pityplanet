@@ -293,7 +293,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
     og = og or 'mag/img/og.png'
     ogm = f'<meta property="og:image" content="{SITE}{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{og}"><meta name="twitter:title" content="{esc(t)}"><meta name="twitter:description" content="{esc(d_en)}">'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<script>document.documentElement.className='js';try{{var _f=localStorage.getItem('ww_fs');if(_f==='s'||_f==='l')document.documentElement.setAttribute('data-fs',_f)}}catch(e){{}};(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
+<script>document.documentElement.className='js';try{{var _f=localStorage.getItem('ww_fs');if(_f==='s')_f='1';if(_f==='l')_f='3';if(_f==='1'||_f==='3'||_f==='4')document.documentElement.setAttribute('data-fs',_f)}}catch(e){{}};(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
 <link rel="icon" type="image/svg+xml" href="{B}mag/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="{B}mag/img/favicon_32.png"><link rel="apple-touch-icon" href="{B}mag/img/favicon_192.png">
@@ -466,6 +466,18 @@ def notes(h, lang):
     return h
 
 
+def comments_html():
+    """giscus (GitHub Discussions) comments. Rendered only when tools/magazine/giscus.json has a category_id,
+    i.e. after Discussions is enabled and the giscus app is installed. Loaded on demand (button), never in print."""
+    try: cfg = json.load(open(os.path.join(HERE, 'giscus.json'), encoding='utf-8'))
+    except Exception: return ''
+    if not (cfg.get('repo') and cfg.get('repo_id') and cfg.get('category_id')): return ''
+    attrs = ' '.join(f'data-{k.replace("_", "-")}="{esc(str(v))}"' for k, v in cfg.items())
+    return (f'<section class="comments" aria-labelledby="cmt-h" {attrs}><h2 id="cmt-h">{bi("Comments", "댓글")}</h2>'
+            f'<p class="cmt-note">{bi("Comments live in GitHub Discussions; signing in with a GitHub account is required to post.", "댓글은 GitHub Discussions에 쌓이고, 쓰려면 GitHub 계정으로 로그인해야 한다.")}</p>'
+            f'<button type="button" class="cmt-open">{bi("Open comments", "댓글 열기")}</button><div class="cmt-slot"></div></section>')
+
+
 def anchor(h, lang):
     k = [0]
     def f(m):
@@ -532,7 +544,7 @@ def page_article(issue, i, B='../../../'):
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True)}</div></header>{cover}
-<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="s" aria-label="{'Smaller / 작게'}">{bi('A', '가')}</button><button type="button" data-fs="m" aria-label="{'Default / 기본'}">{bi('A', '가')}</button><button type="button" data-fs="l" aria-label="{'Larger / 크게'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div></div></div>
+<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
 
