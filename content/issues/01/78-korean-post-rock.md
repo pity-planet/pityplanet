@@ -1,6 +1,6 @@
 ---
-title_en: "The Lineage of Korean Post-Rock"
-title_ko: 한국 포스트록의 계보
+title_en: "Korean Post-Rock, from Yellow Kitchen to Jambinai"
+title_ko: 한국 포스트록, 옐로우키친에서 잠비나이까지
 dek_en: From Yellow Kitchen to Jambinai. From a 1996 split record to the Hongdae live clubs of 2026, this piece lines up records, venues and awards, and checks the overseas music each act has been placed beside.
 dek_ko: 옐로우키친에서 잠비나이까지. 1996년의 스플릿 음반에서 2026년 홍대 라이브클럽의 현재까지, 음반과 공연장, 시상 기록을 맞추고 각 팀이 어떤 해외 음악 곁에 놓였는지를 살핀다.
 cover_en: Two 1996 bands shared one record
