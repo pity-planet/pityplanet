@@ -476,6 +476,19 @@
       var r = new FileReader(); r.onload = function () { $('#csvta').value = String(r.result).slice(0, 400000); useCSV($('#csvta').value); }; r.readAsText(f); e.target.value = '';
     };
     $('#csvapply').onclick = function () { useCSV($('#csvta').value); };
+    /* drop or paste a file anywhere on the page */
+    function take(f) {
+      if (!f) return;
+      if (/^image\//.test(f.type)) useImage(f); else if (/^video\//.test(f.type)) useVideo(f);
+      else if (/csv|text|\.(csv|tsv|txt)$/i.test(f.type + f.name)) { var r = new FileReader(); r.onload = function () { $('#csvta').value = String(r.result).slice(0, 400000); useCSV($('#csvta').value); }; r.readAsText(f); }
+    }
+    document.addEventListener('dragover', function (e) { e.preventDefault(); });
+    document.addEventListener('drop', function (e) { e.preventDefault(); take(e.dataTransfer && e.dataTransfer.files[0]); });
+    document.addEventListener('paste', function (e) { var fs = e.clipboardData && e.clipboardData.files; if (fs && fs[0]) take(fs[0]); });
+    document.addEventListener('keydown', function (e) {
+      if (/INPUT|TEXTAREA|SELECT/.test((e.target.tagName || ''))) return;
+      if (e.key === ' ') { e.preventDefault(); $('#pause').click(); } else if (e.key === 's') savePNG(); else if (e.key === 'k') $('#key').click();
+    });
     document.addEventListener('visibilitychange', function () { if (!document.hidden) needDraw = true; });
     setSize();
     var fontsReady = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('13px OpMono', '가a'), document.fonts.load('700 40px OpUnb', '.web')]) : Promise.resolve();
