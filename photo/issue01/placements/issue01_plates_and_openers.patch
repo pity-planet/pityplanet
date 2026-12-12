@@ -1,0 +1,123 @@
+diff --git a/content/issues/01/01-digital-transition.md b/content/issues/01/01-digital-transition.md
+index 0274ca0..a98586a 100644
+--- a/content/issues/01/01-digital-transition.md
++++ b/content/issues/01/01-digital-transition.md
+@@ -10,6 +10,10 @@ tag_ko: 연구
+ author: 
+ summary_ko: 이 연구는 디지털 전환이 예술 경험의 조건을 어떻게 바꾸는지 검토한다. 출발점이 되는 물음은 정서가 옅어진 환경에서도 대상이 분명한 감정이 가능한가이다. 먼저 네트워크와 추천 알고리즘이 감정과 대상의 관계에 개입하는 방식을 살핀다. 다음으로 기술복제에서 생성형 인공지능으로 넘어가며 작품의 정서적 진정성이 어디에 자리 잡는지 따진다. 끝으로 디지털 기록이 쉽게 사라지는 환경에서 작품이 고전으로 남는 조건을 정리한다. 방법은 문헌 연구이고, IFPI의 음반 산업 수익 자료, 글로리아 마크의 주의 지속 시간 연구, 퓨 리서치 센터의 웹 콘텐츠 소실 조사를 보조 지표로 쓴다. 검토 결과 디지털 환경의 정서 문제는 감정의 양보다 감정이 한 대상에 머무는 시간과 더 깊이 관련된다. 정서적 진정성은 창작자의 체험 한 곳에 귀속하기 어렵다. 고전의 조건에는 미학적 가치와 수용의 역사에 더해 기술적으로 접근할 수 있는가가 들어가야 한다.
+ tags: 디지털 전환 / digital transition / デジタル転換 / transition numérique / 정서 / affect / 感情 / affect / 대상 / object / 対象 / objet / 알고리즘 / algorithm / アルゴリズム / algorithme / 플랫폼 / platform / プラットフォーム / plateforme / 아우라 / aura / オーラ / aura / 복제 / reproduction / 複製 / reproduction / 생성 / generation / 生成 / génération / 생성형 인공지능 / generative AI / 生成AI / IA générative / 진정성 / authenticity / 真正性 / authenticité / 고전 / classic / 古典 / classique / 보존 / preservation / 保存 / conservation / 디지털 유산 / digital heritage / デジタル遺産 / patrimoine numérique / 아카이브 / archive / アーカイブ / archive / 주의 / attention / 注意 / attention / 기억 / memory / 記憶 / mémoire / 벤야민 / Benjamin / ベンヤミン / Benjamin
++image: img/01-great-wave.jpg
++image_alt: 가쓰시카 호쿠사이의 목판화 〈가나가와 해변의 높은 파도 아래〉
++image_credit_en: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print. The Metropolitan Museum of Art, JP1847, H. O. Havemeyer Collection. CC0 public domain. Duotone by .webwobble.
++image_credit_ko: 가쓰시카 호쿠사이, 〈가나가와 해변의 높은 파도 아래〉, 1830~32년경, 목판화. 메트로폴리탄미술관 JP1847, H. O. Havemeyer Collection. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
+ date: 2026-12-11
+ ---
+ === ko
+@@ -55,6 +59,12 @@ date: 2026-12-11
+ 
+ 발터 벤야민(Walter Benjamin)은 「기술복제시대의 예술작품」(1935~1936)에서 복제 기술이 작품의 아우라를 약화한다고 보았다. 아우라는 작품이 지금 여기에 단 한 번 존재한다는 사실, 곧 유일한 현존과 그 위에 쌓인 역사적 증언에서 나온다. 기술복제는 작품을 원래의 장소와 전통에서 떼어 내 더 많은 사람에게 보낸다. 접근이 넓어지는 만큼 작품의 권위와 수용 방식도 바뀐다. 벤야민은 이 변화가 예술의 무게중심을 제의 가치에서 전시 가치로 옮긴다고 썼다.
+ 
++<figure class="plate" id="pl1">
++<img src="img/01-printing.jpg" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="1600년경 인쇄소 안에서 활자를 짜고 종이를 찍는 사람들을 그린 동판화" loading="lazy">
++<figcaption><b>도판 1</b> 얀 콜라에르트 1세, 〈새로운 발명품들(노바 레페르타)〉 중 ‘책 인쇄의 발명’, 1600년경, 동판화.</figcaption>
++<p class="src">소장: 메트로폴리탄미술관, 소장번호 34.30(5). Harris Brisbane Dick Fund, 1934. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
++</figure>
++
+ 그로부터 90년 가까이 지난 지금 복제에는 비용이 거의 들지 않는다. 그런데도 아우라를 찾는 욕구는 줄지 않았다. 슈테판 베히톨트(Stefan Bechtold)와 크리스토퍼 존 스프리그먼(Christopher Jon Sprigman)은 「지식재산권과 아우라의 제조(Intellectual Property and the Manufacture of Aura)」(2023)에서 기계적·디지털 복제가 보편화된 뒤에도 아우라가 시들지 않았다고 분석한다. 두 사람은 아우라를 만드는 서사를 작가에 기대는 서사, 장소에 기대는 서사, 원본성에 기대는 서사로 나누고, 법과 시장이 이런 서사를 만들고 유지하는 데 관여한다고 본다.
+ 
+ NFT 시장이 대표적인 사례다. 2021년 3월 크리스티 경매에서 비플(Beeple)의 디지털 작품 〈Everydays: The First 5000 Days〉가 약 6,930만 달러에 낙찰되었다. 이미지 파일은 누구나 내려받아 볼 수 있었다. 값이 매겨진 것은 그 파일이 원본이라는 기록이었다. 복제가 쉬워질수록 유일성에 대한 욕구는 다른 형태로 다시 만들어진다.
+@@ -63,6 +73,12 @@ NFT 시장이 대표적인 사례다. 2021년 3월 크리스티 경매에서 비
+ 
+ 허버트 사이먼(Herbert A. Simon)은 1971년 글에서 정보가 많아지면 정보가 소비하는 것, 곧 받는 사람의 주의가 모자라게 된다고 썼다. 정보의 풍요가 주의의 빈곤을 낳는다는 이 진단은 이후 주의 경제(attention economy) 논의의 출발점이 되었다.
+ 
++<figure class="plate" id="pl2">
++<img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
++<figcaption><b>도판 2</b> 요하네스 페르메이르, 〈물주전자를 든 젊은 여인〉, 1662년경, 캔버스에 유채.</figcaption>
++<p class="src">소장: 메트로폴리탄미술관, 소장번호 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
++</figure>
++
+ 예술 경험도 주의를 들여야 성립한다. 한 작품 앞에 머무는 시간과 다시 찾아가는 횟수가 작품과 관계를 맺는 재료가 된다. 하르트무트 로자(Hartmut Rosa)는 『사회적 가속(Social Acceleration)』(독일어판 2005, 영어판 2013)에서 근대 사회의 변화를 가속의 관점에서 분석했다. 같은 시간 안에 처리하는 경험의 양이 늘어나면 하나의 경험에 배당되는 시간은 줄어든다. 이 연구가 정서의 문제를 주의의 문제와 함께 다루는 이유다.
+ 
+ ## Ⅲ. 디지털 환경에서 감정과 대상
+diff --git a/content/issues/01/02-archetypes-zeitgeist-ai.md b/content/issues/01/02-archetypes-zeitgeist-ai.md
+index 5d3f1a8..b6a33a7 100644
+--- a/content/issues/01/02-archetypes-zeitgeist-ai.md
++++ b/content/issues/01/02-archetypes-zeitgeist-ai.md
+@@ -11,6 +11,10 @@ summary_en: This report examines how theories of archetypes and of the Zeitgeist
+ summary_ko: 이 보고서는 원형과 시대정신 이론이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 먼저 2025~2026년 생성형 AI의 이용 현황과 최근 쟁점을 살펴 왜 지금 이 질문이 중요한지를 보인다. 방법은 실험과 현장 자료, 과학사회학 문헌의 검토다. 원형처럼 보이는 패턴은 실제로 나타나며 두 겹이다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
+ author: 에디터 @yhk
+ tags: 원형 / archetype / 元型 / archétype / 집단무의식 / collective unconscious / 集合的無意識 / inconscient collectif / 시대정신 / Zeitgeist / 時代精神 / esprit du temps / 동시 발견 / multiple discovery / 同時発見 / découverte simultanée / 생성형 AI / generative AI / 生成AI / IA générative / 문화적 끌개 / cultural attractor / 文化的アトラクター / attracteur culturel / 동질화 / homogenization / 均質化 / homogénéisation / 되먹임 / feedback loop / フィードバック / boucle de rétroaction / 축의 시대 / Axial Age / 枢軸時代 / âge axial / 융 / Jung / ユング / Jung / 머튼 / Merton / マートン / Merton / 확산 모델 / diffusion model / 拡散モデル / modèle de diffusion
++image: img/02-two-statuettes.jpg
++image_alt: 3세기 키프로스의 테라코타 여인상 두 점
++image_credit_en: Two terracotta statuettes of a woman, Cypriot, 3rd century BCE. The Metropolitan Museum of Art, 74.51.1728 and 74.51.1732, The Cesnola Collection. CC0 public domain. Duotone by .webwobble.
++image_credit_ko: 여인상 두 점, 키프로스, 기원전 3세기, 테라코타. 메트로폴리탄미술관 74.51.1728, 74.51.1732, The Cesnola Collection. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
+ date: 2026-12-12
+ ---
+ === en
+@@ -110,6 +114,12 @@ The same pattern has been measured in images. Hintze and colleagues reported in
+ 
+ Carl G. Jung held that beneath each person's private unconscious lies a layer shared by all humans, the collective unconscious. Its innate forms are archetypes, such as the mother, the shadow or the wise old man. Jung said an archetype is an empty form. What is inherited is the capacity to form a picture, and the picture itself is left to experience.
+ 
++<figure class="plate" id="pl1">
++<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="Three standing figures with arms folded or held at the chest: Cycladic marble, Japanese earthenware, Inca silver" loading="lazy">
++<figcaption><b>Plate 1</b> Left to right: Cycladic marble female figure (2600–2400 BCE); Dogū earthenware figurine, Japan (undated); Inca silver female figurine (1400–1533).</figcaption>
++<p class="src">Collection of The Metropolitan Museum of Art, accession 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
++</figure>
++
+ Adolf Bastian wrote in 1860 that humans share elementary ideas and that local environments dress them differently. Joseph Campbell argued in 1949 that hero myths around the world follow one frame of departure, trial and return. Claude Lévi-Strauss said that the likeness of myths lies in oppositions that the mind uses to organize the world, such as raw and cooked.
+ 
+ The cognitive science of religion, associated with Pascal Boyer, drops the hidden layer and points to ordinary brain design. Ideas that break intuition only a little, such as a talking tree, are easy to remember and pass on. In experiments by Barrett and Nyhof, 48 American college students recalled expectation-violating items from unfamiliar folk tales better than mundane ones.
+@@ -485,6 +495,12 @@ Shumailov 연구진은 2024년 모델이 이전 모델의 출력으로 거듭 
+ 
+ 칼 구스타프 융은 개인의 무의식 아래에 모든 사람이 공유하는 층이 있다고 보고 집단무의식이라 불렀다. 이 층에 타고난 틀이 원형이다. 어머니, 그림자, 현명한 노인 같은 것이다. 융은 원형을 내용이 빠진 틀로 보았다. 물려받는 것은 그림이 아니고 그림을 만들어 내는 능력이라는 뜻이다.
+ 
++<figure class="plate" id="pl1">
++<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="두 팔을 가슴께에 모은 세 점의 서 있는 인물상. 키클라데스 대리석, 일본 토제, 잉카 은제" loading="lazy">
++<figcaption><b>도판 1</b> 왼쪽부터 키클라데스 대리석 여인상(기원전 2600~2400년), 일본 도구(土偶) 토제 인형(연대 미상), 잉카 은제 여인상(1400~1533년).</figcaption>
++<p class="src">소장: 메트로폴리탄미술관, 소장번호 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
++</figure>
++
+ 아돌프 바스티안은 1860년에 인류에게 공통된 기본 관념이 있고 지역의 환경이 거기에 다른 옷을 입힌다고 썼다. 조지프 캠벨은 1949년에 세계의 영웅 신화가 떠남과 시련, 귀환이라는 같은 틀을 따른다고 분석했다. 클로드 레비스트로스는 신화가 닮은 이유를 날것과 익힌 것 같은 대립으로 세상을 정리하는 정신의 구조에서 찾았다.
+ 
+ 파스칼 보이어로 대표되는 인지종교학은 숨은 층 대신 뇌의 평범한 설계를 내세운다. 말하는 나무처럼 직관을 조금만 어기는 생각은 기억하기도 전하기도 쉽다는 것이다. 배럿과 니호프의 실험에서 미국 대학생 48명은 낯선 민담 속 기대를 어기는 항목을 평범한 항목보다 잘 기억했다.
+diff --git a/content/issues/01/03-indie-distribution.md b/content/issues/01/03-indie-distribution.md
+index 04907d3..2e82f3a 100644
+--- a/content/issues/01/03-indie-distribution.md
++++ b/content/issues/01/03-indie-distribution.md
+@@ -11,6 +11,10 @@ author: 에디터 @yhk
+ summary_ko: 2026년 가을 라이브 클럽의 영업정지와 현장 점검, 인공지능 곡의 차트 1위, 온스테이지 종료 3년이 겹쳤다. 이 연구는 인디 음악이 청중에게 닿는 길의 어느 구간이 비었는지를 한 틀에서 본다. 먼저 생태계와 플랫폼화 연구를 바탕으로 유통을 발견, 검증, 현장, 기록의 네 단계로 나눈다. 다음으로 2025~2026년의 시장, 공연장, 소득, 관객, 지원 현황을 정리하고, 온스테이지가 한 곳에서 맡던 다섯 기능과 해외 세션 채널을 견준다. 이어서 라이브 클럽의 법적 지위, 세션 채널, 스트리밍 정산, 숏폼, 인공지능 음악 등 최근 쟁점이 이 구조를 어떻게 바꾸는지 따진다. 결과를 보면 공연 시장은 커졌지만 인디 공연 관람 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔고, 돈은 현장에 노출은 영상에 모여 둘을 잇는 장치가 드물다. 기능은 여러 곳으로 나뉘어 이어졌으나 사람이 매주 팀을 골라 소개하는 기능은 이어받은 곳이 없다. 이에 라이브 클럽 센서스, 영상과 예매의 연결, 공연장 촬영 설비, 정산 기준 공개, 공적 영상 보관, 발견 창구 재구축을 제안한다. 다만 조사 수치는 보도에서 인용했고 영상 시청이 공연 관람으로 이어졌는지 보여 주는 자료는 찾지 못했다.
+ summary_en: In autumn 2026 a live club suspension and inspections, an AI-made song at No. 1 on a chart, and the third anniversary of Onstage's closing arrived together. This study looks in one frame at which stretch of the route by which indie music reaches its audience is empty. Drawing on ecology and platformization research, it first divides distribution into four stages: discovery, vetting, live show and record. It then sets out the 2025-2026 situation in the market, venues, income, audiences and support, and compares the five jobs Onstage held in one place with overseas session channels. Next it weighs how recent issues, including the legal status of live clubs, session channels, streaming settlement, short video and AI music, change this structure. The live market grew, yet the share seeing indie shows fell from 27.5% in 2022 to 15.4% in 2024, and money gathers at the live show while exposure gathers in video, with few devices joining the two. The jobs passed to several hands, but no one has taken over a person picking one act a week and presenting it. The study therefore proposes a live club census, links between video and ticketing, filming gear in venues, published settlement standards, archiving of public video, and a rebuilt window for discovery. Survey figures were cited from press reports, and no data were found on whether watching video led to attending shows.
+ tags: 온스테이지 / Onstage / オンステージ / Onstage / 인디 음악 / indie music / インディーズ音楽 / musique indépendante / 라이브 공연 / live performance / ライブ公演 / spectacle vivant / 유통 / distribution / 流通 / distribution / 라이브 클럽 / live club / ライブハウス / club live / 큐레이션 / curation / キュレーション / curation / 아카이브 / archive / アーカイブ / archive / 공연 지원 / performance subsidy / 公演支援 / aide au spectacle
++image: img/03-caudieux.jpg
++image_alt: 무대 위에서 팔을 들어 올린 가수를 그린 석판화
++image_credit_en: Henri de Toulouse-Lautrec, Caudieux at the Petit Casino, from Le Café Concert, 1893, lithograph. The Metropolitan Museum of Art, 23.30.3.8, Harris Brisbane Dick Fund, 1923. CC0 public domain. Duotone by .webwobble.
++image_credit_ko: 앙리 드 툴루즈로트레크, 〈프티 카지노의 코디외〉(《카페 콩세르》 연작), 1893년, 석판화. 메트로폴리탄미술관 23.30.3.8, Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
+ date: 2026-12-12
+ ---
+ === ko
+@@ -58,6 +62,12 @@ date: 2026-12-12
+ 
+ 라이브 음악 연구에서 가장 널리 쓰이는 개념은 생태계다. 영국의 라이브 뮤직 익스체인지 연구진은 라이브 음악이 특정한 장소와 시기의 조건에서 이루어지는 일이라고 보고 이를 생태계로 부른다(Behr et al. 2016). 이 연구진은 2017년 영국 전역에서 첫 라이브 음악 센서스를 실시했다. 글래스고, 옥스퍼드, 뉴캐슬-게이츠헤드에서는 2017년 3월 9일 하루 동안 자원봉사자가 공연장을 돌며 관찰과 설문을 했고, 3월부터 6월까지는 관객, 뮤지션, 공연장, 기획자를 대상으로 온라인 설문을 병행했다(Behr et al. 2019).
+ 
++<figure class="plate" id="pl1">
++<img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="검은 석판화로 그린 카페 콘서트 무대 위의 가수" loading="lazy">
++<figcaption><b>도판 1</b> 앙리 드 툴루즈로트레크, 〈미국인 가수〉(《카페 콩세르》 연작), 1893년, 석판화.</figcaption>
++<p class="src">소장: 메트로폴리탄미술관, 소장번호 23.30.3.11. Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
++</figure>
++
+ 이 연구가 정책에 준 결론은 세 가지로 요약된다. 첫째, 규모가 다른 공연장은 서로 의존한다. 한 공연장의 운명이 같은 지역의 다른 공연장에 영향을 준다. 둘째, 영국 라이브 음악 생태계에서 가장 약한 고리는 중소 규모의 독립 공연장이다. 이들은 주변 개발과 인허가, 도시계획 규제에 가장 크게 흔들린다. 셋째, 지방정부의 부서 사이에서 문화 부서와 인허가·환경 부서의 태도가 다르다. 작은 공연장이 사라지면 신인이 처음 서는 무대가 사라지고, 그 무대에서 경력이 시작되는 더 큰 산업에도 영향이 간다(Behr et al. 2019).
+ 
+ 이 틀은 이 연구에 두 가지를 준다. 하나는 공연장을 서로 이어진 체계로 보는 시각이다. 다른 하나는 정책 논의에 앞서 실태를 세는 도구다. 센서스는 정책 담당자에게 보여 줄 단단한 자료가 없다는 문제의식에서 나왔다(Behr et al. 2019). 한국에는 이에 해당하는 전국 조사가 없다는 점을 뒤에서 다룬다.
+@@ -531,6 +541,12 @@ The limits come first. The original reports of the Korea Creative Content Agency
+ 
+ The most widely used concept in live music research is the ecology. The UK Live Music Exchange team sees live music as something that happens under the conditions of a particular place and time, and calls this an ecology (Behr et al. 2016). In 2017 the team ran the first Live Music Census across the UK. In Glasgow, Oxford and Newcastle-Gateshead, volunteers visited venues on March 9, 2017 to observe and survey, and from March to June an online survey of audiences, musicians, venues and promoters ran alongside (Behr et al. 2019).
+ 
++<figure class="plate" id="pl1">
++<img src="img/03-american-singer.jpg" data-print="photo/issue01/print/03-american-singer_print_gray.jpg" alt="A singer on a café-concert stage, drawn in black lithograph" loading="lazy">
++<figcaption><b>Plate 1</b> Henri de Toulouse-Lautrec, American Singer, from Le Café Concert, 1893, lithograph.</figcaption>
++<p class="src">Collection of The Metropolitan Museum of Art, accession 23.30.3.11. Harris Brisbane Dick Fund, 1923. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
++</figure>
++
+ The policy conclusions can be summed up in three points. First, venues of different sizes depend on one another; the fate of one affects others in the same area. Second, the weakest link in the UK live music ecology is the small and medium independent venue, which is most exposed to nearby development, licensing and planning rules. Third, within local government, culture departments and licensing or environmental departments take different attitudes. When a small venue disappears, so does the stage where newcomers first play, and the larger industry whose careers begin there is affected too (Behr et al. 2019).
+ 
+ This frame gives the present study two things. One is a view of venues as an interconnected system. The other is a tool for counting before debating policy. The census grew out of the problem that policymakers had no solid data to look at (Behr et al. 2019). Korea has no comparable national survey, a point taken up later.

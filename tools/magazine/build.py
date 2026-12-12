@@ -456,7 +456,8 @@ def page_article(issue, i, B='../../../'):
     CUR_SLUG = a['slug']
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
-    cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt=""></figure>' if fm.get('image') else ''
+    ccap = bi(esc(fm.get('image_credit_en', '')), esc(fm.get('image_credit_ko', ''))) if fm.get('image_credit_en') or fm.get('image_credit_ko') else ''
+    cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt="{esc(fm.get("image_alt", ""))}">' + (f'<figcaption>{ccap}</figcaption>' if ccap else '') + '</figure>' if fm.get('image') else ''
     dt = esc(fm.get('date', '').replace('-', '.'))
     bl = [dt] if dt else []
     bl.append(bi(f"Issue {int(issue['num']):02d}", f"{int(issue['num']):02d}호"))

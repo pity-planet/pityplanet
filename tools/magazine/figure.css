@@ -43,3 +43,11 @@
 
 /* picture figures (licensed images with credit line) */
 .art-text .pic img{display:block;margin:0 auto 14px;max-width:100%;max-height:560px;width:auto;height:auto}
+/* photo plates (issue art desk): image, numbered caption, rights line */
+.art-text .plate{margin:2.4em 0;padding:0 0 12px;border-bottom:1px solid var(--k)}
+.art-text .plate img{display:block;width:100%;height:auto;border-top:2px solid var(--k);padding-top:0}
+.art-text .plate figcaption{font-family:'MagPx','MagKR',sans-serif;font-size:12px;line-height:1.55;margin:10px 0 0;color:var(--k)}
+.art-text .plate figcaption b{color:var(--a);font-weight:700;margin-right:8px}
+.art-text .plate .src{font-family:'MagPx','MagKR',sans-serif;font-size:11px;line-height:1.6;color:var(--m);margin:6px 0 0}
+.art-cover figcaption{font-family:'MagPx','MagKR',sans-serif;font-size:11px;line-height:1.6;color:var(--m);padding:8px var(--gut,24px) 10px}
+@media print{.art-text .plate{break-inside:avoid;page-break-inside:avoid}.art-text .plate figcaption b{color:#000}.art-text .plate .src{color:#000}}
