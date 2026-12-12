@@ -247,7 +247,7 @@ def space_cards(h):
     return h
 
 
-CARDS_V3 = True  # art direction 12/12: per-article card rhythm with the article's ASCII (cards.css)
+CARDS_V3 = False  # art direction 12/12: per-article card rhythm with the article's ASCII (cards.css)
 WEB_ALL_CARDS = True  # web: every chapter gets a small card (print keeps its own rhythm, WW_ALLCARDS=1 there for the same)
 
 
