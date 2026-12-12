@@ -12,7 +12,7 @@ kind: note
 topic: 인터넷문화
 category_ko: 인터넷문화
 category_en: Internet Culture
-order: 9
+order: 11
 author: 에디터 @yhk
 summary_en: Since June 2025 the music service Deezer has tagged albums that contain fully AI-generated tracks and has dropped those tracks from recommendations, and in October 2026 it announced a switch to hide them from search. This note reads Deezer's public documents beside the policies of Spotify, YouTube, Apple Music and Bandcamp and asks what a label settles and what it does not. The label began as the service's own sorting tool against fraudulent streaming and catalogue overload, and only later became information for listeners. A detector's label speaks only for what the detector caught, and the absence of a label means something different on each service. Research suggests the label itself changes how a song is heard. For a label to be useful, services need to say who decided, what the object was, what absence means and who corrects an error.
 summary_ko: 디저는 완전히 AI가 만든 곡이 들어 있는 앨범에 표시를 붙여 추천에서 빼고 있고, 2026년 10월에는 이용자가 검색 결과에서도 이런 곡을 숨길 수 있게 하겠다고 밝혔다. 이 글은 디저가 공개한 자료를 기준으로 스포티파이, 유튜브, 애플뮤직, 밴드캠프의 방침을 견주어, 그 표시가 듣는 사람에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 본다. 디저의 표시는 가짜 재생과 과잉 업로드를 정리하려는 서비스 쪽 필요에서 먼저 생겼고, 듣는 사람에게 알리는 구실은 그 뒤에 붙었다. 탐지기가 붙이는 표시는 탐지기가 잡아낸 곡만 가리키며, 표시가 없을 때의 뜻은 서비스마다 다르다. 연구에서는 AI 표시만으로도 곡을 듣는 방식이 달라졌다. 표시가 쓸모 있으려면 누가 판정했는지, 무엇을 대상으로 했는지, 표시가 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다.
