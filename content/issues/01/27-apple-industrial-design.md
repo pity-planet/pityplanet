@@ -19,7 +19,6 @@ summary_ko: 애플의 산업디자인은 1977년 애플 II 케이스에서 출�
 summary_en: Apple's industrial design runs from the Apple II case of 1977 through frogdesign's Snow White in the 1980s, the in-house team of the 1990s, the Ive period that began with the iMac in 1998, the departmental structure after 2019, and Liquid Glass and the iPhone Air in 2025. Matching Apple's announcements, court documents and contemporary reporting, this piece checks the materials, thickness and prices of each product and examines the lineage from Dieter Rams, the Samsung design-patent litigation, the keyboard dispute and return of ports after Ive's exit, and the hardware of LoveFrom and OpenAI. The organization changed before the language did at each turn, and the decisions made color and material reasons to buy, made thinness a measure of competition and made design a legal asset.
 tags: 애플 / Apple / アップル / Apple / 산업디자인 / industrial design / 工業デザイン / design industriel / 조너선 아이브 / Jony Ive / ジョナサン・アイブ / Jony Ive / 디터 람스 / Dieter Rams / ディーター・ラムス / Dieter Rams / 스노화이트 / Snow White / 아이맥 / iMac / 리퀴드 글래스 / Liquid Glass
 date: 2026-11-10
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 애플, 산업디자인, 스노화이트, 조너선 아이브, 디터 람스, 아이맥, 유니보디, 리퀴드 글래스, LoveFrom, 디자인 특허</p>
