@@ -13,9 +13,8 @@ topic: 철학
 category_ko: 철학
 category_en: Philosophy
 category: think
-order: 11
+order: 4
 author: 에디터 @yhk
-draft: true
 summary_ko: 「취향에 관한 소고」 3부작의 마지막 편으로, 추천과 반응과 유행이 겹친 환경에서 취향이 스스로의 판단으로 설 조건을 따진다. 출발점은 디저트 유행의 반감기가 크로플 163일에서 두바이 쫀득쿠키 17일로 줄었다는 보도와, 응답자의 60.7%가 타인의 평가보다 자기 기분이 우선이라고 답하면서 50.3%가 결정할 때 사회적 시선을 고려한다고 답한 2026년 8월 엠브레인 조사다. 추천 시스템의 다양성 연구는 개인과 집단, 지표에 따라 결과가 갈렸고, 선택 과부하는 메타분석에서 일정한 효과로 확인되지 않았으며 결정 피로의 자원 고갈 설명은 대규모 재현에서 지지받지 못했다. 이 글은 알고리즘을 원인으로 단정하지 않고, 자기결정이론과 칸트의 취미판단론, 에니옹의 취향 실천론으로 취향이 자기 판단으로 서는 데 필요한 이유와 시간이 쌓일 여지가 줄고 있다고 진단한다. 결론은 취향이 발견과 연출이 섞인 일이며, 위기는 순환의 속도와 보상 구조에 있다는 것이다.
 summary_en: This is the last of three essays on taste and contemporary life. It asks under what conditions taste can stand on one's own judgment in an environment where recommendation, reaction and trend overlap. The starting points are a report that the half-life of dessert crazes fell from 163 days for the croffle to 17 days for the Dubai chewy cookie, and an August 2026 Embrain survey in which 60.7% put their own mood before others' evaluation while 50.3% said they consider social gaze when deciding. Studies of recommender diversity differ by individual, group and indicator, choice overload shows no stable effect in meta-analyses, and the resource-depletion account of decision fatigue was not supported in a large replication. The essay does not name algorithms as the cause. Using self-determination theory, Kant's judgment of taste and Hennion's practice of taste, it diagnoses a shrinking room for the reasons and time that taste needs to stand on its own judgment. It concludes that taste has always mixed discovery and staging, and that the crisis lies in the speed of the loop and its structure of rewards.
 tags: 취향 / taste / 趣味 / goût / 알고리즘 / algorithm / アルゴリズム / algorithme / 선택 과부하 / choice overload / 選択過多 / surcharge de choix / 유행 / trend / 流行 / tendance / 자율성 / autonomy / 自律 / autonomie / 칸트 / Kant / カント / Kant
