@@ -3,8 +3,8 @@ title_en: Culture Institutions in the AI Era, and a Proposal for Jeonnam-Gwangju
 title_ko: AI 시기의 문화예술 기관과 전남광주
 dek_en: Cultural institutions face tools that copy, generate and recommend. A proposal for the new Jeonnam-Gwangju special city, with a four-year plan.
 dek_ko: 복제하고 생성하고 추천하는 도구 앞에서 기관은 무엇을 맡아야 하는가. 통합특별시를 위한 4년 제안서
-cover_en: The region's artists earn 670,000 won a month from their art
-cover_ko: 광주 예술인의 창작 소득 월 67만 원
+cover_en: Artists in one Gwangju district earn 670,000 won a month from their art
+cover_ko: 광주 동구 예술인의 창작 소득 월 67만 원
 tag_en: Contribution
 tag_ko: 기고
 author: 에디터 @yhk

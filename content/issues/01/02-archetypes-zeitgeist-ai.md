@@ -3,8 +3,8 @@ title_en: Archetypes and the Zeitgeist in the Age of Generative AI
 title_ko: AI 시대의 원형과 시대정신
 dek_en: A study of archetypes and feedback loops inside generative AI, and the direction they point
 dek_ko: 생성형 인공지능(AI) 안의 원형과 되먹임 고리, 그리고 앞으로의 방향에 관한 연구
-cover_en: Same tools, same-looking work
-cover_ko: 같은 도구를 쓰면 결과물도 닮아간다
+cover_en: Stories written with the same AI ideas grow more alike
+cover_ko: 같은 AI 아이디어를 받은 이야기는 서로 닮아간다
 tag_en: Research
 tag_ko: 연구
 summary_en: This report examines how theories of archetypes and of the Zeitgeist work in the age of generative artificial intelligence (AI) and where they are heading. The old question is why people who never met come to think alike, and the study asks how it recurs inside AI. The study first surveys the state of generative AI in 2025 and 2026 and the recent disputes, which show why the question matters now. The method is a review of experiments, field data and the sociology of science. Archetype-like patterns do appear, and they divide conceptually into two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.
