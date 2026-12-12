@@ -20,7 +20,7 @@ SRC = os.path.join(HERE, 'fonts-src')
 OUT = os.path.join(ROOT, 'print')
 MM = 72 / 25.4
 BLEED = 3
-TXT_W = 164  # mm, text block width (2-colour system: inner 22, outer 30 incl. 3 mm bleed)
+TXT_W = 174  # mm, text block width (inner 22, outer 20 incl. 3 mm bleed; v4.1)
 esc = B.esc
 
 
@@ -152,8 +152,8 @@ def build_html(iss, pages):
         if kind == 'column':  # the closing column: light writing on the spot colour
             rec_l = rec_r = 'background:#FF3D00;'
         css_pages += f"""
-@page a{i}:left{{margin:26mm 22mm 30mm 30mm;{rec_l}@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
-@page a{i}:right{{margin:26mm 30mm 30mm 22mm;{rec_r}@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+@page a{i}:left{{margin:26mm 22mm 30mm 20mm;{rec_l}@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+@page a{i}:right{{margin:26mm 20mm 30mm 22mm;{rec_r}@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
 """
         sect = ''
         nrom = sum(1 for c in chs if c['roman'])
@@ -292,12 +292,12 @@ CSS = r'''
 @page{size:216mm 281mm;margin:0}
 @page cover{margin:0}
 @page back{margin:0}
-@page toc:left{margin:26mm 22mm 30mm 30mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
-@page toc:right{margin:26mm 30mm 30mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
-@page opener:left{margin:26mm 22mm 30mm 30mm}
-@page opener:right{margin:26mm 30mm 30mm 22mm}
-@page colo:left{margin:26mm 22mm 30mm 30mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
-@page colo:right{margin:26mm 30mm 30mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page toc:left{margin:26mm 22mm 30mm 20mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page toc:right{margin:26mm 20mm 30mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page opener:left{margin:26mm 22mm 30mm 20mm}
+@page opener:right{margin:26mm 20mm 30mm 22mm}
+@page colo:left{margin:26mm 22mm 30mm 20mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page colo:right{margin:26mm 20mm 30mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
 /*ARTPAGES*/
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -842,7 +842,7 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
             res = pg['/Resources'].get_object()
             if '/XObject' not in res: res[NameObject('/XObject')] = DictionaryObject()
             res['/XObject'].get_object()[NameObject('/WWLogo')] = fref
-            x = (30 if pn % 2 == 0 else 22) * MM; y = float(pg.mediabox.top) - 22 * MM  # spec: logo 34 mm wide, left edge of the text block, 20 mm from the top
+            x = (20 if pn % 2 == 0 else 22) * MM; y = float(pg.mediabox.top) - 22 * MM  # spec: logo 34 mm wide, left edge of the text block, 20 mm from the top
             st = DecodedStreamObject(); st.set_data(f'q 1 0 0 1 {x:.2f} {y:.2f} cm /WWLogo Do Q'.encode())
             old = pg.raw_get('/Contents')
             q0 = DecodedStreamObject(); q0.set_data(b'q'); q1 = DecodedStreamObject(); q1.set_data(b'Q')  # Chrome leaves its flip transform open

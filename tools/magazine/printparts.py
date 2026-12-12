@@ -264,19 +264,19 @@ CSS += r'''
    Feature: wide single column, larger type. Notes: 2 x 6 columns, or 1 column when front matter says grid: 1.
    Records: 3 x 4 columns, tables across all 12. Closing column: one column, large type. */
 .abody p,.abody li{font-size:10pt;line-height:1.75;letter-spacing:0}
-.abody.k-article,.abody.k-interview,.abody.k-note.g1{columns:1;padding-right:42mm}
+.abody.k-article,.abody.k-interview,.abody.k-note.g1{columns:1;padding-right:38mm}
 .k-article h2.ch,.k-interview h2.ch,.k-note.g1 h2.ch,
 .k-article .tfig,.k-article figure,.k-article .tw,.k-article blockquote.wide,.k-article .nhead,.k-article .bhead,
-.k-interview .tfig,.k-interview figure,.k-interview .tw,.k-interview .bhead,.k-note.g1 .nhead,.k-note.g1 figure,.k-note.g1 .tw{margin-right:-42mm}
+.k-interview .tfig,.k-interview figure,.k-interview .tw,.k-interview .bhead,.k-note.g1 .nhead,.k-note.g1 figure,.k-note.g1 .tw{margin-right:-38mm}
 .k-article h2.ch.compact,.k-interview h2.ch.compact{margin-right:0}
 /* side notes: term boxes and the source lines under figures sit in the margin column */
-.k-article aside.term,.k-interview aside.term,.k-note.g1 aside.term{float:right;clear:right;width:38mm;margin:1mm -42mm 3mm 0;padding:0 0 0 2.5mm;font:7.8pt/1.6 Mj}
+.k-article aside.term,.k-interview aside.term,.k-note.g1 aside.term{float:right;clear:right;width:33mm;margin:1mm -38mm 3mm 0;padding:0 0 0 2.5mm;font:7.8pt/1.6 Mj}
 .k-article aside.term b,.k-interview aside.term b{display:block;margin:0 0 1mm}
 .k-article blockquote.wide{font-size:19pt}
 /* feature: wide single column, larger type, pictures across the block */
-.abody.k-feature{columns:1;padding:0 10mm}
+.abody.k-feature{columns:1;padding:0 15mm}
 .k-feature p,.k-feature li{font-size:10.5pt;line-height:1.8}
-.k-feature figure,.k-feature .tw,.k-feature h2.ch{margin-left:-10mm;margin-right:-10mm}
+.k-feature figure,.k-feature .tw,.k-feature h2.ch{margin-left:-15mm;margin-right:-15mm}
 .k-feature figure img{width:100%;height:auto}
 /* notes: two columns of 6 */
 .abody.k-note{columns:2;column-gap:4mm}
