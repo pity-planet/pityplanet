@@ -41,7 +41,8 @@ def article_chapters(a):
     h = re.sub(r'>([^<>]+)<', lambda m: '>' + re.sub(r'(?<![\w.])(\d[\d.,~]*\d?%?)', r'<span class="nb">\1</span>', m.group(1)) + '<', h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = B.space_cards(h)
-    h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
+    h = B.charts.reform(h, a['slug'])
+    h = re.sub(r'(<p class="tcap"[^>]*>(?:(?!</p>).)*</p>)\s*(<div class="tw">(?:(?!</div>).)*</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
     # images: use the full-resolution original from content/print-originals/<issue>/ when present,
     # otherwise the web file that sits next to the issue's markdown
     d = CONTENT_DIR[0]
@@ -52,7 +53,7 @@ def article_chapters(a):
         if not os.path.exists(path): path = os.path.join(d, src)
         return f'{m.group(1)}file://{path}"'
     h = re.sub(r'(<img [^>]*src=")(?!https?:|/|data:|file:)([^"]+)"', _img, h)
-    h = re.sub(r'(<h3[^>]*>.*?</h3>)\s*(<div class="tfig">)', r'\2\1', h, flags=re.S)  # a subheading never sits alone above a full-width table
+    h = re.sub(r'(<h3[^>]*>(?:(?!</h3>).)*</h3>)\s*(<div class="tfig">)', r'\2\1', h, flags=re.S)  # a subheading never sits alone above a full-width table
     if BREAK_H3:
         h = re.sub(r'<h3>(.*?)</h3>', lambda m: (f'<h3 style="break-before:page">{m.group(1)}</h3>' if re.sub(r'<[^>]+>', '', m.group(1)).strip()[:30] in BREAK_H3 else m.group(0)), h)
     parts = re.split(r'<h2>(.*?)</h2>', h, flags=re.S)
@@ -162,7 +163,7 @@ def build_html(iss, pages):
             num_html = f'<span class="num">{c["roman"]}</span>' if c['roman'] else ''
             lab = f'{c["label"]} / {nrom:02d}' if c['roman'] else c['label']
             big = c['roman'] and c['n'] in major
-            strip = ascii_slice(a, order.index(c['n']) + 1, len(order), i) if big else ''
+            strip = ''  # ascii appears once per issue (article 02 opener); chapter cards are type only
             brk = ' brk' if (i, k) in BRK else ''
             sect += f"""<h2 class="ch{'' if c['roman'] else ' plain'}{'' if big or not c['roman'] else ' compact'}{brk}"><span class="cl">{lab}</span>{num_html}<span class="cht">{c["name"]}</span>{strip}</h2>{c["html"]}"""
         sect = sect.replace('<blockquote>', '<blockquote class="wide">', 1)  # one excerpt per article runs across both columns
@@ -176,7 +177,7 @@ def build_html(iss, pages):
             nhead = (f'<header class="nhead"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>'
                      f'<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>'
                      f'<div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div></header>')
-        sect = f'<section class="abody{" L note" if kind in ("note", "record", "interview", "column") else ""}{" k-" + kind if kind else ""}" style="page:a{i}"{f' data-fill="{i - 1}"' if kind in ("note", "record", "interview", "column") else ""}>{nhead}{endmark(sect, i)}</section>'
+        sect = f'<section class="abody{" L note" if kind in ("note", "record", "interview", "column") else ""}{" k-" + (kind or "article")}{" g1" if f.get("grid") == "1" else ""}" style="page:a{i}"{f' data-fill="{i - 1}"' if kind in ("note", "record", "interview", "column") else ""}>{nhead}{endmark(sect, i)}</section>'
         ql = re.search(r'<blockquote[^>]*>(.*?)</blockquote>', sect, re.S)
         quote = re.sub(r'<[^>]+>', '', ql.group(1)).strip() if ql else B.g(f, 'cover', 'ko')
         q_r = ''
@@ -192,10 +193,10 @@ def build_html(iss, pages):
             mid += f'<div class="osum" style="margin-top:6mm"><span class="slab">요약</span><p>{esc(summ)}</p></div>'
         dob = f"""
 <section class="full L dob" data-fill="{i - 1}">{P.spread_visual(a['slug'], a, i, 'L', ctx)}</section>
-<section class="full opener-r">{vis_r}<div class="dr{' top' if a['slug'] == 'indie-distribution' else ''}"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>{mid}</div></section>"""
+<section class="full opener-r">{vis_r}<div class="dr"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>{mid}</div></section>"""
         endp = ''
         if i in FILL:  # article would end on an even page: its drawing, whole, closes it on the odd page
-            endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p>{ascii_print(104, 60, 40 + i, a['slug'] if B.asciiart.has(a['slug']) else 'flow', B.asciiart.words(f.get('tags', '')) or FLOW)}<p class="acap">{esc(ctx['cap'](a['slug'] if B.asciiart.has(a['slug']) else 'flow'))}</p></div></section>"""
+            endp = f"""<section class="full"><div class="ep r"><p class="ds-src" style="margin:0 0 3mm">{i:02d} · {esc(title)}</p></div></section>"""
         if kind in ('note', 'record', 'interview', 'column'): dob = ''
         units[i] = dict(html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
         rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{c["name"]}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
@@ -247,7 +248,7 @@ def build_html(iss, pages):
     <dt>판형</dt><dd>210 × 275 mm, 재단선 밖 3 mm 도련 포함 216 × 281 mm. 무선철.</dd>
     <dt>색</dt><dd>검정과 별색 주황(#FF3D00) 2도.</dd>
     <dt>글꼴</dt><dd>제호와 표제는 갈무리11(SIL OFL 1.1)과 Unbounded(SIL OFL 1.1), 본문은 조선일보명조(© 조선일보, 개인과 기업에 무료 제공)와 Source Serif 4(SIL OFL 1.1)로 짠다.</dd>
-    <dt>그림</dt><dd><ul><li>{esc(B.asciiart.CAPTIONS['flow'][1])} (표4)</li>{"".join(f"<li>{i:02d} {esc(B.asciiart.CAPTIONS[a['slug']][1])}</li>" for i, a in enumerate(arts, 1) if a['slug'] in B.asciiart.CAPTIONS)}</ul></dd>
+    <dt>그림</dt><dd><ul>{"".join(f"<li>{i:02d} {esc(B.asciiart.CAPTIONS[a['slug']][1])}</li>" for i, a in enumerate(arts, 1) if a['slug'] in B.asciiart.CAPTIONS and a['slug'] == 'archetypes-zeitgeist-ai')}</ul></dd>
     <dt>제작</dt><dd>누리집 판과 인쇄판을 같은 원고에서 만든다.</dd>
     <dt>콜로폰</dt><dd>{num}호, {esc(fm.get("date_full_ko", date))}</dd>
   </dl></div></section>

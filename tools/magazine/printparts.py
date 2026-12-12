@@ -1,3 +1,4 @@
+import os
 """.webwobble print: book parts and the bold spreads (art direction).
 
 Everything here is drawn from what the issue already holds: titles, cover lines, summaries, chapter names,
@@ -11,6 +12,7 @@ import re
 
 esc = lambda s: html.escape(s or '', quote=True)
 O = '#FF3D00'
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 PAPER = '#F7F3EA'
 
 CSS = r'''
@@ -130,22 +132,32 @@ def spread_visual(slug, a, i, side, ctx):
         cap = ('<div class="ds-cap" style="left:15mm;bottom:15mm">38% · 2013년에 있던 웹 페이지 가운데 2023년 10월에 열리지 않은 비율. '
                '퓨 리서치 센터, 2024.</div>') if side == 'L' else ''
         return f'<div class="big" style="left:{x}mm;top:4mm;font-size:190mm">38%</div>{cap}'
-    if slug == 'indie-distribution':
-        # 27.5 -> 15.4: share of offline concertgoers who saw an indie show, 2022 -> 2024; the fold reads as the fall
-        line = ('<svg style="left:0;top:0;width:216mm;height:281mm" viewBox="0 0 216 281"><line x1="20" y1="40" x2="{x2}" y2="{y2}" '
-                'stroke="#FF3D00" stroke-width="2.4"/></svg>')
-        if side == 'L':
-            return (line.format(x2=216, y2=150) +
-                    '<div class="big" style="left:12mm;top:40mm;font-size:118mm;color:#000">27.5</div>'
-                    '<div class="ds-cap" style="left:15mm;top:150mm;font:700 11pt Px">2022</div>'
-                    '<div class="ds-cap" style="left:15mm;bottom:15mm">오프라인 공연 관객 가운데 인디 공연을 본 비율(%). '
-                    '한국콘텐츠진흥원 조사, 보도 인용.</div>')
-        return ('<svg style="left:0;top:0;width:216mm;height:281mm" viewBox="0 0 216 281"><line x1="0" y1="150" x2="64" y2="190" '
-                'stroke="#FF3D00" stroke-width="2.4"/><path d="M56 191 L70 194 L61 182 Z" fill="#FF3D00"/></svg>'
-                '<div class="big" style="left:70mm;top:186mm;font-size:62mm">15.4</div>'
-                '<div class="ds-cap" style="left:74mm;top:176mm;font:700 11pt Px">2024</div>')
     if side == 'R':
         return ''
+    if slug == 'indie-distribution':
+        # photograph: the article's own plate (Toulouse-Lautrec, CC0), full bleed, black plate only
+        src = os.path.join(ROOT, 'content', 'print-originals', '01', f.get('image', ''))
+        if not os.path.exists(src): src = os.path.join(ROOT, 'content', 'issues', '01', f.get('image', ''))
+        cr = f.get('image_credit_ko') or f.get('image_credit_en', '')
+        cr = re.split(r'\. (?:Duotone|Source)', cr)[0]
+        return (f'<img src="file://{src}" alt="" style="left:0;top:0;width:216mm;height:281mm;object-fit:cover;filter:grayscale(1) contrast(1.15)">'
+                f'<div class="ds-cap" style="left:15mm;bottom:12mm;max-width:150mm;background:{PAPER};color:#000;padding:2mm 3mm">{esc(cr)}</div>')
+    if slug == 'gwangju-names':
+        # the name under erasure: printed, then crossed, still legible
+        return ('<div style="left:18mm;top:86mm;font:400 35mm/1 Mj;letter-spacing:-.02em;white-space:nowrap">광주광역시</div>'
+                '<svg style="left:14mm;top:78mm;width:188mm;height:56mm" viewBox="0 0 188 56"><line x1="2" y1="4" x2="186" y2="52" stroke="#FF3D00" stroke-width="1.6"/>'
+                '<line x1="2" y1="52" x2="186" y2="4" stroke="#FF3D00" stroke-width="1.6"/></svg>'
+                '<div class="ds-cap" style="left:18mm;bottom:20mm">1995.1.1 ~ 2026.6.30</div>')
+    if slug == 'korean-arts-market':
+        # colour field: the capital area's share of ticket sales, 82.7%, poured from the top of the page
+        h = 281 * .827
+        return (f'<div style="left:0;top:0;width:216mm;height:{h:.1f}mm;background:#FF3D00"></div>'
+                f'<div class="ds-cap" style="left:15mm;top:{h - 12:.1f}mm;font:700 14pt Px;color:#000">82.7</div>'
+                f'<div class="ds-cap" style="left:15mm;top:{h + 4:.1f}mm">수도권이 차지한 공연 티켓 판매액 비중(%), 2025. 예술경영지원센터.</div>')
+    if slug == 'lee-government-culture-policy':
+        # white page: one figure, small, where the eye lands last
+        return ('<div class="ds-cap" style="right:22mm;bottom:22mm;text-align:right;font:700 9pt Px">1.17%</div>'
+                '<div class="ds-cap" style="right:22mm;bottom:15mm;text-align:right">2027년, 문화체육관광부 예산이 정부 총지출에서 차지하는 몫.</div>')
     if slug == 'archetypes-zeitgeist-ai':
         # one archetypal figure, the ring, packed with words the way training data is packed
         return (f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>'
@@ -157,7 +169,7 @@ def spread_visual(slug, a, i, side, ctx):
         return f'<div style="left:0;top:0;width:216mm;height:281mm;background:#000"></div>{cols}'
     if slug == 'ai-era-institutions':
         return f'<div class="tl">{timeline_svg()}</div><div class="ds-cap" style="left:15mm;bottom:15mm">표 4 단계별 일정과 사업 번호. 사업 이름은 본문 표 3.</div>'
-    return f'<div style="left:22mm;right:22mm;top:30mm">{ctx["ascii"](a, a["slug"], 104, 60, 40 + i)}</div><div class="ds-cap" style="left:22mm;bottom:20mm">{esc(ctx["cap"](a["slug"]))}</div>'
+    return ''  # plain paper
 
 
 def timeline_svg():
@@ -199,7 +211,7 @@ CSS += r'''
 .abody h3{margin-top:1.2em}
 '''
 CSS += '.orng .asc pre{color:#FF3D00}\n.toc{position:relative}\n'
-CSS += '.ph{overflow:hidden}\n.phx{position:absolute;left:0;top:0;width:200mm;height:270mm;overflow:hidden;font:2pt/1.1 Px;color:#fff}\n'
+CSS += '@page ph{margin:26mm 30mm 30mm 30mm}\n.full.ph{page:ph;width:auto;height:auto;overflow:hidden}\n.full.ph>.phx{position:static;display:block;width:auto;height:20mm;overflow:hidden;font:2pt/1.1 Px;color:#fff}\n'
 CSS += '.dr.top .dr-mid{margin-top:6mm}\n.dr.top .osum p{font-size:8.6pt;line-height:1.7}\n.dr.top{bottom:110mm}\n'
 CSS += '.bmf .mk,.toc .mk{position:static;display:block;height:3pt;line-height:1}\n'
 CSS += r'''
@@ -245,3 +257,40 @@ CSS += r'''
 .bhead.column .bh-lab{color:#000}
 '''
 CSS += '.abody .mk.mki{display:inline;position:static;height:auto;font-size:1pt;color:#fff}\n'
+CSS += r'''
+/* ================= v4: 12-column base grid and section grids =================
+   Text block 164 mm = 12 columns of 10 mm with 4 mm gutters.
+   Research / conversation: 9 columns of text (122 mm, about 34 Korean characters at 10 pt) + 3-column side-note margin (38 mm).
+   Feature: wide single column, larger type. Notes: 2 x 6 columns, or 1 column when front matter says grid: 1.
+   Records: 3 x 4 columns, tables across all 12. Closing column: one column, large type. */
+.abody p,.abody li{font-size:10pt;line-height:1.75;letter-spacing:0}
+.abody.k-article,.abody.k-interview,.abody.k-note.g1{columns:1;padding-right:42mm}
+.k-article h2.ch,.k-interview h2.ch,.k-note.g1 h2.ch,
+.k-article .tfig,.k-article figure,.k-article .tw,.k-article blockquote.wide,.k-article .nhead,.k-article .bhead,
+.k-interview .tfig,.k-interview figure,.k-interview .tw,.k-interview .bhead,.k-note.g1 .nhead,.k-note.g1 figure,.k-note.g1 .tw{margin-right:-42mm}
+.k-article h2.ch.compact,.k-interview h2.ch.compact{margin-right:0}
+/* side notes: term boxes and the source lines under figures sit in the margin column */
+.k-article aside.term,.k-interview aside.term,.k-note.g1 aside.term{float:right;clear:right;width:38mm;margin:1mm -42mm 3mm 0;padding:0 0 0 2.5mm;font:7.8pt/1.6 Mj}
+.k-article aside.term b,.k-interview aside.term b{display:block;margin:0 0 1mm}
+.k-article blockquote.wide{font-size:19pt}
+/* feature: wide single column, larger type, pictures across the block */
+.abody.k-feature{columns:1;padding:0 10mm}
+.k-feature p,.k-feature li{font-size:10.5pt;line-height:1.8}
+.k-feature figure,.k-feature .tw,.k-feature h2.ch{margin-left:-10mm;margin-right:-10mm}
+.k-feature figure img{width:100%;height:auto}
+/* notes: two columns of 6 */
+.abody.k-note{columns:2;column-gap:4mm}
+/* records: three columns of 4, tables across */
+.abody.k-record{columns:2;column-gap:6mm}
+.k-record p,.k-record li{font-size:9.4pt;line-height:1.7}
+.k-record .tw,.k-record .tfig,.k-record figure,.k-record h2.ch{column-span:all}
+/* closing column: one column, large type */
+.abody.k-column{columns:1;padding-right:20mm}
+.k-column p{font-size:12pt;line-height:1.85;max-width:none}
+'''
+CSS += '.br{grid-template-columns:23mm minmax(0,1fr) 12mm}\n.bm .cr li{grid-template-columns:22mm minmax(0,1fr)}\n.bm .cr li>*{overflow-wrap:anywhere;min-width:0}\n'
+# toc2 grew past the fixed toc height (217mm); an overflowing flex box made Chrome shrink every page of the book
+CSS += '.toc.toc2{height:auto;display:block}\n.toc2 .tch2{columns:2;column-gap:8mm}\n.toc2 .tch{columns:1}\n'
+CSS += '.chart .wwc svg{display:block;width:100%;height:auto}\n.chart.cvf{break-inside:avoid}\n'
+# multi-column bodies: term boxes sit in the column flow (a float inside a column threw off the word-gap justification)
+CSS += '.k-note:not(.g1) aside.term,.k-record aside.term{float:none;width:auto;margin:3mm 0 4mm}\n'

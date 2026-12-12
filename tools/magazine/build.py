@@ -59,6 +59,7 @@ SHAFT = {('01', 1): '경험 구조의 변화다', ('01', 2): '감정과 대상',
 SHAFT_COL = ['red', 'black', 'white']
 CUR_TAGS = ''
 CUR_SLUG = ''
+ASCII_ONCE = {'archetypes-zeitgeist-ai'}  # ascii drawing: one article per issue; the masthead keeps its own
 FLOW_FILL = ''
 
 
@@ -86,8 +87,8 @@ def shaft_card(num, n, total, heading):
     tags = f'<span class="sh-g" lang="und">{tg}</span>' if tg else ''
     return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}" aria-hidden="true">'
             f'<span class="sh-n">{n:02d}</span>{tags}<span class="sh-t">{words}</span>'
-            f'<span class="sh-a">{asc_html(40 + n * 7 + len(num), CUR_SLUG, asciiart.words(CUR_TAGS))}</span>'
-            f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
+            + (f'<span class="sh-a">{asc_html(40 + n * 7 + len(num), CUR_SLUG, asciiart.words(CUR_TAGS))}</span>' if CUR_SLUG in ASCII_ONCE else '')
+            + f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
 
 
 NOCARD = re.compile(r'^(참고\s*문헌|참고|주석|각주|notes?|references?|bibliography|sources?|출처)$', re.I)
@@ -159,6 +160,7 @@ def md(text, num):
     h = re.sub(r'<h2>(.*?)</h2>', _ch, h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
     h = space_cards(h)
+    h = charts.reform(h, CUR_SLUG)
     return re.sub(r'(<img [^>]*src=")(?!https?:|/|data:)([^"]+)"', lambda m: f'{m.group(1)}@@B@@issues/{num}/files/{m.group(2)}"', h)
 
 
@@ -226,6 +228,7 @@ def ascii_block(cols, rows, seed):
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import asciiart
+import charts
 
 
 def asc_html(seed, motif='', fill='', cap=False):
@@ -569,7 +572,7 @@ def page_article(issue, i, B='../../../'):
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True)}</div></header>{cover}
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''
     return fix(h + body, B)
