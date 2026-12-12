@@ -283,7 +283,7 @@ AI 산업 쪽에서 광주는 2026년 AI 예산 1,597억 원을 확정했다. �
 
 ### 6. 소요 예산
 
-예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 지원은 4년간 최대 20조 원이고 그 0.1%가 200억 원이다. 2026년 광주의 AI 예산은 1,597억 원이며, 이 제안의 연평균 50억 원은 그 약 3.1%다. 두 계산은 필자가 했다. 재정 지원은 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어 확정된 재원이 아니다. 따라서 표 5의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
+예산은 필자 추정이며 근거는 두 가지다. 정부가 밝힌 재정 지원은 4년간 최대 20조 원이고 그 0.1%가 200억 원이다. 2026년 광주의 AI 예산은 1,597억 원이며, 이 제안의 연평균 50억 원은 그 약 3.1%다. 두 계산은 필자가 했다. 재정 지원은 의무 조항이 임의 규정으로 바뀌었다는 보도가 있어(농민신문 2026.3.4) 확정된 재원이 아니다. 따라서 표 5의 총액은 재원이 확정되었다는 뜻이 아니고 규모의 감을 주는 값이다.
 
 <p class="tcap" id="tab5"><b>표 5</b> 소요 예산 개요, 4년 합계 (필자 추정)</p>
 
@@ -676,7 +676,7 @@ The schedule runs four years, 2027 to 2030. Four years is the author's choice, m
 
 ### 6. Budget
 
-The budget is the author's estimate, resting on two reference points. The government has spoken of fiscal incentives of up to 20 trillion won over four years, and 0.1% of that is 20 billion won. Gwangju's 2026 AI budget is 159.7 billion won, and the proposal's 5 billion a year is about 3.1% of it. Both calculations are the author's own. Because the incentive's binding clauses were reported to have become optional, it is not secured funding. The total in Table 5 therefore does not mean funding is settled. It gives a sense of scale.
+The budget is the author's estimate, resting on two reference points. The government has spoken of fiscal incentives of up to 20 trillion won over four years, and 0.1% of that is 20 billion won. Gwangju's 2026 AI budget is 159.7 billion won, and the proposal's 5 billion a year is about 3.1% of it. Both calculations are the author's own. Because the incentive's binding clauses were reported to have become optional (Nongmin 2026.3.4), it is not secured funding. The total in Table 5 therefore does not mean funding is settled. It gives a sense of scale.
 
 <p class="tcap" id="tab5"><b>Table 5</b> Budget overview, four-year total (author's estimate)</p>
 
