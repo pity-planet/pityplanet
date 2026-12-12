@@ -42,7 +42,7 @@ date: 2026-12-12
 
 탐지기의 한계는 디저 연구진이 먼저 썼다. 디저 연구진은 2025년 국제 음향·음성·신호처리 학술대회(International Conference on Acoustics, Speech and Signal Processing, ICASSP)에 낸 논문에서 연구용 탐지기가 99.8%의 정확도를 냈다고 쓰면서 곧바로 점수만으로는 충분하지 않다고 경고했다. 실험에서 음높이를 바꾸거나 잡음을 얹거나 압축 형식으로 다시 저장하면 성능이 크게 떨어졌고, 학습하지 않은 다른 생성 모델의 곡에는 잘 통하지 않았다. 저자들은 모델이 특정 생성 방식의 흔적을 찾고 흔적이 없으면 사람의 곡으로 분류하는 쪽으로 기운다고 해석했다. 일부러 피하려는 사용자가 있을 것이고 새 모델이 계속 나오므로 탐지기를 백신처럼 꾸준히 고쳐야 한다고도 썼다. 상용 탐지기 대부분이 소스를 공개하지 않고 논문도 없어서 엄밀한 검증이 어렵다는 지적이 같은 글에 있다.[^6]
 
-이 논문의 모델은 연구용이고 디저가 서비스에 쓰는 탐지기와 같다고 볼 근거는 없다. 디저의 탐지기는 2026년 1월부터 기관에 유료로 제공되며 프랑스 음악저작권협회 사콤이 시험했고 빌보드가 차트 확인에 쓴다고 디저는 밝혔다.[^3] 다만 탐지기가 잡아낸 것은 알려 주어도 놓친 것은 알려 주지 못한다는 한계는 방식이 비슷하면 비슷하게 남는다. 디저에서 표시가 없는 곡은 탐지기가 걸러 내지 못한 곡이다. 사람이 만들었다는 보증이 되지 못한다.
+이 논문의 모델은 연구용이고 디저가 서비스에 쓰는 탐지기와 같다고 볼 근거는 없다. 디저의 탐지기는 2026년 1월부터 기관에 유료로 제공되며 프랑스 음악저작권협회 사콤이 시험했고 빌보드가 차트 확인에 쓴다고 디저는 밝혔다.[^3] 다만 탐지기가 잡아낸 것은 알려 주어도 놓친 것은 알려 주지 못한다는 한계는 방식이 비슷하면 비슷하게 남는다. 디저에서 표시가 없는 곡은 탐지기가 걸러 내지 못한 곡이어서 사람이 만들었다는 보증이 되지 못한다.
 
 ## 서비스마다 다른 '없음'
 
@@ -80,11 +80,11 @@ date: 2026-12-12
 
 ## 표시가 정하지 않는 것
 
-표시는 곡이 좋은지 나쁜지를 정하지 않는다. 디저가 판정하는 것은 만든 방식이고 청취자 조사에서 드러난 불편함도 대부분 만든 방식을 향한다. 돈의 흐름도 표시가 정하지 않는다. 디저 발표문은 수익 제외 같은 다음 조치는 신중히 검토해야 한다고 적었고,[^1] 최고경영자는 청취자가 직접 고른 완전 AI 곡의 재생은 수익을 받아야 한다고 본다고 로이터에 말했다.[^5] 지금 수익에서 빠지는 것은 표시가 붙은 곡 전부가 아니라 부정 재생으로 판단된 재생이다. 표시와 정산은 서로 다른 장치다.
+표시는 곡이 좋은지 나쁜지를 정하지 않는다. 디저가 판정하는 것은 만든 방식이고 청취자 조사에서 드러난 불편함도 대부분 만든 방식을 향한다. 돈의 흐름도 표시가 정하지 않는다. 디저 발표문은 수익 제외 같은 다음 조치는 신중히 검토해야 한다고 적었고,[^1] 최고경영자는 청취자가 직접 고른 완전 AI 곡의 재생은 수익을 받아야 한다고 본다고 로이터에 말했다.[^5] 지금 수익에서 빠지는 것은 표시가 붙은 곡 전부가 아니라 부정 재생으로 판단된 재생이어서, 표시가 붙었다고 정산이 달라지는 것은 아니다.
 
-학습 자료에 대한 동의도 표시가 말해 주지 않는 영역이다. 같은 입소스 조사에서 65%가 저작권이 있는 음악을 AI 학습에 쓰면 안 된다고 답했고 69%는 AI 곡의 수익 배분이 사람의 곡보다 낮아야 한다고 답했다.[^16] 이런 요구에 표시는 답하지 못한다. 완전 AI라는 표시는 곡이 누구의 음악으로 학습했는지와 그 음악가가 동의했는지를 알리지 않는다.
+학습 자료에 대한 동의도 표시가 말해 주지 않는 영역이다. 같은 입소스 조사에서 65%가 저작권이 있는 음악을 AI 학습에 쓰면 안 된다고 답했고 69%는 AI 곡의 수익 배분이 사람의 곡보다 낮아야 한다고 답했다.[^16] 완전 AI라는 표시는 곡이 누구의 음악으로 학습했는지와 그 음악가가 동의했는지를 알리지 않는다.
 
-한국의 상황은 표시를 둘러싼 질문이 아직 앞 단계에 있음을 보여 준다. 2026년 10월 보도에 따르면 멜론과 플로, 벅스는 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2] 표시 방식을 정하기 전에 AI 곡을 가르는 기준부터 없는 셈이다.
+한국의 상황은 표시를 둘러싼 질문이 아직 앞 단계에 있음을 보여 준다. 2026년 10월 보도에 따르면 멜론과 플로, 벅스는 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2]
 
 유럽연합 AI법은 다른 출발점을 보여 준다. 제50조는 음성·이미지·영상·글을 만드는 AI 시스템의 제공자가 결과물에 기계가 읽을 수 있는 표시를 해서 인공적으로 만들어졌음을 탐지할 수 있게 하라고 요구하고, 딥페이크를 만드는 이용자에게는 그 사실의 공개를 요구한다. 분명히 예술적이거나 창작적인 작품이면 공개 의무가 작품의 감상을 해치지 않는 적절한 방식으로 존재를 알리는 데 그친다.[^19] 표시의 책임이 재생 서비스가 아니라 생성 도구를 만든 쪽에 놓인다. 서비스가 나중에 탐지기로 잡아내는 지금의 방식과는 출발점이 다르고, 생성 단계에 넣는 워터마크도 완전하지 않다고 앞서 본 논문은 적었다.[^6]
 
@@ -145,7 +145,7 @@ Deezer states that the detector catches 99.8% of AI tracks and wrongly flags few
 
 Deezer's own researchers wrote about the limits first. In a paper at the 2025 ICASSP signal-processing conference, they reported that a research detector reached 99.8% accuracy and warned in the same breath that a score is not enough. In their experiments performance dropped sharply when pitch was shifted, noise was added or the audio was re-saved in a compressed format, and it did not carry over to tracks from generators it had not been trained on. The authors read this as a model that looks for the traces of a particular generation method and falls back on "real" when it finds none. They wrote that some users will try to evade detection and that new models keep appearing, so a detector has to be patched continually, like antivirus software. They also noted that most commercial detectors are closed-source and unpublished, which makes rigorous checking difficult.[^6]
 
-The model in that paper is a research model, and nothing shows it is the same as the detector Deezer runs in production. Deezer says its detector has been licensed to organizations since January 2026, that the French music rights society Sacem has tested it and that Billboard uses it to check its charts.[^3] Still, a limit that tells you what a detector caught but not what it missed tends to remain wherever the method is similar. On Deezer, a track without a label is a track the detector did not flag. It is no guarantee that a person made it.
+The model in that paper is a research model, and nothing shows it is the same as the detector Deezer runs in production. Deezer says its detector has been licensed to organizations since January 2026, that the French music rights society Sacem has tested it and that Billboard uses it to check its charts.[^3] Still, a limit that tells you what a detector caught but not what it missed tends to remain wherever the method is similar. On Deezer, a track without a label is one the detector did not flag, which is no guarantee that a person made it.
 
 ## The same "nothing" means different things
 
@@ -183,11 +183,11 @@ Together the two studies say this. Where tracks are hard to tell apart, the labe
 
 ## What a label does not settle
 
-A label does not settle whether a track is good. What Deezer judges is how it was made, and most of the discomfort in the listener survey points at how it was made. A label does not settle the flow of money either. Deezer's release says further steps such as demonetization need careful consideration,[^1] and its chief executive told Reuters he believes streams of fully AI tracks that listeners choose to play should earn royalties.[^5] What is cut from payment today is not every labeled track but the streams judged fraudulent. Label and settlement are separate devices.
+A label does not settle whether a track is good. What Deezer judges is how it was made, and most of the discomfort in the listener survey points at how it was made. A label does not settle the flow of money either. Deezer's release says further steps such as demonetization need careful consideration,[^1] and its chief executive told Reuters he believes streams of fully AI tracks that listeners choose to play should earn royalties.[^5] What is cut from payment today is not every labeled track but the streams judged fraudulent.
 
-Consent over training material is another thing a label does not speak to. In the same Ipsos survey 65% said copyrighted music should not be used to train AI, and 69% said payouts for AI tracks should be lower than for human ones.[^16] A label cannot answer those demands. "Fully AI" does not say whose music the system learned from or whether those musicians agreed.
+Consent over training material is another thing a label does not speak to. In the same Ipsos survey 65% said copyrighted music should not be used to train AI, and 69% said payouts for AI tracks should be lower than for human ones.[^16] "Fully AI" does not say whose music the system learned from or whether those musicians agreed.
 
-The Korean situation shows that the questions around labels are still at an earlier stage. According to an October 2026 report, Melon, Flo and Bugs have not introduced AI labels, and the industry gives unclear classification criteria and an unclear scope of copyright recognition as reasons. Applications to the Korea Music Copyright Association to register generative-AI songs rose from 133 in 2025 to 759 through September 2026. In August the association allowed trust registration of the human-made parts of AI works and withdrew the policy after 22 days.[^2] Before a labeling method can be chosen, there is no standard yet for sorting AI songs.
+The Korean situation shows that the questions around labels are still at an earlier stage. According to an October 2026 report, Melon, Flo and Bugs have not introduced AI labels, and the industry gives unclear classification criteria and an unclear scope of copyright recognition as reasons. Applications to the Korea Music Copyright Association to register generative-AI songs rose from 133 in 2025 to 759 through September 2026. In August the association allowed trust registration of the human-made parts of AI works and withdrew the policy after 22 days.[^2]
 
 The EU AI Act starts from somewhere else. Article 50 requires providers of AI systems that generate audio, images, video or text to mark outputs in a machine-readable way so that they can be detected as artificially generated, and requires those who make deepfakes to disclose it. For an evidently artistic or creative work, the duty is limited to disclosing the existence of such content in a manner that does not hamper enjoyment of the work.[^19] The responsibility for marking lies with those who build generation tools, not with the playback service. That differs from the present practice of services catching tracks afterward with a detector, and the paper discussed above wrote that watermarks inserted at generation are not flawless either.[^6]
 
