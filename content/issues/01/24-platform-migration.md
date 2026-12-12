@@ -9,6 +9,10 @@ tag_en: Research
 tag_ko: 연구
 section: 연구
 kind: article
+topic: 인터넷문화
+category_ko: 인터넷문화
+category_en: Internet Culture
+order: 10
 author: 에디터 @yhk
 summary_ko: 2025년 가을 스레드가 모바일 일간 이용자에서 엑스를 앞질렀고, 시밀러웹 추정으로 블루스카이의 분기 평균 월간 이용자는 2024년 4분기 약 2,210만 명에서 2026년 2분기 약 1,070만 명으로 줄었으며, 카카오톡은 2025년 9월 23일의 개편에서 12주 만에 친구 목록을 기본 화면으로 되돌렸다. 이 연구는 커뮤니티와 팬덤이 플랫폼을 옮기는 일을 국제 이동 연구 여덟 편과 한국 자료로 따진다. 이동은 이웃을 따라 번지고(트위터에서 블루스카이로 옮긴 학자의 분석 사례 가운데 63.6%가 단순 전염), 대다수는 옛 곳을 지우지 않고 겹쳐 쓰며(마스토돈 이주자 가운데 트위터 계정을 지운 사람은 2.26%), 규칙 집행, 소유 변경, 수익 방식, 화면 개편이라는 네 계기에서 시작된다. 한국에서는 포털 카페와 익명 게시판 위에 메신저, 스레드, 디스코드가 자리를 넓혔고, 팬 플랫폼에서는 이동의 날짜를 팬이 아니라 회사가 정한다. 위버스는 2026년 1분기 월간 이용자 1,340만 명을 기록했고 2024년 3분기 접속의 87%가 해외였다. 연령 확인과 자동 계정 문제는 이동의 마찰을 높일 수 있으며, 아티스트를 데려오는 경쟁의 비용이 팬에게 넘어가는지가 다음 쟁점이다.
 summary_en: In autumn 2025 Threads passed X in daily mobile users, by Similarweb's estimate Bluesky's quarterly average of monthly users fell from about 22.1 million in the fourth quarter of 2024 to about 10.7 million in the second quarter of 2026, and KakaoTalk made the friend list the default screen again 12 weeks after its September 23, 2025 redesign. This study traces how communities and fandoms change platforms, using eight international migration studies and Korean data. Moves spread along ties (63.6% of the analyzed cases among academics who moved from Twitter to Bluesky fit simple contagion), most people keep the old account and use both (only 2.26% of those who moved to Mastodon deleted their Twitter account), and moves begin with one of four triggers, which are rule enforcement, a change of owner, a change in how the platform earns money, and a redesign. In Korea, messengers, Threads and Discord have grown on top of portal cafes and anonymous boards, and on fan platforms it is the company, not the fans, that sets the date of a move. Weverse reached 13.4 million monthly users in the first quarter of 2026, and 87% of its visits in the third quarter of 2024 came from abroad. Age checks and automated accounts may add friction to moves, and the next question is whether the cost of competing for artists is passed on to fans.
@@ -235,7 +239,7 @@ date: 2026-12-12
 
 앞 장에서 본 트위터와 마스토돈의 이동은 이웃이 옮겼는지에 따라 이용자가 따라가는 구조였다. 팬 플랫폼에서는 이동을 정하는 쪽이 다르다. 광야클럽의 사례에서 소속사가 발표한 날짜에 맞춰 서비스가 닫혔고, 유료 멤버십은 9월 11일에 만료되었으며 남은 기간만큼 환불을 받을 수 있었다. 이 서비스의 연회원권(에이스 멤버십)은 약 3만 5,000원이었다.[^27] 피슬러와 다임의 응답자들은 떠난 플랫폼에 올린 글이 대부분 그대로 남았다고 했다.[^13] 광야클럽에서 팬이 가진 것은 기간이 끝나면 사라지는 이용권이어서, 옮길 수 있는 것이 애초에 없었다.
 
-팬이 이동에서 목소리를 낼 수 있는 폭은 어디까지인가. 위버스의 이용 동기를 다룬 유영하와 김영재의 2024년 연구는 방탄소년단을 좋아하는 한국 팬 10명을 인터뷰했다. 이 연구는 기업이 주도하는 콘텐츠, 국내 팬과 해외 팬 사이의 문화적 긴장, 멤버들의 군 복무에 따른 활동 중단이 국내 팬의 이용 동기를 떨어뜨렸고, 팬들이 위버스를 팬 커뮤니티보다 소비하는 공간으로 여긴다고 해석했다.[^43] 신윤희의 2024년 연구는 버블과 위버스에서 팬이 진정성을 어떻게 증명하는지를 온라인 참여 관찰과 심층 인터뷰로 따졌다. 플랫폼이 진정성을 수치로 바꾸어 팬에게는 구매력을, 아이돌에게는 소통의 빈도를 요구한다고 이 연구는 분석했다.[^44]
+팬이 이동에서 목소리를 낼 수 있는 폭은 어디까지인가? 위버스의 이용 동기를 다룬 유영하와 김영재의 2024년 연구는 방탄소년단을 좋아하는 한국 팬 10명을 인터뷰했다. 이 연구는 기업이 주도하는 콘텐츠, 국내 팬과 해외 팬 사이의 문화적 긴장, 멤버들의 군 복무에 따른 활동 중단이 국내 팬의 이용 동기를 떨어뜨렸고, 팬들이 위버스를 팬 커뮤니티보다 소비하는 공간으로 여긴다고 해석했다.[^43] 신윤희의 2024년 연구는 버블과 위버스에서 팬이 진정성을 어떻게 증명하는지를 온라인 참여 관찰과 심층 인터뷰로 따졌다. 플랫폼이 진정성을 수치로 바꾸어 팬에게는 구매력을, 아이돌에게는 소통의 빈도를 요구한다고 이 연구는 분석했다.[^44]
 
 피슬러와 다임의 설문은 대비되는 결과를 내놓았다. 가치를 가입 이유로 꼽은 응답이 과반인 곳은 드림위드스(Dreamwidth, 63%)와 AO3(65%) 둘뿐이었고, AO3는 이용 경험이 있는 응답자가 1,500명을 넘는데 떠난 사람이 3명이었다.[^13] 이용 이유가 콘텐츠를 넘어 가치에까지 닿은 곳에서 이탈이 가장 적었다. 팬이 세운 서비스와 회사가 지은 플랫폼을 같은 선에 놓을 수는 없지만, 한국 팬 플랫폼 연구가 보고한 '소비 공간'이라는 인식과 견줄 만하다.
 
@@ -291,7 +295,7 @@ date: 2026-12-12
 
 ### 2. 사람임을 증명하라는 요구
 
-디스코드의 연령 확인과 디그의 실패는 서로 다른 사건이지만 같은 질문을 던진다. 누가 사람이고 몇 살인지를 어떻게 아는가.
+디스코드의 연령 확인과 디그의 실패는 서로 다른 사건이지만 같은 질문을 던진다. 누가 사람이고 몇 살인지를 어떻게 아는가?
 
 디스코드는 앞서 본 대로 2026년 2월 연령 확인을 발표했다가 시행을 미뤘다. 얼굴 연령 추정이나 신분증 제출이 이용자를 고민하게 했고, 회사는 신용카드 인증 같은 방법을 추가하고 기기 안에서만 연령을 확인하는 업체와만 일하겠다고 밝혔다. 신원 확인에 참여하던 업체 퍼소나(Persona)와는 거리를 두겠다고 했다.[^7] 디스코드는 월간 이용자가 약 2억 명인 서비스이고,[^32] 2026년 1월에는 비공개로 기업공개를 신청했다는 보도가 나왔다.[^45]
 
