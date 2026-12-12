@@ -602,3 +602,96 @@ def x_tracks(h, ko):
 
 EXTRA['shibuya-kei-edge'] = x_gantt
 EXTRA['hyukoh-33'] = x_tracks
+
+
+def _after_para(h, *needles):
+    for nd in needles:
+        k = h.find(nd)
+        if k >= 0:
+            e = h.find('</p>', k)
+            if e >= 0: return e + 4
+    return -1
+
+
+def x_tweets(h, ko):
+    """60: share of tweets no longer visible after an hour, a day, a week, a month (Pew, text), as a rising step."""
+    e = _after_para(h, '한 시간 안에 1%', 'within an hour')
+    if e < 0: return h
+    pts = [('1시간' if ko else '1 hour', 1), ('하루' if ko else '1 day', 3), ('1주' if ko else '1 week', 10), ('1달' if ko else '1 month', 15)]
+    L, R, top, ch = 30, W - 20, 18, 140
+    cw = (R - L) / len(pts)
+    b = [f'<line x1="{L}" y1="{top + ch}" x2="{R}" y2="{top + ch}" stroke="{K}" stroke-width=".8"/>']
+    py = None
+    for i, (lab, v) in enumerate(pts):
+        y = top + ch - ch * v / 18
+        x0, x1 = L + i * cw, L + (i + 1) * cw
+        if py is not None: b.append(f'<line x1="{x0:.1f}" y1="{py:.1f}" x2="{x0:.1f}" y2="{y:.1f}" stroke="{K}" stroke-width="2"/>')
+        b.append(f'<line x1="{x0:.1f}" y1="{y:.1f}" x2="{x1:.1f}" y2="{y:.1f}" stroke="{O if i == 3 else K}" stroke-width="2.4"/>')
+        b.append(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{cw:.1f}" height="{top + ch - y:.1f}" fill="url(#hxx60s)" opacity=".5"/>')
+        b.append(tx((x0 + x1) / 2, y - 6, f'{v}%', 12, 'middle', 700, O if i == 3 else K))
+        b.append(tx((x0 + x1) / 2, top + ch + 15, lab, 10.5, 'middle'))
+        py = y
+    H = top + ch + 22
+    cap = '올린 뒤 사라진 트윗의 누적 비율 (%)' if ko else 'Share of tweets gone, by time since posting (%)'
+    src = ('자료: 퓨 리서치 센터, 2023년 3월 8일~4월 27일에 올라온 트윗 약 500만 건을 6월 15일까지 추적(본문).' if ko else
+           'Source: Pew Research Center, about 5 million tweets posted 8 March to 27 April 2023, followed to 15 June (see text).')
+    return h[:e] + _fig(1, cap, ''.join(b), H, 'x60s', cap, src, ko) + h[e:]
+
+
+def x_neocities(h, ko):
+    """62: Neocities site counts at three dates in the text, on a log scale so the first two stay visible."""
+    e = _after_para(h, '1,600곳', '1,600 sites')
+    if e < 0: return h
+    pts = [('2013.5', 1600, '1,600+'), ('2015.4', 43500, '약 43,500' if ko else 'about 43,500'), ('2026.1', 1500000, '1,500,000+')]
+    L, R, top, ch = 70, W - 30, 18, 150
+    lo, hi = 3, 6.3
+    y = lambda v: top + ch - ch * (math.log10(v) - lo) / (hi - lo)
+    t = lambda yr: L + (R - L) * (yr - 2013) / (2026.2 - 2013)
+    yrs = [2013 + 4 / 12, 2015 + 3 / 12, 2026]
+    b = []
+    for p in (3, 4, 5, 6):
+        b.append(f'<line x1="{L}" y1="{y(10 ** p):.1f}" x2="{R}" y2="{y(10 ** p):.1f}" stroke="{K}" stroke-width=".3" stroke-dasharray="1 3"/>')
+        b.append(tx(L - 6, y(10 ** p) + 3, f'{10 ** p:,}', 9, 'end'))
+    b.append(f'<polyline points="{" ".join(f"{t(a):.1f},{y(v):.1f}" for a, (_, v, _) in zip(yrs, pts))}" fill="none" stroke="{K}" stroke-width="2"/>')
+    for i, (a, (lab, v, s)) in enumerate(zip(yrs, pts)):
+        c = O if i == 2 else K
+        b.append(f'<circle cx="{t(a):.1f}" cy="{y(v):.1f}" r="5" fill="{c}" stroke="#fff" stroke-width="1.2"/>')
+        b.append(tx(t(a) + (8 if i < 2 else -8), y(v) - 8, s, 11, 'start' if i < 2 else 'end', 700, c))
+        b.append(tx(t(a), top + ch + 15, lab, 10, 'middle' if i < 2 else 'end'))
+    H = top + ch + 22
+    cap = '네오시티즈 사이트 수 (곳, 로그 눈금)' if ko else 'Neocities sites (log scale)'
+    src = ('자료: 본문. 2013년은 운영자 글, 2015년은 보도, 2026년은 네오시티즈 발표. 눈금 한 칸이 열 배다.' if ko else
+           'Source: the text; 2013 from the operator, 2015 from press, 2026 from Neocities. Each grid step is ten times the last.')
+    return h[:e] + _fig(1, cap, ''.join(b), H, 'x62n', cap, src, ko) + h[e:]
+
+
+def x_deezer(h, ko):
+    """50: fully AI tracks as a share of the day's uploads (over half on many days) against their share of streams (1 to 3%)."""
+    e = _after_para(h, '1~3%', '1 to 3%')
+    if e < 0: return h
+    L, R, bh = 150, W - 60, 26
+    sc = (R - L) / 100
+    rows = [('하루 유입 가운데' if ko else 'Of a day\'s uploads', 50, 50, '50% 넘음' if ko else 'over 50%', True),
+            ('전체 재생 가운데' if ko else 'Of all streams', 1, 3, '1~3%', False)]
+    b = []
+    for k, (lab, a, z, s, more) in enumerate(rows):
+        y = 12 + k * (bh + 26)
+        b.append(tx(L - 8, y + bh / 2 + 4, lab, 11, 'end', 700))
+        b.append(f'<rect x="{L}" y="{y}" width="{R - L:.1f}" height="{bh}" fill="none" stroke="{K}" stroke-width=".6"/>')
+        if more:
+            b.append(f'<rect x="{L}" y="{y}" width="{a * sc:.1f}" height="{bh}" fill="{K}"/>')
+            b.append(f'<line x1="{L + a * sc:.1f}" y1="{y - 4}" x2="{L + a * sc:.1f}" y2="{y + bh + 4}" stroke="{K}" stroke-width="1.2" stroke-dasharray="3 2"/>')
+            b.append(tx(L + a * sc + 6, y + bh / 2 + 4, s, 11, 'start', 700))
+        else:
+            b.append(f'<rect x="{L}" y="{y}" width="{a * sc:.1f}" height="{bh}" fill="{O}"/>')
+            b.append(f'<rect x="{L + a * sc:.1f}" y="{y}" width="{(z - a) * sc:.1f}" height="{bh}" fill="url(#hxx50d)"/>')
+            b.append(tx(L + z * sc + 6, y + bh / 2 + 4, s, 11, 'start', 700, O))
+    b.append(tx(L, 12 + 2 * (bh + 26) - 6, '0', 9) + tx(R, 12 + 2 * (bh + 26) - 6, '100%', 9, 'end'))
+    H = 12 + 2 * (bh + 26)
+    cap = '완전 AI 곡이 차지하는 몫, 유입과 재생 (%)' if ko else 'Fully AI tracks: share of uploads and of streams (%)'
+    src = ('자료: 디저 발표(본문). 유입은 많은 날 절반을 넘는다고만 밝혀 50%에 선을 그었다. 재생은 1~3%로, 빗금이 범위다.' if ko else
+           'Source: Deezer\'s release (see text). It says only that uploads pass half on many days, so the line is at 50%. Streams are 1 to 3%; the hatching is the range.')
+    return h[:e] + _fig(1, cap, ''.join(b), H, 'x50d', cap, src, ko) + h[e:]
+
+
+EXTRA.update({'disappearing-web': x_tweets, 'new-wave-web': x_neocities, 'deezer-ai-label': x_deezer})
