@@ -26,23 +26,23 @@ date: 2026-12-12
 
 셋째, 온스테이지가 문을 닫은 지 3년이 지났다. 마지막 영상은 2023년 11월 16일에 올라갔다. 2010년에 시작해 13년 동안 매주 한 팀씩 인디 음악을 소개한 창구였다.
 
-세 사건은 서로 무관해 보이지만 하나의 물음으로 모인다. 인디 음악은 어떤 길을 지나 청중에게 닿는가. 그 길의 어느 구간이 비었거나 막혔는가. 이 연구가 지금 필요한 까닭은 제도 논의가 현장 공연에 집중되어 있는데 발견 경로의 변화는 따로 논의되고 있기 때문이다. 두 구간을 한 틀에서 보는 일이 이 연구의 몫이다.
+세 사건은 서로 무관해 보이지만 하나의 물음으로 모인다. 인디 음악은 어떤 길을 지나 청중에게 닿는가? 그 길의 어느 구간이 비었거나 막혔는가? 이 연구가 지금 필요한 까닭은 제도 논의가 현장 공연에 집중되어 있는데 발견 경로의 변화는 따로 논의되고 있기 때문이다. 두 구간을 한 틀에서 보는 일이 이 연구의 몫이다.
 
 출발점은 간격이다. 한국콘텐츠진흥원의 2024년 조사를 인용한 보도에 따르면 오프라인 공연 가운데 라이브 클럽 등 인디 공연을 본 비율은 2022년 27.5%에서 2024년 15.4%로 내려갔다(뉴스저널리즘 2025.2.27). 같은 시기 공연 시장은 커졌다. 2025년 티켓 판매액은 1조 7,326억 원으로 역대 최대였다(아시아투데이 2026.3.11).
 
-이 간격은 여러 방식으로 읽힌다. 하나는 수요가 줄었다는 해석이다. 영상과 스트리밍이 편해지면서 공연장까지 갈 이유가 줄었다는 것이다. 다른 하나는 공급이 줄었다는 해석이다. 클럽이 문을 닫고 영업이 불안해져 갈 곳이 사라졌다는 것이다. 마지막은 관객이 대형 공연으로 옮겨 갔다는 해석이다. 2025년 대중음악 티켓 판매액은 29.0% 늘었고 보도는 그 이유로 1만 석 이상의 대형 공연을 꼽았다(아시아경제 2025.10.29). 세 해석은 함께 맞을 수 있다. 이 연구는 어느 하나를 증명하지 못한다. 대신 온스테이지가 이 흐름 사이에서 어떤 자리에 있었는지를 본다. 온스테이지는 청중이 인디 팀을 처음 알게 되는 입구 가운데 하나였다. 입구가 닫힌 뒤 무엇이 달라졌는지가 이 연구의 관심이다.
+이 간격은 세 갈래로 읽힌다. 수요가 줄었다는 해석은 영상과 스트리밍이 편해지면서 공연장까지 갈 이유가 줄었다고 본다. 공급이 줄었다는 해석은 클럽이 문을 닫고 영업이 불안해져 갈 곳이 사라졌다고 본다. 관객이 대형 공연으로 옮겨 갔다는 해석도 있다. 2025년 대중음악 티켓 판매액은 29.0% 늘었고 보도는 그 이유로 1만 석 이상의 대형 공연을 꼽았다(아시아경제 2025.10.29). 세 해석은 함께 맞을 수 있다. 이 연구는 어느 하나를 증명하지 못한다. 대신 온스테이지가 이 흐름 사이에서 어떤 자리에 있었는지를 본다. 온스테이지는 청중이 인디 팀을 처음 알게 되는 입구 가운데 하나였다. 입구가 닫힌 뒤 무엇이 달라졌는지가 이 연구의 관심이다.
 
 ### 2. 연구 질문
 
 중심 질문은 다음과 같다.
 
-> 온스테이지가 맡던 일을 지금은 누가 하고, 하지 못하는 일은 무엇인가.
+> 온스테이지가 맡던 일을 지금은 누가 하고, 하지 못하는 일은 무엇인가?
 
 이를 세 개의 세부 질문으로 나눈다.
 
-1. 인디 공연 유통에서 돈과 노출은 어디로 흐르는가.
-2. 온스테이지는 그 가운데 어떤 기능을 맡았는가.
-3. 종료 뒤 그 기능은 누가 어떻게 채우고, 최근의 쟁점은 그 구조를 어떻게 바꾸는가.
+1. 인디 공연 유통에서 돈과 노출은 어디로 흐르는가?
+2. 온스테이지는 그 가운데 어떤 기능을 맡았는가?
+3. 종료 뒤 그 기능은 누가 어떻게 채우고, 최근의 쟁점은 그 구조를 어떻게 바꾸는가?
 
 ### 3. 연구 방법과 범위
 
@@ -58,7 +58,7 @@ date: 2026-12-12
 
 라이브 음악 연구에서 가장 널리 쓰이는 개념은 생태계다. 영국의 라이브 뮤직 익스체인지 연구진은 라이브 음악이 특정한 장소와 시기의 조건에서 이루어지는 일이라고 보고 이를 생태계로 부른다(Behr et al. 2016). 이 연구진은 2017년 영국 전역에서 첫 라이브 음악 센서스를 실시했다. 글래스고, 옥스퍼드, 뉴캐슬-게이츠헤드에서는 2017년 3월 9일 하루 동안 자원봉사자가 공연장을 돌며 관찰과 설문을 했고, 3월부터 6월까지는 관객, 뮤지션, 공연장, 기획자를 대상으로 온라인 설문을 병행했다(Behr et al. 2019).
 
-이 연구가 정책에 준 결론은 세 가지로 요약된다. 첫째, 규모가 다른 공연장은 서로 의존한다. 한 공연장의 운명이 같은 지역의 다른 공연장에 영향을 준다. 둘째, 영국 라이브 음악 생태계에서 가장 약한 고리는 중소 규모의 독립 공연장이다. 이들은 주변 개발과 인허가, 도시계획 규제에 가장 크게 흔들린다. 셋째, 지방정부의 부서 사이에서 문화 부서와 인허가·환경 부서의 태도가 다르다. 작은 공연장이 사라지면 신인이 처음 서는 무대가 사라지고, 그 무대에서 경력이 시작되는 더 큰 산업에도 영향이 간다(Behr et al. 2019).
+영국 센서스가 정책에 준 결론은 세 가지로 요약된다. 첫째, 규모가 다른 공연장은 서로 의존한다. 한 공연장의 운명이 같은 지역의 다른 공연장에 영향을 준다. 둘째, 영국 라이브 음악 생태계에서 가장 약한 고리는 중소 규모의 독립 공연장이다. 이들은 주변 개발과 인허가, 도시계획 규제에 가장 크게 흔들린다. 셋째, 지방정부의 부서 사이에서 문화 부서와 인허가·환경 부서의 태도가 다르다. 작은 공연장이 사라지면 신인이 처음 서는 무대가 사라지고, 그 무대에서 경력이 시작되는 더 큰 산업에도 영향이 간다(Behr et al. 2019).
 
 이 틀은 이 연구에 두 가지를 준다. 하나는 공연장을 서로 이어진 체계로 보는 시각이다. 다른 하나는 정책 논의에 앞서 실태를 세는 도구다. 센서스는 정책 담당자에게 보여 줄 단단한 자료가 없다는 문제의식에서 나왔다(Behr et al. 2019). 한국에는 이에 해당하는 전국 조사가 없다는 점을 뒤에서 다룬다.
 
@@ -361,7 +361,7 @@ date: 2026-12-12
 
 ### 6. 팬 플랫폼과 페스티벌
 
-팬 플랫폼과 페스티벌은 요청받은 쟁점이지만 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다(MTN 2026.4.6 등). 인디 뮤지션의 입점 조건과 수수료, 인디 팀의 이용 규모는 확인하지 못했다. 팬과 직접 만나는 수익 경로가 대형 기획사에 집중되어 있을 가능성이 있으나 증거는 없다.
+팬 플랫폼과 페스티벌은 확인한 범위가 좁다. 위버스는 2025년 말 기준 입점 아티스트가 178팀이고 구독형 멤버십을 쓰는 비율이 약 60%이며 처음으로 연간 흑자를 냈다고 보도되었다(MTN 2026.4.6 등). 인디 뮤지션의 입점 조건과 수수료, 인디 팀의 이용 규모는 확인하지 못했다. 팬과 직접 만나는 수익 경로가 대형 기획사에 집중되어 있을 가능성이 있으나 증거는 없다.
 
 페스티벌은 가격 정보가 확인되었다. 예매 안내 기준으로 대형 페스티벌의 1일권은 10만 원대 초중반이었다. 한 페스티벌은 개최 열흘 전에 취소되었다. 라인업의 쏠림이나 인디 팀의 출연료를 다룬 분석은 찾지 못했다. 이 두 쟁점은 후속 조사가 필요하다.
 
@@ -531,7 +531,7 @@ The limits come first. The original reports of the Korea Creative Content Agency
 
 The most widely used concept in live music research is the ecology. The UK Live Music Exchange team sees live music as something that happens under the conditions of a particular place and time, and calls this an ecology (Behr et al. 2016). In 2017 the team ran the first Live Music Census across the UK. In Glasgow, Oxford and Newcastle-Gateshead, volunteers visited venues on March 9, 2017 to observe and survey, and from March to June an online survey of audiences, musicians, venues and promoters ran alongside (Behr et al. 2019).
 
-The policy conclusions can be summed up in three points. First, venues of different sizes depend on one another; the fate of one affects others in the same area. Second, the weakest link in the UK live music ecology is the small and medium independent venue, which is most exposed to nearby development, licensing and planning rules. Third, within local government, culture departments and licensing or environmental departments take different attitudes. When a small venue disappears, so does the stage where newcomers first play, and the larger industry whose careers begin there is affected too (Behr et al. 2019).
+The census's policy conclusions can be summed up in three points. First, venues of different sizes depend on one another; the fate of one affects others in the same area. Second, the weakest link in the UK live music ecology is the small and medium independent venue, which is most exposed to nearby development, licensing and planning rules. Third, within local government, culture departments and licensing or environmental departments take different attitudes. When a small venue disappears, so does the stage where newcomers first play, and the larger industry whose careers begin there is affected too (Behr et al. 2019).
 
 This frame gives the present study two things. One is a view of venues as an interconnected system. The other is a tool for counting before debating policy. The census grew out of the problem that policymakers had no solid data to look at (Behr et al. 2019). Korea has no comparable national survey, a point taken up later.
 
@@ -834,7 +834,7 @@ There is a hypothesis that this issue could raise the value of live performance.
 
 ### 6. Fan platforms and festivals
 
-Fan platforms and festivals are issues that were asked about, but the range checked is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit (MTN 2026.4.6 and others). Entry terms and fees for indie musicians and the scale of indie use could not be confirmed. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
+The range checked for fan platforms and festivals is narrow. Weverse was reported to have 178 acts on the platform at the end of 2025, about 60% of them on subscription memberships, and to have posted its first annual profit (MTN 2026.4.6 and others). Entry terms and fees for indie musicians and the scale of indie use could not be confirmed. The revenue route of meeting fans directly may be concentrated in large agencies, but there is no evidence.
 
 For festivals, price information was confirmed. According to ticketing notices, one-day passes at large festivals were in the low-to-mid 100,000-won range. One festival was canceled ten days before opening. No analysis of lineup concentration or indie acts' fees was found. These two issues need follow-up research.
 
