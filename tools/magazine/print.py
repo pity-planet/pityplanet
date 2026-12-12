@@ -373,14 +373,14 @@ i{font-style:normal}
 .tg i{color:#000;font-weight:700}
 
 /* ---- body */
-.abody{break-before:page;columns:2;column-gap:9mm;orphans:3;widows:3;word-break:keep-all;line-break:strict;overflow-wrap:break-word;text-justify:inter-word}
+.abody{break-before:page;columns:2;column-gap:9mm;orphans:3;widows:3;word-break:normal;line-break:strict;overflow-wrap:break-word}
 .abody p{margin:0 0 .55em;text-align:left;hyphens:manual;text-wrap:pretty;orphans:3;widows:3}
 .abody li{orphans:3;widows:3;text-wrap:pretty}
 .abody h3,.abody h4,.tcap,figure.chart figcaption{break-after:avoid;break-inside:avoid;text-wrap:balance}
 .abody h3+p,.abody h4+p,.abody h3+ul,.abody h3+ol{break-before:avoid}
 .abody p.src,.abody figcaption{orphans:2;widows:2}
 .abody p.kw{column-span:all;font:8.25pt/1.7 Px;margin:0 0 5mm;border-bottom:.6pt solid #000;padding-bottom:3mm}
-.abody p.kw span{font-weight:700;margin-right:3mm}
+.abody p.kw>span:first-child{font-weight:700;margin-right:3mm}
 .abody h2.ch:first-child{margin-top:0}
 .abody h2.ch.brk{break-before:page;margin-top:0}
 .abody h2.ch{column-span:all;position:relative;display:flex;align-items:center;gap:7mm;margin:10mm 0 6mm;padding:0;background:#000;color:#F7F3EA;min-height:30mm;break-inside:avoid}
@@ -600,45 +600,139 @@ def make_cover(work):
 
 JUSTIFY_JS = """() => {
   const skip = el => el.closest('.refs,.tw,.tfig,figure,aside,.osum,.opener,.toc');
-  let n = 0;
+  const st = {lines: 0, done: 0, short: 0, maxGap: 0, maxLs: 0, bad: 0, fixed: 0, shrunk: 0};
+  const ALL = [];
+  const rng = document.createRange();
+  const tgtOf = (p, r) => { const cs = getComputedStyle(p), pr = parseFloat(cs.paddingRight) || 0, c = r.top + r.height / 2;
+    const fr = [...p.getClientRects()].filter(q => q.width > 20);
+    let best = fr.find(q => c >= q.top - 1 && c <= q.bottom + 1 && r.left >= q.left - 3 && r.left < q.right) || fr.find(q => c >= q.top - 1 && c <= q.bottom + 1) || fr[0];
+    return best.right - pr; };
   document.querySelectorAll('.abody p, .abody li').forEach(p => {
     if (skip(p)) return;
+    const body = p.closest('.abody'), bcs = getComputedStyle(body), bR = body.getBoundingClientRect();
+    const ncol = parseInt(bcs.columnCount) || 1, gap = parseFloat(bcs.columnGap) || 0;
+    const cw = (bR.width - gap * (ncol - 1)) / ncol;
+    const cs = getComputedStyle(p), fs = parseFloat(cs.fontSize), lh = parseFloat(cs.lineHeight) || fs * 1.8;
     const tw = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
     const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
-    const words = [];
-    nodes.forEach(t => {
-      const parts = t.data.split(/( )/);
-      if (parts.length === 1 && !t.data.trim()) return;
-      const f = document.createDocumentFragment();
-      parts.forEach(s => {
-        if (s === '') return;
-        if (s === ' ') { f.appendChild(document.createTextNode(' ')); return; }
-        const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = s; f.appendChild(sp); words.push(sp);
+    // pass 1: which line does every character sit on (documents order, so lines only move forward)
+    let line = -1, cy = null, cx = null;
+    const plan = nodes.map(t => {
+      const items = []; let idx = 0;
+      for (const ch of t.data) {
+        const len = ch.length; let ln = line;
+        if (ch !== ' ' && ch !== '\u00a0') {
+          rng.setStart(t, idx); rng.setEnd(t, idx + len);
+          const r = rng.getBoundingClientRect();
+          if (r.width || r.height) {
+            const c = r.top + r.height / 2;
+            if (cy === null || Math.abs(c - cy) > lh * 0.5 || r.left < cx - 2) { line++; cy = c; }
+            else cy = Math.min(cy, c) === c ? cy : cy;
+            cx = r.left; ln = line;
+          }
+        }
+        items.push([ch, ln]); idx += len;
+      }
+      return [t, items];
+    });
+    if (line < 1) return;
+    // pass 2: wrap per line segment
+    const spans = [];
+    plan.forEach(([t, items]) => {
+      const f = document.createDocumentFragment(); let cur = null, curLine = null;
+      const flush = () => { if (cur) { const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = cur; f.appendChild(sp); spans.push([sp, curLine]); cur = null; } };
+      items.forEach(([ch, ln]) => {
+        if (ch === ' ' || ch === '\u00a0') { flush(); f.appendChild(document.createTextNode(ch)); return; }
+        if (cur !== null && ln !== curLine) flush();
+        if (cur === null) { cur = ''; curLine = ln; }
+        cur += ch;
       });
-      t.replaceWith(f);
+      flush(); t.replaceWith(f);
     });
-    if (words.length < 2) return;
-    const R = words.map(w => w.getBoundingClientRect());
-    const pr = p.getBoundingClientRect(), cs = getComputedStyle(p);
-    const target = pr.right - parseFloat(cs.paddingRight);
-    const lines = []; let cur = [], top = null;
-    R.forEach((r, i) => {
-      if (top === null || Math.abs(r.top - top) > r.height * .6) { if (cur.length) lines.push(cur); cur = []; top = r.top; }
-      cur.push(i);
-    });
-    if (cur.length) lines.push(cur);
-    const hasGap = w => w.nextSibling && w.nextSibling.nodeType === 3 && w.nextSibling.data.startsWith(' ');
-    lines.slice(0, -1).forEach(L => {
+    const R = spans.map(([sp]) => sp.getBoundingClientRect());
+    // fix the line breaks: one <br> after the last span of every line but the last, and no further wrapping
+    {
+      const lastOf = {}; spans.forEach(([sp, ln]) => { lastOf[ln] = sp; });
+      const mx = Math.max(...Object.keys(lastOf).map(Number));
+      Object.keys(lastOf).forEach(k => { if (+k !== mx) lastOf[k].after(document.createElement('br')); });
+      p.style.whiteSpace = 'nowrap';
+    }
+    const hasGap = sp => { let n = sp; while (n && n !== p && !n.nextSibling) n = n.parentNode; const x = n && n !== p ? n.nextSibling : null; return !!(x && x.nodeType === 3 && /^[ \u00a0]/.test(x.data)); };
+    const byLine = {};
+    spans.forEach(([sp, ln], i) => { (byLine[ln] = byLine[ln] || []).push(i); });
+    const last = Math.max(...Object.keys(byLine).map(Number));
+    Object.keys(byLine).map(Number).sort((a, b) => a - b).forEach(ln => {
+      if (ln === last) return;
+      const L = byLine[ln]; st.lines++;
+      const target = tgtOf(p, R[L[0]]);
       const right = Math.max(...L.map(i => R[i].right));
-      const left = Math.min(...L.map(i => R[i].left));
-      const slack = target - right - 0.4;
-      const gaps = L.slice(0, -1).filter(i => hasGap(words[i]));
-      const fill = (right - left) / (target - left);
-      const cap = parseFloat(cs.fontSize) * 0.55;  // widest extra gap allowed per word space
-      if (slack > 0 && gaps.length && fill > 0.72 && slack / gaps.length <= cap) { gaps.forEach(i => words[i].style.marginRight = (slack / gaps.length) + 'px'); n++; }
+      let S = target - right - 0.9;
+      const gaps = L.slice(0, -1).filter(i => hasGap(spans[i][0]));
+      if (S <= 0) { st.done++; ALL.push({p, L: L.map(i => spans[i][0]), gaps: gaps.map(i => spans[i][0]), g: 0, ls: 0, fs, lh}); return; }
+      const nch = L.reduce((a, i) => a + Array.from(spans[i][0].textContent).length, 0);
+      const gpref = fs * 0.25, lsMax = fs * 0.03;
+      let g = 0, ls = 0;
+      if (gaps.length) { g = Math.min(S / gaps.length, gpref); S -= g * gaps.length; }
+      if (S > 0 && nch > 1) { ls = Math.min(S / nch, lsMax); S -= ls * nch; }
+      if (S > 0 && gaps.length) { g += S / gaps.length; S = 0; }
+      else if (S > 0) { ls += S / nch; S = 0; }
+      L.forEach(i => { const sp = spans[i][0]; if (ls) sp.style.letterSpacing = ls + 'px'; });
+      gaps.forEach(i => { if (g) spans[i][0].style.marginRight = g + 'px'; });
+      st.maxGap = Math.max(st.maxGap, g / fs); st.maxLs = Math.max(st.maxLs, ls / fs); st.done++;
+      ALL.push({p, L: L.map(i => spans[i][0]), gaps: gaps.map(i => spans[i][0]), g, ls, fs, lh});
+    });
+    // verify: every non-last line must now end on the column edge
+    spans.forEach(([sp], i) => R[i] = sp.getBoundingClientRect());
+  });
+  // pass 2: a line must still be one row and end on the column edge; repair residuals, undo lines that wrapped
+  const rowOf = e => { const r = e.getBoundingClientRect(); return [r.top + r.height / 2, r.right]; };
+  const setLine = (o, g, ls) => { o.L.forEach(sp => { sp.style.letterSpacing = ls ? ls + 'px' : ''; }); o.gaps.forEach(sp => { sp.style.marginRight = g ? g + 'px' : ''; }); o.g = g; o.ls = ls; };
+  for (let it = 0; it < 4; it++) {
+    ALL.forEach(o => {
+      const rs = o.L.map(rowOf), y0 = rs[0][0];
+      const one = rs.every(r => Math.abs(r[0] - y0) < o.lh * 0.5);
+      const R0 = o.p.getClientRects();
+      const first = o.L[0].getBoundingClientRect();
+      const target = tgtOf(o.p, first);
+      const right = Math.max(...rs.map(r => r[1]));
+      if (!one) { st.shrunk++; return; }
+      const res = target - right - 0.4;
+      if (Math.abs(target - right) <= 0.6 || res < -0.6 && o.g === 0) return;
+      const n = o.gaps.length;
+      if (n && o.g + res / n >= 0) setLine(o, o.g + res / n, o.ls);
+      else if (n) { const nc = o.L.reduce((a, sp) => a + sp.textContent.length, 0); const rest = res + o.g * n; setLine(o, 0, o.ls + rest / nc); }
+      else { const nc = o.L.reduce((a, sp) => a + sp.textContent.length, 0); setLine(o, 0, Math.max(0, o.ls + res / nc)); }
+      st.fixed++;
+    });
+  }
+  return st;
+}"""
+
+
+VERIFY_JS = """() => {
+  const tgtOf = (p, r) => { const cs = getComputedStyle(p), pr = parseFloat(cs.paddingRight) || 0, c = r.top + r.height / 2;
+    const fr = [...p.getClientRects()].filter(q => q.width > 20);
+    let best = fr.find(q => c >= q.top - 1 && c <= q.bottom + 1 && r.left >= q.left - 3 && r.left < q.right) || fr.find(q => c >= q.top - 1 && c <= q.bottom + 1) || fr[0];
+    return best.right - pr; };
+  const out = {lines: 0, off: 0, worst: 0, paras: 0};
+  document.querySelectorAll('.abody p, .abody li').forEach(p => {
+    const sp = [...p.querySelectorAll('span.w')];
+    if (sp.length < 2) return;
+    const body = p.closest('.abody'), bcs = getComputedStyle(body), bR = body.getBoundingClientRect();
+    const ncol = parseInt(bcs.columnCount) || 1, gap = parseFloat(bcs.columnGap) || 0, cw = (bR.width - gap * (ncol - 1)) / ncol;
+    const lh = parseFloat(getComputedStyle(p).lineHeight) || 20;
+    const rows = []; let cy = null, cur = null;
+    sp.forEach(e => { const r = e.getBoundingClientRect(), c = r.top + r.height / 2;
+      if (cy === null || Math.abs(c - cy) > lh * 0.5) { cur = []; rows.push(cur); cy = c; } cur.push(r); });
+    out.paras++;
+    rows.slice(0, -1).forEach(R => {
+      out.lines++;
+      const target = tgtOf(p, R[0]);
+      const d = Math.abs(target - Math.max(...R.map(r => r.right)));
+      out.worst = Math.max(out.worst, d); if (d > 1.5) out.off++;
     });
   });
-  return n;
+  return out;
 }"""
 
 def render(work, html_text, pdf):
@@ -654,7 +748,7 @@ def render(work, html_text, pdf):
         # justify by word gaps only: measure each line in a 150 mm text block (same column width as print), then fill it
         pg.set_viewport_size({'width': round(TXT_W * 96 / 25.4), 'height': 900}); pg.emulate_media(media='print')
         pg.wait_for_timeout(200)
-        print('justified lines:', pg.evaluate(JUSTIFY_JS))
+        print('justified:', pg.evaluate(JUSTIFY_JS)); print('verify (non-last lines):', pg.evaluate(VERIFY_JS))
         pg.pdf(path=pdf, prefer_css_page_size=True, print_background=True)
         b.close()
 
