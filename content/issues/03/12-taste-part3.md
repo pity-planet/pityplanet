@@ -1,6 +1,6 @@
 ---
 title_en: When Taste Is Chosen for You
-title_ko: 취향이 대신 골라질 때
+title_ko: "[연재_취향에 관한 소고] 취향이 대신 골라질 때"
 dek_en: Essays on Taste, Part 3. The half-life of a dessert craze fell from 163 days for the croffle to 17 days for the Dubai chewy cookie. This essay asks under what conditions taste can still stand on one's own judgment when recommendation and reaction make choosing easy.
 dek_ko: 「취향에 관한 소고」 3부. 유행의 반감기는 크로플 163일에서 두바이 쫀득쿠키 17일로 줄었다. 추천과 반응이 선택을 쉽게 만든 환경에서 취향이 스스로의 판단으로 설 조건을 따진다.
 cover_en: Half-life of a craze, 13 days

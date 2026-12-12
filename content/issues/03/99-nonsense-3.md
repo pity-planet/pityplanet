@@ -1,6 +1,6 @@
 ---
 title_en: A Mind That Gets By
-title_ko: 대충 사는 마음
+title_ko: "[연재_헛소리에 관한 소고] 대충 사는 마음"
 dek_en: "Small Thoughts on Nonsense, Part 3. Must everything carry a meaning, why small happiness has become tiring, and the freedom to like and dislike things only moderately."
 dek_ko: 《헛소리에 관한 소고》 3부. 모든 일에 의미를 붙여야 하는지, 소소한 행복이라는 말이 왜 피곤해졌는지, 적당히 좋아하고 적당히 싫어할 자유가 있는지를 따져 본다.
 cover_en: A can of beer, photographed at three angles

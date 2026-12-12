@@ -1,6 +1,6 @@
 ---
 title_en: People Who Like Everything
-title_ko: 별걸 다 좋아하는 사람들
+title_ko: "[연재_헛소리에 관한 소고] 별걸 다 좋아하는 사람들"
 dek_en: "Small Thoughts on Nonsense, Part 1. Is liking many things a good thing, is having no taste really having none, and why must we now give reasons for what we like?"
 dek_ko: 《헛소리에 관한 소고》 1부. 좋아하는 것이 많은 건 좋은 일인지, 취향이 없다는 말은 정말 없다는 뜻인지, 좋아하는 이유는 왜 대야 하는지를 따져 본다.
 cover_en: In front of 24 jams

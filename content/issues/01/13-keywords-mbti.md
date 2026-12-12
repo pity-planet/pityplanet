@@ -1,6 +1,6 @@
 ---
 title_en: "MBTI: A Cultural Sociology of Four Letters"
-title_ko: "MBTI, 네 글자의 문화사회학"
+title_ko: "[연재_세계를 설명하는 키워드들] MBTI, 네 글자의 문화사회학"
 dek_en: More than half of Koreans have taken the test, yet only 7.8% of unmarried adults say they weigh it when dating.
 dek_ko: 한국인의 절반 넘게가 검사를 받았지만, 연애에서 유형을 조건으로 꼽은 미혼 남녀는 7.8%였다.
 cover_en: 7.8% weigh MBTI when dating
