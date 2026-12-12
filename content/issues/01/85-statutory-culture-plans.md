@@ -48,7 +48,7 @@ date: 2026-12-12
 
 ### 1. 1948년부터 1990년대까지, 법이 계획을 정하지 않던 시기
 
-표에 오른 법정계획 가운데 가장 이른 법 근거는 1999년이고, 그 앞 시기에는 정부가 법과 무관하게 계획을 발표했다. 1972년 8월 14일 법률 제2337호로 제정된 문화예술진흥법은 시책을 강구하고 문화예술진흥위원회와 기금을 두는 내용이었고, 기본계획을 수립하도록 정한 조항은 없었다.[^1] 문화공보부는 1973년 10월 문예중흥선언 이후 1974년부터 문예중흥 5개년계획을 추진했고, 이 계획은 문화예술기금과 한국문화예술진흥원 설립으로 이어졌다.[^2] 1990년에는 문화부가 1990년부터 1999년까지 약 3조 8,568억 원을 들이는 문화발전 10개년계획을 내놓았다. 문화창조, 문화매개, 문화향수, 문화교류의 네 분야에 60여 개 항목을 담았고, 유엔이 1988~1997년을 문화발전 10년으로 선언한 흐름 속에서 나왔다.[^3] 이 계획들은 법이 수립을 정한 계획이 아니어서 표에 넣지 않았고 여기에만 적는다. 1999년 2월 개정으로 근거가 마련된 문화재 보존·관리·활용 기본계획이 표의 가장 이른 법정계획이다.[^4]
+1948년부터 1971년까지는 표에 오를 법정계획이 없고, 표에 오른 법정계획 가운데 가장 이른 법 근거는 1999년이다. 그 앞 시기에는 정부가 법과 무관하게 계획을 발표했다. 1972년 8월 14일 법률 제2337호로 제정된 문화예술진흥법은 시책을 강구하고 문화예술진흥위원회와 기금을 두는 내용이었고, 기본계획을 수립하도록 정한 조항은 없었다.[^1] 문화공보부는 1973년 10월 문예중흥선언 이후 1974년부터 문예중흥 5개년계획을 추진했고, 이 계획은 문화예술기금과 한국문화예술진흥원 설립으로 이어졌다.[^2] 1990년에는 문화부가 1990년부터 1999년까지 약 3조 8,568억 원을 들이는 문화발전 10개년계획을 내놓았다. 문화창조, 문화매개, 문화향수, 문화교류의 네 분야에 60여 개 항목을 담았고, 유엔이 1988~1997년을 문화발전 10년으로 선언한 흐름 속에서 나왔다.[^3] 이 계획들은 법이 수립을 정한 계획이 아니어서 표에 넣지 않았고 여기에만 적는다. 1999년 2월 개정으로 근거가 마련된 문화재 보존·관리·활용 기본계획이 표의 가장 이른 법정계획이다.[^4]
 
 ### 2. 1999~2007년, 분야별 법에 계획 조항이 들어간 시기
 
@@ -244,10 +244,11 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
+| 문화재 보존관리 및 활용에 관한 기본계획 | 문화재보호법 제13조제2항(당시 조문) | 2002~2011 | 문화재청장 | 2002년 8월 수립했다.[^37] |
 | 문화재 보존·관리·활용 기본계획 | 문화재보호법 제6조, 5년마다 | 2017~2021 | 문화재청장 | 다음 계획 문서의 2장이 이 계획의 성과와 한계를 분석한다.[^35] |
 | 문화재 보존·관리·활용 기본계획 | 문화재보호법 제6조, 5년마다 | 2022~2026 | 문화재청장 | 비전은 「국민과 함께하는 문화유산의 미래가치 창출」이고 핵심과제는 보존과 전승, 활용, 세계, 디지털 대전환의 네 갈래다. 92쪽 문서이며 2022년 초에 간행되었다.[^35] |
-| 문화유산 보존·관리 및 활용 연구개발 기본계획 | 문화재보호법 제6조의2 | 제1차 2021~2025 | 문화재청장 | 2020년 5월 13일 국가과학기술자문회의 심의회의가 의결했다. 4차 산업혁명 기술 적용과 기후변화 대응을 과제로 삼았다.[^37] |
-| 세계유산 보존·관리 및 활용 종합계획 | 세계유산의 보존·관리 및 활용에 관한 특별법 | 2022~2026 | 문화재청 | 2022년 4월 11일 발표했다. 특별법 시행 후 첫 종합계획이며 4개 전략과제 16개 핵심과제로 구성했다.[^38] |
+| 문화유산 보존·관리 및 활용 연구개발 기본계획 | 문화재보호법 제6조의2 | 제1차 2021~2025 | 문화재청장 | 2020년 5월 13일 국가과학기술자문회의 심의회의가 의결했다. 4차 산업혁명 기술 적용과 기후변화 대응을 과제로 삼았다.[^38] |
+| 세계유산 보존·관리 및 활용 종합계획 | 세계유산의 보존·관리 및 활용에 관한 특별법 | 2022~2026 | 문화재청 | 2022년 4월 11일 발표했다. 특별법 시행 후 첫 종합계획이며 4개 전략과제 16개 핵심과제로 구성했다.[^39] |
 
 #### 국어
 
@@ -255,21 +256,21 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제1차 2007~2011 | 문화관광부 국립국어원 | 2007년 3월 30일 발표했다. 법 시행 2005년 7월 이후 20개월 만이다. 보도는 추진 예산을 979억 원으로 전했고 세종학당을 2011년까지 100여 곳으로 늘린다는 목표를 두었다.[^39][^40] |
-| 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제2차 2012~2016 | 문체부 | 2012년 2월 22일 발표했다. 비전은 「창조와 상생, 도약을 이끄는 국어정책」이다.[^41] |
+| 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제1차 2007~2011 | 문화관광부 국립국어원 | 2007년 3월 30일 발표했다. 법 시행 2005년 7월 이후 20개월 만이다. 보도는 추진 예산을 979억 원으로 전했고 세종학당을 2011년까지 100여 곳으로 늘린다는 목표를 두었다.[^40][^41] |
+| 국어 발전 기본계획 | 국어기본법 제6조, 5년마다 | 제2차 2012~2016 | 문체부 | 2012년 2월 22일 발표했다. 비전은 「창조와 상생, 도약을 이끄는 국어정책」이다.[^42] |
 
 #### 박물관·예술인·공예·아시아문화중심도시 관련 법
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조 | 제2차 2019~2023 | 문체부장관 | 제3차 계획이 이 계획의 후속으로 수립되었다.[^42] |
-| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조 | 제3차 2024~2028 | 문체부장관 | 2024년 12월 26일 발표했다. 4대 전략 12개 중점과제로 구성했고 국립 박물관·미술관 지역 분관 확충과 세종 국립박물관단지가 들어 있다.[^42] |
+| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조 | 제2차 2019~2023 | 문체부장관 | 제3차 계획이 이 계획의 후속으로 수립되었다.[^43] |
+| 박물관 및 미술관 진흥 기본계획 | 박물관 및 미술관 진흥법 제5조 | 제3차 2024~2028 | 문체부장관 | 2024년 12월 26일 발표했다. 4대 전략 12개 중점과제로 구성했고 국립 박물관·미술관 지역 분관 확충과 세종 국립박물관단지가 들어 있다.[^43] |
 | 예술인 복지 정책 기본계획 | 예술인 복지법 | 제1차 2023~2027 | 문체부장관 | 2023년 1월 19일 발표했다. 법이 2011년 제정된 뒤 12년 만이며 문체부는 역대 정부 최초라고 밝혔다. 4개 전략 13개 세부과제로 구성했다.[^16] |
-| 장애예술인 문화예술활동 지원 기본계획 | 장애예술인 문화예술활동 지원에 관한 법률 | 제1차 2022~2026 | 문체부 | 2022년 9월 8일 확정했다. 공모사업 지원금액을 연 200억 원까지 늘리는 것을 목표로 두었고, 2022년 지원금액은 67억 원이었다.[^43] |
-| 공예문화산업 진흥 기본계획 | 공예문화산업 진흥법 제5조 | 제1차 2018~2022 | 문체부, 공예문화산업 진흥위원회 심의 | 2017년 12월 7일 발표했다. 5대 전략 14개 핵심과제로 구성했다.[^44] |
-| 공예문화산업 진흥 기본계획 | 공예문화산업 진흥법 제5조 | 제2차 2026~2030 | 문체부 | 2026년 6월 30일 발표했다. 4대 전략 8대 과제로 구성했다. 제1차의 계획 기간이 끝난 2022년과 제2차 발표 사이에 3년 반이 있다.[^45] |
-| 미술진흥 기본계획 | 미술진흥법 제5조, 5년마다 | 제1차 2025~2029 | 문체부장관 | 법은 2023년 7월 25일 제정되어 2024년 7월 26일 시행되었다.[^15] 2025년 4월 10일 수립 방향 토론회가 열렸다.[^46] |
-| 아시아문화중심도시 조성 종합계획 | 아시아문화중심도시 조성에 관한 특별법 제5조 | 제3차 수정 2022~2028 | 문체부, 아시아문화중심도시조성위원회 | 2022년 3월 11일 발표했다. 2021년 특별법 개정으로 사업 기간이 5년 연장되었다.[^47] |
+| 장애예술인 문화예술활동 지원 기본계획 | 장애예술인 문화예술활동 지원에 관한 법률 | 제1차 2022~2026 | 문체부 | 2022년 9월 8일 확정했다. 공모사업 지원금액을 연 200억 원까지 늘리는 것을 목표로 두었고, 2022년 지원금액은 67억 원이었다.[^44] |
+| 공예문화산업 진흥 기본계획 | 공예문화산업 진흥법 제5조 | 제1차 2018~2022 | 문체부, 공예문화산업 진흥위원회 심의 | 2017년 12월 7일 발표했다. 5대 전략 14개 핵심과제로 구성했다.[^45] |
+| 공예문화산업 진흥 기본계획 | 공예문화산업 진흥법 제5조 | 제2차 2026~2030 | 문체부 | 2026년 6월 30일 발표했다. 4대 전략 8대 과제로 구성했다. 제1차의 계획 기간이 끝난 2022년과 제2차 발표 사이에 3년 반이 있다.[^46] |
+| 미술진흥 기본계획 | 미술진흥법 제5조, 5년마다 | 제1차 2025~2029 | 문체부장관 | 법은 2023년 7월 25일 제정되어 2024년 7월 26일 시행되었다.[^15] 2025년 4월 10일 수립 방향 토론회가 열렸다.[^47] |
+| 아시아문화중심도시 조성 종합계획 | 아시아문화중심도시 조성에 관한 특별법 제5조 | 제3차 수정 2022~2028 | 문체부, 아시아문화중심도시조성위원회 | 2022년 3월 11일 발표했다. 2021년 특별법 개정으로 사업 기간이 5년 연장되었다.[^48] |
 
 #### 그 밖의 문화예술 관련 법
 
@@ -277,12 +278,12 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 국악진흥 기본계획 | 국악진흥법 | 제1차 2025~2029 | 문체부 | 2025년 4월 17일 수립 방향을 논의했다. 국립국악원, 전통공연예술진흥재단, 국악방송의 기관별 중장기계획도 함께 발표했다.[^48] |
-| 공연예술진흥 기본계획 | 공연법 | 기간 표기 없음 | 문체부 | 2019년 7월 9일 수립을 위한 준비 포럼을 열었다.[^49] |
-| 전통무예 진흥 기본계획 | 전통무예진흥법 | 기간 표기 없음 | 문체부 | 2019년 8월 14일 발표했다. 3대 전략 8개 과제로 구성했다.[^50] |
-| 무형유산 보전·진흥 기본계획 | 무형유산의 보전 및 진흥에 관한 법률(옛 무형문화재 보전 및 진흥에 관한 법률) 제7조, 5년마다 | 기간 표기 없음 | 국가유산청장 | 법은 2015년 3월 27일 법률 제13248호로 제정되었다. 조문 기준으로 정리했다.[^51] |
-| 국가유산 유형별 기본계획 | 국가유산기본법 제8조 | 기간 표기 없음 | 국가 | 법은 2023년 5월 16일 법률 제19409호로 제정되어 2024년 5월 17일 국가유산청 출범과 함께 시행되었다.[^52] |
-| 자연유산 보호 관련 계획 | 자연유산의 보존 및 활용에 관한 법률 | 기간 표기 없음 | 국가유산청장 | 법은 2023년 3월 21일 법률 제19251호로 제정되어 2024년 5월 17일 시행되었다.[^53] |
+| 국악진흥 기본계획 | 국악진흥법 | 제1차 2025~2029 | 문체부 | 2025년 4월 17일 수립 방향을 논의했다. 국립국악원, 전통공연예술진흥재단, 국악방송의 기관별 중장기계획도 함께 발표했다.[^49] |
+| 공연예술진흥 기본계획 | 공연법 | 기간 표기 없음 | 문체부 | 2019년 7월 9일 수립을 위한 준비 포럼을 열었다.[^50] |
+| 전통무예 진흥 기본계획 | 전통무예진흥법 | 기간 표기 없음 | 문체부 | 2019년 8월 14일 발표했다. 3대 전략 8개 과제로 구성했다.[^51] |
+| 무형유산 보전·진흥 기본계획 | 무형유산의 보전 및 진흥에 관한 법률(옛 무형문화재 보전 및 진흥에 관한 법률) 제7조, 5년마다 | 제2차 2022~2026 | 국가유산청장 | 문화재청 고시 제2022-9호로 2022년 1월 25일 시행되었다. 법은 2015년 3월 27일 법률 제13248호로 제정되었다.[^52][^53] |
+| 국가유산 유형별 기본계획 | 국가유산기본법 제8조 | 기간 표기 없음 | 국가 | 제8조는 국가가 유형별 기본계획을 수립하고 필요한 사항은 따로 법률로 정하도록 한다. 법은 2023년 5월 16일 법률 제19409호로 제정되어 2024년 5월 17일 국가유산청 출범과 함께 시행되었다.[^54] |
+| 자연유산 보호계획 | 자연유산의 보존 및 활용에 관한 법률 | 2025~2029 | 국가유산청장 | 2025년 6월 2일 발표했다. 자연유산 분야 첫 법정계획이며 3대 전략 9개 추진과제 28개 세부과제로 구성했다. 법은 2023년 3월 21일 법률 제19251호로 제정되어 2024년 5월 17일 시행되었다.[^55][^56] |
 
 ## Ⅴ. 콘텐츠와 미디어 산업
 
@@ -294,9 +295,9 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 범정부 콘텐츠산업 진흥 기본계획 | 콘텐츠산업 진흥법 제5조, 3년마다 | 제1차 2011~2013 | 콘텐츠산업진흥위원회, 11개 부처 | 2011년 5월 23일 위원회가 확정했다. 2013년까지 1.6조 원을 투입해 콘텐츠 시장을 2010년 72조 원에서 2013년 100조 원으로 키우는 것을 목표로 두었다.[^54] |
-| 범정부 콘텐츠산업 진흥 기본계획 | 콘텐츠산업 진흥법 제5조, 3년마다 | 제2차 2014~2016 | 콘텐츠산업진흥위원회 | 2014년 5월 22일 위원회가 확정했고 5월 28일 발표했다. 5대 전략 17대 과제로 구성했고 2016년 산업 규모 112조 원을 목표로 두었다.[^55] |
-| 콘텐츠산업 진흥 기본계획 | 콘텐츠산업 진흥법 제5조, 3년마다 | 제3차 | 콘텐츠산업진흥위원회, 관계부처 합동 | 2024년 6월 18일 제8차 위원회에서 확정했다. 2027년 콘텐츠 수출 250억 달러와 정책금융 5조 원을 목표로 두었다. 제2차 기간이 끝난 2016년과 제3차 발표 사이에는 7년 반이 있다.[^56] |
+| 범정부 콘텐츠산업 진흥 기본계획 | 콘텐츠산업 진흥법 제5조, 3년마다 | 제1차 2011~2013 | 콘텐츠산업진흥위원회, 11개 부처 | 2011년 5월 23일 위원회가 확정했다. 2013년까지 1.6조 원을 투입해 콘텐츠 시장을 2010년 72조 원에서 2013년 100조 원으로 키우는 것을 목표로 두었다.[^57] |
+| 범정부 콘텐츠산업 진흥 기본계획 | 콘텐츠산업 진흥법 제5조, 3년마다 | 제2차 2014~2016 | 콘텐츠산업진흥위원회 | 2014년 5월 22일 위원회가 확정했고 5월 28일 발표했다. 5대 전략 17대 과제로 구성했고 2016년 산업 규모 112조 원을 목표로 두었다.[^58] |
+| 콘텐츠산업 진흥 기본계획 | 콘텐츠산업 진흥법 제5조, 3년마다 | 제3차 | 콘텐츠산업진흥위원회, 관계부처 합동 | 2024년 6월 18일 제8차 위원회에서 확정했다. 2027년 콘텐츠 수출 250억 달러와 정책금융 5조 원을 목표로 두었다. 제2차 기간이 끝난 2016년과 제3차 발표 사이에는 7년 반이 있다.[^59] |
 
 ### 게임과 음악
 
@@ -304,40 +305,40 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 음악산업진흥 중기계획 | 음악산업진흥에 관한 법률 제3조 | 2009~2013 | 문체부 | 2009년 2월 3일 발표했다. 국고 1,275억 원을 들여 시장을 2008년 8,440억 원에서 2013년 1.7조 원으로 키우는 것을 목표로 두었다.[^57] |
-| 게임산업 진흥 중장기계획 | 게임산업진흥에 관한 법률 제3조 | 2014~2019 | 문체부 | 2014년 12월 18일 이스포츠 중장기계획과 함께 발표했다. 2019년까지 2,300억 원을 투입하는 5년 계획이다.[^58] |
-| 게임산업 진흥 종합계획 | 게임산업진흥에 관한 법률 제3조 | 2020 | 문체부, 관계부처 합동 | 2020년 5월 7일 발표했다. 4대 전략 16과제로 구성했고 2024년 일자리 10.2만 개와 매출 19.9조 원을 목표로 두었다. 앞선 계획과 5년 반 간격이다.[^59] |
-| 게임산업 진흥 종합계획 | 게임산업진흥에 관한 법률 제3조, 이스포츠 진흥에 관한 법률 제6조 | 2024~2028 | 문체부, 관계부처 합동 | 2024년 5월 1일 발표했다. 3대 전략 12핵심과제로 구성했고 이스포츠 종합계획을 함께 담았다.[^60] |
+| 음악산업진흥 중기계획 | 음악산업진흥에 관한 법률 제3조 | 2009~2013 | 문체부 | 2009년 2월 3일 발표했다. 국고 1,275억 원을 들여 시장을 2008년 8,440억 원에서 2013년 1.7조 원으로 키우는 것을 목표로 두었다.[^60] |
+| 게임산업 진흥 중장기계획 | 게임산업진흥에 관한 법률 제3조 | 2014~2019 | 문체부 | 2014년 12월 18일 이스포츠 중장기계획과 함께 발표했다. 2019년까지 2,300억 원을 투입하는 5년 계획이다.[^61] |
+| 게임산업 진흥 종합계획 | 게임산업진흥에 관한 법률 제3조 | 2020 | 문체부, 관계부처 합동 | 2020년 5월 7일 발표했다. 4대 전략 16과제로 구성했고 2024년 일자리 10.2만 개와 매출 19.9조 원을 목표로 두었다. 앞선 계획과 5년 반 간격이다.[^62] |
+| 게임산업 진흥 종합계획 | 게임산업진흥에 관한 법률 제3조, 이스포츠 진흥에 관한 법률 제6조 | 2024~2028 | 문체부, 관계부처 합동 | 2024년 5월 1일 발표했다. 3대 전략 12핵심과제로 구성했고 이스포츠 종합계획을 함께 담았다.[^63] |
 
 ### 출판, 인쇄, 애니메이션, 방송영상
 
-출판문화산업 진흥법 제4조와 인쇄문화산업 진흥법 제5조는 5년마다 진흥계획을 수립하도록 정한다.[^61]
+출판문화산업 진흥법 제4조와 인쇄문화산업 진흥법 제5조는 5년마다 진흥계획을 수립하도록 정한다.[^64]
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 출판문화산업 진흥 5개년 계획 | 출판문화산업 진흥법 제4조, 5년마다 | 2012~2016 | 문체부 | 2012년 9월 26일 발표했다. 5개 정책과제 23개 세부과제로 구성했다.[^62] |
-| 출판문화산업 진흥 계획 | 출판문화산업 진흥법 제4조, 5년마다 | 제4차 2017~2021 | 문체부 | 2017년 2월 16일 발표했다. 4대 전략 16과제로 구성했다.[^63] |
-| 출판문화산업 진흥 계획 | 출판문화산업 진흥법 제4조, 5년마다 | 제5차 2022~2026 | 문체부 출판인쇄독서진흥과 | 2022년 8월 1일 발표했다. 출판제작업 매출을 2021년 4.47조 원에서 2026년 4.93조 원으로 올리는 것을 목표로 두었고 수출 목표도 함께 제시했다. 문서에 제4차 계획의 성과와 한계를 분석한 장이 있다.[^64] |
-| 인쇄문화산업 진흥 5개년 계획 | 인쇄문화산업 진흥법 제5조, 5년마다 | 2012~2016 | 문체부 | 문체부가 보도자료로 발표했다.[^65] |
-| 인쇄문화산업 진흥 5개년 계획 | 인쇄문화산업 진흥법 제5조, 5년마다 | 2017~2021 | 문체부 | 문체부가 보도자료로 발표했다.[^66] |
-| 인쇄문화산업 진흥 5개년 계획 | 인쇄문화산업 진흥법 제5조, 5년마다 | 제5차 2022~2026 | 문체부 출판인쇄독서진흥과 | 2022년 8월 1일 발표했다. 4대 전략 14대 과제로 구성했고 인쇄진흥재단 설립과 산업백서 격년 발간이 들어 있다. 기존 계획 종료에 따른 후속 계획이다.[^67] |
-| 애니메이션산업 진흥 기본계획 | 애니메이션산업 진흥에 관한 법률 제4조 | 2021~2025 | 문체부 | 2021년 6월 24일 발표했다. 제4조에 근거한 첫 기본계획이며 3대 전략 9개 세부과제로 구성했다. 법은 2020년 6월 4일 시행되었다.[^68] |
-| 방송영상산업 진흥 5개년계획 | 방송법 제92조 | 제3차 2008~2012 | 문체부 | 2008년 7월 25일 발표했다. 비전은 「2012년 디지털 방송영상 강국 BIG 6」이다.[^69] |
-| 방송영상산업 진흥 중장기 계획 | 방송법 제92조 | 제5차 2018~2022 | 문체부 | 2018년 12월 17일 발표했다. 문체부는 이 계획을 법정계획이라고 밝혔다. 3방향 10전략 45과제로 구성했다.[^70] |
+| 출판문화산업 진흥 5개년 계획 | 출판문화산업 진흥법 제4조, 5년마다 | 2012~2016 | 문체부 | 2012년 9월 26일 발표했다. 5개 정책과제 23개 세부과제로 구성했다.[^65] |
+| 출판문화산업 진흥 계획 | 출판문화산업 진흥법 제4조, 5년마다 | 제4차 2017~2021 | 문체부 | 2017년 2월 16일 발표했다. 4대 전략 16과제로 구성했다.[^66] |
+| 출판문화산업 진흥 계획 | 출판문화산업 진흥법 제4조, 5년마다 | 제5차 2022~2026 | 문체부 출판인쇄독서진흥과 | 2022년 8월 1일 발표했다. 출판제작업 매출을 2021년 4.47조 원에서 2026년 4.93조 원으로 올리는 것을 목표로 두었고 수출 목표도 함께 제시했다. 문서에 제4차 계획의 성과와 한계를 분석한 장이 있다.[^67] |
+| 인쇄문화산업 진흥 5개년 계획 | 인쇄문화산업 진흥법 제5조, 5년마다 | 2012~2016 | 문체부 | 문체부가 보도자료로 발표했다.[^68] |
+| 인쇄문화산업 진흥 5개년 계획 | 인쇄문화산업 진흥법 제5조, 5년마다 | 2017~2021 | 문체부 | 문체부가 보도자료로 발표했다.[^69] |
+| 인쇄문화산업 진흥 5개년 계획 | 인쇄문화산업 진흥법 제5조, 5년마다 | 제5차 2022~2026 | 문체부 출판인쇄독서진흥과 | 2022년 8월 1일 발표했다. 4대 전략 14대 과제로 구성했고 인쇄진흥재단 설립과 산업백서 격년 발간이 들어 있다. 기존 계획 종료에 따른 후속 계획이다.[^70] |
+| 애니메이션산업 진흥 기본계획 | 애니메이션산업 진흥에 관한 법률 제4조 | 2021~2025 | 문체부 | 2021년 6월 24일 발표했다. 제4조에 근거한 첫 기본계획이며 3대 전략 9개 세부과제로 구성했다. 법은 2020년 6월 4일 시행되었다.[^71] |
+| 방송영상산업 진흥 5개년계획 | 방송법 제92조 | 제3차 2008~2012 | 문체부 | 2008년 7월 25일 발표했다. 비전은 「2012년 디지털 방송영상 강국 BIG 6」이다.[^72] |
+| 방송영상산업 진흥 중장기 계획 | 방송법 제92조 | 제5차 2018~2022 | 문체부 | 2018년 12월 17일 발표했다. 문체부는 이 계획을 법정계획이라고 밝혔다. 3방향 10전략 45과제로 구성했다.[^73] |
 
 ### 영화, 만화, 문화기술, 저작권, 한복
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 영화진흥 기본계획 | 영화 및 비디오물의 진흥에 관한 법률 제3조 | 기간 표기 없음 | 문체부장관 | 법은 2006년 4월 28일 법률 제7943호로 제정되었다. 제3조가 기본계획과 시행계획의 수립을 정한다.[^71] |
-| 만화산업 육성 중장기계획 | 만화진흥에 관한 법률 제3조 | 2014~2018 | 문체부 | 법은 2012년 2월 17일 제정되었다. 2014년 5월 28일 계획을 발표했고 2018년 매출 1조 원, 수출 1억 달러를 목표로 두었다.[^72][^73] |
-| 만화산업 발전 계획 | 같은 법 | 2019 | 문체부 | 2019년 10월 17일 발표했다. 웹툰의 법적 근거 마련이 들어 있다.[^74] |
-| 문화산업 중·장기 기본계획 | 문화산업진흥 기본법 제4조 | 기간 표기 없음 | 문체부장관 | 제4조가 문화산업 진흥 중·장기 기본계획과 분야별 세부시행계획의 수립을 정한다.[^75] |
-| 문화기술 R&D 기본계획 | 보도자료에 근거 조항이 적혀 있지 않음 | 제1차 2008, 제2차 2013 | 문체부 | 제1차를 2008년 12월 수립했고 제2차를 2013년 12월 19일 발표했다. 2017년까지 기술 수준을 선진국 대비 72.5%에서 85%로 올리는 것을 목표로 두었다.[^76] |
-| 저작권 보호 종합대책과 추진계획 | 저작권법 제2조의2 | 종합대책, 추진계획은 매년 | 문체부장관 | 2026년 2월 10일 개정된 조항이 종합대책에 따른 추진계획을 매년 수립하도록 정한다. 부칙 제3조는 종전의 저작권 보호 시책을 이 종합대책과 추진계획으로 본다.[^77] |
-| 한복문화산업 진흥 관련 계획 | 한복문화산업 진흥법 | 기간 표기 없음 | 문체부 | 2026년 3월 31일 제정이 알려졌다.[^78] |
+| 영화진흥 기본계획 | 영화 및 비디오물의 진흥에 관한 법률 제3조 | 기간 표기 없음 | 문체부장관 | 법은 2006년 4월 28일 법률 제7943호로 제정되었다. 제3조가 기본계획과 시행계획의 수립을 정한다.[^74] 2019년 10월 14일 한국영화산업 발전계획을 발표했으나 보도자료에 법적 근거와 기간은 적혀 있지 않다.[^75] |
+| 만화산업 육성 중장기계획 | 만화진흥에 관한 법률 제3조 | 2014~2018 | 문체부 | 법은 2012년 2월 17일 제정되었다. 2014년 5월 28일 계획을 발표했고 2018년 매출 1조 원, 수출 1억 달러를 목표로 두었다.[^76][^77] |
+| 만화산업 발전 계획 | 같은 법 | 2019 | 문체부 | 2019년 10월 17일 발표했다. 웹툰의 법적 근거 마련이 들어 있다.[^78] |
+| 문화산업 중·장기 기본계획 | 문화산업진흥 기본법 제4조 | 기간 표기 없음 | 문체부장관 | 제4조가 문화산업 진흥 중·장기 기본계획과 분야별 세부시행계획의 수립을 정한다.[^79] |
+| 문화기술 R&D 기본계획 | 보도자료에 근거 조항이 적혀 있지 않음 | 제1차 2008, 제2차 2013 | 문체부 | 제1차를 2008년 12월 수립했고 제2차를 2013년 12월 19일 발표했다. 2017년까지 기술 수준을 선진국 대비 72.5%에서 85%로 올리는 것을 목표로 두었다.[^80] |
+| 저작권 보호 종합대책과 추진계획 | 저작권법 제2조의2 | 종합대책, 추진계획은 매년 | 문체부장관 | 2026년 2월 10일 개정된 조항이 종합대책에 따른 추진계획을 매년 수립하도록 정한다. 부칙 제3조는 종전의 저작권 보호 시책을 이 종합대책과 추진계획으로 본다.[^81] |
+| 한복문화산업 진흥 관련 계획 | 한복문화산업 진흥법 | 기간 표기 없음 | 문체부 | 2026년 3월 31일 제정이 알려졌다.[^82] |
 
-대중문화예술산업발전법은 2014년 1월 28일 법률 제12349호로 제정되었고 기본계획이나 종합계획을 수립하도록 정한 조항이 없다.[^79]
+대중문화예술산업발전법은 2014년 1월 28일 법률 제12349호로 제정되었고 기본계획이나 종합계획을 수립하도록 정한 조항이 없다.[^83]
 
 ## Ⅵ. 수립 시기로 본 이행 현황
 
@@ -379,7 +380,7 @@ date: 2026-12-12
 
 법에 이행 점검 방식이 적혀 있는 계획이 있다. 독서문화진흥법 제15조는 정부가 독서 진흥 시책과 결과를 정기국회 개회 전에 국회에 제출하도록 하고,[^7] 문화기본법 제12조의2는 기본계획과 시행계획, 전년도 실적을 국회 소관 상임위원회에 제출하도록 정한다.[^14] 도서관법에 따른 도서관발전종합계획은 제4차 기간의 실행계획을 해마다 평가해 공개하고 있다. 2024년 추진 실적은 49개 실행계획 가운데 우수 20개, 정상 28개, 미추진 1개였고, 2025년 추진 실적은 우수 31개, 정상 17개, 미추진 1개였으며 미흡은 없었다.[^27][^28]
 
-기본계획 자체가 아닌 소관 사업의 집행을 다룬 외부 평가도 있다. 국회예산정책처는 2020회계연도 결산 분석에서 예술활동증명의 평균 처리기간이 2019년 19.8일에서 2020년 51.7일로 늘었다고 지적했다.[^80] 이 지적은 예술인 복지 정책 기본계획이 수립되기 전의 사업을 대상으로 한다.
+기본계획 자체가 아닌 소관 사업의 집행을 다룬 외부 평가도 있다. 국회예산정책처는 2020회계연도 결산 분석에서 예술활동증명의 평균 처리기간이 2019년 19.8일에서 2020년 51.7일로 늘었다고 지적했다.[^84] 이 지적은 예술인 복지 정책 기본계획이 수립되기 전의 사업을 대상으로 한다.
 
 ## Ⅶ. 부록: 관광
 
@@ -387,7 +388,7 @@ date: 2026-12-12
 
 | 계획 | 근거 | 차수·기간 | 수립 | 추진 현황 |
 |---|---|---|---|---|
-| 관광개발기본계획 | 관광진흥법 제49조 | 제3차 2012~2021, 제4차 2022~2031 | 문체부 | 제4차는 2021년 12월 30일 발표했다. 비전은 「미래를 여는 관광한국, 관광으로 행복한 국민」이고 6대 전략 17개 추진과제로 구성했다. 제3차의 기간 만료에 따라 수립했다.[^81] |
+| 관광개발기본계획 | 관광진흥법 제49조 | 제3차 2012~2021, 제4차 2022~2031 | 문체부 | 제4차는 2021년 12월 30일 발표했다. 비전은 「미래를 여는 관광한국, 관광으로 행복한 국민」이고 6대 전략 17개 추진과제로 구성했다. 제3차의 기간 만료에 따라 수립했다.[^85] |
 
 ## 참고문헌
 
@@ -427,51 +428,55 @@ date: 2026-12-12
 34. 문화체육관광부, 「인문으로 행복한 개인, 품격 있는 공동체 실현한다」, 보도자료, 2021.12.21.
 35. 문화재청, 「문화재 보존·관리·활용 기본계획(2022~2026)」, 2022, heritage.go.kr.
 36. 「문화유산의 보존 및 활용에 관한 법률」 제6조·부칙 제3조, 2024.2.13 제정. 한국법제연구원 영문·국문 법령, elaw.klri.re.kr.
-37. 문화재청, 「문화유산 보존·관리 및 활용 연구개발 기본계획(2021~2025)」, 국립문화재연구원, nrich.go.kr.
-38. 아주경제, 「세계유산 보존·관리 및 활용 종합계획(2022~2026) 발표」, 2022.4.11.
-39. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=8553, 국어 발전 기본계획(2007~2011), 2007.3.30.
-40. 디지털타임스, 제1차 국어 발전 기본계획 보도, dt.co.kr/article/10344581.
-41. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=11941, 국어 발전 기본계획(2012~2016), 2012.2.22.
-42. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21571, 「제3차 박물관 및 미술관 진흥 기본계획(2024~2028)」, 2024.12.26.
-43. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19704, 「장애예술인 문화예술활동 지원 기본계획(2022~2026)」, 2022.9.8.
-44. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16435, 「공예문화산업 진흥 기본계획(2018~2022)」, 2017.12.7.
-45. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22555, 「제2차 공예문화산업 진흥 기본계획(2026~2030)」, 2026.6.30.
-46. 서울경제, 미술진흥 기본계획 수립 방향 토론회 보도, 2025.4.10, sedaily.com/article/14052265.
-47. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19423, 「아시아문화중심도시 조성 종합계획(제3차 수정)」, 2022.3.11.
-48. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21781, 국악진흥 기본계획 수립 방향, 2025.4.17.
-49. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17364, 공연예술진흥 기본계획 준비 포럼, 2019.7.9.
-50. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17400, 전통무예 진흥 기본계획, 2019.8.14.
-51. 「무형유산의 보전 및 진흥에 관한 법률」 제7조, 법률 제13248호(2015.3.27). 한국법제연구원, elaw.klri.re.kr.
-52. 「국가유산기본법」 제8조, 법률 제19409호(2023.5.16). 한국법제연구원, elaw.klri.re.kr.
-53. 「자연유산의 보존 및 활용에 관한 법률」, 법률 제19251호(2023.3.21). 한국법제연구원, elaw.klri.re.kr.
-54. 문화체육관광부, 보도자료, 범정부 콘텐츠산업 진흥 기본계획(2011~2013) 확정, 2011.5.23.
-55. 문화체육관광부, 보도자료, 제2차 콘텐츠산업 진흥 기본계획(2014~2016), 2014.5.28.
-56. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21172, 「제3차 콘텐츠산업 진흥 기본계획」, 2024.6.18.
-57. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9758, 「음악산업진흥 중기계획(2009~2013)」, 2009.2.3.
-58. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13951, 「게임 산업 및 이스포츠 중장기계획」, 2014.12.18.
-59. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17981, 「게임산업 진흥 종합계획」, 2020.5.7.
-60. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21057, 「게임산업 진흥 종합계획(2024~2028)」, 2024.5.1.
-61. 「출판문화산업 진흥법」 제4조, 「인쇄문화산업 진흥법」 제5조. 국가법령정보센터, law.go.kr.
-62. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12340, 「출판문화산업 진흥 5개년 계획(2012~2016)」, 2012.9.26.
-63. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=15904, 「출판문화산업 진흥 계획(2017~2021)」, 2017.2.16.
-64. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19596, 「제5차 출판문화산업 진흥 계획(2022~2026)」, 2022.8.1.
-65. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12207, 「인쇄문화산업 진흥 5개년 계획(2012~2016)」.
-66. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16239, 「인쇄문화산업 진흥 5개년 계획(2017~2021)」.
-67. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19597, 「제5차 인쇄문화산업 진흥 계획(2022~2026)」, 2022.8.1.
-68. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=18923, 「애니메이션산업 진흥 기본계획(2021~2025)」, 2021.6.24.
-69. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9411, 「제3차 방송영상산업 진흥 5개년계획(2008~2012)」, 2008.7.25.
-70. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
-71. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
-72. 「만화진흥에 관한 법률」 제3조, 법률 제11311호(2012.2.17). 위키문헌, ko.wikisource.org.
-73. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13551, 만화산업 육성 중장기계획(2014~2018), 2014.5.28.
-74. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17551, 만화산업 발전 계획, 2019.10.17.
-75. 「문화산업진흥 기본법」 제4조. 위키문헌, ko.wikisource.org.
-76. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
-77. 「저작권법」 제2조의2, 부칙 제3조(2026.2.10 개정, 법률 제21595호). 국가법령정보센터, law.go.kr.
-78. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22318, 한복문화산업 진흥법 제정, 2026.3.31.
-79. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
-80. 국회예산정책처, 「2020회계연도 결산 위원회별 분석: 문화체육관광위원회」, 2021.8, nabo.go.kr.
-81. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
+37. 국가기록원, 「문화재 보존관리 및 활용에 관한 기본계획」 주제 해설, archives.go.kr (id=005648).
+38. 문화재청, 「문화유산 보존·관리 및 활용 연구개발 기본계획(2021~2025)」, 국립문화재연구원, nrich.go.kr.
+39. 아주경제, 「세계유산 보존·관리 및 활용 종합계획(2022~2026) 발표」, 2022.4.11.
+40. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=8553, 국어 발전 기본계획(2007~2011), 2007.3.30.
+41. 디지털타임스, 제1차 국어 발전 기본계획 보도, dt.co.kr/article/10344581.
+42. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=11941, 국어 발전 기본계획(2012~2016), 2012.2.22.
+43. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21571, 「제3차 박물관 및 미술관 진흥 기본계획(2024~2028)」, 2024.12.26.
+44. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19704, 「장애예술인 문화예술활동 지원 기본계획(2022~2026)」, 2022.9.8.
+45. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16435, 「공예문화산업 진흥 기본계획(2018~2022)」, 2017.12.7.
+46. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22555, 「제2차 공예문화산업 진흥 기본계획(2026~2030)」, 2026.6.30.
+47. 서울경제, 미술진흥 기본계획 수립 방향 토론회 보도, 2025.4.10, sedaily.com/article/14052265.
+48. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19423, 「아시아문화중심도시 조성 종합계획(제3차 수정)」, 2022.3.11.
+49. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21781, 국악진흥 기본계획 수립 방향, 2025.4.17.
+50. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17364, 공연예술진흥 기본계획 준비 포럼, 2019.7.9.
+51. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17400, 전통무예 진흥 기본계획, 2019.8.14.
+52. 문화재청, 고시 제2022-9호 「제2차 무형문화재 보전 및 진흥 기본계획(2022~2026)」, 2022.1.20 게시, khs.go.kr.
+53. 「무형유산의 보전 및 진흥에 관한 법률」 제7조, 법률 제13248호(2015.3.27). 한국법제연구원, elaw.klri.re.kr.
+54. 「국가유산기본법」 제8조, 법률 제19409호(2023.5.16). 한국법제연구원, elaw.klri.re.kr.
+55. 국가유산청, 보도자료 「2025~2029 자연유산 보호계획」, 2025.6.2, khs.go.kr.
+56. 「자연유산의 보존 및 활용에 관한 법률」, 법률 제19251호(2023.3.21). 한국법제연구원, elaw.klri.re.kr.
+57. 문화체육관광부, 보도자료, 범정부 콘텐츠산업 진흥 기본계획(2011~2013) 확정, 2011.5.23.
+58. 문화체육관광부, 보도자료, 제2차 콘텐츠산업 진흥 기본계획(2014~2016), 2014.5.28.
+59. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21172, 「제3차 콘텐츠산업 진흥 기본계획」, 2024.6.18.
+60. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9758, 「음악산업진흥 중기계획(2009~2013)」, 2009.2.3.
+61. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13951, 「게임 산업 및 이스포츠 중장기계획」, 2014.12.18.
+62. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17981, 「게임산업 진흥 종합계획」, 2020.5.7.
+63. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21057, 「게임산업 진흥 종합계획(2024~2028)」, 2024.5.1.
+64. 「출판문화산업 진흥법」 제4조, 「인쇄문화산업 진흥법」 제5조. 국가법령정보센터, law.go.kr.
+65. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12340, 「출판문화산업 진흥 5개년 계획(2012~2016)」, 2012.9.26.
+66. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=15904, 「출판문화산업 진흥 계획(2017~2021)」, 2017.2.16.
+67. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19596, 「제5차 출판문화산업 진흥 계획(2022~2026)」, 2022.8.1.
+68. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12207, 「인쇄문화산업 진흥 5개년 계획(2012~2016)」.
+69. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16239, 「인쇄문화산업 진흥 5개년 계획(2017~2021)」.
+70. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19597, 「제5차 인쇄문화산업 진흥 계획(2022~2026)」, 2022.8.1.
+71. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=18923, 「애니메이션산업 진흥 기본계획(2021~2025)」, 2021.6.24.
+72. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9411, 「제3차 방송영상산업 진흥 5개년계획(2008~2012)」, 2008.7.25.
+73. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
+74. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
+75. 정책브리핑, 「한국영화산업 발전계획」 보도, 2019.10.14, korea.kr (newsId=156355472).
+76. 「만화진흥에 관한 법률」 제3조, 법률 제11311호(2012.2.17). 위키문헌, ko.wikisource.org.
+77. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13551, 만화산업 육성 중장기계획(2014~2018), 2014.5.28.
+78. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17551, 만화산업 발전 계획, 2019.10.17.
+79. 「문화산업진흥 기본법」 제4조. 위키문헌, ko.wikisource.org.
+80. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
+81. 「저작권법」 제2조의2, 부칙 제3조(2026.2.10 개정, 법률 제21595호). 국가법령정보센터, law.go.kr.
+82. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22318, 한복문화산업 진흥법 제정, 2026.3.31.
+83. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
+84. 국회예산정책처, 「2020회계연도 결산 위원회별 분석: 문화체육관광위원회」, 2021.8, nabo.go.kr.
+85. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
 
 === en
 <p class="kw"><span>Keywords</span> statutory plans, cultural policy, basic plans, Framework Act on Culture, library development plan, heritage basic plan, content industry plan, planning gaps</p>
@@ -674,10 +679,11 @@ The basic plan for the preservation, management and use of cultural properties r
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
+| Basic Plan for Preservation, Management and Use of Cultural Properties | Heritage Protection Act Art. 13(2) (then) | 2002–2011 | Head of Cultural Heritage Administration | Drawn up August 2002.[^36] |
 | Basic Plan for Cultural Properties | Heritage Protection Act Art. 6, every 5 yrs | 2017–2021 | Head of Cultural Heritage Administration | Chapter 2 of the next plan analyses its results and limits.[^34] |
 | Basic Plan for Cultural Properties | Same | 2022–2026 | Same | Vision "Creating future value of cultural heritage together with the people"; four axes: preservation, use, global, digital transformation; 92 pages.[^34] |
-| R&D Basic Plan for Heritage | Heritage Protection Act Art. 6-2 | 1st, 2021–2025 | Same | Approved 13 May 2020 by the national science advisory council.[^36] |
-| World Heritage Comprehensive Plan | Special Act on World Heritage | 2022–2026 | Cultural Heritage Administration | Announced 11 April 2022, the first since the Act took effect; 4 strategies, 16 core tasks.[^37] |
+| R&D Basic Plan for Heritage | Heritage Protection Act Art. 6-2 | 1st, 2021–2025 | Same | Approved 13 May 2020 by the national science advisory council.[^37] |
+| World Heritage Comprehensive Plan | Special Act on World Heritage | 2022–2026 | Cultural Heritage Administration | Announced 11 April 2022, the first since the Act took effect; 4 strategies, 16 core tasks.[^38] |
 
 ### The Korean Language
 
@@ -685,21 +691,21 @@ Art. 6 of the Framework Act on the Korean Language requires the Minister to draw
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 1st, 2007–2011 | Ministry of Culture and Tourism, National Institute of Korean Language | Announced 30 March 2007, 20 months after the Act took effect; press reported a budget of 97.9 billion won.[^38][^39] |
-| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 2nd, 2012–2016 | MCST | Announced 22 February 2012; vision "Korean language policy leading creation, coexistence and leap".[^40] |
+| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 1st, 2007–2011 | Ministry of Culture and Tourism, National Institute of Korean Language | Announced 30 March 2007, 20 months after the Act took effect; press reported a budget of 97.9 billion won.[^39][^40] |
+| Korean Language Development Basic Plan | Art. 6, every 5 yrs | 2nd, 2012–2016 | MCST | Announced 22 February 2012; vision "Korean language policy leading creation, coexistence and leap".[^41] |
 
 ### Museum, Artist, Craft and Asian Culture Hub City Acts
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Museum and Art Museum Promotion Plan | Museum and Art Museum Promotion Act Art. 5 | 2nd, 2019–2023 | Minister | The 3rd plan was drawn up as its successor.[^41] |
-| Same | Same | 3rd, 2024–2028 | Minister | Announced 26 December 2024; 4 strategies, 12 key tasks.[^41] |
+| Museum and Art Museum Promotion Plan | Museum and Art Museum Promotion Act Art. 5 | 2nd, 2019–2023 | Minister | The 3rd plan was drawn up as its successor.[^42] |
+| Same | Same | 3rd, 2024–2028 | Minister | Announced 26 December 2024; 4 strategies, 12 key tasks.[^42] |
 | Artists' Welfare Policy Basic Plan | Artists' Welfare Act | 1st, 2023–2027 | Minister | Announced 19 January 2023, 12 years after the Act; 4 strategies, 13 tasks.[^15] |
-| Basic Plan for Artists with Disabilities | Act on Support for Artists with Disabilities | 1st, 2022–2026 | MCST | Confirmed 8 September 2022; target of 20 billion won a year in open-call support against 6.7 billion in 2022.[^42] |
-| Craft Industry Promotion Basic Plan | Craft Industry Promotion Act Art. 5 | 1st, 2018–2022 | MCST | Announced 7 December 2017; 5 strategies, 14 core tasks.[^43] |
-| Same | Same | 2nd, 2026–2030 | MCST | Announced 30 June 2026; 4 strategies, 8 tasks; 3.5 years after the first plan's end.[^44] |
-| Art Promotion Basic Plan | Art Promotion Act Art. 5, every 5 yrs | 1st, 2025–2029 | Minister | Act enacted 25 July 2023, in force 26 July 2024;[^45] a policy forum on the plan's direction was held on 10 April 2025.[^46] |
-| Asian Culture Hub City Comprehensive Plan | Special Act Art. 5 | 3rd revision, 2022–2028 | MCST, Committee | Announced 11 March 2022; the 2021 amendment extended the project period by five years.[^47] |
+| Basic Plan for Artists with Disabilities | Act on Support for Artists with Disabilities | 1st, 2022–2026 | MCST | Confirmed 8 September 2022; target of 20 billion won a year in open-call support against 6.7 billion in 2022.[^43] |
+| Craft Industry Promotion Basic Plan | Craft Industry Promotion Act Art. 5 | 1st, 2018–2022 | MCST | Announced 7 December 2017; 5 strategies, 14 core tasks.[^44] |
+| Same | Same | 2nd, 2026–2030 | MCST | Announced 30 June 2026; 4 strategies, 8 tasks; 3.5 years after the first plan's end.[^45] |
+| Art Promotion Basic Plan | Art Promotion Act Art. 5, every 5 yrs | 1st, 2025–2029 | Minister | Act enacted 25 July 2023, in force 26 July 2024;[^46] a policy forum on the plan's direction was held on 10 April 2025.[^47] |
+| Asian Culture Hub City Comprehensive Plan | Special Act Art. 5 | 3rd revision, 2022–2028 | MCST, Committee | Announced 11 March 2022; the 2021 amendment extended the project period by five years.[^48] |
 
 ### Other Culture and Arts Acts
 
@@ -707,12 +713,12 @@ The Culture and Arts Promotion Act has no basic-plan clause in its current text.
 
 | Plan | Basis | Period | Issuer | Status |
 |---|---|---|---|---|
-| Gugak Promotion Basic Plan | Gugak Promotion Act | 1st, 2025–2029 | MCST | Direction discussed 17 April 2025, with mid-term plans for three affiliated bodies.[^48] |
-| Performing Arts Promotion Basic Plan | Performance Act | none stated | MCST | Preparatory forum held 9 July 2019.[^49] |
-| Traditional Martial Arts Basic Plan | Traditional Martial Arts Promotion Act | none stated | MCST | Announced 14 August 2019; 3 strategies, 8 tasks.[^50] |
-| Intangible Heritage Basic Plan | Intangible Heritage Act Art. 7, every 5 yrs | none stated | Heritage Administration | Act enacted 27 March 2015 as No. 13248; clause listed only.[^51] |
-| Heritage Type-specific Basic Plans | Heritage Framework Act Art. 8 | none stated | State | Act enacted 16 May 2023, in force 17 May 2024.[^52] |
-| Natural Heritage Plan | Natural Heritage Act | none stated | Heritage Administration | Act enacted 21 March 2023, in force 17 May 2024.[^53] |
+| Gugak Promotion Basic Plan | Gugak Promotion Act | 1st, 2025–2029 | MCST | Direction discussed 17 April 2025, with mid-term plans for three affiliated bodies.[^49] |
+| Performing Arts Promotion Basic Plan | Performance Act | none stated | MCST | Preparatory forum held 9 July 2019.[^50] |
+| Traditional Martial Arts Basic Plan | Traditional Martial Arts Promotion Act | none stated | MCST | Announced 14 August 2019; 3 strategies, 8 tasks.[^51] |
+| Intangible Heritage Basic Plan | Intangible Heritage Act Art. 7, every 5 yrs | 2nd, 2022–2026 | Heritage Administration | Notice No. 2022-9, in force 25 January 2022; Act enacted 27 March 2015 as No. 13248.[^52][^53] |
+| Heritage Type-specific Basic Plans | Heritage Framework Act Art. 8 | none stated | State | Art. 8 has the State draw up plans by type and leaves details to separate laws; Act enacted 16 May 2023, in force 17 May 2024.[^54] |
+| Natural Heritage Protection Plan | Natural Heritage Act | 2025–2029 | Heritage Administration | Announced 2 June 2025, the first statutory plan in the field; 3 strategies, 9 tasks, 28 sub-tasks; Act in force 17 May 2024.[^55][^56] |
 
 ## V. Content and Media Industries
 
@@ -722,9 +728,9 @@ Art. 5 of the Content Industry Promotion Act requires a basic plan every three y
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Government-wide Content Industry Basic Plan | Art. 5, every 3 yrs | 1st, 2011–2013 | Committee, 11 ministries | Confirmed 23 May 2011; 1.6 trillion won; market from 72 trillion (2010) to 100 trillion (2013).[^54] |
-| Same | Same | 2nd, 2014–2016 | Committee | Confirmed 22 May 2014, announced 28 May; 5 strategies, 17 tasks; 2016 target 112 trillion won.[^55] |
-| Content Industry Basic Plan | Same | 3rd | Committee, joint ministries | Confirmed 18 June 2024; targets of 25 billion dollars in exports and 5 trillion won in policy finance by 2027; 7.5 years after the 2nd plan's period ended.[^56] |
+| Government-wide Content Industry Basic Plan | Art. 5, every 3 yrs | 1st, 2011–2013 | Committee, 11 ministries | Confirmed 23 May 2011; 1.6 trillion won; market from 72 trillion (2010) to 100 trillion (2013).[^57] |
+| Same | Same | 2nd, 2014–2016 | Committee | Confirmed 22 May 2014, announced 28 May; 5 strategies, 17 tasks; 2016 target 112 trillion won.[^58] |
+| Content Industry Basic Plan | Same | 3rd | Committee, joint ministries | Confirmed 18 June 2024; targets of 25 billion dollars in exports and 5 trillion won in policy finance by 2027; 7.5 years after the 2nd plan's period ended.[^59] |
 
 ### Games and Music
 
@@ -732,40 +738,40 @@ Art. 3 of the Game Industry Promotion Act and Art. 3 of the Music Industry Promo
 
 | Plan | Basis | Period | Issuer | Status |
 |---|---|---|---|---|
-| Music Industry Mid-term Plan | Music Act Art. 3 | 2009–2013 | MCST | Announced 3 February 2009; 127.5 billion won; market 844 billion to 1.7 trillion won.[^57] |
-| Game Industry Mid- and Long-term Plan | Game Act Art. 3 | 2014–2019 | MCST | Announced 18 December 2014 with an e-sports plan; 230 billion won.[^58] |
-| Game Industry Comprehensive Plan | Same | 2020 | MCST, joint | Announced 7 May 2020; 4 strategies, 16 tasks; five and a half years after the previous plan.[^59] |
-| Game Industry Comprehensive Plan | Game Act Art. 3, E-sports Act Art. 6 | 2024–2028 | MCST, joint | Announced 1 May 2024; 3 strategies, 12 core tasks; includes the e-sports plan.[^60] |
+| Music Industry Mid-term Plan | Music Act Art. 3 | 2009–2013 | MCST | Announced 3 February 2009; 127.5 billion won; market 844 billion to 1.7 trillion won.[^60] |
+| Game Industry Mid- and Long-term Plan | Game Act Art. 3 | 2014–2019 | MCST | Announced 18 December 2014 with an e-sports plan; 230 billion won.[^61] |
+| Game Industry Comprehensive Plan | Same | 2020 | MCST, joint | Announced 7 May 2020; 4 strategies, 16 tasks; five and a half years after the previous plan.[^62] |
+| Game Industry Comprehensive Plan | Game Act Art. 3, E-sports Act Art. 6 | 2024–2028 | MCST, joint | Announced 1 May 2024; 3 strategies, 12 core tasks; includes the e-sports plan.[^63] |
 
 ### Publishing, Printing, Animation, Broadcasting
 
-Art. 4 of the Publishing Industry Promotion Act and Art. 5 of the Printing Industry Promotion Act require plans every five years.[^61]
+Art. 4 of the Publishing Industry Promotion Act and Art. 5 of the Printing Industry Promotion Act require plans every five years.[^64]
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Publishing Industry Five-year Plan | Art. 4, every 5 yrs | 2012–2016 | MCST | Announced 26 September 2012; 5 policy areas, 23 tasks.[^62] |
-| Publishing Industry Plan | Same | 4th, 2017–2021 | MCST | Announced 16 February 2017; 4 strategies, 16 tasks.[^63] |
-| Publishing Industry Plan | Same | 5th, 2022–2026 | MCST | Announced 1 August 2022; sales target 4.47 trillion (2021) to 4.93 trillion won (2026); includes a chapter on results and limits of the 4th plan.[^64] |
-| Printing Industry Five-year Plan | Art. 5, every 5 yrs | 2012–2016 | MCST | Issued by press release.[^65] |
-| Same | Same | 2017–2021 | MCST | Issued by press release.[^66] |
-| Same | Same | 5th, 2022–2026 | MCST | Announced 1 August 2022; 4 strategies, 14 tasks; a successor to the previous plan.[^67] |
-| Animation Industry Basic Plan | Animation Act Art. 4 | 2021–2025 | MCST | Announced 24 June 2021, the first under Art. 4; the Act took effect 4 June 2020.[^68] |
-| Broadcast Video Industry Five-year Plan | Broadcasting Act Art. 92 | 3rd, 2008–2012 | MCST | Announced 25 July 2008.[^69] |
-| Broadcast Video Industry Mid- and Long-term Plan | Same | 5th, 2018–2022 | MCST | Announced 17 December 2018; described by MCST as a statutory plan; 3 directions, 10 strategies, 45 tasks.[^70] |
+| Publishing Industry Five-year Plan | Art. 4, every 5 yrs | 2012–2016 | MCST | Announced 26 September 2012; 5 policy areas, 23 tasks.[^65] |
+| Publishing Industry Plan | Same | 4th, 2017–2021 | MCST | Announced 16 February 2017; 4 strategies, 16 tasks.[^66] |
+| Publishing Industry Plan | Same | 5th, 2022–2026 | MCST | Announced 1 August 2022; sales target 4.47 trillion (2021) to 4.93 trillion won (2026); includes a chapter on results and limits of the 4th plan.[^67] |
+| Printing Industry Five-year Plan | Art. 5, every 5 yrs | 2012–2016 | MCST | Issued by press release.[^68] |
+| Same | Same | 2017–2021 | MCST | Issued by press release.[^69] |
+| Same | Same | 5th, 2022–2026 | MCST | Announced 1 August 2022; 4 strategies, 14 tasks; a successor to the previous plan.[^70] |
+| Animation Industry Basic Plan | Animation Act Art. 4 | 2021–2025 | MCST | Announced 24 June 2021, the first under Art. 4; the Act took effect 4 June 2020.[^71] |
+| Broadcast Video Industry Five-year Plan | Broadcasting Act Art. 92 | 3rd, 2008–2012 | MCST | Announced 25 July 2008.[^72] |
+| Broadcast Video Industry Mid- and Long-term Plan | Same | 5th, 2018–2022 | MCST | Announced 17 December 2018; described by MCST as a statutory plan; 3 directions, 10 strategies, 45 tasks.[^73] |
 
 ### Film, Comics, Culture Technology, Copyright, Hanbok
 
 | Plan | Basis | Period | Issuer | Status |
 |---|---|---|---|---|
-| Film Promotion Basic Plan | Film and Video Promotion Act Art. 3 | none stated | Minister | Act enacted 28 April 2006 as No. 7943; Art. 3 requires basic and implementation plans.[^71] |
-| Comics Industry Mid- and Long-term Plan | Comics Promotion Act Art. 3 | 2014–2018 | MCST | Announced 28 May 2014; targets of 1 trillion won in sales and 100 million dollars in exports by 2018.[^72][^73] |
-| Comics Industry Development Plan | Same | 2019 | MCST | Announced 17 October 2019; includes a legal basis for webtoons.[^74] |
-| Culture Industry Mid- and Long-term Plan | Framework Act on Culture Industry Art. 4 | none stated | Minister | Art. 4 requires the plan and sectoral detailed plans.[^75] |
-| Culture Technology R&D Basic Plan | no clause cited in the releases | 1st 2008, 2nd 2013 | MCST | 2nd plan announced 19 December 2013; target of 85% of advanced-country level by 2017 from 72.5%.[^76] |
-| Copyright Protection Comprehensive Measures | Copyright Act Art. 2-2 | annual action plans | Minister | Clause amended 10 February 2026 requires yearly action plans; addendum Art. 3 treats earlier measures as the new ones.[^77] |
-| Hanbok Industry plan | Hanbok Industry Promotion Act | none stated | MCST | Enactment reported 31 March 2026.[^78] |
+| Film Promotion Basic Plan | Film and Video Promotion Act Art. 3 | none stated | Minister | Act enacted 28 April 2006 as No. 7943; Art. 3 requires basic and implementation plans.[^74] A Korean Film Industry Development Plan was announced 14 October 2019; the release states no legal basis or period.[^75] |
+| Comics Industry Mid- and Long-term Plan | Comics Promotion Act Art. 3 | 2014–2018 | MCST | Announced 28 May 2014; targets of 1 trillion won in sales and 100 million dollars in exports by 2018.[^76][^77] |
+| Comics Industry Development Plan | Same | 2019 | MCST | Announced 17 October 2019; includes a legal basis for webtoons.[^78] |
+| Culture Industry Mid- and Long-term Plan | Framework Act on Culture Industry Art. 4 | none stated | Minister | Art. 4 requires the plan and sectoral detailed plans.[^79] |
+| Culture Technology R&D Basic Plan | no clause cited in the releases | 1st 2008, 2nd 2013 | MCST | 2nd plan announced 19 December 2013; target of 85% of advanced-country level by 2017 from 72.5%.[^80] |
+| Copyright Protection Comprehensive Measures | Copyright Act Art. 2-2 | annual action plans | Minister | Clause amended 10 February 2026 requires yearly action plans; addendum Art. 3 treats earlier measures as the new ones.[^81] |
+| Hanbok Industry plan | Hanbok Industry Promotion Act | none stated | MCST | Enactment reported 31 March 2026.[^82] |
 
-The Popular Culture and Arts Industry Development Act, enacted 28 January 2014 as No. 12349, has no basic-plan clause.[^79]
+The Popular Culture and Arts Industry Development Act, enacted 28 January 2014 as No. 12349, has no basic-plan clause.[^83]
 
 ## VI. Timing of Plans
 
@@ -803,13 +809,13 @@ Press reports attributed the delay of the second Culture Promotion Basic Plan to
 
 Art. 15 of the Reading Culture Promotion Act requires the government to submit its reading measures and results to the National Assembly before the regular session,[^7] and Art. 12-2 of the Framework Act on Culture requires basic plans, implementation plans and previous-year results to go to the relevant committee.[^14] For the fourth Library Plan, the 2024 results of 49 action plans were 20 excellent, 28 normal and 1 not pursued; the 2025 results were 31 excellent, 17 normal and 1 not pursued, with none rated insufficient.[^26][^27]
 
-The National Assembly Budget Office reported in its analysis of 2020 settlements that the average processing time for artist certification rose from 19.8 days in 2019 to 51.7 days in 2020.[^80] This concerns a programme that predates the artists' welfare basic plan.
+The National Assembly Budget Office reported in its analysis of 2020 settlements that the average processing time for artist certification rose from 19.8 days in 2019 to 51.7 days in 2020.[^84] This concerns a programme that predates the artists' welfare basic plan.
 
 ## VII. Appendix: Tourism
 
 | Plan | Basis | Round, period | Issuer | Status |
 |---|---|---|---|---|
-| Tourism Development Basic Plan | Tourism Promotion Act Art. 49 | 3rd 2012–2021, 4th 2022–2031 | MCST | The 4th plan was announced 30 December 2021, with the vision "Tourism Korea that opens the future"; 6 strategies, 17 tasks.[^81] |
+| Tourism Development Basic Plan | Tourism Promotion Act Art. 49 | 3rd 2012–2021, 4th 2022–2031 | MCST | The 4th plan was announced 30 December 2021, with the vision "Tourism Korea that opens the future"; 6 strategies, 17 tasks.[^85] |
 
 ## References
 
@@ -848,49 +854,53 @@ The National Assembly Budget Office reported in its analysis of 2020 settlements
 33. 문화체육관광부, 「인문으로 행복한 개인, 품격 있는 공동체 실현한다」, 보도자료, 2021.12.21.
 34. 문화재청, 「문화재 보존·관리·활용 기본계획(2022~2026)」, 2022, heritage.go.kr.
 35. 「문화유산의 보존 및 활용에 관한 법률」 제6조·부칙 제3조, 2024.2.13 제정. 한국법제연구원 영문·국문 법령, elaw.klri.re.kr.
-36. 문화재청, 「문화유산 보존·관리 및 활용 연구개발 기본계획(2021~2025)」, 국립문화재연구원, nrich.go.kr.
-37. 아주경제, 「세계유산 보존·관리 및 활용 종합계획(2022~2026) 발표」, 2022.4.11.
-38. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=8553, 국어 발전 기본계획(2007~2011), 2007.3.30.
-39. 디지털타임스, 제1차 국어 발전 기본계획 보도, dt.co.kr/article/10344581.
-40. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=11941, 국어 발전 기본계획(2012~2016), 2012.2.22.
-41. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21571, 「제3차 박물관 및 미술관 진흥 기본계획(2024~2028)」, 2024.12.26.
-42. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19704, 「장애예술인 문화예술활동 지원 기본계획(2022~2026)」, 2022.9.8.
-43. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16435, 「공예문화산업 진흥 기본계획(2018~2022)」, 2017.12.7.
-44. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22555, 「제2차 공예문화산업 진흥 기본계획(2026~2030)」, 2026.6.30.
-45. 「미술진흥법」 제5조, 법률 제19568호(2023.7.25). 국가법령정보센터, law.go.kr.
-46. 서울경제, 미술진흥 기본계획 수립 방향 토론회 보도, 2025.4.10, sedaily.com/article/14052265.
-47. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19423, 「아시아문화중심도시 조성 종합계획(제3차 수정)」, 2022.3.11.
-48. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21781, 국악진흥 기본계획 수립 방향, 2025.4.17.
-49. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17364, 공연예술진흥 기본계획 준비 포럼, 2019.7.9.
-50. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17400, 전통무예 진흥 기본계획, 2019.8.14.
-51. 「무형유산의 보전 및 진흥에 관한 법률」 제7조, 법률 제13248호(2015.3.27). 한국법제연구원, elaw.klri.re.kr.
-52. 「국가유산기본법」 제8조, 법률 제19409호(2023.5.16). 한국법제연구원, elaw.klri.re.kr.
-53. 「자연유산의 보존 및 활용에 관한 법률」, 법률 제19251호(2023.3.21). 한국법제연구원, elaw.klri.re.kr.
-54. 문화체육관광부, 보도자료, 범정부 콘텐츠산업 진흥 기본계획(2011~2013) 확정, 2011.5.23.
-55. 문화체육관광부, 보도자료, 제2차 콘텐츠산업 진흥 기본계획(2014~2016), 2014.5.28.
-56. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21172, 「제3차 콘텐츠산업 진흥 기본계획」, 2024.6.18.
-57. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9758, 「음악산업진흥 중기계획(2009~2013)」, 2009.2.3.
-58. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13951, 「게임 산업 및 이스포츠 중장기계획」, 2014.12.18.
-59. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17981, 「게임산업 진흥 종합계획」, 2020.5.7.
-60. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21057, 「게임산업 진흥 종합계획(2024~2028)」, 2024.5.1.
-61. 「출판문화산업 진흥법」 제4조, 「인쇄문화산업 진흥법」 제5조. 국가법령정보센터, law.go.kr.
-62. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12340, 「출판문화산업 진흥 5개년 계획(2012~2016)」, 2012.9.26.
-63. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=15904, 「출판문화산업 진흥 계획(2017~2021)」, 2017.2.16.
-64. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19596, 「제5차 출판문화산업 진흥 계획(2022~2026)」, 2022.8.1.
-65. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12207, 「인쇄문화산업 진흥 5개년 계획(2012~2016)」.
-66. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16239, 「인쇄문화산업 진흥 5개년 계획(2017~2021)」.
-67. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19597, 「제5차 인쇄문화산업 진흥 계획(2022~2026)」, 2022.8.1.
-68. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=18923, 「애니메이션산업 진흥 기본계획(2021~2025)」, 2021.6.24.
-69. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9411, 「제3차 방송영상산업 진흥 5개년계획(2008~2012)」, 2008.7.25.
-70. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
-71. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
-72. 「만화진흥에 관한 법률」 제3조, 법률 제11311호(2012.2.17). 위키문헌, ko.wikisource.org.
-73. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13551, 만화산업 육성 중장기계획(2014~2018), 2014.5.28.
-74. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17551, 만화산업 발전 계획, 2019.10.17.
-75. 「문화산업진흥 기본법」 제4조. 위키문헌, ko.wikisource.org.
-76. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
-77. 「저작권법」 제2조의2, 부칙 제3조(2026.2.10 개정, 법률 제21595호). 국가법령정보센터, law.go.kr.
-78. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22318, 한복문화산업 진흥법 제정, 2026.3.31.
-79. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
-80. 국회예산정책처, 「2020회계연도 결산 위원회별 분석: 문화체육관광위원회」, 2021.8, nabo.go.kr.
-81. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
+36. 국가기록원, 「문화재 보존관리 및 활용에 관한 기본계획」 주제 해설, archives.go.kr (id=005648).
+37. 문화재청, 「문화유산 보존·관리 및 활용 연구개발 기본계획(2021~2025)」, 국립문화재연구원, nrich.go.kr.
+38. 아주경제, 「세계유산 보존·관리 및 활용 종합계획(2022~2026) 발표」, 2022.4.11.
+39. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=8553, 국어 발전 기본계획(2007~2011), 2007.3.30.
+40. 디지털타임스, 제1차 국어 발전 기본계획 보도, dt.co.kr/article/10344581.
+41. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=11941, 국어 발전 기본계획(2012~2016), 2012.2.22.
+42. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21571, 「제3차 박물관 및 미술관 진흥 기본계획(2024~2028)」, 2024.12.26.
+43. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19704, 「장애예술인 문화예술활동 지원 기본계획(2022~2026)」, 2022.9.8.
+44. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16435, 「공예문화산업 진흥 기본계획(2018~2022)」, 2017.12.7.
+45. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22555, 「제2차 공예문화산업 진흥 기본계획(2026~2030)」, 2026.6.30.
+46. 「미술진흥법」 제5조, 법률 제19568호(2023.7.25). 국가법령정보센터, law.go.kr.
+47. 서울경제, 미술진흥 기본계획 수립 방향 토론회 보도, 2025.4.10, sedaily.com/article/14052265.
+48. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19423, 「아시아문화중심도시 조성 종합계획(제3차 수정)」, 2022.3.11.
+49. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21781, 국악진흥 기본계획 수립 방향, 2025.4.17.
+50. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17364, 공연예술진흥 기본계획 준비 포럼, 2019.7.9.
+51. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17400, 전통무예 진흥 기본계획, 2019.8.14.
+52. 문화재청, 고시 제2022-9호 「제2차 무형문화재 보전 및 진흥 기본계획(2022~2026)」, 2022.1.20 게시, khs.go.kr.
+53. 「무형유산의 보전 및 진흥에 관한 법률」 제7조, 법률 제13248호(2015.3.27). 한국법제연구원, elaw.klri.re.kr.
+54. 「국가유산기본법」 제8조, 법률 제19409호(2023.5.16). 한국법제연구원, elaw.klri.re.kr.
+55. 국가유산청, 보도자료 「2025~2029 자연유산 보호계획」, 2025.6.2, khs.go.kr.
+56. 「자연유산의 보존 및 활용에 관한 법률」, 법률 제19251호(2023.3.21). 한국법제연구원, elaw.klri.re.kr.
+57. 문화체육관광부, 보도자료, 범정부 콘텐츠산업 진흥 기본계획(2011~2013) 확정, 2011.5.23.
+58. 문화체육관광부, 보도자료, 제2차 콘텐츠산업 진흥 기본계획(2014~2016), 2014.5.28.
+59. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21172, 「제3차 콘텐츠산업 진흥 기본계획」, 2024.6.18.
+60. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9758, 「음악산업진흥 중기계획(2009~2013)」, 2009.2.3.
+61. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13951, 「게임 산업 및 이스포츠 중장기계획」, 2014.12.18.
+62. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17981, 「게임산업 진흥 종합계획」, 2020.5.7.
+63. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=21057, 「게임산업 진흥 종합계획(2024~2028)」, 2024.5.1.
+64. 「출판문화산업 진흥법」 제4조, 「인쇄문화산업 진흥법」 제5조. 국가법령정보센터, law.go.kr.
+65. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12340, 「출판문화산업 진흥 5개년 계획(2012~2016)」, 2012.9.26.
+66. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=15904, 「출판문화산업 진흥 계획(2017~2021)」, 2017.2.16.
+67. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19596, 「제5차 출판문화산업 진흥 계획(2022~2026)」, 2022.8.1.
+68. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=12207, 「인쇄문화산업 진흥 5개년 계획(2012~2016)」.
+69. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=16239, 「인쇄문화산업 진흥 5개년 계획(2017~2021)」.
+70. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19597, 「제5차 인쇄문화산업 진흥 계획(2022~2026)」, 2022.8.1.
+71. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=18923, 「애니메이션산업 진흥 기본계획(2021~2025)」, 2021.6.24.
+72. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=9411, 「제3차 방송영상산업 진흥 5개년계획(2008~2012)」, 2008.7.25.
+73. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17034, 「방송영상산업 진흥 중장기 계획」, 2018.12.17.
+74. 「영화 및 비디오물의 진흥에 관한 법률」 제3조, 법률 제7943호(2006.4.28). 위키문헌, ko.wikisource.org.
+75. 정책브리핑, 「한국영화산업 발전계획」 보도, 2019.10.14, korea.kr (newsId=156355472).
+76. 「만화진흥에 관한 법률」 제3조, 법률 제11311호(2012.2.17). 위키문헌, ko.wikisource.org.
+77. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13551, 만화산업 육성 중장기계획(2014~2018), 2014.5.28.
+78. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=17551, 만화산업 발전 계획, 2019.10.17.
+79. 「문화산업진흥 기본법」 제4조. 위키문헌, ko.wikisource.org.
+80. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=13247, 제2차 문화기술 R&D 기본계획, 2013.12.19.
+81. 「저작권법」 제2조의2, 부칙 제3조(2026.2.10 개정, 법률 제21595호). 국가법령정보센터, law.go.kr.
+82. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=22318, 한복문화산업 진흥법 제정, 2026.3.31.
+83. 「대중문화예술산업발전법」, 법률 제12349호(2014.1.28). 위키문헌, ko.wikisource.org.
+84. 국회예산정책처, 「2020회계연도 결산 위원회별 분석: 문화체육관광위원회」, 2021.8, nabo.go.kr.
+85. 문화체육관광부, 보도자료, mcst.go.kr, pSeq=19308, 「제4차 관광개발기본계획(2022~2031)」, 2021.12.30.
