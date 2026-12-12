@@ -205,11 +205,18 @@ def build_html(iss, pages):
         toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
 
     # ---- front matter (flat plan pages 1-12)
+    cover_list = ''.join(f'<li><b>{k:02d}</b>{esc(B.g(a["fm"], "title", "ko"))}</li>' for k, a in enumerate(arts, 1))
     front = f"""
-<section class="full blank"></section>
+<section class="full cover">
+  <div class="c-issue"><b>ISSUE {num}</b><span>{esc(date)}</span></div>
+  <div class="c-logo"><img src="logo_reverse.svg" alt=".webwobble"></div>
+  <div class="c-theme"><b>{esc(theme)}</b><span>{esc(theme_en).upper()}</span></div>
+  <div class="c-tags">{cover_tags}</div>
+  <ul class="c-list">{cover_list}</ul>
+</section>
 <section class="full blank"></section>
 <section class="full"><div class="ht-logo"><img src="logo_color.svg" alt=".webwobble"></div></section>
-<section class="full"><img class="fr-img" src="frontis.png" alt=""><div class="fr-cap">표지 이미지를 2도(검정, 주황)로 다시 찍었다.</div></section>
+<section class="full"><img class="fr-img" src="frontis.png" alt=""></section>
 <section class="full"><div class="tp-logo"><img src="logo_color.svg" alt=".webwobble"></div><div class="tp-no">{num}</div>
   <div class="tp-theme">{esc(theme)}<span>{esc(theme_en).upper()}</span></div><div class="tp-date">{esc(fm.get("date_full_ko", date))}</div></section>
 <section class="full"><div class="imp"><h2>판권</h2><dl>
@@ -260,7 +267,11 @@ def build_html(iss, pages):
     <dt>콜로폰</dt><dd>{num}호, {esc(fm.get("date_full_ko", date))}</dd>
   </dl></div></section>
 <section class="full blank"></section>
-<section class="full blank"></section>
+<section class="full back">
+  <div class="b-logo"><img src="logo_reverse.svg" alt=".webwobble"></div>
+  <div class="b-url">pity-planet.github.io/pityplanet</div>
+  {ascii_print(104, 14, 99, 'flow', FLOW)}
+</section>
 """
     css = CSS.replace('/*ARTPAGES*/', css_pages) + P.CSS
     doc = front + mid_html + back
