@@ -1,8 +1,8 @@
 ---
 title_en: The Lineage of Korean Post-Rock
 title_ko: 한국 포스트록의 계보
-dek_en: From a 1996 split record to a 2019 album on a British label, this piece lines up records, venues and awards, and checks the overseas music each act has been placed beside.
-dek_ko: 1996년의 스플릿 음반에서 2019년 영국 레이블의 음반까지, 음반과 공연장, 시상 기록을 맞추고 각 팀이 어떤 해외 음악 곁에 놓였는지를 살핀다.
+dek_en: From a 1996 split record to the Hongdae live clubs of 2026, this piece lines up records, venues and awards, and checks the overseas music each act has been placed beside.
+dek_ko: 1996년의 스플릿 음반에서 2026년 홍대 라이브클럽의 현재까지, 음반과 공연장, 시상 기록을 맞추고 각 팀이 어떤 해외 음악 곁에 놓였는지를 살핀다.
 cover_en: Two 1996 bands shared one record
 cover_ko: 1996년, 두 팀이 한 장의 음반을 나눠 채웠다
 tag_en: Review
@@ -15,8 +15,8 @@ category_en: Reviews
 category: play
 author: 에디터 @yhk
 order: 24
-summary_ko: 한국 포스트록에는 공식 분류가 없어서 계보를 한 번에 그을 수 없다. 이 글은 웹진 연재와 한국대중음악상, 공연장과 레이블의 이력을 맞춰 1996년 옐로우키친에서 2019년 잠비나이까지를 따라가고, 연재가 한국 팀 곁에 놓은 해외 음악을 표로 모아 계보가 전자음, 기타, 혼합의 세 줄기로 갈라졌음을 보인다.
-summary_en: Korean post-rock has no official category, so its lineage cannot be drawn in one stroke. Matching a webzine series, the Korean Music Awards and the histories of venues and labels, this piece follows it from Yellow Kitchen in 1996 to Jambinai in 2019, and tabulates the overseas music the series places beside Korean acts to show a lineage that splits into electronic, guitar and mixed branches.
+summary_ko: 한국 포스트록에는 공식 분류가 없어서 계보를 한 번에 그을 수 없다. 이 글은 웹진 연재와 한국대중음악상, 공연장과 레이블의 이력을 맞춰 1996년 옐로우키친에서 2020년대 잠비나이와 슈게이징 쪽 신진까지를 따라가고, 연재가 한국 팀 곁에 놓은 해외 음악을 표로 모은다. 계보는 전자음, 기타, 혼합의 세 줄기로 갈라졌고, 이를 받친 홍대 라이브클럽은 2026년 11월 법적 지위 문제에 놓여 있다.
+summary_en: Korean post-rock has no official category, so its lineage cannot be drawn in one stroke. Matching a webzine series, the Korean Music Awards and the histories of venues and labels, this piece follows it from Yellow Kitchen in 1996 to Jambinai and shoegaze-side newcomers in the 2020s, and tabulates the overseas music the series places beside Korean acts. The lineage split into electronic, guitar and mixed branches, and the Hongdae live clubs that supported it faced a legal-status dispute in November 2026.
 tags: 포스트록 / post-rock / ポストロック / post-rock / 한국 인디 / Korean indie / 韓国インディー / indie coréen / 잠비나이 / Jambinai / ジャンビナイ / Jambinai / 옐로우키친 / Yellow Kitchen / 클럽 빵 / Club Bbang
 date: 2026-12-12
 draft: true
@@ -139,7 +139,7 @@ draft: true
 
 잠비나이의 이력은 앞선 세대와 경로가 다르다. 옐로우키친과 속옷밴드가 국내 클럽과 컴필레이션에서 이름을 쌓았다면, 잠비나이는 국내 시상과 해외 레이블, 국가 행사의 무대를 차례로 거쳤다. 해외 기준점과의 관계도 바뀐다. 앞 장의 팀들은 해외 포스트록의 문법을 국내에서 익혔고, 잠비나이는 그 문법에 한국의 악기를 넣었다. 계보는 이 지점에서 한 줄로 이어지지 않고 갈라진다. 옐로우키친에서 시작한 전자음 중심의 줄기가 있고, 잠과 속옷밴드, 로로스로 이어진 기타 중심의 줄기가 있으며, 아폴로18에서 잠비나이로 가는 혼합의 줄기가 있다. 앞의 둘은 1990년대 말과 2000년대 초에, 마지막은 2009년 이후에 모습을 갖췄다.
 
-<p class="tcap" id="tab2"><b>표 2</b> 한국 포스트록의 주요 음반(1996~2019)</p>
+<p class="tcap" id="tab2"><b>표 2</b> 한국 포스트록의 주요 음반(1996~2022)</p>
 
 | 연도 | 팀 | 음반 |
 |---|---|---|
@@ -156,19 +156,27 @@ draft: true
 | 2016 | 이상의날개 | 『의식의흐름』 |
 | 2016 | 잠비나이 | 『A Hermitage』(벨라 유니언) |
 | 2019 | 잠비나이 | 『ONDA』(벨라 유니언) |
+| 2022 | 잠비나이 | EP 『발현』(벨라 유니언) |
+
+## 2020년 이후의 팀들
+
+> [질문] 계보는 2020년 이후 누구에게로 이어졌고, 지금은 어떤 이름으로 불리는가?
+
+잠비나이는 2020년 제17회 한국대중음악상의 록 부문 상 이후에도 수상 기록을 이었다. 2023년 3월 5일 열린 제20회 시상식에서 「From the Place Been Erased」(선우정아 참여)로 최우수 록 노래를 받았다.[^23] 2013년에는 크로스오버 부문에서, 2020년과 2023년에는 록 부문에서 상을 받았으니, 같은 팀이 시기마다 다른 부문의 이름으로 불린 셈이다. 2022년에는 EP 『발현』을 냈고, 2025년 3월 15일에는 부산문화회관 중극장에서 공연했으며,[^24] 2026년 2월에는 창작산실 올해의 신작으로 선정된 『적벽』을 무대에 올렸다.[^25] 이상의날개는 2022년에 두 번째 모던록 음반상을 받았다.[^20] 위브는 2019년과 2020년에 「우리의 포스트록을 찾아서+」라는 이름으로 퓨어디지털사일런스와 잠, 조월을 다시 다루었고,[^26] 옛 팀을 다시 읽는 글이 나온다는 것은 계보를 거슬러 올라가 보려는 청취자가 있다는 뜻이다.
+
+새로 눈에 띄는 이름은 슈게이징 쪽에서 나왔다. 파란노을(Parannoul)은 익명으로 활동하는 한국의 슈게이징 음악가이고, 『Let's Walk on the Path of a Blue Cat』(2020)과 『To See the Next Part of the Dream』(2021)을 밴드캠프(Bandcamp)로 냈으며, 밴드캠프와 레이트 유어 뮤직(Rate Your Music), 레딧(Reddit)에서 알려졌다.[^27] 2023년 1월 『After the Magic』을 냈고, 이 음반은 제21회 한국대중음악상 최우수 모던록 음반 후보에 올랐다.[^27][^28] 이 음악가를 포스트록이라고 부르기는 어렵다. 그래도 연재 4회가 이미 포스트록은 바로 옆의 슈게이징이나 드림 팝과 접점을 끊임없이 찾아 온 장르라고 써 두었으므로,[^14] 이 계보를 따라온 사람에게는 가까운 이웃이다. 영어판 위키백과는 파란노을이 별칭 휴레믹(Huremic)으로 2025년 3월 13일 『Seeking Darkness』를 냈고, 느리게 쌓아 가는 구성과 앰비언트 질감 때문에 시규어 로스에 견주어지는 영화적 포스트록이라고 적는다.[^27] 앞 세대가 클럽과 컴필레이션에서 이름을 쌓았다면, 이쪽은 음원 공유 사이트와 해외 청취자 커뮤니티에서 이름이 알려졌다. 포스트록이라는 이름이 이제 소리의 질감을 가리키는 쪽으로도 쓰인다는 읽기가 가능하지만, 이는 이 글의 해석이며 한 음악가의 사례에 기댄다.
 
 ## 2020년대, 무대가 줄어든 자리
 
 > [질문] 시상과 해외 활동으로 이름이 알려진 뒤에도 이 계보를 받치는 공연장은 유지되고 있는가?
 
-2020년 이후의 기록은 음반보다 공연장에 많이 남아 있다. 2020년 9월 홍대에서 가장 오래된 클럽으로 알려진 명월관(MWG)이 26년 만에 폐업을 알렸고, 보도는 코로나19의 영향을 이유로 들었다.[^23] 빵은 문을 닫지 않았다. 2023년 11월 경향신문 사진 기사에 따르면 빵은 40평 남짓한 지하 공연장에서 주 5일 공연을 유지하고, 상업 대관은 하지 않으며, 입장료의 절반을 출연자에게 나눈다.[^9] 같은 기사는 관객이 적은 평일 공연 때문에 적자가 나는 날이 많다고 적는다.[^9]
+2020년 이후의 기록은 음반보다 공연장에 많이 남아 있다. 2020년 9월 홍대에서 가장 오래된 클럽으로 알려진 명월관(MWG)이 26년 만에 폐업을 알렸고, 보도는 코로나19의 영향을 이유로 들었다.[^29] 빵은 문을 닫지 않았다. 2023년 11월 경향신문 사진 기사에 따르면 빵은 40평 남짓한 지하 공연장에서 주 5일 공연을 유지하고, 상업 대관은 하지 않으며, 입장료의 절반을 출연자에게 나눈다.[^9] 같은 기사는 관객이 적은 평일 공연 때문에 적자가 나는 날이 많다고 적는다.[^9]
 
-밴드는 계속 활동한다. 잠비나이는 2025년 3월 15일 부산문화회관 중극장에서 공연했고,[^24] 2026년 2월에는 창작산실 올해의 신작으로 선정된 『적벽』을 무대에 올렸다.[^25] 이상의날개는 2022년에 두 번째 모던록 음반상을 받았다.[^20] 위브는 2019년과 2020년에 「우리의 포스트록을 찾아서+」라는 이름으로 퓨어디지털사일런스와 잠, 조월을 다시 다루었다.[^26] 옛 팀을 다시 읽는 글이 나온다는 것은 계보를 거슬러 올라가 보려는 청취자가 지금도 있다는 뜻이다.
+2026년 11월에는 공연장의 법적 지위가 쟁점이 되었다. 11월 13일 '라이브클럽데이 EXTENDED' 행사에 맞춰 위생, 소방, 건축, 문화예술 담당 부서가 여러 라이브클럽을 점검했고, 11월 23일 클럽 빵을 포함한 홍대 라이브클럽들이 공동 입장문에서 반복 민원 때문에 운영이 위기 수준이라며 마포구청장 면담을 요청했다.[^30] 클럽 측에 따르면 일부 공연장은 스탠딩 공연을 좌석 공연으로 바꿔야 했고, 노후 소방시설을 점검하고 고치는 데 공연장마다 수십만 원에서 수백만 원이 들었다.[^30] 12월 2일 마포구는 문화체육관광부에 공문을 보내, 일반음식점으로 영업신고만 하고 공연장 등록 없이 공연을 여는 라이브클럽이 공연법상 공연장에 해당하는지와 법령 개정 전의 행정처리 기준 등 여섯 가지를 물었다.[^31] 문체부 장관은 11월 19일 부산의 라이브클럽을 찾아 법적 지위 마련과 제도 개선을 추진하겠다고 밝혔지만, 개정 방향과 일정은 아직 공개되지 않았다.[^31] 이 계보를 받쳐 온 공간이 이제 업종의 법적 지위부터 다시 따지는 자리에 놓여 있다.
 
-이 글이 따라온 계보는 음반과 공연장, 기록이 서로 다른 시기에 놓인 채 이어져 있다. 음반은 1996년의 스플릿 음반에서 2019년의 해외 레이블 음반까지 한 줄로 늘어서고, 공연장은 드럭에서 빵을 거쳐 해외 무대로 옮겨 갔다. 기록은 한국대중음악상이 크로스오버와 모던록, 록이라는 서로 다른 부문으로 같은 음악을 불러 온 것과, 웹진 연재가 포스트록이라는 한 이름으로 묶은 것 사이에서 갈라져 있다. 포스트록이 한국에서 공식 분류로 굳지 않았으므로, 이 계보는 앞으로도 이런 기록을 하나씩 맞춰 가며 읽어야 한다.
+이 글이 따라온 계보는 음반과 공연장, 기록이 서로 다른 시기에 놓인 채 이어져 있다. 음반은 1996년의 스플릿 음반에서 2022년의 해외 레이블 EP까지 한 줄로 늘어서고, 팀은 전자음과 기타, 혼합의 줄기로 갈라졌다가 2020년대에는 슈게이징과 밴드캠프 쪽의 이웃으로 번졌다. 공연장은 드럭에서 빵을 거쳐 해외 무대로 옮겨 갔고, 지금은 규제 문제로 되돌아와 있다. 기록은 한국대중음악상이 같은 음악을 크로스오버와 모던록, 록이라는 서로 다른 부문으로 불러 온 것과, 웹진 연재가 포스트록이라는 한 이름으로 묶은 것 사이에서 갈라져 있다. 포스트록이 한국에서 공식 분류로 굳지 않았으므로, 이 계보는 앞으로도 이런 기록을 하나씩 맞춰 가며 읽어야 한다.
 
 ## 참고문헌
-
 1. "Post-rock." *Wikipedia* (English). 레이놀즈의 용례는 이 항목이 인용한 Reynolds, Simon. "Bark Psychosis: Hex." *Mojo*, 1994년 3월; Reynolds, Simon. "Once More with Feeling." *The Wire*, 1994년 5월에 따랐다. https://en.wikipedia.org/wiki/Post-rock
 2. 나원영. 「[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친」. *[weiv]*, 2016년 7월 5일. https://www.weiv.co.kr/archives/22626 ; 같은 연재는 모두 15회(2016년 7월~2017년 9월).
 3. 「아워 네이션 1집」. 『위키백과』. https://ko.wikipedia.org/wiki/아워_네이션_1집
@@ -191,11 +199,15 @@ draft: true
 20. 「이상의날개 (밴드)」. 『위키백과』. https://ko.wikipedia.org/wiki/이상의날개_(밴드) ; 지니 아티스트 소개. https://www.genie.co.kr/detail/artistInfo?xxnm=80129061
 21. "Jambinai." *Wikipedia* (English). https://en.wikipedia.org/wiki/Jambinai ; 「잠비나이」. 『위키백과』. https://ko.wikipedia.org/wiki/잠비나이
 22. 「2020 한국대중음악상 수상자 공개」. *Hypebeast Korea*, 2020년 2월. https://hypebeast.kr/2020/2/kma-korean-music-awards-2020-winners-baek-yerin-k-pop
-23. 「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020년 9월 8일. https://news.nate.com/view/20200908n40629
+23. "20th Korean Music Awards." *Wikipedia* (English). 2023년 3월 5일 열린 시상식의 수상·후보 목록. https://en.wikipedia.org/wiki/20th_Korean_Music_Awards
 24. 「국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트」. 『뉴시스』, 2025년 2월. https://www.newsis.com/view/NISX20250221_0003074395
 25. 문화체육관광부. 「잠비나이 <적벽>, 2025년 창작산실 올해의신작 전통예술」. https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745
 26. 나원영. 「[우리의 포스트록을 찾아서+]」 연재, *[weiv]*: 퓨어디지털사일런스(2019년 8월 21일, https://www.weiv.co.kr/archives/24206), 잠(2019년 12월 9일, https://www.weiv.co.kr/archives/24267), 조월(2020년 1월 23일, https://www.weiv.co.kr/archives/24284).
-
+27. "Parannoul." *Wikipedia* (English). https://en.wikipedia.org/wiki/Parannoul
+28. "21st Korean Music Awards." *Wikipedia* (English). 최우수 모던록 음반 후보 목록. https://en.wikipedia.org/wiki/21st_Korean_Music_Awards
+29. 「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020년 9월 8일. https://news.nate.com/view/20200908n40629
+30. 「홍대 라이브클럽 연합 "반복 민원, 운영 위기 수준... 마포구 면담요청"」. 『뉴스Q』, 2026년 11월 26일. https://www.newsq.co.kr/news/articleView.html?idxno=501076
+31. 「홍대 라이브클럽 "공연장 미등록" 혼선…마포구, 문체부에 기준 질의」. 『아시아경제』, 2026년 12월 3일. https://view.asiae.co.kr/article/2026120307284422438
 === en
 <p class="kw"><span>Keywords</span> post-rock, Korean indie, Yellow Kitchen, Club Bbang, references, Korean Music Awards, Jambinai, lineage</p>
 
@@ -314,7 +326,7 @@ Jambinai formed in Seoul in 2009. Three people studying traditional music at the
 
 Jambinai's path differs from the earlier generations'. Yellow Kitchen and Underwear Band built their names in domestic clubs and compilations; Jambinai passed in turn through domestic awards, an overseas label and the stage of a national event. Its relation to overseas reference points also changes. The acts in the previous chapter learned the grammar of overseas post-rock at home, and Jambinai put Korean instruments into that grammar. At this point the lineage stops running as one line and splits. There is a branch centered on electronic sound that starts with Yellow Kitchen, a branch centered on guitars that runs through Zzzaam, Underwear Band and Loro's, and a branch of mixing that goes from Apollo 18 to Jambinai. The first two took shape in the late 1990s and early 2000s, the last after 2009.
 
-<p class="tcap" id="tab2"><b>Table 2</b> Main records of Korean post-rock (1996–2019)</p>
+<p class="tcap" id="tab2"><b>Table 2</b> Main records of Korean post-rock (1996–2022)</p>
 
 | Year | Act | Record |
 |---|---|---|
@@ -331,19 +343,27 @@ Jambinai's path differs from the earlier generations'. Yellow Kitchen and Underw
 | 2016 | Wings of the ISANG | *Stream of Consciousness* |
 | 2016 | Jambinai | *A Hermitage* (Bella Union) |
 | 2019 | Jambinai | *ONDA* (Bella Union) |
+| 2022 | Jambinai | EP *Apparition* (Bella Union) |
+
+## Teams since 2020
+
+> [Question] To whom has the lineage passed since 2020, and by what name is it called now?
+
+Jambinai kept adding to its awards record after the rock-category prizes of the 17th Korean Music Awards in 2020. At the 20th ceremony on 5 March 2023 it won Best Rock Song for "From the Place Been Erased" (featuring Sunwoo Jung-a).[^23] It won in the crossover category in 2013 and in the rock category in 2020 and 2023, so the same band was called by a different category's name in different periods. It released the EP *Apparition* in 2022, played the Busan Cultural Center's mid-size hall on 15 March 2025,[^24] and in February 2026 staged *Jeokbyeok*, chosen as a 2025 New Work of the Creative Studio program.[^25] Wings of the ISANG won its second modern rock award in 2022.[^20] In 2019 and 2020 *[weiv]* revisited Pure Digital Silence, Zzzaam and Jowol under the title "Looking for Our Post-Rock+,"[^26] and articles rereading old acts mean there are listeners who want to trace the lineage back.
+
+The new names that stand out came from the shoegaze side. Parannoul is an anonymous Korean shoegaze musician who released *Let's Walk on the Path of a Blue Cat* (2020) and *To See the Next Part of the Dream* (2021) through Bandcamp and became known on Bandcamp, Rate Your Music and Reddit.[^27] *After the Magic* followed in January 2023 and was nominated for Best Modern Rock Album at the 21st Korean Music Awards.[^27][^28] This musician is hard to call post-rock. Still, part 4 of the series had already written that post-rock is a genre that keeps finding points of contact with its neighbors shoegaze and dream pop,[^14] so for a reader who has followed this lineage the name belongs to a close neighbor. English Wikipedia writes that under the alias Huremic, Parannoul released *Seeking Darkness* on 13 March 2025, described as cinematic post-rock compared to Sigur Rós for its slow-building structures and ambient textures.[^27] Where the earlier generations built their names in clubs and compilations, this side became known on sharing sites and in overseas listener communities. One could read this as post-rock increasingly naming a texture of sound rather than a band lineup, but that reading is this essay's own and rests on one musician's case.
 
 ## The 2020s, where the stages shrank
 
 > [Question] After awards and overseas activity made names known, are the venues that support this lineage still holding on?
 
-The record since 2020 is found more in venues than in albums. In September 2020 MWG (Myeongwolgwan), known as the oldest club in Hongdae, announced its closure after 26 years, and the report cited the effects of COVID-19.[^23] Bbang did not close. According to a November 2023 photo feature in the Kyunghyang Shinmun, Bbang keeps five shows a week in an underground hall of a little over 40 pyeong, does no commercial rentals and shares half of the ticket revenue with performers.[^9] The same article writes that weekday shows with few attendees leave it in deficit on many days.[^9]
+The record since 2020 is found more in venues than in albums. In September 2020 MWG (Myeongwolgwan), known as the oldest club in Hongdae, announced its closure after 26 years, and the report cited the effects of COVID-19.[^29] Bbang did not close. According to a November 2023 photo feature in the Kyunghyang Shinmun, Bbang keeps five shows a week in an underground hall of a little over 40 pyeong, does no commercial rentals and shares half of the ticket revenue with performers.[^9] The same article writes that weekday shows with few attendees leave it in deficit on many days.[^9]
 
-The bands keep going. Jambinai played at the Busan Cultural Center's mid-size hall on 15 March 2025,[^24] and in February 2026 it staged *Jeokbyeok*, chosen as a 2025 New Work of the Creative Studio program.[^25] Wings of the ISANG won its second modern rock award in 2022.[^20] In 2019 and 2020 *[weiv]* revisited Pure Digital Silence, Zzzaam and Jowol under the title "Looking for Our Post-Rock+."[^26] That articles rereading old acts appear means there are still listeners who want to trace the lineage back.
+In November 2026 the legal status of venues became the issue. Around the "Live Club Day EXTENDED" event on 13 November, departments for hygiene, fire safety, building and culture inspected a number of live clubs, and on 23 November Hongdae live clubs including Club Bbang issued a joint statement saying repeated complaints had brought operations to a crisis level, and asked to meet the Mapo district head.[^30] According to the clubs, some venues had to turn standing shows into seated ones, and checking and repairing aging fire-safety equipment cost each venue from several hundred thousand to several million won.[^30] On 2 December the Mapo district office sent the Ministry of Culture, Sports and Tourism an official letter with six questions, among them whether live clubs that registered only as ordinary restaurants and hold performances without registering as performance venues count as venues under the Performance Act, and what administrative standard applies before the law is amended.[^31] The culture minister said on 19 November, on a visit to a live club in Busan, that the ministry would work on a legal status and institutional improvement, but the direction and schedule of an amendment have not been made public.[^31] The spaces that supported this lineage now stand where the legal status of their trade is being questioned from the start.
 
-The lineage this essay followed holds records, venues and documents that sit in different periods yet connect. The records line up in one row from the 1996 split record to the 2019 record on an overseas label, and the venues moved from Drug through Bbang to overseas stages. The documents split between the Korean Music Awards calling the same music by different categories, crossover, modern rock and rock, and the webzine series tying it under one name, post-rock. Because post-rock has not set as an official category in Korea, this lineage will have to be read, from here on too, by matching such records one by one.
+The lineage this essay followed holds records, venues and documents that sit in different periods yet connect. The records line up in one row from the 1996 split record to the 2022 EP on an overseas label, and the bands split into electronic, guitar and mixed branches before spreading in the 2020s to neighbors on the shoegaze and Bandcamp side. The venues moved from Drug through Bbang to overseas stages and have now come back to a regulatory problem. The documents split between the Korean Music Awards calling the same music by different categories, crossover, modern rock and rock, and the webzine series tying it under one name, post-rock. Because post-rock has not set as an official category in Korea, this lineage will have to be read, from here on too, by matching such records one by one.
 
 ## References
-
 1. "Post-rock." *Wikipedia* (English). Reynolds's usages follow the entry's citations: Reynolds, Simon. "Bark Psychosis: Hex." *Mojo*, March 1994; Reynolds, Simon. "Once More with Feeling." *The Wire*, May 1994. https://en.wikipedia.org/wiki/Post-rock
 2. Na Won-young. "[Looking for Our Post-Rock] 01. Prologue & Yellow Kitchen." *[weiv]*, 5 July 2016. https://www.weiv.co.kr/archives/22626 ; the series runs to fifteen parts (July 2016–September 2017).
 3. "Our Nation Vol.1." *Wikipedia* (Korean). https://ko.wikipedia.org/wiki/아워_네이션_1집
@@ -366,7 +386,12 @@ The lineage this essay followed holds records, venues and documents that sit in 
 20. "Wings of the ISANG (band)." *Wikipedia* (Korean). https://ko.wikipedia.org/wiki/이상의날개_(밴드) ; Genie artist profile. https://www.genie.co.kr/detail/artistInfo?xxnm=80129061
 21. "Jambinai." *Wikipedia* (English). https://en.wikipedia.org/wiki/Jambinai ; "Jambinai." *Wikipedia* (Korean). https://ko.wikipedia.org/wiki/잠비나이
 22. "2020 Korean Music Awards winners announced." *Hypebeast Korea*, February 2020. https://hypebeast.kr/2020/2/kma-korean-music-awards-2020-winners-baek-yerin-k-pop
-23. "Even the 'holy ground of Generation X' falls to COVID... longest-running Hongdae club closes." Nate News, 8 September 2020. https://news.nate.com/view/20200908n40629
+23. "20th Korean Music Awards." *Wikipedia* (English). Winners and nominees of the ceremony held 5 March 2023. https://en.wikipedia.org/wiki/20th_Korean_Music_Awards
 24. "Where Korean instruments meet rock and jazz... Jambinai in Busan on March 15." *Newsis*, February 2025. https://www.newsis.com/view/NISX20250221_0003074395
 25. Ministry of Culture, Sports and Tourism. "Jambinai <Jeokbyeok>, 2025 Creative Studio New Work, traditional arts." https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745
 26. Na Won-young. "[Looking for Our Post-Rock+]" series, *[weiv]*: Pure Digital Silence (21 August 2019, https://www.weiv.co.kr/archives/24206), Zzzaam (9 December 2019, https://www.weiv.co.kr/archives/24267), Jowol (23 January 2020, https://www.weiv.co.kr/archives/24284).
+27. "Parannoul." *Wikipedia* (English). https://en.wikipedia.org/wiki/Parannoul
+28. "21st Korean Music Awards." *Wikipedia* (English). Nominees for Best Modern Rock Album. https://en.wikipedia.org/wiki/21st_Korean_Music_Awards
+29. "Even the 'holy ground of Generation X' falls to COVID... longest-running Hongdae club closes." Nate News, 8 September 2020. https://news.nate.com/view/20200908n40629
+30. "Hongdae live club alliance: repeated complaints at crisis level... asks to meet Mapo district." *NewsQ*, 26 November 2026. https://www.newsq.co.kr/news/articleView.html?idxno=501076
+31. "Hongdae live clubs in confusion over \"unregistered venues\"... Mapo asks the culture ministry for standards." *Asia Economy*, 3 December 2026. https://view.asiae.co.kr/article/2026120307284422438

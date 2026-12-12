@@ -78,19 +78,19 @@ draft: true
 <figcaption><b>영상 2</b> 피쉬만즈, 「Long Season」(『LONG SEASON』, 1996년 10월 25일). 'Fishmans - Topic' 채널에 올라온 음반사 제공 음원이다. 화면은 정지 이미지다. https://www.youtube.com/watch?v=GwWv-T4rM0k</figcaption>
 </figure>
 
-이 시기 피쉬만즈는 큰 시장을 얻지 못했다. 제임스 해드필드(James Hadfield)는 『재팬 타임스』에서 피쉬만즈가 전성기에 수용 인원 2,000명 규모의 공연장을 채웠지만 폭넓은 상업적 성공은 얻지 못했다고 쓰고, 모기 긴이치가 밴드의 이름이 널리 퍼진 때는 사토가 세상을 떠난 뒤였다고 말했다고 전한다.[^9] 사토는 1999년 3월 15일 심부전으로 33세에 숨졌다.[^8] 1998년 12월 28일 아카사카 블리츠 공연이 사토의 마지막 무대가 되었고, 가시와바라는 이 공연을 끝으로 밴드를 떠났다.[^6]
+이 시기 피쉬만즈의 음반은 오리콘 100위권 안팎에 머물러, 큰 시장을 얻었다고 하기는 어렵다.[^6] 사토는 1999년 3월 15일 심부전으로 33세에 숨졌다.[^8] 1998년 12월 28일 아카사카 블리츠 공연이 사토의 마지막 무대가 되었고, 가시와바라는 이 공연을 끝으로 밴드를 떠났다.[^6]
 
-사후의 평가는 해외에서 쌓였다. 2018년 8월 카탈로그가 스포티파이와 아이튠스, 유튜브에 올랐고,[^8] 2021년 7월 9일에는 데시마 유키(手嶋悠貴) 감독의 다큐멘터리 『영화: 피쉬만즈』가 172분 분량으로 개봉했다.[^10] 2024년 5월에는 피치포크가 『Long Season』에 10점 만점에 9.3점을 매겼다.[^11] 시부야계가 매장의 판매 기록으로 이름을 얻었다면, 피쉬만즈는 사후에 해외 청취자와 평단이 평가를 더하는 순서를 밟았다. 두 이력은 이름을 얻는 시점과 경로가 다르다.
+사후의 평가는 해외에서 쌓였다. 2018년 8월 카탈로그가 스포티파이와 아이튠스, 유튜브에 올랐고,[^8] 2021년 7월 9일에는 데시마 유키(手嶋悠貴) 감독의 다큐멘터리 『영화: 피쉬만즈』가 172분 분량으로 개봉했다.[^9] 2024년 5월에는 피치포크가 『Long Season』에 10점 만점에 9.3점을 매겼다.[^10] 시부야계가 매장의 판매 기록으로 이름을 얻었다면, 피쉬만즈는 사후에 해외 청취자와 평단이 평가를 더하는 순서를 밟았다. 두 이력은 이름을 얻는 시점과 경로가 다르다.
 
 ## 이름 없이 이어받은 폴라리스
 
 > [질문] 시부야계가 저문 뒤에 시작한 폴라리스는 피쉬만즈를 어떻게 이어받았는가?
 
-폴라리스는 2000년 11월 오야 유스케(オオヤユウスケ)와 가시와바라 유즈루가 결성했다.[^12] 가시와바라는 앞서 본 대로 1988년부터 피쉬만즈의 베이시스트였다. 1974년생 오야는 대학을 마치고 1997년 밴드 랩 라이프(LaB LIFe)로 데뷔한 사람이다.[^12] 2001년 3월 드러머 사카타 마나부(坂田学)가 들어왔고, 9월에 나탈리 와이즈(Nathalie Wise)와 함께 레이블 패밀리 송(Family Song)을 세웠으며, 11월에 미니 음반 『Polaris』로 데뷔했다.[^12] 2002년에는 후지 록 페스티벌(7월 28일)과 록 인 재팬 페스티벌(8월 9일)에 출연했고, 11월 7일 첫 정규 음반 『Home』을 냈다.[^12] 이후 2003년 『Family』, 2004년 『cosmos』, 2005년 『Union』이 이어졌는데, 사카타는 『Union』이 나오기 직전인 2005년 3월 25일에 밴드를 떠나 폴라리스는 다시 2인조가 되었다.[^12] 2006년 10월 『空間』은 오리콘 62위까지 올랐고, 2013년 『色彩』, 2015년 『Music』, 2017년 『走る』, 2018년 6월 20일 『天体』로 이어졌다.[^12] 2025년 8월 28일자 피쉬만즈 공식 사이트 공지에 따르면 가시와바라는 그해 여름부터 장기 휴식에 들어갔다.[^12]
+폴라리스는 2000년 11월 오야 유스케(オオヤユウスケ)와 가시와바라 유즈루가 결성했다.[^11] 가시와바라는 앞서 본 대로 1988년부터 피쉬만즈의 베이시스트였다. 1974년생 오야는 대학을 마치고 1997년 밴드 랩 라이프(LaB LIFe)로 데뷔한 사람이다.[^11] 2001년 3월 드러머 사카타 마나부(坂田学)가 들어왔고, 9월에 나탈리 와이즈(Nathalie Wise)와 함께 레이블 패밀리 송(Family Song)을 세웠으며, 11월에 미니 음반 『Polaris』로 데뷔했다.[^11] 2002년에는 후지 록 페스티벌(7월 28일)과 록 인 재팬 페스티벌(8월 9일)에 출연했고, 11월 7일 첫 정규 음반 『Home』을 냈다.[^11] 이후 2003년 『Family』, 2004년 『cosmos』, 2005년 『Union』이 이어졌는데, 사카타는 『Union』이 나오기 직전인 2005년 3월 25일에 밴드를 떠나 폴라리스는 다시 2인조가 되었다.[^11] 2006년 10월 『空間』은 오리콘 62위까지 올랐고, 2013년 『色彩』, 2015년 『Music』, 2017년 『走る』, 2018년 6월 20일 『天体』로 이어졌다.[^11] 2025년 8월 28일자 피쉬만즈 공식 사이트 공지에 따르면 가시와바라는 그해 여름부터 장기 휴식에 들어갔다.[^11]
 
-일본어판 위키백과는 피쉬만즈를 떠올리게 하는 보컬과 떠다니는 소리를 '덥 팝'이라 부른다고 적는다.[^12] 한국의 음악 매체도 같은 말을 쓴다. 지니 매거진에 실린 뮤직카로마의 글은 폴라리스를 덥의 기법을 팝에 합친 '덥 팝'을 연 팀으로 소개하고, 피쉬만즈의 엔지니어로 알려진 잭이 참여해 화제가 되었다고 전한다.[^13] 폴라리스가 피쉬만즈의 소리를 잇게 된 데에는 멤버 한 사람과 녹음 기술자 한 사람이 그대로 이어졌다는 사실이 크게 작용했을 것이다.
+일본어판 위키백과는 피쉬만즈를 떠올리게 하는 보컬과 떠다니는 소리를 '덥 팝'이라 부른다고 적는다.[^11] 한국의 음악 매체도 같은 말을 쓴다. 지니 매거진에 실린 뮤직카로마의 글은 폴라리스를 덥의 기법을 팝에 합친 '덥 팝'을 연 팀으로 소개하고, 피쉬만즈의 엔지니어로 알려진 잭이 참여해 화제가 되었다고 전한다.[^12] 폴라리스가 피쉬만즈의 소리를 잇게 된 데에는 멤버 한 사람과 녹음 기술자 한 사람이 그대로 이어졌다는 사실이 크게 작용했을 것이다.
 
-시부야계와의 시간 차도 분명하다. 폴라리스가 데뷔한 2001년은 피치카토 파이브가 해체한 해이고, 네오 시부야계가 막 팔리기 시작하던 2002년 직전이다.[^1] 원조 시부야계의 시기에는 데뷔하지 않았으므로, 폴라리스를 그 이름으로 부른다면 뒤에 오는 계보로 부르는 셈이다. 흥미로운 접점이 하나 있다. 플리퍼스 기타가 1989년에 데뷔한 폴리스타가 폴라리스의 2007년 라이브 음반 『Live at SHIBUYA-AX 2006/11/10』에 패밀리 송과 함께 이름을 올렸다.[^3][^12] 큰 회사라서 있을 수 있는 일이며 이것만으로 계보를 말할 수는 없다. 다만 일본 음반 업계 안에서 두 팀이 서로 먼 자리에 있지 않았다는 점은 보여 준다.
+시부야계와의 시간 차도 분명하다. 폴라리스가 데뷔한 2001년은 피치카토 파이브가 해체한 해이고, 네오 시부야계가 막 팔리기 시작하던 2002년 직전이다.[^1] 원조 시부야계의 시기에는 데뷔하지 않았으므로, 폴라리스를 그 이름으로 부른다면 뒤에 오는 계보로 부르는 셈이다. 흥미로운 접점이 하나 있다. 플리퍼스 기타가 1989년에 데뷔한 폴리스타가 폴라리스의 2007년 라이브 음반 『Live at SHIBUYA-AX 2006/11/10』에 패밀리 송과 함께 이름을 올렸다.[^3][^11] 큰 회사라서 있을 수 있는 일이며 이것만으로 계보를 말할 수는 없다. 다만 일본 음반 업계 안에서 두 팀이 서로 먼 자리에 있지 않았다는 점은 보여 준다.
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
@@ -99,7 +99,7 @@ draft: true
 <figcaption><b>영상 3</b> 폴라리스, 「深呼吸」(2003년 6월 4일 싱글). 폴리스타 공식 채널(PolystarTube)의 뮤직비디오. https://www.youtube.com/watch?v=vSWOKSeoS5I</figcaption>
 </figure>
 
-2017년 폴라리스는 피쉬만즈의 「SEASON」을 음반 『走る』에 커버로 넣고, 12월 24일 「SEASON / 光と影」 싱글을 냈다.[^12] 레이블 버드 뮤직(bud music)의 공식 채널에 이 곡의 뮤직비디오가 올라 있다. 이어받은 쪽이 원곡을 직접 불러 연결을 드러낸 것이다.
+2017년 폴라리스는 피쉬만즈의 「SEASON」을 음반 『走る』에 커버로 넣고, 12월 24일 「SEASON / 光と影」 싱글을 냈다.[^11] 레이블 버드 뮤직(bud music)의 공식 채널에 이 곡의 뮤직비디오가 올라 있다. 이어받은 쪽이 원곡을 직접 불러 연결을 드러낸 것이다.
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
@@ -116,19 +116,19 @@ draft: true
 
 피쉬만즈도 하피 엔도를 선배로 두었지만 닿은 길이 달랐다. 데뷔 음반의 프로듀서 고다마 가즈후미는 레게를 하던 뮤트 비트 출신이었고, 사토의 목소리와 편곡을 아라이 유미와 하피 엔도에 견주었다.[^7] 여기에 녹음 기술자 잭이 1993년부터 믹스를 맡아 레게와 덥의 질감을 입혔다.[^6][^7] 같은 일본어 록의 선배를 시부야계가 해외 음반의 취향과 이었다면, 피쉬만즈는 자메이카에서 온 박자와 믹싱 기법과 이었다. 앞의 줄기를 대표하는 선배가 호소노였다면 이쪽에서는 고다마와 잭이 그 자리에 선다.
 
-폴라리스는 두 번째 줄기를 사람과 곡으로 이었다. 가시와바라와 잭이라는 사람, 「SEASON」이라는 곡이 이어 준다. 오야 유스케는 2019년 커버 음반 『STEREO』에 피쉬만즈의 「いかれたBaby」를 넣어 한 번 더 같은 밴드의 곡을 불렀다.[^12] 커버로 선배를 직접 부르는 방식은 참조를 음반 선택으로 보여 주던 시부야계의 방식과 대비된다. 폴라리스에게 피쉬만즈는 참조할 대상 이전에 같이 일한 사람들의 이력이었다.
+폴라리스는 두 번째 줄기를 사람과 곡으로 이었다. 가시와바라와 잭이라는 사람, 「SEASON」이라는 곡이 이어 준다. 오야 유스케는 2019년 커버 음반 『STEREO』에 피쉬만즈의 「いかれたBaby」를 넣어 한 번 더 같은 밴드의 곡을 불렀다.[^11] 커버로 선배를 직접 부르는 방식은 참조를 음반 선택으로 보여 주던 시부야계의 방식과 대비된다. 폴라리스에게 피쉬만즈는 참조할 대상 이전에 같이 일한 사람들의 이력이었다.
 
 ## 서울에서 읽힌 이름
 
 > [질문] 한국의 청취자는 이 두 팀을 어떤 이름으로 들어 왔는가?
 
-서울에는 이 두 팀의 이름을 오래 쌓아 온 장소가 있다. 공중캠프는 2000년 1월 12일 PC통신 동호회 '휘시만즈 팬클럽'에서 시작했고, 이름은 피쉬만즈의 1996년 음반 『空中キャンプ』에서 땄다.[^14] 같은 해 5월 20일 첫 영상회를 열었고, 2002년 3월 15일에는 '피쉬만즈 나이트 2002 인 서울'을 열었으며 이 행사는 해마다 이어졌다.[^15] 2003년 11월 8일에는 신촌과 홍대 사이에 카페를 열었다.[^14][^15] 공중캠프는 일본 음악가를 초청하는 'SNC' 시리즈를 2007년 3월에 시작했다. 2010년 10월 SNC.10에는 모기 긴이치와 가시와바라 유즈루 등 피쉬만즈 플러스(Fishmans+)의 멤버들이 출연했고, 행사는 도쿄와 오사카의 클럽 콰트로, 서울의 공중캠프와 한강 위 플로팅 스테이지에서 열렸다.[^15]
+서울에는 이 두 팀의 이름을 오래 쌓아 온 장소가 있다. 공중캠프는 2000년 1월 12일 PC통신 동호회 '휘시만즈 팬클럽'에서 시작했고, 이름은 피쉬만즈의 1996년 음반 『空中キャンプ』에서 땄다.[^13] 같은 해 5월 20일 첫 영상회를 열었고, 2002년 3월 15일에는 '피쉬만즈 나이트 2002 인 서울'을 열었으며 이 행사는 해마다 이어졌다.[^14] 2003년 11월 8일에는 신촌과 홍대 사이에 카페를 열었다.[^13][^14] 공중캠프는 일본 음악가를 초청하는 'SNC' 시리즈를 2007년 3월에 시작했다. 2010년 10월 SNC.10에는 모기 긴이치와 가시와바라 유즈루 등 피쉬만즈 플러스(Fishmans+)의 멤버들이 출연했고, 행사는 도쿄와 오사카의 클럽 콰트로, 서울의 공중캠프와 한강 위 플로팅 스테이지에서 열렸다.[^14]
 
-폴라리스는 이 시리즈에 여러 번 올랐다. 카페 공중캠프 10주년 기념 파티와 함께 열린 SNC.13(2013년 11월 22~23일), SNC.20(2017년 9월 1일), SNC.27(2019년 1월 12~13일)이 폴라리스를 내세웠고, 2020년 1월 12~13일에는 공중캠프 20주년 기념과 SNC.28에 오야 유스케가 출연했다.[^15] 한국의 한 모임이 두 팀의 이름을 20년 넘게 불러 온 기록이다. 이 모임이 PC통신 동호회에서 시작했다는 점은 서울에서 이 이름이 퍼진 경로를 짐작하게 한다. 일본에서 이름을 만든 것이 매장의 진열대와 잡지의 지면이었다면, 서울에서는 청취자들이 서로 정보를 나누는 통로가 그 구실을 했다고 볼 수 있다.
+폴라리스는 이 시리즈에 여러 번 올랐다. 카페 공중캠프 10주년 기념 파티와 함께 열린 SNC.13(2013년 11월 22~23일), SNC.20(2017년 9월 1일), SNC.27(2019년 1월 12~13일)이 폴라리스를 내세웠고, 2020년 1월 12~13일에는 공중캠프 20주년 기념과 SNC.28에 오야 유스케가 출연했다.[^14] 한국의 한 모임이 두 팀의 이름을 20년 넘게 불러 온 기록이다. 이 모임이 PC통신 동호회에서 시작했다는 점은 서울에서 이 이름이 퍼진 경로를 짐작하게 한다. 일본에서 이름을 만든 것이 매장의 진열대와 잡지의 지면이었다면, 서울에서는 청취자들이 서로 정보를 나누는 통로가 그 구실을 했다고 볼 수 있다.
 
-서울의 소개글은 일본의 기록과 다른 범위로 이름을 쓴다. 뮤직카로마의 글은 시부야케이를 보사노바와 프렌치 팝, 소울, 인디 팝, 힙합을 접목한 세련된 소리로 설명하면서, 피쉬만즈를 그 정점으로 소개하고 폴라리스를 그 뒤를 잇는 팀으로 놓는다.[^13] 일본어판 위키백과의 시부야계 항목은 이 이름의 중심에 플리퍼스 기타와 피치카토 파이브를 놓으므로,[^2] 같은 말이 일본과 한국에서 서로 다른 범위를 덮고 있다고 읽을 수 있다. 한국어 소개글에서 이 이름은 세련되고 힘을 뺀 일본 인디 팝을 두루 부르는 말로 넓어졌고, 그 안에 피쉬만즈의 레게와 덥이 들어간다.
+서울의 소개글은 일본의 기록과 다른 범위로 이름을 쓴다. 뮤직카로마의 글은 시부야케이를 보사노바와 프렌치 팝, 소울, 인디 팝, 힙합을 접목한 세련된 소리로 설명하면서, 피쉬만즈를 그 정점으로 소개하고 폴라리스를 그 뒤를 잇는 팀으로 놓는다.[^12] 일본어판 위키백과의 시부야계 항목은 이 이름의 중심에 플리퍼스 기타와 피치카토 파이브를 놓으므로,[^2] 같은 말이 일본과 한국에서 서로 다른 범위를 덮고 있다고 읽을 수 있다. 한국어 소개글에서 이 이름은 세련되고 힘을 뺀 일본 인디 팝을 두루 부르는 말로 넓어졌고, 그 안에 피쉬만즈의 레게와 덥이 들어간다.
 
-공중캠프는 다른 장르의 무대이기도 했다. 2016년 1월에는 포스트록 밴드 해일이 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^16] 이 이야기는 이 호의 「한국 포스트록의 계보」에서 이어진다.
+공중캠프는 다른 장르의 무대이기도 했다. 2016년 1월에는 포스트록 밴드 해일이 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^15] 이 이야기는 이 호의 「한국 포스트록의 계보」에서 이어진다.
 
 ## 분류가 갈리는 자리
 
@@ -160,14 +160,13 @@ draft: true
 6. 「フィッシュマンズ」. 『ウィキペディア日本語版』. https://ja.wikipedia.org/wiki/フィッシュマンズ
 7. 「フィッシュマンズ佐藤伸治の27歳～心のガードを取り去って生まれた名曲「いかれたBaby」」. *TAP the POP*, 2026년 3월 15일. https://www.tapthepop.net/story/90984
 8. "Fishmans." *Wikipedia* (English). https://en.wikipedia.org/wiki/Fishmans ; "Uchū Nippon Setagaya." https://en.wikipedia.org/wiki/Uch%C5%AB_Nippon_Setagaya
-9. Hadfield, James. "Twenty years after frontman Shinji Sato's death, Fishmans is still walking in the rhythm." *The Japan Times*, 2019년 2월 13일. https://www.japantimes.co.jp/culture/2019/02/13/music/twenty-years-frontman-shinji-satos-death-fishmans-still-walking-rhythm/
-10. 「ドキュメンタリー『映画：フィッシュマンズ』出演者発表＆ティザー予告到着」. *CINRA*, 2021년 4월 21일. https://www.cinra.net/news/20210421-fishmans ; 상영 정보는 극장 안내(예: https://theater-seven.com/mv/mv_s0378.html)
-11. Kim, Joshua Minsoo. "Fishmans: Long Season." *Pitchfork*, 2024년 5월 12일. 평점 9.3은 "Long Season." *Wikipedia* (English), https://en.wikipedia.org/wiki/Long_Season 의 평점 표에서 확인.
-12. 「Polaris (バンド)」. 『ウィキペディア日本語版』. https://ja.wikipedia.org/wiki/Polaris_(バンド)
-13. 뮤직카로마. 「시부야케이의 전설 '피쉬만즈'를 잇는 또 하나의 전설, Polaris(폴라리스)!」. 지니 매거진(게재일 미표기). https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367
-14. 공중캠프. 「공중캠프 소개」. https://kuchu-camp.net/xe/page_about
-15. 공중캠프. 「간략한 역사(Herstory)」. http://kuchu-camp.net/xe/page_history
-16. 공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016년 1월 15일. https://kuchu-camp.net/xe/board_free/60410
+9. 「ドキュメンタリー『映画：フィッシュマンズ』出演者発表＆ティザー予告到着」. *CINRA*, 2021년 4월 21일. https://www.cinra.net/news/20210421-fishmans ; 상영 정보는 극장 안내(예: https://theater-seven.com/mv/mv_s0378.html)
+10. Kim, Joshua Minsoo. "Fishmans: Long Season." *Pitchfork*, 2024년 5월 12일. 평점 9.3은 "Long Season." *Wikipedia* (English), https://en.wikipedia.org/wiki/Long_Season 의 평점 표에서 확인.
+11. 「Polaris (バンド)」. 『ウィキペディア日本語版』. https://ja.wikipedia.org/wiki/Polaris_(バンド)
+12. 뮤직카로마. 「시부야케이의 전설 '피쉬만즈'를 잇는 또 하나의 전설, Polaris(폴라리스)!」. 지니 매거진(게재일 미표기). https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367
+13. 공중캠프. 「공중캠프 소개」. https://kuchu-camp.net/xe/page_about
+14. 공중캠프. 「간략한 역사(Herstory)」. http://kuchu-camp.net/xe/page_history
+15. 공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016년 1월 15일. https://kuchu-camp.net/xe/board_free/60410
 
 === en
 <p class="kw"><span>Keywords</span> Shibuya-kei, Fishmans, Polaris, dub pop, Kuchu-Camp, genre classification, reception</p>
@@ -226,19 +225,19 @@ After moving to Polydor in spring 1995, the band opened a private studio, "Waiki
 <figcaption><b>Video 2</b> Fishmans, "Long Season" (from <i>Long Season</i>, 25 October 1996). Label-supplied audio on the "Fishmans - Topic" channel. The picture is a still image. https://www.youtube.com/watch?v=GwWv-T4rM0k</figcaption>
 </figure>
 
-The band did not win a large market in this period. James Hadfield wrote in The Japan Times that Fishmans could fill venues of about two thousand people at its peak but never enjoyed broad commercial success, and reported Mogi Kin'ichi saying that the band's name spread widely only after Sato died.[^9] Sato died of heart failure on 15 March 1999, aged thirty-three.[^8] The concert at Akasaka Blitz on 28 December 1998 was his last, and Kashiwabara left the band after it.[^6]
+Fishmans' albums stayed around the edge of the Oricon top 100 in this period, so it is hard to say the band won a large market.[^6] Sato died of heart failure on 15 March 1999, aged thirty-three.[^8] The concert at Akasaka Blitz on 28 December 1998 was his last, and Kashiwabara left the band after it.[^6]
 
-The evaluation after his death built up abroad. The catalog went onto Spotify, iTunes and YouTube in August 2018,[^8] and on 9 July 2021 the documentary *Eiga: Fishmans*, directed by Teshima Yūki, opened at 172 minutes.[^10] In May 2024 Pitchfork gave *Long Season* 9.3 out of 10.[^11] If Shibuya-kei gained its name from sales records in stores, Fishmans followed a sequence in which overseas listeners and critics added to its standing after the singer's death. The two careers differ in when and by what route they gained a name.
+The evaluation after his death built up abroad. The catalog went onto Spotify, iTunes and YouTube in August 2018,[^8] and on 9 July 2021 the documentary *Eiga: Fishmans*, directed by Teshima Yūki, opened at 172 minutes.[^9] In May 2024 Pitchfork gave *Long Season* 9.3 out of 10.[^10] If Shibuya-kei gained its name from sales records in stores, Fishmans followed a sequence in which overseas listeners and critics added to its standing after the singer's death. The two careers differ in when and by what route they gained a name.
 
 ## Inheriting the sound without the name
 
 > [Question] How did Polaris, who started after Shibuya-kei had faded, take over from Fishmans?
 
-Polaris was formed in November 2000 by Oya Yusuke (オオヤユウスケ) and Kashiwabara Yuzuru.[^12] Kashiwabara, as noted, had been Fishmans' bassist since 1988. Oya, born in 1974, made his professional debut in 1997 with the band LaB LIFe after finishing university.[^12] In March 2001 the drummer Sakata Manabu (坂田学) joined, in September the band founded the label Family Song with Nathalie Wise, and in November it debuted with the mini-album *Polaris*.[^12] In 2002 they appeared at Fuji Rock Festival (28 July) and Rock in Japan Festival (9 August) and released the first full-length album, *Home*, on 7 November.[^12] *Family* followed in 2003, *cosmos* in 2004 and *Union* in 2005; Sakata left on 25 March 2005, shortly before *Union*, and Polaris became a duo again.[^12] *Kūkan* (October 2006) reached 62 on the Oricon chart, and *Shikisai* (2013), *Music* (2015), *Hashiru* (2017) and *Tentai* (20 June 2018) followed.[^12] According to an announcement dated 28 August 2025 on the official Fishmans site, Kashiwabara has been on a long break since that summer.[^12]
+Polaris was formed in November 2000 by Oya Yusuke (オオヤユウスケ) and Kashiwabara Yuzuru.[^11] Kashiwabara, as noted, had been Fishmans' bassist since 1988. Oya, born in 1974, made his professional debut in 1997 with the band LaB LIFe after finishing university.[^11] In March 2001 the drummer Sakata Manabu (坂田学) joined, in September the band founded the label Family Song with Nathalie Wise, and in November it debuted with the mini-album *Polaris*.[^11] In 2002 they appeared at Fuji Rock Festival (28 July) and Rock in Japan Festival (9 August) and released the first full-length album, *Home*, on 7 November.[^11] *Family* followed in 2003, *cosmos* in 2004 and *Union* in 2005; Sakata left on 25 March 2005, shortly before *Union*, and Polaris became a duo again.[^11] *Kūkan* (October 2006) reached 62 on the Oricon chart, and *Shikisai* (2013), *Music* (2015), *Hashiru* (2017) and *Tentai* (20 June 2018) followed.[^11] According to an announcement dated 28 August 2025 on the official Fishmans site, Kashiwabara has been on a long break since that summer.[^11]
 
-Japanese Wikipedia says that a vocal style and floating sound reminiscent of Fishmans is called "dub pop".[^12] A Korean music outlet uses the same words. A piece by Music Caroma in Genie Magazine introduces Polaris as the band that opened up "dub pop", which joins dub technique to pop, and reports that ZAK, known as Fishmans' engineer, took part and caused a stir.[^13] That Polaris came to carry on Fishmans' sound was probably due in large part to the fact that one member and one recording engineer continued unchanged.
+Japanese Wikipedia says that a vocal style and floating sound reminiscent of Fishmans is called "dub pop".[^11] A Korean music outlet uses the same words. A piece by Music Caroma in Genie Magazine introduces Polaris as the band that opened up "dub pop", which joins dub technique to pop, and reports that ZAK, known as Fishmans' engineer, took part and caused a stir.[^12] That Polaris came to carry on Fishmans' sound was probably due in large part to the fact that one member and one recording engineer continued unchanged.
 
-The time gap from Shibuya-kei is also clear. Polaris debuted in 2001, the year Pizzicato Five disbanded and just before 2002, when neo-Shibuya-kei began to sell.[^1] Since the band did not debut in the era of original Shibuya-kei, calling it by that name would be naming a later lineage. One interesting point of contact exists. Polystar, where Flipper's Guitar debuted in 1989, appears together with Family Song on Polaris's 2007 live album *Live at SHIBUYA-AX 2006/11/10*.[^3][^12] With a large company this can simply happen, and it does not by itself speak of a lineage. It does show that in the Japanese record industry the two stood not far from each other.
+The time gap from Shibuya-kei is also clear. Polaris debuted in 2001, the year Pizzicato Five disbanded and just before 2002, when neo-Shibuya-kei began to sell.[^1] Since the band did not debut in the era of original Shibuya-kei, calling it by that name would be naming a later lineage. One interesting point of contact exists. Polystar, where Flipper's Guitar debuted in 1989, appears together with Family Song on Polaris's 2007 live album *Live at SHIBUYA-AX 2006/11/10*.[^3][^11] With a large company this can simply happen, and it does not by itself speak of a lineage. It does show that in the Japanese record industry the two stood not far from each other.
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
@@ -247,7 +246,7 @@ The time gap from Shibuya-kei is also clear. Polaris debuted in 2001, the year P
 <figcaption><b>Video 3</b> Polaris, "Shinkokyū" (single, 4 June 2003). Music video on the official Polystar channel (PolystarTube). https://www.youtube.com/watch?v=vSWOKSeoS5I</figcaption>
 </figure>
 
-In 2017 Polaris put a cover of Fishmans' "Season" on the album *Hashiru* and released the single "Season / Hikari to kage" on 24 December.[^12] A music video for the song is on the official channel of its label, bud music. The band that took over the sound sang the original itself and made the link visible.
+In 2017 Polaris put a cover of Fishmans' "Season" on the album *Hashiru* and released the single "Season / Hikari to kage" on 24 December.[^11] A music video for the song is on the official channel of its label, bud music. The band that took over the sound sang the original itself and made the link visible.
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
@@ -264,19 +263,19 @@ Marx names Happy End as the first direct ancestor of Shibuya-kei and notes that 
 
 Fishmans also had Happy End behind it, but the road it took was different. The producer of the debut album, Kodama Kazufumi, came from Mute Beat, a reggae band, and he compared Sato's voice and arrangements to Arai Yumi and Happy End.[^7] The recording engineer ZAK took over the mixes from 1993 and gave the band its reggae and dub texture.[^6][^7] Where Shibuya-kei joined the same Japanese rock ancestor to overseas record taste, Fishmans joined it to a beat and a mixing method from Jamaica. If Hosono stands for the first line, Kodama and ZAK stand in that place on the second.
 
-Polaris tied itself to the second line through people and through songs. Kashiwabara and ZAK are the people, and "Season" is the song. In 2019 Oya Yusuke put Fishmans' "Ikareta Baby" on his cover album *STEREO*, singing a song of the same band once more.[^12] Singing a predecessor's songs directly contrasts with the Shibuya-kei way of showing a reference through record selection. For Polaris, Fishmans was less an object of reference than the working history of the people it worked with.
+Polaris tied itself to the second line through people and through songs. Kashiwabara and ZAK are the people, and "Season" is the song. In 2019 Oya Yusuke put Fishmans' "Ikareta Baby" on his cover album *STEREO*, singing a song of the same band once more.[^11] Singing a predecessor's songs directly contrasts with the Shibuya-kei way of showing a reference through record selection. For Polaris, Fishmans was less an object of reference than the working history of the people it worked with.
 
 ## The name as read in Seoul
 
 > [Question] Under what name have Korean listeners heard these two bands?
 
-Seoul has a place that has kept the names of the two bands for a long time. Kuchu-Camp (공중캠프) began on 12 January 2000 as a PC-communication club, the "Fishmans fan club", and took its name from the 1996 Fishmans album *Kūchū Camp*.[^14] It held its first film screening on 20 May that year and "Fishmans Night 2002 in Seoul" on 15 March 2002, an event that continued every year.[^15] On 8 November 2003 it opened a café between Sinchon and Hongdae.[^14][^15] Kuchu-Camp started its "SNC" series of Japanese guests in March 2007. At SNC.10 in October 2010 members of Fishmans+ including Mogi Kin'ichi and Kashiwabara Yuzuru appeared, and the event was held at Club Quattro in Tokyo and Osaka, and at Kuchu-Camp and a floating stage on the Han River in Seoul.[^15]
+Seoul has a place that has kept the names of the two bands for a long time. Kuchu-Camp (공중캠프) began on 12 January 2000 as a PC-communication club, the "Fishmans fan club", and took its name from the 1996 Fishmans album *Kūchū Camp*.[^13] It held its first film screening on 20 May that year and "Fishmans Night 2002 in Seoul" on 15 March 2002, an event that continued every year.[^14] On 8 November 2003 it opened a café between Sinchon and Hongdae.[^13][^14] Kuchu-Camp started its "SNC" series of Japanese guests in March 2007. At SNC.10 in October 2010 members of Fishmans+ including Mogi Kin'ichi and Kashiwabara Yuzuru appeared, and the event was held at Club Quattro in Tokyo and Osaka, and at Kuchu-Camp and a floating stage on the Han River in Seoul.[^14]
 
-Polaris appeared in the series several times. SNC.13 (22–23 November 2013), held with the café's tenth-anniversary party, SNC.20 (1 September 2017) and SNC.27 (12–13 January 2019) featured Polaris, and on 12–13 January 2020, at the club's twentieth anniversary and SNC.28, Oya Yusuke appeared.[^15] It is a record of one Korean group calling the two bands' names for over twenty years. That the group began as a PC-communication club suggests the route by which the name spread in Seoul. If in Japan the name was made by store displays and magazine pages, in Seoul one can say that listeners trading information with one another played that role.
+Polaris appeared in the series several times. SNC.13 (22–23 November 2013), held with the café's tenth-anniversary party, SNC.20 (1 September 2017) and SNC.27 (12–13 January 2019) featured Polaris, and on 12–13 January 2020, at the club's twentieth anniversary and SNC.28, Oya Yusuke appeared.[^14] It is a record of one Korean group calling the two bands' names for over twenty years. That the group began as a PC-communication club suggests the route by which the name spread in Seoul. If in Japan the name was made by store displays and magazine pages, in Seoul one can say that listeners trading information with one another played that role.
 
-Seoul's introductions use the name over a different range than the Japanese record does. The Music Caroma piece explains Shibuya-kei as a refined sound that joined bossa nova, French pop, soul, indie pop and hip-hop, introduces Fishmans as its peak and sets Polaris as the band that follows.[^13] Since Japanese Wikipedia places Flipper's Guitar and Pizzicato Five at the center of the name,[^2] the same word can be read as covering different ranges in Japan and Korea. In Korean introductions the name widened into a general term for refined, light-handed Japanese indie pop, and Fishmans' reggae and dub fit inside it.
+Seoul's introductions use the name over a different range than the Japanese record does. The Music Caroma piece explains Shibuya-kei as a refined sound that joined bossa nova, French pop, soul, indie pop and hip-hop, introduces Fishmans as its peak and sets Polaris as the band that follows.[^12] Since Japanese Wikipedia places Flipper's Guitar and Pizzicato Five at the center of the name,[^2] the same word can be read as covering different ranges in Japan and Korea. In Korean introductions the name widened into a general term for refined, light-handed Japanese indie pop, and Fishmans' reggae and dub fit inside it.
 
-Kuchu-Camp was also a stage for other genres. In January 2016 the post-rock band Hail (해일) appeared at "Night Cruising" vol. 4, a show run by Kuchu-Camp.[^16] That story continues in this issue's "A Lineage of Korean Post-Rock".
+Kuchu-Camp was also a stage for other genres. In January 2016 the post-rock band Hail (해일) appeared at "Night Cruising" vol. 4, a show run by Kuchu-Camp.[^15] That story continues in this issue's "A Lineage of Korean Post-Rock".
 
 ## Where the classification splits
 
@@ -308,11 +307,10 @@ So the position of the two bands moves inside or outside depending on the standa
 6. 「フィッシュマンズ」. *Wikipedia* (Japanese). https://ja.wikipedia.org/wiki/フィッシュマンズ
 7. 「フィッシュマンズ佐藤伸治の27歳～心のガードを取り去って生まれた名曲「いかれたBaby」」. *TAP the POP*, 15 March 2026. https://www.tapthepop.net/story/90984
 8. "Fishmans." *Wikipedia* (English). https://en.wikipedia.org/wiki/Fishmans ; "Uchū Nippon Setagaya." https://en.wikipedia.org/wiki/Uch%C5%AB_Nippon_Setagaya
-9. Hadfield, James. "Twenty years after frontman Shinji Sato's death, Fishmans is still walking in the rhythm." *The Japan Times*, 13 February 2019. https://www.japantimes.co.jp/culture/2019/02/13/music/twenty-years-frontman-shinji-satos-death-fishmans-still-walking-rhythm/
-10. 「ドキュメンタリー『映画：フィッシュマンズ』出演者発表＆ティザー予告到着」. *CINRA*, 21 April 2021. https://www.cinra.net/news/20210421-fishmans ; screening information from theater pages (e.g. https://theater-seven.com/mv/mv_s0378.html)
-11. Kim, Joshua Minsoo. "Fishmans: Long Season." *Pitchfork*, 12 May 2024. The 9.3 score is taken from the review table of "Long Season," *Wikipedia* (English), https://en.wikipedia.org/wiki/Long_Season
-12. 「Polaris (バンド)」. *Wikipedia* (Japanese). https://ja.wikipedia.org/wiki/Polaris_(バンド)
-13. Music Caroma. 「시부야케이의 전설 '피쉬만즈'를 잇는 또 하나의 전설, Polaris(폴라리스)!」. Genie Magazine (publication date not given). https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367
-14. Kuchu-Camp. "About Kuchu-Camp" (공중캠프 소개). https://kuchu-camp.net/xe/page_about
-15. Kuchu-Camp. "Brief Herstory" (간략한 역사). http://kuchu-camp.net/xe/page_history
-16. Kuchu-Camp. "[Kuchu-Camp Night Cruising interview vol.4.1] Hail", 15 January 2016. https://kuchu-camp.net/xe/board_free/60410
+9. 「ドキュメンタリー『映画：フィッシュマンズ』出演者発表＆ティザー予告到着」. *CINRA*, 21 April 2021. https://www.cinra.net/news/20210421-fishmans ; screening information from theater pages (e.g. https://theater-seven.com/mv/mv_s0378.html)
+10. Kim, Joshua Minsoo. "Fishmans: Long Season." *Pitchfork*, 12 May 2024. The 9.3 score is taken from the review table of "Long Season," *Wikipedia* (English), https://en.wikipedia.org/wiki/Long_Season
+11. 「Polaris (バンド)」. *Wikipedia* (Japanese). https://ja.wikipedia.org/wiki/Polaris_(バンド)
+12. Music Caroma. 「시부야케이의 전설 '피쉬만즈'를 잇는 또 하나의 전설, Polaris(폴라리스)!」. Genie Magazine (publication date not given). https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367
+13. Kuchu-Camp. "About Kuchu-Camp" (공중캠프 소개). https://kuchu-camp.net/xe/page_about
+14. Kuchu-Camp. "Brief Herstory" (간략한 역사). http://kuchu-camp.net/xe/page_history
+15. Kuchu-Camp. "[Kuchu-Camp Night Cruising interview vol.4.1] Hail", 15 January 2016. https://kuchu-camp.net/xe/board_free/60410
