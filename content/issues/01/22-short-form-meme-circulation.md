@@ -117,9 +117,9 @@ date: 2026-12-12
 <p class="src">자료: 문화체육관광부·한국콘텐츠진흥원, 『2025 콘텐츠 이용행태 조사』. 상위 세 응답만 실었다. 막대 길이는 100%를 끝으로 한다.[^4]</p>
 </figure>
 
-즐겨 보는 숏폼은 예능·오락 편집본이 62.1%로 가장 많았고, 드라마 편집본(38.1%), 생활·정보(36.9%), 뉴스·시사(31.8%), 영화 편집본(29.3%)이 뒤따랐다.[^4] 상위 두 항목과 다섯째 항목이 모두 이미 있는 방송과 영화를 잘라 다시 엮은 영상이다. 한국의 숏폼에서는 새로 찍은 영상만큼이나 원본에서 떼어 낸 장면이 밈의 재료로 돈다.
+알고리즘에 맡기는 이용자들이 실제로 무엇을 보는지는 내용별 응답에서 드러난다. 즐겨 보는 숏폼은 예능·오락 편집본이 62.1%로 가장 많았고, 드라마 편집본(38.1%), 생활·정보(36.9%), 뉴스·시사(31.8%), 영화 편집본(29.3%)이 뒤따랐다.[^4] 상위 두 항목과 다섯째 항목이 모두 이미 있는 방송과 영화를 잘라 다시 엮은 영상이다. 한국의 숏폼에서는 새로 찍은 영상만큼이나 원본에서 떼어 낸 장면이 밈의 재료로 돈다.
 
-쇼핑 링크를 눌러 본 숏폼 이용자는 33.3%였고, 그중 31.4%가 실제로 샀다.[^4] 숏폼은 구매 통로로도 쓰인다. 원작 시청으로 이어지는 정도는 이보다 낮다. 콘진원이 정리한 자료에서 원작 콘텐츠 시청으로 이어진 비율은 11.3%에 그쳤다.[^3]
+보는 데서 그치지 않고 사는 데까지 이어지는 경우도 있다. 쇼핑 링크를 눌러 본 숏폼 이용자는 33.3%였고, 그중 31.4%가 실제로 샀다.[^4] 숏폼은 구매 통로로도 쓰인다. 원작 시청으로 이어지는 정도는 이보다 낮다. 콘진원이 정리한 자료에서 원작 콘텐츠 시청으로 이어진 비율은 11.3%에 그쳤다.[^3]
 
 ### 2. 해외
 
@@ -153,7 +153,7 @@ date: 2026-12-12
 <p class="src">자료: 퓨리서치센터, 미국 13~17세 1,458명 조사(2025. 9. 25.~10. 9.). 유튜브는 원문이 '4분의 3 안팎', '5분의 1쯤'으로만 적어 근삿값(≈)으로 실었다. 막대 길이는 100%를 끝으로 한다.[^23]</p>
 </figure>
 
-유튜브는 2025년 6월 칸 라이언즈에서 쇼츠가 하루 평균 2,000억 회 넘게 재생된다고 밝혔다. 유튜브는 쇼츠 피드에 노출된 것을 모두 조회로 센다고 보도되었으므로, 이 숫자는 다른 플랫폼의 조회수와 같은 잣대가 아니다.[^24] 그래도 한 플랫폼의 한 형식이 하루에 만드는 노출의 규모는 가늠할 수 있다.
+규모를 가늠하게 하는 숫자는 유튜브에서 나왔다. 유튜브는 2025년 6월 칸 라이언즈에서 쇼츠가 하루 평균 2,000억 회 넘게 재생된다고 밝혔다. 유튜브는 쇼츠 피드에 노출된 것을 모두 조회로 센다고 보도되었으므로, 이 숫자는 다른 플랫폼의 조회수와 같은 잣대가 아니다.[^24] 그래도 한 플랫폼의 한 형식이 하루에 만드는 노출의 규모는 가늠할 수 있다.
 
 이 자료들을 이어 보면 숏폼의 유통은 두 겹으로 짜여 있다. 한 겹에서는 이용 시간이 가장 긴 소수의 플랫폼이 추천으로 영상을 나누어 준다. 다른 겹에서는 나라와 연령에 따라 쓰는 플랫폼이 갈린다. 같은 밈이 한국의 성인에게는 쇼츠로, 한국의 청소년에게는 릴스로 닿고, 미국 10대에게는 틱톡과 유튜브로 닿는다. 어느 플랫폼의 추천 방식이 바뀌느냐에 따라 영향받는 세대가 달라지는 구조다. 뒤에서 보는 규제가 플랫폼별로 갈리는 것도 이 때문이다.
 
@@ -167,7 +167,7 @@ date: 2026-12-12
 
 <aside class="term"><b>가짜 계정 감사</b> 연구자가 실제 이용자처럼 보이는 계정을 여러 개 만들어 같은 앱에서 정해진 행동을 시키고, 피드에 무엇이 뜨는지 기록해 알고리즘의 동작을 추정하는 방법. 영어로는 '삭 퍼핏(sock puppet) 감사'라 한다. 실제 이용자의 기록을 볼 수 없을 때 쓴다.</aside>
 
-Boeker와 Urman은 2022년 감사 연구에서 접속 언어와 위치, 팔로와 좋아요 기능, 영상을 오래 보는 행동이 모두 추천 내용을 바꾼다는 것을 보였다. 그중 영향이 가장 큰 것은 팔로이고, 좋아요와 시청 비율이 그다음이었다.[^10] Vombatkere 등은 2024년 연구에서 피드 한 줄을 '이용자의 관심을 활용한 추천'과 '새 관심사를 찾아보는 추천'으로 나누어 측정하는 틀을 만들고, 시청 시간과 좋아요와 팔로가 개인화를 이끈다는 결과를 얻었다.[^11] 틱톡의 공식 설명에서 이미 밝힌 '관심 활용과 탐색의 혼합'이 바깥에서도 측정된 것이다.
+Boeker와 Urman은 2022년 감사 연구에서 접속 언어와 위치, 팔로와 좋아요 기능, 영상을 오래 보는 행동이 모두 추천 내용을 바꾼다는 것을 보였다. 그중 영향이 가장 큰 것은 팔로이고, 좋아요와 시청 비율이 그다음이었다.[^10] 이용자의 행동이 추천을 바꾼다면 그 추천이 낯선 영상을 얼마나 섞는지도 물을 수 있다. Vombatkere 등은 2024년 연구에서 피드 한 줄을 '이용자의 관심을 활용한 추천'과 '새 관심사를 찾아보는 추천'으로 나누어 측정하는 틀을 만들고, 시청 시간과 좋아요와 팔로가 개인화를 이끈다는 결과를 얻었다.[^11] 틱톡의 공식 설명에서 이미 밝힌 '관심 활용과 탐색의 혼합'이 바깥에서도 측정된 것이다.
 
 Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖의 발견을 함께 엮은 데 있다고 보았다.[^25] 피드가 이용자가 좋아할 것을 맞히면서 가끔 빗나가게 한다는 말이다. 필자의 해석으로는 이 빗나감이 밈의 입구가 된다. 이용자는 찾아본 적 없는 영상을 우연히 만나고, 그 영상의 형식을 따라 하는 쪽으로 넘어갈 수 있다.
 
@@ -177,7 +177,7 @@ Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖
 
 추천이 영상을 낯선 사람에게 데려다 놓으면, 설계가 모방의 문턱을 낮춘다. 틱톡에는 영상에 쓰인 소리를 그대로 가져와 새 영상을 찍는 '이 소리 사용(Use this sound)' 기능이 있다.[^8] Harper는 틱톡을 음악이 인터페이스의 중심에 놓인 플랫폼으로 보고, 이용자들이 모여 음악을 함께 만들고 퍼뜨리는 방식을 '바이럴 뮤지킹(viral musicking)'이라 불렀다. 이 집단 창작이 업계에 읽히고 들리게 되면서 새 중개자와 유인 구조가 음악 만들기에 끼어들었다는 것이 Harper의 논지다.[^9]
 
-모방은 놀이로 끝나지 않고 정치와 정체성을 싣는다. Zeng과 Abidin은 틱톡이 바이럴을 추켜세우고 밈식 리믹스를 부추긴다고 보고, 립싱크나 춤 같은 형식의 밈이 '오케이 부머'라는 세대 갈등을 실어 나른 과정을 분석했다.[^26] Abidin은 앞서 2020년 틱톡 인플루언서 문화를 살피며 앱의 기능이 주의 경제와 '가시성 노동', 곧 눈에 띄기 위해 쏟는 노동을 만들어 낸다고 짚었다.[^27]
+모방은 놀이로 끝나지 않고 정치와 정체성을 싣는다. Zeng과 Abidin은 틱톡이 바이럴을 추켜세우고 밈식 리믹스를 부추긴다고 보고, 립싱크나 춤 같은 형식의 밈이 '오케이 부머'라는 세대 갈등을 실어 나른 과정을 분석했다.[^26] 그 바탕에는 눈에 띄어야 한다는 압력이 있다. Abidin은 앞서 2020년 틱톡 인플루언서 문화를 살피며 앱의 기능이 주의 경제와 '가시성 노동', 곧 눈에 띄기 위해 쏟는 노동을 만들어 낸다고 짚었다.[^27]
 
 같은 세로 영상이라도 플랫폼마다 모방의 풍토는 다르다. Turvy는 2025년 논문에서 틱톡과 인스타그램의 공개 문서와 앱 기능을 견주어, 두 플랫폼이 진정성, 창의성, 공동체, 발견이라는 네 주제를 서로 다르게 풀어내고 그 차이가 서로 다른 창작 문화를 만든다고 분석했다.[^28] 한 밈이 플랫폼을 옮기면 형식이 달라지는 일이 흔한 것도 이런 차이와 이어서 읽을 수 있다.
 
@@ -218,7 +218,7 @@ Lee와 Kim은 2025년 논문에서 원본과 재가공 영상을 모두 본 경�
 
 Weng 등은 2012년 『사이언티픽 리포트(Scientific Reports)』 논문에서, 사람들이 받는 정보 중 일부에만 주의를 줄 수 있는 세계를 모형으로 만들었다. 이 모형에서는 몇 개의 밈만 크게 퍼지고 대부분은 퍼지지 않으며, 밈마다 인기와 지속 기간이 크게 다르다. 이 차이는 밈의 내용이 가진 가치를 가정하지 않고도 주의의 경쟁과 네트워크 구조만으로 설명되었고, 결과는 트위터 자료와 일치했다.[^13] 다시 말해 어떤 밈의 성공에는 내용의 재미 말고도 같은 시간에 다른 콘텐츠와 벌이는 주의 경쟁이 크게 작용할 수 있다.
 
-Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 여러 영역의 수십 년치 자료를 모아, 문화 항목이 집단의 주의를 받는 곡선이 가팔라지고 기간은 짧아졌다는 것을 보였다. 모형은 콘텐츠의 생산과 소비가 늘어 주의가 더 빨리 소진되기 때문이라고 설명했다.[^14] Ford 등은 2023년 레딧의 밈을 생태계에 견주어 분석했다. 밈의 개체 수는 10년 동안 전체 콘텐츠 생산량과 거의 같은 비율로 늘었고, 밈의 다양성은 공동체 수준에서 조금 줄었으며, 밈의 평균 수명은 크게 짧아졌다. 연구진은 이를 한정된 주의를 두고 벌어지는 경쟁이 심해진 증거로 읽었다.[^15] Coscia는 이보다 앞서 2013년 밈 사이트 퀵밈(Quickmeme)의 수백 개 밈과 수천 개 구현 자료로 밈이 성공하는 데 영향을 주는 특성을 통계로 서술했다.[^35]
+Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 여러 영역의 수십 년치 자료를 모아, 문화 항목이 집단의 주의를 받는 곡선이 가팔라지고 기간은 짧아졌다는 것을 보였다. 모형은 콘텐츠의 생산과 소비가 늘어 주의가 더 빨리 소진되기 때문이라고 설명했다.[^14] 같은 결론이 밈 자체에서도 나왔다. Ford 등은 2023년 레딧의 밈을 생태계에 견주어 분석했다. 밈의 개체 수는 10년 동안 전체 콘텐츠 생산량과 거의 같은 비율로 늘었고, 밈의 다양성은 공동체 수준에서 조금 줄었으며, 밈의 평균 수명은 크게 짧아졌다. 연구진은 이를 한정된 주의를 두고 벌어지는 경쟁이 심해진 증거로 읽었다.[^15] 성공한 밈의 특성을 통계로 따지려는 시도는 이보다 앞섰다. Coscia는 2013년 밈 사이트 퀵밈(Quickmeme)의 수백 개 밈과 수천 개 구현 자료로 밈이 성공하는 데 영향을 주는 특성을 통계로 서술했다.[^35]
 
 앞의 두 연구를 이으면, 콘텐츠가 늘수록 주의가 빨리 소진되어 밈이 난립하다 일찍 사라진다. 숏폼은 올리는 문턱이 낮고 피드가 끊임없이 새것을 내보내므로, 이 압력이 가장 세게 걸리는 곳이라고 짐작할 수 있다. 다만 이 연구들은 틱톡의 소리 한 건이나 챌린지 하나의 수명을 직접 재지 않았다. 숏폼에서 밈의 수명이 얼마나 줄었는지는 같은 방법을 틱톡 자료에 적용한 연구가 나와야 숫자로 말할 수 있다.
 
@@ -265,7 +265,7 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 Ta 등은 틱톡과 스포티파이의 일간 인기곡 차트 2년치를 모아 두 플랫폼의 인기곡이 어떻게 다른지, 서로에게 어떤 영향을 주는지 분석했다. 메이저 음반사의 비중과 장르, 콘텐츠 특성이 두 플랫폼의 인기곡에서 뚜렷이 달랐고, 스포티파이의 인기가 틱톡보다 앞설 수 있다는 증거도 일부 있었다.[^43] 틱톡에서 뜬 곡이 스포티파이로 간다는 통념과 순서가 거꾸로인 경우가 있다는 뜻이다.
 
-가장 강한 증거는 계약 분쟁에서 나왔다. 유니버설뮤직그룹(이하 UMG)이 틱톡에서 자사 음원을 모두 뺐던 일을 자연 실험으로 삼은 연구들이 틱톡이 스트리밍 수요를 늘리는지 잠식하는지를 두고 엇갈린 결론을 냈다. Winkler 등은 2026년 논문에서 그 차이가 분석 방식에서 나온다는 것을 보이고, 틱톡 접근을 막으면 스포티파이에서 UMG 곡의 수요가 전체적으로 줄고 그 손실이 바이럴 곡에 몰리며 긴 꼬리의 곡에서는 의미 있는 변화가 없다고 보았다. 2025년 미국의 틱톡 접속 장애에서도 같은 방향의 결과가 나왔고, 틱톡 노출을 잃으면 플레이리스트 편입이 줄어 수요 감소가 길어졌다. 연구진의 자료에서 상위 10% 곡이 틱톡 영상 제작의 96%와 스포티파이 재생의 76%를 차지했다.[^44]
+어느 쪽이 먼저인지 가리려면 한쪽 플랫폼에서 곡이 갑자기 사라지는 상황이 필요한데, 그런 증거가 계약 분쟁에서 나왔다. 유니버설뮤직그룹(이하 UMG)이 틱톡에서 자사 음원을 모두 뺐던 일을 자연 실험으로 삼은 연구들이 틱톡이 스트리밍 수요를 늘리는지 잠식하는지를 두고 엇갈린 결론을 냈다. Winkler 등은 2026년 논문에서 그 차이가 분석 방식에서 나온다는 것을 보이고, 틱톡 접근을 막으면 스포티파이에서 UMG 곡의 수요가 전체적으로 줄고 그 손실이 바이럴 곡에 몰리며 긴 꼬리의 곡에서는 의미 있는 변화가 없다고 보았다. 2025년 미국의 틱톡 접속 장애에서도 같은 방향의 결과가 나왔고, 틱톡 노출을 잃으면 플레이리스트 편입이 줄어 수요 감소가 길어졌다. 연구진의 자료에서 상위 10% 곡이 틱톡 영상 제작의 96%와 스포티파이 재생의 76%를 차지했다.[^44]
 
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 틱톡 영상 제작과 스포티파이 재생에서 상위 10% 곡이 차지하는 몫 (%)</figcaption>
@@ -354,7 +354,7 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 
 집행위는 2026년 2월 6일 틱톡의 무한 스크롤과 자동 재생, 푸시 알림과 개인화 추천 시스템이 이용자의 건강, 특히 미성년자와 취약한 성인의 건강에 미치는 영향을 충분히 평가하지 않았다고 예비 판단했다. 야간 이용과 앱을 여는 횟수 같은 강박적 사용의 징후도 무시했고, 화면 시간 관리와 부모 통제 도구는 쉽게 끌 수 있어 효과가 제한적이라고 보았다. 집행위는 "틱톡은 서비스의 기본 설계를 바꿔야 한다"고 밝혔다. 이는 디지털서비스법(Digital Services Act)에 따른 예비 판단이며 최종 결정은 아니다.[^42] 쟁점이 된 기능 목록에 개인화 추천 시스템이 들어 있다.
 
-호주는 2025년 12월 10일부터 16세 미만의 소셜미디어 계정 보유를 금지했다. 호주 인터넷 규제기관 이세이프티(eSafety)는 시행 약 한 달 뒤 플랫폼들이 16세 미만 계정 약 470만 개를 없앴다고 밝혔고, 완전한 준수를 선언하기에는 이르다고 했다.[^40]
+집행위가 설계를 고치라고 요구한 데 비해 호주는 접근 자체를 막았다. 2025년 12월 10일부터 16세 미만의 소셜미디어 계정 보유를 금지했다. 호주 인터넷 규제기관 이세이프티(eSafety)는 시행 약 한 달 뒤 플랫폼들이 16세 미만 계정 약 470만 개를 없앴다고 밝혔고, 완전한 준수를 선언하기에는 이르다고 했다.[^40]
 
 ### 2. 알고리즘을 누가 쥐는가
 
@@ -366,7 +366,7 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 
 11월 8일 방미통위는 만 14세 미만 가입 제한과 연령 확인 의무화를 검토하며 부모 동의가 있으면 예외로 두는 방식을 생각하고 있다고 밝혔다. 맞춤형 추천과 무한 스크롤을 청소년 계정에 기본으로 제공하지 않는 방안도 포함되었으나 어떤 기능을 어디까지 제한할지는 정해지지 않았고, 대응 방안은 내년 상반기까지 마련한다고 했다. 8월에 '연내'라 했던 일정이 11월에는 '내년 상반기'가 되었다. 이때 국회에는 청소년 소셜미디어 이용 제한과 관련한 정보통신망법 개정안 9건이 계류 중이었다.[^49]
 
-12월 2일에는 더불어민주당 김남국, 김태선, 백승아, 윤건영, 이연희 의원이 국회 소통관에서 기자회견을 열고 연령 확인 의무화, 맞춤형 추천 알고리즘과 심야 알림 제한, 국내외 대형 소셜미디어 기업에 보호 의무를 지우고 제재하는 내용을 담은 입법을 촉구했다. 기사는 쇼츠를 보는 아이들의 절반 이상이 유해 콘텐츠를 접했고 그 경로의 80%가 추천 알고리즘이라는 수치와, 전국지표조사(NBS)에서 만 14세 미만 가입 제한에 찬성한다는 응답이 57%, 반대가 35%였다는 수치를 소개했다. 한국에서는 2024년 7월 첫 법안이 발의된 뒤 약 9건이 제출됐으나 처리된 법안은 없다고 전했다.[^50] 이 수치들은 기사가 옮긴 것이다. 같은 기사는 호주가 지난해 12월 16세 미만의 계정 보유를 금지했고 영국이 내년 시행을 앞두고 있으며 프랑스는 위헌 결정 뒤 새 법안을 준비하고 있다고 전하면서, 청소년 소셜미디어 규제법을 처리한 나라가 20개를 넘는다고 소개했다.[^50]
+일정이 미뤄지는 사이 국회 쪽에서 압박이 나왔다. 12월 2일에는 더불어민주당 김남국, 김태선, 백승아, 윤건영, 이연희 의원이 국회 소통관에서 기자회견을 열고 연령 확인 의무화, 맞춤형 추천 알고리즘과 심야 알림 제한, 국내외 대형 소셜미디어 기업에 보호 의무를 지우고 제재하는 내용을 담은 입법을 촉구했다. 기사는 쇼츠를 보는 아이들의 절반 이상이 유해 콘텐츠를 접했고 그 경로의 80%가 추천 알고리즘이라는 수치와, 전국지표조사(NBS)에서 만 14세 미만 가입 제한에 찬성한다는 응답이 57%, 반대가 35%였다는 수치를 소개했다. 한국에서는 2024년 7월 첫 법안이 발의된 뒤 약 9건이 제출됐으나 처리된 법안은 없다고 전했다.[^50] 이 수치들은 기사가 옮긴 것이다. 같은 기사는 호주가 지난해 12월 16세 미만의 계정 보유를 금지했고 영국이 내년 시행을 앞두고 있으며 프랑스는 위헌 결정 뒤 새 법안을 준비하고 있다고 전하면서, 청소년 소셜미디어 규제법을 처리한 나라가 20개를 넘는다고 소개했다.[^50]
 
 논점은 두 가지로 모인다. 첫째, 적용 대상의 범위다. 8월 보도에서 방미통위 관계자는 유튜브, 인스타그램, 틱톡, 스레드, 페이스북처럼 계정이나 채널로 불특정 다수와 상호작용하는 서비스를 기준으로 삼겠다고 했다. 반면 국회에 발의된 법안 가운데에는 소셜미디어 정의가 넓어 이메일과 메신저까지 포함될 수 있는 것이 있고, 정의를 좁히면 유튜브 쇼츠가 빠질 수 있다는 지적도 있다.[^52] 한국 숏폼의 중심이 쇼츠인 만큼 정의가 어디에 선을 긋느냐가 규제의 범위를 좌우한다. 둘째, 사업자의 반발과 통상 문제다. 무한 스크롤과 자동 재생, 맞춤 추천은 체류 시간과 광고 수익에 직결되어 반발이 예상되고, 해외 사업자가 대부분이라 통상 갈등 가능성도 제기되었다. 방미통위는 국내외 사업자에게 똑같이 적용되고 미국과 유럽도 비슷한 입법을 하고 있다고 설명했다.[^52]
 
@@ -555,9 +555,9 @@ Users said they watch short-form video because it is short enough to be no burde
 <p class="src">Source: Ministry of Culture, Sports and Tourism and KOCCA, 2025 Content Usage Survey. The top three answers only. Bars end at 100%.[^4]</p>
 </figure>
 
-Edited cuts of variety shows came first at 62.1%, followed by drama cuts (38.1%), life and information (36.9%), news and current affairs (31.8%) and film cuts (29.3%).[^4] The first, second and fifth items are all clips cut from existing broadcasts and films and put back together. In Korea, scenes lifted from the original circulate as raw material for memes almost as much as newly filmed video does.
+What users who leave the choice to the algorithm actually watch shows in the answers by genre. Edited cuts of variety shows came first at 62.1%, followed by drama cuts (38.1%), life and information (36.9%), news and current affairs (31.8%) and film cuts (29.3%).[^4] The first, second and fifth items are all clips cut from existing broadcasts and films and put back together. In Korea, scenes lifted from the original circulate as raw material for memes almost as much as newly filmed video does.
 
-Of short-form users, 33.3% opened a shopping link in a video, and 31.4% of them bought.[^4] That shows short video also works as a channel to purchase. Continuing to the original is rarer. In material KOCCA compiled, the share that went on to watch the original content was only 11.3%.[^3]
+Viewing sometimes goes on to buying. Of short-form users, 33.3% opened a shopping link in a video, and 31.4% of them bought.[^4] That shows short video also works as a channel to purchase. Continuing to the original is rarer. In material KOCCA compiled, the share that went on to watch the original content was only 11.3%.[^3]
 
 ### 2. Abroad
 
@@ -591,7 +591,7 @@ Teenagers use these apps more often still. The Pew Research Center asked 1,458 U
 <p class="src">Source: Pew Research Center, survey of 1,458 US teens aged 13 to 17 (25 Sept. to 9 Oct. 2025). The report words YouTube only as "about three-quarters" and "about one in five," so approximate values (≈) are shown. Bars end at 100%.[^23]</p>
 </figure>
 
-At the Cannes Lions festival in June 2025 YouTube said Shorts averages more than 200 billion views a day. YouTube reportedly counts every Shorts feed impression as a view, so the number is not measured the same way as views on other platforms.[^24] It still gives a sense of the exposure one format on one platform produces in a day.
+A figure that conveys the scale came from YouTube. At the Cannes Lions festival in June 2025 YouTube said Shorts averages more than 200 billion views a day. YouTube reportedly counts every Shorts feed impression as a view, so the number is not measured the same way as views on other platforms.[^24] It still gives a sense of the exposure one format on one platform produces in a day.
 
 Read together, these figures describe two layers of short-form circulation. In one, a few platforms with the longest time spent distribute videos by recommendation. In the other, the platform people use varies by country and age. The same meme reaches a Korean adult through Shorts, a Korean teenager through Reels, and a US teenager through TikTok and YouTube. Which platform changes its recommender decides which generation is affected, and the regulation discussed later splits along platform lines for that reason.
 
@@ -605,7 +605,7 @@ Usage figures say where people watch but not what is put in front of them. The a
 
 <aside class="term"><b>Sock-puppet audit</b> A method in which researchers create accounts that look like real users, have them behave in set ways in the same app, and record what appears in the feed, in order to infer how the algorithm works. It is used when real users' records cannot be seen.</aside>
 
-In a 2022 audit, Maximilian Boeker and Aleksandra Urman showed that the access language and location, the follow and like functions, and how long a user watches a video all change what is recommended. The follow had the strongest influence, followed by the like and the viewing rate.[^10] In 2024 Karan Vombatkere and colleagues built a framework that labels each item in a feed as exploiting the user's interests or exploring new ones, and found that watch time, likes and follows drive personalisation.[^11] The mix of exploitation and exploration that TikTok described in its own words was thus measured from outside.
+In a 2022 audit, Maximilian Boeker and Aleksandra Urman showed that the access language and location, the follow and like functions, and how long a user watches a video all change what is recommended. The follow had the strongest influence, followed by the like and the viewing rate.[^10] If user behaviour changes the recommendation, one can also ask how many unfamiliar videos the recommendation mixes in. In 2024 Karan Vombatkere and colleagues built a framework that labels each item in a feed as exploiting the user's interests or exploring new ones, and found that watch time, likes and follows drive personalisation.[^11] The mix of exploitation and exploration that TikTok described in its own words was thus measured from outside.
 
 Julia Salles argued in 2025 that TikTok's success lies in joining predictive accuracy with serendipitous discovery.[^25] A feed guesses what a user will like and misses on purpose now and then. In my reading, the miss is an entry point for memes. Users meet a video they never looked for and may move on to copying its form.
 
@@ -658,7 +658,7 @@ Lilian Weng and colleagues built a model in 2012 in *Scientific Reports* of a wo
 
 The structure of a short-form feed resembles this assumption. One video fills the screen at a time, a swipe brings the next, and a user's time in a day is fixed. A new video competes with earlier ones for that time. Each meme that breaks through pushes others out.
 
-Philipp Lorenz-Spreen and colleagues showed in 2019 in *Nature Communications*, using decades of data from many domains, that the rise in collective attention to cultural items has steepened and its duration has shortened. Their model attributes this to rising production and consumption, which exhaust attention faster.[^14] In 2023 Trenton Ford and colleagues analysed Reddit memes as an ecosystem. The number of memes over a decade scaled almost exactly with the total content created, meme diversity fell slightly at the community level, and the average meme lifespan decreased dramatically. They read this as evidence of fiercer competition for limited attention.[^15] Earlier, in 2013, Michele Coscia described statistically the traits that make a meme succeed, using hundreds of memes and thousands of their implementations from the Quickmeme site.[^35]
+Philipp Lorenz-Spreen and colleagues showed in 2019 in *Nature Communications*, using decades of data from many domains, that the rise in collective attention to cultural items has steepened and its duration has shortened. Their model attributes this to rising production and consumption, which exhaust attention faster.[^14] The same conclusion came from memes themselves. In 2023 Trenton Ford and colleagues analysed Reddit memes as an ecosystem. The number of memes over a decade scaled almost exactly with the total content created, meme diversity fell slightly at the community level, and the average meme lifespan decreased dramatically. They read this as evidence of fiercer competition for limited attention.[^15] Attempts to test statistically what makes a meme succeed came earlier. In 2013 Michele Coscia described statistically the traits that make a meme succeed, using hundreds of memes and thousands of their implementations from the Quickmeme site.[^35]
 
 Linked together, the last two studies say that as content grows, attention is spent faster and memes multiply and vanish sooner. Short-form video, with its low bar to posting and a feed that keeps serving new items, is presumably where this pressure is strongest. These studies did not, however, measure the lifespan of one TikTok sound or one challenge. How much meme lifespans in short video have shortened can be stated in numbers only when the same methods are applied to TikTok data.
 
@@ -703,7 +703,7 @@ Some memes move to another market before their short lives end. Music is where s
 
 Na Ta and colleagues collected two years of daily hit-song charts from TikTok and Spotify and analysed how the hits differ and how each platform influences the other. Major-label share, genre and content features differed clearly between the hits of the two platforms, and there was some evidence that popularity on Spotify can precede popularity on TikTok.[^43] In some cases the order runs opposite to the common belief that a song rises on TikTok and then moves to Spotify.
 
-The strongest evidence came from a contract dispute. Studies that used Universal Music Group's (hereafter UMG) withdrawal of its catalogue from TikTok as a natural experiment reached different conclusions on whether TikTok promotes or cannibalises streaming. Daniel Winkler and colleagues showed in 2026 that the difference arises from how the effect is specified. They found that removing TikTok access lowers aggregate Spotify demand for UMG titles, that the loss falls on viral songs, and that the long tail shows little meaningful change. The 2025 US TikTok outage gave the same result, and lost TikTok exposure cut playlist inclusion, stretching the fall in demand. In the authors' data the top 10% of songs accounted for 96% of TikTok creations and 76% of Spotify streams.[^44]
+To tell which comes first, one needs a case where songs suddenly vanish from one platform, and that evidence came from a contract dispute. Studies that used Universal Music Group's (hereafter UMG) withdrawal of its catalogue from TikTok as a natural experiment reached different conclusions on whether TikTok promotes or cannibalises streaming. Daniel Winkler and colleagues showed in 2026 that the difference arises from how the effect is specified. They found that removing TikTok access lowers aggregate Spotify demand for UMG titles, that the loss falls on viral songs, and that the long tail shows little meaningful change. The 2025 US TikTok outage gave the same result, and lost TikTok exposure cut playlist inclusion, stretching the fall in demand. In the authors' data the top 10% of songs accounted for 96% of TikTok creations and 76% of Spotify streams.[^44]
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Share held by the top 10% of songs (%)</figcaption>
@@ -792,7 +792,7 @@ As AI-made content filled feeds, the regulatory debate sped up. Regulation now r
 
 On 6 February 2026 the Commission preliminarily found that TikTok had not adequately assessed how infinite scroll, autoplay, push notifications and its personalised recommender system affect users' wellbeing, minors and vulnerable adults in particular. It also found that TikTok disregarded signs of compulsive use such as night-time use by minors and how often the app is opened, and that screen-time and parental-control tools are easy to dismiss and add little friction. The Commission said TikTok needs to change the basic design of its service. This is a preliminary finding under the Digital Services Act and not a final decision.[^42] The personalised recommender system is on the list of features at issue.
 
-Australia banned accounts for under-16s from 10 December 2025. About a month after it took effect, the eSafety Commissioner said platforms had removed about 4.7 million accounts held by under-16s and that it was too early to declare full compliance.[^40]
+Where the Commission asked for the design to be changed, Australia blocked access itself. It banned accounts for under-16s from 10 December 2025. About a month after it took effect, the eSafety Commissioner said platforms had removed about 4.7 million accounts held by under-16s and that it was too early to declare full compliance.[^40]
 
 ### 2. Who holds the algorithm
 
@@ -804,7 +804,7 @@ The Korean debate took off in July 2026. At a briefing on 15 July ahead of the p
 
 On 8 November the Media Commission said it was reviewing a bar on sign-up under 14 and mandatory age checks, with an exception where a parent consents. Not providing personalised recommendation and infinite scroll by default on teen accounts was also on the list, but which functions to limit and how far were undecided, and a response was promised by the first half of next year. A schedule that said "within the year" in August became "the first half of next year" in November. Nine bills amending the Information and Communications Network Act were pending in the National Assembly.[^49]
 
-On 2 December five Democratic Party lawmakers, Kim Nam-kuk, Kim Tae-sun, Baek Seung-a, Yoon Gun-young and Lee Yeon-hee, held a press conference at the National Assembly and called for legislation on mandatory age verification, limits on personalised recommendation and late-night notifications, and protective duties and sanctions for large domestic and foreign platforms. The report carried figures that more than half of children who watch Shorts had met harmful content and that 80% of the routes were recommendation, and that in the National Barometer Survey 57% backed an under-14 sign-up limit and 35% opposed. About nine bills had been filed since the first in July 2024 and none had passed. These figures are as the report gave them. The same report said Australia had banned accounts for under-16s, the UK was about to enforce its rule, France was preparing a new bill after a constitutional ruling, and more than 20 countries had passed youth social media laws.[^50]
+While the timetable slipped, pressure came from the Assembly. On 2 December five Democratic Party lawmakers, Kim Nam-kuk, Kim Tae-sun, Baek Seung-a, Yoon Gun-young and Lee Yeon-hee, held a press conference at the National Assembly and called for legislation on mandatory age verification, limits on personalised recommendation and late-night notifications, and protective duties and sanctions for large domestic and foreign platforms. The report carried figures that more than half of children who watch Shorts had met harmful content and that 80% of the routes were recommendation, and that in the National Barometer Survey 57% backed an under-14 sign-up limit and 35% opposed. About nine bills had been filed since the first in July 2024 and none had passed. These figures are as the report gave them. The same report said Australia had banned accounts for under-16s, the UK was about to enforce its rule, France was preparing a new bill after a constitutional ruling, and more than 20 countries had passed youth social media laws.[^50]
 
 The debate gathers around two points. The first is scope. In August a Media Commission official said the standard would be services such as YouTube, Instagram, TikTok, Threads and Facebook where accounts or channels interact with an unspecified public. But among the bills in the Assembly is one whose definition of social media is wide enough to include email and messaging, and there is a warning that narrowing the definition could leave YouTube Shorts out.[^52] With Shorts at the centre of Korean short-form use, where the definition draws the line decides the reach of the rule. The second is operators' resistance and trade friction. Infinite scroll, autoplay and personalised recommendation bear directly on time spent and ad revenue, so resistance is expected, and because most platforms are foreign, trade conflict has been raised. The Media Commission explained that the rules apply equally to domestic and foreign operators and that the US and Europe are legislating similarly.[^52]
 
