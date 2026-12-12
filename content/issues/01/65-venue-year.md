@@ -8,8 +8,8 @@ cover_ko: 극장 안 무대의 63%가 대관
 tag_en: Note
 tag_ko: 노트
 author: 에디터 @yhk
-summary_ko: 광주예술의전당이 2025년 누리집 공연일정에 올린 공연 249건을 구분, 장소, 가격으로 세었다. 대관이 138건(55.4%), 시립예술단이 78건(31.3%), 극장이 직접 기획한 공연이 33건(13.3%)이다. 시립예술단의 찾아가는 공연 29건을 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 기획이 14.2%다. 대관의 49.3%는 값을 받지 않았고, 값을 받은 대관 66건 가운데 23건은 가장 비싼 표가 10만 원 이상이었다. 최고가의 중앙값은 시립예술단 2만 원, 기획 3만 원, 대관 6만 500원이다. 극장은 2025년 8월에 2026년부터 공연의 절반 이상을 자체 기획으로 올리겠다고 밝혔는데, 2025년 목록에서 기획은 13.3%였고 시립예술단까지 합쳐도 44.6%였다. 건수는 회차나 관객 수가 아니며, 객석 점유와 대관료는 공개 자료에서 찾지 못했다. 1~3월 목록은 8건뿐이고 그 까닭은 확인하지 못했다.
-summary_en: We counted the 249 programs that Gwangju Arts Center listed on its website schedule for 2025, by category, place and price. Rentals were 138 (55.4%), programs by the city's resident ensembles 78 (31.3%), and programs the venue planned itself 33 (13.3%). Leaving out 29 outreach performances by the ensembles, the 218 stagings inside the main and small halls were 63.3% rentals and 14.2% the venue's own programs. Of the rentals, 49.3% charged nothing, and of the 66 that charged, 23 had a top ticket of 100,000 won or more. The median top ticket was 20,000 won for the ensembles, 30,000 for the venue's own programs and 60,500 for rentals. In August 2025 the venue said that from 2026 more than half of its performances would be its own planned productions, yet its own programs were 13.3% of the 2025 list, and 44.6% with the ensembles added. The counts are listings, not performances or audience, and seat occupancy and rental fees were not found in public sources. The January to March list has only eight entries, and the reason was not confirmed.
+summary_ko: 광주예술의전당이 2025년 누리집 공연일정에 올린 공연 249건을 구분, 장소, 가격으로 세었다. 대관이 138건(55.4%), 시립예술단이 78건(31.3%), 극장이 직접 기획한 공연이 33건(13.3%)이다. 시립예술단의 찾아가는 공연 29건을 빼고 대극장과 소극장 안의 무대 218건만 보면 대관이 63.3%, 기획이 14.2%다. 대관의 49.3%는 값을 받지 않았고, 값을 받은 대관 66건 가운데 23건은 가장 비싼 표가 10만 원 이상이었다. 최고가의 중앙값은 시립예술단 2만 원, 기획 3만 원, 대관 6만 500원이다. 극장은 2025년 8월에 2026년부터 공연의 절반 이상을 자체 기획으로 올리겠다고 밝혔는데, 2025년 목록에서 기획은 13.3%였고 시립예술단까지 합쳐도 44.6%였다. 집계 범위는 극장 누리집의 공개 일정이며 건수는 회차나 관객 수가 아니다.
+summary_en: We counted the 249 programs that Gwangju Arts Center listed on its website schedule for 2025, by category, place and price. Rentals were 138 (55.4%), programs by the city's resident ensembles 78 (31.3%), and programs the venue planned itself 33 (13.3%). Leaving out 29 outreach performances by the ensembles, the 218 stagings inside the main and small halls were 63.3% rentals and 14.2% the venue's own programs. Of the rentals, 49.3% charged nothing, and of the 66 that charged, 23 had a top ticket of 100,000 won or more. The median top ticket was 20,000 won for the ensembles, 30,000 for the venue's own programs and 60,500 for rentals. In August 2025 the venue said that from 2026 more than half of its performances would be its own planned productions, yet its own programs were 13.3% of the 2025 list, and 44.6% with the ensembles added. The range is the venue's public schedule, and the counts are programs, not performances or audience.
 tags: 공연장 / venue / 公演会場 / salle de spectacle / 대관 / venue rental / 貸館 / location de salle / 기획공연 / in-house programming / 企画公演 / programmation maison / 시립예술단 / municipal ensembles / 市立芸術団 / ensembles municipaux / 광주 / Gwangju / 光州 / Gwangju / 티켓 가격 / ticket prices / チケット価格 / prix des billets / 무료 공연 / free admission / 無料公演 / entrée libre
 date: 2026-12-12
 ---
@@ -56,7 +56,9 @@ date: 2026-12-12
 | 12월 | 3 | 9 | 9 | 21 |
 | 합계 | 33 | 78 | 138 | 249 |
 
-표 1에서 먼저 눈에 띄는 것은 1월부터 3월까지의 빈자리다. 석 달을 합쳐 8건이고 대관은 한 건도 없다. 누리집은 까닭을 적지 않았다. 극장은 2021년 6월에 시작한 개보수를 마치고 2023년 6월에 다시 열었으므로[^2] 공사로 설명할 수 없다. 4월부터는 달마다 21건에서 33건이 오른다. 9월에 기획이 10건으로 불어난 것은 그라제 7건 때문이다.
+<p class="src">자료: 광주예술의전당 누리집 공연일정.[^1] 1월부터 3월까지 목록은 8건이고 대관이 없다.</p>
+
+4월부터 12월까지는 달마다 21건에서 33건이 오른다. 9월에 기획이 10건으로 불어난 것은 그라제 7건 때문이다.
 
 ## 값을 받은 공연과 받지 않은 공연
 
@@ -84,7 +86,7 @@ date: 2026-12-12
 
 <p class="src">자료: 광주예술의전당 누리집 공연일정, 2025년 1~12월에서 필자 계산.[^1] 최고가는 목록에 적힌 가장 비싼 등급이다. 가격이 적히지 않은 대관 4건과 값을 받지 않은 공연은 뺐다.</p>
 
-대극장의 대관 54건을 따로 보면 22건은 최고가가 10만 원 이상이고 18건은 값을 받지 않았다. 10만 원 이상인 22건을 제목으로 가르면 대중가수의 콘서트와 투어가 13건, 뮤지컬이 2건, 영화 음악 연주회가 3건이다. 나머지 4건은 클래식 연주회와 오페라, 합창 공연이고, 1건은 제목만으로 장르를 알 수 없었다. 거꾸로 대관 138건 가운데 85건(61.6%)은 값을 받지 않았거나 최고가가 1만 원 이하였다. 같은 대관이라는 구분 안에 전국 순회 콘서트와 지역 단체의 정기연주회가 함께 있다. 누리집은 출연자의 활동지를 적지 않아 두 쪽을 건수로 가르지 못했다.
+대극장의 대관 54건을 따로 보면 22건은 최고가가 10만 원 이상이고 18건은 값을 받지 않았다. 10만 원 이상인 22건을 제목으로 가르면 대중가수의 콘서트와 투어가 13건, 뮤지컬이 2건, 영화 음악 연주회가 3건이다. 나머지 4건은 클래식 연주회와 오페라, 합창 공연이고, 1건은 제목만으로 장르를 알 수 없었다. 거꾸로 대관 138건 가운데 85건(61.6%)은 값을 받지 않았거나 최고가가 1만 원 이하였다. 같은 대관이라는 구분 안에 전국 순회 콘서트와 지역 단체의 정기연주회가 함께 있다. 누리집에는 출연자의 활동지 항목이 없다.
 
 ## 2026년의 약속과 2025년의 목록
 
@@ -94,7 +96,7 @@ date: 2026-12-12
 
 ## 자료의 범위
 
-이 노트는 극장 하나의 목록이므로 광주 전체를 대표하지 않는다. 건수는 공연의 수이고 회차나 관객 수가 아니다. 객석 점유율과 대관료, 판매액은 공개 자료에서 찾지 못해 어느 쪽이 더 많은 관객을 모았는지는 알 수 없다. 앞의 연구가 쓴 공연 건수는 예술경영지원센터가 시 전체를 센 것이어서 단위가 다르므로 맞대지 않았다. 구분은 누리집의 표기를 따랐고, 대관으로 표기된 공연 중에는 광주광역시나 구청, 보훈청이 주최한 것도 있다. 가격란이 비었거나 문의처로 돌린 대관 4건은 가격 미기재로 두었다. 모든 값은 2026년 12월 12일에 읽은 목록이다.
+집계 범위는 극장 누리집의 공개 일정이고, 극장 하나의 목록이므로 광주 전체를 대표하지 않는다. 건수는 공연의 수이며 회차나 관객 수가 아니다. 앞의 연구가 쓴 공연 건수는 예술경영지원센터가 시 전체를 센 것이어서 단위가 다르다. 구분은 누리집의 표기를 따랐고, 대관으로 표기된 공연 중에는 광주광역시나 구청, 보훈청이 주최한 것도 있다. 가격란이 비었거나 문의처로 돌린 대관 4건은 가격 미기재로 두었다. 값은 2026년 12월 12일에 읽은 목록이다.
 
 ## 참고문헌
 
@@ -146,7 +148,9 @@ Of the 249 programs, rentals were 138 (55.4%), the municipal ensembles 78 (31.3%
 | Dec | 3 | 9 | 9 | 21 |
 | Total | 33 | 78 | 138 | 249 |
 
-What stands out in Table 1 is the gap from January to March. The three months total 8 programs, and none is a rental. The website gives no reason. The venue reopened in June 2023 after remodeling that began in June 2021,[^2] so the work cannot explain it. From April the list carries 21 to 33 programs a month. September's 10 planned programs come from the 7 of the GRAJE festival.
+<p class="src">Source: the schedule on the Gwangju Arts Center website.[^1] The list for January to March has 8 programs and no rentals.</p>
+
+From April to December the list carries 21 to 33 programs a month. September's 10 planned programs come from the 7 of the GRAJE festival.
 
 ## Programs that charged and programs that did not
 
@@ -174,7 +178,7 @@ Among programs that charged, the spread of top tickets differs by category (Tabl
 
 <p class="src">Source: the schedule on the Gwangju Arts Center website, January to December 2025, author's calculation.[^1] Prices in won, taken as the most expensive tier on the list. Four rentals with no price stated and all free programs are left out.</p>
 
-Looking at the 54 rentals in the main hall alone, 22 had a top ticket of 100,000 or more and 18 charged nothing. Sorted by title, the 22 are 13 concerts and tours by popular singers, 2 musicals and 3 film-music concerts. Of the remaining 4, the titles point to classical concerts, an opera and a choral show, and for 1 the title alone does not reveal the genre. At the other end, 85 of the 138 rentals (61.6%) charged nothing or had a top ticket of 10,000 won or less. Inside the one category of rental sit both national touring concerts and the regular concerts of local groups. The website does not state where a performer is based, so a count cannot separate the two.
+Looking at the 54 rentals in the main hall alone, 22 had a top ticket of 100,000 or more and 18 charged nothing. Sorted by title, the 22 are 13 concerts and tours by popular singers, 2 musicals and 3 film-music concerts. Of the remaining 4, the titles point to classical concerts, an opera and a choral show, and for 1 the title alone does not reveal the genre. At the other end, 85 of the 138 rentals (61.6%) charged nothing or had a top ticket of 10,000 won or less. Inside the one category of rental sit both national touring concerts and the regular concerts of local groups. The website has no field for where a performer is based.
 
 ## The 2026 promise and the 2025 list
 
@@ -184,7 +188,7 @@ In August the venue said that from 2026 it would become a creative theater, put 
 
 ## Scope of the data
 
-This note reads one venue's list and does not represent Gwangju as a whole. The counts are numbers of programs, not performances or audiences. Seat occupancy, rental fees and sales were not found in public sources, so the list cannot say which side drew more people. The performance counts in the study above are the Korea Arts Management Service's count of the whole city and use a different unit, so the two are not set side by side. Categories follow the website's labels, and some programs labeled as rentals were hosted by the Gwangju city government, a district office or a veterans' office. Four rentals with a blank price field or a referral to the organizer are recorded as price not stated. All values are from the list as read on 12 December 2026.
+The range is the venue's public schedule, and as one venue's list it does not represent Gwangju as a whole. The counts are numbers of programs, not performances or audiences. The performance counts in the study above come from the Korea Arts Management Service's count of the whole city and use a different unit. Categories follow the website's labels, and some programs labeled as rentals were hosted by the Gwangju city government, a district office or a veterans' office. Four rentals with a blank price field or a referral to the organizer are recorded as price not stated. Values are from the list as read on 12 December 2026.
 
 ## References
 
