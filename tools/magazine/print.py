@@ -235,7 +235,7 @@ def build_html(iss, pages):
     for si, (sk, sa) in enumerate(sections):
         if sk[0] in NODIV:  # the closing column comes after the index, just before the colophon
             tail_html += ''.join(units[j]['html'] for j, _ in sa); continue
-        mid_html += divider(si + 1, ndiv, sk, [(j, units[j]['title'], units[j]['form']) for j, _ in sa], fm.get('line_' + sk[0], ''))
+        mid_html += divider(si + 1, ndiv, sk, [(j, units[j]['title'], units[j]['form']) for j, _ in sa], fm.get('line_' + sk[0], '') or P.CAT_LINE.get(sk[0], ''))
         for j, a in sa: mid_html += units[j]['html']
         if si < len(sections) - 1 and sections[si + 1][0][0] not in NODIV:
             mid_html += f"""<section class="full L"><div class="xp"><h2>{esc(sk[0])} · 발췌</h2>{"".join(f'<div class="xi"><blockquote>{esc(units[j]["quote"])}</blockquote><p><b>{j:02d}</b>{esc(units[j]["title"])}</p></div>' for j, _ in sa)}</div></section>"""
@@ -243,7 +243,7 @@ def build_html(iss, pages):
     # ---- back matter
     figs = figure_list(arts, pages)
     back = f"""
-{divider(None, ndiv, ('색인', 'Index'), [(None, '필자·기고자', ''), (None, '도판·자료 출처', ''), (None, '그림·표 목록', ''), (None, '주제어 색인', '')], fm.get('line_색인', ''))}
+{divider(None, ndiv, ('색인', 'Index'), [(None, '필자·기고자', ''), (None, '도판·자료 출처', ''), (None, '그림·표 목록', ''), (None, '주제어 색인', '')], fm.get('line_색인', '') or P.CAT_LINE['색인'])}
 <section class="bmf L"><div class="bm"><h2><small>CONTRIBUTORS</small>필자·기고자</h2>
   {"".join(f'<p class="who">{esc(w)}</p><ul>' + "".join(f'<li><b>{j:02d}</b><span>{esc(units[j]["title"])}</span><span>{pages.get(("dob", j), "")}</span></li>' for j in range(1, len(arts) + 1) if units[j]["author"] == w) + '</ul>' for w in dict.fromkeys(u["author"] for u in units.values()))}</div></section>
 <section class="bmf"><div class="bm"><h2><small>CREDITS</small>도판·자료 출처</h2><ul class="cr">{credits()}</ul></div></section>

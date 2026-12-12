@@ -306,3 +306,14 @@ CSS += """
 .sd-list b{color:#FF3D00}
 .sd-list em{font-style:normal;font-size:7.5pt;color:#bbb}
 """
+
+# divider lines, from the brand director's section system (brand/sections.md, 12/12); issue.md `line_<분류>` overrides
+CAT_LINE = {
+    '철학': '감정, 원형 같은 오래된 개념을 오늘의 자료로 읽은 글.',
+    '문화': '공연, 음악, 창작이 만들어지고 유통되는 방식을 다룬 글.',
+    '인터넷문화': '웹에서 퍼지고 사라지는 것들을 다룬 글.',
+    '기획기사': '이 호를 위해 따로 기획한 글.',
+    '문화정책': '정부와 기관의 문화 정책을 수치로 따진 글.',
+    '지역': '전남광주를 중심으로 지역의 문화를 다룬 글.',
+    '색인': '숫자로 본 호, 용어 사전, 읽을거리, 출처.',
+}
