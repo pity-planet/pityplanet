@@ -12,6 +12,7 @@ kind: article
 topic: 철학
 category_ko: 철학
 category_en: Philosophy
+category: think
 order: 4
 author: 에디터 @yhk
 draft: true

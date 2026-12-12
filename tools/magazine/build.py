@@ -451,17 +451,29 @@ DESC_KO = '웹에서 흔들리는 것들을 길게 읽는 독립 매거진.'
 CATS = json.load(open(os.path.join(HERE, 'categories.json'), encoding='utf-8'))
 
 
+def cat_of(fm):
+    k = fm.get('category') or ''
+    for c in CATS:
+        if k == c['slug'] or k == c['ko'] or (not k and (fm.get('category_ko') == c['ko'] or fm.get('topic') == c['ko'])): return c
+    return None
+
+
+def cat_label(c):
+    """.think + gloss: the dot is the only orange, the word is ink; the gloss follows the language."""
+    return f'<span class="cl"><i>.</i>{esc(c["slug"])}</span><small>{bi(esc(c["en"]), esc(c["ko"]))}</small>'
+
+
 def rows(issue, base):
     """Issue index grouped by subject category (category_ko in front matter), each row with its form label."""
     groups = []  # [category dict or None, [(n, article)]]
     for i, a in enumerate(issue['arts'], 1):
-        ck = a['fm'].get('category_ko') or a['fm'].get('topic') or ''
+        c_ = cat_of(a['fm']); ck = c_['slug'] if c_ else (a['fm'].get('category_ko') or a['fm'].get('topic') or '')
         if groups and groups[-1][2] == ck: groups[-1][1].append((i, a))
-        else: groups.append([next((c for c in CATS if c['ko'] == ck), None), [(i, a)], ck])
+        else: groups.append([c_, [(i, a)], ck])
     out = []
     for cat, items, ck in groups:
         if cat:
-            out.append(f'<div class="cat"><h2 class="cat-h">{bi(esc(cat["en"]), esc(cat["ko"]))}</h2><p class="cat-l">{bi(esc(cat["line_en"]), esc(cat["line_ko"]))}</p></div>')
+            out.append(f'<div class="cat"><h2 class="cat-h">{cat_label(cat)}</h2><p class="cat-l">{bi(esc(cat["line_en"]), esc(cat["line_ko"]))}</p></div>')
         elif ck:
             out.append(f'<div class="cat"><h2 class="cat-h">{esc(ck)}</h2></div>')
         for i, a in items:
@@ -641,7 +653,9 @@ def page_article(issue, i, B='../../../'):
         return max(1, round((len(re.findall(r'\S', plain)) / 500) if lang == 'ko' else (len(plain.split()) / 220)))
     me, mk = _mins(a['en'], 'ko' if a['en'] == a['ko'] else 'en'), _mins(a['ko'], 'ko')
     bl.append(bi(f'{me} min read', f'읽는 시간 약 {mk}분'))
-    byline = '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
+    _c = cat_of(fm)
+    catchip = f'<p class="catchip">{cat_label(_c)}</p>' if _c else ''
+    byline = catchip + '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
     sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
     if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
     summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se), esc(sk))}</p></aside>' if sk else ''
