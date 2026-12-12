@@ -128,6 +128,12 @@ date: 2026-12-12
 
 > [질문] 5·18 관련 조문에서 폐지되는 이름과 이어야 할 가치는 어떻게 한 문서에 놓였는가?
 
+<figure class="plate" id="ph3">
+<img src="img/00-518-park.jpg" data-print="photo/issue01/print/00-518-park_print_gray.jpg" alt="5·18기념공원 입구의 둥근 보도 광장과 계단 위로 서 있는 돌기둥들" loading="lazy">
+<figcaption><b>사진 3</b> 5·18기념공원 입구. 2025년 6월.</figcaption>
+<p class="src">사진: 이강철, 2025년 6월 29일. 출처: 위키미디어 커먼즈, ‘5·18기념공원 입구.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
+</figure>
+
 사건의 이름과 도시의 이름은 서로 다르게 움직여 왔다. 1980년 5월에 일어난 일은 당시 극소수 불순분자와 폭도들의 난동, 곧 '광주사태'로 규정됐다.[^15] 제6공화국이 출범한 뒤인 1988년 4월 1일에는 민주화추진위원회가 '광주민주화운동'으로 정식 규정했고[^15] 같은 날 노태우 대통령은 이 일을 민주화를 위한 노력의 일환이라고 밝히며 보상 방안을 발표했다.[^16] 5·18특별법은 1995년 12월 19일 국회를 통과했다.[^15] 오늘의 법률 제목에는 '5·18'이라는 날짜만 있고 도시 이름이 없다. 「5·18민주유공자예우 및 단체설립에 관한 법률」과 「5·18민주화운동 관련자 보상 등에 관한 법률」이 그렇다.[^2]
 
 지명을 뺀 결정은 학계에서 평가가 갈렸다. 최영태는 2015년 논문에서 1990년대 후반 민주·진보 진영이 전국화를 이유로 명칭에서 '광주'를 뺐고 정부도 이를 따라 '5·18민주화운동'으로 바꿨다고 정리한 뒤, 이 결정이 신중하지 못했다고 평가한다. 역사적 사건에 지역명을 붙이는 관례가 있다는 점이 이유의 하나다.[^17]
@@ -368,6 +374,12 @@ The roadside in Photo 2 shows the places a name sits all at once. "Gwangju" is o
 ## V. The names of May 18 and the name of the city
 
 > [Question] How do the names being abolished and the value that must be carried on sit together in the May 18 provisions?
+
+<figure class="plate" id="ph3">
+<img src="img/00-518-park.jpg" data-print="photo/issue01/print/00-518-park_print_gray.jpg" alt="The round paved plaza at the entrance of the May 18 Memorial Park, with stone pillars beside the steps" loading="lazy">
+<figcaption><b>Photo 3</b> The entrance of the May 18 Memorial Park, June 2025.</figcaption>
+<p class="src">Photo: Lee Kang-cheol, 29 June 2025. Source: Wikimedia Commons, “5·18기념공원 입구.jpg”. CC BY-SA 4.0. The black-and-white version is shared under the same licence (CC BY-SA 4.0).</p>
+</figure>
 
 The name of the event and the name of the city have moved differently. What happened in May 1980 was defined at the time as the riot of a handful of impure elements, the "Gwangju incident".[^15] In April 1988, after the Sixth Republic began, the Democratization Promotion Committee formally defined it as the "Gwangju Democratization Movement",[^15] and the same day President Roh Tae-woo called it part of the effort for democracy and announced compensation.[^16] The May 18 special act passed the National Assembly on 19 December 1995.[^15] Today's law titles carry only the date "5·18" and no city. That is true of the Act on Honorable Treatment of May 18 Democratic Merit Persons and of the Act on Compensation for Persons Related to the May 18 Democratization Movement.[^2]
 

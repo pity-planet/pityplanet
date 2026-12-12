@@ -27,6 +27,12 @@ date: 2026-12-12
 
 > [질문] 정산 규칙은 왜 한꺼번에 바뀌었는가?
 
+<figure class="plate" id="ph1">
+<img src="img/55-spotify-app.jpg" data-print="photo/issue01/print/55-spotify-app_print_gray.jpg" alt="한 손에 든 스마트폰 화면에 스포티파이 시작 화면이 떠 있다" loading="lazy">
+<figcaption><b>사진 1</b> 스마트폰의 스포티파이 앱 시작 화면. 2016년 1월.</figcaption>
+<p class="src">사진: freestocks.org, 2016년 1월 13일. 출처: 위키미디어 커먼즈, ‘Spotify App (23745887894).jpg’. CC0.</p>
+</figure>
+
 스트리밍 서비스가 음악가에게 돈을 나누는 규칙이 2023년부터 여러 곳에서 한꺼번에 바뀌었다. 스포티파이는 2023년 11월에 새 규칙을 발표하고 2024년 4월 1일부터 적용했다. 최근 12개월 동안 재생이 1,000회에 못 미치는 곡에는 녹음 음원 수익을 주지 않는다는 조항이 그 가운데 하나다.[^1][^2] 디저는 2023년 9월에 유니버설뮤직그룹과 함께 '아티스트 중심' 모델을 내놓았다.[^3] 한국에서는 문화체육관광부(이하 문체부)가 2023년 9월에 음악저작물 사용료 징수규정* 개정안을 최종 승인했고, 이용자별로 구독료를 나누는 인별정산이 선택지로 들어갔다.[^4]
 
 [*] 음악 저작권료를 얼마나, 어떻게 걷어 나눌지 정한 규칙이다. 개정에는 문화체육관광부 승인이 필요하다.
@@ -182,6 +188,12 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 ## 1. Where a month of subscription fees goes
 
 > [Question] Why did payout rules change all at once?
+
+<figure class="plate" id="ph1">
+<img src="img/55-spotify-app.jpg" data-print="photo/issue01/print/55-spotify-app_print_gray.jpg" alt="A hand holding a smartphone that shows the Spotify start screen" loading="lazy">
+<figcaption><b>Photo 1</b> The start screen of the Spotify app on a smartphone, January 2016.</figcaption>
+<p class="src">Photo: freestocks.org, 13 January 2016. Source: Wikimedia Commons, “Spotify App (23745887894).jpg”. CC0.</p>
+</figure>
 
 The rules by which streaming services pay musicians began to change in several places at once in 2023. Spotify announced new rules in November 2023 and applied them from April 1, 2024. One of them withholds recorded-music royalties from tracks with fewer than 1,000 streams in the past 12 months.[^1][^2] In September 2023 Deezer launched an "artist-centric" model together with Universal Music Group.[^3] In Korea the Ministry of Culture, Sports and Tourism (hereafter the ministry) gave final approval in September 2023 to an amendment of the music royalty collection rules* that added per-person settlement, which divides fees user by user, as an option.[^4]
 
