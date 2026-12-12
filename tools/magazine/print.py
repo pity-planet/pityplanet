@@ -19,7 +19,7 @@ SRC = os.path.join(HERE, 'fonts-src')
 OUT = os.path.join(ROOT, 'print')
 MM = 72 / 25.4
 BLEED = 3
-TXT_W = 168  # mm, text block width
+TXT_W = 150  # mm, text block width (2-colour system: inner 22, outer 44 incl. 3 mm bleed)
 esc = B.esc
 
 
@@ -120,8 +120,8 @@ def build_html(iss, pages):
         toc.append(f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></div><ol class="tch">{rows}</ol></li>')
         short = esc(title).replace('"', '')
         css_pages += f'''
-@page a{i}:left{{margin:24mm 27mm 26mm 21mm;@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
-@page a{i}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+@page a{i}:left{{margin:30mm 22mm 34mm 44mm;@bottom-left{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
+@page a{i}:right{{margin:30mm 44mm 34mm 22mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 10pt Px;color:#FF3D00}}}}
 '''
         sect = ''
         nrom = sum(1 for c in chs if c['roman'])
@@ -201,12 +201,12 @@ CSS = r'''
 @page{size:216mm 281mm;margin:0}
 @page cover{margin:0}
 @page back{margin:0}
-@page toc:left{margin:24mm 27mm 26mm 21mm;@bottom-left{content:counter(page);font:700 8.25pt Px}}
-@page toc:right{margin:24mm 21mm 26mm 27mm;@bottom-right{content:counter(page);font:700 8.25pt Px}}
-@page opener:left{margin:24mm 27mm 26mm 21mm}
-@page opener:right{margin:24mm 21mm 26mm 27mm}
-@page colo:left{margin:24mm 27mm 26mm 21mm;@bottom-left{content:counter(page);font:700 8.25pt Px}}
-@page colo:right{margin:24mm 21mm 26mm 27mm;@bottom-right{content:counter(page);font:700 8.25pt Px}}
+@page toc:left{margin:30mm 22mm 34mm 44mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page toc:right{margin:30mm 44mm 34mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page opener:left{margin:30mm 22mm 34mm 44mm}
+@page opener:right{margin:30mm 44mm 34mm 22mm}
+@page colo:left{margin:30mm 22mm 34mm 44mm;@bottom-left{content:counter(page);font:700 10pt Px;color:#FF3D00}}
+@page colo:right{margin:30mm 44mm 34mm 22mm;@bottom-right{content:counter(page);font:700 10pt Px;color:#FF3D00}}
 /*ARTPAGES*/
 *{box-sizing:border-box}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -233,7 +233,7 @@ i{font-style:normal}
 .c-list b{flex:none;color:#000}
 
 /* ---- toc */
-.toc{page:toc;break-before:page;break-after:page;height:229mm;display:flex;flex-direction:column}
+.toc{page:toc;break-before:page;break-after:page;height:217mm;display:flex;flex-direction:column}
 .tochd{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2pt solid #000;padding-bottom:3mm}
 .tochd span{font:8.25pt Px}
 .tochd b{font:700 42pt/1 Px}
@@ -256,13 +256,13 @@ i{font-style:normal}
 
 /* ascii */
 .acap{font:7.5pt/1.5 Px;color:#000;margin:1.5mm 0 0}
-.asc{position:relative;width:168mm;overflow:hidden}
+.asc{position:relative;width:150mm;overflow:hidden}
 .asc pre{margin:0;font-family:PxM;line-height:.917;white-space:pre;color:#000}
 .asc svg{position:absolute;left:0;top:0;width:100%;height:100%}
 .asc polyline{fill:none;stroke:#000;stroke-width:1.2;vector-effect:non-scaling-stroke}
 
 /* ---- opener */
-.opener{page:opener;break-before:page;break-after:page;height:229mm;display:flex;flex-direction:column;justify-content:space-between}
+.opener{page:opener;break-before:page;break-after:page;height:217mm;display:flex;flex-direction:column;justify-content:space-between}
 .otop{display:flex;justify-content:space-between;border-bottom:2pt solid #000;padding-bottom:2.5mm;font:700 11pt Px}
 .otag{background:#000;color:#F7F3EA;padding:.8mm 3mm}
 .omid h1{font:700 33pt/1.2 Px;margin:0 0 6mm;letter-spacing:-.01em;word-break:keep-all;text-wrap:balance}
@@ -350,7 +350,7 @@ figure.pic img{display:block;margin:0 auto 3mm;max-width:100%;max-height:100mm;w
 .br b{text-align:right;font-weight:700}
 
 /* ---- colophon */
-.colo{page:colo;break-before:page;height:229mm;display:flex;flex-direction:column;justify-content:flex-end}
+.colo{page:colo;break-before:page;height:217mm;display:flex;flex-direction:column;justify-content:flex-end}
 .colo h2{font:700 24pt/1 Px;margin:0 0 6mm;border-bottom:2pt solid #000;padding-bottom:3mm}
 .colo dl{display:grid;grid-template-columns:22mm 1fr;gap:3.2mm 5mm;margin:0;font:9pt/1.7 Mj}
 .colo dt{font:700 8.25pt/1.9 Px}
@@ -363,9 +363,80 @@ figure.pic img{display:block;margin:0 auto 3mm;max-width:100%;max-height:100mm;w
 .b-logo{left:27mm;top:100mm;width:120mm}
 .b-logo img{display:block;width:100%;height:auto}
 .b-url{left:27mm;top:128mm;font:9.9pt Px}
-.back .asc{left:24mm;bottom:30mm;width:168mm}
+.back .asc{left:33mm;bottom:34mm;width:150mm}
 .back .asc pre{color:#F7F3EA}
 .back .asc polyline{stroke:#FF3D00}
+
+/* ================= 2-colour system (K + spot orange #FF3D00) =================
+   Orange is used for: chapter numerals and labels, page numbers, article numbers (opener, contents),
+   figure/table numbers, the single highlighted series in a chart, the rule above a table, pull quotes.
+   Orange is never used for: body text, references, captions' text, running heads, large flat areas
+   (except the cover), links. Tints: orange 100 / 35, black 100 / 45 / 15. */
+:root{--o:#FF3D00;--o35:#FFC2AD;--k45:#8C8C8C;--k15:#D9D9D9}
+body{font:9.2pt/1.8 Ser,Mj,serif}
+.abody p,.abody li{text-justify:inter-character}
+.abody{column-gap:10mm}
+.abody p{margin:0 0 .6em}
+/* chapter head: 16 mm of air before, orange numeral, black name, slice of the opener drawing */
+.abody h2.ch{margin:16mm 0 8mm;border-top:0;padding-top:0;gap:0 6mm;align-items:flex-end}
+.abody h2.ch:first-child{margin-top:4mm}
+.ch .cl{color:var(--o);font:700 7.5pt/1 Px;letter-spacing:.08em;padding:0 0 3mm;border-bottom:.5pt solid #000}
+.ch .num{background:none;color:var(--o);width:auto;min-width:22mm;height:auto;justify-content:flex-start;margin:5mm 0 0;font:700 64pt/.8 Px}
+.ch .cht{font:700 21pt/1.25 Px;padding:0 0 1mm}
+.ch .cha{margin-top:5mm;border-top:0;border-bottom:.5pt solid #000;padding:0 0 2mm}
+.ch .cha pre{color:#000}
+.ch.plain .cl{color:#000}
+.abody h3{font:700 10pt/1.5 Px;border-top:.5pt solid #000;padding-top:2mm;margin:1.8em 0 .6em}
+/* body quotes are the author's questions: orange bar, larger serif */
+.abody blockquote{border-left:2pt solid var(--o);padding:.1em 0 .1em 4mm;margin:1.2em 0;font:10.6pt/1.7 Mj}
+/* opener: wide air on top, drawing, title */
+.opener{justify-content:flex-start}
+.otop{border-bottom:0;padding-bottom:0;margin-bottom:22mm;font:700 9pt Px}
+.olab{color:var(--o)}
+.otag{background:none;color:#000;padding:0;border-bottom:.5pt solid #000}
+.opener .asc{margin-bottom:2mm}
+.acap{font:6.8pt/1.55 Px;color:#000;margin:2mm 0 12mm;max-width:110mm}
+.omid h1{font:700 36pt/1.18 Px;margin:0 0 5mm}
+.odek{font:12pt/1.7 Mj;margin:0 0 6mm;max-width:120mm}
+.oby{font:7.8pt Px;margin:0 0 8mm}
+.opull{color:var(--o);font:700 14pt/1.5 Px;padding:0;margin:0 0 4mm;max-width:120mm}
+.ocap{font:7pt/1.5 Px;margin:0 0 8mm}
+.osum{border-top:.5pt solid #000;border-bottom:0;grid-template-columns:24mm 1fr;padding:4mm 0 0;margin-top:auto}
+.slab{font:700 8pt Px;color:var(--o)}
+.osum p{font:9.4pt/1.8 Mj}
+.opener .tg{display:none}
+/* contents */
+.tochd{border-bottom:0}
+.tochd b{font:700 54pt/1 Px}
+.tocth{color:#000;margin:3mm 0 16mm}
+.tn,.tp{color:var(--o)}
+.toc li.ta1{border-top:.5pt solid #000;padding:5mm 0 5mm}
+.toc li.ta1:last-child{border-bottom:0}
+.cn{color:var(--o)}
+/* tables: orange rule on top, hairlines inside */
+.tcap b,figure.chart figcaption b{color:var(--o)}
+.tcap{font:700 8pt/1.5 Px}
+.tw th{border-top:1.6pt solid var(--o);border-bottom:.5pt solid #000;font:700 7.5pt/1.4 Px}
+.tw td{border-bottom:.25pt solid var(--k45)}
+.tw tr:last-child td{border-bottom:.8pt solid #000}
+/* charts in two colours */
+figure.chart{border-top:1.6pt solid var(--o);border-bottom:.5pt solid #000;padding:2.6mm 0 3mm;margin:1.4em 0}
+figure.chart figcaption{font:700 8pt/1.5 Px}
+.stk{border:0;gap:.6mm;height:7mm}
+.c1{background:var(--o)!important}
+.c2{background:var(--o35)!important}
+.c3{background:#000!important}
+.c4{background:var(--k15)!important;box-shadow:none!important}
+.lg i{border:0}
+.br .bt{border-left:.5pt solid #000;border-bottom:0}
+.br .bt i{background:#000!important;outline:0}
+.br.hi .bt i{background:var(--o)!important}
+.br b{font-weight:700}
+.br.hi b{color:var(--o)}
+figure.chart .src{font:6.6pt/1.55 Px;color:#000}
+/* colophon */
+.colo h2{border-bottom:.5pt solid #000;font:700 30pt/1 Px}
+.colo dt{color:var(--o)}
 '''
 
 
@@ -466,8 +537,8 @@ def finish(pdf_in, pdf_out, screen_out, title, body_pages=(), logo_pdf=None):
         for pn in body_pages:
             pg = w.pages[pn - 1]
             lg = PdfReader(logo_pdf).pages[0]
-            x = (21 if pn % 2 == 0 else 27) * MM
-            y = float(pg.mediabox.top) - 21 * MM
+            x = (44 if pn % 2 == 0 else 22) * MM  # left edge of the text block (2-colour system margins)
+            y = float(pg.mediabox.top) - 24 * MM
             pg.merge_transformed_page(lg, Transformation().translate(x, y))
     d = BLEED * MM
     for pg in w.pages:
