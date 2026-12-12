@@ -93,7 +93,7 @@ date: 2026-12-12
 
 큐레이션은 넘치는 작품 가운데 무엇을 보여 줄지 골라 내놓는 일이다. 방송 제작자나 평론가, 재단의 담당자가 하던 일을 지금은 추천 알고리즘이 맡는 경우가 많다. 두 연구는 이 이동을 다룬다.
 
-니보르그와 포엘은 문화 생산의 플랫폼화를 시장 구조, 거버넌스*, 인프라의 세 측면에서 분석한다.[^14] 이들은 문화 생산이 소수의 강력한 플랫폼에 점점 의존하게 되는 현상을 플랫폼 의존이라 부르고, 플랫폼에서 유통되는 문화 상품이 모듈화되고 이용자 데이터에 따라 끊임없이 수정되는 성질을 우발성(contingency)이라 부른다. 플랫폼의 큐레이션과 가격 정책이 갑자기 바뀌면 제작자는 이에 맞춰야 하고, 그 결과 제작자의 자율성과 경제적 지속 가능성이 흔들린다고 주장한다.
+캐나다 토론토대학의 니보르그와 네덜란드 암스테르담대학의 포엘은 문화 생산의 플랫폼화를 시장 구조, 거버넌스*, 인프라의 세 측면에서 분석한다.[^14] 이들은 문화 생산이 소수의 강력한 플랫폼에 점점 의존하게 되는 현상을 플랫폼 의존이라 부르고, 플랫폼에서 유통되는 문화 상품이 모듈화되고 이용자 데이터에 따라 끊임없이 수정되는 성질을 우발성(contingency)이라 부른다. 플랫폼의 큐레이션과 가격 정책이 갑자기 바뀌면 제작자는 이에 맞춰야 하고, 그 결과 제작자의 자율성과 경제적 지속 가능성이 흔들린다고 주장한다.
 
 [*] 플랫폼이 이용자와 제작자에게 적용하는 규칙을 정하고 집행하는 방식을 뜻한다.
 
@@ -101,7 +101,7 @@ date: 2026-12-12
 
 [*] 프랑스의 사회학자다.
 
-보니니와 간디니는 스포티파이 플레이리스트의 운영을 민속지적 연구로 좇아, 방송 편성자와 기자가 하던 문지기 구실이 사람 편집자와 알고리즘이 섞인 플랫폼으로 옮겨 갔다고 본다. 이들은 이를 편집과 알고리즘이 함께 청취의 의제를 정하는 힘이라 보고 '알고토리얼 권력'이라 불렀다.[^20] 프레이는 판도라와 스포티파이가 청취자를 보는 방식이 광고주가 요구하는 소비자 범주에 크게 좌우된다고 분석했다.[^21]
+보니니와 간디니는 스포티파이 플레이리스트의 운영을 현장에서 오래 지켜보며 기록하는 민속지적 연구로 좇아, 방송 편성자와 기자가 하던 문지기 구실이 사람 편집자와 알고리즘이 섞인 플랫폼으로 옮겨 갔다고 본다. 이들은 이를 편집과 알고리즘이 함께 청취의 의제를 정하는 힘이라 보고 '알고토리얼 권력'이라 불렀다.[^20] 프레이는 판도라와 스포티파이가 청취자를 보는 방식이 광고주가 요구하는 소비자 범주에 크게 좌우된다고 분석했다.[^21]
 
 이 연구들은 온스테이지의 종료를 읽는 틀이 된다. 온스테이지에서는 한 기관의 사람이 팀을 골랐지만 지금의 발견 경로에서는 플랫폼이 데이터로 팀을 고르며, 이 이동이 인디 음악에 무엇을 뜻하는지는 뒤에서 따진다.
 
@@ -181,7 +181,7 @@ date: 2026-12-12
 
 라이브 클럽은 술과 음식을 팔면서 무대에서 밴드가 공연하는 소규모 공연장으로, 홍대에 가장 많이 모여 있다. 대부분 식품위생법상 일반음식점으로 영업한다. 1999년 식품위생법령 개정으로 일반음식점에서 가수와 연주자의 공연이 가능해졌다.[^1] 일반음식점에서는 손님이 춤을 출 수 없다. 춤이 가능한 업종은 유흥주점과 공연장이다. (홍대 라이브 클럽에서 관객이 대체로 고개만 끄덕이는 데에는 예의 말고 법도 한몫한다.) 유흥주점은 매출의 13%에 해당하는 추가 세금이 붙고 청소년이 출입할 수 없다. 공연장으로 등록하려면 연 90일 이상 또는 30일 연속 공연해야 한다.[^26] 마포구는 2015년 안전시설 등 기준을 갖춘 일반음식점에서 객석 내 춤을 허용하는 조례를 만들었다.[^3]
 
-이 구조를 다룬 학위논문이 나와 있다. 이재복의 연구는 라이브 클럽이 법적으로는 음식점으로 등록되어 운영되는 괴리를 사회학적 제도주의와 규제정책의 눈으로 분석했다. 질적 사례연구로 문헌과 관계자 인터뷰를 모았고, 공연법과 식품위생법 사이의 상위 규범 불일치가 라이브 클럽에 이중의 압력을 주며 지방정부와 현장 행위자의 대응이 그 괴리를 굳힌다고 보았다. 제도와 현실의 괴리가 한 업소의 영업 전략을 넘어 구조가 되었고, 비공식 관행에 기댄 이 구조는 위기에 현장을 불안하게 만든다는 지적이다.[^27]
+이 구조를 다룬 학위논문이 나와 있다. 이재복의 연구는 라이브 클럽이 법적으로는 음식점으로 등록되어 운영되는 괴리를 제도가 사람과 조직의 행동을 정한다고 보는 사회학적 제도주의와 규제정책의 눈으로 분석했다. 질적 사례연구로 문헌과 관계자 인터뷰를 모았고, 공연법과 식품위생법 사이의 상위 규범 불일치가 라이브 클럽에 이중의 압력을 주며 지방정부와 현장 행위자의 대응이 그 괴리를 굳힌다고 보았다. 제도와 현실의 괴리가 한 업소의 영업 전략을 넘어 구조가 되었고, 비공식 관행에 기댄 이 구조는 위기에 현장을 불안하게 만든다는 지적이다.[^27]
 
 2026년 하반기에 이 구조의 문제가 한꺼번에 드러났다. 표 2는 공개된 일지를 정리한 것이다.
 
@@ -192,7 +192,7 @@ date: 2026-12-12
 | 8월 | 부산 오방가르드가 관객의 춤을 허용했다는 이유로 2개월 영업정지 | [^2] |
 | 9월 9일 | 소규모음악공연장 정의와 관객 기립 허용 조항을 담은 공연법 개정안 발의 | [^4] |
 | 11월 2일 | 국무조정실 규제합리화위원회 현장 간담회 | [^1] |
-| 11월 13일 | 홍대 라이브클럽데이 익스텐디드 기간에 마포구 현장 점검 | [^28] |
+| 11월 13일 | 홍대 라이브클럽데이(홍대 클럽 여럿이 함께 여는 공연 행사) 익스텐디드 기간에 마포구 현장 점검 | [^28] |
 | 11월 19일 | 문체부 장관의 부산 현장 간담회, 라이브 클럽 기준 마련과 협의체 구성 방침 | [^2] |
 | 11월 23일 | 라이브클럽협동조합 소속 클럽 등의 공동 입장문과 마포구청장 면담 요청 | [^1] |
 | 12월 2일 | 마포구가 문체부에 6개 항목 질의 | [^3] |
@@ -653,17 +653,17 @@ In the survey, live performance accounted for 49% of a professional musician's a
 
 Curation is the work of choosing which of an overwhelming number of works to put in front of people. Broadcast producers, critics and foundation staff used to do it; now recommendation algorithms often do. Both studies deal with this shift.
 
-Nieborg and Poell analyze the platformization of cultural production in terms of market structure, governance and infrastructure.[^14] They call the growing dependence of cultural production on a few powerful platforms platform dependence, and the quality of cultural goods that are modular and continually revised according to user data contingency. When a platform suddenly changes its curation or pricing, producers must adapt, and their autonomy and economic sustainability are shaken.
+Nieborg of the University of Toronto and Poell of the University of Amsterdam analyze the platformization of cultural production in terms of market structure, governance and infrastructure.[^14] They call the growing dependence of cultural production on a few powerful platforms platform dependence, and the quality of cultural goods that are modular and continually revised according to user data contingency. When a platform suddenly changes its curation or pricing, producers must adapt, and their autonomy and economic sustainability are shaken.
 
-Morris argues that music recommendation algorithms change how cultural mediation works.[^15] He extends Bourdieu's cultural intermediary to algorithmic tools and the companies that run them, calls these infomediaries, and discusses the computational power to read taste through data mining and to build audiences.
+Morris argues that music recommendation algorithms change how cultural mediation works.[^15] He extends the cultural intermediary, a term the French sociologist Bourdieu used for occupations that spread tastes, to algorithmic tools and the companies that run them, calls these infomediaries, and discusses the computational power to read taste through data mining and to build audiences.
 
-Bonini and Gandini followed the running of Spotify playlists ethnographically and conclude that the gatekeeping once done by radio programmers and journalists has moved to platforms that mix human editors with algorithms, a force they call "algo-torial power" because editing and algorithms together set the listening agenda.[^20] Prey analyzes how Pandora and Spotify see the listener and finds that this vision is strongly shaped by the consumer categories advertisers demand.[^21]
+Bonini and Gandini followed the running of Spotify playlists ethnographically, that is, through long observation in the field, and conclude that the gatekeeping once done by radio programmers and journalists has moved to platforms that mix human editors with algorithms, a force they call "algo-torial power" because editing and algorithms together set the listening agenda.[^20] Prey analyzes how Pandora and Spotify see the listener and finds that this vision is strongly shaped by the consumer categories advertisers demand.[^21]
 
 These studies serve as a frame for reading Onstage's closure. At Onstage, people in one institution chose the acts. In today's discovery routes, platforms choose by data. What this shift means for indie music is weighed later.
 
 ### 3. Korean indie scene studies
 
-Korean research has accumulated around the Hongdae scene. Lee analyzed Hongdae club culture through participant observation and pointed out the limits of Birmingham-school subculture theory in the Korean context, concluding that Hongdae indie culture shows neither clear class resistance nor a single identity.[^16] Yang used the Hongdae scene to study why musicians choose where to be active.[^17] Kim ran a network analysis of text about Hongdae and indie music accumulated on portals from January 2020 to January 2022 and concluded that after the pandemic Hongdae performance became a hybrid moving between physical and digital space.[^18] That study also showed that digital platforms run by public institutions, broadcasters and companies were in use. It relies on web text, however, and did not survey the scene directly.
+Korean research has accumulated around the Hongdae scene. Lee analyzed Hongdae club culture through participant observation and pointed out the limits of Birmingham-school subculture theory, the research tradition on youth subcultures that came out of the University of Birmingham in England, in the Korean context, concluding that Hongdae indie culture shows neither clear class resistance nor a single identity.[^16] Yang used the Hongdae scene to study why musicians choose where to be active.[^17] Kim ran a network analysis of text about Hongdae and indie music accumulated on portals from January 2020 to January 2022 and concluded that after the pandemic Hongdae performance became a hybrid moving between physical and digital space.[^18] That study also showed that digital platforms run by public institutions, broadcasters and companies were in use. It relies on web text, however, and did not survey the scene directly.
 
 There is also work on platform support and video. A study of Naver's Musician League, based on literature review and interviews, sees support such as music sharing, an open market and help with album production and distribution as having led indie musicians into new fields.[^22] You opened a one-take live channel on YouTube, filmed ten indie musicians and interviewed participants, and judged YouTube among the most influential and cost-efficient promotion media, naming subscriber growth and links to offline shows as tasks.[^23] Both studies saw the effect of support and video through cases and participant evaluation and did not measure whether it returns as audience; the latter notes that few participants limit generalization.
 
@@ -735,7 +735,7 @@ The amended Performance Act passed the National Assembly on January 29, 2026 and
 
 A live club is a small venue that sells drinks and food while a band plays on a stage; most are in Hongdae. Most operate as general restaurants under the Food Sanitation Act. A 1999 revision of the Act's enforcement decree made performances by singers and players possible in general restaurants.[^1] Guests may not dance in a general restaurant. The business types in which dancing is allowed are entertainment bars and performance venues. Entertainment bars carry an additional tax of 13% of sales and cannot admit minors. To register as a performance venue a place must stage shows on at least 90 days a year or 30 consecutive days.[^26] In 2015 Mapo District made an ordinance allowing dancing in the seating area of general restaurants that meet safety facility standards.[^3]
 
-A dissertation on this structure exists. Lee Jae-bok's study analyzes the gap in which live clubs are legally registered and run as restaurants, through sociological institutionalism and regulatory policy. Using a qualitative case study with documents and interviews from the people involved, it finds that the mismatch between the Performance Act and the Food Sanitation Act puts dual pressure on live clubs and that the responses of local governments and field actors fix the gap in place. The gap between institution and reality has become structural rather than a matter of one venue's strategy, and the study warns that a structure resting on informal practice leaves the field unstable in a crisis.[^27]
+A dissertation on this structure exists. Lee Jae-bok's study analyzes the gap in which live clubs are legally registered and run as restaurants, through sociological institutionalism, the view that institutions shape how people and organizations act, and regulatory policy. Using a qualitative case study with documents and interviews from the people involved, it finds that the mismatch between the Performance Act and the Food Sanitation Act puts dual pressure on live clubs and that the responses of local governments and field actors fix the gap in place. The gap between institution and reality has become structural rather than a matter of one venue's strategy, and the study warns that a structure resting on informal practice leaves the field unstable in a crisis.[^27]
 
 In the second half of 2026 this structure blew up. Table 2 sets out the public record.
 
@@ -746,7 +746,7 @@ In the second half of 2026 this structure blew up. Table 2 sets out the public r
 | August | Busan's Obangarde suspended for two months for allowing audience dancing | [^2] |
 | September 9 | Performance Act amendment introduced, defining small music venues and allowing standing | [^4] |
 | November 2 | Field meeting of the Regulatory Rationalization Committee, Office for Government Policy Coordination | [^1] |
-| November 13 | Mapo District on-site inspection during the Hongdae Live Club Day extended period | [^28] |
+| November 13 | Mapo District on-site inspection during the Hongdae Live Club Day (a show several Hongdae clubs run together) extended period | [^28] |
 | November 19 | Minister's meeting in Busan; policy to set live club standards and form a council | [^2] |
 | November 23 | Joint statement by clubs including members of the Live Club Cooperative; request to meet the district head | [^1] |
 | December 2 | Mapo District sends six questions to the ministry | [^3] |
