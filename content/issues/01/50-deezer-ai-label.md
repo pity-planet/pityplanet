@@ -46,6 +46,8 @@ date: 2026-12-12
 
 ## 서비스마다 다른 '없음'
 
+서비스마다 방식이 갈리는 까닭은 곡이 어떻게 만들어졌는지 아는 정보가 누구 손에 있느냐로 풀어 볼 수 있다. 서비스는 완성된 음원 파일을 받을 뿐 제작 과정을 보지 못하고, 그 과정을 아는 쪽은 아티스트와 음반사, 유통사다. 스포티파이는 자신이 음악을 만들거나 소유하지 않는다고 밝혔고,[^7] 이 정보를 유통사가 업계 공통 형식으로 올리게 하는 길을 골랐다. 애플뮤직도 같은 공급 경로에 표시를 맡겼다. 유튜브는 영상을 올리는 사람에게 직접 묻고, 디저는 정보가 오지 않는 곡이 많다는 전제에서 음원 자체를 분석했으며, 밴드캠프는 신고와 삭제 권한으로 허용 여부를 정했다. 신고에 기대는 방식은 모으는 비용이 낮은 대신 신고가 빠지면 비어 있고, 탐지에 기대는 방식은 올라온 곡을 빠짐없이 훑을 수 있는 대신 탐지기가 아는 범위로 한정된다. 아래 문단들의 '없음'이 서로 다른 뜻이 되는 것은 이 차이에서 나온다.
+
 스포티파이는 다른 길을 갔다. 2025년 9월 25일 스포티파이는 음반사와 유통사, 서비스가 곡 정보를 주고받는 공통 형식인 DDEX(Digital Data Exchange)에 AI 사용 공개 항목을 넣는 표준을 지원하겠다고 발표했다. 같은 발표에서 음성 복제 등 허락 없는 모방을 금지하고 스팸 필터를 내놓겠다고도 했다.[^7] 2026년 4월 16일에는 베타로 곡 크레딧에 AI 표기를 띄우기 시작했다. 공개는 아티스트가 음반사나 유통사에 요청해 선택하고, 표기는 가사·보컬·연주·제작처럼 역할별로 붙는다. 스포티파이가 직접 밝혔듯 AI 크레딧이 없다고 AI를 쓰지 않았다는 뜻은 아니다.[^8]
 
 <aside class="term"><b>DDEX (Digital Data Exchange)</b> 음반사와 유통사, 스트리밍 서비스가 곡 정보를 주고받을 때 쓰는 업계 공통 형식. 곡 제목과 참여자, 저작권 정보가 이 형식의 파일로 서비스에 전달된다. AI 사용 항목을 이 형식에 넣으면 유통사가 올린 정보가 곧바로 서비스의 크레딧 화면에 나타날 수 있다.</aside>
@@ -84,7 +86,7 @@ date: 2026-12-12
 
 학습 자료로 쓰인 음악에 대한 동의 여부도 표시로는 알 수 없다. 같은 입소스 조사에서 65%가 저작권이 있는 음악을 AI 학습에 쓰면 안 된다고 답했고 69%는 AI 곡의 수익 배분이 사람의 곡보다 낮아야 한다고 답했다.[^16] 완전 AI라는 표시는 곡이 누구의 음악으로 학습했는지와 그 음악가가 동의했는지를 알리지 않는다.
 
-한국에서는 표시를 둘러싼 질문이 아직 앞 단계에 있다. 2026년 10월 보도에 따르면 멜론과 플로, 벅스는 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2]
+한국에서는 표시를 둘러싼 질문이 아직 앞 단계에 있다. 2026년 10월 보도에 따르면 멜론과 플로, 벅스는 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2] 어디까지를 AI 곡으로 볼지 정해지지 않으면 표시를 붙일 대상이 정해지지 않고, AI가 얼마나 관여한 곡까지 저작물로 등록하고 정산할지 정해지지 않으면 표시가 권리와 수익에 미칠 영향도 가늠할 수 없기 때문이다. 협회의 등록 방침이 22일 만에 뒤집힌 것도 같은 기준의 부재에서 나온 일로 읽을 수 있다.
 
 유럽연합 AI법은 표시를 법으로 요구한다. 제50조는 음성·이미지·영상·글을 만드는 AI 시스템의 제공자가 결과물에 기계가 읽을 수 있는 표시를 해서 인공적으로 만들어졌음을 탐지할 수 있게 하라고 요구하고, 딥페이크를 만드는 이용자에게는 그 사실의 공개를 요구한다. 분명히 예술적이거나 창작적인 작품이면 공개 의무가 작품의 감상을 해치지 않는 적절한 방식으로 존재를 알리는 데 그친다.[^19] 표시의 책임은 생성 도구를 만든 쪽에 있고 재생 서비스에는 없다. 서비스가 나중에 탐지기로 잡아내는 지금의 방식과는 출발점이 다르고, 생성 단계에 넣는 워터마크도 완전하지 않다고 앞서 본 논문은 적었다.[^6]
 
@@ -149,6 +151,8 @@ The model in that paper is a research model, and nothing shows it is the same as
 
 ## The same "nothing" means different things
 
+The differences between services can be traced to who holds the information about how a track was made. A service receives a finished audio file and does not see the process, which is known to the artist, the label and the distributor. Spotify has said that it does not create or own music,[^7] and it chose to have distributors pass this information along in the industry's common format. Apple Music likewise left the labeling to the same supply route. YouTube asks the uploader directly, Deezer analyzes the audio itself on the premise that many tracks arrive without such information, and Bandcamp settled what is allowed through reports and the right to remove. Methods that rely on reports are cheap to gather but empty wherever a report is missing, and methods that rely on detection can sweep every upload but are limited to what the detector knows. The paragraphs below show how this difference turns the same "nothing" into different meanings.
+
 Spotify went another way. On September 25, 2025, it said it would support a standard in DDEX, the common format in which labels, distributors and services exchange track information, for disclosing AI use. The same announcement banned unauthorized voice imitation and promised a spam filter.[^7] On April 16, 2026, it began showing AI notes in song credits as a beta. The artist chooses to disclose by asking a label or distributor, and the notes attach to roles such as lyrics, vocals, instruments and production. As Spotify itself says, the absence of an AI credit does not mean AI was not used.[^8]
 
 <aside class="term"><b>DDEX (Digital Data Exchange)</b> A common format that the music industry uses when labels, distributors and streaming services exchange track information. Titles, contributors and rights data reach the service as files in this format. If an AI-use field is part of it, what a distributor uploads can appear straight away on the service's credits screen.</aside>
@@ -187,7 +191,7 @@ A label does not settle whether a track is good. What Deezer judges is how it wa
 
 Whether musicians consented to the use of their music as training material cannot be told from a label either. In the same Ipsos survey 65% said copyrighted music should not be used to train AI, and 69% said payouts for AI tracks should be lower than for human ones.[^16] "Fully AI" does not say whose music the system learned from or whether those musicians agreed.
 
-In Korea the questions around labels are still at an earlier stage. According to an October 2026 report, Melon, Flo and Bugs have not introduced AI labels, and the industry gives unclear classification criteria and an unclear scope of copyright recognition as reasons. Applications to the Korea Music Copyright Association to register generative-AI songs rose from 133 in 2025 to 759 through September 2026. In August the association allowed trust registration of the human-made parts of AI works and withdrew the policy after 22 days.[^2]
+In Korea the questions around labels are still at an earlier stage. According to an October 2026 report, Melon, Flo and Bugs have not introduced AI labels, and the industry gives unclear classification criteria and an unclear scope of copyright recognition as reasons. Applications to the Korea Music Copyright Association to register generative-AI songs rose from 133 in 2025 to 759 through September 2026. In August the association allowed trust registration of the human-made parts of AI works and withdrew the policy after 22 days.[^2] Until it is settled how far a song counts as AI, there is nothing fixed to attach a label to, and until it is settled how much AI involvement a work can have and still be registered and paid, nobody can say what a label would do to rights and income. The reversal of the registration policy after 22 days reads as coming from the same missing standard.
 
 The EU AI Act makes labeling a legal requirement. Article 50 requires providers of AI systems that generate audio, images, video or text to mark outputs in a machine-readable way so that they can be detected as artificially generated, and requires those who make deepfakes to disclose it. For an evidently artistic or creative work, the duty is limited to disclosing the existence of such content in a manner that does not hamper enjoyment of the work.[^19] The responsibility for marking lies with the makers of generation tools and not with the playback service. That differs from the present practice of services catching tracks afterward with a detector, and the paper discussed above wrote that watermarks inserted at generation are not flawless either.[^6]
 
