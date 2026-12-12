@@ -436,9 +436,9 @@ draft: true
 
 ## Ⅹ. 결론과 한계
 
-문체부 2027년 예산 9조 6,307억 원은 22.6% 늘었고 비중으로는 1.17%다. 윤석열 정부 3년의 1.05~1.06%보다는 높고 문재인 정부 5년의 평균 1.24%에는 못 미치며 박근혜 정부 말기의 1.42%와는 거리가 멀다. 증가분의 36.6%는 집행률 27~39%의 청년문화예술패스이고, 콘텐츠 증가분의 72.3%는 펀드 출자다. 보수 정부의 비용은 자율(블랙리스트 9,273), 배분(콘텐츠 11.2%, 문화예술 4.6% 감소), 전달(학교예술강사 77.3% 감소)에서 확인된다. 현 정부는 규모를 키웠지만 한예위의 재원 구조와 지역 매칭 조건은 확인된 자료에서 달라지지 않았다.
+문체부 2027년 예산 9조 6,307억 원은 22.6% 늘었고 비중으로는 1.17%다. 윤석열 정부 3년의 1.05~1.06%보다는 높고 문재인 정부 5년의 평균 1.24%에는 못 미치며 박근혜 정부 말기의 1.42%와는 거리가 멀다. 증가분의 36.6%는 집행률 24.9~39.0%의 청년문화예술패스이고, 콘텐츠 증가분의 72.3%는 펀드 출자다. 보수 정부의 비용은 자율(블랙리스트 9,273), 배분(콘텐츠 11.2%, 문화예술 4.6% 감소), 전달(학교예술강사 77.3% 감소)에서 확인된다. 현 정부는 규모를 키웠지만 한예위의 재원 구조와 지역 매칭 조건은 확인된 자료에서 달라지지 않았다.
 
-정부별 계획 비교에서는 문화진흥, 지역문화진흥, 콘텐츠산업, 공예문화산업 기본계획이 법정 주기에서 1년에서 7년씩 비었다. 이 공백은 정부를 가리지 않았고, 예산이 계획과 어긋난 사례는 모두 윤석열 정부 시기에서 확인된다.
+정부별 계획 비교에서는 문화진흥, 지역문화진흥, 콘텐츠산업, 공예문화산업 기본계획이 법정 주기에서 1년에서 7년씩 비었다. 이 공백은 정부를 가리지 않았고, 예산이 계획과 어긋난 사례는 아시아문화중심도시 계획을 빼면 모두 윤석열 정부 시기에서 확인된다.
 
 한계는 다음과 같다. 규모 비교는 문체부 소관 총지출 기준이어서 국가유산을 포함한 재정 분야 통계와 값이 다르고, 2011년 값은 표에 넣지 않았다. 기관별 연속 예산은 문예기금과 학교예술강사 사업, 예술활동증명으로 한정했고, 한국콘텐츠진흥원과 예술경영지원센터, 지역문화재단의 개별 시계열은 다루지 않았다. 기관장 인사 문제도 범위 밖이다. 계획의 수립 이력은 문체부 보도자료와 법령 조문에 근거하고, 미술진흥과 국악진흥 기본계획의 확정 여부는 2026년 3월까지의 문체부 보도자료 목록에 근거한다. 분석 대상은 예산과 집행 지표이고, 관람이나 예술인 소득의 변화는 정책의 효과로 추정하지 않는다. 2027년 수치는 확정 예산이지 집행 결과가 아니고, 청년문화예술패스의 2026년 집행률은 8월 말 기준이다. 예술활동증명 승인률의 하락 원인은 공개 자료에 없어 단정하지 않는다.
 
@@ -920,9 +920,9 @@ Sixth, the regions. Gwangju's national subsidies fell 59% in three years and 76.
 
 ## X. Conclusion and limits
 
-The MCST budget of 9.6307 trillion won for 2027 rises 22.6% and is 1.17% of spending. That is above the 1.05–1.06% of the Yoon years, below the Moon average of 1.24% and well short of the 1.42% at the end of the Park government. Of the increase, 36.6% is the Youth Culture Pass, whose execution rate has been 27–39%, and 72.3% of the rise in content is fund contributions. The cost of the conservative governments shows in autonomy (9,273 blacklist cases), allocation (content up 11.2% while arts fell 4.6%) and delivery (school arts instruction down 77.3%). The current government has enlarged the budget, but in the sources reviewed its funding structure for ARKO and its local-matching condition have not changed.
+The MCST budget of 9.6307 trillion won for 2027 rises 22.6% and is 1.17% of spending. That is above the 1.05–1.06% of the Yoon years, below the Moon average of 1.24% and well short of the 1.42% at the end of the Park government. Of the increase, 36.6% is the Youth Culture Pass, whose execution rate has been 24.9–39.0%, and 72.3% of the rise in content is fund contributions. The cost of the conservative governments shows in autonomy (9,273 blacklist cases), allocation (content up 11.2% while arts fell 4.6%) and delivery (school arts instruction down 77.3%). The current government has enlarged the budget, but in the sources reviewed its funding structure for ARKO and its local-matching condition have not changed.
 
-Among the plans compared, the culture promotion, regional culture, content industry and crafts industry plans each lapsed for one to seven years against their statutory cycles. The gaps did not respect governments, and every case of a budget diverging from its plan falls in the Yoon period.
+Among the plans compared, the culture promotion, regional culture, content industry and crafts industry plans each lapsed for one to seven years against their statutory cycles. The gaps did not respect governments, and every case of a budget diverging from its plan, except the Asian Culture Hub plan, falls in the Yoon period.
 
 The limits are these. Scale is compared on MCST total expenditure, which differs from government statistics for the culture, sports and tourism field including heritage, and the 2011 value is not in the table. Continuous institutional budgets are limited to the arts fund, school arts instruction and arts activity certification, and series for the content agency, the Korea Arts Management Service and the regional culture foundations are not covered. Appointments of agency heads are outside scope. The adoption histories of plans rest on MCST releases and statutes, and whether the Art Promotion Plan and the Gugak Promotion Plan were approved rests on the list of MCST releases through March 2026. The object of analysis is budget and execution indicators, and changes in attendance or artists' income are not inferred as effects of policy. The 2027 figures are settled budgets and not execution results, and the 2026 execution rate of the Pass is as of the end of August. The cause of the fall in the approval rate is not in public data and is not asserted.
 
