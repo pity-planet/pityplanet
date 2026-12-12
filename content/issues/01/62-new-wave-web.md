@@ -26,7 +26,7 @@ date: 2026-12-12
 
 네오시티즈(Neocities)는 누구나 무료로 자기 웹사이트를 열 수 있게 해 주는 호스팅 서비스다. 운영자 카일(Kyle)은 서비스를 연 지 일주일쯤 된 2013년 5월 28일에 사이트가 이미 1,600곳 넘게 만들어졌다고 적었고, 계정마다 10MB를 주고 있었다.[^1] 2015년 4월에는 약 4만 3,500곳이었고,[^2] 2026년 1월에 네오시티즈가 밝힌 수는 150만 곳을 넘는다.[^3] 13년 만에 1,600곳에서 150만 곳으로 늘었다.
 
-이 숫자는 개설된 사이트의 수여서 얼마나 읽히는지, 얼마나 오래 갱신되는지는 말해 주지 않는다. 다만 2015년에 4만 곳대이던 서비스가 지금은 150만 곳을 넘는다는 방향은 분명하다. 이 글은 그 방향을 만든 사람과 도구, 이유를 차례로 보고, 마지막에 이 흐름이 어디서 막히는지를 따진다.
+이 숫자는 개설된 사이트의 수여서 사이트가 얼마나 읽히는지, 얼마나 오래 갱신되는지는 알 수 없다. 다만 2015년에 4만 곳대이던 서비스가 지금은 150만 곳을 넘는다는 방향은 분명하다. 이 글은 그 방향을 만든 사람과 도구, 이유를 차례로 보고, 마지막에 이 흐름이 어디서 막히는지를 따진다.
 
 ## 지오시티즈 이후
 
@@ -125,7 +125,7 @@ date: 2026-12-12
 
 Neocities is a hosting service that lets anyone open a website for free. On 28 May 2013, about a week after launch, its operator Kyle wrote that more than 1,600 sites had already been made, and each account was given 10 MB.[^1] In April 2015 there were about 43,500,[^2] and in January 2026 Neocities stated a figure of more than 1.5 million.[^3] In thirteen years it went from 1,600 sites to 1.5 million.
 
-The figure counts sites that were opened. It does not say how many are read or how long they stay updated. What it does show is a direction: a service with tens of thousands of sites in 2015 now holds more than 1.5 million. This note looks at the people and tools behind that direction and the reasons for it, and ends by asking where it stalls.
+The figure counts sites that were opened. It cannot tell how many are read or how long they stay updated. What it does show is a direction: a service with tens of thousands of sites in 2015 now holds more than 1.5 million. This note looks at the people and tools behind that direction and the reasons for it, and ends by asking where it stalls.
 
 ## After GeoCities
 
