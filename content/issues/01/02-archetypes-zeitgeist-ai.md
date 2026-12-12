@@ -5,20 +5,18 @@ dek_en: How archetype-like patterns and a shared sense of the times are made ins
 dek_ko: 원형과 시대정신은 생성형 인공지능 안에서 어떻게 만들어지고, 인공지능이 퍼질수록 어디로 향하는가
 tag_en: Research report
 tag_ko: 연구보고서
-summary_en: Theories of archetypes and of the Zeitgeist were built to explain why people who never met come to think alike. This report asks how that happens inside generative AI and where it is heading, using experiments, field data and the sociology of science. Archetype-like patterns do appear, in two layers. One layer is built from human tendencies that favor certain kinds of stories, and models reproduce it. The other is built from the skew of training data and design choices, and it passes as universal when it is not. A feedback loop then spreads these patterns. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop is already measurable in writing and speech. If nothing changes, the loop is likely to deepen the average and thin out the edges, most of all for languages and cultures with a small share of the training data. Wider model choice, preserved human-made material and diversity measures can push the other way.
-summary_ko: 원형과 시대정신 이론은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되는지를 설명하려고 나왔다. 이 보고서는 같은 일이 생성형 인공지능 안에서 어떻게 일어나고 어디로 가는지를 실험과 현장 자료, 과학사회학 문헌으로 따진다. 원형처럼 보이는 패턴은 실제로 나타나며 두 겹이다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 그대로 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 아무것도 바뀌지 않으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 재는 일은 반대 방향으로 힘을 준다.
+summary_en: This study examines how theories of archetypes and of the Zeitgeist work in the age of generative AI and where they are heading. The old question is why people who never met come to think alike, and the study asks how it recurs inside AI. The method is a review of experiments, field data and the sociology of science. Archetype-like patterns do appear, in two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.
+summary_ko: 이 연구는 원형과 시대정신 이론이 생성형 인공지능 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 방법은 실험과 현장 자료, 과학사회학 문헌의 검토다. 원형처럼 보이는 패턴은 실제로 나타나며 두 겹이다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
 author: 에디터 @yhk
 tags: 원형 / archetype / 元型 / archétype / 집단무의식 / collective unconscious / 集合的無意識 / inconscient collectif / 시대정신 / Zeitgeist / 時代精神 / esprit du temps / 동시 발견 / multiple discovery / 同時発見 / découverte simultanée / 생성형 인공지능 / generative AI / 生成AI / IA générative / 문화적 끌개 / cultural attractor / 文化的アトラクター / attracteur culturel / 동질화 / homogenization / 均質化 / homogénéisation / 되먹임 / feedback loop / フィードバック / boucle de rétroaction / 축의 시대 / Axial Age / 枢軸時代 / âge axial / 융 / Jung / ユング / Jung / 머튼 / Merton / マートン / Merton / 확산 모델 / diffusion model / 拡散モデル / modèle de diffusion
 date: 2026-12-12
 ---
 === en
-<div class="abs"><p class="abs-h">Abstract</p>
-<p>Theories of archetypes and of the Zeitgeist were built to explain why people who never met come to think alike. This study asks how the same thing happens inside generative AI and where it is going. The method is a literature review of experiments, field data and the sociology of science. It finds that archetype-like patterns do appear, in two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.</p>
-<p class="kw"><span>Keywords</span> archetype, Zeitgeist, cultural attractor, feedback loop, homogenization, multiple discovery, generative AI</p></div>
+<p class="kw"><span>Keywords</span> archetype, Zeitgeist, cultural attractor, feedback loop, homogenization, multiple discovery, generative AI</p>
 
 ## Ⅰ. Introduction
 
-### 1. Two old questions
+### 1. Problem statement
 
 Societies with no contact produce similar myths and symbols. People in distant places have similar thoughts in the same period. If nothing connected them, why the resemblance? Jung answered that a frame is laid down in the human mind beforehand, and he called its contents archetypes. Hegel answered that a spirit runs through each age, which came to be called the Zeitgeist.
 
@@ -32,13 +30,13 @@ The central question is how archetype-like patterns and a shared sense of the ti
 2. By what route is a shared sense of the times made when AI is in daily use?
 3. As AI spreads further, which way will these forces push, and on what evidence?
 
-### 3. Method and how to read this report
+### 3. Method and scope
 
 This is a literature review. Theories come from primary works or standard records. AI evidence is limited to papers in journals and conference proceedings, with arXiv preprints marked as such. No new experiment was run, and every number is a value reported in the original paper. Technical terms are explained where they first appear.
 
 Some passages state the author's own judgment. They are marked "the author's view" and are kept apart from findings. Section Ⅶ lists the limits of the evidence.
 
-## Ⅱ. The theories, restated plainly
+## Ⅱ. Theories
 
 ### 1. Why unconnected people look alike
 
@@ -69,7 +67,7 @@ Hegel wrote in the preface to the *Philosophy of Right* (1820) that philosophy i
 
 Robert Merton gave the question a sociological form. Ogburn and Thomas compiled in 1922 about 150 cases in which different people made the same invention or discovery independently. Merton argued in 1961 that in science the common pattern is the multiple, not the single discovery. When the needed knowledge has piled up, discoveries become possible for many people at once.
 
-### 3. A tool for this report: the cultural attractor
+### 3. The cultural attractor
 
 Dan Sperber proposed in 1996 that stories and ideas change a little each time they are passed on, and that the changes drift toward certain shapes. He called those shapes attractors. A shape becomes an attractor when human minds find it easy to remember, tell and believe. Slightly counterintuitive ideas are one example.
 
@@ -81,7 +79,7 @@ This report uses the attractor as its working version of the archetype. It keeps
 
 Rupert Sheldrake proposed in 1981 that natural forms are carried by a field that works across distance. Nature's editorial that year, by editor John Maddox, titled "A book for burning?", called the book pseudo-science. The proposal has no mechanism that can be tested, and this report does not treat it as a hypothesis.
 
-## Ⅲ. What archetype-like patterns look like inside AI
+## Ⅲ. Archetypes in AI
 
 ### 1. Models grow alike
 
@@ -118,7 +116,7 @@ The evidence sorts into two layers, and keeping them apart is the main analytic 
 
 The mistake in calling AI a collective unconscious is to treat the second layer as if it were the first. What a model returns looks like humanity's common stock. A large part of it is the stock of those who have the most text online. An archetype in Jung's sense is innate and is claimed to hold for all humans. The skew layer is acquired and does not.
 
-## Ⅳ. How the shared sense of the times is made: a feedback loop
+## Ⅳ. The feedback loop
 
 ### 1. Tools change how people write
 
@@ -175,7 +173,9 @@ Put together, the loop runs as follows. People use the same few tools. Their out
 
 If a Zeitgeist means a mood shared across an age, the loop is a way of making one. Hegel's version needs a spirit outside individuals. The studies above point to narrower causes that can be checked: tool defaults, tuning choices, skewed data and recommendation design. The Padmakumar and He drop appeared with one tuned model and not with its untuned predecessor, which places the cause in a design choice. The author's view is that the Zeitgeist of the AI age can be described without any outside spirit, as the accumulated effect of shared defaults.
 
-## Ⅴ. The appearance of generative AI as multiple discovery
+## Ⅴ. Multiple discovery
+
+### 1. The lineage of diffusion models
 
 Sohl-Dickstein and colleagues proposed in 2015 to add noise to data step by step and learn the reverse. Song and Ermon proposed in 2019 a separate line, estimating the gradient of the data distribution at several noise levels. Ho, Jain and Abbeel presented denoising diffusion probabilistic models in 2020. Song and colleagues showed in 2021 that the two lines fit one frame of stochastic differential equations.
 
@@ -192,11 +192,15 @@ Text-to-image systems then arrived in quick succession. The latent diffusion pap
 <p class="src">Source: arXiv:2112.10752, arXiv:2204.06125 and arXiv:2205.11487 (dates of first submission); Stable Diffusion is the date of its public release, not of a paper.</p>
 </figure>
 
+### 2. Reading it with Merton
+
 The cluster fits Merton's frame, but the independence his cases presuppose is weak. Jonathan Ho is first author of the 2020 diffusion paper and also an author of Imagen. The lines of work cite one another and appear at the same conferences, and preprints are open to all. People, data and benchmarks moved among laboratories. The simultaneity is a product of shared infrastructure. Merton's thesis also explains after the fact, and cannot say beforehand which discoveries will come in groups.
+
+### 3. What the Axial Age dispute teaches
 
 The Axial Age dispute carries a lesson. Naming an age first and collecting fitting evidence later weakens when a systematic database is used. Calling the present a new axial age risks the same. This report passes no judgment on such naming. It asks only that the same question about dating and evidence be put to it.
 
-## Ⅵ. Where it is heading
+## Ⅵ. Outlook
 
 The forecasts below are conditional. Each lists its evidence and its weak link.
 
@@ -239,11 +243,19 @@ Third, the value of work moves. Output near the average becomes cheap and abunda
 
 A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded. The wording of public writing can be tracked as Kobak and Yakura did. Without such numbers the loop would go unseen.
 
-## Ⅶ. Conclusion and limits
+## Ⅶ. Conclusion
 
-Archetype-like patterns do appear in generative AI, in two layers. One layer comes from attractors in human minds that models reproduce. The other comes from data skew and design, and it passes as universal. A feedback loop spreads the two. The loop is already measurable in writing and speech. If nothing changes, it is likely to deepen the average and thin the edges, most of all for languages and cultures with a small share of the data. Choice, preserved human material and design can push back.
+This study asked how archetypes and the Zeitgeist work in the age of generative AI and where they are heading. The results fall into four points.
 
-The study has limits. It is a literature review and ran no experiment. Most evidence on homogenization comes from short writing tasks with particular models, and images, other languages and later models may differ. Some sources are preprints, and the opinion piece of Sourati and colleagues is an argument, not a measurement. The estimates of Kobak and Liang rest on word frequencies, so they measure traces and not authorship. The forecasts in Ⅵ are conditional, and Ⅵ-5 is the author's view. Later work could compare output diversity across languages, follow the loop with time-series data on the web, and trace citation and personnel links among laboratories that released similar models.
+First, archetype-like patterns do appear in generative AI, in two layers. One layer comes from attractors in human minds that models reproduce. The other comes from data skew and design choices, and it passes as universal.
+
+Second, a feedback loop spreads the two layers. People use the same few tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech.
+
+Third, the appearance of generative AI can be read as multiple discovery, but the discoverers shared papers, data and people. The frame explains afterward and cannot predict.
+
+Fourth, if nothing changes, the loop is likely to deepen the average and thin the edges, most of all for languages and cultures with a small share of the data. Choice, preserved human material and design can push back. The direction is conditional, and the evidence for each force is set out in Table 4.
+
+This study has limits. It is a literature review and ran no experiment. Most evidence on homogenization comes from short writing tasks with particular models, and images, other languages and later models may differ. Some sources are preprints, and the opinion piece of Sourati and colleagues is an argument, not a measurement. The estimates of Kobak and Liang rest on word frequencies, so they measure traces and not authorship. The forecasts in Ⅵ are conditional, and Ⅵ-5 is the author's view. Later work could compare output diversity across languages, follow the loop with time-series data on the web, and trace citation and personnel links among laboratories that released similar models.
 
 ## References
 
@@ -295,19 +307,17 @@ The study has limits. It is a literature review and ran no experiment. Most evid
 - Yakura, Hiromu, et al. "Empirical evidence of Large Language Model's influence on human spoken communication." arXiv:2409.01754
 
 === ko
-<div class="abs"><p class="abs-h">초록</p>
-<p>원형과 시대정신 이론은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되는지를 설명하려고 나왔다. 이 연구는 같은 일이 생성형 인공지능 안에서 어떻게 일어나고 어디로 가는지를 묻는다. 방법은 실험과 현장 자료, 과학사회학 문헌을 검토하는 문헌 연구다. 원형처럼 보이는 패턴은 실제로 나타나며 두 겹이다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적으로 보일 뿐이다. 이 두 겹을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.</p>
-<p class="kw"><span>주제어</span> 원형, 시대정신, 문화적 끌개, 되먹임 고리, 동질화, 동시 발견, 생성형 인공지능</p></div>
+<p class="kw"><span>주제어</span> 원형, 시대정신, 문화적 끌개, 되먹임 고리, 동질화, 동시 발견, 생성형 인공지능</p>
 
-## Ⅰ. 들어가며
+## Ⅰ. 서론
 
-### 1. 오래된 두 질문
+### 1. 문제 제기
 
 서로 교류가 없던 사회에서 비슷한 신화와 상징이 나온다. 멀리 떨어진 곳의 사람들이 같은 시기에 비슷한 생각을 한다. 아무것도 연결해 주지 않았는데 왜 닮을까. 융은 사람 마음에 미리 깔린 틀이 있다고 답했고, 그 틀의 내용을 원형이라 불렀다. 헤겔은 한 시대를 관통하는 정신이 있다고 답했다. 훗날 시대정신이라 불린 생각이다.
 
 생성형 인공지능이 퍼지면서 이 질문이 다시 눈앞의 문제가 되었다. 챗봇에 같은 걸 물으면 여러 사람이 비슷한 답을 받는다. 이미지 생성기에 '고양이'라고 치면 비슷한 고양이가 나온다. 여러 회사가 같은 해에 비슷한 모델을 내놓는다. AI가 인류의 집단무의식을 꺼내 보여 준다는 말이 있다. AI 때문에 모두가 같은 생각을 하게 된다는 말도 있다. 두 말 모두 근거를 따져 봐야 한다.
 
-### 2. 이 연구의 질문
+### 2. 연구 질문
 
 중심 질문은 AI 시대에 원형처럼 보이는 패턴과 시대의 공통 감각이 어떻게 만들어지고 어디로 향하는가이다. 세 가지로 나눈다.
 
@@ -315,13 +325,13 @@ The study has limits. It is a literature review and ran no experiment. Most evid
 2. AI를 일상에서 쓰는 환경에서 시대의 공통 감각은 어떤 경로로 만들어지는가.
 3. AI가 더 퍼지면 이 힘들은 어느 쪽으로 작용하며, 그 근거는 무엇인가.
 
-### 3. 방법과 읽는 법
+### 3. 연구 방법과 범위
 
 이 연구는 문헌 연구다. 이론은 1차 저작이나 표준 서지를 따랐다. AI 근거는 학술지와 학회 논문집에 실린 논문으로 한정하고, arXiv 사전 공개본은 그렇게 표시했다. 새 실험은 하지 않았고 인용한 수치는 모두 원 논문이 보고한 값이다. 전문 용어는 처음 나올 때 풀어 썼다.
 
 필자의 판단이 들어간 대목은 '필자의 견해'라고 밝혀서 연구 결과와 구분했다. 근거의 한계는 Ⅶ에 모았다.
 
-## Ⅱ. 이론을 쉽게 다시 보기
+## Ⅱ. 이론적 배경
 
 ### 1. 교류가 없는데 왜 닮는가
 
@@ -352,7 +362,7 @@ The study has limits. It is a literature review and ran no experiment. Most evid
 
 로버트 머튼은 이 질문을 사회학의 문제로 바꿨다. Ogburn과 Thomas는 1922년에 서로 다른 사람들이 따로 같은 발명이나 발견을 한 사례 약 150건을 목록으로 만들었다. 머튼은 1961년에 과학에서 흔한 모양은 혼자 해낸 발견이 아니라 여럿이 함께 해낸 발견이라고 주장했다. 필요한 지식이 쌓이면 여러 사람에게 동시에 발견의 길이 열린다는 설명이다.
 
-### 3. 이 보고서가 쓰는 도구, 문화적 끌개
+### 3. 문화적 끌개
 
 댄 스퍼버는 1996년에 이야기와 생각이 전해질 때마다 조금씩 바뀌고, 그 변화가 특정한 모양 쪽으로 쏠린다고 제안했다. 그 모양을 끌개라 부른다. 사람 마음이 기억하기 쉽고 말하기 쉽고 믿기 쉬운 모양이 끌개가 된다. 직관을 조금 어기는 생각이 한 예다.
 
@@ -364,7 +374,7 @@ Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사�
 
 루퍼트 셸드레이크는 1981년에 자연의 형태가 거리를 넘어 작용하는 장으로 전해진다고 제안했다. 같은 해 『네이처』는 편집장 존 매덕스가 쓴 「태워야 할 책인가」라는 사설에서 이 책을 사이비 과학이라 불렀다. 시험할 수 있는 기제가 없으므로 이 보고서는 가설로 다루지 않는다.
 
-## Ⅲ. AI 안의 원형 같은 패턴
+## Ⅲ. AI 안의 원형
 
 ### 1. 모델들이 닮아 간다
 
@@ -401,7 +411,7 @@ Atari 연구진은 언어 모델의 응답을 여러 문화의 자료와 견주�
 
 AI를 집단무의식이라 부를 때 생기는 착각은 둘째 겹을 첫째 겹으로 여기는 것이다. 모델이 돌려주는 것은 인류의 공통 재고처럼 보인다. 그 상당 부분은 온라인에 글이 가장 많은 사람들의 재고다. 융의 원형은 타고난 것이고 모든 사람에게 해당한다고 주장된다. 치우침 겹은 후천적이고 모든 사람에게 해당하지 않는다.
 
-## Ⅳ. 시대의 공통 감각이 만들어지는 길, 되먹임 고리
+## Ⅳ. 되먹임 고리와 시대 감각
 
 ### 1. 도구가 쓰는 방식을 바꾼다
 
@@ -458,7 +468,9 @@ Shumailov 연구진은 고리의 극단을 보였다. 모델을 이전 모델의
 
 시대정신이 한 시대가 공유하는 분위기를 뜻한다면 이 고리는 그것을 만드는 한 방식이다. 헤겔의 판본은 개인 밖의 정신을 요구한다. 위 연구들은 확인할 수 있는 더 좁은 원인을 가리킨다. 도구의 기본값, 조정 방식, 치우친 자료, 추천 설계다. Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았으므로 원인이 설계 선택에 있다. 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
 
-## Ⅴ. 동시 발견으로서의 생성형 AI의 등장
+## Ⅴ. AI의 등장과 동시 발견
+
+### 1. 확산 모델의 계보
 
 Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 더하고 그 역과정을 학습하는 방법을 제안했다. Song과 Ermon은 2019년에 여러 잡음 수준에서 데이터 분포의 기울기를 추정하는 별도의 계열을 내놓았다. Ho, Jain, Abbeel은 2020년에 잡음 제거 확산 확률 모델을 발표했다. Song 연구진은 2021년에 두 계열이 확률 미분방정식이라는 하나의 틀에 들어간다는 것을 보였다.
 
@@ -475,11 +487,15 @@ Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 �
 <p class="src">자료: arXiv:2112.10752, arXiv:2204.06125, arXiv:2205.11487(최초 제출일). Stable Diffusion은 논문이 아니라 모델 공개일이다.</p>
 </figure>
 
+### 2. 머튼의 틀로 읽기
+
 이 무리는 머튼의 틀에 맞는다. 다만 머튼의 사례가 전제하는 독립성은 여기서 약하다. 조너선 호는 2020년 확산 논문의 제1저자이자 Imagen의 저자다. 연구 갈래들은 서로 인용하고 같은 학회에 나오며 사전 공개본은 누구나 읽는다. 사람과 데이터와 벤치마크가 연구소 사이를 오갔다. 동시로 보이는 현상은 공유된 기반의 산물이다. 머튼의 주장은 사후 설명이어서, 어떤 발견이 무리로 나올지 미리 말하지 못한다.
+
+### 3. 축의 시대 논쟁이 주는 교훈
 
 축의 시대 논쟁도 교훈을 준다. 시대에 이름을 먼저 붙이고 맞는 증거를 나중에 모으면, 체계적인 데이터베이스를 쓸 때 들어맞음이 약해진다. 지금을 새로운 축의 시대라 부르는 일도 같은 위험이 있다. 이 보고서는 그 명명을 판단하지 않는다. 시기와 증거를 묻는 같은 질문을 던져야 한다는 점만 짚는다.
 
-## Ⅵ. 앞으로 어디로 가는가
+## Ⅵ. 앞으로의 전망
 
 아래 전망은 모두 조건부다. 각각 근거와 약한 고리를 함께 적는다.
 
@@ -522,9 +538,17 @@ Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 �
 
 실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록할 수 있다. 공개된 글의 말투를 Kobak과 Yakura처럼 추적할 수 있다. 이런 숫자가 없으면 고리는 눈에 띄지 않은 채 돈다.
 
-## Ⅶ. 결론과 한계
+## Ⅶ. 결론
 
-원형처럼 보이는 패턴은 생성형 AI 안에서 실제로 나타나며 두 겹이다. 한 겹은 사람 마음의 끌개를 모델이 되풀이한 것이다. 다른 한 겹은 자료의 치우침과 설계에서 온 것이고 보편적인 척한다. 되먹임 고리가 두 겹을 퍼뜨린다. 고리는 글과 말에서 이미 측정된다. 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 자료에서 비중이 작은 언어와 문화가 가장 먼저 영향을 받는다. 선택, 지켜진 사람의 자료, 설계가 반대로 밀 수 있다.
+이 연구는 원형과 시대정신이 생성형 인공지능 시대에 어떻게 작동하고 어디로 가는지를 검토했다. 결과는 네 가지로 정리된다.
+
+첫째, 원형처럼 보이는 패턴은 생성형 AI 안에서 실제로 나타나며 두 겹이다. 한 겹은 사람 마음의 끌개를 모델이 되풀이한 것이다. 다른 한 겹은 자료의 치우침과 설계 선택에서 온 것이고 보편적인 척한다.
+
+둘째, 되먹임 고리가 두 겹을 퍼뜨린다. 사람들이 같은 몇 개의 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다.
+
+셋째, 생성형 AI의 등장은 동시 발견으로 읽을 수 있으나 발견자들이 논문과 자료와 사람을 공유했다. 이 틀은 사후에 설명하고 예측하지 못한다.
+
+넷째, 바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 자료에서 비중이 작은 언어와 문화가 가장 먼저 영향을 받는다. 선택, 지켜진 사람의 자료, 설계가 반대로 밀 수 있다. 방향은 조건부이고 힘마다의 근거는 표 4에 정리했다.
 
 이 연구에는 한계가 있다. 문헌 연구이고 실험을 하지 않았다. 동질화의 근거는 대부분 특정 모델로 짧은 글쓰기를 시킨 과제에서 나왔다. 이미지와 다른 언어, 이후의 모델에서는 결과가 다를 수 있다. 일부 자료는 사전 공개본이고, Sourati 연구진의 글은 측정이 아니라 논증하는 의견 논문이다. Kobak과 Liang의 추정은 낱말 빈도에 기대므로 누가 썼는지가 아니라 흔적을 잰다. Ⅵ의 전망은 조건부이고 Ⅵ-5는 필자의 견해다. 후속 연구에서는 같은 과제의 출력 다양성을 언어별로 비교하고, 웹의 시계열 자료로 고리를 따라가고, 비슷한 모델을 내놓은 연구소들 사이의 인용과 인력 이동을 추적할 수 있다.
 
