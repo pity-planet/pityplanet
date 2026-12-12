@@ -138,28 +138,9 @@ date: 2026-12-12
 
 2022년 8월부터 2023년 1월까지의 라이브 9행은 온스테이지 로컬 라이브 보드다. 채널 제목에 지역이 적힌 7팀은 광주(퍼플웨일, 우물안 개구리), 대구(이글루, 혼즈), 인천(Hammering, BADLAMB), 부산(하퍼스)이고, 더 바스타즈와 더 튜나스에는 지역 표기가 없다.[^3][^1] 로컬은 종료 발표 때 함께 끝났다.[^5]
 
-## Ⅴ. 이름이 오른 팀들
-
-데일리안은 종료 기사에서 이날치, 백예린, 넬, 잔나비, 새소년, 빈지노, 재키와이, 딘을 출연자로 들었다.[^5] 표 3은 이 팀들이 목록에서 처음 나오는 자리를 찾아 적은 것이다.
-
-<p class="tcap" id="tab3"><b>표 3</b> 보도가 이름을 든 출연 팀의 목록상 게시일</p>
-
-| 팀 | 목록의 게시 | 같은 팀의 다른 행 |
-|---|---|---|
-| 딘 | 본편 279회, 2016.3.23 | 2.0, 2019.2.27 |
-| 잔나비 | 본편 314회, 2016.11.23 | |
-| 넬 | 본편 316회, 2016.12.7 | |
-| 빈지노 | 본편 100회, 2012.11.1 | 번호 없는 정규, 2023.10.12 |
-| 새소년 | 본편 358회, 2017.9.27 | 기획, 2018.9.6과 2019.12.9 |
-| 재키와이 | 본편 389회, 2018.6.14 | |
-| 백예린 | 2.0, 2019.4.10 | 기획, 2019.6.18 |
-| 이날치 | 2.0, 2019.9.18 | |
-
-<p class="src">자료: 팀 이름은 데일리안 보도,[^5] 게시일과 회차는 위키백과 목록.[^1]</p>
+## Ⅴ. 보도의 숫자와 맞춰 보기
 
 정규 회차의 이름 644행을 겹치지 않게 세면 636개다.[^1] 두 번 이상 오른 이름은 8개로, 황보령, 이장혁, 윤영배, 잠비나이, 이승열, 빈지노, 두번째달, 블루터틀랜드다. 빈지노는 2012년 11월과 2023년 10월에, 잠비나이는 2011년 7월과 2013년 12월에 올랐다. 이름은 괄호 안 표기와 띄어쓰기를 지우고 영문 대소문자를 맞춘 뒤 같은 글자끼리 묶었다. 팀명이 바뀐 경우는 가려내지 못했다.
-
-## Ⅵ. 보도의 숫자와 맞춰 보기
 
 재단이 밝힌 팀 수는 2020년 9월에 540여 팀, 2023년 11월에 650여 팀이다.[^4][^2] 목록에서 같은 시점까지 이름을 세어 보면 어느 쪽 숫자에도 딱 맞는 기준이 없다.
 
@@ -186,11 +167,11 @@ date: 2026-12-12
 
 조회수는 2020년 9월 보도가 '2억 회를 훌쩍 넘겼다'고 썼고, 2026년 12월 12일 유튜브 채널 한 곳의 조회수는 4억 1,663만 회다.[^4][^3] 앞 숫자는 네이버TV 등 다른 채널을 포함했을 수 있어, 두 숫자를 빼서 증가분을 내지 않았다.
 
-## Ⅶ. 자료가 말하는 것과 말하지 않는 것
+## Ⅵ. 자료가 말하는 것과 말하지 않는 것
 
 장르와 지역은 공개 회차 정보에서 일부만 읽힌다. 영상 설명란은 출연자 소개문이고 장르 항목이 따로 없다. 보도는 장르가 국악부터 블루스, 월드 뮤직, 힙합까지 수십 가지라고만 썼다.[^4] 그래서 이 기록은 장르별 집계를 싣지 않는다. 지역은 2022~2023년 로컬 라이브 보드의 광주, 대구, 인천, 부산 7팀만 제목에서 확인된다.
 
-<p class="tcap" id="tab4"><b>표 4</b> 자료로 확인되는 값과 자료에 없는 항목</p>
+<p class="tcap" id="tab3"><b>표 3</b> 자료로 확인되는 값과 자료에 없는 항목</p>
 
 | 항목 | 확인되는 값 | 자료에 없는 항목 |
 |---|---|---|
@@ -204,6 +185,38 @@ date: 2026-12-12
 | 기획위원 | 기획위원 22명 중 21명이 종료 설문에 응답. 매달 위원 전원 일치로 팀을 골랐다고 보도[^2]. 2020년 보도는 18명[^4] | 위원 선정 기준과 교체 시기 |
 
 <p class="src">자료: 공식 채널(영상 탭, 소개 페이지), 위키백과 목록, 비즈니스코리아(2020.9.24), 데일리안(2023.10.17), 뉴시스(2023.11.16).</p>
+
+## Ⅶ. 향후 전망과 제언
+
+### 1. 기록에서 읽히는 흐름
+
+규칙성은 후원자 한 곳에서 나왔다. 정규 회차는 2018년과 2023년을 뺀 열한 해에 47개에서 57개가 올라갔고, 2.0은 한 행에 영상 2.9개를 붙여 냈다.[^1][^3] 이 속도는 재단이 13년 동안 비용을 댄 결과이고, 재단이 2023년 11월 16일에 사업을 끝내자 정규 회차도 멈췄다.[^5][^2] 채널 영상 탭에서 가장 최근에 올라온 영상은 11월 23일의 After ONSTAGE다.[^3]
+
+정규 밖의 시도는 짧게 끝났다. 라이브와 기획 같은 정규 밖 행은 2017년과 2018년에 30개와 42개로 몰렸다가 2019년에 10개로 줄었다.[^1] 로컬 라이브 보드는 2022년 8월부터 2023년 1월까지 광주, 대구, 인천, 부산의 7팀을 올리고 본 시리즈와 함께 끝났다.[^3][^1][^5]
+
+기록은 흩어져 있다. 재단이 밝힌 팀 수는 목록과 맞지 않고, 본편 번호 열두 개는 채널에도 목록에도 없으며, 장르와 지역은 영상 설명란에 항목이 없다.[^4][^2][^3] 그 사이 채널의 누적 조회수는 4억 1,663만 회에 이르렀다.[^3]
+
+이 흐름으로 보아 필자는 한 후원자가 13년 동안 매주 한 팀을 대는 방식이 다시 생기기는 어렵다고 본다. 이어질 만한 규모는 로컬 라이브 보드처럼 지역과 기간을 정한 시즌제다. 영상은 이미 쌓여 있으니 앞으로의 일은 새로 만드는 것보다 쌓인 영상을 찾을 수 있게 남기는 데 더 많이 걸려 있다.
+
+### 2. 제작사에게
+
+회차마다 번호, 게시일, 팀 이름, 장르, 지역을 적은 공개 목록을 같은 날 함께 올린다. 온스테이지는 번호 열두 개가 어디에도 남지 않았고 장르 항목이 없다.[^3][^1] 한 회차에 영상 3편 안팎이라는 규격(본편 3.0편, 2.0 2.9편)을 유지하면 목록 한 줄이 영상 몇 편에 해당하는지 계산이 맞는다.[^3]
+
+시리즈를 시작할 때 종료 뒤의 보존 방법을 같이 정한다. 재단은 영상을 블로그, 유튜브, 인스타그램에 남기기로 했다.[^5] 원본 파일과 목록은 이 세 곳과 별도로 한 군데 더 보관한다.
+
+### 3. 지원기관에게
+
+후원 기간을 시즌 단위로 정하고 종료 때의 보존 비용을 처음 예산에 넣는다. 재단의 종료 결정으로 13년짜리 시리즈가 끝났다.[^5]
+
+집계 기준을 공개하게 한다. 540여 팀과 650여 팀은 목록의 어느 기준과도 두 시점에 함께 맞지 않았다.[^4][^2][^1] 지원 결과를 팀 수, 영상 수, 지역, 장르로 보고받으면 다음 사업자가 같은 표를 이어 쓸 수 있다.
+
+지역 사업은 로컬 라이브 보드의 규모(도시 4곳, 7팀, 2022년 8월부터 2023년 1월까지)를 출발점으로 삼아 도시별 회차를 늘리고 지역 표기를 제목에 넣게 한다. 2022년 8월 라이브 두 행에는 지역 표기가 없다.[^3][^1] 영상이 공연장으로 이어졌는지는 지금 자료로 가를 수 없으므로 설명란에 예매 링크를 넣도록 조건을 달아 두면 이 호의 인디 공연 유통 글이 짚은 빈칸을 채울 수 있다.
+
+### 4. 창작자에게
+
+출연 영상의 링크와 게시일을 자기 공식 페이지의 연표에 직접 적는다. 목록에 오른 날짜는 원래 공개일과 하루 이상 어긋날 수 있다.[^1][^3] 정규 회차에서 두 번 오른 팀이 8개이고, 잠비나이는 2011년과 2013년에, 빈지노는 2012년과 2023년에 올랐다.[^1] 한 시리즈에 한 번 오르고 끝나지 않는다는 뜻이므로 출연 때마다 날짜를 남겨 둘 가치가 있다.
+
+영상 설명란은 대부분 팀 소개문이다.[^3] 장르와 지역을 소개문 첫 줄에 직접 적어 두면 목록을 만드는 쪽이 따로 추정하지 않아도 된다.
 
 ## 참고문헌
 
@@ -332,28 +345,9 @@ The peaks are 2017 and 2018, with 30 and 42 rows. In 2018 that outweighs the 38 
 
 The nine Live rows from August 2022 to January 2023 belong to Onstage Local Live Board. Channel titles name the city for seven acts: Gwangju (Purple Whale, Well Frog), Daegu (igloo, Hon'z), Incheon (Hammering, BADLAMB) and Busan (Hoppers). The Vastards and The Tunas carry no city.[^3][^1] Onstage Local ended together with the main programme.[^5]
 
-## V. Acts the Press Named
-
-Dailian's closing report named Leenalchi, Yerin Baek, NELL, Jannabi, SE SO NEON, Beenzino, Jackie Y and DEAN among the acts.[^5] Table 3 shows where the list first puts each of them.
-
-<p class="tcap" id="tab3"><b>Table 3</b> Posting dates in the list for acts named in the press</p>
-
-| Act | Posting in the list | Other rows for the same act |
-|---|---|---|
-| DEAN | Main, no. 279, 23 Mar 2016 | 2.0, 27 Feb 2019 |
-| Jannabi | Main, no. 314, 23 Nov 2016 | |
-| NELL | Main, no. 316, 7 Dec 2016 | |
-| Beenzino | Main, no. 100, 1 Nov 2012 | Unnumbered regular, 12 Oct 2023 |
-| SE SO NEON | Main, no. 358, 27 Sep 2017 | Special, 6 Sep 2018 and 9 Dec 2019 |
-| Jackie Y | Main, no. 389, 14 Jun 2018 | |
-| Yerin Baek | 2.0, 10 Apr 2019 | Special, 18 Jun 2019 |
-| Leenalchi | 2.0, 18 Sep 2019 | |
-
-<p class="src">Source: act names from Dailian;[^5] dates and episode numbers from the Korean Wikipedia list.[^1]</p>
+## V. Set Against the Press Figures
 
 Counting the 644 regular rows without repeats gives 636 names.[^1] Eight names appear twice: Hwangbo Ryeong (황보령), Lee Jang-hyuk (이장혁), Yun Yeong-bae (윤영배), Jambinai, Lee Seung-yeol (이승열), Beenzino, Second Moon (두번째달) and Blue Turtleland (블루터틀랜드). Beenzino went up in November 2012 and October 2023, Jambinai in July 2011 and December 2013. Names were matched after stripping bracketed text and spaces and ignoring Latin case. Acts that changed their name were not detected.
-
-## VI. Set Against the Press Figures
 
 The foundation gave 540-plus acts in September 2020 and 650-plus in November 2023.[^4][^2] Counting names in the list up to the same dates gives no rule that fits both.
 
@@ -380,11 +374,11 @@ Split by title prefix, the 2,690 videos are 1,139 in numbered main episodes (382
 
 For views, the 2020 report says "well over 200 million", and the channel alone shows 416.63 million on 12 December 2026.[^4][^3] The older figure may include other channels such as Naver TV, so the two were not subtracted.
 
-## VII. What the Sources Say and Do Not Say
+## VI. What the Sources Say and Do Not Say
 
 Genre and region show only in part. Video descriptions are performer biographies with no genre field, and the press wrote only that genres ran from gugak to blues, world music and hip-hop, "dozens" in all.[^4] This record therefore carries no genre tally. Region is visible only for the seven acts of the 2022–2023 Local Live Board in Gwangju, Daegu, Incheon and Busan.
 
-<p class="tcap" id="tab4"><b>Table 4</b> Values the sources give and items they lack</p>
+<p class="tcap" id="tab3"><b>Table 3</b> Values the sources give and items they lack</p>
 
 | Item | Values given | Not in the sources |
 |---|---|---|
@@ -398,6 +392,38 @@ Genre and region show only in part. Video descriptions are performer biographies
 | Planning panel | 22 members, 21 answered the closing survey; acts picked monthly by unanimous vote of the panel, per the report;[^2] 18 members in the 2020 report[^4] | Selection criteria and terms |
 
 <p class="src">Source: the official channel (Videos tab, About page), the Korean Wikipedia list, Businesskorea (24 Sep 2020), Dailian (17 Oct 2023), Newsis (16 Nov 2023).</p>
+
+## VII. Outlook and Recommendations
+
+### 1. What the Record Shows
+
+The steady pace came from one sponsor. Regular episodes ran at 47 to 57 a year in the eleven years other than 2018 and 2023, and 2.0 attached 2.9 videos to each row.[^1][^3] That pace was paid for by the foundation for thirteen years, and when it ended the programme on 16 November 2023 the regular episodes stopped too.[^5][^2] The newest video on the channel's Videos tab is After ONSTAGE, posted on 23 November.[^3]
+
+Attempts outside the regular series were short. Rows outside it peaked at 30 and 42 in 2017 and 2018 and fell to 10 in 2019.[^1] The Local Live Board ran from August 2022 to January 2023 with seven acts from Gwangju, Daegu, Incheon and Busan, and ended with the main programme.[^3][^1][^5]
+
+The record is scattered. The foundation's act counts do not match the list, twelve main-series numbers appear on neither channel nor list, and video descriptions have no genre or region field.[^4][^2][^3] Meanwhile the channel's cumulative views reached 416.63 million.[^3]
+
+On this evidence the author thinks a weekly series paid for by one sponsor over thirteen years is unlikely to return. A size that can last is a season with a set place and period, like the Local Live Board. The videos are already piled up, so the work ahead depends more on keeping them findable than on making new ones.
+
+### 2. For Producers
+
+Publish a list with each episode: number, date, act, genre and region, on the day the episode goes up. Onstage lost twelve numbers and has no genre field.[^3][^1] Keeping to a unit of about three videos per episode (3.0 in the main series, 2.9 in 2.0) lets one list row be converted to a number of videos.[^3]
+
+Fix the preservation plan when a series starts. The foundation said it would keep the videos on its blog, YouTube and Instagram.[^5] Keep the original files and the list somewhere else as well.
+
+### 3. For Funders
+
+Set the support period by season and put preservation costs into the first budget. The foundation's decision ended a thirteen-year series.[^5]
+
+Require the counting rule to be published. The 540-plus and 650-plus figures matched no list rule at both dates.[^4][^2][^1] If results are reported as acts, videos, regions and genres, the next operator can extend the same table.
+
+For regional programmes, take the Local Live Board (four cities, seven acts, August 2022 to January 2023) as the starting size, add episodes by city and put the city in the title. Two Live rows of August 2022 carry no city.[^3][^1] Whether videos led audiences to venues cannot be told from the present data, so a ticketing link in the description would fill the gap this issue's piece on indie live distribution points to.
+
+### 4. For Artists
+
+Write the link and posting date of an appearance into the timeline of your own official page. List dates can sit a day or more away from the original release.[^1][^3] Eight acts appear twice among regular episodes: Jambinai in 2011 and 2013, Beenzino in 2012 and 2023.[^1] An appearance is not a one-off, so dating each one is worth the effort.
+
+Video descriptions are mostly performer bios.[^3] Put genre and region on the first line of your own bio, so whoever compiles the list does not have to guess.
 
 ## References
 
