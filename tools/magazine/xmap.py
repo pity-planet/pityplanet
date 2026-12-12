@@ -4,7 +4,10 @@ Boundaries: KOSTAT census boundaries 2013 (via southkorea/southkorea-maps, free 
 import html, json, math, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC_KO = '경계: 통계청 센서스용 행정구역경계(2013)'
+SRC_KO = '경계: 통계청(현 국가데이터처) 센서스용 행정구역경계(2013)'
+NOTE_KO = '숫자 하나는 광주광역시로 존속한 한 해를 뜻한다.'
+NOTE_EN = 'Each number is one year the city existed as Gwangju Metropolitan City.'
+SRC_EN = 'Boundaries: Statistics Korea (now the National Data Office) census boundaries, 2013'
 
 
 def _rings():

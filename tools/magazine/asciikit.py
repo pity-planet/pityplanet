@@ -212,11 +212,12 @@ def tree(arts_chs, W=60):
 
 def bars(rows, unit, W=40):
     """Policy: box-drawing bars, one per value; rows = [(label, value)]. Scale: the largest value fills W cells."""
-    m = max(v for _, v in rows)
+    rows = [r if len(r) == 3 else (r[0], r[1], f'{r[1]:g}{unit}') for r in rows]
+    m = max(r[1] for r in rows)
     L = []
-    for lab, v in rows:
+    for lab, v, shown in rows:
         n = round(v / m * W / 2)  # full blocks are two cells wide
-        L.append([(pad(lab, 14), ''), ('█' * n, 'hi'), (f' {v:g}{unit}', '')])
+        L.append([(pad(lab, 14), ''), ('█' * n, 'hi'), (f' {shown}', '')])
     L.append([(' ' * 14 + '└' + '─' * (W // 2 - 1), '')])
     return _pre(L, 'bar')
 

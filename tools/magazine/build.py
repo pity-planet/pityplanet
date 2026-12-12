@@ -252,7 +252,7 @@ def kit_html(a):
 def xmap_html():
     """Feature header: Gwangju in x, its years 1995-2026 inside (same drawing as the print opener)."""
     pre, _ = xmap.html_pre(100, aspect=.917 / .5)
-    return f'<figure class="xmapw">{pre}<figcaption>{bi("Gwangju Metropolitan City, 1 Jan 1995 to 30 Jun 2026. Boundaries: Statistics Korea census boundaries, 2013.", "광주광역시, 1995.1.1 ~ 2026.6.30. " + xmap.SRC_KO + ".")}</figcaption></figure>' + f'<figure class="xmapw rdg">{ridge.html_pre(120, 20)}<figcaption>{bi("Mudeungsan seen from the city, looking east. Elevation: NASA SRTM 1 arc-second.", "무등산, 도심에서 동쪽으로 본 능선. " + ridge.SRC_KO + ".")}</figcaption></figure>'
+    return f'<figure class="xmapw">{pre}<figcaption>{bi("Gwangju Metropolitan City, 1 Jan 1995 to 30 Jun 2026. " + xmap.NOTE_EN + " " + xmap.SRC_EN + ".", "광주광역시, 1995.1.1 ~ 2026.6.30. " + xmap.NOTE_KO + " " + xmap.SRC_KO + ".")}</figcaption></figure>' + f'<figure class="xmapw rdg">{ridge.html_pre(120, 20)}<figcaption>{bi("Mudeungsan seen from the city, looking east. Elevation: NASA SRTM 1 arc-second.", "무등산, 도심에서 동쪽으로 본 능선. " + ridge.SRC_KO + ".")}</figcaption></figure>'
 
 
 def asc_html(seed, motif='', fill='', cap=False):

@@ -148,7 +148,7 @@ def spread_visual(slug, a, i, side, ctx):
         import xmap, ridge
         pre, rows = xmap.html_pre(120, aspect=.917 / .5)
         return ('<div style="left:18mm;top:22mm;font:400 17mm/1 Mj;letter-spacing:-.02em;white-space:nowrap">광주광역시</div>'
-                f'<div class="ds-cap" style="left:18mm;top:42mm">1995.1.1 ~ 2026.6.30<br>{xmap.SRC_KO}</div>'
+                f'<div class="ds-cap" style="left:18mm;top:42mm">1995.1.1 ~ 2026.6.30<br>{xmap.NOTE_KO}<br>{xmap.SRC_KO}</div>'
                 f'<div style="left:10mm;top:58mm">{pre}</div>'
                 f'<div style="left:0;bottom:0;width:216mm">{ridge.html_pre(160, 24)}</div>'
                 f'<div class="ds-cap" style="right:12mm;bottom:64mm;text-align:right">무등산, 도심에서 동쪽으로 본 능선<br>{ridge.SRC_KO}</div>')
