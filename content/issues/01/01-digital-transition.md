@@ -12,8 +12,8 @@ summary_ko: 2025년 11월 음악 서비스 디저에는 하루 5만 곡이 넘�
 tags: 디지털 전환 / digital transition / デジタル転換 / transition numérique / 정서 / affect / 感情 / affect / 대상 / object / 対象 / objet / 알고리즘 / algorithm / アルゴリズム / algorithme / 플랫폼 / platform / プラットフォーム / plateforme / 아우라 / aura / オーラ / aura / 복제 / reproduction / 複製 / reproduction / 생성 / generation / 生成 / génération / 생성형 인공지능 / generative AI / 生成AI / IA générative / 진정성 / authenticity / 真正性 / authenticité / 고전 / classic / 古典 / classique / 보존 / preservation / 保存 / conservation / 디지털 유산 / digital heritage / デジタル遺産 / patrimoine numérique / 아카이브 / archive / アーカイブ / archive / 주의 / attention / 注意 / attention / 기억 / memory / 記憶 / mémoire / 벤야민 / Benjamin / ベンヤミン / Benjamin
 image: img/01-great-wave.jpg
 image_alt: 가쓰시카 호쿠사이의 목판화 〈가나가와 해변의 높은 파도 아래〉
-image_credit_en: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print. The Metropolitan Museum of Art, JP1847, H. O. Havemeyer Collection. CC0 public domain. Duotone by .webwobble.
-image_credit_ko: 가쓰시카 호쿠사이, 〈가나가와 해변의 높은 파도 아래〉, 1830~32년경, 목판화. 메트로폴리탄미술관 JP1847, H. O. Havemeyer Collection. 퍼블릭 도메인(CC0). 듀오톤 처리 .webwobble.
+image_credit_en: Katsushika Hokusai, Under the Wave off Kanagawa (The Great Wave), ca. 1830–32, woodblock print. The Metropolitan Museum of Art, JP1847, H. O. Havemeyer Collection. CC0 public domain. Source: metmuseum.org/art/collection/search/45434. Duotone by .webwobble.
+image_credit_ko: 가쓰시카 호쿠사이, 〈가나가와 해변의 높은 파도 아래〉, 1830~32년경, 목판화. 메트로폴리탄미술관 JP1847, H. O. Havemeyer Collection. 퍼블릭 도메인(CC0). 출처: metmuseum.org/art/collection/search/45434. 듀오톤 처리 .webwobble.
 date: 2026-12-11
 ---
 === ko
@@ -79,7 +79,7 @@ date: 2026-12-11
 <figure class="plate" id="pl1">
 <img src="img/01-printing.jpg" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="1600년경 인쇄소 안에서 활자를 짜고 종이를 찍는 사람들을 그린 동판화" loading="lazy">
 <figcaption><b>도판 1</b> 얀 콜라에르트 1세, 〈새로운 발명품들(노바 레페르타)〉 중 ‘책 인쇄의 발명’, 1600년경, 동판화.</figcaption>
-<p class="src">소장: 메트로폴리탄미술관, 소장번호 34.30(5). Harris Brisbane Dick Fund, 1934. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
+<p class="src">소장: 메트로폴리탄미술관, 소장번호 34.30(5). Harris Brisbane Dick Fund, 1934. 출처: metmuseum.org/art/collection/search/659683. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
 
 그로부터 90년 가까이 지났다. 복제에는 비용이 거의 들지 않는데 아우라를 찾는 욕구는 줄지 않았다. 베히톨트(Stefan Bechtold)와 스프리그먼(Christopher Jon Sprigman)은 복제가 보편화된 뒤에도 아우라가 시들지 않았다고 분석한다(2023). 아우라를 만드는 서사는 셋으로 나뉜다. 작가에 기대는 서사, 장소에 기대는 서사, 원본성에 기대는 서사다. 법과 시장은 이런 서사를 만들고 유지하는 데 관여한다. 이 연구는 이 분석에서 아우라가 만들어질 수도 있다는 점만 쓴다.
@@ -93,7 +93,7 @@ NFT 시장이 대표적인 사례다. 2021년 3월 크리스티 경매에서 비
 <figure class="plate" id="pl2">
 <img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
 <figcaption><b>도판 2</b> 요하네스 페르메이르, 〈물주전자를 든 젊은 여인〉, 1662년경, 캔버스에 유채.</figcaption>
-<p class="src">소장: 메트로폴리탄미술관, 소장번호 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
+<p class="src">소장: 메트로폴리탄미술관, 소장번호 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. 출처: metmuseum.org/art/collection/search/437881. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
 
 예술 경험도 주의를 들여야 성립한다. 한 작품 앞에 머무는 시간과 다시 찾아가는 횟수가 작품과 관계를 맺는 재료가 된다. 하르트무트 로자(Hartmut Rosa)는 근대 사회의 변화를 가속으로 분석했다(2013). 같은 시간에 처리하는 경험의 양이 늘면 하나의 경험에 배당되는 시간은 줄어든다. 이 연구가 정서의 문제를 주의의 문제와 함께 다루는 근거다.
