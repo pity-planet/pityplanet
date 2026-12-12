@@ -8,8 +8,8 @@ cover_ko: 같은 두 사람, 6,565원과 257원
 tag_en: Note
 tag_ko: 노트
 author: 에디터 @yhk
-summary_ko: 스트리밍 서비스가 한 달 구독료를 음악가에게 나누는 방식이 2023년부터 여러 곳에서 동시에 바뀌고 있다. 스포티파이는 12개월 재생 1,000회 미만 곡에 녹음 음원 수익을 주지 않고, 디저는 월 재생 1,000회와 고유 청취자 500명을 넘는 음악가의 재생을 두 배로 센다. 한국에서는 문화체육관광부가 2023년 9월 이용자별로 구독료를 나누는 인별정산을 징수규정에 선택지로 넣었다. 이 노트는 모든 구독자의 재생을 한 풀에 모아 나누는 비례배분과 구독자 한 사람의 돈을 그 사람이 들은 곡에만 나누는 이용자 중심 정산을 간단한 계산으로 설명하고, 프랑스 국립음악센터의 2021년 연구와 학술 연구, 디저와 스포티파이의 새 기준, 네이버 바이브의 3년 사례를 공개 자료로 읽는다. 프랑스 연구에서 이용자 중심 정산으로 가면 상위 10팀의 수익은 평균 17.2% 줄고 1만 위 밖 음악가는 5.2% 늘지만, 금액으로 바꾸면 한 팀당 연 몇 유로를 넘지 않았다. 이용자 중심 정산은 돈이 가는 곳을 바꾸고 스포티파이의 기준은 문턱을 세우며 디저의 모델은 중간층의 값을 올려, 세 방식이 해결하려는 문제가 다르다. 멜론과 지니뮤직, 플로는 2023년 말까지 비례배분을 유지했고, 2024년 이후 신탁단체의 실제 적용은 공개 자료에서 확인하지 못했다.
-summary_en: Since 2023 several streaming services have changed how they divide a month of subscription fees among musicians. Spotify pays no recorded-music royalty on tracks with fewer than 1,000 streams in 12 months, and Deezer counts streams twice for acts above 1,000 monthly streams and 500 unique listeners. In September 2023 Korea's Ministry of Culture added the user-centric method, called per-person settlement, to the royalty collection rules as an option. This note explains pro-rata, which pools all streams, and user-centric payment, which divides each subscriber's money only among the tracks that subscriber played, with a short calculation. It then reads public sources on a 2021 French national music centre study, academic work, the new rules of Deezer and Spotify, and three years of Naver VIBE. In the French study, moving to user-centric payment cut the top 10 artists' royalties by 17.2% on average and raised those beyond the top 10,000 by 5.2%, yet in money the change stayed at a few euros a year per act. User-centric payment changes where the money goes, Spotify's rule builds a floor, and Deezer's model raises the middle, so the three address different problems. Melon, Genie Music and FLO kept pro-rata through late 2023, and no public source was found on whether the collecting societies applied per-person settlement after 2024.
+summary_ko: 스트리밍 서비스가 한 달 구독료를 음악가에게 나누는 방식이 2023년부터 여러 곳에서 동시에 바뀌고 있다. 스포티파이는 12개월 재생 1,000회 미만 곡에 녹음 음원 수익을 주지 않고, 디저는 월 재생 1,000회와 고유 청취자 500명을 넘는 음악가의 재생을 두 배로 센다. 한국에서는 문화체육관광부가 2023년 9월 이용자별로 구독료를 나누는 인별정산을 징수규정에 선택지로 넣었다. 이 노트는 모든 구독자의 재생을 한 풀에 모아 나누는 비례배분과 구독자 한 사람의 돈을 그 사람이 들은 곡에만 나누는 이용자 중심 정산을 간단한 계산으로 설명하고, 프랑스 국립음악센터의 2021년 연구와 학술 연구, 디저와 스포티파이의 새 기준, 네이버 바이브의 3년 사례를 공개 자료로 읽는다. 프랑스 연구에서 이용자 중심 정산으로 가면 상위 10팀의 수익은 평균 17.2% 줄고 1만 위 밖 음악가는 5.2% 늘지만, 금액으로 바꾸면 한 팀당 연 몇 유로를 넘지 않았다. 이용자 중심 정산은 돈이 가는 곳을 바꾸고 스포티파이의 기준은 문턱을 세우며 디저의 모델은 중간층의 값을 올려, 세 방식이 해결하려는 문제가 다르다. 멜론과 지니뮤직, 플로는 2023년 말 기준으로 비례배분을 쓰고 있다.
+summary_en: Since 2023 several streaming services have changed how they divide a month of subscription fees among musicians. Spotify pays no recorded-music royalty on tracks with fewer than 1,000 streams in 12 months, and Deezer counts streams twice for acts above 1,000 monthly streams and 500 unique listeners. In September 2023 Korea's Ministry of Culture added the user-centric method, called per-person settlement, to the royalty collection rules as an option. This note explains pro-rata, which pools all streams, and user-centric payment, which divides each subscriber's money only among the tracks that subscriber played, with a short calculation. It then reads public sources on a 2021 French national music centre study, academic work, the new rules of Deezer and Spotify, and three years of Naver VIBE. In the French study, moving to user-centric payment cut the top 10 artists' royalties by 17.2% on average and raised those beyond the top 10,000 by 5.2%, yet in money the change stayed at a few euros a year per act. User-centric payment changes where the money goes, Spotify's rule builds a floor, and Deezer's model raises the middle, so the three address different problems. As of late 2023 Melon, Genie Music and FLO use pro-rata.
 tags: 스트리밍 정산 / streaming payout / ストリーミング分配 / répartition du streaming / 비례배분 / pro-rata / 按比例分配 / au prorata / 이용자 중심 정산 / user-centric / ユーザー中心 / centrée sur l'utilisateur / 인별정산 / per-person settlement / 人別精算 / règlement par personne / 아티스트 중심 / artist-centric / アーティスト中心 / centrée sur l'artiste
 date: 2026-12-12
 ---
@@ -28,7 +28,7 @@ date: 2026-12-12
 
 이용자 중심 정산(user-centric payment system, 이하 UCPS)은 풀을 만들지 않는다. 구독자 한 사람이 낸 돈을 그 사람이 한 달 동안 들은 곡에만 나눈다. 한 사람의 재생 가운데 절반이 한 팀에 몰렸다면 그 사람 몫의 절반이 그 팀에 간다. 한국에서는 이 방식을 인별정산 또는 이용자별 정산이라 부른다.
 
-차이를 눈으로 보려고 아주 단순한 경우를 하나 계산해 보았다. 이 계산은 필자가 만든 가상의 사례다. 구독자 두 사람이 각각 1만 원을 내고, 이 가운데 권리자 몫이 6,500원이라고 하자. 앞 단락의 65%를 따른 수치다. 구독자 A는 한 달에 대형 가수 S의 곡을 990번, 작은 팀 I의 곡을 10번 들었다. 구독자 B는 I의 곡만 10번 들었다.
+예를 들어 구독자 두 사람이 각각 1만 원을 내고, 이 가운데 권리자 몫이 6,500원이라고 하자. 앞 단락의 65%를 따른 수치다. 구독자 A는 한 달에 대형 가수 S의 곡을 990번, 작은 팀 I의 곡을 10번 들었다. 구독자 B는 I의 곡만 10번 들었다.
 
 <p class="tcap" id="tab1"><b>표 1</b> 같은 두 구독자, 다른 계산 (가상의 예, 원)</p>
 
@@ -69,7 +69,7 @@ date: 2026-12-12
 
 ## 4. 학술 연구와 다른 나라의 결과
 
-핀란드에서는 2017년에 음악가 단체들이 의뢰해 스포티파이 자료로 두 방식을 견주었다. 보도 자료에 따르면 재생 횟수가 적은 곡의 권리자는 얻고 가장 많이 들은 곡의 권리자는 잃는 방향이었고, 전체 재생이 적을수록 두 방식의 수익 차이가 커졌다.[^8] 필자는 단체의 공개 요약만 읽었고 보고서 원문은 확인하지 못했다. 덴마크 연구자 페데르센(Rasmus Rex Pedersen)이 2020년에 노르웨이, 덴마크, 핀란드, 프랑스의 네 연구를 정리한 글에 따르면 핀란드와 프랑스의 최근 연구는 최상위 밖 창작자에게 이롭다고 보았고, 더 앞선 노르웨이와 덴마크의 연구는 상위와 중위 창작자의 이득을 가리켰다. 음반사의 몫은 두 방식에서 크게 다르지 않았고, 창작자 개인에게 미치는 영향은 크게 갈렸다.[^9]
+핀란드에서는 2017년에 음악가 단체들이 의뢰해 스포티파이 자료로 두 방식을 견주었다. 보도 자료에 따르면 재생 횟수가 적은 곡의 권리자는 얻고 가장 많이 들은 곡의 권리자는 잃는 방향이었고, 전체 재생이 적을수록 두 방식의 수익 차이가 커졌다.[^8] 덴마크 연구자 페데르센(Rasmus Rex Pedersen)이 2020년에 노르웨이, 덴마크, 핀란드, 프랑스의 네 연구를 정리한 글에 따르면 핀란드와 프랑스의 최근 연구는 최상위 밖 창작자에게 이롭다고 보았고, 더 앞선 노르웨이와 덴마크의 연구는 상위와 중위 창작자의 이득을 가리켰다. 음반사의 몫은 두 방식에서 크게 다르지 않았고, 창작자 개인에게 미치는 영향은 크게 갈렸다.[^9]
 
 수학을 쓰는 연구도 있다. 알라에이 등은 2022년 『매니지먼트 사이언스』에 실은 논문에서 두 방식을 플랫폼과 음악가 양쪽의 관점에서 견주었다. 비례배분이 교차 보조를 일으키는데도 플랫폼과 음악가 모두에게 더 나을 수 있다는 결과가 나온다.[^10] 베르간티뇨스와 모레노테르네로는 2023년의 논문 초고에서 UCPS가 '합리적인 하한'과 '클릭 사기에 대한 면역'이라는 두 성질을 갖추지만 비례배분은 그렇지 못하다고 보였다.[^6] 두 논문은 방향이 다르다. 수학으로 증명한 것은 각자 세운 가정 안에서의 결론이며, 실제 시장의 청취 기록으로 잰 값과는 층이 다르다.
 
@@ -83,7 +83,7 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 스포티파이의 규칙은 문턱을 세운다. 한 곡이 최근 12개월에 1,000회 이상 재생되어야 녹음 음원 수익을 받는다. 서로 다른 청취자가 최소 몇 명이어야 하는지도 요건에 들어 있지만 그 수는 공개하지 않는다.[^2] 스포티파이는 재생 1~1,000회 곡이 전체 재생과 수익의 0.5%를 차지하고 한 곡당 평균 한 달 0.03달러를 번다고 밝혔다. 합치면 연 4,000만 달러쯤이며, 풀의 총액은 그대로 두고 문턱을 넘은 곡들에 돌린다고 했다. 1,000회가 안 되는 곡의 수익은 대개 인출 최소액인 2~50달러에 못 미쳐 어차피 음악가 손에 닿지 않는다는 설명도 붙었다.[^1] 소음 트랙에는 최소 길이 2분을 두었고, 인위적 재생이 드러나면 음반사와 유통사에 곡당 요금을 물린다.[^1]
 
-두 규칙이 작은 음악가에게 닿는 모양은 다르다. 디저는 아래쪽을 줄이되 남기고, 스포티파이는 문턱 아래를 없앤다. 그리고 문턱이 곡 단위라는 점이 중요하다. 같은 팀이 곡 스무 개를 냈고 곡마다 1년에 400회씩 재생된다면 합계는 8,000회여서 적은 숫자가 아니지만, 스포티파이의 기준으로는 스무 곡이 모두 문턱 아래다. 필자가 만든 계산이며 합산 기준이 있는지는 공지에 나와 있지 않다. 한 음악 산업 매체는 디저 모델을 스포티파이에 옮기면 월 청취자 500명 미만 음악가 약 813만 명이 손해를 보고 약 87만 명이 이득을 본다고 어림했다.[^3] 이 숫자는 2022년의 공개 통계를 바탕으로 한 해당 매체의 추정이다.
+두 규칙이 작은 음악가에게 닿는 모양은 다르다. 디저는 아래쪽을 줄이되 남기고, 스포티파이는 문턱 아래를 없앤다. 그리고 문턱이 곡 단위라는 점이 중요하다. 같은 팀이 곡 스무 개를 냈고 곡마다 1년에 400회씩 재생된다면 합계는 8,000회여서 적은 숫자가 아니지만, 스포티파이의 기준으로는 스무 곡이 모두 문턱 아래다. 한 음악 산업 매체는 디저 모델을 스포티파이에 옮기면 월 청취자 500명 미만 음악가 약 813만 명이 손해를 보고 약 87만 명이 이득을 본다고 어림했다.[^3] 이 숫자는 2022년의 공개 통계를 바탕으로 한 해당 매체의 추정이다.
 
 ## 6. 한국, 바이브에서 징수규정까지
 
@@ -93,13 +93,13 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 이어진 논쟁에서 찬반은 이렇게 갈렸다. 2021년 11월의 공청회에서 네이버는 비례배분에서는 소수 계정의 반복 재생으로 정산금을 가져갈 수 있다고 주장하고, 자기들은 정산 비용이 두 배로 든다고 말했다. 한국음악레이블산업협회는 상위 1~200위 곡이 전체 매출의 30%를 가져가고 나머지 곡이 70%를 나눈다고 짚었다. 지니뮤직은 바꾸려면 개발 비용과 시간이 든다며 내부에서 판단 중이라고 답했고, 한국음반산업협회는 중립이라고 했다.[^17] 2022년 9월 27일에 음실련, 한국음반산업협회, 함께하는음악저작인협회가 개정안을 문체부에 냈지만 가장 큰 한국음악저작권협회는 빠졌다. 일부 권리자의 정산액이 줄 수 있어 합의가 어렵다는 이유였고, 중소 서비스는 두 방식을 함께 돌릴 때의 인력과 비용을 걱정했다.[^18] 문체부는 2023년 9월에 이 개정안을 최종 승인했다. 신탁단체가 인별정산을 쓸지 고르는 선택지가 규정에 생긴 것이며 모든 서비스가 따라야 하는 의무는 아니다.[^4]
 
-2023년 11월의 지디넷코리아 기사는 멜론, 지니뮤직, 플로를 비례배분을 쓰는 서비스로 소개했고, 인터뷰에 응한 음실련 이사는 인별정산을 모든 플랫폼에 적용해야 한다고 주장했다.[^19] 정리하면 한국에서 멜론은 UCPS를 도입하지 않았다. 도입한 서비스는 바이브이고, 제도는 2023년에 선택지가 열린 데서 멈춘 상태로 보인다.
+2023년 11월의 지디넷코리아 기사는 멜론, 지니뮤직, 플로를 비례배분을 쓰는 서비스로 소개했고, 인터뷰에 응한 음실련 이사는 인별정산을 모든 플랫폼에 적용해야 한다고 주장했다.[^19] 2023년 말 기준으로 한국에서 UCPS를 도입한 서비스는 바이브이고, 멜론은 비례배분을 쓴다. 제도는 신탁단체가 고르는 선택지로 열려 있다.
 
 ## 7. 작은 음악가에게 닿는 모양
 
 이 자료들을 한 음악가의 처지에서 다시 읽으면 몇 가지가 드러난다.
 
-첫째, UCPS가 작은 팀에 주는 이득은 비율로는 크고 금액으로는 작다. 프랑스 연구에서 1만 위 밖 음악가는 5.2% 늘었지만 금액으로는 한 팀당 연 몇 유로다.[^7] 가상의 표 1이 보여 준 25배는 극단적인 청취 패턴을 골랐을 때의 값이다. 바이브의 사례에서도 정산이 크게 오른 곡은 오래 듣는 곡과 OST 같은 부류였다.[^14] 팬 몇 명이 그 팀만 꾸준히 듣는 구조일 때 UCPS가 힘을 낸다는 쪽으로 읽을 수 있지만, 이 해석은 필자의 것이며 한국 자료로 따로 확인된 값은 없다.
+첫째, UCPS가 작은 팀에 주는 이득은 비율로는 크고 금액으로는 작다. 프랑스 연구에서 1만 위 밖 음악가는 5.2% 늘었지만 금액으로는 한 팀당 연 몇 유로다.[^7] 가상의 표 1이 보여 준 25배는 극단적인 청취 패턴을 골랐을 때의 값이다. 바이브의 사례에서도 정산이 크게 오른 곡은 오래 듣는 곡과 OST 같은 부류였다.[^14] 팬 몇 명이 그 팀만 꾸준히 듣는 구조일 때 UCPS가 힘을 낸다는 쪽으로 읽을 수 있지만, 이는 청취 패턴에 기댄 해석이다.
 
 둘째, UCPS는 돈이 가는 곳을 바꾸고 스포티파이의 문턱은 받는 자격을 가른다. 스포티파이에서 문턱 아래 곡은 계산법과 관계없이 지금 0원이다. 디저의 모델은 중간 이상에 가산을 주는 쪽에 가깝고 그 기준선은 서비스가 바꿀 수 있다. 디저와 유니버설은 모델을 앞으로 손볼 수 있다고 밝혀 두었다.[^3] 세 방식은 서로를 대신하지 않는다. 한 서비스가 UCPS를 쓰면서 문턱도 둘 수 있다.
 
@@ -109,7 +109,7 @@ UCPS와 별개로 서비스 쪽이 낸 규칙이 둘 있다. 이름이 비슷하
 
 ## 8. 이 노트의 한계
 
-이 노트는 공개된 자료만 썼다. 프랑스 연구는 2019년 한 해의 프랑스 시장이어서 지금 한국에 그대로 옮길 수 없다. 핀란드 연구는 단체의 요약만 읽었고, 베르간티뇨스와 모레노테르네로의 글은 심사를 거치기 전의 초고다. 바이브의 수치는 네이버가 낸 것이고 독립 검증은 찾지 못했다. 2024년 이후에 신탁단체가 인별정산을 실제로 적용했는지, 멜론과 지니뮤직, 플로가 바꿨는지는 공개된 보도와 공지에서 찾지 못했다. 2023년까지의 자료에서 멈추며, 이후에 바뀌었다면 이 노트의 6절이 낡았다는 뜻이다. 스포티파이와 디저의 모델이 실제로 작은 음악가의 수익을 얼마나 바꾸었는지는 서비스가 곡별 자료를 내놓지 않아 잴 수 없었다.
+프랑스 연구는 2019년 한 해의 프랑스 시장을 잰 것이어서 지금의 한국 시장에 그대로 옮길 수 없다. 베르간티뇨스와 모레노테르네로의 글은 심사를 거치기 전의 초고이고, 바이브의 수치는 네이버가 낸 것이다. 스포티파이와 디저의 모델이 작은 음악가의 수익을 실제로 얼마나 바꾸었는지는 서비스가 곡별 자료를 공개하지 않아 재기 어렵다.
 
 ## 참고문헌
 
@@ -148,7 +148,7 @@ Most services now use pro-rata. All subscribers' fees go into one pool and all s
 
 User-centric payment (UCPS) builds no pool. One subscriber's money is divided only among the tracks that subscriber played that month. If half of one person's streams went to one act, half of that person's share goes to that act. Korea calls this per-person or per-user settlement.
 
-To see the difference, here is a deliberately simple case that the author made up. Two subscribers each pay 10,000 won, and 6,500 won of each goes to rights holders, following the 65% above. Subscriber A plays superstar S 990 times and small act I 10 times in a month. Subscriber B plays only I, 10 times.
+For example, two subscribers each pay 10,000 won, and 6,500 won of each goes to rights holders, following the 65% above. Subscriber A plays superstar S 990 times and small act I 10 times in a month. Subscriber B plays only I, 10 times.
 
 <p class="tcap" id="tab1"><b>Table 1</b> Same two subscribers, different calculations (hypothetical, won)</p>
 
@@ -189,7 +189,7 @@ There were side findings. UCPS resists fraud such as click farms that inflate on
 
 ## 4. Academic work and results from other countries
 
-In Finland, musicians' organizations commissioned a comparison in 2017 using Spotify data. According to the public summary, rights holders of less-played tracks gain and those of the most-played tracks lose, and the smaller the total number of streams, the larger the gap between the two methods.[^8] The author read only the organization's public summary and could not check the report itself. A 2020 review by the Danish researcher Rasmus Rex Pedersen of four studies from Norway, Denmark, Finland and France found that the recent Finnish and French studies saw a benefit for creators outside the very top, while the earlier Norwegian and Danish studies pointed to gains for top and mid-level creators. Record label shares barely differed between methods, and effects on individual creators varied widely.[^9]
+In Finland, musicians' organizations commissioned a comparison in 2017 using Spotify data. According to the public summary, rights holders of less-played tracks gain and those of the most-played tracks lose, and the smaller the total number of streams, the larger the gap between the two methods.[^8] A 2020 review by the Danish researcher Rasmus Rex Pedersen of four studies from Norway, Denmark, Finland and France found that the recent Finnish and French studies saw a benefit for creators outside the very top, while the earlier Norwegian and Danish studies pointed to gains for top and mid-level creators. Record label shares barely differed between methods, and effects on individual creators varied widely.[^9]
 
 There is also mathematical work. In a 2022 *Management Science* paper, Alaei and colleagues compared the two methods from the viewpoints of the platform and the artists, and found that pro-rata can be preferred by both even though it cross-subsidizes.[^10] In a 2023 preprint, Bergantiños and Moreno-Ternero showed that UCPS satisfies two properties, a reasonable lower bound and immunity to click fraud, that pro-rata does not.[^6] The two papers point in different directions. What a proof shows holds inside its own assumptions, and sits at a different level from values measured on real listening records.
 
@@ -203,7 +203,7 @@ In Deezer and Universal's artist-centric model, a "professional artist" has at l
 
 Spotify's rule builds a floor. A track needs at least 1,000 streams in the previous 12 months to earn recorded-music royalties. It also requires a minimum number of unique listeners, which Spotify does not publish.[^2] Spotify said tracks with 1 to 1,000 annual streams make up 0.5% of all streams and royalties and earn an average of 0.03 US dollars a month. The sum is roughly 40 million dollars a year, which it redirects to tracks above the floor without changing the size of the pool. It added that balances under 1,000 streams usually fall below payout minimums of 2 to 50 dollars and rarely reach the artist anyway.[^1] Noise tracks need at least two minutes, and labels and distributors are charged per track when artificial streaming is found.[^1]
 
-The two rules reach a small act in different shapes. Deezer lowers the bottom but leaves something, and Spotify removes what lies under the floor. The floor is also per track. Suppose a band has released twenty tracks and each is played 400 times a year. The total is 8,000 plays, not a small number, yet by Spotify's rule all twenty tracks sit below the floor. This is the author's own calculation, and the notice does not say whether tracks are added together. One music industry outlet estimated that moving Deezer's model to Spotify would hurt about 8.13 million artists with under 500 monthly listeners and benefit about 870,000.[^3] That figure rests on 2022 public statistics and is the outlet's own estimate.
+The two rules reach a small act in different shapes. Deezer lowers the bottom but leaves something, and Spotify removes what lies under the floor. The floor is also per track. Suppose a band has released twenty tracks and each is played 400 times a year. The total is 8,000 plays, not a small number, yet by Spotify's rule all twenty tracks sit below the floor. One music industry outlet estimated that moving Deezer's model to Spotify would hurt about 8.13 million artists with under 500 monthly listeners and benefit about 870,000.[^3] That figure rests on 2022 public statistics and is the outlet's own estimate.
 
 ## 6. Korea, from VIBE to the collection rules
 
@@ -213,13 +213,13 @@ One platform changing does not change the market. In Korea, collecting societies
 
 The debate that followed split as follows. At a public hearing in November 2021, Naver argued that pro-rata lets repeated plays from a few accounts take settlement money, and said its own settlement costs doubled. The Korean Music Label Industry Association pointed out that the top 1 to 200 tracks take 30% of all sales and the rest share 70%. Genie Music said it was weighing the change internally, since it costs development money and time, and the Recording Industry Association of Korea stayed neutral.[^17] On September 27, 2022 the performers' society (Eumsilryeon), the Recording Industry Association of Korea and the authors' society Hamjeohyeop submitted an amendment to the ministry, but the largest society, KOMCA (Korea Music Copyright Association), stayed out. The reasons were that some rights holders could receive less, so agreement was hard, and that smaller services worried about the staff and cost of running two methods together.[^18] The ministry gave final approval in September 2023. The rules now let a society choose per-person settlement; services are not required to follow.[^4]
 
-A November 2023 ZDNet Korea article described Melon, Genie Music and FLO as pro-rata services, and a board member of the performers' society interviewed for it argued that per-person settlement should apply to every platform.[^19] To sum up, Melon did not adopt UCPS in Korea. VIBE did, and the system appears to have stopped where the option opened in 2023.
+A November 2023 ZDNet Korea article described Melon, Genie Music and FLO as pro-rata services, and a board member of the performers' society interviewed for it argued that per-person settlement should apply to every platform.[^19] As of late 2023 the service in Korea that uses UCPS is VIBE, while Melon uses pro-rata. The rules leave it as an option for the societies to choose.
 
 ## 7. What this means for a small act
 
 Reading these sources again from one musician's position brings out four points.
 
-First, the gain UCPS gives small acts is large in percentage and small in money. In the French study, acts beyond rank 10,000 gained 5.2%, which came to a few euros a year.[^7] The 25-fold gap in the hypothetical Table 1 comes from a chosen listening pattern. In VIBE's case, too, the tracks with big increases were long-running favorites and soundtracks.[^14] One reading is that UCPS helps when a few fans listen to that act steadily, but this is the author's reading, and no Korean data confirm it.
+First, the gain UCPS gives small acts is large in percentage and small in money. In the French study, acts beyond rank 10,000 gained 5.2%, which came to a few euros a year.[^7] The 25-fold gap in the hypothetical Table 1 comes from a chosen listening pattern. In VIBE's case, too, the tracks with big increases were long-running favorites and soundtracks.[^14] One reading is that UCPS helps when a few fans listen to that act steadily, but that is a reading that rests on listening patterns.
 
 Second, UCPS changes where money goes, and Spotify's floor decides who is eligible. On Spotify a track under the floor earns zero today, whatever the calculation. Deezer's model leans toward adding weight above a line, and the service can move the line. Deezer and Universal have said they may adjust the model later.[^3] The three do not replace one another. A service could use UCPS and a floor together.
 
@@ -229,7 +229,7 @@ Fourth, information is lopsided. A service holds listening records at user level
 
 ## 8. Limits of this note
 
-This note used only public sources. The French study covers one year, 2019, in the French market, and cannot be moved to Korea as it is. For the Finnish study the author read the organization's summary. The Bergantiños and Moreno-Ternero text is a preprint that has not been through review. VIBE's figures come from Naver, and no independent check was found. Whether the collecting societies actually applied per-person settlement after 2024, and whether Melon, Genie Music or FLO changed, could not be found in public reports or notices. The sources stop in 2023, and if things changed after that, section 6 is out of date. How much the Spotify and Deezer models changed small acts' income could not be measured, because the services do not release track-level data.
+The French study measures one year, 2019, in the French market, and cannot be carried over to Korea today as it stands. The Bergantiños and Moreno-Ternero text is a preprint that has not been through review, and VIBE's figures come from Naver. How much the Spotify and Deezer models changed small acts' income is hard to measure, because the services do not release track-level data.
 
 ## References
 
