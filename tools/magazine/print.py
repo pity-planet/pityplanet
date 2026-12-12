@@ -144,7 +144,7 @@ def build_html(iss, pages):
         f = a['fm']
         title = B.g(f, 'title', 'ko'); dek = B.g(f, 'dek', 'ko'); tag = B.g(f, 'tag', 'ko')
         author = f.get('author', '').strip() or '에디터 @yhk'
-        summ = f.get('summary_ko', '')
+        summ = f.get('summary_ko', '').replace('\\n', ' ')
         chs = article_chapters(a)
         short = esc(title).replace('"', '')
         kind = kind_of(a)

@@ -23,6 +23,11 @@ WM_SYMBOL = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wm_sy
 
 
 def esc(s): return html.escape(s, quote=True)
+def summ_ps(en, ko):
+    """Summary body: a literal `\\n` inside summary_ko / summary_en starts a new paragraph."""
+    e, k = [x.strip() for x in en.split('\\n')], [x.strip() for x in ko.split('\\n')]
+    n = max(len(e), len(k)); e += [''] * (n - len(e)); k += [''] * (n - len(k))
+    return ''.join(f'<p class="sb">{bi(esc(a), esc(b))}</p>' for a, b in zip(e, k))
 def bi(en, ko): return f'<span class="en">{en}</span><span class="ko">{ko}</span>'
 def issue_parts(fm, lang):
     n = re.sub(r'\D', '', str(fm.get('title_en', '') or '')) or '0'
@@ -755,7 +760,7 @@ def page_article(issue, i, B='../../../'):
     byline = catchip + '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
     sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
     if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
-    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se), esc(sk))}</p></aside>' if sk else ''
+    summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p>{summ_ps(se, sk)}</aside>' if sk else ''
     # editor's pull quote (excerpt_*) with optional caption/source line (caption_*); empty fields print nothing
     xk, xe = fm.get('excerpt_ko', ''), fm.get('excerpt_en', '') or fm.get('excerpt_ko', '')
     ck, ce = fm.get('caption_ko', ''), fm.get('caption_en', '') or fm.get('caption_ko', '')
