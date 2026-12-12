@@ -23,6 +23,8 @@ date: 2026-12-12
 === ko
 ## Ⅰ. 서론
 
+> [질문] 샤프트식 연출은 어떻게 한 제작사의 문법이 되었다가 관습이 되었고, 생성형 AI는 그 경로를 어떻게 바꾸는가?
+
 ### 1. 문제 제기
 
 어떤 애니메이션은 몇 장면만 보아도 누가 만들었는지 짐작할 수 있다. 인물의 얼굴을 정면으로 보여주는 대신 비스듬히 기울이고, 대화가 이어지는 동안 인물의 표정보다 머리핀이나 눈동자, 손끝 같은 일부를 반복해서 보여준다. 배경은 현실적인 공간을 재현하기보다 기하학적인 구조물과 문자, 상징적인 패턴으로 채워진다. 인물이 움직이지 않는 장면에서도 화면은 끊임없이 바뀐다. 짧은 컷이 연달아 이어지고, 실사 사진과 일러스트가 한 장면 안에 섞이며, 때로는 화면에 삽입된 글자가 대사나 내레이션보다 강한 인상을 남긴다.
@@ -69,8 +71,12 @@ date: 2026-12-12
 
 [*] 프랑스어권에서 쓰는 예술 분류로, 건축에서 시작해 비디오게임에 이르는 열 분야를 꼽는다.
 
+다음 장은 이 질문을 열 가지 예술로 넓히기 위해 분류의 틀과 네 가지 개념을 정한다.
+
 
 ## Ⅱ. 열 가지 예술의 분류
+
+> [질문] 열 가지 예술의 분류는 무엇을 견주는 틀로 쓸 수 있고, 스타일과 기법, 문법과 미학은 어떻게 갈리는가?
 
 ### 1. 분류의 성격
 
@@ -113,7 +119,11 @@ date: 2026-12-12
 
 첫째, 스타일은 작품에서 반복적으로 관찰되는 표면적 특징이다. 특정한 색채, 구도, 질감, 화면 비율, 문장 길이, 음색 등이 여기에 해당한다. 스타일은 창작자를 식별하는 단서가 될 수 있지만, 그 자체가 작품의 구조를 설명하지는 못한다.
 
-둘째, 기법은 창작자가 표현을 위해 사용하는 개별적인 수단이다. 점묘법, 콜라주, 몽타주, 샘플링, 자동기술법, 카메라 이동, 비선형 서사 등이 이에 해당한다.
+둘째, 기법은 창작자가 표현을 위해 사용하는 개별적인 수단이다. 점묘법*, 콜라주, 몽타주, 샘플링, 자동기술법**, 카메라 이동, 비선형 서사 등이 이에 해당한다.
+
+[*] 점묘법은 작은 색점을 찍어 형태와 색을 만드는 회화 기법이다.
+
+[**] 자동기술법은 의식의 통제 없이 떠오르는 대로 쓰거나 그리는 초현실주의의 방법이다.
 
 셋째, 문법은 이런 요소들이 어떤 관계를 맺고 배열되는지를 결정하는 규칙이다. 무엇을 먼저 보여주는지, 무엇을 생략하는지, 어떤 요소를 반복하는지, 서로 다른 요소를 어떻게 충돌시키는지에 관한 체계다.
 
@@ -138,8 +148,12 @@ date: 2026-12-12
 
 오히려 중요한 것은 문법을 만들어내고 갱신하는 과정이다. 무엇을 표현할 것인지 결정하고, 표현 수단을 선택하며, 생성된 결과 가운데 무엇을 남기고 무엇을 버릴지 판단하는 일이다.
 
+다음 장은 가장 물질적인 두 예술, 건축과 조각에서 재료와 공간이 문법이 되는 과정을 본다.
+
 
 ## Ⅲ. 건축과 조각
+
+> [질문] 건축과 조각에서 창작자는 재료와 공간의 조건을 어떻게 문법으로 바꾸었는가?
 
 ### 제1예술 건축
 
@@ -252,7 +266,11 @@ date: 2026-12-12
 
 조각의 문법은 재료의 무게와 표면, 관람자가 작품 주위를 도는 신체의 경험에 묶여 있다. 이미지 생성 도구는 조각의 모습을 그릴 수 있어도 재료가 놓인 공간에서 일어나는 일을 만들지는 못한다. 권오상이 사진의 표면성을 입체로 옮긴 방식을 화면 속 이미지로만 따라 하면 그 옮기는 과정이 빠진다. 형태를 탐색하는 단계에서는 AI가 쓸모 있을 수 있다. 그때 작가의 몫은 어느 형태를 실제 재료로 옮길지 정하는 쪽으로 이동한다.
 
+다음 장은 보는 방식과 듣는 방식을 바꾼 시각예술과 음악으로 넘어간다.
+
 ## Ⅳ. 시각예술과 음악
+
+> [질문] 시각예술과 음악은 보는 방식과 듣는 방식을 어떻게 다시 정의했는가?
 
 ### 제3예술 시각예술
 
@@ -320,7 +338,9 @@ date: 2026-12-12
 
 #### 1. 피에르 셰페르
 
-프랑스의 작곡가 피에르 셰페르(Pierre Schaeffer)는 구체음악(musique concrète)의 창시자로 알려져 있다.
+프랑스의 작곡가 피에르 셰페르(Pierre Schaeffer)는 구체음악*(musique concrète)의 창시자로 알려져 있다.
+
+[*] 구체음악은 악보 대신 녹음한 소리를 자르고 붙이고 바꿔서 만드는 음악이다. 1940년대 말 프랑스 방송국 스튜디오에서 시작되었다.
 
 구체음악은 악보에 기록된 음표를 연주하는 방식에서 벗어나, 실제로 녹음된 소리를 음악의 재료로 사용하는 접근이다. 기차 소리와 문 여닫는 소리, 사람의 목소리, 기계음 등을 녹음하고 편집해 새로운 음악적 구조를 만든다.
 
@@ -375,7 +395,11 @@ date: 2026-12-12
 
 음악은 학습 자료가 풍부해 장르의 관습을 재현하기 쉬운 예술이다. 셰페르가 녹음된 소리를 음악의 재료로 받아들인 일은 새 음색을 더한 데서 멈추지 않고 음악의 단위를 바꾸었다. 학습된 모델은 이미 있는 단위 안에서 조합을 늘리는 데 강하고, 단위 자체를 바꾸는 결정은 그 바깥에서 시작되는 경우가 많다. 이케다 료지처럼 주파수와 음량의 물리적 강도를 작품의 요소로 삼는 작업은 재생 공간과 청취 조건까지 설계에 들어가므로 음원 파일만으로는 전달되지 않는다.
 
+다음 장은 매체가 언어와 신체인 문학과 공연예술을 본다.
+
 ## Ⅴ. 문학과 공연예술
+
+> [질문] 문학과 공연예술은 언어와 신체의 규칙을 어떤 방식으로 흔들었는가?
 
 ### 제5예술 문학
 
@@ -487,8 +511,12 @@ date: 2026-12-12
 
 이 점에서 공연예술은 AI 시대의 창작 문법을 생각할 때 중요한 반례가 된다. AI가 움직임을 생성하고 영상으로 재현할 수 있더라도, 실제 신체가 특정한 공간과 시간에 존재한다는 사실은 별도의 예술적 조건으로 남는다.
 
+다음 장은 편집과 기술을 문법으로 만든 영화와 미디어예술을 본다.
+
 
 ## Ⅵ. 영화와 미디어예술
+
+> [질문] 영화와 미디어예술에서 편집과 기술은 어떻게 독자적인 문법이 되었는가?
 
 ### 제7예술 영화
 
@@ -560,13 +588,15 @@ date: 2026-12-12
 
 ### 제8예술 미디어예술
 
-미디어예술은 라디오와 텔레비전, 사진, 전자매체를 비롯해 디지털 기술을 활용하는 다양한 예술적 실천을 포함한다. 프랑스 문화부의 예술사 자료는 디지털예술을 컴퓨터 언어의 특성을 활용하는 다양한 창작 영역으로 설명한다. 동시에 그 범위가 명확히 고정되어 있지 않으며, 예술과 과학, 기술이 결합하는 과정에서 계속 변화한다고 밝힌다.[^45]
+미디어예술은 라디오와 텔레비전, 사진, 전자매체를 비롯해 디지털 기술을 활용하는 다양한 예술적 실천을 포함한다. 프랑스 문화부의 예술사 자료는 디지털예술을 컴퓨터 언어의 특성을 활용하는 다양한 창작 영역으로 설명한다. 동시에 그 범위가 명확히 고정되어 있지 않으며, 예술과 과학, 기술이 결합하는 과정에서 계속 변화한다고 밝힌다.[^45] 레프 마노비치는 『새로운 미디어의 언어』에서 디지털 매체를 수로 표현되고 모듈로 이루어져 자동으로 변형될 수 있는 대상으로 설명한다.[^46]
 
 미디어예술의 중요한 특징은 매체가 전달 수단을 넘어 작품의 일부가 된다는 점이다.
 
 #### 1. 니콜라스 쇠페르
 
-프랑스의 니콜라스 쇠페르(Nicolas Schöffer)는 1956년 사이버네틱 조각 《CYSP 1》을 제작했다.
+프랑스의 니콜라스 쇠페르(Nicolas Schöffer)는 1956년 사이버네틱* 조각 《CYSP 1》을 제작했다.
+
+[*] 사이버네틱스는 생물과 기계가 정보를 주고받으며 스스로 조절하는 방식을 함께 다루는 학문으로, 1948년 노버트 위너의 책으로 이름이 알려졌다.
 
 이 작품은 빛과 소리, 환경의 변화에 반응하는 움직이는 조각이다. 이 조각은 고정된 형태 대신 주변 환경과 주고받는 시스템으로 짜여 있다.
 
@@ -574,7 +604,7 @@ date: 2026-12-12
 
 #### 2. 모리스 베나윤
 
-프랑스의 미디어 아티스트 모리스 베나윤(Maurice Benayoun)은 가상현실과 인터랙티브 설치로 관객의 행동이 작품의 구성 요소가 되는 방식을 실험했다. 이 작품은 장바티스트 바리에르의 음악과 함께 몰입형 CAVE 설치로 만들어졌고, 촬영한 부분은 화면에서 지워져 검은 실루엣으로 바뀐다. 1998년 아르스 일렉트로니카 인터랙티브 아트 부문에서 골든 니카를 받았다.[^46]
+프랑스의 미디어 아티스트 모리스 베나윤(Maurice Benayoun)은 가상현실과 인터랙티브 설치로 관객의 행동이 작품의 구성 요소가 되는 방식을 실험했다. 이 작품은 장바티스트 바리에르의 음악과 함께 몰입형 CAVE 설치로 만들어졌고, 촬영한 부분은 화면에서 지워져 검은 실루엣으로 바뀐다. 1998년 아르스 일렉트로니카 인터랙티브 아트 부문에서 골든 니카를 받았다.[^47]
 
 《World Skin》(1997)은 전쟁 사진과 가상공간, 관객의 촬영 행위를 결합한 작품이다. 관객은 가상공간 안에서 사진을 찍을 수 있지만, 사진을 촬영하는 행위는 이미지의 일부를 사라지게 하는 결과를 가져온다.
 
@@ -582,7 +612,7 @@ date: 2026-12-12
 
 #### 3. 일본의 다이토 마나베
 
-일본의 미디어 아티스트 다이토 마나베(Daito Manabe)는 신체와 전자신호, 알고리즘, 영상기술을 결합한다. 2008년의 《Electric Stimulus to Face》는 음악에 맞춰 얼굴 근육에 전기 자극을 보내는 작업이다.[^47]
+일본의 미디어 아티스트 다이토 마나베(Daito Manabe)는 신체와 전자신호, 알고리즘, 영상기술을 결합한다. 2008년의 《Electric Stimulus to Face》는 음악에 맞춰 얼굴 근육에 전기 자극을 보내는 작업이다.[^48]
 
 그의 작업은 얼굴 근육의 움직임과 전기신호를 시각적·음향적 결과로 변환하거나, 신체의 움직임을 디지털 시스템과 연결한다.
 
@@ -594,7 +624,7 @@ date: 2026-12-12
 
 대표작 《Light Barrier》는 빛과 거울, 안개 등의 물리적 조건을 이용해 공중에 빛의 형태를 구성하는 작업이다. 작품은 디지털 이미지가 화면 안에 존재한다는 관념을 넘어, 빛과 공간의 물리적 상호작용으로 이미지를 구현한다.
 
-이 작업은 2016년 광주 국립아시아문화전당에서 선보인 세 번째 판이 있다. 작품 제작에는 미미 손과 엘리엇 우즈 외에도 한국의 엔지니어와 사운드 디자이너가 참여했다.[^48]
+이 작업은 2016년 광주 국립아시아문화전당에서 선보인 세 번째 판이 있다. 작품 제작에는 미미 손과 엘리엇 우즈 외에도 한국의 엔지니어와 사운드 디자이너가 참여했다.[^49]
 
 이 사례는 미디어예술에서 독자적인 문법이 개인의 스타일만으로 만들어지지 않는다는 사실을 보여준다. 예술가와 엔지니어, 공간과 기술이 함께 작품의 표현 체계를 구성한다.
 
@@ -606,7 +636,7 @@ date: 2026-12-12
 
 #### 6. 영미권의 로런 리 매카시
 
-미국의 작가 로런 리 매카시(Lauren Lee McCarthy)는 감시와 자동화, 인간관계의 기술적 매개를 탐구한다. 《LAUREN》(2017년~)에서는 참가자의 집에 설치한 카메라와 마이크, 스위치로 작가가 사람 스마트홈 비서가 되어 원격으로 생활을 돌본다.[^49]
+미국의 작가 로런 리 매카시(Lauren Lee McCarthy)는 감시와 자동화, 인간관계의 기술적 매개를 탐구한다. 《LAUREN》(2017년~)에서는 참가자의 집에 설치한 카메라와 마이크, 스위치로 작가가 사람 스마트홈 비서가 되어 원격으로 생활을 돌본다.[^50]
 
 그의 작업은 일상적인 관계와 행동이 기술로 기록되고 관리되는 상황을 다룬다. 관객은 작품을 경험하면서 자신이 기술을 사용하는 주체인지, 기술에 관찰되는 대상인지 질문하게 된다.
 
@@ -617,7 +647,11 @@ date: 2026-12-12
 
 미디어예술은 기술을 재료로 삼는 예술이라 AI도 하나의 재료로 들어온다. 김치앤칩스가 빛과 공간의 물리적 조건을 작품의 구조로 삼았듯, AI를 쓰는 미디어 작업에서도 질문은 모델을 작품 안 어디에 둘지에서 시작한다. 관객과 맺는 관계가 작품의 핵심인 예술이어서, 모델이 만든 결과보다 그것이 상영되는 조건이 작품의 성격을 정한다.
 
+다음 장은 독자와 이용자의 행동까지 설계하는 만화와 비디오게임을 본다.
+
 ## Ⅶ. 만화와 비디오게임
+
+> [질문] 만화와 비디오게임은 읽기와 행동의 규칙을 어떻게 설계하는가?
 
 ### 제9예술 만화
 
@@ -625,7 +659,7 @@ date: 2026-12-12
 
 프랑스어권에서 만화는 ‘제9예술(Neuvième art)’로 불린다. 이 명칭은 만화가 대중오락을 넘어 독자적인 예술 언어를 갖춘 매체라는 인식과 연결된다.
 
-프랑스 문화부의 만화 역사 자료는 19세기 로돌프 퇴프퍼(Rodolphe Töpffer)의 연속 그림과 서사 실험에서 만화의 초기 역사를 찾는다. 1845년 퇴프퍼가 발표한 《생리학적 연구(Essai de physiognomonie)》는 그래픽 서사의 표현 방식을 다룬 초기 저작으로 소개된다.[^50]
+프랑스 문화부의 만화 역사 자료는 19세기 로돌프 퇴프퍼(Rodolphe Töpffer)의 연속 그림과 서사 실험에서 만화의 초기 역사를 찾는다. 1845년 퇴프퍼가 발표한 《생리학적 연구(Essai de physiognomonie)》는 그래픽 서사의 표현 방식을 다룬 초기 저작으로 소개된다.[^51]
 
 <figure class="chart pic" id="fig3">
 <figcaption><b>그림 3</b> 로돌프 퇴프퍼, 『무슈 자보 이야기』(1833) 6쪽.</figcaption>
@@ -635,15 +669,15 @@ date: 2026-12-12
 
 #### 1. 윌 아이스너
 
-미국의 만화가 윌 아이스너(Will Eisner)는 만화를 ‘순차예술(Sequential Art)’로 설명했다. ‘순차예술’이라는 말은 1985년 책 『Comics and Sequential Art』에서 나왔고, 아이스너는 칸을 연속된 동작의 한 토막을 붙잡는 장치로 보았다.[^51]
+미국의 만화가 윌 아이스너(Will Eisner)는 만화를 ‘순차예술(Sequential Art)’로 설명했다. ‘순차예술’이라는 말은 1985년 책 『Comics and Sequential Art』에서 나왔고, 아이스너는 칸을 연속된 동작의 한 토막을 붙잡는 장치로 보았다.[^52]
 
-그는 만화가 이미지와 이미지 사이의 관계로 시간과 사건을 전한다고 보았다. 독자는 한 칸에서 다음 칸으로 이동하면서 생략된 시간과 움직임을 상상한다.
+그는 만화가 이미지와 이미지 사이의 관계로 시간과 사건을 전한다고 보았다. 독자는 한 칸에서 다음 칸으로 이동하면서 생략된 시간과 움직임을 상상한다. 맥클라우드는 칸 사이의 빈 곳을 독자가 채우는 일을 ‘클로저(closure)’라 불렀다.[^53]
 
 만화의 문법은 바로 이 생략에 있다. 만화가 모든 움직임을 보여주지 않기 때문에 독자는 이미지 사이의 공백을 스스로 채운다.
 
 #### 2. 크리스 웨어
 
-미국의 만화가 크리스 웨어(Chris Ware)는 페이지의 구성과 반복적인 도형, 시간의 분절을 활용해 독특한 그래픽 서사를 만든다. 웨어는 한 쪽을 만드는 데 대개 40시간쯤 걸린다고 말했고, 『Building Stories』는 읽는 순서가 정해지지 않은 낱권들이 든 상자 책이다.[^52]
+미국의 만화가 크리스 웨어(Chris Ware)는 페이지의 구성과 반복적인 도형, 시간의 분절을 활용해 독특한 그래픽 서사를 만든다. 웨어는 한 쪽을 만드는 데 대개 40시간쯤 걸린다고 말했고, 『Building Stories』는 읽는 순서가 정해지지 않은 낱권들이 든 상자 책이다.[^54]
 
 그의 작품에서 페이지는 이야기를 담는 그릇이 아니다. 독자가 시선을 이동하고 정보를 연결하는 하나의 구조다. 작은 칸과 반복되는 이미지, 서로 다른 시간의 층위가 결합하면서 독자는 페이지를 읽는 동시에 해석하게 된다.
 
@@ -657,9 +691,11 @@ date: 2026-12-12
 
 #### 4. 프랑스의 루이스 트롱댕과 우바포
 
-프랑스 만화가 루이스 트롱댕(Lewis Trondheim)은 만화의 규칙을 실험하는 집단 우바포(OuBaPo, Ouvroir de Bande Dessinée Potentielle)의 활동과도 연결된다. 우바포는 1992년 11월 출범해 L'Association에서 책을 냈고, 1997년 첫 선집 《OuPus》를 펴냈다.[^53]
+프랑스 만화가 루이스 트롱댕(Lewis Trondheim)은 만화의 규칙을 실험하는 집단 우바포(OuBaPo, Ouvroir de Bande Dessinée Potentielle)의 활동과도 연결된다. 우바포는 1992년 11월 출범해 L'Association에서 책을 냈고, 1997년 첫 선집 《OuPus》를 펴냈다.[^55]
 
-우바포는 문학의 형식 실험 집단 울리포(OuLiPo)의 영향을 받아 만화의 형식적 제약과 규칙을 실험했다. 특정한 칸의 배열이나 반복 규칙, 이미지의 제한을 설정하고 그 안에서 새로운 만화적 가능성을 탐색했다.
+우바포는 문학의 형식 실험 집단 울리포*(OuLiPo)의 영향을 받아 만화의 형식적 제약과 규칙을 실험했다. 특정한 칸의 배열이나 반복 규칙, 이미지의 제한을 설정하고 그 안에서 새로운 만화적 가능성을 탐색했다.
+
+[*] 울리포는 1960년 레몽 크노와 프랑수아 르 리오네가 세운 문학 실험 집단으로, 글쓰기에 형식적 제약을 두는 작업을 한다.
 
 규칙을 먼저 세우고 그것을 변형하는 과정에서 새로운 표현이 나올 수 있다는 점을 보여준다.
 
@@ -671,7 +707,7 @@ date: 2026-12-12
 
 이 방식은 장면 사이의 공백과 시간의 간격을 새롭게 활용할 수 있게 한다. 긴 여백은 긴장과 기다림을 만들고, 화면 아래에 숨겨진 이미지는 다음 장면을 기대하게 만든다.
 
-프랑스 문화부의 만화 연표는 2014년 한국 웹툰 플랫폼의 확산을 디지털 만화의 새로운 형식이 널리 퍼진 계기로 기록한다.[^50]
+프랑스 문화부의 만화 연표는 2014년 한국 웹툰 플랫폼의 확산을 디지털 만화의 새로운 형식이 널리 퍼진 계기로 기록한다.[^51]
 
 #### 6. 영미권의 틸리 월든
 
@@ -689,7 +725,9 @@ date: 2026-12-12
 
 비디오게임은 기존 예술과 다른 방식으로 의미를 생산한다. 게임은 이미지와 소리, 서사를 제공하지만 그것만으로 완성되지 않는다. 이용자의 행동과 선택, 규칙과 피드백이 작품의 일부가 된다.
 
-게임을 이해하기 위해 중요한 개념 가운데 하나는 절차적 수사(Procedural Rhetoric)다. 게임 연구자 이언 보고스트(Ian Bogost)는 게임의 규칙과 절차가 특정한 관점이나 논리를 전달할 수 있다고 설명한다.
+게임을 이해하기 위해 중요한 개념 가운데 하나는 절차적 수사*(Procedural Rhetoric)다. 게임 연구자 이언 보고스트(Ian Bogost)는 게임의 규칙과 절차가 특정한 관점이나 논리를 전달할 수 있다고 설명한다.[^56]
+
+[*] 규칙과 절차가 논거 구실을 해서, 이용자가 직접 해 보며 주장을 따져 보게 하는 설득 방식이다.
 
 게임은 대사나 이미지로만 주장하지 않는다. 이용자가 어떤 행동을 할 수 있고, 어떤 행동이 금지되며, 어떤 결과가 나는지로 세계를 보는 관점을 전한다.
 
@@ -705,7 +743,7 @@ date: 2026-12-12
 
 #### 2. 코지마 히데오
 
-코지마 히데오(Hideo Kojima)는 게임의 서사와 시스템, 영화적 연출을 결합해 온 창작자다. 코지마는 《데스 스트랜딩》을 출시 전 ‘소셜 스트랜드 시스템’ 또는 ‘스트랜드 게임’이라 불렀지만, 나중에는 새 장르를 만들려는 것은 아니라고 말하기도 했다.[^54] 이름이 먼저 나가고 해명이 뒤따랐다.
+코지마 히데오(Hideo Kojima)는 게임의 서사와 시스템, 영화적 연출을 결합해 온 창작자다. 코지마는 《데스 스트랜딩》을 출시 전 ‘소셜 스트랜드 시스템’ 또는 ‘스트랜드 게임’이라 불렀지만, 나중에는 새 장르를 만들려는 것은 아니라고 말하기도 했다.[^57] 이름이 먼저 나가고 해명이 뒤따랐다.
 
 《메탈 기어》 시리즈는 잠입이라는 규칙으로 전투 중심의 액션게임과 다른 경험을 내놓았다. 이용자는 적을 제거하는 대신 적의 시선을 피하고 공간을 통과해야 한다.
 
@@ -717,13 +755,13 @@ date: 2026-12-12
 
 플레이어는 과거의 실종 사건을 다시 조사하며 여러 인물의 진술과 기억을 조합한다. 게임은 단서를 수집하는 데서 끝나지 않고, 플레이어가 기억의 조각을 어떻게 연결하는가에 따라 사건을 이해하도록 만든다.
 
-2025년 인디펜던트 게임 페스티벌(IGF) 자료는 이 작품을 기억의 조각을 조합해 오래된 사건을 해결하는 추리게임으로 소개했다.[^55]
+2025년 인디펜던트 게임 페스티벌(IGF) 자료는 이 작품을 기억의 조각을 조합해 오래된 사건을 해결하는 추리게임으로 소개했다.[^58]
 
 소미의 작업은 게임의 서사적 의미가 텍스트만으로 구성되지 않는다는 점을 보여준다. 플레이어가 정보를 배열하고 추론하는 행위 자체가 서사의 일부다.
 
 #### 4. 대만의 레드캔들게임즈
 
-대만의 독립 게임 개발사 레드캔들게임즈(Red Candle Games)는 《나인 솔즈(Nine Sols)》에서 도교와 사이버펑크를 합친 세계관, 곧 개발사가 ‘타오펑크(taopunk)’라 부르는 설정에 정교한 액션 시스템을 결합했다.[^56]
+대만의 독립 게임 개발사 레드캔들게임즈(Red Candle Games)는 《나인 솔즈(Nine Sols)》에서 도교와 사이버펑크를 합친 세계관, 곧 개발사가 ‘타오펑크(taopunk)’라 부르는 설정에 정교한 액션 시스템을 결합했다.[^59]
 
 게임의 시각적 스타일은 동양화와 전통적 문양의 요소를 활용하지만, 그것을 단순한 장식으로 사용하지 않는다. 전투 시스템과 공간, 서사적 설정이 함께 작동하면서 작품의 세계관을 구성한다.
 
@@ -731,13 +769,13 @@ date: 2026-12-12
 
 #### 5. 영미권의 인디게임
 
-미국의 게임 개발자 토비 폭스(Toby Fox)는 《언더테일(Undertale)》에서 전투와 대화, 선택의 관계를 새롭게 구성했다. 폭스는 출시 전 인터뷰에서 적을 죽이느냐 마느냐의 선택이 계속 의미를 가질 것이라고 말했다.[^57]
+미국의 게임 개발자 토비 폭스(Toby Fox)는 《언더테일(Undertale)》에서 전투와 대화, 선택의 관계를 새롭게 구성했다. 폭스는 출시 전 인터뷰에서 적을 죽이느냐 마느냐의 선택이 계속 의미를 가질 것이라고 말했다.[^60]
 
 게임의 규칙은 플레이어가 적을 물리치는 방식만 제공하지 않는다. 적과 대화하거나 공격하지 않는 선택도 가능하다. 게임은 플레이어의 행동을 기억하고, 그 행동을 서사의 일부로 반영한다.
 
 제니 자오 샤(Jenny Jiao Hsia)의 《컨슘 미(Consume Me)》는 개인적인 경험을 게임의 시스템으로 전환한 사례다. 플레이어는 주인공의 일정을 관리하고, 외모와 학업, 인간관계와 일상적인 과제를 조정해야 한다. 게임의 규칙은 성장과 자기관리의 압박을 경험하게 하는 장치로 작동한다.
 
-2025년 IGF는 《Consume Me》를 최고상과 누오보상을 수상한 작품으로 선정했다. 이 작품은 게임의 규칙이 개인적 경험과 사회적 압력을 표현하는 방식으로 활용될 수 있음을 보여준다.[^58] 당시 결선 진출작과 수상작 전체는 IGF 누리집에 있다.[^59]
+2025년 IGF는 《Consume Me》를 최고상과 누오보상을 수상한 작품으로 선정했다. 이 작품은 게임의 규칙이 개인적 경험과 사회적 압력을 표현하는 방식으로 활용될 수 있음을 보여준다.[^61] 당시 결선 진출작과 수상작 전체는 IGF 누리집에 있다.[^62]
 
 #### 6. 제10예술의 문법
 
@@ -747,8 +785,12 @@ date: 2026-12-12
 
 이런 점에서 게임은 생성형 AI 시대의 창작 문법을 연구하는 데 매우 중요한 사례다. AI가 이미지와 음성, 대사를 생성할 수 있게 되더라도, 이용자의 행동과 시스템의 규칙을 어떤 관계로 설계할 것인지는 별도의 창작 과제로 남는다.
 
+다음 장은 열 예술의 사례를 가로질러 공통점을 묻는다.
+
 
 ## Ⅷ. 열 가지 예술의 공통점
+
+> [질문] 문법을 바꾼 창작자들은 무엇을 공유하며, 성공한 문법은 어떻게 관습이 되는가?
 
 앞에서 살펴본 열 가지 예술은 서로 다른 재료와 표현 수단을 사용한다. 그러나 독자적인 문법을 형성한 작가들의 작업을 비교하면 몇 가지 공통점을 발견할 수 있다.
 
@@ -783,13 +825,15 @@ date: 2026-12-12
 
 새로운 문법은 처음에는 규칙을 어기는 행위로 나타나고, 받아들여진 뒤에는 규칙이 된다. 연구 질문의 나머지 절반이다. 샤프트의 사례만 보면 한 제작사의 운명처럼 보이지만 같은 경로는 다른 예술에서도 확인된다.
 
-건축에서는 르 코르뷔지에를 비롯한 유럽 근대 건축가들의 작업이 1932년 뉴욕 현대미술관 전시와 헨리러셀 히치콕, 필립 존슨의 책 『국제주의 양식』을 거치며 하나의 양식으로 묶였다.[^60] 개인의 발명이 전시와 책에서 양식이라는 이름을 얻으면 뒤따르는 건축가들이 쓸 수 있는 목록이 된다. 미술에서는 뒤샹의 레디메이드가 비슷한 길을 걸었다. 페터 뷔르거는 『아방가르드의 이론』에서 아방가르드가 예술 제도를 겨냥했지만 그 도발이 다시 제도 안에서 작품으로 받아들여지는 역설을 짚는다.[^61] 변기가 전시장에 놓인 사건은 제도가 흡수한 뒤 개념미술이 기댈 선례가 되었다.
+건축에서는 르 코르뷔지에를 비롯한 유럽 근대 건축가들의 작업이 1932년 뉴욕 현대미술관 전시와 헨리러셀 히치콕, 필립 존슨의 책 『국제주의 양식』을 거치며 하나의 양식으로 묶였다.[^63] 개인의 발명이 전시와 책에서 양식이라는 이름을 얻으면 뒤따르는 건축가들이 쓸 수 있는 목록이 된다. 미술에서는 뒤샹의 레디메이드가 비슷한 길을 걸었다. 페터 뷔르거는 『아방가르드의 이론』에서 아방가르드가 예술 제도를 겨냥했지만 그 도발이 다시 제도 안에서 작품으로 받아들여지는 역설을 짚는다.[^64] 변기가 전시장에 놓인 사건은 제도가 흡수한 뒤 개념미술이 기댈 선례가 되었다.
 
-이 경로를 일반 이론으로 옮기면 두 가지 설명이 있다. 하워드 베커는 『예술 세계』에서 예술을 여러 사람이 협력해 만드는 활동으로 보고, 관습이 그 협력을 가능하게 하는 대신 혁신을 어렵게 만든다고 설명한다.[^62] 비평가와 유통 담당자, 관객이 같은 약속을 공유해야 작품이 돌아가기 때문이다. 폴 디마지오와 월터 파월은 불확실한 환경에서 조직들이 성공한 조직을 따라 하며 서로 닮아 간다고 논했다.[^63] 샤프트식 연출이 다른 제작사와 팬 영상으로 퍼진 과정은 이 설명과 맞아떨어진다.
+이 경로를 일반 이론으로 옮기면 두 가지 설명이 있다. 하워드 베커는 『예술 세계』에서 예술을 여러 사람이 협력해 만드는 활동으로 보고, 관습이 그 협력을 가능하게 하는 대신 혁신을 어렵게 만든다고 설명한다.[^65] 비평가와 유통 담당자, 관객이 같은 약속을 공유해야 작품이 돌아가기 때문이다. 폴 디마지오와 월터 파월은 불확실한 환경에서 조직들이 성공한 조직을 따라 하며 서로 닮아 간다고 논했다.[^66] 샤프트식 연출이 다른 제작사와 팬 영상으로 퍼진 과정은 이 설명과 맞아떨어진다. 영화에서는 보드웰과 스테이저, 톰프슨이 1917년부터 1960년까지의 할리우드 스타일을 하나의 규범 체계로 분석했다.[^67] 부르디외는 문학장을 분석하면서 작가들이 장 안의 자리를 두고 겨루는 가운데 새 형식이 인정받는다고 보았다.[^68] 보든의 구분을 빌리면 문법을 바꾸는 창작은 규칙이 정한 공간 자체를 바꾸는 변형적 창의성에 해당하고, 관습이 된 문법 안에서 하는 작업은 그 공간을 탐색하는 창의성에 가깝다.[^69]
 
 종합하면 성공한 문법은 이름이 붙고, 제도가 받아들이고, 모방의 비용이 내려가는 순서로 관습이 된다. 마지막 단계에서 문법은 겉으로 드러나는 요소의 목록으로 줄어들기 쉽다. 이 점이 다음 장의 문제와 이어진다. 생성형 AI는 목록으로 줄어든 문법을 가장 빠르게 학습한다.
 
 ## Ⅸ. 생성형 AI 시대의 창작 문법
+
+> [질문] 생성형 AI가 스타일과 문법을 학습해 재현할 때 창작자의 고유성은 어디에 남는가?
 
 생성형 AI는 이미지와 음악, 문장과 영상을 생산하는 비용과 시간을 크게 줄이고 있다. 과거에는 상당한 기술적 숙련과 제작 시간이 필요했던 결과물을 비교적 짧은 시간에 만들 수 있게 되었다.
 
@@ -830,11 +874,22 @@ AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해�
 
 생성형 AI가 널리 사용되면 유사한 스타일과 구성이 반복될 가능성이 있다. 특정한 프롬프트와 학습 데이터, 플랫폼의 추천 구조가 결합하면 사용자가 선호하는 결과물이 일정한 방향으로 수렴할 수 있다.
 
-2025년 발표된 생성형 AI의 창작 맥락에 관한 체계적 문헌 검토는 AI가 창작의 생산성을 높일 수 있지만, 창작 과정이 자동화되고 표준화될수록 결과물의 새로움이 감소할 수 있다는 연구들을 정리한다. 또한 창작자들이 최종 결과물을 편집하고 통제할 권한을 중요하게 생각한다는 점을 소개한다.[^64]
+2025년 발표된 생성형 AI의 창작 맥락에 관한 체계적 문헌 검토는 AI가 창작의 생산성을 높일 수 있지만, 창작 과정이 자동화되고 표준화될수록 결과물의 새로움이 감소할 수 있다는 연구들을 정리한다. 또한 창작자들이 최종 결과물을 편집하고 통제할 권한을 중요하게 생각한다는 점을 소개한다.[^70]
 
-실험 연구는 이 가능성을 구체적으로 보여 준다. Doshi와 Hauser의 온라인 실험에서는 작가 293명이 쓴 짧은 이야기를 평가자 600명이 읽었다. AI 아이디어를 하나 받은 조건에서 개인 단위의 새로움과 유용성 평가는 각각 5.4%, 3.7% 올랐지만 이야기들은 서로 더 닮아 갔다.[^65] Padmakumar와 He는 에세이 쓰기에서 사람의 피드백으로 조정한 모델을 쓸 때 다양성이 줄고 조정하지 않은 모델에서는 줄지 않았다고 보고했다.[^66] 개별 작품은 나아지는데 작품 전체의 폭은 좁아지는 구조다. Kobak 연구진은 2010년부터 2024년까지 생의학 초록 1,500만 건 이상에서 쓰임이 급증한 낱말을 찾아, 2024년 초록의 최소 13.5%가 언어 모델의 손을 거쳤다고 추정했다.[^67] Liang 연구진도 논문과 프리프린트 1,121,912편을 분석해 분야에 따라 큰 비중을 추정했다.[^68] 이 두 추정은 창작물이 아닌 학술 글의 낱말 빈도에 근거한 흔적이므로 예술에 그대로 옮길 수는 없다. 이 호의 「AI 시대의 원형과 시대정신」이 이 연구들을 자세히 다룬다.
+실험 연구는 이 가능성을 구체적으로 보여 준다. Doshi와 Hauser의 온라인 실험에서는 작가 293명이 쓴 짧은 이야기를 평가자 600명이 읽었다. AI 아이디어를 하나 받은 조건에서 개인 단위의 새로움과 유용성 평가는 각각 5.4%, 3.7% 올랐지만 이야기들은 서로 더 닮아 갔다.[^71] Padmakumar와 He는 에세이 쓰기에서 사람의 피드백으로 조정한 모델을 쓸 때 다양성이 줄고 조정하지 않은 모델에서는 줄지 않았다고 보고했다.[^72] 개별 작품은 나아지는데 작품 전체의 폭은 좁아지는 구조다. Kobak 연구진은 2010년부터 2024년까지 생의학 초록 1,500만 건 이상에서 쓰임이 급증한 낱말을 찾아, 2024년 초록의 최소 13.5%가 언어 모델의 손을 거쳤다고 추정했다.[^73] Liang 연구진도 논문과 프리프린트 1,121,912편을 분석해 분야에 따라 큰 비중을 추정했다.[^74] 이 두 추정은 창작물이 아닌 학술 글의 낱말 빈도에 근거한 흔적이므로 예술에 그대로 옮길 수는 없다. 이 호의 「AI 시대의 원형과 시대정신」이 이 연구들을 자세히 다룬다.
 
-Ⅷ장에서 본 관습화와 같은 방향의 힘이지만 속도가 다르다. 샤프트식 연출이 관습이 되는 데에는 십수 년이 걸렸고 그동안 비평과 팬덤이 이름을 붙였다. 도구를 함께 쓰는 환경에서는 같은 기본값이 처음부터 모두에게 적용된다.
+<figure class="chart" id="fig4">
+<figcaption><b>그림 4</b> AI 아이디어를 받은 작가의 이야기가 AI 없이 쓴 이야기보다 높게 평가받은 정도(%)</figcaption>
+<div class="bars" role="img" aria-label="한 개 받은 조건 새로움 5.4, 유용성 3.7. 다섯 개까지 받은 조건 새로움 8.1, 유용성 9.0">
+<div class="br"><span class="bl">1개 · 새로움</span><span class="bt"><i style="width:54%" title="5.4%"></i></span><b>5.4</b></div>
+<div class="br"><span class="bl">1개 · 유용성</span><span class="bt"><i style="width:37%" title="3.7%"></i></span><b>3.7</b></div>
+<div class="br hi"><span class="bl">5개까지 · 새로움</span><span class="bt"><i style="width:81%" title="8.1%"></i></span><b>8.1</b></div>
+<div class="br hi"><span class="bl">5개까지 · 유용성</span><span class="bt"><i style="width:90%" title="9.0%"></i></span><b>9.0</b></div>
+</div>
+<p class="src">자료: Doshi·Hauser, Science Advances 10(28), eadn5290 (2024). 막대 길이는 10을 끝으로 한다. 평가자 600명이 이야기 293편을 평가했다.[^71]</p>
+</figure>
+
+Ⅷ장에서 본 관습화와 같은 방향의 힘이지만 속도가 다르다. 샤프트식 연출이 관습이 되는 데에는 십수 년이 걸렸고 그동안 비평과 팬덤이 이름을 붙였다. 도구를 함께 쓰는 환경에서는 같은 기본값이 처음부터 모두에게 적용된다. Elgammal 연구진은 2017년 기존 화풍을 학습하면서도 그 규범에서 멀어지도록 조정한 생성 신경망을 내놓았다.[^75] 새로움을 설계 목표로 삼을 수 있다는 뜻이지만, 그 새로움이 어디까지 창작자의 판단인지는 따로 물어야 한다.
 
 이 문제는 단순히 AI 이미지가 서로 비슷해진다는 뜻이 아니다. 창작자가 어떤 결과물을 좋은 것으로 판단하는 기준 자체가 플랫폼과 모델의 기본값에 영향을 받을 수 있다는 의미다.
 
@@ -858,7 +913,7 @@ AI가 결과물을 많이 생성할수록 창작자는 더 많은 선택을 해�
 
 ### 5. 지브리풍 그림이 번진 2025년 3월
 
-스타일 모방은 산업과 법에서도 쟁점이 되었다. 2025년 3월 이미지 생성 도구가 스튜디오 지브리풍 그림을 쉽게 만들어 낸다는 점이 알려지며 같은 화풍의 이미지가 소셜미디어로 빠르게 퍼졌다. 당시 보도에서 법률 전문가들은 저작권이 작품을 보호해도 화풍 자체는 일반적으로 보호하지 않는다고 설명했고, 일부 작가는 이를 착취라고 비판했다.[^69] 지브리는 논평을 거절했다. 같은 해 11월 4일 영국 고등법원은 Getty Images가 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 침해 복제물이 아니라는 이유였다.[^70] 스타일 복제의 산업·창작자·법적 함의를 다룬 Kaye 외의 연구와 전문가들이 AI 이미지 생성을 마주한 서사를 분석한 Okabe 외의 연구도 같은 쟁점을 다룬다.[^71][^72]
+스타일 모방은 산업과 법에서도 쟁점이 되었다. 2025년 3월 이미지 생성 도구가 스튜디오 지브리풍 그림을 쉽게 만들어 낸다는 점이 알려지며 같은 화풍의 이미지가 소셜미디어로 빠르게 퍼졌다. 당시 보도에서 법률 전문가들은 저작권이 작품을 보호해도 화풍 자체는 일반적으로 보호하지 않는다고 설명했고, 일부 작가는 이를 착취라고 비판했다.[^76] 지브리는 논평을 거절했다. 같은 해 11월 4일 영국 고등법원은 Getty Images가 Stability AI를 상대로 낸 소송에서 대부분 Stability AI의 손을 들어 주었다. 모델이 저작물을 저장하지 않으므로 침해 복제물이 아니라는 이유였다.[^77] 스타일 복제의 산업·창작자·법적 함의를 다룬 Kaye 외의 연구와 전문가들이 AI 이미지 생성을 마주한 서사를 분석한 Okabe 외의 연구도 같은 쟁점을 다룬다.[^78][^79] Epstein 외는 2023년 『사이언스』 글에서 생성형 AI가 창작의 소유와 노동, 표현을 둘러싼 질문을 함께 일으킨다고 정리했다.[^80]
 
 화풍이 법으로 보호받지 못한다는 사실은 이 글의 구분과 맞물린다. 화풍은 겉으로 드러난 요소로 분리되어 복제되지만, 샤프트의 사례에서 보았듯 문법은 요소가 쓰이는 이유에 있다. 법이 겨냥하는 대상과 창작자가 지키려는 대상은 같지 않을 수 있다. 이 글은 법적 결론을 내리지 않는다.
 
@@ -874,8 +929,12 @@ AI가 창작의 일부 과정을 자동화하면 창작자의 역할은 줄어�
 
 AI 시대의 창작은 기술적 생산과 인간의 판단이 어떤 관계를 맺는가에 따라 서로 다른 형태로 발전할 것이다.
 
+다음 장은 AI가 흔한 시대에 새로운 창작자를 알아보는 기준을 세운다.
+
 
 ## Ⅹ. 새로운 창작자를 보는 기준
+
+> [질문] AI가 흔해질수록 어떤 기준으로 새로운 창작자를 알아볼 수 있는가?
 
 이 글에서 살펴본 작가들은 모두 같은 의미에서 신예는 아니다. 르 코르뷔지에와 피나 바우슈, 브라이언 이노, 신보 아키유키는 이미 각 분야에서 중요한 영향력을 인정받은 작가들이다. 이들은 새로운 창작자를 찾기 위한 기준점을 제공하는 사례로 살펴보았다.
 
@@ -915,8 +974,12 @@ AI 시대의 창작은 기술적 생산과 인간의 판단이 어떤 관계를 
 
 AI 시대의 새로운 창작자도 마찬가지다. AI를 활용했다는 사실보다 AI로 기존 매체의 표현 가능성을 어떻게 바꾸었는지가 중요하다.
 
+마지막 장은 이 기준과 한계를 묶어 결론을 낸다.
+
 
 ## Ⅺ. 결론과 한계
+
+> [질문] 이 글의 비교는 무엇을 밝혔고, 어디까지 확인했는가?
 
 ### 1. 결론
 
@@ -1007,36 +1070,46 @@ AI가 창작의 생산을 보편화하는 시대에 중요한 것은 더 많은 
 43. Festival de Cannes, 「First Summer」, Heo Gayoung, La Cinef 2025. 허가영 감독의 칸 영화제 수상작.
 44. Festival de Cannes, 「Diego Céspedes」. 디에고 세스페데스의 작품과 수상 이력.
 45. Ministère de la Culture, 「Art numérique : histoire et définitions」, Histoire des arts. 프랑스 문화부 디지털예술 역사 자료.
-46. Ars Electronica Archive, 「World Skin」, 1998년 프리 아르스 일렉트로니카. 베나윤과 바리에르의 작품 설명.
-47. CTM Festival Archive, 「Daito Manabe」. 《Electric Stimulus to Face》 설명.
-48. S+T+ARTS Prize, 「Light Barrier 3rd Edition」, Kimchi and Chips. 김치앤칩스의 광주 국립아시아문화전당 프로젝트.
-49. Lauren Lee McCarthy, 「LAUREN」, Google Arts & Culture 게재 작가 설명. 프로젝트의 구성.
-50. Ministère de la Culture, 「Repère Bande dessinée」, Histoire des arts. 프랑스 문화부 만화 역사 자료.
-51. Will Eisner, 『Comics and Sequential Art』, Poorhouse Press, 1985. ‘순차예술’ 개념의 출처.
-52. Chris Ware, Art21 인터뷰, 그리고 Smithsonian Magazine, 「Designing Lives and Building Stories, Chris Ware's Comic Book Epic」. 웨어의 작업 방식과 『Building Stories』의 구성.
-53. 「Oubapo」, Ouvroir de Bande Dessinée Potentielle 항목 및 프랑스어 자료(pierrefeuilleciseaux.com). 우바포의 창립과 선집.
-54. GamesRadar, 「Death Stranding is going to be part of a new genre of gaming called strand games, according to Kojima」, 그리고 Gamereactor 인터뷰. 코지마의 발언.
-55. Independent Games Festival, 「No Case Should Remain Unsolved」, Somi. 소미의 추리게임과 서사 구조.
-56. Red Candle Games, 《Nine Sols》 보도자료(Game Developer 게재). 개발사의 ‘타오펑크’ 설명.
-57. The Escapist, 「Undertale Dev: Every Monster Should Feel Like an Individual」. 토비 폭스 인터뷰.
-58. Independent Games Festival, 「Consume Me」, Jenny Jiao Hsia et al. 제니 자오 샤의 게임과 개인적 경험의 시스템화.
-59. Independent Games Festival, 「2025 Finalists & Winners」. 2025년 독립게임 주요 작품과 수상 부문.
-60. Henry-Russell Hitchcock and Philip Johnson, 『The International Style: Architecture Since 1922』, New York: W. W. Norton, 1932. 1932년 뉴욕 현대미술관 근대건축 전시를 기록한 책.
-61. Peter Bürger, 『Theorie der Avantgarde』, Frankfurt: Suhrkamp, 1974. 아방가르드와 예술 제도의 관계를 논한 이론서.
-62. Howard S. Becker, 『Art Worlds』, Berkeley: University of California Press, 1982. 예술을 협력 활동으로 보고 관습의 역할을 설명한 사회학 저작.
-63. Paul J. DiMaggio and Walter W. Powell, 「The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields」, American Sociological Review 48(2), 1983, pp. 147–160. 조직 동형화 이론.
-64. 「Generative artificial intelligence in creative contexts: a systematic review and future research agenda」, 2025. 생성형 AI와 창작 과정에 관한 체계적 문헌 검토.
-65. Anil R. Doshi and Oliver P. Hauser, 「Generative AI enhances individual creativity but reduces the collective diversity of novel content」, Science Advances 10(28), 2024, eadn5290. 이야기 쓰기 실험.
-66. Vishakh Padmakumar and He He, 「Does Writing with Language Models Reduce Content Diversity?」, ICLR 2024, arXiv:2309.05196. 언어 모델과 글의 다양성 실험.
-67. Dmitry Kobak et al., 「Delving into LLM-assisted writing in biomedical publications through excess vocabulary」, Science Advances, 2025, eadt3813. 생의학 초록의 어휘 변화 분석.
-68. Weixin Liang et al., 「Quantifying large language model usage in scientific papers」, Nature Human Behaviour, 2025. 논문과 프리프린트 분석.
-69. 「ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns」, 2025년 3월 28일자 보도(통신 기사 재게재). 지브리풍 이미지 유행과 저작권 논의. CBC Kids News 등도 같은 시기에 보도했다.
-70. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 영국 고등법원, 2025년 11월 4일 판결.
-71. D. Bondy Valdovinos Kaye, Kylie Pappalardo, Joanne Gray, 「In the style of: exploring industry, creator and legal implications of copying style through generative AI」, 2025. 생성형 AI의 스타일 모방과 창작자 권리 연구.
-72. Daisuke Okabe et al., 「Analysis of narratives related to authorship of experts confronted with image generation AI」, Cognitive Studies, 2025. 이미지 생성 AI와 창작자의 저자성 인식 연구.
+46. Lev Manovich, 『The Language of New Media』, Cambridge, MA: MIT Press, 2001. 디지털 매체의 특징을 정리한 저작.
+47. Ars Electronica Archive, 「World Skin」, 1998년 프리 아르스 일렉트로니카. 베나윤과 바리에르의 작품 설명.
+48. CTM Festival Archive, 「Daito Manabe」. 《Electric Stimulus to Face》 설명.
+49. S+T+ARTS Prize, 「Light Barrier 3rd Edition」, Kimchi and Chips. 김치앤칩스의 광주 국립아시아문화전당 프로젝트.
+50. Lauren Lee McCarthy, 「LAUREN」, Google Arts & Culture 게재 작가 설명. 프로젝트의 구성.
+51. Ministère de la Culture, 「Repère Bande dessinée」, Histoire des arts. 프랑스 문화부 만화 역사 자료.
+52. Will Eisner, 『Comics and Sequential Art』, Poorhouse Press, 1985. ‘순차예술’ 개념의 출처.
+53. Scott McCloud, 『Understanding Comics: The Invisible Art』, Northampton, MA: Tundra, 1993. 칸 사이의 빈 곳을 독자가 채우는 ‘클로저’ 개념.
+54. Chris Ware, Art21 인터뷰, 그리고 Smithsonian Magazine, 「Designing Lives and Building Stories, Chris Ware's Comic Book Epic」. 웨어의 작업 방식과 『Building Stories』의 구성.
+55. 「Oubapo」, Ouvroir de Bande Dessinée Potentielle 항목 및 프랑스어 자료(pierrefeuilleciseaux.com). 우바포의 창립과 선집.
+56. Ian Bogost, 『Persuasive Games: The Expressive Power of Videogames』, Cambridge, MA: MIT Press, 2007. 절차적 수사 개념의 출처.
+57. GamesRadar, 「Death Stranding is going to be part of a new genre of gaming called strand games, according to Kojima」, 그리고 Gamereactor 인터뷰. 코지마의 발언.
+58. Independent Games Festival, 「No Case Should Remain Unsolved」, Somi. 소미의 추리게임과 서사 구조.
+59. Red Candle Games, 《Nine Sols》 보도자료(Game Developer 게재). 개발사의 ‘타오펑크’ 설명.
+60. The Escapist, 「Undertale Dev: Every Monster Should Feel Like an Individual」. 토비 폭스 인터뷰.
+61. Independent Games Festival, 「Consume Me」, Jenny Jiao Hsia et al. 제니 자오 샤의 게임과 개인적 경험의 시스템화.
+62. Independent Games Festival, 「2025 Finalists & Winners」. 2025년 독립게임 주요 작품과 수상 부문.
+63. Henry-Russell Hitchcock and Philip Johnson, 『The International Style: Architecture Since 1922』, New York: W. W. Norton, 1932. 1932년 뉴욕 현대미술관 근대건축 전시를 기록한 책.
+64. Peter Bürger, 『Theorie der Avantgarde』, Frankfurt: Suhrkamp, 1974. 아방가르드와 예술 제도의 관계를 논한 이론서.
+65. Howard S. Becker, 『Art Worlds』, Berkeley: University of California Press, 1982. 예술을 협력 활동으로 보고 관습의 역할을 설명한 사회학 저작.
+66. Paul J. DiMaggio and Walter W. Powell, 「The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields」, American Sociological Review 48(2), 1983, pp. 147–160. 조직 동형화 이론.
+67. David Bordwell, Janet Staiger and Kristin Thompson, 『The Classical Hollywood Cinema: Film Style and Mode of Production to 1960』, New York: Columbia University Press, 1985. 할리우드 영화 스타일이 규범 체계로 굳어진 과정의 분석.
+68. Pierre Bourdieu, 『Les règles de l'art: Genèse et structure du champ littéraire』, Paris: Seuil, 1992. 문학장에서 형식이 인정받는 과정의 분석.
+69. Margaret A. Boden, 『The Creative Mind: Myths and Mechanisms』, 2nd ed., London: Routledge, 2004. 창의성을 조합적, 탐색적, 변형적 창의성으로 나눈 인지과학 저작.
+70. 「Generative artificial intelligence in creative contexts: a systematic review and future research agenda」, 2025. 생성형 AI와 창작 과정에 관한 체계적 문헌 검토.
+71. Anil R. Doshi and Oliver P. Hauser, 「Generative AI enhances individual creativity but reduces the collective diversity of novel content」, Science Advances 10(28), 2024, eadn5290. 이야기 쓰기 실험.
+72. Vishakh Padmakumar and He He, 「Does Writing with Language Models Reduce Content Diversity?」, ICLR 2024, arXiv:2309.05196. 언어 모델과 글의 다양성 실험.
+73. Dmitry Kobak et al., 「Delving into LLM-assisted writing in biomedical publications through excess vocabulary」, Science Advances, 2025, eadt3813. 생의학 초록의 어휘 변화 분석.
+74. Weixin Liang et al., 「Quantifying large language model usage in scientific papers」, Nature Human Behaviour, 2025. 논문과 프리프린트 분석.
+75. Ahmed Elgammal et al., 「CAN: Creative Adversarial Networks, Generating ‘Art’ by Learning About Styles and Deviating from Style Norms」, ICCC 2017. 기존 화풍에서 벗어나도록 조정한 생성 신경망 연구.
+76. 「ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns」, 2025년 3월 28일자 보도(통신 기사 재게재). 지브리풍 이미지 유행과 저작권 논의. CBC Kids News 등도 같은 시기에 보도했다.
+77. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 영국 고등법원, 2025년 11월 4일 판결.
+78. D. Bondy Valdovinos Kaye, Kylie Pappalardo, Joanne Gray, 「In the style of: exploring industry, creator and legal implications of copying style through generative AI」, 2025. 생성형 AI의 스타일 모방과 창작자 권리 연구.
+79. Daisuke Okabe et al., 「Analysis of narratives related to authorship of experts confronted with image generation AI」, Cognitive Studies, 2025. 이미지 생성 AI와 창작자의 저자성 인식 연구.
+80. Ziv Epstein et al., 「Art and the science of generative AI」, Science 380(6650), 2023, pp. 1110–1111. 생성형 AI와 창작을 둘러싼 질문의 정리.
 
 === en
 ## I. Introduction
+
+> [Question] How did SHAFT-style direction become one studio's grammar and then a convention, and how does generative AI change that path?
 
 ### 1. The problem
 
@@ -1082,8 +1155,12 @@ Now that generative AI is quickly changing how creative work is produced, the SH
 
 To seek an answer, this essay takes as its starting point the classification of the "ten arts" widely used in the French-speaking world. It then looks at creators who built new grammars in each art, and compares cases from Japan, Korea and the English-speaking world. Finally, it examines what an original grammar means when generative AI changes the conditions of creation.
 
+The next chapter sets the classification and four concepts needed to widen this question to ten arts.
+
 
 ## II. The Classification of the Ten Arts
+
+> [Question] What can the ten-arts classification serve as a frame for comparing, and how do style, technique, grammar and aesthetics differ?
 
 ### 1. The nature of the classification
 
@@ -1126,7 +1203,11 @@ The "grammar" in this essay needs to be told apart from style and technique.
 
 First, style is the surface feature repeatedly observed in works: a certain colour, composition, texture, aspect ratio, sentence length or timbre. Style can be a clue for identifying a creator, but it does not by itself explain the structure of a work.
 
-Second, technique is an individual means a creator uses to express something: pointillism, collage, montage, sampling, automatic writing, camera movement, non-linear narrative and the like.
+Second, technique is an individual means a creator uses to express something: pointillism*, collage, montage, sampling, automatic writing**, camera movement, non-linear narrative and the like.
+
+[*] Pointillism is a painting technique that builds form and colour from small dots of colour.
+
+[**] Automatic writing is a Surrealist method of writing or drawing whatever comes up, without conscious control.
 
 Third, grammar is the rule that decides how these elements are related and arranged. It is a system about what is shown first, what is omitted, what is repeated and how different elements are made to collide.
 
@@ -1151,7 +1232,11 @@ Of course, one cannot claim that AI cannot reproduce grammar. AI can learn repea
 
 What matters is rather the process of making and renewing a grammar: deciding what to express, choosing the means, and judging what to keep and what to discard among the generated results.
 
+The next chapter looks at how material and space become grammar in the two most material arts, architecture and sculpture.
+
 ## III. Architecture and Sculpture
+
+> [Question] In architecture and sculpture, how did creators turn the conditions of material and space into grammar?
 
 ### The First Art: Architecture
 
@@ -1264,7 +1349,11 @@ The notable shift in sculpture is that the centre of the work moves from object 
 
 The grammar of sculpture is tied to the weight and surface of materials and to the body of a viewer walking around the work. An image generator can draw how a sculpture looks, but it does not make what happens in the space where the material stands. If Kwon Oh-sang's way of carrying the surface quality of photography into three dimensions is copied only as an on-screen image, the carrying itself drops out. AI may be useful when forms are being explored. The artist's share then moves toward deciding which form is carried into real material.
 
+The next chapter moves on to visual art and music, which changed how we see and how we hear.
+
 ## IV. Visual Art and Music
+
+> [Question] How did visual art and music redefine ways of seeing and hearing?
 
 ### The Third Art: Visual Art
 
@@ -1332,7 +1421,9 @@ Music is an art of time. Sound arises and disappears, and between the two rhythm
 
 #### 1. Pierre Schaeffer
 
-The French composer Pierre Schaeffer is known as the founder of *musique concrète*.
+The French composer Pierre Schaeffer is known as the founder of *musique concrète**.
+
+[*] Musique concrète is music made by cutting, splicing and altering recorded sound instead of a score. It began in the late 1940s in a French radio studio.
 
 *Musique concrète* departs from performing notes written on a score and uses actually recorded sound as the material of music. Sounds of trains, doors opening and closing, human voices and machines are recorded and edited into new musical structures.
 
@@ -1386,7 +1477,11 @@ In music, creative grammar does not end with choosing a genre. The core is what 
 
 Music has abundant training material, which makes the conventions of a genre easy to reproduce. When Schaeffer accepted recorded sound as a material of music, the change did not stop at adding a new timbre. It changed the unit of music. A trained model is strong at multiplying combinations inside units that already exist, and a decision to change the unit itself often starts outside them. Work like Ryoji Ikeda's, which makes the physical intensity of frequency and volume an element of the piece, includes the playback space and listening conditions in its design, so a sound file alone does not carry it.
 
+The next chapter looks at literature and the performing arts, whose media are language and the body.
+
 ## V. Literature and Performing Arts
+
+> [Question] In what ways did literature and the performing arts shake the rules of language and the body?
 
 ### The Fifth Art: Literature
 
@@ -1498,8 +1593,12 @@ The grammar of performance is hard to explain fully through video that records a
 
 In this respect the performing arts become an important counterexample when thinking about creative grammar in the age of AI. Even if AI can generate movement and reproduce it on video, the fact that a real body exists in a particular space and time remains a separate artistic condition.
 
+The next chapter looks at film and media art, which made editing and technology into grammar.
+
 
 ## VI. Film and Media Art
+
+> [Question] In film and media art, how did editing and technology become grammars of their own?
 
 ### The Seventh Art: Film
 
@@ -1571,13 +1670,15 @@ The grammar of film is made in the relation between cuts, that is, in editing. I
 
 ### The Eighth Art: Media Art
 
-Media art includes radio and television, photography and many artistic practices that use electronic media and digital technology. The French Ministry of Culture's art-history material describes digital art as a range of creative fields that make use of the characteristics of computer language. At the same time it says that its range is not clearly fixed and keeps changing as art, science and technology combine.[^45]
+Media art includes radio and television, photography and many artistic practices that use electronic media and digital technology. The French Ministry of Culture's art-history material describes digital art as a range of creative fields that make use of the characteristics of computer language. At the same time it says that its range is not clearly fixed and keeps changing as art, science and technology combine.[^45] In *The Language of New Media*, Lev Manovich describes digital media as made of numbers and modules and open to automatic transformation.[^46]
 
 An important feature of media art is that the medium goes beyond delivery and becomes part of the work.
 
 #### 1. Nicolas Schöffer
 
-The Frenchman Nicolas Schöffer made the cybernetic sculpture *CYSP 1* in 1956.
+The Frenchman Nicolas Schöffer made the cybernetic* sculpture *CYSP 1* in 1956.
+
+[*] Cybernetics is the study of how living things and machines regulate themselves by exchanging information. It became known through Norbert Wiener's 1948 book.
 
 The work is a moving sculpture that responds to light, sound and changes in its environment. The sculpture is composed not as a fixed form but as a system that interacts with its surroundings.
 
@@ -1585,7 +1686,7 @@ The French Ministry of Culture's timeline of digital art presents *CYSP 1* as an
 
 #### 2. Maurice Benayoun
 
-The French media artist Maurice Benayoun experimented with how the audience's actions become components of a work through virtual reality and interactive installation. The work was built as an immersive CAVE installation with music by Jean-Baptiste Barrière, and each photographed part is erased from the screen and replaced by a black silhouette. It won the Golden Nica for interactive art at Ars Electronica in 1998.[^46]
+The French media artist Maurice Benayoun experimented with how the audience's actions become components of a work through virtual reality and interactive installation. The work was built as an immersive CAVE installation with music by Jean-Baptiste Barrière, and each photographed part is erased from the screen and replaced by a black silhouette. It won the Golden Nica for interactive art at Ars Electronica in 1998.[^47]
 
 *World Skin* (1997) combines war photographs, virtual space and the audience's act of shooting. Visitors can take photographs inside the virtual space, but the act of photographing makes part of the image disappear.
 
@@ -1593,7 +1694,7 @@ The work questions the way the audience consumes images. It prompts thought abou
 
 #### 3. Daito Manabe in Japan
 
-The Japanese media artist Daito Manabe combines the body, electrical signals, algorithms and imaging technology. His *Electric Stimulus to Face* of 2008 sends electrical stimulation to the muscles of the face in time with music.[^47]
+The Japanese media artist Daito Manabe combines the body, electrical signals, algorithms and imaging technology. His *Electric Stimulus to Face* of 2008 sends electrical stimulation to the muscles of the face in time with music.[^48]
 
 His work converts the movement of facial muscles and electrical signals into visual and acoustic results, or connects the body's movement to digital systems.
 
@@ -1605,7 +1706,7 @@ Kimchi and Chips, formed by Mimi Son of Korea and Elliot Woods of Britain, is a 
 
 Their representative work *Light Barrier* builds shapes of light in the air using physical conditions such as light, mirrors and fog. Going beyond the notion that a digital image exists inside a screen, the work realises the image through the physical interaction of light and space.
 
-There is a version made in 2016 on commission from the Asia Culture Center in Gwangju. Besides Son and Woods, Korean engineers and sound designers took part in making the work.[^48]
+There is a version made in 2016 on commission from the Asia Culture Center in Gwangju. Besides Son and Woods, Korean engineers and sound designers took part in making the work.[^49]
 
 This case shows that an original grammar in media art is not made by an individual's style alone. Artists and engineers, space and technology together make up the work's system of expression.
 
@@ -1617,7 +1718,7 @@ Korean media art is also expanding into data visualisation, artificial intellige
 
 #### 6. Lauren Lee McCarthy in the English-speaking world
 
-The American artist Lauren Lee McCarthy explores surveillance, automation and the technological mediation of human relations. In *LAUREN* (from 2017) cameras, microphones and switches installed in a participant's home let the artist act as a human smart-home assistant who looks after their life remotely.[^49]
+The American artist Lauren Lee McCarthy explores surveillance, automation and the technological mediation of human relations. In *LAUREN* (from 2017) cameras, microphones and switches installed in a participant's home let the artist act as a human smart-home assistant who looks after their life remotely.[^50]
 
 Her work deals with situations in which everyday relations and behaviour are recorded and managed through technology. Experiencing the work, visitors are led to ask whether they are subjects who use technology or objects observed by it.
 
@@ -1627,7 +1728,11 @@ In media art, grammar is decided less by the complexity of the technical apparat
 
 Media art takes technology as its material, so AI comes in as one more material. As Kimchi and Chips made the physical conditions of light and space the structure of a work, in media work that uses AI the question begins with where in the piece the model is placed. Because this is an art whose core is the relation with the audience, the conditions in which a model's output is shown shape the work more than the output itself.
 
+The next chapter looks at comics and video games, which design even the actions of readers and users.
+
 ## VII. Comics and Video Games
+
+> [Question] How do comics and video games design the rules of reading and of action?
 
 ### The Ninth Art: Comics
 
@@ -1635,7 +1740,7 @@ Comics combine pictures and words, but they are not a form that merely puts the 
 
 In the French-speaking world comics are called "the ninth art" (*neuvième art*). The name is tied to the recognition that comics are a medium with an artistic language of its own, not just popular entertainment.
 
-The French Ministry of Culture's material on the history of comics traces their early history to the sequences of drawings and narrative experiments of Rodolphe Töpffer in the nineteenth century. His *Essai de physiognomonie*, published in 1845, is presented as an early work on how graphic narrative expresses itself.[^50]
+The French Ministry of Culture's material on the history of comics traces their early history to the sequences of drawings and narrative experiments of Rodolphe Töpffer in the nineteenth century. His *Essai de physiognomonie*, published in 1845, is presented as an early work on how graphic narrative expresses itself.[^51]
 
 <figure class="chart pic" id="fig3">
 <figcaption><b>Figure 3</b> Rodolphe Töpffer, <i>Histoire de Mr. Jabot</i> (1833), page 6.</figcaption>
@@ -1645,15 +1750,15 @@ The French Ministry of Culture's material on the history of comics traces their 
 
 #### 1. Will Eisner
 
-The American cartoonist Will Eisner described comics as "sequential art." The term “sequential art” comes from his 1985 book *Comics and Sequential Art*, in which Eisner treats the panel as a device that captures a segment of continuous action.[^51]
+The American cartoonist Will Eisner described comics as "sequential art." The term “sequential art” comes from his 1985 book *Comics and Sequential Art*, in which Eisner treats the panel as a device that captures a segment of continuous action.[^52]
 
-He held that comics convey time and events not by lining up pictures but through the relation between one image and the next. Moving from one panel to the next, the reader imagines the omitted time and movement.
+He held that comics convey time and events not by lining up pictures but through the relation between one image and the next. Moving from one panel to the next, the reader imagines the omitted time and movement. McCloud called the reader's filling of the gap between panels “closure”.[^53]
 
 The grammar of comics lies in precisely this omission. Because comics do not show every movement, readers fill the gaps between images themselves.
 
 #### 2. Chris Ware
 
-The American cartoonist Chris Ware makes a distinctive graphic narrative using the composition of the page, repeated shapes and the segmenting of time. Ware has said a page usually takes about 40 hours, and *Building Stories* is a boxed book of loose parts with no fixed reading order.[^52]
+The American cartoonist Chris Ware makes a distinctive graphic narrative using the composition of the page, repeated shapes and the segmenting of time. Ware has said a page usually takes about 40 hours, and *Building Stories* is a boxed book of loose parts with no fixed reading order.[^54]
 
 In his work the page is not a vessel that holds a story. It is a structure in which the reader moves the eye and connects information. As small panels, repeated images and layers of different times combine, the reader reads and interprets the page at once.
 
@@ -1667,7 +1772,7 @@ His comics create a cinematic sense of space through the size and placement of p
 
 #### 4. Lewis Trondheim and OuBaPo in France
 
-The French cartoonist Lewis Trondheim is also connected with the activity of OuBaPo (Ouvroir de Bande Dessinée Potentielle), a group that experiments with the rules of comics. OuBaPo was founded in November 1992, published through L'Association, and issued its first anthology, *OuPus*, in 1997.[^53]
+The French cartoonist Lewis Trondheim is also connected with the activity of OuBaPo (Ouvroir de Bande Dessinée Potentielle), a group that experiments with the rules of comics. OuBaPo was founded in November 1992, published through L'Association, and issued its first anthology, *OuPus*, in 1997.[^55]
 
 Influenced by OuLiPo, the group of formal literary experiment, OuBaPo tried out formal constraints and rules in comics. It set a particular arrangement of panels, a rule of repetition or a limit on images, and explored new comic possibilities within it.
 
@@ -1681,7 +1786,7 @@ Where traditional print comics are built around the layout of pages and panels, 
 
 This makes new use of the gaps between scenes and intervals of time. A long blank builds tension and waiting, and an image hidden lower down the screen forms expectation of the next scene.
 
-The French Ministry of Culture's timeline of comics records the spread of Korean webtoon platforms in 2014 as an occasion when a new form of digital comics became widely known.[^50]
+The French Ministry of Culture's timeline of comics records the spread of Korean webtoon platforms in 2014 as an occasion when a new form of digital comics became widely known.[^51]
 
 #### 6. Tillie Walden in the English-speaking world
 
@@ -1699,7 +1804,9 @@ Comics is an art in which the reader fills the gap between panels. AI fills the 
 
 Video games produce meaning in a way different from other arts. A game provides images, sound and narrative, but it is not completed by those alone. The user's actions and choices, rules and feedback become part of the work.
 
-One of the important concepts for understanding games is procedural rhetoric. The game scholar Ian Bogost explains that the rules and procedures of a game can convey a particular viewpoint or logic.
+One of the important concepts for understanding games is procedural rhetoric*. The game scholar Ian Bogost explains that the rules and procedures of a game can convey a particular viewpoint or logic.[^56]
+
+[*] In procedural rhetoric, rules and procedures act as the argument, so that users test a claim by playing it.
 
 A game does not argue only through dialogue or images. It conveys a view of the world through what the user can do, what is forbidden, and what results follow.
 
@@ -1715,7 +1822,7 @@ In a game, space is not simply a background to move through. It decides how the 
 
 #### 2. Hideo Kojima
 
-Hideo Kojima is a creator who has combined a game's narrative, system and cinematic direction. Before release Kojima called *Death Stranding* a “Social Strand System” or “strand game”, though he later said he did not mean to create a new genre.[^54]
+Hideo Kojima is a creator who has combined a game's narrative, system and cinematic direction. Before release Kojima called *Death Stranding* a “Social Strand System” or “strand game”, though he later said he did not mean to create a new genre.[^57]
 
 The *Metal Gear* series offered an experience different from combat-centred action games through the rule of stealth. The user does not eliminate enemies but avoids their sight and passes through the space.
 
@@ -1727,13 +1834,13 @@ The Korean independent developer Somi composed the relation among memory, testim
 
 Players reinvestigate a past disappearance and combine the testimonies and memories of several characters. The game does not end with collecting clues; it makes players understand the case according to how they connect fragments of memory.
 
-Materials from the 2025 Independent Games Festival (IGF) introduced the work as a detective game that solves an old case by combining pieces of memory.[^55]
+Materials from the 2025 Independent Games Festival (IGF) introduced the work as a detective game that solves an old case by combining pieces of memory.[^58]
 
 Somi's work shows that the narrative meaning of a game is not made of text alone. The very act of arranging information and inferring is part of the narrative.
 
 #### 4. Red Candle Games of Taiwan
 
-The Taiwanese independent studio Red Candle Games combined a world that merges Taoism and cyberpunk, which the studio calls “taopunk”, with a refined action system in *Nine Sols*.[^56]
+The Taiwanese independent studio Red Candle Games combined a world that merges Taoism and cyberpunk, which the studio calls “taopunk”, with a refined action system in *Nine Sols*.[^59]
 
 The game's visual style draws on elements of East Asian painting and traditional patterns, but does not use them as mere decoration. The combat system, space and narrative setting work together to make up the worldview of the work.
 
@@ -1741,13 +1848,13 @@ Such cases show that a distinctive grammar of games may be formed not by repeati
 
 #### 5. Indie games in the English-speaking world
 
-The American developer Toby Fox newly composed the relation among combat, dialogue and choice in *Undertale*. In a pre-release interview Fox said the choice to kill or not to kill would continue to matter.[^57]
+The American developer Toby Fox newly composed the relation among combat, dialogue and choice in *Undertale*. In a pre-release interview Fox said the choice to kill or not to kill would continue to matter.[^60]
 
 The rules of the game do not offer only the way of defeating enemies. Talking with an enemy, or choosing not to attack, is also possible. The game remembers the player's actions and reflects them as part of the narrative.
 
 Jenny Jiao Hsia's *Consume Me* is a case of turning personal experience into a game system. The player manages the protagonist's schedule and adjusts appearance, study, relationships and everyday tasks. The rules of the game work as a device for experiencing the pressure of growth and self-management.
 
-The 2025 IGF chose *Consume Me* as a winner of the top prize and the Nuovo Award. The work shows that the rules of a game can be used to express personal experience and social pressure.[^58] The full list of finalists and winners is on the IGF site.[^59]
+The 2025 IGF chose *Consume Me* as a winner of the top prize and the Nuovo Award. The work shows that the rules of a game can be used to express personal experience and social pressure.[^61] The full list of finalists and winners is on the IGF site.[^62]
 
 #### 6. The grammar of the tenth art
 
@@ -1757,8 +1864,12 @@ The original grammar of a game is not made by graphics or character design alone
 
 In this respect games are a very important case for studying creative grammar in the age of generative AI. Even if AI becomes able to generate images, voice and dialogue, how to design the relation between the user's actions and the rules of the system remains a separate creative task.
 
+The next chapter asks what the cases of the ten arts have in common.
+
 
 ## VIII. What the Ten Arts Share
+
+> [Question] What do creators who changed a grammar share, and how does a successful grammar become convention?
 
 The ten arts examined above use different materials and means of expression. But comparing the work of those who formed original grammars, some common points can be found.
 
@@ -1792,13 +1903,15 @@ The audience's participation becomes part of the work in various ways.
 
 A new grammar first appears as a breach of rules and, once accepted, becomes a rule. This is the other half of the research question. The SHAFT case alone looks like the fate of one studio, but the same path can be found in other arts.
 
-In architecture, the work of Le Corbusier and other European modernists was bound into one style by the 1932 exhibition at the Museum of Modern Art and the book The International Style by Henry-Russell Hitchcock and Philip Johnson.[^60] Once one person's invention gets the name of a style in an exhibition and a book, it becomes a list that later architects can use. In art, Duchamp's readymade took a similar road. In Theory of the Avant-Garde, Peter Bürger points to the paradox that the avant-garde aimed at the institution of art, yet its provocation was taken back into the institution as works.[^61] Once the institution absorbed the urinal placed in a gallery, it became a precedent that conceptual art could lean on.
+In architecture, the work of Le Corbusier and other European modernists was bound into one style by the 1932 exhibition at the Museum of Modern Art and the book The International Style by Henry-Russell Hitchcock and Philip Johnson.[^63] Once one person's invention gets the name of a style in an exhibition and a book, it becomes a list that later architects can use. In art, Duchamp's readymade took a similar road. In Theory of the Avant-Garde, Peter Bürger points to the paradox that the avant-garde aimed at the institution of art, yet its provocation was taken back into the institution as works.[^64] Once the institution absorbed the urinal placed in a gallery, it became a precedent that conceptual art could lean on.
 
-Two general accounts help here. In Art Worlds, Howard Becker treats art as an activity made by many people in cooperation, and explains that conventions make the cooperation possible while making innovation harder.[^62] A work circulates only when critics, distributors and audiences share the same understandings. Paul DiMaggio and Walter Powell argued that under uncertainty organizations copy successful ones and come to resemble each other.[^63] The way SHAFT-style direction spread to other studios and to fan videos fits that account.
+Two general accounts help here. In Art Worlds, Howard Becker treats art as an activity made by many people in cooperation, and explains that conventions make the cooperation possible while making innovation harder.[^65] A work circulates only when critics, distributors and audiences share the same understandings. Paul DiMaggio and Walter Powell argued that under uncertainty organizations copy successful ones and come to resemble each other.[^66] The way SHAFT-style direction spread to other studios and to fan videos fits that account. In film, Bordwell, Staiger and Thompson analysed Hollywood style from 1917 to 1960 as one system of norms.[^67] Bourdieu, analysing the literary field, held that new forms win recognition as writers compete for positions in the field.[^68] In Boden's terms, creation that changes a grammar is transformational creativity, which alters the space the rules define, and work inside a grammar that has become convention is closer to exploratory creativity, which searches that space.[^69]
 
 Put together, a successful grammar becomes convention in a sequence: it is named, the institution accepts it, and the cost of imitation falls. At the last step a grammar tends to shrink to a list of visible elements. That connects to the problem of the next chapter, because generative AI learns a grammar fastest once it has shrunk to a list.
 
 ## IX. Creative Grammar in the Age of Generative AI
+
+> [Question] When generative AI learns and reproduces style and grammar, where does a creator's distinctiveness remain?
 
 Generative AI is sharply cutting the cost and time of producing images, music, text and video. Results that once demanded considerable technical skill and production time can now be made in a fairly short time.
 
@@ -1839,11 +1952,22 @@ The more results AI generates, the more choices the creator must make. The creat
 
 When generative AI is widely used, similar styles and compositions may repeat. A particular prompt, training data and a platform's recommendation structure, in combination, may make the results users prefer converge in one direction.
 
-A systematic literature review on generative AI in creative contexts, published in 2025, collects studies finding that AI can raise creative productivity but that, as the creative process becomes automated and standardised, the novelty of results may decrease. It also reports that creators value editorial authority and control over the final output.[^64]
+A systematic literature review on generative AI in creative contexts, published in 2025, collects studies finding that AI can raise creative productivity but that, as the creative process becomes automated and standardised, the novelty of results may decrease. It also reports that creators value editorial authority and control over the final output.[^70]
 
-Experiments show this possibility concretely. In the online experiment of Doshi and Hauser, 600 evaluators read short stories written by 293 writers. With one AI idea, individual ratings of novelty and usefulness rose by 5.4% and 3.7%, but the stories grew more alike.[^65] Padmakumar and He reported that in essay writing, diversity fell with a model tuned on human feedback and did not fall with an untuned one.[^66] Each piece improves while the range of all pieces narrows. Kobak and colleagues searched more than 15 million biomedical abstracts from 2010 to 2024 for words whose use jumped, and estimated that at least 13.5% of 2024 abstracts had passed through a language model.[^67] Liang and colleagues also analyzed 1,121,912 papers and preprints and estimated large shares in some fields.[^68] Both estimates are traces drawn from word frequencies in scholarly writing, not creative work, so they cannot be carried over to art as they are. Issue 01's “Archetypes and the Zeitgeist in the Age of Generative AI” treats these studies in detail.
+Experiments show this possibility concretely. In the online experiment of Doshi and Hauser, 600 evaluators read short stories written by 293 writers. With one AI idea, individual ratings of novelty and usefulness rose by 5.4% and 3.7%, but the stories grew more alike.[^71] Padmakumar and He reported that in essay writing, diversity fell with a model tuned on human feedback and did not fall with an untuned one.[^72] Each piece improves while the range of all pieces narrows. Kobak and colleagues searched more than 15 million biomedical abstracts from 2010 to 2024 for words whose use jumped, and estimated that at least 13.5% of 2024 abstracts had passed through a language model.[^73] Liang and colleagues also analyzed 1,121,912 papers and preprints and estimated large shares in some fields.[^74] Both estimates are traces drawn from word frequencies in scholarly writing, not creative work, so they cannot be carried over to art as they are. Issue 01's “Archetypes and the Zeitgeist in the Age of Generative AI” treats these studies in detail.
 
-The force points the same way as the conventionalization seen in Chapter VIII, but the speed differs. SHAFT-style direction took more than a decade to become convention, and critics and fans named it along the way. Where a tool is shared, the same defaults apply to everyone from the start.
+<figure class="chart" id="fig4">
+<figcaption><b>Figure 4</b> Rise in story ratings with AI ideas, against writers without AI (%)</figcaption>
+<div class="bars" role="img" aria-label="One AI idea: novelty 5.4, usefulness 3.7. Up to five AI ideas: novelty 8.1, usefulness 9.0">
+<div class="br"><span class="bl">1 idea · novelty</span><span class="bt"><i style="width:54%" title="5.4%"></i></span><b>5.4</b></div>
+<div class="br"><span class="bl">1 idea · usefulness</span><span class="bt"><i style="width:37%" title="3.7%"></i></span><b>3.7</b></div>
+<div class="br hi"><span class="bl">Up to 5 · novelty</span><span class="bt"><i style="width:81%" title="8.1%"></i></span><b>8.1</b></div>
+<div class="br hi"><span class="bl">Up to 5 · usefulness</span><span class="bt"><i style="width:90%" title="9.0%"></i></span><b>9.0</b></div>
+</div>
+<p class="src">Source: Doshi and Hauser, Science Advances 10(28), eadn5290 (2024). Bars end at 10. Ratings by 600 evaluators of 293 stories.[^71]</p>
+</figure>
+
+The force points the same way as the conventionalization seen in Chapter VIII, but the speed differs. SHAFT-style direction took more than a decade to become convention, and critics and fans named it along the way. Where a tool is shared, the same defaults apply to everyone from the start. In 2017 Elgammal and colleagues presented a generative network that learns existing styles yet is tuned to move away from their norms.[^75] Novelty can thus be set as a design goal, but how far that novelty is the creator's judgement has to be asked separately.
 
 This does not simply mean that AI images become alike. It means that the very standard by which a creator judges a result to be good may be influenced by the defaults of platforms and models.
 
@@ -1867,7 +1991,7 @@ What deserves notice in this case is the judgement not to follow existing rules 
 
 ### 5. March 2025, when Ghibli-style pictures spread
 
-Imitating style has also become an issue for industry and law. In March 2025 it became known that an image generator could easily produce Studio Ghibli-style pictures, and images in that manner spread quickly on social media. In the coverage at the time, legal experts explained that copyright protects works but generally not a visual style itself, and some artists criticized the trend as exploitation.[^69] Ghibli declined to comment. On November 4 of the same year, the UK High Court ruled largely for Stability AI in the case brought by Getty Images, reasoning that a model does not store copyright works and so is not an infringing copy.[^70] The study by Kaye and colleagues on the industry, creator and legal implications of copying style, and the study by Okabe and colleagues on the narratives of experts facing image-generation AI, address the same issue.[^71][^72]
+Imitating style has also become an issue for industry and law. In March 2025 it became known that an image generator could easily produce Studio Ghibli-style pictures, and images in that manner spread quickly on social media. In the coverage at the time, legal experts explained that copyright protects works but generally not a visual style itself, and some artists criticized the trend as exploitation.[^76] Ghibli declined to comment. On November 4 of the same year, the UK High Court ruled largely for Stability AI in the case brought by Getty Images, reasoning that a model does not store copyright works and so is not an infringing copy.[^77] The study by Kaye and colleagues on the industry, creator and legal implications of copying style, and the study by Okabe and colleagues on the narratives of experts facing image-generation AI, address the same issue.[^78][^79] Epstein and colleagues wrote in *Science* in 2023 that generative AI raises questions about ownership, labour and expression in creative work together.[^80]
 
 That a visual style lacks legal protection fits the distinction made in this essay. A style is separable into visible elements and can be copied, while a grammar, as the SHAFT case showed, lies in the reasons the elements are used. What the law targets and what creators want to protect may differ. This essay draws no legal conclusion.
 
@@ -1883,8 +2007,12 @@ But this should not be simplified to say that every creator turns into a directo
 
 Creation in the age of AI will develop in different forms depending on what relation technical production and human judgement enter into.
 
+The next chapter sets the criteria for recognising new creators in an age when AI is common.
+
 
 ## X. Criteria for Finding New Creators
+
+> [Question] As AI becomes common, by what criteria can we recognise new creators?
 
 Not all the artists examined in this essay are newcomers in the same sense. Le Corbusier, Pina Bausch, Brian Eno and Akiyuki Shinbo are already recognised for their influence in their fields. They were examined as reference points for finding new creators.
 
@@ -1924,8 +2052,12 @@ Webtoons turned the condition of the digital environment, the vertical scroll, i
 
 The same holds for new creators of the age of AI. What matters is not the fact that they used AI but how, through AI, they changed the expressive possibilities of an existing medium.
 
+The last chapter ties these criteria and the limits of this essay into a conclusion.
+
 
 ## XI. Conclusion and Limits
+
+> [Question] What did this comparison establish, and how far was it checked?
 
 ### 1. Conclusion
 
@@ -2018,30 +2150,38 @@ The most important conclusion of this essay is as follows.
 43. Festival de Cannes, “First Summer”, Heo Gayoung, La Cinef 2025. Gayoung Heo's award-winning film at Cannes.
 44. Festival de Cannes, “Diego Céspedes”. Diego Céspedes's work and awards.
 45. Ministère de la Culture, “Art numérique : histoire et définitions”, Histoire des arts. French Ministry of Culture material on the history of digital art.
-46. Ars Electronica Archive, “World Skin”, Prix Ars Electronica 1998. Description of Benayoun and Barrière's work.
-47. CTM Festival Archive, “Daito Manabe”. On *Electric Stimulus to Face*.
-48. S+T+ARTS Prize, “Light Barrier 3rd Edition”, Kimchi and Chips. Kimchi and Chips' project at the Asia Culture Center in Gwangju.
-49. Lauren Lee McCarthy, “LAUREN”, artist's description published on Google Arts & Culture. The structure of the project.
-50. Ministère de la Culture, “Repère Bande dessinée”, Histoire des arts. French Ministry of Culture material on the history of comics.
-51. Will Eisner, *Comics and Sequential Art*, Poorhouse Press, 1985. The source of the concept of sequential art.
-52. Chris Ware, Art21 interview, and Smithsonian Magazine, “Designing Lives and Building Stories, Chris Ware's Comic Book Epic”. Ware's way of working and the structure of *Building Stories*.
-53. “Oubapo”, entry on the Ouvroir de Bande Dessinée Potentielle, and French-language material (pierrefeuilleciseaux.com). Founding and anthologies of OuBaPo.
-54. GamesRadar, “Death Stranding is going to be part of a new genre of gaming called strand games, according to Kojima”, and the Gamereactor interview. Kojima's remarks.
-55. Independent Games Festival, “No Case Should Remain Unsolved”, Somi. Somi's detective game and its narrative structure.
-56. Red Candle Games, press release for *Nine Sols* (published on Game Developer). The studio's description of “taopunk”.
-57. The Escapist, “Undertale Dev: Every Monster Should Feel Like an Individual”. Interview with Toby Fox.
-58. Independent Games Festival, “Consume Me”, Jenny Jiao Hsia et al. Jenny Jiao Hsia's game and the systematisation of personal experience.
-59. Independent Games Festival, “2025 Finalists & Winners”. Major independent games and award categories of 2025.
-60. Henry-Russell Hitchcock and Philip Johnson, The International Style: Architecture Since 1922, New York: W. W. Norton, 1932. A book recording the 1932 modern architecture exhibition at the Museum of Modern Art.
-61. Peter Bürger, Theorie der Avantgarde, Frankfurt: Suhrkamp, 1974. A theory of the avant-garde and the institution of art.
-62. Howard S. Becker, Art Worlds, Berkeley: University of California Press, 1982. A sociological work that treats art as cooperative activity and explains the role of convention.
-63. Paul J. DiMaggio and Walter W. Powell, “The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields”, American Sociological Review 48(2), 1983, pp. 147–160. The theory of organizational isomorphism.
-64. “Generative artificial intelligence in creative contexts: a systematic review and future research agenda”, 2025. A systematic review of generative AI and the creative process.
-65. Anil R. Doshi and Oliver P. Hauser, “Generative AI enhances individual creativity but reduces the collective diversity of novel content”, Science Advances 10(28), 2024, eadn5290. A story-writing experiment.
-66. Vishakh Padmakumar and He He, “Does Writing with Language Models Reduce Content Diversity?”, ICLR 2024, arXiv:2309.05196. An experiment on language models and diversity of writing.
-67. Dmitry Kobak et al., “Delving into LLM-assisted writing in biomedical publications through excess vocabulary”, Science Advances, 2025, eadt3813. An analysis of vocabulary shifts in biomedical abstracts.
-68. Weixin Liang et al., “Quantifying large language model usage in scientific papers”, Nature Human Behaviour, 2025. An analysis of papers and preprints.
-69. “ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns”, news report of March 28, 2025 (wire article, republished). On the Ghibli-style image trend and the copyright debate. CBC Kids News and others reported it at the same time.
-70. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), High Court of England and Wales, judgment of Nov. 4, 2025.
-71. D. Bondy Valdovinos Kaye, Kylie Pappalardo, Joanne Gray, “In the style of: exploring industry, creator and legal implications of copying style through generative AI”, 2025. A study of style imitation by generative AI and creators’ rights.
-72. Daisuke Okabe et al., “Analysis of narratives related to authorship of experts confronted with image generation AI”, Cognitive Studies, 2025. A study of how creators perceive authorship amid image-generating AI.
+46. Lev Manovich, *The Language of New Media*, Cambridge, MA: MIT Press, 2001. A work that sets out the features of digital media.
+47. Ars Electronica Archive, “World Skin”, Prix Ars Electronica 1998. Description of Benayoun and Barrière's work.
+48. CTM Festival Archive, “Daito Manabe”. On *Electric Stimulus to Face*.
+49. S+T+ARTS Prize, “Light Barrier 3rd Edition”, Kimchi and Chips. Kimchi and Chips' project at the Asia Culture Center in Gwangju.
+50. Lauren Lee McCarthy, “LAUREN”, artist's description published on Google Arts & Culture. The structure of the project.
+51. Ministère de la Culture, “Repère Bande dessinée”, Histoire des arts. French Ministry of Culture material on the history of comics.
+52. Will Eisner, *Comics and Sequential Art*, Poorhouse Press, 1985. The source of the concept of sequential art.
+53. Scott McCloud, *Understanding Comics: The Invisible Art*, Northampton, MA: Tundra, 1993. The concept of “closure”, by which the reader fills the gap between panels.
+54. Chris Ware, Art21 interview, and Smithsonian Magazine, “Designing Lives and Building Stories, Chris Ware's Comic Book Epic”. Ware's way of working and the structure of *Building Stories*.
+55. “Oubapo”, entry on the Ouvroir de Bande Dessinée Potentielle, and French-language material (pierrefeuilleciseaux.com). Founding and anthologies of OuBaPo.
+56. Ian Bogost, *Persuasive Games: The Expressive Power of Videogames*, Cambridge, MA: MIT Press, 2007. The source of the concept of procedural rhetoric.
+57. GamesRadar, “Death Stranding is going to be part of a new genre of gaming called strand games, according to Kojima”, and the Gamereactor interview. Kojima's remarks.
+58. Independent Games Festival, “No Case Should Remain Unsolved”, Somi. Somi's detective game and its narrative structure.
+59. Red Candle Games, press release for *Nine Sols* (published on Game Developer). The studio's description of “taopunk”.
+60. The Escapist, “Undertale Dev: Every Monster Should Feel Like an Individual”. Interview with Toby Fox.
+61. Independent Games Festival, “Consume Me”, Jenny Jiao Hsia et al. Jenny Jiao Hsia's game and the systematisation of personal experience.
+62. Independent Games Festival, “2025 Finalists & Winners”. Major independent games and award categories of 2025.
+63. Henry-Russell Hitchcock and Philip Johnson, The International Style: Architecture Since 1922, New York: W. W. Norton, 1932. A book recording the 1932 modern architecture exhibition at the Museum of Modern Art.
+64. Peter Bürger, Theorie der Avantgarde, Frankfurt: Suhrkamp, 1974. A theory of the avant-garde and the institution of art.
+65. Howard S. Becker, Art Worlds, Berkeley: University of California Press, 1982. A sociological work that treats art as cooperative activity and explains the role of convention.
+66. Paul J. DiMaggio and Walter W. Powell, “The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields”, American Sociological Review 48(2), 1983, pp. 147–160. The theory of organizational isomorphism.
+67. David Bordwell, Janet Staiger and Kristin Thompson, *The Classical Hollywood Cinema: Film Style and Mode of Production to 1960*, New York: Columbia University Press, 1985. An analysis of how Hollywood film style hardened into a system of norms.
+68. Pierre Bourdieu, *Les règles de l'art: Genèse et structure du champ littéraire*, Paris: Seuil, 1992. An analysis of how forms win recognition in the literary field.
+69. Margaret A. Boden, *The Creative Mind: Myths and Mechanisms*, 2nd ed., London: Routledge, 2004. A cognitive-science work that divides creativity into combinational, exploratory and transformational kinds.
+70. “Generative artificial intelligence in creative contexts: a systematic review and future research agenda”, 2025. A systematic review of generative AI and the creative process.
+71. Anil R. Doshi and Oliver P. Hauser, “Generative AI enhances individual creativity but reduces the collective diversity of novel content”, Science Advances 10(28), 2024, eadn5290. A story-writing experiment.
+72. Vishakh Padmakumar and He He, “Does Writing with Language Models Reduce Content Diversity?”, ICLR 2024, arXiv:2309.05196. An experiment on language models and diversity of writing.
+73. Dmitry Kobak et al., “Delving into LLM-assisted writing in biomedical publications through excess vocabulary”, Science Advances, 2025, eadt3813. An analysis of vocabulary shifts in biomedical abstracts.
+74. Weixin Liang et al., “Quantifying large language model usage in scientific papers”, Nature Human Behaviour, 2025. An analysis of papers and preprints.
+75. Ahmed Elgammal et al., “CAN: Creative Adversarial Networks, Generating ‘Art’ by Learning About Styles and Deviating from Style Norms”, ICCC 2017. A study of a generative network tuned to deviate from existing styles.
+76. “ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns”, news report of March 28, 2025 (wire article, republished). On the Ghibli-style image trend and the copyright debate. CBC Kids News and others reported it at the same time.
+77. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), High Court of England and Wales, judgment of Nov. 4, 2025.
+78. D. Bondy Valdovinos Kaye, Kylie Pappalardo, Joanne Gray, “In the style of: exploring industry, creator and legal implications of copying style through generative AI”, 2025. A study of style imitation by generative AI and creators’ rights.
+79. Daisuke Okabe et al., “Analysis of narratives related to authorship of experts confronted with image generation AI”, Cognitive Studies, 2025. A study of how creators perceive authorship amid image-generating AI.
+80. Ziv Epstein et al., “Art and the science of generative AI”, Science 380(6650), 2023, pp. 1110–1111. A summary of the questions generative AI raises for creative work.
