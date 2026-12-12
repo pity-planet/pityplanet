@@ -104,7 +104,11 @@ def shaft_phrase(heading):
     return ' '.join(w) if w else heading.strip()
 
 
-def shaft_card(num, n, total, heading):
+SHAFT_VAR = True  # adviser 12/12: keep this card grammar, vary it per article (cards.css, .vx variants)
+VAR_OF = {'stack': 'std', 'band': 'band', 'tab': 'tab', 'margin': 'ascii', 'field': 'wide', 'split': 'split', 'paper': 'tall'}
+
+
+def shaft_card(num, n, total, heading, var=''):
     ph = SHAFT.get((num, n))
     if ph is None:
         ph = shaft_phrase(heading)
@@ -118,9 +122,10 @@ def shaft_card(num, n, total, heading):
         for k in (n * 2, n * 2 + 1, n * 2 + 2): pick += grp[k % len(grp)]
     tg = ' <i>/</i> '.join(esc(t) for t in pick)
     tags = f'<span class="sh-g" lang="und">{tg}</span>' if tg else ''
-    return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}" aria-hidden="true">'
+    return (f'<span class="shaft {SHAFT_COL[(n - 1) % 3]}{" flip" if n % 2 == 0 else ""}{" v-" + var if var else ""}" aria-hidden="true">'
             f'<span class="sh-n">{n:02d}</span>{tags}<span class="sh-t">{words}</span>'
-            + (f'<span class="sh-a">{asc_html(40 + n * 7 + len(num), CUR_SLUG, asciiart.words(CUR_TAGS))}</span>' if CUR_SLUG in ASCII_ONCE else '')
+            + (f'<span class="sh-a">{asc_html(40 + n * 7 + len(num), CUR_SLUG, asciiart.words(CUR_TAGS))}</span>' if CUR_SLUG in ASCII_ONCE and not var else '')
+            + (f'<span class="sh-k">{kit_rows(n, 0 if var in ("wide", "split") else 6 if var == "tall" else 3)}</span>' if var in ('wide', 'split', 'tall', 'ascii') and CUR_KIT else '')
             + f'<span class="sh-f">{n:02d} / {total:02d}</span></span>')
 
 
@@ -340,6 +345,9 @@ def md(text, num):
             return f'<h2 class="ch cc-h cv-{kind}">{chapter_card(kind, n, total, t, n % 2 == 0)}</h2>'
         if roman and not WEB_ALL_CARDS and n not in major:  # small turn: numeral and title only, no card
             return f'<h2 class="ch compact"><span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
+        if SHAFT_VAR:
+            var = VAR_OF.get(plan.get(n, 'stack'), 'std')
+            return f'<h2 class="ch has-shaft vx sv-{var}">{shaft_card(num, n, total, plain, var)}<span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
         return f'<h2 class="ch has-shaft">{shaft_card(num, n, total, plain)}<span class="num">{n:02d}</span><span class="cht">{t}</span></h2>'
     h = re.sub(r'<h2>(.*?)</h2>', _ch, h)
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')

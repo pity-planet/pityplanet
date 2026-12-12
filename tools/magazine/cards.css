@@ -82,3 +82,73 @@
  .art-text h2.cc-h .cc-paper{padding:16px 16px 14px}
  .art-text h2.cc-h .cc-margin{column-gap:14px}
 }
+
+/* ================= Shaft card variants (adviser 12/12: keep the current card grammar, vary it) =================
+   Same parts in every kind: colour field (red/black/white), pixel title, tilted pixel numeral, multilingual tag
+   line, NN / NN counter. What changes: size, where the numeral sits, and a piece of the article's ASCII drawing. */
+.art-text h2.ch.has-shaft.vx .shaft{container-type:inline-size}
+.shaft .sh-k{display:block;position:relative;overflow:hidden;margin-top:14px}
+.shaft .sh-k .cc-k{margin:0;white-space:pre;font-family:MagPxM,monospace;font-weight:400;line-height:1.2;letter-spacing:0;font-size:min(13px,calc(100cqw / 33));color:var(--fg);-webkit-font-smoothing:none;background:none;padding:0}
+.shaft .sh-k .cc-k i{font-style:normal}
+.shaft .sh-k .cc-k .hi,.shaft .sh-k .cc-k .cur{color:var(--nc)}
+.shaft.white .sh-k .cc-k .hi{color:var(--a)}
+
+/* band: thin strip on the heading line */
+.art-text h2.ch.sv-band .shaft{padding:10px 16px;display:flex;align-items:baseline;gap:14px;min-height:0}
+.art-text h2.ch.sv-band .shaft .sh-g,.art-text h2.ch.sv-band .shaft .sh-f{display:none}
+.art-text h2.ch.sv-band .shaft .sh-n{position:static;transform:none;font-size:34px;line-height:1;order:-1;margin:0}
+.art-text h2.ch.sv-band .shaft .sh-t{font-size:24px;max-width:none;margin:0}
+
+/* tab: narrow card on the left of the column */
+@media(min-width:760px){
+ .art-text h2.ch.sv-tab .shaft{width:min(62%,420px)!important;padding:12px 16px}
+ .art-text h2.ch.sv-tab .shaft .sh-g,.art-text h2.ch.sv-tab .shaft .sh-f{display:none}
+ .art-text h2.ch.sv-tab .shaft .sh-n{font-size:64px}
+ .art-text h2.ch.sv-tab .shaft .sh-t{font-size:30px}
+}
+
+/* ascii: the standard card with three rows of the article's drawing under the title */
+.art-text h2.ch.sv-ascii .shaft{padding-bottom:16px}
+.art-text h2.ch.sv-ascii .shaft .sh-k{max-width:calc(100% - 96px)}
+.art-text h2.ch.sv-ascii .shaft.flip .sh-k{margin-left:92px;max-width:none}
+
+/* wide: the big card, taller, numeral at full size, the whole drawing at the foot; reaches into the left rail */
+.art-text h2.ch.sv-wide .shaft{min-height:360px;padding:24px 26px 20px;display:flex;flex-direction:column}
+.art-text h2.ch.sv-wide .shaft .sh-n{font-size:clamp(120px,24cqw,230px)}
+.art-text h2.ch.sv-wide .shaft .sh-t{font-size:clamp(34px,6cqw,64px);max-width:70%}
+.art-text h2.ch.sv-wide .shaft.flip .sh-t{margin-left:auto;text-align:right}
+.art-text h2.ch.sv-wide .shaft .sh-g{max-height:none}
+.art-text h2.ch.sv-wide .shaft .sh-k{margin-top:auto;padding-top:24px}
+.art-text h2.ch.sv-wide .shaft .sh-f{position:static;margin-top:14px}
+
+/* split: title side and drawing side inside one colour field */
+.art-text h2.ch.sv-split .shaft{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;padding:20px 22px 18px;min-height:280px}
+.art-text h2.ch.sv-split .shaft .sh-g{grid-column:1;max-height:none}
+.art-text h2.ch.sv-split .shaft .sh-t{grid-column:1;font-size:clamp(30px,4.6cqw,48px);max-width:none}
+.art-text h2.ch.sv-split .shaft .sh-f{grid-column:1;align-self:end}
+.art-text h2.ch.sv-split .shaft .sh-k{grid-column:2;grid-row:1/span 3;margin:0;padding-left:20px;border-left:1px solid var(--fg);align-self:stretch;display:flex;align-items:center;container-type:inline-size}
+.art-text h2.ch.sv-split .shaft .sh-k .cc-k{font-size:min(12px,calc(100cqw / 31))}
+.art-text h2.ch.sv-split .shaft .sh-n{left:-.04em;right:auto;font-size:clamp(110px,20cqw,190px);opacity:1}
+.art-text h2.ch.sv-split .shaft.flip .sh-k{grid-column:1;padding:0 20px 0 0;border-left:0;border-right:1px solid var(--fg)}
+.art-text h2.ch.sv-split .shaft.flip .sh-g,.art-text h2.ch.sv-split .shaft.flip .sh-t,.art-text h2.ch.sv-split .shaft.flip .sh-f{grid-column:2;margin-left:0;text-align:left}
+.art-text h2.ch.sv-split .shaft.flip .sh-n{left:auto;right:-.04em}
+
+/* tall: numeral standing over the title, six rows of drawing under it */
+.art-text h2.ch.sv-tall .shaft{min-height:0;padding:18px 22px 18px;display:flex;flex-direction:column}
+.art-text h2.ch.sv-tall .shaft .sh-n{position:static;order:-1;font-size:clamp(110px,22cqw,200px);line-height:.82;margin:0 0 6px;transform:rotate(-4deg);transform-origin:0 100%}
+.art-text h2.ch.sv-tall .shaft.flip .sh-n{align-self:flex-end;transform:rotate(4deg);transform-origin:100% 100%}
+.art-text h2.ch.sv-tall .shaft .sh-t{max-width:none;margin-left:0}
+.art-text h2.ch.sv-tall .shaft.flip .sh-t{text-align:right}
+
+@media(min-width:1400px){
+ .art-text h2.ch.sv-wide .shaft,.art-text h2.ch.sv-split .shaft{margin-left:-260px!important;width:calc(100% + 260px)!important}
+}
+@media(min-width:2400px){
+ .art-text h2.ch.sv-wide .shaft,.art-text h2.ch.sv-split .shaft{margin-left:-300px!important;width:calc(100% + 300px)!important}
+}
+@media(max-width:620px){
+ .art-text h2.ch.sv-split .shaft{grid-template-columns:1fr}
+ .art-text h2.ch.sv-split .shaft .sh-k,.art-text h2.ch.sv-split .shaft.flip .sh-k{grid-column:1;grid-row:auto;border:0;border-top:1px solid var(--fg);padding:12px 0 0;margin-top:12px}
+ .art-text h2.ch.sv-split .shaft.flip .sh-g,.art-text h2.ch.sv-split .shaft.flip .sh-t,.art-text h2.ch.sv-split .shaft.flip .sh-f{grid-column:1}
+ .art-text h2.ch.sv-wide .shaft{min-height:0}
+}
