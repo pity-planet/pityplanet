@@ -26,7 +26,7 @@ date: 2026-12-12
 
 공연 통계는 대개 전국이나 시도 단위로 나온다. 같은 숫자 안에 서울에서 내려온 전국투어와 동네 합창단의 정기연주회가 함께 들어 있다. 이 노트는 단위를 극장 하나로 줄여 본다. 대상은 광주 북구의 광주예술의전당이고, 2025년 1월부터 12월까지 누리집 공연일정에 오른 공연 249건을 하나씩 읽었다.[^1] 누리집은 지금 전남광주통합특별시(이하 통합특별시) 예술의전당이라는 이름을 쓰지만 이 글은 2025년의 이름 광주예술의전당을 쓴다. 극장이 직접 고른 공연과 빌려 준 무대가 각각 얼마인지, 표값은 얼마였는지, 값을 받지 않은 공연은 몇 건인지를 센다.
 
-이 호의 연구 「한국 문화예술 시장 2025~2026」은 광주의 2025년 공연 티켓 판매액이 전국의 1.64%이고 그 가운데 70.8%가 대중음악이라고 밝혔다. 시 전체 통계는 그 돈이 어떤 무대에서 나왔는지 알려 주지 않는다. 한 극장의 목록으로 시 전체를 설명할 수는 없다. 다만 무대를 누가 채우는지는 보인다.
+이 호의 연구 「한국 문화예술 시장 2025~2026」은 광주의 2025년 공연 티켓 판매액이 전국의 1.64%이고 그 가운데 70.8%가 대중음악이라고 밝혔다. 시 전체 통계로는 그 돈이 어떤 무대에서 나왔는지 알 수 없다. 한 극장의 목록으로 시 전체를 설명할 수는 없지만, 무대를 누가 채우는지는 볼 수 있다.
 
 <aside class="term"><b>대관공연</b> 극장이 날짜와 공간을 빌려 주고, 출연자와 표값과 판매는 빌린 쪽이 맡는 공연. 이 누리집은 대관공연의 문의와 예매를 각 공연의 기획사에 하라고 안내한다.[^1] 극장이 주최자로 이름을 올리고 직접 고른 공연은 기획공연이다. 광주광역시 소속 교향악단이나 합창단 같은 시립예술단의 공연은 따로 구분한다. 9월에 극장이 연 공연예술축제 그라제(GRAJE)의 7건은 누리집에서 축제공연으로 구분되지만 극장이 연 축제이므로 기획공연에 넣었다.</aside>
 
@@ -98,7 +98,7 @@ date: 2026-12-12
 
 극장은 2025년 2월에 상반기 기획공연을 알리면서 오케스트라 초청 특별기획, 포시즌, 포커스, 11시 음악산책, 아트위크를 축으로 꼽았다.[^3] 목록에서 센 기획 33건은 11시 음악산책 8건, 포시즌 6건, 포커스 5건, 특별기획 3건, 아트위크 1건, 그라제 7건, 외부 기관과 함께 만든 공연 3건이다. 11시 음악산책 8건은 2월 보도가 예고한 횟수와 같다.
 
-8월에 극장은 2026년부터 창작극장으로 바뀌어 공연의 절반 이상을 자체 기획으로 올리고 전당 관현악단을 꾸리겠다고 밝혔다.[^4] 기사는 자체 기획의 범위를 적지 않았다. 2025년 목록에 두 가지로 대 보면, 기획공연만 세면 13.3%(33건)다. 시립예술단을 함께 세면 44.6%(111건)이고, 극장 안 무대로 좁히면 36.7%(80건)다. 어느 쪽으로 세어도 2025년의 출발점은 절반 아래에 있다.
+8월에 극장은 2026년부터 창작극장으로 바뀌어 공연의 절반 이상을 자체 기획으로 올리고 전당 관현악단을 꾸리겠다고 밝혔다.[^4] 기사는 자체 기획의 범위를 적지 않았다. 2025년 목록에 두 가지로 대 보면, 기획공연만 세면 13.3%(33건)다. 시립예술단을 함께 세면 44.6%(111건)이고, 극장 안 무대로 좁히면 36.7%(80건)다. 어느 쪽으로 세어도 2025년의 자체 기획 비중은 절반에 못 미쳤다.
 
 ## 자료의 범위
 
@@ -118,7 +118,7 @@ date: 2026-12-12
 
 Performance statistics usually come at the national or provincial level. The same figure holds a national tour from Seoul and the regular concert of a neighborhood choir. This note shrinks the unit to one venue. It reads, one by one, the 249 programs that Gwangju Arts Center in Buk District listed on the schedule of its website from January to December 2025.[^1] The website is now named Jeonnam-Gwangju Special City Arts Center, and this note uses the name of 2025. It counts how many the venue chose itself and how many it lent its stage for, what the tickets cost, and how many programs charged nothing.
 
-This issue's study, "The Korean Arts Market, 2025–2026," reports that Gwangju's 2025 performance ticket sales were 1.64% of the national total and that 70.8% of them came from popular music. Citywide statistics do not say which stages that money came from. One venue's list cannot explain the whole city. It does show who fills a stage.
+This issue's study, "The Korean Arts Market, 2025–2026," reports that Gwangju's 2025 performance ticket sales were 1.64% of the national total and that 70.8% of them came from popular music. Citywide statistics cannot tell which stages that money came from. One venue's list cannot explain the whole city, but it can show who fills a stage.
 
 <aside class="term"><b>Rental</b> A program for which the venue lends dates and space, and the borrower handles performers, ticket prices and sales. The website tells readers to ask the organizer of each rental program about inquiries and booking.[^1] A program the venue lists itself as host and has chosen is a planned program. Programs by the resident ensembles of Gwangju Metropolitan City, such as the orchestra and the choir, form a separate category. The 7 programs of the GRAJE performing-arts festival, which the venue ran in September, are labeled festival programs on the website, but because the venue ran the festival they are counted as planned programs.</aside>
 
@@ -190,7 +190,7 @@ Looking at the 54 rentals in the main hall alone, 22 had a top ticket of 100,000
 
 When it announced its first-half planned programs in February 2025, the venue named five pillars: special orchestra invitations, For Season, Focus, the 11 a.m. Music Walk, and Art Week.[^3] The 33 planned programs on the list are 8 of the Music Walk, 6 of For Season, 5 of Focus, 3 special programs, 1 of Art Week, 7 of GRAJE and 3 made with outside bodies. The 8 Music Walk programs match the number the February press report announced.
 
-In August the venue said that from 2026 it would become a creative theater, put more than half of its performances on stage as its own planned programs, and form its own orchestra.[^4] The report does not define "own planned." Applied to the 2025 list in two ways, planned programs alone are 13.3% (33). Counting the ensembles too gives 44.6% (111), and 36.7% (80) when narrowed to stagings inside the halls. By either count, the 2025 starting point sits below half.
+In August the venue said that from 2026 it would become a creative theater, put more than half of its performances on stage as its own planned programs, and form its own orchestra.[^4] The report does not define "own planned." Applied to the 2025 list in two ways, planned programs alone are 13.3% (33). Counting the ensembles too gives 44.6% (111), and 36.7% (80) when narrowed to stagings inside the halls. By either count, self-programming in 2025 came to less than half.
 
 ## Scope of the data
 
