@@ -447,6 +447,11 @@ def page_article(issue, i, B='../../../'):
     sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
     if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
     summ = f'<aside class="summary" aria-label="Summary / 요약"><p class="sh">{bi("Summary", "요약")}</p><p class="sb">{bi(esc(se), esc(sk))}</p></aside>' if sk else ''
+    # editor's pull quote (excerpt_*) with optional caption/source line (caption_*); empty fields print nothing
+    xk, xe = fm.get('excerpt_ko', ''), fm.get('excerpt_en', '') or fm.get('excerpt_ko', '')
+    ck, ce = fm.get('caption_ko', ''), fm.get('caption_en', '') or fm.get('caption_ko', '')
+    if xk:
+        summ += f'<figure class="pull"><blockquote>{bi(esc(xe), esc(xk))}</blockquote>' + (f'<figcaption>{bi(esc(ce), esc(ck))}</figcaption>' if ck else '') + '</figure>'
     KO_HD.update(sk)
     note = '<p class="langnote">This article is available in Korean only.</p>' if a['en'] == a['ko'] else ''
     nx = issue['arts'][(i + 1) % len(issue['arts'])]

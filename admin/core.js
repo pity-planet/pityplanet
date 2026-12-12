@@ -1,7 +1,7 @@
 /* .webwobble admin core: GitHub API + front matter helpers. No DOM. */
 (function (root) {
   const REPO = 'pity-planet/pityplanet', OWNER = 'pity-planet', BRANCH = 'main', DIR = 'content/issues';
-  const KEYS = ['title_en', 'title_ko', 'dek_en', 'dek_ko', 'summary_en', 'summary_ko', 'tag_en', 'tag_ko', 'author', 'date', 'image', 'draft'];
+  const KEYS = ['title_en', 'title_ko', 'dek_en', 'dek_ko', 'summary_en', 'summary_ko', 'excerpt_en', 'excerpt_ko', 'caption_en', 'caption_ko', 'tag_en', 'tag_ko', 'author', 'date', 'image', 'draft'];
 
   const b64enc = (s) => { const u = new TextEncoder().encode(s); let b = ''; for (let i = 0; i < u.length; i += 0x8000) b += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(b); };
   const b64dec = (s) => { const b = atob(s.replace(/\s/g, '')); const u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return new TextDecoder().decode(u); };

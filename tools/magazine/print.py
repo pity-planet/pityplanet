@@ -24,29 +24,30 @@ esc = B.esc
 
 
 # ------------------------------------------------------------------ text
-def article_html(a, n):
-    """Korean markdown -> print html. Chapters become numbered bands, tables and captions stay together."""
-    text = a['ko']
-    h = markdown.markdown(text, extensions=['sane_lists', 'tables'])
+ROMAN = '\u2160\u2161\u2162\u2163\u2164\u2165\u2166\u2167\u2168\u2169\u216A\u216B'
 
-    def chapter(m):
-        t = m.group(1)
-        rm = re.match(r'([Ⅰ-Ⅻ])\.\s*(.*)', t, re.S)
-        if rm:
-            return f'<h2 class="ch"><span class="num">{ord(rm.group(1)) - 0x215F:02d}</span><span class="cht">{rm.group(2)}</span></h2>'
-        return f'<h2 class="ch plain"><span class="cht">{t}</span></h2>'
-    h = re.sub(r'<h2>(.*?)</h2>', chapter, h)
+
+def article_chapters(a):
+    """Korean markdown -> list of chapters {n, roman, name, label, html}; every chapter starts a new page."""
+    h = markdown.markdown(a['ko'], extensions=['sane_lists', 'tables'])
     h = h.replace('<table>', '<div class="tw"><table>').replace('</table>', '</table></div>')
-    # caption + table travel as one block
     h = re.sub(r'(<p class="tcap"[^>]*>.*?</p>)\s*(<div class="tw">.*?</div>)', r'<div class="tfig">\1\2</div>', h, flags=re.S)
-    # reference list in smaller type
-    parts = re.split(r'(<h2 class="ch plain">.*?</h2>)', h, maxsplit=1, flags=re.S)
-    if len(parts) == 3 and re.search(r'참고문헌', parts[1]):
-        h = parts[0] + parts[1] + '<div class="refs">' + parts[2] + '</div>'
-    # local images -> absolute files
     d = os.path.join(CONTENT_DIR[0], 'files')
     h = re.sub(r'(<img [^>]*src=")(?!https?:|/|data:|file:)([^"]+)"', lambda m: f'{m.group(1)}file://{os.path.join(d, m.group(2))}"', h)
-    return h
+    parts = re.split(r'<h2>(.*?)</h2>', h, flags=re.S)
+    pre = parts[0]
+    kw = ''.join(re.findall(r'<p class="kw">.*?</p>', pre, flags=re.S))
+    chs = []
+    for k in range(1, len(parts), 2):
+        t, body = parts[k], parts[k + 1]
+        rm = re.match(r'([\u2160-\u216B])\.\s*(.*)', t, re.S)
+        if rm:
+            n = ord(rm.group(1)) - 0x215F
+            chs.append(dict(n=n, roman=rm.group(1), name=rm.group(2).strip(), label=f'CHAPTER {n:02d}', html=body))
+        else:
+            chs.append(dict(n=0, roman='', name=t.strip(), label='REFERENCES' if '참고' in t else 'NOTES', html='<div class="refs">' + body + '</div>' if '참고' in t else body))
+    if chs: chs[0]['html'] = kw + chs[0]['html']
+    return chs
 
 
 CONTENT_DIR = ['']
@@ -88,13 +89,23 @@ def build_html(iss, pages):
         title = B.g(f, 'title', 'ko'); dek = B.g(f, 'dek', 'ko'); tag = B.g(f, 'tag', 'ko')
         author = f.get('author', '').strip() or '에디터 @yhk'
         summ = f.get('summary_ko', '')
-        pg = pages.get(i, '')
-        toc.append(f'<li><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></li>')
+        chs = article_chapters(a)
+        pg = pages.get((i, 0), '')
+        rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{esc(c["name"])}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
+        toc.append(f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pg or "00"}</span></div><ol class="tch">{rows}</ol></li>')
         short = esc(title).replace('"', '')
-        css_pages += f'''
-@page a{i}:left{{margin:24mm 27mm 26mm 21mm;@top-left{{content:".webwobble · {num}호";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
-@page a{i}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+        sect = ''
+        for k, c in enumerate(chs, 1):
+            rh = (c['roman'] + '. ' if c['roman'] else '') + c['name']
+            rh = esc(rh).replace('"', '')
+            css_pages += f'''
+@page a{i}c{k}:left{{margin:24mm 27mm 26mm 21mm;@top-left{{content:".webwobble · {num}호 · {short}";font:8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-left{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
+@page a{i}c{k}:right{{margin:24mm 21mm 26mm 27mm;@top-right{{content:"{rh}";font:700 8.25pt Px;color:#000;vertical-align:bottom;padding-bottom:3mm}}@bottom-right{{content:counter(page);font:700 8.25pt Px;color:#000}}}}
 '''
+            num_html = f'<span class="num">{c["roman"]}</span>' if c['roman'] else ''
+            sect += f'''<section class="abody" style="page:a{i}c{k}"><h2 class="ch{'' if c['roman'] else ' plain'}"><span class="cl">{c["label"]}</span>{num_html}<span class="cht">{esc(c["name"])}</span></h2>{c["html"]}</section>'''
+        exc = f.get('excerpt_ko', '')
+        pull = f'<blockquote class="opull">{esc(exc)}</blockquote>' + (f'<p class="ocap">{esc(f.get("caption_ko", ""))}</p>' if f.get('caption_ko') else '') if exc else ''
         body.append(f'''
 <section class="opener">
   <div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>
@@ -104,12 +115,11 @@ def build_html(iss, pages):
     <p class="odek">{esc(dek)}</p>
     <p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>
   </div>
+  {pull}
   <div class="osum"><span class="slab">요약</span><p>{esc(summ)}</p></div>
   {tags_p(f.get("tags", ""))}
 </section>
-<section class="abody" style="page:a{i}">
-{article_html(a, i)}
-</section>''')
+{sect}''')
 
     items = ''.join(f'<li>{esc(B.g(a["fm"], "title", "ko"))}</li>' for a in arts)
     cover_list = ''.join(f'<li><b>{i:02d}</b>{esc(B.g(a["fm"], "title", "ko"))}</li>' for i, a in enumerate(arts, 1))
@@ -127,7 +137,7 @@ def build_html(iss, pages):
   <div class="tochd"><span>CONTENTS</span><b>목차</b></div>
   <p class="tocth">{num}호 · {esc(theme)}</p>
   <ol>{"".join(toc)}</ol>
-  {ascii_print(104, 12, 7)}
+  {ascii_print(104, 8, 7)}
 </section>
 {"".join(body)}
 <section class="colo">
@@ -199,10 +209,16 @@ i{font-style:normal}
 .tochd b{font:700 42pt/1 Px}
 .tocth{font:700 11pt Px;margin:4mm 0 8mm}
 .toc ol{list-style:none;margin:0;padding:0}
-.toc li{display:grid;grid-template-columns:16mm 1fr 14mm;gap:0 3mm;padding:5mm 0;border-top:.6pt solid #000}
-.toc li:last-child{border-bottom:.6pt solid #000}
+.toc li.ta1{padding:4.2mm 0 3.6mm;border-top:.6pt solid #000}
+.toc li.ta1:last-child{border-bottom:.6pt solid #000}
+.trow{display:grid;grid-template-columns:16mm 1fr 14mm;gap:0 3mm;align-items:start}
+.tch{columns:2;column-gap:9mm;margin:3mm 0 0 19mm;font:8.25pt/1.5 Px}
+.tch li{display:flex;gap:2mm;padding:0;border:0;margin:0 0 .8mm;break-inside:avoid}
+.cn{width:6mm;flex:none;font-weight:700}
+.cname{flex:1}
+.cpg{font-weight:700}
 .tn{font:700 22pt/1 Px}
-.tt b{display:block;font:700 15pt/1.35 Px}
+.tt b{display:block;font:700 14pt/1.35 Px}
 .tt em{display:block;font:10pt/1.6 Mj;margin:2mm 0 2mm}
 .ta{font:8.25pt Px}
 .tp{font:700 22pt/1 Px;text-align:right}
@@ -228,16 +244,20 @@ i{font-style:normal}
 .tg i{color:#000;font-weight:700}
 
 /* ---- body */
-.abody{break-before:page;columns:2;column-gap:9mm;column-fill:auto;orphans:2;widows:2}
+.abody{break-before:page;break-after:page;columns:2;column-gap:9mm;column-fill:auto;orphans:2;widows:2}
 .abody p{margin:0 0 .55em;text-align:justify;text-align-last:left;hyphens:manual}
 .abody p.kw{column-span:all;font:8.25pt/1.7 Px;margin:0 0 5mm;border-bottom:.6pt solid #000;padding-bottom:3mm}
 .abody p.kw span{font-weight:700;margin-right:3mm}
-.abody h2.ch{column-span:all;display:flex;align-items:stretch;margin:8mm 0 4.5mm;border-top:1.4pt solid #000;break-after:avoid;break-inside:avoid;page-break-after:avoid}
-.abody h2.ch:first-child{margin-top:0}
-.ch .num{background:#000;color:#F7F3EA;font:700 20pt/1 Px;padding:3.2mm 3.4mm 3.2mm;flex:none}
-.ch .cht{font:700 18pt/1.25 Px;padding:3.1mm 0 0 4.5mm}
-.ch.plain .cht{padding-left:0}
-.abody h3{font:700 9.4pt/1.5 Px;margin:1.3em 0 .5em;break-after:avoid;break-inside:avoid;page-break-after:avoid}
+.abody h2.ch{column-span:all;position:relative;display:flex;align-items:center;gap:7mm;margin:0 0 9mm;padding:0;background:#000;color:#F7F3EA;min-height:36mm;break-after:avoid;break-inside:avoid}
+.ch .cl{position:absolute;left:5mm;top:3.2mm;font:700 8.25pt/1 Px;letter-spacing:.06em}
+.ch .num{flex:none;width:36mm;text-align:center;font:700 56pt/1 Px;padding:8mm 0 3mm;border-right:1.4pt solid #F7F3EA}
+.ch .cht{font:700 24pt/1.25 Px;padding:6mm 6mm 3mm 0;text-wrap:balance}
+.ch.plain .cht{padding-left:6mm}
+.abody h3{font:700 10.4pt/1.45 Px;margin:1.5em 0 .55em;padding-top:1.8mm;border-top:.7pt solid #000;break-after:avoid;break-inside:avoid;page-break-after:avoid}
+.abody h3:first-of-type{margin-top:.2em}
+.opull{margin:0;border:0;padding:3mm 0 3mm 0;font:700 15pt/1.5 Px;text-wrap:balance}
+.ocap{margin:0;font:8.25pt Px}
+.omid{margin-bottom:2mm}
 .abody h4{font:700 9.4pt/1.5 Mj;margin:1em 0 .4em;break-after:avoid}
 .abody strong,.abody b{font-weight:700}
 .abody em{font-style:italic}
@@ -357,15 +377,25 @@ def render(work, html_text, pdf):
         b.close()
 
 
-def find_pages(pdf, n):
+def find_pages(pdf, iss):
+    """First page of every article {(i,0)} and chapter {(i,k)}; found from the markers printed on those pages."""
     from pypdf import PdfReader
     r = PdfReader(pdf)
+    txt = [re.sub(r'\s+', '', pg.extract_text() or '') for pg in r.pages]
     found = {}
-    for pi, pg in enumerate(r.pages, 1):
-        t = re.sub(r'\s+', '', pg.extract_text() or '')
-        for i in range(1, n + 1):
-            if i not in found and f'ARTICLE{i:02d}' in t and '요약' in t: found[i] = pi
-    return found, len(r.pages)
+    starts = {}
+    for i in range(1, len(iss['arts']) + 1):
+        for pi, t in enumerate(txt, 1):
+            if f'ARTICLE{i:02d}' in t and '요약' in t: starts[i] = pi; found[(i, 0)] = pi; break
+    for i, a in enumerate(iss['arts'], 1):
+        if i not in starts: continue
+        end = starts.get(i + 1, len(txt) + 1)
+        chs = article_chapters(a)
+        for k, c in enumerate(chs, 1):
+            mark = c['label'].replace(' ', '')
+            for pi in range(starts[i], end):
+                if mark in txt[pi - 1]: found[(i, k)] = pi; break
+    return found, len(txt)
 
 
 def finish(pdf_in, pdf_out, screen_out, title):
@@ -411,7 +441,7 @@ def main():
             make_fonts(work, h)
             tmp = os.path.join(work, f'p{npass}.pdf')
             render(work, h, tmp)
-            found, total = find_pages(tmp, len(iss['arts']))
+            found, total = find_pages(tmp, iss)
             print(f'pass {npass}: {total} pages, article pages {found}')
             if found == pages: break
             pages = found
