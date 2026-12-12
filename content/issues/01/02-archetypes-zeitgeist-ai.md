@@ -7,7 +7,7 @@ tag_en: Research report
 tag_ko: 연구보고서
 summary_en: This review asks how far theories of cross-cultural universals and simultaneous ideas explain generative AI. The shared structure of models results from learning largely the same material, not from similarity without contact, and the innateness of the archetype cannot be carried over to a trained model. Generative tools raise the rating of each person's output while making outputs more alike, and the studies locate the cause in tool design and data skew. The rise of generative AI can be read as multiple discovery, but the discoverers shared papers, data and people. The collective-unconscious analogy is therefore usable only as a metaphor for the commonality and bias of training data.
 summary_ko: 문화의 보편성과 동시성을 설명해 온 이론이 생성형 인공지능을 어디까지 설명하는지 문헌으로 검토했다. 모델들의 공통 구조는 교류 없는 유사성이 아니라 같은 자료를 학습한 결과에 가깝고, 원형의 선천성은 학습된 모델에 옮길 수 없다. 생성 도구를 쓰면 개인 결과물의 평가는 오르지만 결과물끼리는 비슷해지며, 원인은 도구 설계와 데이터의 치우침에서 확인된다. 생성형 인공지능의 등장은 동시 발견으로 읽을 수 있으나 발견자들이 논문과 자료와 사람을 공유했다. 따라서 집단무의식 비유는 학습 데이터의 공통성과 편향을 말하는 은유로만 쓸 수 있다.
-author: 
+author: 에디터 @yhk
 tags: 원형 / archetype / 元型 / archétype / 집단무의식 / collective unconscious / 集合的無意識 / inconscient collectif / 시대정신 / Zeitgeist / 時代精神 / esprit du temps / 동시 발견 / multiple discovery / 同時発見 / découverte simultanée / 생성형 인공지능 / generative AI / 生成AI / IA générative / 표상 / representation / 表現 / représentation / 동질화 / homogenization / 均質化 / homogénéisation / 축의 시대 / Axial Age / 枢軸時代 / âge axial / 융 / Jung / ユング / Jung / 머튼 / Merton / マートン / Merton / 확산 모델 / diffusion model / 拡散モデル / modèle de diffusion
 date: 2026-12-12
 ---
