@@ -336,7 +336,7 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 
 ### 1. 표시는 청취자에게 닿는가
 
-한국 인공지능기본법의 과태료는 최소 1년 이상의 계도기간을 거치므로, 집행의 모양은 빨라야 2027년 1월 22일 이후에 드러난다.[^3] 그사이에 표시 자료는 쌓인다. 스포티파이는 인공지능 사용 여부를 곡 정보에 적는 시험판을 열었고, 하루 수만 건의 표시가 접수된다고 밝혔다.[^23] 표시가 곡 정보에 남기 시작하면 Ⅴ-3에서 갈린 실험 결과를 실제 청취 환경에서 다시 시험할 수 있다. 핵심 지표는 표시를 본 청취자가 같은 곡을 다시 찾아가는가이다. 표시가 재방문을 바꾸지 못한다면, 표시는 출처를 확정하는 데서 멈추고 애착에는 닿지 못한다는 이 글의 해석이 힘을 얻는다.
+한국 인공지능기본법의 과태료는 최소 1년 이상의 계도기간을 거치므로, 집행의 모양은 빨라야 2027년 1월 22일 이후에 드러난다.[^3] 스포티파이는 2026년 4월 16일 인공지능 크레딧 시험판을 열었다. 이 표시는 아티스트가 음반사나 배급사를 통해 자발적으로 밝힌 경우에만 곡 정보에 나타난다.[^32] 표시 자료가 쌓이면 Ⅴ-3에서 갈린 실험 결과를 실제 청취 환경에서 다시 시험할 수 있다. 핵심 지표는 표시를 본 청취자가 같은 곡을 다시 찾아가는가이다. 표시가 재방문을 바꾸지 못한다면, 표시는 출처를 확정하는 데서 멈추고 애착에는 닿지 못한다는 이 글의 해석이 힘을 얻는다.
 
 ### 2. 업로드 비중과 재생 비중
 
@@ -409,3 +409,4 @@ DDEX는 음악 업계가 곡 정보를 주고받을 때 쓰는 표준 규격이�
 29. Pew Research Center. "When Online Content Disappears." 2024년 5월 17일.
 30. Scott, Jason. "Flash Animations Live Forever at the Internet Archive." Internet Archive Blog, 2020년 11월 19일.
 31. Kermode, Frank. *The Classic: Literary Images of Permanence and Change*. Faber and Faber, 1975.
+32. Music Business Worldwide. "Spotify to show AI tags in Song Credits, where artists have chosen to disclose through their label or distributor." 2026년 4월.
