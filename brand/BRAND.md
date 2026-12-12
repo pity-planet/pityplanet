@@ -79,7 +79,7 @@ EN: .webwobble is an independent magazine that reads, at length, what wobbles on
 
 ## 8. 섹션 이름
 
-특집, 연구(기록 포함), 노트, 기고, 제안, 헛소리(정기 연재), 색인. 이름과 간지 문구, 순서는 `sections.md`가 정한다. 글 라벨(`tag`)은 이 이름만 쓴다.
+특집, 연구(기록·대화 포함), 노트, 기고, 제안, 색인, 헛소리(정기 연재, 호 맨 끝). 이름과 간지 문구, 순서는 `sections.md`가 정한다. 글 라벨(`tag`)은 이 이름만 쓴다.
 
 ## 9. 로고와 색
 
