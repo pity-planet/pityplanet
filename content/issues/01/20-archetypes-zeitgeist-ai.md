@@ -28,6 +28,8 @@ date: 2026-12-12
 
 ## Ⅰ. Introduction
 
+> [Question] In an age when the same question brings back similar answers, in what form does the old puzzle of why people who never met come to resemble each other return?
+
 ### 1. Problem statement
 
 Societies with no contact produce similar myths and symbols. People in distant places have similar thoughts in the same period. If nothing connected them, why the resemblance? Jung answered that a frame is laid down in the human mind beforehand. He called the sketches it draws of figures and stories, such as the mother or the hero, archetypes, and he called the layer of mind that all people were said to inherit the collective unconscious.[^1] Hegel answered that a spirit runs through each age. The idea later came to be called the Zeitgeist, and it means that people of one age, however differently they seem to think, move within the same current.[^2]
@@ -52,6 +54,10 @@ This is a literature review. Theories come from primary works or standard record
 Some passages state the author's own judgment. They are marked "the author's view" and are kept apart from findings. Section Ⅷ lists the limits of the evidence. One of them is that few studies measured Korean directly.
 
 ## Ⅱ. Current state and recent issues
+
+> [Question] How widely is generative AI already used, how much of what appears in the world does it produce, and how are law and platforms responding?
+
+The question posed in the introduction carries weight only once the scale of the present is known. This chapter checks, in turn, use, content, rules, lawsuits and research disputes in 2025–2026.
 
 ### 1. Eight hundred million weekly users
 
@@ -119,6 +125,10 @@ The same pattern has been measured in images. Hintze and colleagues reported in 
 
 ## Ⅲ. Theories
 
+> [Question] What do the theories that try to explain resemblance without contact rest on, and where are they criticized?
+
+The current data show that AI output is already common and that its resemblance is disputed. Reading that resemblance requires first the theories that explained resemblance among people, so this chapter sets out those theories and the criticism of them.
+
 ### 1. Why unconnected people look alike
 
 Carl G. Jung held that beneath each person's private unconscious lies a layer shared by all humans, the collective unconscious. Its innate forms are archetypes, such as the mother or the wise old man. Jung said an archetype is an empty form. What is inherited is the capacity to form a picture, and the picture itself is left to experience.[^1]
@@ -168,6 +178,10 @@ Rupert Sheldrake proposed in 1981 that natural forms are carried by a field that
 
 ## Ⅳ. Archetypes in AI
 
+> [Question] Of the patterns that generative AI keeps returning, which deserve to be called archetypes, and where do they come from?
+
+The theories have divided the causes of resemblance into an inborn frame, a shared body and diffusion. This chapter uses experimental results to ask which of these the resemblance in models comes closest to.
+
 ### 1. Models grow alike
 
 Huh, Cheung, Wang and Isola surveyed work showing that the internal "maps" of neural networks are converging. As vision and language models grow, they measure how close two data points are in more similar ways.[^35] The authors propose that models approach a shared statistical picture of reality and call it the Platonic representation. They also discuss limitations and counterexamples.
@@ -207,7 +221,11 @@ Whether the two layers really separate is not yet visible. Acerbi and Stubbersfi
 
 ## Ⅴ. People who use the same tools
 
-### 1.293 writers given up to five ideas
+> [Question] When people use the same tools, how far does their output grow alike, and by what route does the resemblance spread?
+
+The previous chapter looked at how resemblance arises inside models, but output spreads through human hands. This chapter looks at what happens to people who use the same tools and at how that effect closes into a loop.
+
+### 1. Up to five ideas for 293 writers given up to five ideas
 
 Doshi and Hauser ran an online experiment in which 293 writers wrote short stories and 600 evaluators rated them. Writers were assigned to no AI idea, one AI idea, or up to five. Against writers without AI, one idea raised novelty by 5.4% and usefulness by 3.7%, and up to five ideas raised them by 8.1% and 9.0% (Figure 3). Yet the stories also grew more similar to the AI ideas and to the average of the other stories in the same condition.[^43] The authors called it a social dilemma. Each writer gains, and the range of new content across writers narrows.
 
@@ -264,6 +282,10 @@ If a Zeitgeist means a mood shared across an age, the loop is a way of making on
 
 ## Ⅵ. Four diffusion models, 245 days
 
+> [Question] May the appearance of similar models within a single year be read as multiple discovery?
+
+The loop was a story about those who use models. Turning to those who build them leaves a fact: similar models appeared at similar times. This chapter asks whether that is the same phenomenon Merton described as multiple discovery.
+
 ### 1. The lineage of diffusion models
 
 A diffusion model makes new pictures by mixing noise into images step by step and then running the process in reverse. Sohl-Dickstein and colleagues proposed in 2015 to add noise to data step by step and learn the reverse.[^55] Song and Ermon proposed in 2019 a separate line, estimating the gradient of the data distribution at several noise levels.[^56] Ho, Jain and Abbeel presented denoising diffusion probabilistic models in 2020.[^57] Song and colleagues showed in 2021 that the two lines fit one frame of stochastic differential equations.[^58]
@@ -290,6 +312,10 @@ The cluster fits Merton's frame, but the independence his cases presuppose is we
 There is also a lesson in the Axial Age dispute. Naming an age first and collecting fitting evidence later weakens when a systematic database is used. Calling the present a new axial age risks the same. This report passes no judgment on such naming. It asks only that the same question about dating and evidence be put to it.
 
 ## Ⅶ. Outlook
+
+> [Question] As AI spreads further, which way will these forces push?
+
+Gathering the two layers of resemblance, the feedback loop and the limits of the multiple-discovery reading, one can speak about what comes next, though only conditionally.
 
 The forecasts below are conditional. Each lists its evidence and its weak link.
 
@@ -333,6 +359,8 @@ Third, the value of work moves. Output near the average becomes cheap and abunda
 A practical consequence follows. Diversity can be measured, and it should be, on a schedule. The same prompt can be given in several languages and the spread of answers recorded, and the wording of public writing can be tracked as Kobak and Yakura did.[^48][^50]
 
 ## Ⅷ. Conclusion
+
+> [Question] What did the review confirm, and what remains open?
 
 This report asked how archetypes and the Zeitgeist work in the age of generative AI and where they are heading. The results fall into five points.
 
@@ -416,6 +444,8 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ## Ⅰ. 서론
 
+> [질문] 같은 질문에 비슷한 답이 돌아오는 AI 시대에, 서로 만난 적 없는 사람들이 닮는다는 오래된 물음은 어떤 모양으로 되살아나는가?
+
 ### 1. 문제 제기
 
 서로 교류가 없던 사회에서 비슷한 신화와 상징이 나오고, 멀리 떨어진 곳의 사람들이 같은 시기에 비슷한 생각을 한다. 아무것도 연결해 주지 않았는데 왜 닮을까? 융은 사람 마음에 미리 깔린 틀이 있다고 답했다. 그 틀이 만드는 어머니나 영웅 같은 인물과 이야기의 밑그림을 원형이라 불렀고, 모든 사람이 물려받았다고 본 마음의 공유 층을 집단무의식이라 불렀다.[^1] 헤겔은 한 시대를 관통하는 정신이 있다고 답했다. 훗날 시대정신이라 불린 이 생각은 한 시대 사람들이 저마다 다르게 생각하는 듯해도 같은 흐름 안에 있다는 뜻이다.[^2]
@@ -440,6 +470,10 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 필자의 판단이 들어간 대목은 '필자의 견해'라고 밝혀서 연구 결과와 구분했고, 근거의 한계는 Ⅷ에 모았다. 한국어로 직접 잰 연구가 드물다는 점도 그 한계에 든다.
 
 ## Ⅱ. 현황과 최근 쟁점
+
+> [질문] 생성형 AI는 이미 얼마나 쓰이고, 그 결과물은 세상에 얼마나 나와 있으며, 제도와 법정은 어떻게 반응하는가?
+
+서론에서 던진 질문은 현실의 규모를 알아야 무게가 생긴다. 이 장은 2025~2026년의 이용, 콘텐츠, 제도, 소송, 연구 쟁점을 차례로 확인한다.
 
 ### 1. 주간 이용자 8억 명
 
@@ -507,6 +541,10 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 ## Ⅲ. 이론적 배경
 
+> [질문] 교류 없이 닮는 현상을 설명하려는 이론들은 무엇을 근거로 삼고 어디서 비판받는가?
+
+현황을 보면 AI가 만든 결과물은 이미 흔하고 그 닮음을 두고 논쟁이 벌어지고 있다. 이 닮음을 읽으려면 먼저 사람들 사이의 닮음을 설명해 온 이론이 필요해서, 이 장은 그 이론과 비판을 정리한다.
+
 ### 1. 교류가 없는 사람들이 닮는 이유
 
 칼 구스타프 융은 개인의 무의식 아래에 모든 사람이 공유하는 층이 있다고 보고 집단무의식이라 불렀다. 이 층에 타고난 틀이 원형이고, 어머니나 현명한 노인이 그 예다. 융은 원형을 내용이 빠진 빈 틀로 보았다. 물려받는 것은 그림을 만들어 내는 능력이고 그림 자체는 경험이 채운다는 뜻이다.[^1]
@@ -556,6 +594,10 @@ Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사�
 
 ## Ⅳ. AI 안의 원형
 
+> [질문] 생성형 AI가 되풀이해 내놓는 패턴 가운데 원형이라 부를 만한 것은 무엇이고 그 출처는 어디인가?
+
+이론은 닮음의 원인을 타고난 틀, 공통의 몸, 전파로 나누어 왔다. 모델이 내놓는 닮음은 이 가운데 어디에 가까운지를 이 장에서 실험 결과로 따진다.
+
 ### 1. 모델들이 닮아 간다
 
 Huh, Cheung, Wang, Isola는 신경망의 내부 지도가 서로 닮아 간다는 연구들을 정리했다. 시각 모델과 언어 모델이 커질수록 두 데이터가 얼마나 가까운지를 더 비슷하게 잰다는 것이다. 이들은 모델이 현실을 담은 공유된 통계 그림에 다가간다고 제안하고 이를 플라톤적 표상이라 불렀다. 한계와 반례도 함께 논의한다.[^35]
@@ -594,6 +636,10 @@ AI를 집단무의식이라 부를 때 생기는 착각은 둘째 겹을 첫째 
 그런데 두 겹이 실제로 갈리는지는 아직 보이지 않았다. Acerbi와 Stubbersfield도 모델이 보인 내용 편향이 학습 자료에 그런 내용이 흔해서일 수 있다고 보았다. 그러면 사람 마음의 끌개와 자료의 치우침은 한 덩어리다. 가르는 시험은 있다. 서구 바깥 화자와 다른 언어의 자료로 같은 실험을 했을 때 같은 편향이 나오면 끌개 쪽이고, 나오지 않으면 치우침 쪽이다.[^37] Ⅲ-1에서 본 노래와 소리의 보편성 연구(Mehr 외, Ćwiek 외)가 이런 시험의 선례다. 이 글이 다룬 문헌에는 모델에 이 시험을 적용한 연구가 없다.[^25][^26]
 
 ## Ⅴ. 같은 도구를 쓰는 사람들
+
+> [질문] 사람들이 같은 도구를 쓰면 결과물은 얼마나 닮아 가고, 그 닮음은 어떤 경로로 번지는가?
+
+앞 장은 닮음이 모델 안에서 생기는 모습을 보았지만 결과물은 사람의 손을 거쳐 퍼진다. 이 장은 같은 도구를 쓰는 사람들에게 일어나는 일과 그 효과가 고리로 이어지는 방식을 본다.
 
 ### 1. 아이디어 다섯 개를 받은 작가 293명
 
@@ -652,6 +698,10 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ## Ⅵ. 확산 모델 네 곳이 245일 안에 나온 과정
 
+> [질문] 비슷한 모델이 한 해 안에 잇따라 나온 일을 동시 발견으로 읽어도 되는가?
+
+고리는 모델을 쓰는 쪽의 이야기였다. 모델을 만든 쪽으로 눈을 돌리면 비슷한 모델이 비슷한 때에 나왔다는 사실이 남고, 이 장은 그것이 머튼이 말한 동시 발견과 같은 현상인지 따진다.
+
 ### 1. 확산 모델의 계보
 
 확산 모델은 그림에 잡음을 단계적으로 섞었다가 그 과정을 거꾸로 되돌리며 새 그림을 만드는 방식이다. Sohl-Dickstein 연구진은 2015년에 데이터에 단계적으로 잡음을 더하고 그 역과정을 학습하는 방법을 제안했다.[^55] Song과 Ermon은 2019년에 여러 잡음 수준에서 데이터 분포의 기울기를 추정하는 별도의 계열을 내놓았다.[^56] Ho, Jain, Abbeel은 2020년에 잡음 제거 확산 확률 모델을 발표했다.[^57] Song 연구진은 2021년에 두 계열이 확률 미분방정식이라는 하나의 틀에 들어간다는 것을 보였다.[^58]
@@ -678,6 +728,10 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 축의 시대 논쟁에서 얻을 교훈도 있다. 이름을 먼저 붙이고 맞는 증거를 나중에 모은 주장은, 체계적인 데이터베이스로 다시 검증하자 잘 들어맞지 않았다. 지금을 새로운 축의 시대라 부르는 일에도 같은 위험이 있다. 이 보고서는 그 이름이 옳은지 따지지 않고, 시기와 증거를 묻는 같은 질문이 필요하다는 점만 짚는다.
 
 ## Ⅶ. 앞으로의 전망
+
+> [질문] AI가 더 퍼지면 이 힘들은 어느 쪽으로 작용하는가?
+
+두 겹의 닮음과 되먹임 고리, 동시 발견 해석의 한계를 모으면 앞날을 조건부로나마 말할 수 있다.
 
 아래 전망은 모두 조건부다. 각각 근거와 약한 고리를 함께 적는다.
 
@@ -721,6 +775,8 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 실천으로 이어지는 결론이 하나 있다. 다양성은 잴 수 있고 정기적으로 재야 한다. 같은 질문을 여러 언어로 던져 답의 퍼짐을 기록하고, 공개된 글의 말투를 Kobak과 Yakura처럼 추적하면 된다.[^48][^50]
 
 ## Ⅷ. 결론
+
+> [질문] 앞의 검토에서 무엇이 확인되었고 무엇이 남았는가?
 
 이 보고서는 원형과 시대정신이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 검토했다. 결과는 다섯 가지로 정리된다.
 
