@@ -1,10 +1,10 @@
 ---
 title_en: "What Does Not Fit in the Box"
-title_ko: "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?"
+title_ko: "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는 걸까?"
 dek_en: Opening letter for Issue 2.
 dek_ko: 온스테이지 같은 서비스가 문을 닫으면 그동안 올린 영상과 댓글, 함께하던 사람들은 어디로 가는지 살펴본다.
 cover_en: What Does Not Fit in the Box
-cover_ko: 서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?
+cover_ko: 서비스 공급자가 망하면, 내 기록과 이웃은 사라지는 걸까?
 tag_en: Opening
 tag_ko: 여는 글
 section: 여는 글
