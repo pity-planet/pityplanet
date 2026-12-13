@@ -850,7 +850,8 @@ def page_home(issues, B=''):
 
 def series_slug(fm):
     t = re.sub(r'[^a-z0-9]+', '-', (fm.get('series_en') or '').lower()).strip('-')[:60].strip('-')
-    return t or 'series-' + str(abs(hash(fm.get('series_ko', ''))) % 1000)
+    import zlib
+    return t or 'series-%d' % (zlib.crc32(fm.get('series_ko', '').encode()) % 1000)
 
 
 def build_series(issues):
