@@ -540,3 +540,5 @@ html[lang=ko] .art-text ol.refl li{text-align:left}
 html[lang] .art-text .ko>p.gloss,html[lang] .art-text .en>p.gloss{text-align:justify}
 main button[data-pal],main button[data-save],main button[data-share],.btn{font-family:'MagPx','MagKR',sans-serif}
 .vtabs a{font-family:'MagPx','MagKR',sans-serif}
+
+.ix .row .g,.ix .row .n{font-family:'MagPx','MagKR',sans-serif}
