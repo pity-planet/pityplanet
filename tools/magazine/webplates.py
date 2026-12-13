@@ -290,3 +290,7 @@ CSS += """
 .art-text .ptw .pt{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;background:radial-gradient(ellipse var(--rx,34%) var(--ry,42%) at var(--px,50%) var(--py,50%),var(--a) 0,var(--a) 62%,transparent 100%)}
 @media print{.art-text .ptw .pt{display:none}}
 """
+
+CSS += """
+.fb[hidden]{display:none}
+"""
