@@ -608,3 +608,22 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 .shb:hover{background:#101010;color:#f7f3ea}
 .rel{padding:2.5rem 0 1rem}.rel .kick{margin-bottom:.8rem}
 @media print{.shr,.hl,.rel,.serblk,.next{display:none!important}}
+
+/* category colours (distinct from the issue inks orange/blue/red), readable on cream */
+.fc[data-c=think],.fb[data-v=think]{--cc:#4B3BA8}
+.fc[data-c=culture],.fb[data-v=culture]{--cc:#0A8F6A}
+.fc[data-c=play],.fb[data-v=play]{--cc:#B5238D}
+.fc[data-c=net],.fb[data-v=net]{--cc:#00838F}
+.fc[data-c=report],.fb[data-v=report]{--cc:#A07400}
+.fc[data-c=policy],.fb[data-v=policy]{--cc:#5A6270}
+.fc[data-c=local],.fb[data-v=local]{--cc:#8A4B2A}
+.fc[data-c=nonsense],.fb[data-v=nonsense]{--cc:#6F8F00}
+.fc .fc-cat .cl,.fc .fc-cat .cl i,.fc .fc-cat small,.fb[data-k=c] .cl,.fb[data-k=c] .cl i{color:var(--cc,inherit)}
+.fc .fc-cat small{font-weight:700}
+.fb[data-k=c].on .cl,.fb[data-k=c].on .cl i,.fb[data-k=c].on small{color:inherit}
+
+/* issue-colour duotone on card and opener photos (issue 01 photos are already treated at source) */
+.fc[data-i="02"] .fc-i,.art-cover.i02 img{filter:url(#duo-02)}
+.fc[data-i="03"] .fc-i,.art-cover.i03 img{filter:url(#duo-03)}
+
+.fc .ser,.row .ser{background:var(--ic,var(--a,#FF3D00))}
