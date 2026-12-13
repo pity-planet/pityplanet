@@ -527,3 +527,5 @@ sup.fn a[aria-expanded=true]{background:var(--a);color:#fff}
 .fc-ar{line-height:1.05!important;padding:6px 8px;display:flex;flex-direction:column;justify-content:center;white-space:pre}
 .fc-blk{display:flex;align-items:center;justify-content:center}
 .fc-blk b{font-family:'MagPx','MagKR',sans-serif;font-size:14cqw;color:#fff;letter-spacing:-.02em}
+
+.in.prose p,.summary .sb .sp{text-align:justify}
