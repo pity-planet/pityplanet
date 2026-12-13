@@ -768,7 +768,7 @@ CAP = {
     'keywords-mbti': ('Drawing: the sixteen types as a 4 x 4 table. The row letters (I or E, J or P) and the column letters (S or N, T or F) are orange.',
                       '그림: 열여섯 유형을 4×4 표로 놓았다. 행의 글자(I·E, J·P)와 열의 글자(S·N, T·F)는 주황이다.'),
     'keywords-gaslighting': ('Drawing: six gas lamps, each flame lower than the last, under the years the word moved: play 1938, film 1944, clinical paper 1969, psychoanalytic paper 1981, Abramson 2014, Sweet 2019.',
-                             '그림: 가스등 여섯 개. 불꽃이 하나씩 낮아진다. 아래 연도는 이 말이 옮겨 간 곳으로, 1938년 희곡, 1944년 영화, 1969년 임상 논문, 1981년 정신분석 논문, 2014년 에이브럼슨, 2019년 스위트다.'),
+                             '그림: 가스등 여섯 개. 불꽃이 하나씩 낮아진다. 아래 연도는 이 말이 옮겨 간 순서대로, 1938년 희곡, 1944년 영화, 1969년 임상 논문, 1981년 정신분석 논문, 2014년 에이브럼슨, 2019년 스위트다.'),
     'politics-without-politics': ('Drawing: the subjects of the chapters set on a ring, the middle left empty.',
                                   '그림: 장의 주제를 고리 모양으로 놓고 가운데를 비웠다.'),
     'living-without-story': ('Drawing: above, a story arc from setup to ending; below, a day as a flat line. The first four ticks are the devices of chapter II, the orange three are acts that are complete in themselves (chapter V).',

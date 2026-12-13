@@ -12,15 +12,15 @@ color: #EB4A2D
 ink: #C8102E
 cover_text: light
 lede_en: Starting from the names Gwangju loses in the merger, the issue reads the larger culture budget, statutory plans, young people and institutions through the lens of policy, and ends on how a British jazz album writes a city's name.
-lede_ko: 통합으로 사라지는 광주의 이름에서 출발해 늘어난 문화예산, 법이 정한 계획, 청년과 기관의 몫을 제도의 눈으로 읽고, 한 영국 재즈 앨범으로 한 도시의 이름을 적는 법을 본다.
+lede_ko: 통합으로 사라지는 광주의 이름에서 출발해 늘어난 문화예산, 법이 정한 계획, 청년과 기관이 맡을 일을 제도로 읽고, 한 영국 재즈 앨범으로 한 도시의 이름을 적는 법을 본다.
 desc_en: Issue 03, Funeral. The Gwangju name, culture budget, statutory plans, young people, institutions, intellectual property.
 desc_ko: 3호 「장례식」. 광주의 이름, 문화예산, 법정계획, 청년, 기관, 지식재산.
-line_철학: 감정, 원형 같은 오래된 개념을 오늘의 자료로 읽는다.
-line_문화: 공연, 음악, 창작이 만들어지고 유통되는 방식.
-line_인터넷문화: 웹에서 퍼지고 사라지는 것들.
+line_철학: 감정과 원형 같은 오래된 개념을 오늘의 자료로 다시 읽는다.
+line_문화: 공연과 음악, 창작이 어떻게 만들어지고 퍼지는지.
+line_인터넷문화: 웹에서 퍼졌다가 사라지는 것들.
 line_기획기사: 이 호를 위해 따로 기획했다.
-line_문화정책: 정부와 기관의 문화 정책을 수치로 따진다.
-line_지역: 전남광주를 중심으로 한 지역의 문화.
+line_문화정책: 정부와 기관의 문화 정책을 숫자로 따져 본다.
+line_지역: 전남광주를 중심으로 지역의 문화를 본다.
 line_색인: 숫자로 본 호, 용어 사전, 읽을거리, 출처.
 line_en_철학: Old ideas such as feeling and archetype, read against today's evidence.
 line_en_문화: How performance, music and making are produced and distributed.

@@ -498,7 +498,7 @@ def x_names(h, ko):
         b.append(f'<line x1="{x(yv):.1f}" y1="8" x2="{x(yv):.1f}" y2="128" stroke="{K}" stroke-width=".4" stroke-dasharray="2 2"/>')
         b.append(tx(x(yv), 142, lab, 10, 'middle' if yv < 2020 else 'end'))
     H = 150
-    cap = '광주의 광역 이름이 바뀐 날' if ko else 'The days Gwangju\'s name changed'
+    cap = '광주의 이름이 바뀐 날' if ko else 'The days Gwangju\'s name changed'
     src = ('자료: 표 2, 표 3과 본문. 광주광역시는 1995년 1월 1일부터 2026년 6월 30일까지 쓰였다.' if ko else
            'Source: Tables 2 and 3 and the text. Gwangju Metropolitan City was in use from 1 January 1995 to 30 June 2026.')
     fig = _fig(1, cap, ''.join(b), H, 'x00n', cap, src, ko)
