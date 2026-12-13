@@ -15,7 +15,7 @@ category_en: Reviews
 category_ko: 소개
 category_en: Reviews
 category: play
-order: 12
+order: 10
 author: 에디터 @yhk
 summary_ko: 혁오가 2026년 11월 25일에 낸 〈33〉을 읽는다. 앨범은 14곡 73분이고 서울, 영국 바스 근처, 베를린을 오가며 3년 가까이 만들었다.\n글은 숫자 제목의 계보와 작업 경위를 먼저 살피고, 크레디트와 곡 길이로 열네 곡의 배치를 읽는다. 곡별로 알려진 사운드를 앞의 네 곡, 타이틀곡과 가운데, 마지막 곡의 순서로 따라가며, 김민기의 〈새벽길〉을 끌어온 〈big nothing〉과 네 가지 말씨가 섞인 가사를 별도로 다룬다.\n음악 구조에 관한 서술은 공개된 크레디트와 곡 길이, 멤버의 발언, 기사와 평의 곡별 묘사에서 확인되는 범위로 한정했다.
 summary_en: This piece reads Hyukoh's 33, released on 25 November 2026. The album has 14 tracks running 73 minutes and was made over almost three years between Seoul, near Bath in England, and Berlin. It follows the lineage of number titles, the working history, the sequence as seen in credits and track lengths, what is known of each song's sound, big nothing, which draws on Kim Min-ki's Saebyeokgil, and lyrics that mix four kinds of speech. Statements about musical structure are limited to what the published credits, track lengths, members' remarks and track-level descriptions in articles and reviews support.
