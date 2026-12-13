@@ -556,6 +556,11 @@ def cover_files(issue):
     fs = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 24)
     lg = Image.open(os.path.join(HERE, 'logo', 'webwobble_wordmark_color.png')).convert('RGBA')
     lg = lg.resize((480, int(lg.height * 480 / lg.width)), Image.LANCZOS)
+    import numpy as np
+    la = np.asarray(lg).copy(); rgb = la[..., :3].astype(int)
+    orange = (rgb[..., 0] > 150) & (rgb[..., 0] - rgb[..., 2] > 90)  # the .web part of the wordmark takes the issue ink
+    la[orange, :3] = [int(ink[i:i + 2], 16) for i in (1, 3, 5)]
+    lg = Image.fromarray(la)
     d.rectangle((60, 40, 60 + 480 + 40, 40 + lg.height + 36), fill=(247, 246, 243))
     og.paste(lg, (80, 58), lg)
     name, _, sub = issue['fm'].get('name_ko', '').partition(';')
