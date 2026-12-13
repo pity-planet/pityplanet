@@ -2,7 +2,7 @@
 title_en: Pages That Disappear, and Who Keeps Them
 title_ko: 사라지는 웹 페이지와 그것을 보관하는 곳
 dek_en: Four in ten pages from 2013 no longer open. The copies that remain sit with a few libraries and one nonprofit, and the nonprofit has been in court.
-dek_ko: 2013년에 모은 웹 페이지의 38%가 지금은 열리지 않는다. 사본을 맡은 곳은 도서관 몇 곳과 비영리 단체 하나인데, 그 단체는 재판을 받았다.
+dek_ko: 2013년에 모은 웹 페이지의 38%가 지금은 열리지 않는다. 사본을 맡은 곳은 도서관 몇 곳과 비영리 단체 하나인데, 그 단체는 소송을 겪었다.
 cover_en: Pages from 2013 that no longer open, 38%
 cover_ko: 2013년 웹 페이지의 38%가 열리지 않는다
 tag_en: Note
@@ -15,7 +15,7 @@ category_en: Internet Culture
 category: net
 order: 12
 author: 에디터 @yhk
-summary_ko: 미국 퓨 리서치 센터는 2013~2023년에 모은 웹 페이지 약 100만 쪽을 2023년 10월에 다시 열어 보고, 2013년 쪽의 38%, 2023년 쪽의 8%, 전체의 25%가 열리지 않는다고 밝혔다. 전체 가운데 16%는 사이트가 살아 있는데 쪽만 사라진 경우다. 학술 논문의 인용 주소와 신문 기사의 링크를 추적한 연구도 같은 방향이다.\n사라지기 전의 모습을 남기는 일은 대부분 인터넷 아카이브가 한다. 2025년 10월에 1조 쪽을 넘긴 이 비영리 단체는 책 대출 사업으로 2024년 항소심에서 졌고, 음원 보존 사업으로 낸 소송은 2025년 9월 합의로 끝났으며, 2024년 10월에는 해킹과 서비스 거부 공격으로 한동안 읽기 전용으로만 열렸다.\n한국에서는 국립중앙도서관이 도서관법에 따라 국내 웹사이트를 수집한다. 수집분은 원칙적으로 도서관 안에서만 볼 수 있다. 싸이월드는 2019년 10월 접속이 끊긴 일로 사진 60억 장이 사라질 수 있다는 우려가 나왔고, 2024년 1월에는 다음 영화가 문을 닫았다. 민간 서비스에 쌓인 기록은 그 기업이 있는 동안만 보장된다는 점을 사례로 확인한다.
+summary_ko: 미국 퓨 리서치 센터는 2013~2023년에 모은 웹 페이지 약 100만 쪽을 2023년 10월에 다시 열어 보고, 2013년 쪽의 38%, 2023년 쪽의 8%, 전체의 25%가 열리지 않는다고 밝혔다. 전체 가운데 16%는 사이트가 살아 있는데 쪽만 사라진 경우다. 학술 논문의 인용 주소와 신문 기사의 링크를 추적한 연구도 같은 방향이다.\n사라지기 전의 모습을 남기는 일은 대부분 인터넷 아카이브가 한다. 2025년 10월에 1조 쪽을 넘긴 이 비영리 단체는 책 대출 사업으로 2024년 항소심에서 졌고, 음원 보존 사업으로 낸 소송은 2025년 9월 합의로 끝났으며, 2024년 10월에는 해킹과 서비스 거부 공격으로 한동안 읽기 전용으로만 열렸다.\n한국에서는 국립중앙도서관이 도서관법에 따라 국내 웹사이트를 수집한다. 수집분은 원칙적으로 도서관 안에서만 볼 수 있다. 싸이월드는 2019년 10월 접속이 끊긴 일로 사진 60억 장이 사라질 수 있다는 우려가 나왔고, 2024년 1월에는 다음 영화가 문을 닫았다. 민간 서비스에 쌓인 기록은 그 기업의 사정에 달려 있다는 점을 사례로 확인한다.
 summary_en: In October 2023 the Pew Research Center reopened about one million web pages collected between 2013 and 2023 and found that 38% of the 2013 pages, 8% of the 2023 pages and 25% of all of them no longer opened. In 16% of all cases the site was still alive and only the page was gone. Studies that followed the addresses cited in scholarly papers and the links in newspaper articles point the same way. Most of the work of keeping an earlier look of a page falls to the Internet Archive. The nonprofit passed one trillion pages in October 2025. It lost an appeal over its book lending in 2024, ended a suit over its record preservation project by settlement in September 2025, and in October 2024 was reachable only in read-only mode for a time after a breach and denial-of-service attacks. In Korea the National Library collects domestic websites under the Library Act, and what it collects can in principle be viewed only inside the library. Cyworld went unreachable in October 2019 and raised fears that six billion photos could vanish, and Daum Movie closed in January 2024. The note takes these cases to confirm that records piled up in private services are guaranteed only as long as the company lasts.
 tags: 링크 부패 / link rot / リンク腐敗 / pourriture des liens / 웹 아카이브 / web archive / ウェブアーカイブ / archive du web / 인터넷 아카이브 / Internet Archive / インターネットアーカイブ / Internet Archive / 국립중앙도서관 / National Library of Korea / 国立中央図書館 / Bibliothèque nationale de Corée / 싸이월드 / Cyworld / サイワールド / Cyworld / 납본 / legal deposit / 納本 / dépôt légal / 디지털 보존 / digital preservation / デジタル保存 / conservation numérique
 date: 2026-12-26
@@ -57,9 +57,9 @@ date: 2026-12-26
 
 웨이백 머신은 1996년부터 웹을 저장해 왔고 2025년 10월에 저장한 쪽이 1조 개를 넘었다. 같은 해 인터넷 아카이브는 위키백과의 깨진 링크 2,800만 개 이상을 보관본으로 이어 놓았고 책과 논문으로 가는 링크 420만 개 이상을 보탰다고 밝혔다. 2024년 가을 이후로는 미국 정부 웹 페이지 4억 개 이상과 영상 200만 개, 데이터셋 수십만 건도 저장했다.[^5] 후원한 개인 기부자는 약 20만 명이다.[^5] 링크가 끊긴 글을 확인해야 하는 기자와 위키백과 편집자가 이 사본에 기대고 있다.
 
-최근 몇 해 이 단체가 겪은 큰 소송은 둘이다. 하나는 책이다. 인터넷 아카이브는 종이책을 스캔해 한 권당 한 사람에게만 디지털본을 빌려주는 사업(통제된 디지털 대출)을 해 왔다.
+이 단체가 법정에 선 일이 두 번 있다. 하나는 책이다. 인터넷 아카이브는 종이책을 스캔해 한 권당 한 사람에게만 디지털본을 빌려주는 사업(통제된 디지털 대출)을 해 왔다.
 
-2020년 3월 코로나19 초기에 이 일대일 제한을 풀자 6월 1일 하셰트(Hachette), 하퍼콜린스, 펭귄 랜덤하우스, 와일리가 127권을 두고 소송을 냈고, 인터넷 아카이브는 그달 중순 제한을 되돌렸다. 2024년 9월 4일 미국 2순회 항소법원은 만장일치로 이 대출이 공정이용(저작권자의 허락 없이도 쓸 수 있는 예외)에 해당하지 않는다고 판결했다.
+2020년 코로나19 초기에 약 석 달 동안 이 일대일 제한을 풀었다가 그해 6월에 되돌렸고, 같은 달 하셰트(Hachette), 하퍼콜린스, 펭귄 랜덤하우스, 와일리가 127권을 두고 소송을 냈다. 2024년 9월 4일 미국 2순회 항소법원은 만장일치로 이 대출이 공정이용(저작권자의 허락 없이도 쓸 수 있는 예외)에 해당하지 않는다고 판결했다.
 
 공정이용은 미국 저작권법 제107조가 정한 예외로, 사용의 목적과 성격, 저작물의 성격, 쓴 분량, 시장에 미치는 영향을 따져 판단한다. 재판부는 이 가운데 목적과 성격, 시장 영향을 중심으로 보았다. 매체를 종이에서 디지털로 바꾸는 일은 파생 이용에 해당할 뿐 변형적 이용으로 인정할 수 없다고 판단했고, 디지털본이 원본과 같은 목적으로 쓰이며 원본을 대신한다고 보았다. 도서관과 소비자가 단기로 얻는 이익은 인정하면서도 출판사와 저자가 입는 장기 피해가 자명하다고 했다.[^6] 인터넷 아카이브는 12월에 연방대법원에 상고하지 않겠다고 밝혔다.[^7] 이 소송은 책 대출 서비스를 다뤘고 웨이백 머신의 웹 보관은 다루지 않았다.
 
@@ -101,13 +101,13 @@ date: 2026-12-26
 
 나흘 뒤인 14일 오후부터 일부 화면이 다시 열렸지만 사진첩에는 '이미지가 없는 콘텐츠'라는 안내가 떴다. 과학기술정보통신부(이하 과기정통부)는 회사에서 데이터가 손상 없이 보관되어 있다고 들었다고 밝혔고, 도메인은 1년 연장되었다. 전기통신사업법은 부가통신사업자가 사업을 접으려면 예정일 30일 전까지 신고하도록 하는데, 부처는 최악의 경우에도 이용자가 미리 알고 대비하게 하겠다고 했다.[^17]
 
-이듬해 6월 4일의 보도는 싸이월드가 5월 26일 폐업 처리를 마쳤다고 전했다. 기사는 정보통신망법 제29조를 들어 인터넷 사업자가 폐업하면 보유한 이용자 정보를 바로 파기해야 한다고 설명했다. 기사의 설명대로라면 기록을 지키려는 쪽의 사정과 관계없이 데이터가 없어질 수 있다. 과기정통부는 일방적 폐쇄에 과징금 등 제재를 검토한다는 방침이었고, 대표는 서비스 종료를 생각하지 않는다고 말했다.[^18]
+이듬해 6월 4일의 보도는 싸이월드가 5월 26일 폐업 처리를 마쳤다고 전했다. 기사는 정보통신망법 제29조를 들어 인터넷 사업자가 폐업하면 보유한 이용자 정보를 바로 파기해야 한다고 설명했다. 기사의 설명대로라면 기록을 지키려는 쪽의 사정과 관계없이 데이터가 없어질 수 있었다. 과기정통부는 일방적 폐쇄에 과징금 등 제재를 검토한다는 방침이었고, 대표는 서비스 종료를 생각하지 않는다고 말했다.[^18]
 
 이후 2024년 11월에 새 회사 싸이컴즈가 사업권과 자산을 넘겨받았다. 2025년 2월의 보도는 회원이 약 3,200만 명, 사진이 약 170억 장이며 새 서비스에 맞추어 정리하는 중이라고 전했다. 방명록은 복구하지 않기로 한 듯하다는 설명도 붙어 있다.[^19] 2019년 보도의 60억 장과 2025년 보도의 170억 장은 집계한 때와 출처가 다르다. 어느 쪽이든 이 사진들을 쥔 곳은 한 회사였고, 복구 여부와 범위도 그 회사가 정했다.
 
 다음 영화는 2000년에 시작해 24년 가까이 이어진 서비스로, 다음이 2023년 12월 20일 공지로 종료를 알리고 2024년 1월 4일 마쳤다. 공식 이유는 밝히지 않았고 업계는 비용 절감으로 본다고 보도되었다. 이용자가 쓴 평점 댓글은 서비스 화면에서 볼 수 없게 되었고 1월 5일부터 별도로 백업을 받을 수 있게 했다.[^20] 영화 정보는 다음 검색으로 계속 제공한다고 했다.
 
-두 사건을 겹쳐 놓으면 기록이 남고 사라진 차이는 법 조문보다 사업의 상태에서 나왔다. 다음 영화는 계획된 종료였다. 공지에서 종료까지 15일의 기간이 있었고 이용자는 종료 다음 날부터 자기 댓글을 받을 수 있었다. 싸이월드는 경영이 무너진 경우였다. 직원이 대부분 떠나고 임금이 밀렸다는 말이 돌았고 접속은 예고 없이 끊겼으며, 이용자는 사진을 미리 받아 두지 못한 채 회사의 복구를 기다려야 했다.[^16] 전기통신사업법에는 사업을 접기 30일 전에 신고하라는 규정이 있었는데도 그랬다.[^17] 기사가 든 당시 정보통신망법 제29조는 폐업한 사업자에게 이용자 정보를 파기하라고 요구했다.[^18] 이 글이 본 조항은 신고와 파기를 다루고 기록을 남기라고 요구하지는 않는다. 일촌 공개나 비공개로 걸어 둔 미니홈피 사진첩에는 국립중앙도서관이나 인터넷 아카이브의 크롤러도 닿지 못하므로, 사진을 쥔 곳은 회사뿐이었다. 온스테이지가 닫힌 일은 이 호의 「온스테이지 이후의 인디 공연 유통」에서 다룬다.
+두 사건을 겹쳐 놓으면 기록이 남고 사라진 차이는 법 조문보다 사업의 상태에서 나왔다. 다음 영화는 계획된 종료였다. 공지에서 종료까지 15일의 기간이 있었고 이용자는 종료 다음 날부터 자기 댓글을 받을 수 있었다. 싸이월드는 경영이 무너진 경우였다. 직원이 대부분 떠나고 임금이 밀렸다는 말이 돌았고 접속은 예고 없이 끊겼으며, 이용자는 사진을 미리 받아 두지 못한 채 회사의 복구를 기다려야 했다.[^16] 전기통신사업법에는 사업을 접기 30일 전에 신고하라는 규정이 있었는데도 그랬다.[^17] 기사가 든 당시 정보통신망법 제29조는 폐업한 사업자에게 이용자 정보를 파기하라고 요구했다.[^18] 이 글이 본 조항은 신고와 파기를 다루고 기록을 남기라고 요구하지는 않는다. 일촌 공개나 비공개로 걸어 둔 미니홈피 사진첩에는 국립중앙도서관이나 인터넷 아카이브의 크롤러도 닿지 못하므로, 그 사진이 남을지는 회사의 사정에 달려 있었다. 온스테이지가 닫힌 일은 이 호의 「온스테이지 이후의 인디 공연 유통」에서 다룬다.
 
 ## 문화 기록이 걸린 자리
 
@@ -122,7 +122,7 @@ date: 2026-12-26
 | 보관하는 곳 | 근거 | 열람 | 이 글에서 확인한 사정 |
 |---|---|---|---|
 | 인터넷 아카이브 | 비영리 단체, 기부 | 누구나 | 2024년 책 대출 항소심 패소, 2025년 9월 음원 소송 합의, 2024년 10월 해킹과 접속 중단 |
-| 국립중앙도서관 | 도서관법 제20조의2 | 원칙적으로 도서관 안 | 저작권자가 동의해야 밖에서 열람, 수집 기준에 따라 제외되는 사이트가 있음 |
+| 국립중앙도서관 | 도서관법(옛 제20조의2) | 원칙적으로 도서관 안 | 저작권자가 동의해야 밖에서 열람, 수집 기준에 따라 제외되는 사이트가 있음 |
 | 서비스 기업 | 해당 서비스의 운영 | 서비스가 열려 있는 동안 | 싸이월드의 접속 중단과 폐업 처리(2019~2020), 다음 영화 종료(2024) |
 
 세 곳의 사정이 다르므로 어떤 기록이 어디에 사본을 남겼는지는 기록마다 따로 확인해야 한다. 1호의 「디지털 전환과 정서의 재구성」은 플래시 작품이 파일은 남았는데 열 환경이 사라진 경우를 다루었다. 퓨가 센 쪽은 파일 자체가 열리지 않는 경우이고, 사본이 남았는지는 위 세 곳 가운데 어디에 들어 있는지에 달려 있다. 다음 영화의 이용자는 종료 다음 날부터 자기 댓글을 백업할 수 있었다. 지키고 싶은 주소가 있는 사람은 국립중앙도서관에 그 사이트를 수집 후보로 추천할 수 있지만, 수집되어도 도서관 안에서만 열린다. 누구나 열어 볼 사본이 필요하면 웨이백 머신의 지금 저장(Save Page Now) 기능으로 그 쪽을 직접 떠 둘 수 있다.
@@ -183,7 +183,7 @@ Scholars measured this much earlier. In 2003 Diomidis Spinellis checked 4,224 ad
 
 What a page looked like before it vanished is kept by a crawler, a program that visits sites and downloads their pages. A web archive is a service that shows the page as it was on the day it was downloaded, and the largest is the Wayback Machine, run by the American nonprofit Internet Archive. It has saved the web since 1996 and passed one trillion saved pages in October 2025. In the same year the Archive said it had pointed more than 28 million broken Wikipedia links to saved copies and added more than 4.2 million links to books and papers. Since the autumn of 2024 it has also saved more than 400 million United States government web pages, 2 million videos and hundreds of thousands of datasets.[^5] About 200,000 individual donors support it.[^5] Reporters and Wikipedia editors who need to check a broken link rely on these copies.
 
-The organization has been in court twice. One case concerned books. The Archive scanned paper books and lent each digital copy to one reader at a time, a practice called controlled digital lending. In early 2020, during the first months of COVID-19, it lifted the one-to-one limit for about three months and restored it in June. That month Hachette, HarperCollins, Penguin Random House and Wiley sued over 127 books. On September 4, 2024 the United States Court of Appeals for the Second Circuit ruled unanimously that the lending was not fair use, the legal exception that lets a work be used without the owner's permission. Fair use is an exception set out in section 107 of the American Copyright Act, judged by the purpose and character of the use, the nature of the work, the amount used and the effect on the market. The court concentrated on the purpose and character of the use and on the market effect. It held that changing the medium from paper to digital is a derivative use that cannot count as transformative, and that the digital copies served the same purpose as the originals and took their place. It acknowledged short-term benefits to libraries and consumers but called the long-term harm to publishers and authors self-evident.[^6] In December the Archive said it would not ask the Supreme Court to review the decision.[^7] The case concerned the book lending service and not the Wayback Machine's saving of web pages.
+The organization has been in court twice. One case concerned books. The Archive scanned paper books and lent each digital copy to one reader at a time, a practice called controlled digital lending. In early 2020, during the first months of COVID-19, it lifted the one-to-one limit for about three months and restored it in June. That month Hachette, HarperCollins, Penguin Random House and Wiley sued over 127 books. On September 4, 2024 the United States Court of Appeals for the Second Circuit ruled unanimously that the lending was not fair use, the legal exception that lets a work be used without the owner's permission. Fair use is an exception set out in section 107 of the American Copyright Act, judged by the purpose and character of the use, the nature of the work, the amount used and the effect on the market. The court concentrated on the purpose and character of the use and on the market effect. It held that changing the medium from paper to digital is a derivative use that cannot count as transformative, and that the digital copies served the same purpose as the originals and took their place. It acknowledged short-term benefits to libraries and consumers but called the long-term harm to publishers and authors self-evident.[^6] In December the Archive said it would not ask the Supreme Court to review the decision.[^7] The case concerned the book lending service and not the Wayback Machine's saving of web pages. 
 
 The other case concerned records. The Archive's Great 78 Project put digital copies of 78 rpm records online. Universal Music and Sony Music sued over 2,749 recordings, and the claim was later widened to 4,142. Statutory damages could have reached $150,000 per recording. On September 15, 2025 the parties told the court they had settled, and the terms were not disclosed. The recordings at issue appear to have been removed from the project.[^8]
 
@@ -240,6 +240,7 @@ Setting the three kinds of holder side by side, with only what this note confirm
 | Service companies | Operation of the service | While the service is open | Cyworld's outage and closure procedures (2019–2020), Daum Movie's closing (2024) |
 
 The three differ, so for each record one has to check separately where it left a copy. "Digital Transition and the Reconstruction of Affect" in Issue 1 treats the Flash works whose files survived but no longer opened. What Pew counted is pages whose file itself no longer opens, and whether a copy remains depends on which of the three holders has it. Users of Daum Movie could back up their own comments from the day after the closing. The National Library's guidelines list sites recommended by ordinary users as candidates for collection, so someone who wants to protect a particular address can recommend that site.
+
 
 ## References
 

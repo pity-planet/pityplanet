@@ -15,7 +15,7 @@ category_en: Internet Culture
 category: net
 order: 10
 author: 에디터 @yhk
-summary_ko: 2026년 로이터저널리즘연구소 조사에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었고, 한국의 숏폼 이용 플랫폼은 유튜브 쇼츠가 93.4%로 가장 높다. 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 과정을 추천, 모방, 재가공, 음원 전이의 순서로 읽는다.\n가짜 계정 감사와 밈 수명 연구를 근거로 보면, 추천은 낯선 영상을 일부러 섞고, 앱의 설계는 같은 소리와 형식을 따라 하기 쉽게 만든다. 밈의 수명은 한정된 주의를 두고 벌이는 경쟁 때문에 짧아지고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠린다.\n2025~2026년에는 AI가 밈의 제작 비용을 낮추어 슬롭이 올해의 단어가 되었고, 유럽연합과 호주, 한국은 추천과 무한 스크롤 같은 설계 자체를 규제 대상으로 올렸다. 틱톡 안에서 밈의 수명을 직접 잰 연구가 드물다는 한계가 있어, 한국 이용자를 대상으로 한 추천 감사와 수명 측정을 다음 과제로 남긴다.
+summary_ko: 2026년 로이터저널리즘연구소 조사에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었고, 한국의 숏폼 이용 플랫폼은 유튜브 쇼츠가 93.4%로 가장 높다. 이 연구는 숏폼 피드에서 밈이 퍼지고 사라지는 과정을 추천, 모방, 재가공, 음원 전이의 순서로 읽는다.\n가짜 계정 감사와 밈 수명 연구를 근거로 보면, 추천은 낯선 영상을 일부러 섞고, 앱의 설계는 같은 소리와 형식을 따라 하기 쉽게 만든다. 밈의 수명은 한정된 주의를 두고 벌이는 경쟁 때문에 짧아지고, 숏폼에서 곡으로 옮겨 가는 효과는 소수의 곡에 쏠린다.\n2025~2026년에는 AI가 영상 제작 비용을 크게 낮춘 사이 슬롭이 올해의 단어로 뽑혔고, 유럽연합과 한국은 추천과 무한 스크롤 같은 설계 자체를, 호주는 16세 미만의 계정 보유를 규제 대상으로 올렸다. 틱톡 안에서 밈의 수명을 직접 잰 연구가 드물다는 한계가 있어, 한국 이용자를 대상으로 한 추천 감사와 수명 측정을 다음 과제로 남긴다.
 summary_en: In 2026 the Reuters Institute found that social and video networks had, for the first time, become the largest online gateway to news, and in Korea YouTube Shorts leads short-form use at 93.4%. This study reads how memes spread and fade in short-video feeds in four steps: recommendation, imitation, re-editing, and the move into music. Audits with sock-puppet accounts and studies of meme lifespans suggest that recommenders deliberately mix in unfamiliar videos, that app design makes copying the same sound and format easy, that meme lifespans are moving toward shorter spans under competition for limited attention, and that the lift from short video to a song concentrates in a few songs. In 2025 and 2026 AI cut the cost of making memes and "slop" became a word of the year, while the European Union, Australia and Korea began to treat design features such as recommendation and infinite scroll as objects of regulation. Few studies measure meme lifespans inside TikTok itself, so audits of recommendation for Korean users and direct lifespan measurement are left as next tasks.
 tags: 숏폼 / short-form video / ショート動画 / vidéo courte / 밈 / meme / ミーム / mème / 챌린지 / challenge / チャレンジ / défi / 추천 피드 / recommendation feed / おすすめフィード / flux de recommandation / 알고리즘 감사 / algorithm audit / アルゴリズム監査 / audit d'algorithme / 리믹스 / remix / リミックス / remix / 음원 전이 / spillover to music / 音楽への波及 / retombées sur la musique / AI 슬롭 / AI slop / AIスロップ / bouillie d'IA
 date: 2026-12-23
@@ -39,7 +39,7 @@ date: 2026-12-23
 
 한국도 다르지 않다. 문화체육관광부와 한국콘텐츠진흥원(이하 콘진원)이 전국 10세 이상 6,554명을 면접 조사한 『2025 콘텐츠 이용행태 조사』에서 숏폼을 본다는 응답은 58.6%였고, 이용 플랫폼으로는 유튜브 쇼츠가 93.4%로 가장 많이 꼽혔다.[^3][^4] 이 글에서 숏폼은 길이가 1분 안팎인 세로형 영상을 말한다.
 
-이용이 커지는 사이 짧은 영상이 실어 나르는 문화, 곧 밈의 성격도 바뀌었다. 옥스퍼드대학교출판부는 2024년 올해의 단어로 '브레인 롯(brain rot)'을 골랐다. 질 낮은 온라인 콘텐츠를 많이 보아 정신 상태가 나빠진다는 뜻으로, 사용 빈도가 2023년에서 2024년 사이 230% 늘었다고 한다.[^5] 2025년에는 메리엄웹스터 사전이 '슬롭(slop)'을 골랐다. 인공지능(AI)으로 대량 생산한 저품질 디지털 콘텐츠를 가리키는 말이다.[^6]
+이용이 커지는 사이 짧은 영상이 실어 나르는 문화, 곧 밈의 성격도 바뀌었다. 옥스퍼드대학교출판부는 2024년 올해의 단어로 '브레인 롯(brain rot)'을 골랐다. 질 낮은 온라인 콘텐츠를 많이 보아 정신 상태가 나빠진다고들 하는 현상을 가리키는 말로, 사용 빈도가 2023년에서 2024년 사이 230% 늘었다고 한다.[^5] 2025년에는 메리엄웹스터 사전이 '슬롭(slop)'을 골랐다. 인공지능(AI)으로 대량 생산한 저품질 디지털 콘텐츠를 가리키는 말이다.[^6]
 
 2025년 12월부터 2026년 12월까지 열두 달 사이에는 이 흐름의 설계 자체를 겨냥한 일들이 이어졌다. 호주가 2025년 12월 10일 16세 미만의 소셜미디어 계정 보유를 금지했고, 2026년 1월에는 틱톡의 미국 사업이 새 합작법인으로 넘어가며 추천 알고리즘을 미국 이용자 자료로 다시 학습시키기로 했다. 2월에는 유럽연합 집행위원회(이하 집행위)가 틱톡의 무한 스크롤과 자동 재생을 중독 설계로 보고 예비 판단을 내놓았다. 3월에는 OpenAI가 AI 영상 앱 소라(Sora)를 접었다. 한국에서는 7월 대통령 업무보고 이후 청소년 소셜미디어 규제안이 오르내렸고, 12월 2일에는 여당 의원 다섯 명이 입법을 촉구했다.
 
@@ -270,7 +270,7 @@ Lorenz-Spreen 등은 2019년 『네이처 커뮤니케이션즈』 논문에서 
 
 두 사례에는 공통점이 하나 있다. 만들기 쉽고 따라 하기 쉬운 형식이라는 점이다. 지브리풍 변환은 사진 한 장과 한 줄 요청이면 끝났고, '67'은 손동작 하나로 따라 할 수 있었다. 이용자가 힘들이지 않고 낼 수 있는 변주가 많을수록 밈은 빨리 번지고, 그만큼 피드에서 빨리 같아 보인다. 필자는 쉽게 퍼지는 밈일수록 일찍 포화된다고 본다. Ford의 결과와 방향은 맞지만, 밈의 성질을 가정하지 않는 Weng의 모형은 이 해석을 받치지 못한다. 사례 두 개를 공개 자료로 읽은 짐작이어서 개별 밈의 수명을 잰 결과로 쓸 수는 없다.
 
-변주가 이어지면 수명은 다르게 흐른다. 사전 사이트는 '67'에서 나온 말로 '식스센디(six-sendy)'와 '41'을 들었다.[^38] 같은 틀을 이용자가 계속 바꿔 쓰면 한 번의 큰 유행이 여러 번의 작은 유행으로 쪼개져 이어진다. '식스센디'와 '41'이 어떤 차원을 바꾼 변주인지는 사전 사이트가 두 말의 뜻을 풀지 않아 Shifman의 틀로도 가려 말하기 어렵다. 이 역시 필자의 해석이며, 이 쪼개짐이 수명을 실제로 늘리는지는 시계열 자료가 있어야 확인된다.
+변주가 이어지면 수명은 다르게 흐른다. 사전 사이트는 '67'에서 나온 말로 '식스센디(six-sendy)'와 '41'을 들었다.[^38] 같은 틀을 이용자가 계속 바꿔 쓰면 한 번의 큰 유행이 여러 번의 작은 유행으로 쪼개져 이어진다. 이 역시 필자의 해석이며, 이 쪼개짐이 수명을 실제로 늘리는지는 시계열 자료가 있어야 확인된다. '식스센디'와 '41'이 어떤 차원을 바꾼 변주인지는 사전 사이트가 두 말의 뜻을 풀지 않아 Shifman의 틀로도 가려 말하기 어렵다.
 
 ## Ⅵ. 음원으로 번지는 경로
 
@@ -454,7 +454,7 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 33. Lee, Kangwoo, and Hun Kim. "The Influence of Perception of Re-edited Short-form Video Content on Resistance Intention Toward Original Content: Focusing on Motivation, Substitution and Complementarity, Innovation, and Norms." 『한국방송학보』 39(1), 2025, pp. 97–139. doi:10.22876/kab.2025.39.1.003
 34. Baek, Ji-hye, and Hun Kim. "Does the Use of Re-edited Short-form Drama Content Promote Viewing of Full-length Dramas?" 『방송통신연구』 133호, 2026, pp. 89–124. doi:10.22876/kjbtr.2025..133.003
 35. Coscia, Michele. "Competition and Success in the Meme Pool: A Case Study on Quickmeme.com." *Proceedings of the International AAAI Conference on Web and Social Media* 7(1), 2013, pp. 100–109. doi:10.1609/icwsm.v7i1.14385
-36. Jackson, Fiona. 지브리풍 이미지 유행과 OpenAI의 생존 작가 화풍 거절 추가 보도. eWeek, 2025. 3. 27. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
+36. Jackson, Fiona. 지브리풍 이미지 유행과 OpenAI 시스템 카드의 생존 작가 화풍 거절 문구 보도. eWeek, 2025. 3. 27. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
 37. CNBC. 「OpenAI shutters short-form video app Sora as company reels in costs」. 2026. 3. 24. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
 38. Dictionary.com. 「Word of the Year 2025: 67」. 2025. 10. 28. dictionary.com/e/word-of-the-year-2025/
 39. Clover, Juli. 「TikTok Adds Toggle to Limit AI Content in For You Feed」. MacRumors, 2025. 11. 19. macrumors.com/2025/11/19/tiktok-ai-content-limits/
