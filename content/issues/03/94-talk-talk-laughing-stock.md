@@ -133,7 +133,7 @@ date: 2026-12-13
 <text x="560.0" y="246.0" font-size="12" text-anchor="middle" fill="#FF3D00" font-weight="700">26위</text>
 <text x="630.0" y="246.0" font-size="12" text-anchor="middle" fill="#FF3D00" font-weight="700">13</text>
 </svg>
-<p class="src">자료: 위키백과의 각 앨범·디스코그래피 항목(수록곡 길이, 영국 최고 순위), DR 데이터베이스(dr.loudness-war.info)의 첫 CD 측정값. 흰 점은 평균, 선 양끝은 가장 짧은 곡과 가장 긴 곡.</p>
+<p class="src">자료: 위키백과의 각 앨범·디스코그래피 항목(수록곡 길이, 영국 최고 순위), DR 데이터베이스(dr.loudness-war.info)의 첫 CD 측정값. 흰 점은 평균, 선 양끝은 가장 짧은 곡과 가장 긴 곡. 곡 길이는 판본마다 조금씩 달라 이 그림은 위키백과 표를 따랐고, 1991년 CD 항목(MusicBrainz)으로 다시 셈해도 〈The Party's Over〉 4분 5초에서 〈Laughing Stock〉 7분 7초로 늘어나는 방향은 같다.</p>
 </figure>
 
 컨시퀀스의 말처럼 술집에서 들리는 쪽은 초기 곡이다. 2003년 미국 밴드 노 다웃(No Doubt)이 「It's My Life」를 커버해 영국 20위에 올렸다.[^15] 원곡의 공식 영상은 아래와 같다.
@@ -334,7 +334,7 @@ date: 2026-12-13
 <text x="605.7" y="317.1" font-size="10" text-anchor="middle" fill="#000" font-weight="700">-24.8</text>
 <text x="640.0" y="346.0" font-size="9.5" text-anchor="end" fill="#000">가장 조용한 곡과 가장 큰 곡의 차이 10.87dB(진폭 약 3.5배)</text>
 </svg>
-<p class="src">자료: DR 데이터베이스(dr.loudness-war.info)의 영국 초판 CD(Polydor 847 717-2) 측정값, 곡 길이는 위키백과, 앰프 잡음과 6분의 끊김은 멜로디 메이커 1991년 9월 7일 평.</p>
+<p class="src">자료: DR 데이터베이스(dr.loudness-war.info)의 영국 초판 CD(Polydor 847 717-2) 측정값, 곡 길이는 위키백과, 앰프 잡음과 6분의 끊김은 멜로디 메이커 1991년 9월 7일 평. 총 43분 29초는 위키백과 표 기준이고, 1991년 CD 항목(MusicBrainz)은 세 곡이 더 짧아 42분 47초다.</p>
 </figure>
 
 그림 3의 아래쪽 막대는 영국 초판 CD(Polydor 847 717-2)를 이용자들이 측정해 올린 DR 데이터베이스의 곡별 RMS 수치다.[^19] RMS는 한 곡 전체의 평균 음량에 가까운 값이고, 0dB에 가까울수록 크다. 가장 조용한 곡은 첫 곡 「Myrrhman」으로 −25.68dB이고, 가장 큰 곡은 세 번째 「After the Flood」로 −14.81dB이며, 이 곡만 피크가 0.00dB, 곧 CD가 담을 수 있는 가장 큰 값에 닿는다. 둘의 차이는 **10.87dB**이고, 이를 진폭으로 바꾸면 3.5배, 전력으로 바꾸면 12배쯤이다.[^19] 앨범은 조용하게 시작해 두 번째 곡에서 올라서고, 세 번째 곡에서 정점에 오르며, 네 번째부터 다시 가라앉아 마지막 「Runeii」(−24.83dB)에서 첫 곡과 거의 같은 높이로 끝난다.
@@ -531,13 +531,11 @@ B면은 한층 무거운 「Taphead」(7분 39초)로 열린다. 서덜랜드는
 
 넷째, 계보의 연결 가운데 홀리스 본인이 말한 것만 영향으로 읽었고 나머지는 서술로 두었다. 소리의 묘사는 크레딧과 측정값, 당사자와 평자의 말에 기댔으며 필자 자신의 청취 인상은 근거로 쓰지 않았다.
 
-다섯째, 곡 길이는 판본마다 다르다. 이 글은 위키백과의 수록곡 표를 썼는데, MusicBrainz의 1991년 CD 항목에는 「After the Flood」 9분 26초, 「Taphead」 7분 1초, 「New Grass」 9분 46초로 올라 있어 앨범 전체가 42분 47초로 40초가량 짧다.[^14] 같은 항목으로 다섯 장의 평균 곡 길이를 다시 계산해도 〈The Party's Over〉의 4분 5초에서 〈Laughing Stock〉의 7분 7초로 늘어나는 방향은 같다.[^14]
-
 ## 참고문헌
 
 1. Jonah Krueger, Abby Jones. 「10 Albums You Definitely Shouldn't Play at a Party」(영어). Consequence. 2023.2.9. https://consequence.net/2023/02/best-post-rock-albums/3/
 2. Everett True. 「Bark Psychosis's Hex: "The mark they left is indelible"」(영어). Classic Rock(Louder 게재). 2017.10.9. https://loudersound.com/reviews/bark-psychosis-hex-album-review-1
-3. 위키백과. 「The Party's Over」「It's My Life」「The Colour of Spring」「Spirit of Eden」「Laughing Stock」 각 앨범 항목(영어). CD 수록곡 표의 곡 길이. 판본에 따른 차이는 한계 장에 적었다. https://en.wikipedia.org/wiki/Talk_Talk_discography
+3. 위키백과. 「The Party's Over」「It's My Life」「The Colour of Spring」「Spirit of Eden」「Laughing Stock」 각 앨범 항목(영어). CD 수록곡 표의 곡 길이. 판본에 따라 길이가 다르며, 1991년 CD 항목(14번)에는 「After the Flood」 9분 26초, 「Taphead」 7분 1초, 「New Grass」 9분 46초로 올라 앨범 전체가 42분 47초다. https://en.wikipedia.org/wiki/Talk_Talk_discography
 4. 위키백과. 「Laughing Stock」(영어). 곡 목록, 크레딧, 녹음 기간, 평점 표. https://en.wikipedia.org/wiki/Laughing_Stock
 5. Ian Cranna. 「Cryptic」(영어, 앨범 평). Q. 1991.9. 전사본: http://www.snowinberlin.com/laughingstock.html
 6. Steve Sutherland. 「Silencing the Scams」(영어, 인터뷰). Melody Maker. 1991.9.7. 전사본: http://www.snowinberlin.com/laughingstock.html
