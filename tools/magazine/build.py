@@ -635,13 +635,15 @@ def band(items):
 def art_title(a, l): return g(a['fm'], 'title', l)
 
 
-def series_chip(a, big=False):
+def series_chip(a, big=False, B=None):
     """Series sticker above a title (adviser 12/13: no '[연재_...]' in titles). Front matter series_ko/en, series_no, series_of."""
     fm = a['fm']
     if not fm.get('series_ko'): return ''
     n, of = fm.get('series_no', ''), fm.get('series_of', '')
     ko = f"{fm['series_ko']} · " + (f"{n}/{of}" if of else f"{n}회")
     en = f"{fm.get('series_en') or fm['series_ko']} · " + (f"{n}/{of}" if of else f"Part {n}")
+    if B is not None:
+        return f'<a class="ser{" ser-l" if big else ""}" href="{B}series/{series_slug(fm)}/">{bi(esc(en), esc(ko))}</a>'
     return f'<span class="ser{" ser-l" if big else ""}">{bi(esc(en), esc(ko))}</span>'
 def art_cover(a, l): return g(a['fm'], 'cover', l) or art_title(a, l)
 TAG_EN = 'Things that wobble on the web.'
@@ -846,6 +848,63 @@ def page_home(issues, B=''):
     return fix(h + body, B)
 
 
+def series_slug(fm):
+    t = re.sub(r'[^a-z0-9]+', '-', (fm.get('series_en') or '').lower()).strip('-')[:60].strip('-')
+    return t or 'series-' + str(abs(hash(fm.get('series_ko', ''))) % 1000)
+
+
+def build_series(issues):
+    S = {}
+    for it in sorted(issues, key=lambda i: int(i['num'])):
+        for a in it['arts']:
+            fm = a['fm']
+            if not fm.get('series_ko'): continue
+            sl = series_slug(fm)
+            d = S.setdefault(sl, {'ko': fm['series_ko'], 'en': fm.get('series_en') or fm['series_ko'], 'of': 0, 'items': []})
+            try: d['of'] = max(d['of'], int(fm.get('series_of') or 0))
+            except ValueError: pass
+            d['items'].append((int(re.sub(r'\D', '', str(fm.get('series_no', '0'))) or 0), it, a))
+    for d in S.values(): d['items'].sort(key=lambda t: t[0])
+    return S
+
+
+SERIES = {}
+
+
+def series_rows(B, sl, cur=None):
+    d = SERIES[sl]; out = []
+    have = {n for n, _, _ in d['items']}
+    total = max(d['of'], max(have) if have else 0)
+    byno = {n: (it, a) for n, it, a in d['items']}
+    for n in range(1, total + 1):
+        if n in byno:
+            it, a = byno[n]; fm = a['fm']
+            col = esc(str(it['fm'].get('ink') or it['fm'].get('color') or '#FF3D00'))
+            one_ko = g(fm, 'dek', 'ko') or (sum_paras(fm.get('summary_ko', '')) or [''])[0]
+            one_en = g(fm, 'dek', 'en') or (sum_paras(fm.get('summary_en', '')) or [''])[0]
+            out.append(f'''<li class="sx{' now' if cur is a else ''}" style="--ic:{col}"><a href="{B}issues/{it['num']}/{a['slug']}/"{' aria-current="page"' if cur is a else ''}><span class="sr-n">{n:02d}</span><span class="sr-i">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span><span class="sr-t hdf">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</span><span class="sr-d">{bi(esc(one_en), esc(one_ko))}</span></a></li>''')
+        else:
+            out.append(f'<li class="sx off"><span class="sr-n">{n:02d}</span><span class="sr-i">&nbsp;</span><span class="sr-t">{bi("Coming later", "아직 나오지 않았다")}</span><span class="sr-d"></span></li>')
+    return f'<ol class="srs">{"".join(out)}</ol>'
+
+
+def page_series(sl, B='../../'):
+    d = SERIES[sl]
+    h = head(B, d['en'], d['ko'], 'A series across issues.', '여러 호에 걸쳐 실리는 연재.')
+    KO_HD.update(d['ko'])
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Series', '연재')}</div><h1 class="hdf">{hd(d['en'], d['ko'])}</h1><p class="lede">{bi(str(len(d['items'])) + ' of ' + str(max(d['of'], len(d['items']))) + ' parts out.', '전 ' + str(max(d['of'], len(d['items']))) + '회 가운데 ' + str(len(d['items'])) + '회가 나왔다.')}</p></div></section>
+<section class="sec"><div class="in">{series_rows(B, sl)}</div></section></main>{foot(B)}'''
+    return fix(h + body, B)
+
+
+def page_series_index(B='../'):
+    h = head(B, 'Series', '연재', 'Every series in .webwobble.', '.webwobble의 모든 연재.')
+    cards = ''.join(f'<li class="sx"><a href="{B}series/{sl}/"><span class="sr-n">{len(d["items"])}/{max(d["of"], len(d["items"]))}</span><span class="sr-t hdf">{hd(d["en"], d["ko"])}</span></a></li>' for sl, d in SERIES.items())
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('Series', '연재')}</h1></div></section>
+<section class="sec"><div class="in"><ol class="srs">{cards}</ol></div></section></main>{foot(B)}'''
+    return fix(h + body, B)
+
+
 def vtabs(B, cur):
     t = [('issue', 'By issue', '호별 보기', 'issues/'), ('category', 'By category', '분류별 보기', 'issues/category/'), ('all', 'All, newest first', '전체 보기 (최신순)', 'issues/all/')]
     return '<div class="vtabs">' + ''.join(f'<a href="{B}{u}"{" aria-current=page" if k == cur else ""}>{bi(e, k_)}</a>' for k, e, k_, u in t) + '</div>'
@@ -1037,17 +1096,31 @@ def page_article(issue, i, B='../../../'):
         summ += f'<figure class="pull"><blockquote>{bi(esc(xe), esc(xk))}</blockquote>' + (f'<figcaption>{bi(esc(ce), esc(ck))}</figcaption>' if ck else '') + '</figure>'
     KO_HD.update(sk)
     note = '<p class="langnote">This article is available in Korean only.</p>' if a['en'] == a['ko'] else ''
-    nx = issue['arts'][(i + 1) % len(issue['arts'])]
+    arts_ = issue['arts']
+    pv_ = arts_[i - 1] if i > 0 else None
+    nx_ = arts_[i + 1] if i + 1 < len(arts_) else None
     back = f'<div class="in"><a class="back" href="{B}issues/{issue["num"]}/">← {bi("All of issue", "이번 호 전체")} {int(issue["num"]):02d}</a></div>'
-    if len(issue['arts']) > 1:
-        nxt = f'''<section class="next"><a href="{B}issues/{issue['num']}/{nx['slug']}/"><div class="kick">{bi('Next', '다음 글')}</div><div class="nt hdf">{hd(art_title(nx, 'en'), art_title(nx, 'ko'))} →</div></a>{back}</section>'''
-    else:
-        nxt = f'<section class="next">{back}</section>'
+    def _pn(x, lab_en, lab_ko, arrow_left):
+        if not x: return '<span class="pn-e"></span>'
+        t = hd(art_title(x, 'en'), art_title(x, 'ko'))
+        return f'<a class="pn-a {"pn-p" if arrow_left else "pn-n"}" href="{B}issues/{issue["num"]}/{x["slug"]}/"><div class="kick">{bi(lab_en, lab_ko)}</div><div class="nt hdf">{("← " + t) if arrow_left else (t + " →")}</div></a>'
+    ser_ = ''
+    if fm.get('series_ko'):
+        sl_ = series_slug(fm)
+        if sl_ in SERIES:
+            d_ = SERIES[sl_]
+            lst = [t for t in d_['items']]
+            k_ = next((k for k, t in enumerate(lst) if t[2] is a), -1)
+            def _sa(t, lab_en, lab_ko):
+                if not t: return '<span class="pn-e"></span>'
+                return f'<a class="pn-a" href="{B}issues/{t[1]["num"]}/{t[2]["slug"]}/"><div class="kick">{bi(lab_en, lab_ko)}</div><div class="nt hdf">{hd(art_title(t[2], "en"), art_title(t[2], "ko"))}</div></a>'
+            ser_ = f'<section class="serblk in"><div class="kick"><a href="{B}series/{sl_}/">{bi("Series", "연재")} · {hd(d_["en"], d_["ko"])}</a></div>{series_rows(B, sl_, a)}<div class="pn pn-s">{_sa(lst[k_ - 1] if k_ > 0 else None, "Previous part", "이전 회")}{_sa(lst[k_ + 1] if 0 <= k_ + 1 < len(lst) else None, "Next part", "다음 회")}</div></section>'
+    nxt = f'{ser_}<section class="next"><div class="pn in">{_pn(pv_, "Previous", "이전 글", True)}{_pn(nx_, "Next", "다음 글", False)}</div>{back}</section>'
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en, 'name': ko, 'datePublished': fm.get('date', ''), 'inLanguage': 'ko', 'publisher': {'@type': 'Organization', 'name': '.webwobble'}, 'mainEntityOfPage': '@@CANON@@'}
     if fm.get('author'): ld['author'] = {'@type': 'Person', 'name': fm['author']}
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
-<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div>{series_chip(issue['arts'][i], True)}<h1 class="hdf">{hd(en, ko)}</h1>
+<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div>{series_chip(issue['arts'][i], True, B)}<h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''
@@ -1143,10 +1216,13 @@ def main():
     if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
-    for old in ('issues', 'about', 'projects'):
+    for old in ('issues', 'about', 'projects', 'series'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
+    SERIES.clear(); SERIES.update(build_series(issues))
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues), 'issues/category/index.html': page_category(issues), 'issues/all/index.html': page_all(issues),
              'about/index.html': page_about()}
+    pages['series/index.html'] = page_series_index()
+    for sl in SERIES: pages[f'series/{sl}/index.html'] = page_series(sl)
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)
         for i, a in enumerate(iss['arts']):
@@ -1158,6 +1234,15 @@ def main():
                 dst = os.path.join(ROOT, 'issues', iss['num'], 'files', rel)
                 os.makedirs(os.path.dirname(dst), exist_ok=True)
                 shutil.copy(os.path.join(root, f), dst)
+    # articles moved between issues keep their photos in the old issue folder: share img/ across issues (never overwrite)
+    for iss in issues:
+        for oth in issues:
+            sd = os.path.join(oth['dir'], 'img')
+            if oth is iss or not os.path.isdir(sd): continue
+            for f in os.listdir(sd):
+                dst = os.path.join(ROOT, 'issues', iss['num'], 'files', 'img', f)
+                if not os.path.exists(dst):
+                    os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy(os.path.join(sd, f), dst)
     # old article URLs after articles move between issues (content/redirects.json: {"01/slug": "02/slug"})
     try: RED = json.load(open(os.path.join(ROOT, 'content', 'redirects.json'), encoding='utf-8'))
     except Exception: RED = {}
