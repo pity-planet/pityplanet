@@ -61,9 +61,9 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/EkvBFkvAV_E" title="3rd Line Butterfly A Heavy Night Fog LIVE PLANET" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/oH6k__z5v7Y" title="99 feat. Sung Ki-wan Night Train" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 3</b> 3호선 버터플라이, 「깊은 밤 안개 속」(LIVE PLANET 시즌 1). plastictvnetwork 채널의 방송 영상. https://www.youtube.com/watch?v=EkvBFkvAV_E</figcaption>
+<figcaption><b>영상 3</b> 99(성기완), 「Night Train」. 이용자 kumba S 채널의 영상. https://www.youtube.com/watch?v=oH6k__z5v7Y</figcaption>
 </figure>
 
 <figure class="video">
@@ -75,9 +75,9 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/oH6k__z5v7Y" title="99 feat. Sung Ki-wan Night Train" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/EkvBFkvAV_E" title="3rd Line Butterfly A Heavy Night Fog LIVE PLANET" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 5</b> 99(성기완), 「Night Train」. 이용자 kumba S 채널의 영상. https://www.youtube.com/watch?v=oH6k__z5v7Y</figcaption>
+<figcaption><b>영상 5</b> 3호선 버터플라이, 「깊은 밤 안개 속」(LIVE PLANET 시즌 1). plastictvnetwork 채널의 방송 영상. https://www.youtube.com/watch?v=EkvBFkvAV_E</figcaption>
 </figure>
 
 같은 시기 홍대 앞에는 실험적인 소리를 다루는 곳이 따로 있었다. 필자는 2000년을 전후한 시기에 '스팽글'이라는 클럽과 '벌룬 앤 니들(Balloon & Needle)'이라는 레이블이 실험적인 음악을 맡았다고 짚는다. 퓨어디지털사일런스(Pure Digital Silence)와 피와꽃 같은 팀도 이 둘 주변에서 앨범을 냈다고 한다.[^2] 이 팀들은 넬이나 못, 3호선 버터플라이처럼 90년대 말 이후 내밀해진 인디의 한쪽에서, 더 어둡고 깊은 내면으로 향하는 쪽에 놓인다고 필자는 쓴다.[^2] 옐로우키친이 닦은 길 위에서 이 시기의 포스트록은 전자음 쪽으로 기운 소리였다.
@@ -95,16 +95,16 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/3HFy5iFutIg" title="Zzzaam Nap live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/kiBEP3XAJr0" title="Zzzaam Mirror Game" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 7</b> 잠, 「낮잠」(공연 영상). 이용자 monoplaza 채널의 영상. https://www.youtube.com/watch?v=3HFy5iFutIg</figcaption>
+<figcaption><b>영상 7</b> 잠, 「거울놀이」(『거울놀이』, 2004). 이용자 ssjjss666 채널의 음원 영상. https://www.youtube.com/watch?v=kiBEP3XAJr0</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/kiBEP3XAJr0" title="Zzzaam Mirror Game" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/3HFy5iFutIg" title="Zzzaam Nap live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 8</b> 잠, 「거울놀이」(『거울놀이』, 2004). 이용자 ssjjss666 채널의 음원 영상. https://www.youtube.com/watch?v=kiBEP3XAJr0</figcaption>
+<figcaption><b>영상 8</b> 잠, 「낮잠」(공연 영상). 이용자 monoplaza 채널의 영상. https://www.youtube.com/watch?v=3HFy5iFutIg</figcaption>
 </figure>
 
 ## 2006년 전후의 한꺼번에 나온 음반
@@ -244,16 +244,16 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/rnxlHFwCbZ0" title="Underwear Band Hello Sangsangmadang 2012" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/ykBMnixAAAE" title="Underwear Band Downpour" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 14</b> 속옷밴드, 「안녕」(정규 1집, 2006). 2012년 2월 17일 상상마당 공연을 올린 이용자 영상. https://www.youtube.com/watch?v=rnxlHFwCbZ0</figcaption>
+<figcaption><b>영상 14</b> 속옷밴드, 「폭우」(EP 『사랑의 유람선』, 2003). Maansun Official 채널의 영상. https://www.youtube.com/watch?v=ykBMnixAAAE</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/ykBMnixAAAE" title="Underwear Band Downpour" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/rnxlHFwCbZ0" title="Underwear Band Hello Sangsangmadang 2012" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 15</b> 속옷밴드, 「폭우」(EP 『사랑의 유람선』, 2003). Maansun Official 채널의 영상. https://www.youtube.com/watch?v=ykBMnixAAAE</figcaption>
+<figcaption><b>영상 15</b> 속옷밴드, 「안녕」(정규 1집, 2006). 2012년 2월 17일 상상마당 공연을 올린 이용자 영상. https://www.youtube.com/watch?v=rnxlHFwCbZ0</figcaption>
 </figure>
 
 할로우 잰은 같은 문법을 짧고 밀도 높게 줄인 쪽이다. 필자는 포스트록의 긴 호흡을 줄이고 그 안에 감정을 더 빽빽하게 넣으면 어떻게 되는가를 물은 뒤, 그 답이 스크리모만은 아니지만 하드코어 펑크 계열이 대개 짧은 곡 길이와 격정적 표현을 쓴다는 점에서 두 장르가 만난다고 쓴다.[^5] 2006년 『Rough Draft In Progress』의 첫 세 곡 「Dvaita」, 「Spotless」, 「Nachthexen」은 시작과 끝이 이어져 10분이 넘는 한 호흡이 된다.[^5] 대표곡 「Empty」는 반복되는 드럼 비트가 끓어오르고, 보컬이 들어오며 연주 전체가 넓어지고, 인스트루멘탈 구간을 한 번 지난 뒤 코러스가 더해지고, 정점에서 트레몰로를 몰아치며 끝난다.[^5] 포스트록의 점층 구조에 스크리밍 보컬을 얹은 곡이다.
@@ -296,16 +296,16 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/BsSHsFFje_0" title="Loro's Babel Munhwa Concert Nanjang" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/Yfj8dftWNDA" title="Loro's Pax Space Gonggam" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 20</b> 로로스, 「Babel」. 문화콘서트 난장 공연을 올린 Real Music리얼 뮤직 채널의 영상. https://www.youtube.com/watch?v=BsSHsFFje_0</figcaption>
+<figcaption><b>영상 20</b> 로로스, 「Pax」(『Pax』, 2008). EBS 스페이스 공감 방송을 올린 이용자 ComeAndHaveACoffee 채널의 영상. https://www.youtube.com/watch?v=Yfj8dftWNDA</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/Yfj8dftWNDA" title="Loro's Pax Space Gonggam" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/BsSHsFFje_0" title="Loro's Babel Munhwa Concert Nanjang" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 21</b> 로로스, 「Pax」(『Pax』, 2008). EBS 스페이스 공감 방송을 올린 이용자 ComeAndHaveACoffee 채널의 영상. https://www.youtube.com/watch?v=Yfj8dftWNDA</figcaption>
+<figcaption><b>영상 21</b> 로로스, 「Babel」. 문화콘서트 난장 공연을 올린 Real Music리얼 뮤직 채널의 영상. https://www.youtube.com/watch?v=BsSHsFFje_0</figcaption>
 </figure>
 
 **아폴로18의 구성은 한 음반 안에서 곡마다 장르가 바뀐다는 데 있다**. 2009년 데뷔 EP 『The Red Album』은 천둥소리로 시작해 9분 가까이 서정적으로 쌓이는 「Warm」 다음에 2분 남짓 질주하며 소리를 지르는 「End」를 놓는다. 필자는 앞의 두 곡이 이 팀의 두 얼굴을 미리 알리는 복선이라고 읽는다.[^11]
@@ -508,48 +508,48 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/xaShmQSiwV8" title="Kumca Soshil EP" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/88RrcdfIoq4" title="Ninaian For A Little Cruise" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 33</b> 꿈에 카메라를 가져올걸, 『소실』 EP(2011) 전체 음반. 이용자 monoplaza 채널의 영상. https://www.youtube.com/watch?v=xaShmQSiwV8</figcaption>
+<figcaption><b>영상 33</b> 니나이안, 『For A Little Cruise』(2010) 전체 음반. 이용자 pulisaurus 채널의 영상. https://www.youtube.com/watch?v=88RrcdfIoq4</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/88RrcdfIoq4" title="Ninaian For A Little Cruise" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/xaShmQSiwV8" title="Kumca Soshil EP" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 34</b> 니나이안, 『For A Little Cruise』(2010) 전체 음반. 이용자 pulisaurus 채널의 영상. https://www.youtube.com/watch?v=88RrcdfIoq4</figcaption>
+<figcaption><b>영상 34</b> 꿈에 카메라를 가져올걸, 『소실』 EP(2011) 전체 음반. 이용자 monoplaza 채널의 영상. https://www.youtube.com/watch?v=xaShmQSiwV8</figcaption>
 </figure>
 
 이 가운데 스위밍돌은 연재가 옐로우키친의 『Random Elements '60』을 연상시키는 전자음과 슈게이징의 조합이라고 평한 팀이어서, 1990년대의 전자음 줄기가 2010년에 다시 나타난 사례로 읽힌다.[^15] 더 히치하이커는 고딕과 다크 앰비언트, 드론 노이즈, 로블랙 메탈을 포스트록에 합친 시리즈에서 가장 어둡고 실험적인 음악으로 소개된다.[^15]
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/v8mkBcDGm4I" title="The Hitchhiker Burial of William Blake" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/m1KGQAyNCEQ" title="Swimmingdoll 8" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 35</b> 더 히치하이커, 「The Giant The Giant Part 3. -- Burial of William Blake」. KGMUSIC 채널의 영상. https://www.youtube.com/watch?v=v8mkBcDGm4I</figcaption>
+<figcaption><b>영상 35</b> 스위밍돌, 「8」. 이용자 황금선 채널의 공연 영상. https://www.youtube.com/watch?v=m1KGQAyNCEQ</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/m1KGQAyNCEQ" title="Swimmingdoll 8" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/v8mkBcDGm4I" title="The Hitchhiker Burial of William Blake" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 36</b> 스위밍돌, 「8」. 이용자 황금선 채널의 공연 영상. https://www.youtube.com/watch?v=m1KGQAyNCEQ</figcaption>
+<figcaption><b>영상 36</b> 더 히치하이커, 「The Giant The Giant Part 3. -- Burial of William Blake」. KGMUSIC 채널의 영상. https://www.youtube.com/watch?v=v8mkBcDGm4I</figcaption>
 </figure>
 
 연재는 이와 별도로 글리터링 블랙니스, 폴(GBF)을 2010년대 한국 포스트록의 가장 앞줄에 둔다. 2010년 EP와 2014년 정규 음반이 모두 『Untitled』이고, 속옷밴드-불싸조-프렌지의 계보를 이은 정석적인 포스트록이라는 평이다.[^14] 노 리스펙트 포 뷰티는 2010년 데뷔해 2012년 정규 1집 『Why Perish』를 냈다.[^12] 2014년과 2015년에는 로만티카(『Revenge』), 루흐(『Escape From Reality』), 아이러닉 휴(『For Melting Steel』), 해오(『Structure』), 썸머 네버 컴즈(『Black Out』), 이사히(『Thanatos』), 포프X포프, 해일(『세계관』)이 음반을 냈다. 필자는 2006년 전후와 2009년 전후, 2014년 전후를 한국 포스트록이 앞으로 나아간 세 번의 때로 꼽는다.[^13]
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/CPSPi7o5ojc" title="Summer Never Comes Dance Of Death" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/PnGcDDub5wE" title="Romantiqua The Hunter" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 37</b> 썸머 네버 컴즈, 「Dance Of Death」(『Black Out』 발매 공연, 2015년 5월 23일). 이용자 옆집의데이빗 채널의 영상. https://www.youtube.com/watch?v=CPSPi7o5ojc</figcaption>
+<figcaption><b>영상 37</b> 로만티카, 「The Hunter」(『Revenge』 발매 공연). 이용자 옆집의데이빗 채널의 영상. https://www.youtube.com/watch?v=PnGcDDub5wE</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/r3q8xJTj2_g" title="Onstage 329 HEO This obsession" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/wHtCrCxRqjk" title="Rukh Thistle" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 38</b> 해오, 「This obsession」. 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=r3q8xJTj2_g</figcaption>
+<figcaption><b>영상 38</b> 루흐, 「엉겅퀴」(『Escape From Reality』 발매 공연). 이용자 옆집의데이빗 채널의 영상. https://www.youtube.com/watch?v=wHtCrCxRqjk</figcaption>
 </figure>
 
 <figure class="video">
@@ -561,16 +561,16 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/wHtCrCxRqjk" title="Rukh Thistle" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/r3q8xJTj2_g" title="Onstage 329 HEO This obsession" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 40</b> 루흐, 「엉겅퀴」(『Escape From Reality』 발매 공연). 이용자 옆집의데이빗 채널의 영상. https://www.youtube.com/watch?v=wHtCrCxRqjk</figcaption>
+<figcaption><b>영상 40</b> 해오, 「This obsession」. 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=r3q8xJTj2_g</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/PnGcDDub5wE" title="Romantiqua The Hunter" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/CPSPi7o5ojc" title="Summer Never Comes Dance Of Death" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 41</b> 로만티카, 「The Hunter」(『Revenge』 발매 공연). 이용자 옆집의데이빗 채널의 영상. https://www.youtube.com/watch?v=PnGcDDub5wE</figcaption>
+<figcaption><b>영상 41</b> 썸머 네버 컴즈, 「Dance Of Death」(『Black Out』 발매 공연, 2015년 5월 23일). 이용자 옆집의데이빗 채널의 영상. https://www.youtube.com/watch?v=CPSPi7o5ojc</figcaption>
 </figure>
 
 이 흐름 안에서 해일(Hail)은 2015년 첫 정규작 『세계관』을 냈고, 연재 15회가 이 음반을 다룬다.[^13] 해일은 2016년 1월 공중캠프가 여는 '나이트 크루징' vol.4에 출연했다.[^18] 공중캠프는 1호의 「피쉬만즈와 폴라리스, 시부야계의 가장자리」가 다룬 피쉬만즈 팬 모임에서 출발한 공간이다.
@@ -938,9 +938,9 @@ Yellow Kitchen's later career turns quickly. According to the author, the next y
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/EkvBFkvAV_E" title="3rd Line Butterfly A Heavy Night Fog LIVE PLANET" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/oH6k__z5v7Y" title="99 feat. Sung Ki-wan Night Train" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 3</b> 3rd Line Butterfly, "A Heavy Night Fog" (LIVE PLANET season 1). Broadcast video on the channel plastictvnetwork. https://www.youtube.com/watch?v=EkvBFkvAV_E</figcaption>
+<figcaption><b>Video 3</b> 99 (Sung Ki-wan), "Night Train." Video on the channel of the user kumba S. https://www.youtube.com/watch?v=oH6k__z5v7Y</figcaption>
 </figure>
 
 <figure class="video">
@@ -952,9 +952,9 @@ Yellow Kitchen's later career turns quickly. According to the author, the next y
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/oH6k__z5v7Y" title="99 feat. Sung Ki-wan Night Train" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/EkvBFkvAV_E" title="3rd Line Butterfly A Heavy Night Fog LIVE PLANET" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 5</b> 99 (Sung Ki-wan), "Night Train." Video on the channel of the user kumba S. https://www.youtube.com/watch?v=oH6k__z5v7Y</figcaption>
+<figcaption><b>Video 5</b> 3rd Line Butterfly, "A Heavy Night Fog" (LIVE PLANET season 1). Broadcast video on the channel plastictvnetwork. https://www.youtube.com/watch?v=EkvBFkvAV_E</figcaption>
 </figure>
 
 Around then Hongdae had places that dealt with experimental sound. The author reports that around 2000 a club called Spangle and a label called Balloon & Needle took charge of experimental music, and that acts such as Pure Digital Silence and Pi-wa-kkot released albums near them.[^2] He places these acts, along with Nell, Mot and 3호선 버터플라이, on the side of late-1990s indie that turned inward, toward a darker and deeper interior.[^2] On the road Yellow Kitchen had cleared, post-rock of this period leaned toward electronic sound.
@@ -972,16 +972,16 @@ The guitar became the center in the early 2000s. Zzzaam released *Nap* in 2000, 
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/3HFy5iFutIg" title="Zzzaam Nap live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/kiBEP3XAJr0" title="Zzzaam Mirror Game" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 7</b> Zzzaam, "Nap" (live). Video on the channel of the user monoplaza. https://www.youtube.com/watch?v=3HFy5iFutIg</figcaption>
+<figcaption><b>Video 7</b> Zzzaam, "Mirror Play" (*Mirror Play*, 2004). Audio video on the channel of the user ssjjss666. https://www.youtube.com/watch?v=kiBEP3XAJr0</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/kiBEP3XAJr0" title="Zzzaam Mirror Game" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/3HFy5iFutIg" title="Zzzaam Nap live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 8</b> Zzzaam, "Mirror Play" (*Mirror Play*, 2004). Audio video on the channel of the user ssjjss666. https://www.youtube.com/watch?v=kiBEP3XAJr0</figcaption>
+<figcaption><b>Video 8</b> Zzzaam, "Nap" (live). Video on the channel of the user monoplaza. https://www.youtube.com/watch?v=3HFy5iFutIg</figcaption>
 </figure>
 
 ## The records that arrived together around 2006
@@ -1115,16 +1115,16 @@ Start with Underwear Band, whose construction begins with three of its five memb
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/rnxlHFwCbZ0" title="Underwear Band Hello Sangsangmadang 2012" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/ykBMnixAAAE" title="Underwear Band Downpour" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 14</b> Underwear Band, "Hello" (first full-length, 2006). User-uploaded video of the 17 February 2012 show at Sangsangmadang. https://www.youtube.com/watch?v=rnxlHFwCbZ0</figcaption>
+<figcaption><b>Video 14</b> Underwear Band, "Downpour" (EP *Love Cruise*, 2003). Video on the channel Maansun Official. https://www.youtube.com/watch?v=ykBMnixAAAE</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/ykBMnixAAAE" title="Underwear Band Downpour" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/rnxlHFwCbZ0" title="Underwear Band Hello Sangsangmadang 2012" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 15</b> Underwear Band, "Downpour" (EP *Love Cruise*, 2003). Video on the channel Maansun Official. https://www.youtube.com/watch?v=ykBMnixAAAE</figcaption>
+<figcaption><b>Video 15</b> Underwear Band, "Hello" (first full-length, 2006). User-uploaded video of the 17 February 2012 show at Sangsangmadang. https://www.youtube.com/watch?v=rnxlHFwCbZ0</figcaption>
 </figure>
 
 Hollow Jan shortens the same grammar and packs it tighter. The author asks what happens if post-rock's long breath is cut short and emotion is packed in more densely, and answers that screamo is not the only possible result but that hardcore punk subgenres usually have short songs and intense expression, which is where the two genres meet.[^5] The first three songs of *Rough Draft In Progress* (2006), "Dvaita," "Spotless" and "Nachthexen," are joined at their ends into a single large breath of more than ten minutes.[^5] The signature song "Empty" starts with a repeated drum beat that boils up, widens the whole playing when the vocal enters, passes an instrumental break, adds a chorus, and ends in a flood of tremolo at the peak.[^5] It is a song that puts a screaming vocal on post-rock's gradual build. "Water From The Same Source," a reworking of a Rachel's original, brings in a low geomungo late in the song and gives the record a texture hard to find elsewhere on it.[^5] *Day Off* (2014) is a record about death built from songs numbered by day, and "Day 4 - Invitation Of The Wind" keeps its mood for about five minutes with only guitar, effects, drum beat and strings, without any screamo or post-rock eruption.[^5] The author sees the resemblance to Envy gradually falling away on this record, together with "Day 6 - Return To Universe," which gives still more space to effects.[^5]
@@ -1161,16 +1161,16 @@ Loro's differs from the two earlier acts less in construction than in instrument
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/BsSHsFFje_0" title="Loro's Babel Munhwa Concert Nanjang" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/Yfj8dftWNDA" title="Loro's Pax Space Gonggam" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 20</b> Loro's, "Babel." Munhwa Concert Nanjang performance, on the channel Real Music리얼 뮤직. https://www.youtube.com/watch?v=BsSHsFFje_0</figcaption>
+<figcaption><b>Video 20</b> Loro's, "Pax" (*Pax*, 2008). EBS Space Gonggam broadcast, uploaded on the channel of the user ComeAndHaveACoffee. https://www.youtube.com/watch?v=Yfj8dftWNDA</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/Yfj8dftWNDA" title="Loro's Pax Space Gonggam" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/BsSHsFFje_0" title="Loro's Babel Munhwa Concert Nanjang" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 21</b> Loro's, "Pax" (*Pax*, 2008). EBS Space Gonggam broadcast, uploaded on the channel of the user ComeAndHaveACoffee. https://www.youtube.com/watch?v=Yfj8dftWNDA</figcaption>
+<figcaption><b>Video 21</b> Loro's, "Babel." Munhwa Concert Nanjang performance, on the channel Real Music리얼 뮤직. https://www.youtube.com/watch?v=BsSHsFFje_0</figcaption>
 </figure>
 
 Apollo 18 builds by changing genre from song to song within one record. The 2009 debut EP *The Red Album* opens with thunder and places "Warm," which builds lyrically for nearly nine minutes, before "End," which races for just over two minutes with shouted vocals. The author reads these two songs as foreshadowing the band's two faces.[^11] The full-length *The Blue Album*, which begins with the sound of waves, joins its songs organically for 43 minutes, moves among hardcore, screamo and psychedelic jam, raises its post-rock side sharply at "Orbis" in the middle, and returns to the earlier styles so that the three tendencies mix.[^11] *The Violet Album* (2010) brings in math rock that chops the beat finely, but with only four real songs it ends rather thinly, which the author finds disappointing.[^11] The band's construction lies in designing the arrangement of genres across a record instead of building one song for a long time, and it did with hardcore and psychedelia what Bulssajo did with sampling.
@@ -1359,46 +1359,46 @@ Na writes that with the start of the 2010s new post-rock bands increased so fast
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/v8mkBcDGm4I" title="The Hitchhiker Burial of William Blake" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/88RrcdfIoq4" title="Ninaian For A Little Cruise" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 33</b> The Hitchhiker, "The Giant The Giant Part 3. -- Burial of William Blake." Video on the channel KGMUSIC. https://www.youtube.com/watch?v=v8mkBcDGm4I</figcaption>
-</figure>
-
-<figure class="video">
-<div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/m1KGQAyNCEQ" title="Swimmingdoll 8" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-</div>
-<figcaption><b>Video 34</b> Swimmingdoll, "8." Performance video on the channel of the user 황금선. https://www.youtube.com/watch?v=m1KGQAyNCEQ</figcaption>
+<figcaption><b>Video 33</b> Ninaian, *For A Little Cruise* (2010), full album. Video on the channel of the user pulisaurus. https://www.youtube.com/watch?v=88RrcdfIoq4</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/xaShmQSiwV8" title="Kumca Soshil EP" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 35</b> Kumca (Dream, Bring a Camera), *Soshil* EP (2011), full album. Video on the channel of the user monoplaza. https://www.youtube.com/watch?v=xaShmQSiwV8</figcaption>
+<figcaption><b>Video 34</b> Kumca (Dream, Bring a Camera), *Soshil* EP (2011), full album. Video on the channel of the user monoplaza. https://www.youtube.com/watch?v=xaShmQSiwV8</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/88RrcdfIoq4" title="Ninaian For A Little Cruise" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/m1KGQAyNCEQ" title="Swimmingdoll 8" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 36</b> Ninaian, *For A Little Cruise* (2010), full album. Video on the channel of the user pulisaurus. https://www.youtube.com/watch?v=88RrcdfIoq4</figcaption>
+<figcaption><b>Video 35</b> Swimmingdoll, "8." Performance video on the channel of the user 황금선. https://www.youtube.com/watch?v=m1KGQAyNCEQ</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/v8mkBcDGm4I" title="The Hitchhiker Burial of William Blake" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 36</b> The Hitchhiker, "The Giant The Giant Part 3. -- Burial of William Blake." Video on the channel KGMUSIC. https://www.youtube.com/watch?v=v8mkBcDGm4I</figcaption>
 </figure>
 
 Separately, the series puts Glittering Blackness, Pole (GBF) at the front of 2010s Korean post-rock. Both the 2010 EP and the 2014 full-length are titled *Untitled*, and the judgment is that it is orthodox post-rock that continues the Underwear Band–Bulssajo–Frenzy line.[^14] No Respect for Beauty debuted in 2010 and released the first full-length *Why Perish* in 2012.[^12] In 2014 and 2015, Romantica (*Revenge*), Ruach (*Escape From Reality*), Ironic Hue (*For Melting Steel*), Haeo (*Structure*), Summer Never Comes (*Black Out*), Isahi (*Thanatos*), Pope X Pope and Hail (*Worldview*) released records, and the author names the years around 2006, 2009 and 2014 as the three times Korean post-rock moved forward.[^13]
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/CPSPi7o5ojc" title="Summer Never Comes Dance Of Death" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/PnGcDDub5wE" title="Romantiqua The Hunter" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 37</b> Summer Never Comes, "Dance Of Death" (release show for *Black Out*, 23 May 2015). Video on the channel of the user 옆집의데이빗. https://www.youtube.com/watch?v=CPSPi7o5ojc</figcaption>
+<figcaption><b>Video 37</b> Romantica, "The Hunter" (release show for *Revenge*). Video on the channel of the user 옆집의데이빗. https://www.youtube.com/watch?v=PnGcDDub5wE</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/r3q8xJTj2_g" title="Onstage 329 HEO This obsession" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/wHtCrCxRqjk" title="Rukh Thistle" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 38</b> HEO, "This obsession." Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=r3q8xJTj2_g</figcaption>
+<figcaption><b>Video 38</b> Rukh, "Thistle" (release show for *Escape From Reality*). Video on the channel of the user 옆집의데이빗. https://www.youtube.com/watch?v=wHtCrCxRqjk</figcaption>
 </figure>
 
 <figure class="video">
@@ -1410,16 +1410,16 @@ Separately, the series puts Glittering Blackness, Pole (GBF) at the front of 201
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/wHtCrCxRqjk" title="Rukh Thistle" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/r3q8xJTj2_g" title="Onstage 329 HEO This obsession" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 40</b> Rukh, "Thistle" (release show for *Escape From Reality*). Video on the channel of the user 옆집의데이빗. https://www.youtube.com/watch?v=wHtCrCxRqjk</figcaption>
+<figcaption><b>Video 40</b> HEO, "This obsession." Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=r3q8xJTj2_g</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
-<iframe src="https://www.youtube-nocookie.com/embed/PnGcDDub5wE" title="Romantiqua The Hunter" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/CPSPi7o5ojc" title="Summer Never Comes Dance Of Death" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 41</b> Romantica, "The Hunter" (release show for *Revenge*). Video on the channel of the user 옆집의데이빗. https://www.youtube.com/watch?v=PnGcDDub5wE</figcaption>
+<figcaption><b>Video 41</b> Summer Never Comes, "Dance Of Death" (release show for *Black Out*, 23 May 2015). Video on the channel of the user 옆집의데이빗. https://www.youtube.com/watch?v=CPSPi7o5ojc</figcaption>
 </figure>
 
 Within this flow Hail released the first full-length *Worldview* in 2015, and part fifteen discusses it.[^13] Hail appeared in "Night Cruising" vol. 4, held by Kuchu-Camp in January 2016.[^18] Kuchu-Camp is the fan group of Fishmans, the subject of "Fishmans and Polaris at the Edge of Shibuya-kei" in Issue 1, so a single space becomes a case of gathering listeners of different genres.
