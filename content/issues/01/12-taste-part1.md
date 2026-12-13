@@ -1,6 +1,6 @@
 ---
 title_en: "A Person Explained by What They Like"
-title_ko: "취향은 어떻게 만들어지고, 나를 어떻게 드러내나"
+title_ko: "취향은 어떻게 만들어지고, 나를 어떻게 수식하나"
 series_ko: "취향에 관한 소고"
 series_en: "On Taste"
 series_no: 1
