@@ -14,7 +14,7 @@ category_ko: 여는 글
 category_en: Opening
 order: 0
 author: @yhk
-summary_ko: 2026년 7월 1일 전라남도와 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 사라진 뒤 그 이름으로 해 온 일의 기록을 어디에 남길지를 묻습니다.\n3호 이름 '장례식; 전략적 시대유감'이 무엇을 가리키는지, 2호에서 이어진 흐름과 함께 설명합니다.
+summary_ko: 2026년 7월 1일 전라남도와 광주광역시라는 이름이 법에서 사라졌습니다. 이름이 없어져도 그 이름으로 해 온 일은 계속되므로, 편집부는 그 기록을 어디에 어떻게 남길지를 3호의 물음으로 삼았습니다.\n문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관이 맡을 일을 이 물음 아래에서 읽자고 제안합니다.
 summary_en: An opening letter on what the names Funeral and Strategic Regret of the Era refer to, written after Gwangju Metropolitan City disappeared from law on 1 July 2026.
 tags: 장례식 / funeral / 葬式 / funérailles / 시대유감 / regret of the era / 時代遺憾 / regret de l'époque / 행정통합 / administrative merger / 行政統合 / fusion administrative
 date: 2026-12-02

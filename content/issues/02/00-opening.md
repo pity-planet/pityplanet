@@ -14,7 +14,7 @@ category_ko: 여는 글
 category_en: Opening
 order: 0
 author: @yhk
-summary_ko: 서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아온다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않는다. 2호는 이 점을 출발점으로 서비스가 사라질 때 기록과 관계가 어디로 가는지를 묻습니다.\n2호 이름을 '디지털 아카이브 이삿짐'으로 정한 까닭과, 1호의 알고리즘 이야기가 2호의 유통과 보관 문제로 이어진 흐름을 안내합니다.
+summary_ko: 서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아옵니다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않습니다.\n그래서 편집부는 기록을 누가 어디에 어떻게 보관해야 하는지를 2호의 물음으로 삼았습니다. 온스테이지 같은 서비스가 닫힌 뒤의 인디 공연 유통, 공연장과 시장의 기록, 사라지는 웹 페이지를 이 물음으로 이어 읽자고 제안합니다.
 summary_en: An opening letter on why Issue 2 is named for moving boxes: the export file is all a closing service leaves behind, and neighbors do not move with the belongings.
 tags: 이삿짐 / moving boxes / 引越し / déménagement / 아카이브 / archive / アーカイブ / archives / 사라지는 웹 / vanishing web / 消えるウェブ / web disparu
 date: 2026-12-01
