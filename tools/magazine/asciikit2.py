@@ -740,6 +740,25 @@ def fraction():
     return cv.pre('frc')
 
 
+# ------------------------------------------------------------------ 48 internet culture
+def addressbar():
+    cv = Cv(58, 15)
+    cv.box(0, 0, 56, 13)
+    cv.put(3, 1, '<  >  jeonnam-gwangju.go.kr', HI)
+    for c in range(1, 55): cv.put(c, 2, '-')
+    cands = ['jeonnamgwangju.go.kr', 'jeonnam-gwangju.go.kr', 'jngj.go.kr', 'jn-gj.go.kr',
+             'jg.go.kr', 'jgunion.go.kr', 'jgcity.go.kr']
+    for i, a in enumerate(cands):
+        y = 3 + i
+        hi = (i == 1)
+        cv.put(3, y, '>' if hi else ' ', HI if hi else '')
+        cv.put(5, y, a, HI if hi else '')
+    cv.put(34, 4, '2026.7.1 임시 누리집', HI)
+    cv.put(3, 11, '후보 일곱 개, 설문 4.9~4.30')
+    cv.put(2, 14, '약칭은 광주특별시, 주소에는 두 이름이 모두 있다')
+    return cv.pre('adr')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
@@ -752,11 +771,14 @@ FUNCS = {
     'archetypes-zeitgeist-ai': ruler245, 'gwangju-names': signboard,
     'grammar-ai-creation': tiles, 'grammar-ai-creation-2': filmstrip, 'grammar-ai-creation-3': drift, 'keywords-meritocracy': balance,
     'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
+    'internet-culture-jeonnam-gwangju': addressbar,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
 
 
 CAP = {
+    'internet-culture-jeonnam-gwangju': ('Drawing: a browser address bar and the seven candidate addresses for the integrated city website, polled from 9 to 30 April 2026. The second, the one with both names, is the temporary address that opened on 1 July.',
+                                         '그림: 브라우저 주소창과 통합특별시 누리집 주소 후보 일곱 개. 2026년 4월 9~30일에 설문으로 물었고, 두 이름이 모두 들어간 둘째 주소가 7월 1일 문을 연 임시 누리집이다.'),
     'digital-transition': ('Drawing: the portrait that sold at Christie\'s in 2018 for 432,500 dollars, against an estimate of 7,000 to 10,000, redrawn as a blur of ten tones in a frame.',
                            '그림: 2018년 크리스티에서 추정가 7,000~10,000달러를 넘겨 432,500달러에 팔린 초상화를 열 단계의 농도로 흐리게 다시 그렸다.'),
     'taste-part1': ('Drawing: an ID card with the name blacked out. What is left to read is what the person likes: the four chips are the subjects of chapters II to V.',
