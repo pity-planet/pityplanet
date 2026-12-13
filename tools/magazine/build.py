@@ -592,16 +592,6 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"><link rel="stylesheet" href="{B}mag/grid.css"><link rel="stylesheet" href="{B}mag/responsive.css"><link rel="stylesheet" href="{B}mag/cards.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
 
 
-AUTOSCROLL = """(function(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var on=false,acc=0,last=0,SPEED=22,idle=null;
-function stop(){on=false;clearTimeout(idle)}
-function tick(t){if(!on)return;if(!last)last=t;var dt=(t-last)/1000;last=t;acc+=SPEED*dt;var n=Math.floor(acc);if(n>=1){acc-=n;var y=window.scrollY;window.scrollBy({top:n,left:0,behavior:'instant'});if(window.scrollY===y&&y>0&&window.innerHeight+y>=document.documentElement.scrollHeight-2){stop();return}}requestAnimationFrame(tick)}
-function start(){if(on||document.hidden)return;on=true;last=0;acc=0;requestAnimationFrame(tick)}
-['wheel','touchstart','mousedown','keydown'].forEach(function(e){addEventListener(e,stop,{passive:true})});
-document.addEventListener('visibilitychange',function(){if(document.hidden)stop()});
-idle=setTimeout(start,4000)})();"""
-
-
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
@@ -628,8 +618,8 @@ def ticker_html(issues):
 
 
 def foot(B):
-    return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
-<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
+    return f'''<footer class="fb"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
+<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
@@ -751,17 +741,58 @@ def past_issues(old, B):
 
 
 def home_issues(issues, B):
-    out = []
-    for it in sorted(issues, key=lambda i: int(i['num'])):
+    its = sorted(issues, key=lambda i: int(i['num']))
+    slides = []
+    for it in its:
         fm = it['fm']; base = f'{B}issues/{it["num"]}/'
         de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-        out.append(f'''<div class="hissue" id="issue-{it['num']}"><section class="cover2"><div class="in">{cover_card(B, it, base)}
+        slides.append(f'''<div class="bn-slide" role="group" aria-roledescription="slide" aria-label="{int(it['num'])} / {len(its)}"><section class="cover2"><div class="in">{cover_card(B, it, base)}
 <div class="cvr-text"><div class="meta"><span class="chip">{bi('Issue', '호')} {int(it['num']):02d}</span><span class="chip">{bi(esc(de), esc(dk))}</span></div>
 <h2 class="hdf">{ihd(fm)}</h2>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
-<a class="btn" href="{base}">{bi('Read the issue', '이 호 읽기')} →</a></div></div></section>
-<section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이 호의 글')}</div>{rows(it, base)}</div></section></div>''')
-    return ''.join(out)
+<a class="btn" href="{base}">{bi('Read the issue', '이 호 읽기')} \u2192</a></div></div></section></div>''')
+    dots = ''.join(f'<button type="button" class="bn-dot" aria-label="{int(i["num"])}호 / Issue {int(i["num"])}"></button>' for i in its)
+    banner = f'''<section class="banner" aria-roledescription="carousel" aria-label="Issues / 호"><div class="bn-track" tabindex="0">{''.join(slides)}</div>
+<div class="bn-ctl in"><button type="button" class="bn-prev" aria-label="Previous / 이전">\u2190</button><div class="bn-dots">{dots}</div><button type="button" class="bn-next" aria-label="Next / 다음">\u2192</button></div></section>'''
+    # finder: filter by issue and category, cards with title, category, author, one-line summary
+    cats = [c for c in CATS if any((cat_of(a['fm']) or {}).get('slug') == c['slug'] for it in its for a in it['arts'])]
+    itabs = f'<button type="button" class="fb on" data-k="i" data-v="" aria-pressed="true">{bi("All issues", "전체 호")}</button>' + ''.join(f'<button type="button" class="fb" data-k="i" data-v="{it["num"]}" aria-pressed="false">{bi("No." + str(int(it["num"])), str(int(it["num"])) + "호")}</button>' for it in its)
+    ctabs = f'<button type="button" class="fb on" data-k="c" data-v="" aria-pressed="true">{bi("All categories", "전체 분류")}</button>' + ''.join(f'<button type="button" class="fb" data-k="c" data-v="{c["slug"]}" aria-pressed="false">{cat_label(c)}</button>' for c in cats)
+    cards = []
+    for it in its:
+        for a in it['arts']:
+            fm = a['fm']; c = cat_of(fm)
+            one_ko = g(fm, 'dek', 'ko') or (sum_paras(fm.get('summary_ko', '')) or [''])[0]
+            one_en = g(fm, 'dek', 'en') or (sum_paras(fm.get('summary_en', '')) or [''])[0]
+            au = fm.get('author', '').strip() or '에디터 @yhk'
+            cards.append(f'''<li class="fc" data-i="{it['num']}" data-c="{c['slug'] if c else ''}"><a href="{B}issues/{it['num']}/{a['slug']}/"><span class="fc-top"><span class="fc-no">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span>{('<span class="fc-cat">' + cat_label(c) + '</span>') if c else ''}</span>
+<strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></a></li>''')
+    finder = f'''<section class="sec finder" aria-labelledby="fd-h"><div class="in"><div class="kick" id="fd-h">{bi('Find a piece', '글 찾기')}</div>
+<div class="fts" role="group" aria-label="Issue / 호">{itabs}</div><div class="fts" role="group" aria-label="Category / 분류">{ctabs}</div>
+<p class="fd-n" aria-live="polite"></p><ul class="fcs">{''.join(cards)}</ul></div></section>'''
+    return banner + finder
+
+HOMEJS = """(function(){
+var tr=document.querySelector('.bn-track');if(tr){var sl=tr.children,n=sl.length,dots=document.querySelectorAll('.bn-dot'),cur=0,timer=null,paused=false;
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(i,smooth){cur=(i+n)%n;tr.scrollTo({left:sl[cur].offsetLeft-tr.offsetLeft,behavior:(smooth&&!rm)?'smooth':'auto'});mark()}
+function mark(){dots.forEach(function(d,k){d.setAttribute('aria-current',k===cur?'true':'false')})}
+function idx(){var w=tr.clientWidth||1;return Math.round(tr.scrollLeft/w)}
+tr.addEventListener('scroll',function(){var k=idx();if(k!==cur&&k>=0&&k<n){cur=k;mark()}},{passive:true});
+document.querySelector('.bn-prev').addEventListener('click',function(){go(cur-1,true)});
+document.querySelector('.bn-next').addEventListener('click',function(){go(cur+1,true)});
+dots.forEach(function(d,k){d.addEventListener('click',function(){go(k,true)})});
+function play(){if(rm||timer)return;timer=setInterval(function(){if(!paused&&!document.hidden)go(cur+1,true)},6000)}
+function hold(){paused=true}function rel(){paused=false}
+var bn=document.querySelector('.banner');['mouseenter','focusin','touchstart','pointerdown'].forEach(function(e){bn.addEventListener(e,hold,{passive:true})});
+['mouseleave','focusout'].forEach(function(e){bn.addEventListener(e,rel)});
+tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur+1,true)}if(e.key==='ArrowLeft'){go(cur-1,true)}});
+mark();play()}
+var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc')),note=document.querySelector('.fd-n');
+function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok)v++});
+if(note)note.textContent=v+' / '+cards.length}
+document.querySelectorAll('.fb').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
+apply()})();"""
 
 
 def page_home(issues, B=''):
@@ -781,7 +812,7 @@ def page_home(issues, B=''):
     tick = [('.webwobble', '.webwobble'), (issue_name(fm, 'en'), issue_name(fm, 'ko'))] + [(art_title(a, 'en'), art_title(a, 'ko')) for a in iss['arts']]
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
     alltags = fm.get('tags') or ' / '.join(a['fm'].get('tags', '') for a in iss['arts'] if a['fm'].get('tags'))
-    body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}{home_issues(issues, B)}<script src="{B}mag/autoscroll.js" defer></script></main>{foot(B)}'''
+    body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}{home_issues(issues, B)}<script src="{B}mag/home.js" defer></script></main>{foot(B)}'''
     return fix(h + body, B)
 
 
@@ -1124,7 +1155,7 @@ def main():
     write('mag/grid.css', open(os.path.join(HERE, 'grid.css'), encoding='utf-8').read())
     write('mag/responsive.css', open(os.path.join(HERE, 'responsive.css'), encoding='utf-8').read())
     write('mag/random.js', 'var A=' + json.dumps([f"issues/{i['num']}/{a['slug']}/" for i in issues for a in i['arts']]) + ';document.addEventListener("DOMContentLoaded",function(){var r=document.getElementById("rnd");if(!r)return;var b=r.getAttribute("href").replace(/issues\\/all\\/$/,"");r.addEventListener("click",function(e){e.preventDefault();var c=location.pathname,p,t=0;do{p=A[Math.floor(Math.random()*A.length)];t++}while(t<5&&c.indexOf(p)>=0);location.href=b+p})});')
-    write('mag/autoscroll.js', AUTOSCROLL)
+    write('mag/home.js', HOMEJS)
     write('mag/ticker.css', open(os.path.join(HERE, 'ticker.css'), encoding='utf-8').read())
     write('mag/logo.css', open(os.path.join(HERE, 'logo.css'), encoding='utf-8').read())
     write('mag/webgen.css', open(os.path.join(HERE, 'webgen.css'), encoding='utf-8').read())

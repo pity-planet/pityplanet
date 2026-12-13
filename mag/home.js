@@ -1,0 +1,21 @@
+(function(){
+var tr=document.querySelector('.bn-track');if(tr){var sl=tr.children,n=sl.length,dots=document.querySelectorAll('.bn-dot'),cur=0,timer=null,paused=false;
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(i,smooth){cur=(i+n)%n;tr.scrollTo({left:sl[cur].offsetLeft-tr.offsetLeft,behavior:(smooth&&!rm)?'smooth':'auto'});mark()}
+function mark(){dots.forEach(function(d,k){d.setAttribute('aria-current',k===cur?'true':'false')})}
+function idx(){var w=tr.clientWidth||1;return Math.round(tr.scrollLeft/w)}
+tr.addEventListener('scroll',function(){var k=idx();if(k!==cur&&k>=0&&k<n){cur=k;mark()}},{passive:true});
+document.querySelector('.bn-prev').addEventListener('click',function(){go(cur-1,true)});
+document.querySelector('.bn-next').addEventListener('click',function(){go(cur+1,true)});
+dots.forEach(function(d,k){d.addEventListener('click',function(){go(k,true)})});
+function play(){if(rm||timer)return;timer=setInterval(function(){if(!paused&&!document.hidden)go(cur+1,true)},6000)}
+function hold(){paused=true}function rel(){paused=false}
+var bn=document.querySelector('.banner');['mouseenter','focusin','touchstart','pointerdown'].forEach(function(e){bn.addEventListener(e,hold,{passive:true})});
+['mouseleave','focusout'].forEach(function(e){bn.addEventListener(e,rel)});
+tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur+1,true)}if(e.key==='ArrowLeft'){go(cur-1,true)}});
+mark();play()}
+var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc')),note=document.querySelector('.fd-n');
+function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok)v++});
+if(note)note.textContent=v+' / '+cards.length}
+document.querySelectorAll('.fb').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
+apply()})();
