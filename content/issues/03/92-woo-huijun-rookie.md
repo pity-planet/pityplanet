@@ -20,7 +20,6 @@ summary_en: Woo Huijun became Rookie of the Year ten months after her debut albu
 tags: 우희준 / Woo Huijun / ウ・ヒジュン / Woo Huijun / 올해의 신인 / Rookie of the Year / 新人賞 / Révélation de l'année / 한국대중음악상 / Korean Music Awards / 韓国大衆音楽賞 / Korean Music Awards / 얼터너티브 록 / alternative rock / オルタナティブ・ロック / rock alternatif / 싱어송라이터 / singer-songwriter / シンガーソングライター / auteur-compositeur-interprète / 베이스 / bass guitar / ベース / basse / 선모 / Sunmo / ソンモ / Sunmo
 video_urls: https://www.youtube.com/watch?v=t3Z-qpowYoA, https://www.youtube.com/watch?v=I5y_6Y6FNmQ, https://www.youtube.com/watch?v=xOzpJZJtqxU, https://www.youtube.com/watch?v=E_qXj2oZwHs, https://www.youtube.com/watch?v=s-hwRgu30Ds, https://www.youtube.com/watch?v=tj_fkTlJx3g, https://www.youtube.com/watch?v=uDDAvYBkT6s
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 우희준, 한국대중음악상, 올해의 신인, 얼터너티브 록, 넓은 집, 선모, 영향 관계</p>
