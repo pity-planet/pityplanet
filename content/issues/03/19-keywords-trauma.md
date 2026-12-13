@@ -545,24 +545,24 @@ date: 2026-12-12
 ## 참고문헌
 
 1. 「“자다 깨서 뉴스 본다” 계엄 트라우마…길어지면 상담 필요」(리얼미터·에너지경제신문 조사, 2024.12.11, 만 18세 이상 507명 보도). 뉴시스(파이낸셜뉴스 게재). 2024.12.14. https://www.fnnews.com/news/202412140800577155
-2. Myers, Charles S. “A Contribution to the Study of Shell Shock.” 『The Lancet』 185(4772). 1915. pp. 316–320.
+2. Myers, Charles S. “A Contribution to the Study of Shell Shock.” 『The Lancet』 185(4772). 1915. pp. 316–320. https://doi.org/10.1016/S0140-6736(00)52916-X
 3. Young, Allan. 『The Harmony of Illusions: Inventing Post-Traumatic Stress Disorder』. Princeton: Princeton University Press. 1995.
 4. Fassin, Didier, and Richard Rechtman. 『The Empire of Trauma: An Inquiry into the Condition of Victimhood』. Princeton: Princeton University Press. 2009.
 5. American Psychiatric Association. 『Diagnostic and Statistical Manual of Mental Disorders』 3rd ed. 1980; 4th ed. 1994; 5th ed. 2013. Washington, DC: American Psychiatric Association.
 6. World Health Organization. 『International Classification of Diseases, 11th Revision (ICD-11)』. Geneva: World Health Organization. 2019. (2022 시행)
-7. McNally, Richard J. “Progress and Controversy in the Study of Posttraumatic Stress Disorder.” 『Annual Review of Psychology』 54. 2003. pp. 229–252.
-8. Brewin, Chris R., Ruth A. Lanius, Andrei Novac, Ulrich Schnyder, and Sandro Galea. “Reformulating PTSD for DSM-V: Life after Criterion A.” 『Journal of Traumatic Stress』 22(5). 2009. pp. 366–373.
+7. McNally, Richard J. “Progress and Controversy in the Study of Posttraumatic Stress Disorder.” 『Annual Review of Psychology』 54. 2003. pp. 229–252. https://doi.org/10.1146/annurev.psych.54.101601.145112
+8. Brewin, Chris R., Ruth A. Lanius, Andrei Novac, Ulrich Schnyder, and Sandro Galea. “Reformulating PTSD for DSM-V: Life after Criterion A.” 『Journal of Traumatic Stress』 22(5). 2009. pp. 366–373. https://doi.org/10.1002/jts.20443
 9. Herman, Judith Lewis. 『Trauma and Recovery』. New York: Basic Books. 1992.
 10. Caruth, Cathy. 『Unclaimed Experience: Trauma, Narrative, and History』. Baltimore: Johns Hopkins University Press. 1996.
-11. Haslam, Nick. “Concept Creep: Psychology’s Expanding Concepts of Harm and Pathology.” 『Psychological Inquiry』 27(1). 2016. pp. 1–17.
+11. Haslam, Nick. “Concept Creep: Psychology’s Expanding Concepts of Harm and Pathology.” 『Psychological Inquiry』 27(1). 2016. pp. 1–17. https://doi.org/10.1080/1047840X.2016.1082418
 12. Hacking, Ian. “The Looping Effects of Human Kinds.” In 『Causal Cognition: A Multidisciplinary Debate』, edited by Dan Sperber, David Premack, and Ann James Premack. Oxford: Clarendon Press. 1995. pp. 351–394.
 13. Lazarus, Richard S., and Susan Folkman. 『Stress, Appraisal, and Coping』. New York: Springer. 1984.
-14. Bonanno, George A. “Loss, Trauma, and Human Resilience: Have We Underestimated the Human Capacity to Thrive after Extremely Aversive Events?” 『American Psychologist』 59(1). 2004. pp. 20–28.
-15. Ehlers, Anke, and David M. Clark. “A Cognitive Model of Posttraumatic Stress Disorder.” 『Behaviour Research and Therapy』 38(4). 2000. pp. 319–345.
-16. Brewin, Chris R., Bernice Andrews, and John D. Valentine. “Meta-Analysis of Risk Factors for Posttraumatic Stress Disorder in Trauma-Exposed Adults.” 『Journal of Consulting and Clinical Psychology』 68(5). 2000. pp. 748–766.
-17. Holman, E. Alison, Dana Rose Garfin, and Roxane Cohen Silver. “Media’s Role in Broadcasting Acute Stress Following the Boston Marathon Bombings.” 『Proceedings of the National Academy of Sciences』 111(1). 2014. pp. 93–98.
+14. Bonanno, George A. “Loss, Trauma, and Human Resilience: Have We Underestimated the Human Capacity to Thrive after Extremely Aversive Events?” 『American Psychologist』 59(1). 2004. pp. 20–28. https://doi.org/10.1037/0003-066X.59.1.20
+15. Ehlers, Anke, and David M. Clark. “A Cognitive Model of Posttraumatic Stress Disorder.” 『Behaviour Research and Therapy』 38(4). 2000. pp. 319–345. https://doi.org/10.1016/S0005-7967(99)00123-0
+16. Brewin, Chris R., Bernice Andrews, and John D. Valentine. “Meta-Analysis of Risk Factors for Posttraumatic Stress Disorder in Trauma-Exposed Adults.” 『Journal of Consulting and Clinical Psychology』 68(5). 2000. pp. 748–766. https://doi.org/10.1037/0022-006X.68.5.748
+17. Holman, E. Alison, Dana Rose Garfin, and Roxane Cohen Silver. “Media’s Role in Broadcasting Acute Stress Following the Boston Marathon Bombings.” 『Proceedings of the National Academy of Sciences』 111(1). 2014. pp. 93–98. https://doi.org/10.1073/pnas.1316265110
 18. van der Kolk, Bessel. 『The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma』. New York: Viking. 2014. 한국어판 『몸은 기억한다』. 제효영 옮김. 을유문화사. 2016.
-19. Rose, Suzanna, Jonathan Bisson, Rachel Churchill, and Simon Wessely. “Psychological Debriefing for Preventing Post Traumatic Stress Disorder (PTSD).” 『Cochrane Database of Systematic Reviews』 2002(2): CD000560.
+19. Rose, Suzanna, Jonathan Bisson, Rachel Churchill, and Simon Wessely. “Psychological Debriefing for Preventing Post Traumatic Stress Disorder (PTSD).” 『Cochrane Database of Systematic Reviews』 2002(2): CD000560. https://doi.org/10.1002/14651858.CD000560
 20. 「이태원 참사 트라우마 겪는 학생들…“SNS부터 멈춰라”」(보건복지부 통합심리지원단 보도). 뉴시스. 2022.11.3. https://www.newsis.com/view/NISX20221102_0002071572
 21. Son, Gaeun, Jihee Jang, Euntaek Hong, Subin Park, Yun-Kyeung Choi, and Kee-Hong Choi. “The Age of Trauma: The Prevalence and Psychological Impact of Potentially Traumatic Exposures in South Korea.” 『Frontiers in Psychiatry』 16. 2025. doi:10.3389/fpsyt.2025.1558085
 22. Illouz, Eva. 『Saving the Modern Soul: Therapy, Emotions, and the Culture of Self-Help』. Berkeley: University of California Press. 2008.
