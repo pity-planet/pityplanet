@@ -126,8 +126,8 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 03,talk-talk-laughing-stock,distance-miking,Concept,about,0,1,0,0
 03,talk-talk-laughing-stock,dynamic-range,Concept,about,0,1,0,0
 03,talk-talk-laughing-stock,verve-records,Concept,about,0,1,0,0
-03,talk-talk-laughing-stock,bark-psychosis,Concept,mention,4,0,0,0
 03,talk-talk-laughing-stock,bass-guitar,Concept,mention,4,0,0,0
+03,talk-talk-laughing-stock,bark-psychosis,Concept,mention,3,0,0,0
 03,talk-talk-laughing-stock,paris,Place,mention,3,0,0,0
 03,bark-psychosis-hex,post-rock,Concept,about,20,1,1,0
 03,bark-psychosis-hex,talk-talk,Concept,about,16,1,0,0

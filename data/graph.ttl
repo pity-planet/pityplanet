@@ -416,9 +416,9 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
         schema:keywords "토크 토크", "포스트록", "마크 홀리스", "거리 마이킹", "즉흥 연주", "버브 레코드", "다이내믹 레인지", "Talk Talk", "post-rock", "Mark Hollis", "distance miking", "improvisation", "Verve Records", "dynamic range" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/improvisation/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mark-hollis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/distance-miking/#thing>, <https://pity-planet.github.io/pityplanet/concepts/dynamic-range/#thing>, <https://pity-planet.github.io/pityplanet/concepts/verve-records/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/paris/#thing> ;
-        schema:citation <https://consequence.net/2023/02/best-post-rock-albums/3/>, <https://en.wikipedia.org/wiki/Post-rock>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <https://en.wikipedia.org/wiki/Laughing_Stock>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://en.wikipedia.org/wiki/Talk_Talk>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <http://www.snowinberlin.com/laughingstock.html>, <https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/>, <https://thequietus.com/?p=6963>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://dr.loudness-war.info/album/view/220287>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://www.cdc.gov/niosh/noise/about/noise.html>, <https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports>, <https://pity-planet.github.io/pityplanet/data/#ref-e91f1666cb>, <https://en.wikipedia.org/wiki/Mark_Hollis> ;
-        schema:wordCount 3967 ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/paris/#thing> ;
+        schema:citation <https://consequence.net/2023/02/best-post-rock-albums/3/>, <https://loudersound.com/reviews/bark-psychosis-hex-album-review-1>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <https://en.wikipedia.org/wiki/Laughing_Stock>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://www.rte.ie/entertainment/2019/0225/1032812-talk-talk-front-man-mark-hollis-dies-aged-64>, <https://www.officialcharts.com/artist/19546/talk-talk/>, <http://www.snowinberlin.com/laughingstock.html>, <https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/>, <https://thequietus.com/?p=6963>, <http://www.snowinberlin.com/laughingstock.html>, <https://musicbrainz.org/release/72c7bf5a-1c5e-4356-ba86-b0b2ca31c4a0>, <https://www.officialcharts.com/songs/no-doubt-its-my-life/>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://dr.loudness-war.info/album/view/220287>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://www.cdc.gov/niosh/noise/about/noise.html>, <https://www.udiscovermusic.com/stories/brian-eno-music-for-airports-feature/>, <https://pity-planet.github.io/pityplanet/data/#ref-e91f1666cb> ;
+        schema:wordCount 4027 ;
         schema:timeRequired "PT27M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-talk-talk-laughing-stock.png" .
 
@@ -6118,11 +6118,12 @@
         schema:datePublished "2023" ;
         schema:description "Jonah Krueger, Abby Jones. 「10 Albums You Definitely Shouldn't Play at a Party」(영어). Consequence. 2023.2.9. https://consequence.net/2023/02/best-post-rock-albums/3/" .
 
-<https://en.wikipedia.org/wiki/Post-rock>
+<https://loudersound.com/reviews/bark-psychosis-hex-album-review-1>
     a schema:CreativeWork ;
-        schema:name "Post-rock" ;
-        schema:url "https://en.wikipedia.org/wiki/Post-rock" ;
-        schema:description "위키백과. 「Post-rock」(영어). https://en.wikipedia.org/wiki/Post-rock" .
+        schema:name "Bark Psychosis's Hex: \"The mark they left is indelible\"" ;
+        schema:url "https://loudersound.com/reviews/bark-psychosis-hex-album-review-1" ;
+        schema:datePublished "2017" ;
+        schema:description "Everett True. 「Bark Psychosis's Hex: \"The mark they left is indelible\"」(영어). Classic Rock(Louder 게재). 2017.10.9. https://loudersound.com/reviews/bark-psychosis-hex-album-review-1" .
 
 <https://en.wikipedia.org/wiki/Laughing_Stock>
     a schema:CreativeWork ;
@@ -6137,11 +6138,12 @@
         schema:datePublished "1991" ;
         schema:description "Ian Cranna. 「Cryptic」(영어, 앨범 평). Q. 1991.9. 전사본: http://www.snowinberlin.com/laughingstock.html" .
 
-<https://en.wikipedia.org/wiki/Talk_Talk>
+<https://www.rte.ie/entertainment/2019/0225/1032812-talk-talk-front-man-mark-hollis-dies-aged-64>
     a schema:CreativeWork ;
-        schema:name "Talk Talk" ;
-        schema:url "https://en.wikipedia.org/wiki/Talk_Talk" ;
-        schema:description "위키백과. 「Talk Talk」(영어). https://en.wikipedia.org/wiki/Talk_Talk" .
+        schema:name "Talk Talk front man Mark Hollis dies aged 64" ;
+        schema:url "https://www.rte.ie/entertainment/2019/0225/1032812-talk-talk-front-man-mark-hollis-dies-aged-64" ;
+        schema:datePublished "2019" ;
+        schema:description "RTÉ. 「Talk Talk front man Mark Hollis dies aged 64」(영어). 2019.2.25. https://www.rte.ie/entertainment/2019/0225/1032812-talk-talk-front-man-mark-hollis-dies-aged-64" .
 
 <https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/>
     a schema:CreativeWork ;
@@ -6157,6 +6159,20 @@
         schema:datePublished "2011" ;
         schema:description "Wyndham Wallace. 「After the Flood: Talk Talk's Laughing Stock」(영어). The Quietus. 2011.9.12 최초 게재(원제 「Laugh? I Nearly Died」), 이후 재게재. https://thequietus.com/?p=6963" .
 
+<https://musicbrainz.org/release/72c7bf5a-1c5e-4356-ba86-b0b2ca31c4a0>
+    a schema:CreativeWork ;
+        schema:name "Laughing Stock" ;
+        schema:url "https://musicbrainz.org/release/72c7bf5a-1c5e-4356-ba86-b0b2ca31c4a0" ;
+        schema:datePublished "1991" ;
+        schema:description "MusicBrainz. 「Laughing Stock」(1991년 CD 847 717-2) 외 각 앨범 초판 CD 항목(영어). 수록곡 길이, 제작자·엔지니어 크레디트. https://musicbrainz.org/release/72c7bf5a-1c5e-4356-ba86-b0b2ca31c4a0" .
+
+<https://www.officialcharts.com/songs/no-doubt-its-my-life/>
+    a schema:CreativeWork ;
+        schema:name "IT'S MY LIFE" ;
+        schema:url "https://www.officialcharts.com/songs/no-doubt-its-my-life/" ;
+        schema:datePublished "2003" ;
+        schema:description "Official Charts Company. 「IT'S MY LIFE」, No Doubt(영어). 영국 싱글 차트 최고 20위(2003.12). https://www.officialcharts.com/songs/no-doubt-its-my-life/" .
+
 <https://dr.loudness-war.info/album/view/220287>
     a schema:CreativeWork ;
         schema:name "Talk Talk – Laughing Stock" ;
@@ -6168,24 +6184,18 @@
         schema:url "https://www.cdc.gov/niosh/noise/about/noise.html" ;
         schema:description "미국 질병통제예방센터 국립산업안전보건연구원(NIOSH). 소음 안내 페이지(영어). https://www.cdc.gov/niosh/noise/about/noise.html" .
 
-<https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports>
+<https://www.udiscovermusic.com/stories/brian-eno-music-for-airports-feature/>
     a schema:CreativeWork ;
-        schema:name "Ambient 1: Music for Airports" ;
-        schema:url "https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports" ;
-        schema:datePublished "1978" ;
-        schema:description "Brian Eno. 『Ambient 1: Music for Airports』 해설(1978)(영어). 위키백과 「Ambient 1: Music for Airports」가 인용. https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports" .
+        schema:name "'Music For Airports': Brian Eno's Ambient Music Classic" ;
+        schema:url "https://www.udiscovermusic.com/stories/brian-eno-music-for-airports-feature/" ;
+        schema:datePublished "2026" ;
+        schema:description "Tim Peacock. 「'Music For Airports': Brian Eno's Ambient Music Classic」(영어). uDiscover Music. 2026.5.15. 앨범 해설의 문구를 인용. https://www.udiscovermusic.com/stories/brian-eno-music-for-airports-feature/" .
 
 <https://pity-planet.github.io/pityplanet/data/#ref-e91f1666cb>
     a schema:CreativeWork ;
         schema:name "Top 100 Albums of the 1990s" ;
         schema:datePublished "1990" ;
         schema:description "Pitchfork Staff. 「Top 100 Albums of the 1990s」(영어). Pitchfork. 2003.11.17." .
-
-<https://en.wikipedia.org/wiki/Mark_Hollis>
-    a schema:CreativeWork ;
-        schema:name "Mark Hollis" ;
-        schema:url "https://en.wikipedia.org/wiki/Mark_Hollis" ;
-        schema:description "위키백과. 「Mark Hollis」(영어). https://en.wikipedia.org/wiki/Mark_Hollis" .
 
 <https://musicbrainz.org/release/6c13438f-0179-3d15-b6c8-03da5231d3fa>
     a schema:CreativeWork ;
@@ -6341,6 +6351,12 @@
         schema:name "Post-Rock" ;
         schema:datePublished "2004" ;
         schema:description "Simon Reynolds. 「Post-Rock」. Christoph Cox·Daniel Warner 엮음, 『Audio Culture: Readings in Modern Music』(영어). Continuum, 2004, 358~364쪽." .
+
+<https://en.wikipedia.org/wiki/Post-rock>
+    a schema:CreativeWork ;
+        schema:name "Post-rock" ;
+        schema:url "https://en.wikipedia.org/wiki/Post-rock" ;
+        schema:description "「Post-rock」(영어). Wikipedia. 『Audio Culture』 수록 글의 궤적 문장은 원서를 대조하지 못해 이 항목이 옮긴 인용을 따랐다. https://en.wikipedia.org/wiki/Post-rock" .
 
 <https://www.officialcharts.com/albums/blur-parklife/>
     a schema:CreativeWork ;
