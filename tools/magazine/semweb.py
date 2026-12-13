@@ -4,7 +4,7 @@
 Reads
   content/semantic/entities.json   curated registry (id, type, ko/en/ja/fr labels, aliases, Wikidata QID)
   content/semantic/wikidata.json   Wikipedia titles and Wikidata descriptions of the QIDs used (cached, offline)
-  content/semantic/doi.json        Crossref records of the DOIs in the reference lists (cached, offline)
+  content/semantic/doi.json        DOI records (Crossref, DataCite, KISTI via doi.org) of the reference lists (cached, offline)
 and the articles themselves (tags, titles, summaries, body, reference lists).
 
 Nothing here changes an article. All sentences shown on concept pages are quoted from the articles.
@@ -599,14 +599,23 @@ def links_csv(M):
     return buf.getvalue()
 
 
+def doi_status(M, doi):
+    """Where the DOI record was found: crossref, datacite, kisti ... ; handle = exists at doi.org without metadata."""
+    if not doi: return ''
+    c = M.cr.get(doi)
+    if c is None: return 'unchecked'
+    if c.get('missing'): return 'missing'
+    return c.get('src', 'crossref')
+
+
 def citations_csv(M):
     plook = person_lookup(M)
     buf = io.StringIO(); w = csv.writer(buf, lineterminator='\n')
-    w.writerow(['id', 'doi', 'url', 'title', 'year', 'cited_by_articles', 'cited_in', 'crossref'])
+    w.writerow(['id', 'doi', 'url', 'title', 'year', 'cited_by_articles', 'cited_in', 'doi_record'])
     for r in M.refs.values():
         n = cite_node(M, r, plook)
         w.writerow([r['id'], r['doi'] or '', r['url'] or '', n.get('name', ''), n.get('datePublished', ''), len(r['arts']), ' '.join(r['arts']),
-                    ('found' if (M.cr.get(r['doi'] or '') and not M.cr[r['doi']].get('missing')) else ('missing' if r['doi'] and r['doi'] in M.cr else ('unchecked' if r['doi'] else '')))])
+                    doi_status(M, r['doi'])])
     return buf.getvalue()
 
 

@@ -235,17 +235,17 @@ def data_page(files):
     shared = sum(1 for r in M.refs.values() if len(r['arts']) > 1)
     rows = ''.join(f'<tr><td><a href="{P}data/{fn}">{fn}</a></td><td>{bi(en, ko)}</td><td class="sx-sz">{size // 1024} KB</td></tr>' for fn, en, ko, size in files)
     stats = [(bi('Articles', '글'), arts_n), (bi('Entries', '항목'), ents_n), (bi('Entries linked to Wikidata', '위키데이터와 이은 항목'), qid_n), (bi('Article–entry links', '글과 항목의 연결'), links_n),
-             (bi('Distinct references', '서로 다른 참고문헌'), refs_n), (bi('References with a DOI', 'DOI가 있는 참고문헌'), doi_n), (bi('DOIs found in Crossref or DataCite', 'Crossref·DataCite에서 확인한 DOI'), doi_ok), (bi('References cited by two or more articles', '둘 이상의 글이 인용한 참고문헌'), shared)]
+             (bi('Distinct references', '서로 다른 참고문헌'), refs_n), (bi('References with a DOI', 'DOI가 있는 참고문헌'), doi_n), (bi('DOIs confirmed at doi.org', 'doi.org에서 확인한 DOI'), doi_ok), (bi('References cited by two or more articles', '둘 이상의 글이 인용한 참고문헌'), shared)]
     sh = ''.join(f'<div><dt>{k}</dt><dd>{v:,}</dd></div>' for k, v in stats)
     ex = S.jdump({'@id': S.iri_article(M.arts[0]), '@type': 'ScholarlyArticle', 'about': ['…'], 'mentions': ['…'], 'citation': ['https://doi.org/…']}, 0)
     method_en = ['Entries come from three sources: the keyword lists of the articles, a list of people, organizations, works and places the editors keep, and Wikidata for identifiers.',
                  'A Wikidata identifier is attached only after the Wikipedia page or Wikidata item was read and judged to be the same thing. Entries without one have none.',
                  'An entry is linked to an article as "subject" when it is among the article\'s keywords, appears in the title, deck or summary, or occurs 12 times or more in the body; as "mentioned" when it occurs 3 to 11 times; as "in references" when it occurs only in the reference list.',
-                 'References that carry a DOI are described with the record in Crossref (or DataCite), so titles, authors and journals come from the publisher. The other references keep the text as written in the article.']
+                 'References that carry a DOI are described with the record of the agency that registered it (Crossref, DataCite, or KISTI for most journals indexed in KCI), so titles, authors and journals come from the publisher. The other references keep the text as written in the article.']
     method_ko = ['항목은 세 곳에서 모았다. 글의 주제어 목록, 편집진이 정리한 인물·기관·작품·장소 목록, 식별자를 달기 위한 위키데이터다.',
                  '위키데이터 식별자는 위키백과 문서나 위키데이터 항목을 읽고 같은 대상이라고 판단한 뒤에만 붙였다. 확인하지 못한 항목에는 식별자가 없다.',
                  '글의 주제어이거나 제목·부제·요약에 나오거나 본문에 12번 이상 나오면 그 글의 ‘주제’로, 3번에서 11번 나오면 ‘언급’으로, 참고문헌 목록에만 나오면 ‘참고문헌’으로 이었다.',
-                 'DOI가 있는 참고문헌은 Crossref(또는 DataCite)의 기록으로 서술했다. 제목, 저자, 학술지는 출판처가 등록한 값이다. DOI가 없는 참고문헌은 글에 적힌 문장을 그대로 두었다.']
+                 'DOI가 있는 참고문헌은 그 DOI를 등록한 기관(Crossref, DataCite, KCI 등재 학술지는 대부분 KISTI)의 기록으로 서술했다. 제목, 저자, 학술지는 출판처가 등록한 값이다. DOI가 없는 참고문헌은 글에 적힌 문장을 그대로 두었다.']
     mh = '<ol class="sx-me">' + ''.join(f'<li>{bi(esc(a), esc(b))}</li>' for a, b in zip(method_en, method_ko)) + '</ol>'
     voc = bi('Terms are from schema.org: Periodical, PublicationIssue, Article, ScholarlyArticle, CreativeWorkSeries, DefinedTerm, Person, Organization, Place, Event, MusicGroup. Links use about, mentions, citation, isPartOf, hasPart and sameAs. Every node has a stable address under this site, and an entry that has a Wikidata item lists it in sameAs.',
              '용어는 schema.org를 따른다. Periodical, PublicationIssue, Article, ScholarlyArticle, CreativeWorkSeries, DefinedTerm, Person, Organization, Place, Event, MusicGroup을 쓰고, 연결에는 about, mentions, citation, isPartOf, hasPart, sameAs를 쓴다. 모든 노드에 이 사이트 안의 고정 주소가 있고, 위키데이터 항목이 있는 항목은 sameAs에 적었다.')
