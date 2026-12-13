@@ -30,6 +30,7 @@ FORMS = {
     'short-form-meme-circulation': ['dot', 'columns', 'slope', 'dumbbell', 'squares', 'ring'],
     'platform-migration': ['slope', 'columns'],
     'mz-generation-jeonnam-gwangju': ['stack', 'dot', 'columns', 'columns', 'dot'],
+    'internet-culture-jeonnam-gwangju': ['treemap', 'waffle', 'dot', 'stack'],
 }
 REF = re.compile(r'평균|average|mean|overall|인구|population', re.I)  # rows drawn as a reference line, not a mark
 
@@ -703,3 +704,100 @@ def x_deezer(h, ko):
 
 
 EXTRA.update({'disappearing-web': x_tweets, 'new-wave-web': x_neocities, 'deezer-ai-label': x_deezer})
+
+
+def _renum(h, ko):
+    """Number figure captions in reading order after extra figures were put between the writer's own."""
+    lab = '그림' if ko else 'Figure'
+    n = [0]
+    def r(m):
+        n[0] += 1
+        return f'<figcaption><b>{lab}{m.group(1)}{n[0]}</b>'
+    return re.sub(r'<figcaption><b>(?:그림|Figure)(\s|\xa0|&nbsp;)\d+</b>', r, h)
+
+
+def x_ncj(h, ko):
+    """48: the year-on-year jump in the text (all posts 1,728 to 5,182, YouTube 34 to 217) on one index scale,
+    and the 2026 events of table 1 on one month axis. Values are the article's; multiples are 2025 over 2024."""
+    e = _after_para(h, '538%', '538')
+    if e > 0:
+        rows = [('전체 게시물' if ko else 'All posts', 1728, 5182), ('유튜브' if ko else 'YouTube', 34, 217)]
+        L, R, rh, top = 120, W - 96, 46, 22
+        mx = 7
+        x = lambda v: L + (R - L) * v / mx
+        b = []
+        for q in range(0, mx + 1):
+            b.append(f'<line x1="{x(q):.1f}" y1="{top - 6}" x2="{x(q):.1f}" y2="{top + rh * len(rows) - 8}" stroke="{K}" stroke-width="{.8 if q in (0, 1) else .3}"' + ('' if q in (0, 1) else ' stroke-dasharray="1 3"') + '/>')
+            b.append(tx(x(q), top - 10, f'×{q}' if q else '0', 9.5, 'middle'))
+        for k, (lab, a, c) in enumerate(rows):
+            y = top + rh * k
+            m = c / a
+            b.append(tx(L - 10, y + 17, lab, 11, 'end', 700))
+            b.append(f'<rect x="{x(0):.1f}" y="{y + 4}" width="{x(1) - x(0):.1f}" height="9" fill="url(#hxx48j)" stroke="{K}" stroke-width=".8"/>')
+            b.append(f'<rect x="{x(0):.1f}" y="{y + 16}" width="{x(m) - x(0):.1f}" height="12" fill="{O if k else K}"/>')
+            b.append(tx(x(m) + 6, y + 27, f'×{m:.1f}', 13, 'start', 700, O if k else K))
+            b.append(tx(x(m) + 50, y + 27, f'{a:,} → {c:,}', 10, 'start'))
+        lg = top + rh * len(rows)
+        b.append(f'<rect x="{L}" y="{lg}" width="14" height="8" fill="url(#hxx48j)" stroke="{K}" stroke-width=".8"/>')
+        b.append(tx(L + 20, lg + 8, '2024년 2~11월 = 1' if ko else 'Feb–Nov 2024 = 1', 10))
+        b.append(f'<rect x="{L + 150}" y="{lg}" width="14" height="8" fill="{K}"/>')
+        b.append(tx(L + 170, lg + 8, '2025년 2~11월' if ko else 'Feb–Nov 2025', 10))
+        H = lg + 16
+        cap = ('5·18 왜곡·폄훼 게시물의 전년 같은 기간 대비 배수, 2025년 2~11월' if ko else
+               'Posts distorting May 18, multiple of the same months a year before, Feb–Nov 2025')
+        src = ('자료: 5·18기념재단 온라인 모니터링 결과(본문 Ⅲ장 2절의 보도). 배수는 2024년 같은 기간 값을 1로 둔 필자 계산이다.' if ko else
+               'Source: May 18 Memorial Foundation online monitoring, as reported (chapter III.2). Multiples are calculated with the same months of 2024 as 1.')
+        h = h[:e] + _fig(0, cap, ''.join(b), H, 'x48j', cap, src, ko).replace('id="figx0"', 'id="figx48j"') + h[e:]
+    m = re.search(r'<p class="tcap" id="tab1">.*?</p>\s*(?:<div class="tw">)?<table>.*?</table>(?:</div>)?', h, re.S)
+    if m:
+        ev = []
+        for r in _cells(re.search(r'<table>.*?</table>', m.group(0), re.S).group(0))[1:]:
+            d = re.match(r'(\d{1,2})월 (\d{1,2})일', r[0]) if ko else None
+            if not d:
+                d = re.match(r'(\d{1,2})월 (\d{1,2})', r[0])
+            if d and len(r) > 2: ev.append((int(d.group(1)), int(d.group(2)), r[0], r[2]))
+        if len(ev) >= 5:
+            L, R, ax = 14, W - 14, 96
+            mon = lambda mo, dd: L + (R - L) * ((mo - 2) + (dd - 1) / 31) / 10.2
+            b = [f'<line x1="{L}" y1="{ax}" x2="{R}" y2="{ax}" stroke="{K}" stroke-width="1.2"/>']
+            for mo in range(2, 13):
+                xx = mon(mo, 1)
+                b.append(f'<line x1="{xx:.1f}" y1="{ax - 4}" x2="{xx:.1f}" y2="{ax + 4}" stroke="{K}" stroke-width=".8"/>')
+                if mo < 12: b.append(tx(mon(mo, 16), ax + 4 + 13 * 1, f'{mo}월' if ko else f'{mo}', 9.5, 'middle'))
+            lv_up = [ax - 24, ax - 48, ax - 72]
+            lv_dn = [ax + 40, ax + 62, ax + 84]
+            used = {}
+            maxy = ax + 40
+            for i, (mo, dd, dl, form) in enumerate(ev):
+                xx = mon(mo, dd)
+                wd = len(form) * 11 + 10
+                f = O if (mo == 5 and 17 <= dd <= 31) or (mo == 6 and dd <= 29) else K
+                order = [(u, y) for pair in zip([(1, y) for y in lv_up], [(0, y) for y in lv_dn]) for (u, y) in pair]
+                if i % 2: order = [order[1], order[0]] + order[2:]
+                for up, yy in order:
+                    if all(abs(xx - ox) > (wd + ow) / 2 for ox, ow in used.get(yy, [])): break
+                used.setdefault(yy, []).append((xx, wd))
+                if up:
+                    b.append(f'<line x1="{xx:.1f}" y1="{yy + 3}" x2="{xx:.1f}" y2="{ax}" stroke="{K}" stroke-width=".6"/>')
+                else:
+                    b.append(f'<line x1="{xx:.1f}" y1="{ax}" x2="{xx:.1f}" y2="{yy - 11}" stroke="{K}" stroke-width=".6"/>')
+                    maxy = max(maxy, yy)
+                b.append(f'<rect x="{xx - wd / 2 + 3:.1f}" y="{yy - 11}" width="{wd - 6}" height="14" fill="#fff"/>')
+                b.append(tx(xx, yy, html.escape(form), 10.5, 'middle', 700, f))
+            for i, (mo, dd, dl, form) in enumerate(ev):
+                xx = mon(mo, dd)
+                f = O if (mo == 5 and 17 <= dd <= 31) or (mo == 6 and dd <= 29) else K
+                b.append(f'<circle cx="{xx:.1f}" cy="{ax}" r="4.4" fill="{f}" stroke="#fff" stroke-width="1.2"/>')
+            H = maxy + 8
+            cap = '2026년 주요 사건의 날짜와 형식' if ko else 'Dates and forms of the main events of 2026'
+            src = ('자료: 표 1. 점 하나가 사건 하나이고, 5월 17일에서 6월 29일까지의 사건은 별색으로 표시했다.' if ko else
+                   'Source: Table 1. One dot is one event; events from 17 May to 29 June are in the spot colour.')
+            fig = _fig(0, cap, ''.join(b), H, 'x48t', cap, src, ko).replace('id="figx0"', 'id="figx48t"')
+            e2 = m.end()
+            sm = re.match(r'\s*<p>(?:자료|Source)[:：].*?</p>', h[e2:], re.S)
+            if sm: e2 += sm.end()
+            h = h[:e2] + fig + h[e2:]
+    return _renum(h, ko)
+
+
+EXTRA['internet-culture-jeonnam-gwangju'] = x_ncj
