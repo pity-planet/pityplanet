@@ -133,7 +133,7 @@ pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i
 .rd{{margin-top:-6mm}} .rd pre{{font-size:1.12mm;line-height:1.05}}
 </style><div class="cv">
 <div class="lgw">{logo(PAPER if flood else ink, BLACK)}</div>
-<div class="mh"><span>ISSUE {num} · {esc(fm.get('date', ''))}</span><span>{esc(fm.get('theme_ko', ''))}</span></div>
+<div class="mh"><span>ISSUE {num} · {esc(fm.get('date', ''))}</span><span>{esc(' '.join(dict.fromkeys('.' + a['fm'].get('category', '') for a in iss['arts'] if a['fm'].get('category'))))}</span></div>
 <div class="tg" lang="und">{tg}</div>
 <div class="no">{num}</div>
 <div class="art">{ARTS[num](iss)}</div>
