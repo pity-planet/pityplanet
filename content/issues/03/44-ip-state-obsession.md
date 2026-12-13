@@ -450,10 +450,10 @@ IP는 법에서 권리의 묶음이고 산업에서 확장 가능한 원천이�
 11. 문화산업진흥 기본법. 법률 제21590호, 2026.4.28. 제12조의2, 제31조. 국가법령정보센터. https://www.law.go.kr
 12. 김규찬·이상규·김성준·양지훈·김창욱·최순욱·이성민. 『콘텐츠 지식재산(IP)과 가치사슬 변화 연구』. 한국문화관광연구원 기초연구 2021-06. 2022. https://doi.org/10.16937/kcti.rep.2021.e47
 13. 한국문화관광연구원. 『콘텐츠 IP금융 고도화 방안 연구: IP 유동화를 중심으로』. 2024. https://doi.org/10.16937/kcti.rep.2024.e2
-14. Garnham, N. "From Cultural to Creative Industries." International Journal of Cultural Policy 11(1): 15–29. 2005. https://doi.org/10.1080/10286630500067606
-15. Erickson, K. "Copyright and the creative industries in the UK policy debate." In Brown, A. & Waelde, C. (eds.), Research Handbook on Intellectual Property and Creative Industries. Edward Elgar. 2018. https://doi.org/10.4337/9781786431172.00015
-16. Lee, H.-K. "Cultural policy and the Korean Wave: from national culture to transnational consumer culture." International Journal of Cultural Policy 26(4): 544–560. 2020. https://doi.org/10.1080/10286632.2019.1577401
-17. Flew, T. & Cunningham, S. "Creative Industries after the First Decade of Debate." The Information Society 26(2): 113–123. 2010. https://doi.org/10.1080/01972240903562753
+14. Garnham, N. 「From Cultural to Creative Industries」. International Journal of Cultural Policy 11(1): 15–29. 2005. https://doi.org/10.1080/10286630500067606
+15. Erickson, K. 「Copyright and the creative industries in the UK policy debate」. In Brown, A. & Waelde, C. (eds.), Research Handbook on Intellectual Property and Creative Industries. Edward Elgar. 2018. https://doi.org/10.4337/9781786431172.00015
+16. Lee, H.-K. 「Cultural policy and the Korean Wave: from national culture to transnational consumer culture」. International Journal of Cultural Policy 26(4): 544–560. 2020. https://doi.org/10.1080/10286632.2019.1577401
+17. Flew, T. & Cunningham, S. 「Creative Industries after the First Decade of Debate」. The Information Society 26(2): 113–123. 2010. https://doi.org/10.1080/01972240903562753
 18. 知的財産基本法(平成14年法律第122号). Japanese Law Translation. https://www.japaneselawtranslation.go.jp/en/laws/view/5254/tb
 19. 헤럴드경제. 2027년 문체부 예산안 보도. 2026.9.3. https://biz.heraldcorp.com/article/10862471
 20. 문화체육관광부. 보도자료(2025년 콘텐츠산업조사 결과). 2026.2.27. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22266
@@ -470,7 +470,7 @@ IP는 법에서 권리의 묶음이고 산업에서 확장 가능한 원천이�
 31. 데일리안. 공정위 웹툰 연재계약 약관 시정 보도. 2024.4.21. https://www.dailian.co.kr/news/view/1353093/
 32. 노컷뉴스. 2024 웹툰 산업 실태조사 보도(한 해 내내 연재한 작가 기준 중위값 3,800만 원, 계약 형태). 2025.1.3. https://nocutnews.co.kr/news/6271902
    (연 수입 중위값 3,400만 원과 평균 4,268만 원, 근로계약 15.1%포인트 증가는 뉴시스 2025.1.2. https://www.newsis.com/view/NISX20250102_0003018986)
-33. Senftleben, M. & Izyumenko, E. "Author remuneration in the streaming age – exploitation rights and fair remuneration rules in the EU." Journal of Intellectual Property Law & Practice 20(12): 807–824. 2025. https://doi.org/10.1093/jiplp/jpaf071
+33. Senftleben, M. & Izyumenko, E. 「Author remuneration in the streaming age – exploitation rights and fair remuneration rules in the EU」. Journal of Intellectual Property Law & Practice 20(12): 807–824. 2025. https://doi.org/10.1093/jiplp/jpaf071
 34. deWaard, A. Derivative Media: How Wall Street Devours Hollywood and Pop Culture. University of California Press. 2024. https://doi.org/10.1525/9780520392489
 35. MTN. 게임 전용 모태펀드 필요 보도(기사 인용, 투자 비중은 기사가 전한 값). 2026.1.22. https://news.mtn.co.kr/news-detail/2026012216385061962
 
