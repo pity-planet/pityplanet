@@ -251,16 +251,16 @@ date: 2026-10-30
 
 ## 참고문헌
 
-1. Iyengar, Sheena S., and Mark R. Lepper. "When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?" *Journal of Personality and Social Psychology* 79(6), 2000, pp. 995–1006.
-2. Scheibehenne, Benjamin, Rainer Greifeneder, and Peter M. Todd. "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload." *Journal of Consumer Research* 37(3), 2010, pp. 409–425.
-3. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." *Journal of Personality and Social Psychology* 9(2, Pt. 2), 1968, pp. 1–27.
-4. Bornstein, Robert F. "Exposure and Affect: Overview and Meta-Analysis of Research, 1968–1987." *Psychological Bulletin* 106(2), 1989, pp. 265–289.
-5. Wapnick, Emilie. "Why Some of Us Don't Have One True Calling." TEDxBend, 2015. https://www.ted.com/talks/emilie_wapnick_why_some_of_us_don_t_have_one_true_calling
-6. Slovic, Paul. "The Construction of Preference." *American Psychologist* 50(5), 1995, pp. 364–371.
+1. Iyengar, Sheena S., and Mark R. Lepper. 「When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?」 *Journal of Personality and Social Psychology* 79(6), 2000, pp. 995–1006.
+2. Scheibehenne, Benjamin, Rainer Greifeneder, and Peter M. Todd. 「Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload」. *Journal of Consumer Research* 37(3), 2010, pp. 409–425.
+3. Zajonc, Robert B. 「Attitudinal Effects of Mere Exposure」. *Journal of Personality and Social Psychology* 9(2, Pt. 2), 1968, pp. 1–27.
+4. Bornstein, Robert F. 「Exposure and Affect: Overview and Meta-Analysis of Research, 1968–1987」. *Psychological Bulletin* 106(2), 1989, pp. 265–289.
+5. Wapnick, Emilie. 「Why Some of Us Don't Have One True Calling」. TEDxBend, 2015. https://www.ted.com/talks/emilie_wapnick_why_some_of_us_don_t_have_one_true_calling
+6. Slovic, Paul. 「The Construction of Preference」. *American Psychologist* 50(5), 1995, pp. 364–371.
 7. Bourdieu, Pierre. *La Distinction: Critique sociale du jugement*. Paris: Éditions de Minuit, 1979.
-8. Wilson, Timothy D., and Jonathan W. Schooler. "Thinking Too Much: Introspection Can Reduce the Quality of Preferences and Decisions." *Journal of Personality and Social Psychology* 60(2), 1991, pp. 181–192.
-9. Wilson, Timothy D., Douglas J. Lisle, Jonathan W. Schooler, Sara D. Hodges, Kristen J. Klaaren, and Suzanne J. LaFleur. "Introspecting about Reasons Can Reduce Post-Choice Satisfaction." *Personality and Social Psychology Bulletin* 19(3), 1993, pp. 331–339.
-10. Nisbett, Richard E., and Timothy DeCamp Wilson. "Telling More Than We Can Know: Verbal Reports on Mental Processes." *Psychological Review* 84(3), 1977, pp. 231–259.
+8. Wilson, Timothy D., and Jonathan W. Schooler. 「Thinking Too Much: Introspection Can Reduce the Quality of Preferences and Decisions」. *Journal of Personality and Social Psychology* 60(2), 1991, pp. 181–192.
+9. Wilson, Timothy D., Douglas J. Lisle, Jonathan W. Schooler, Sara D. Hodges, Kristen J. Klaaren, and Suzanne J. LaFleur. 「Introspecting about Reasons Can Reduce Post-Choice Satisfaction」. *Personality and Social Psychology Bulletin* 19(3), 1993, pp. 331–339.
+10. Nisbett, Richard E., and Timothy DeCamp Wilson. 「Telling More Than We Can Know: Verbal Reports on Mental Processes」. *Psychological Review* 84(3), 1977, pp. 231–259.
 
 === en
 There was a time when the hobby line on a form read reading, watching films and listening to music. People who did none of the three wrote it anyway. The space was small, and leaving it blank must have felt like a small failure. These days the space is larger. It is common to see a profile with ten things someone likes, and those ten are not especially friendly with one another. Some people keep a minimalist room and collect figurines, and some come back from a dawn run and light up the moment someone mentions a late-night snack. At this point it is hard to say whether liking many things is a boast or a confession.
