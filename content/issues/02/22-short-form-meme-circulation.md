@@ -444,60 +444,60 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 
 ## 참고문헌
 
-1. 로이터저널리즘연구소. 『Digital News Report 2026』 요약(Executive summary). 2026. 6. 16. reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary
+1. 로이터저널리즘연구소. 『Digital News Report 2026』 요약(Executive summary). 2026.6.16. reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary
 2. 로이터저널리즘연구소. 『Digital News Report 2025』 요약(Executive summary). 2025. reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary
 3. 한국콘텐츠진흥원. 『콘텐츠산업 동향』 웹진 39호, 『2025 콘텐츠 이용행태 조사』 인용 꼭지(숏폼 이용률 58.6%, 원작 시청 이행 11.3%). kocca.kr/n_content/2026/kocca_vol39/sub_3_1.html
-4. 아시아경제. 문화체육관광부·한국콘텐츠진흥원 『2025 콘텐츠 이용행태 조사』 보도(전국 10세 이상 6,554명). 2025. 12. 15. view.asiae.co.kr/article/2025121510582925254
-5. Oxford University Press. 「'Brain rot' named Oxford Word of the Year 2024」. 2024. 12. 2. corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/
+4. 아시아경제. 문화체육관광부·한국콘텐츠진흥원 『2025 콘텐츠 이용행태 조사』 보도(전국 10세 이상 6,554명). 2025.12.15. view.asiae.co.kr/article/2025121510582925254
+5. Oxford University Press. 「'Brain rot' named Oxford Word of the Year 2024」. 2024.12.2. corp.oup.com/news/brain-rot-named-oxford-word-of-the-year-2024/
 6. Merriam-Webster. 「2025 Word of the Year: Slop」. merriam-webster.com/wordplay/word-of-the-year-2025
-7. Shifman, Limor. "Memes in a Digital World: Reconciling with a Conceptual Troublemaker." *Journal of Computer-Mediated Communication* 18(3), 2013, pp. 362–377. doi:10.1111/jcc4.12013
-8. Zulli, Diana, and David James Zulli. "Extending the Internet Meme: Conceptualizing Technological Mimesis and Imitation Publics on the TikTok Platform." *New Media & Society* 24(8), 2022, pp. 1872–1890. doi:10.1177/1461444820983603
-9. Harper, Paula Clare. "'Use This Sound'." *The Oxford Handbook of Pop Music*. Oxford University Press, 2026, pp. 604–621. doi:10.1093/9780197760284.003.0041
-10. Boeker, Maximilian, and Aleksandra Urman. "An Empirical Investigation of Personalization Factors on TikTok." *Proceedings of the ACM Web Conference 2022 (WWW '22)*, 2022, pp. 2298–2309. doi:10.1145/3485447.3512102
-11. Vombatkere, Karan, Sepehr Mousavi, Savvas Zannettou, Franziska Roesner, and Krishna P. Gummadi. "TikTok and the Art of Personalization: Investigating Exploration and Exploitation on Social Media Feeds." *Proceedings of the ACM Web Conference 2024 (WWW '24)*, 2024, pp. 3789–3797. doi:10.1145/3589334.3645600
-12. Ibrahim, Hazem, et al. "Systematic partisan content skews in TikTok during the 2024 US elections." *Nature* 654(8120), 2026, pp. 1004–1011. doi:10.1038/s41586-026-10447-1
-13. Weng, Lilian, Alessandro Flammini, Alessandro Vespignani, and Filippo Menczer. "Competition among memes in a world with limited attention." *Scientific Reports* 2, 335, 2012. doi:10.1038/srep00335
-14. Lorenz-Spreen, Philipp, Bjarke Mønsted, Philipp Hövel, and Sune Lehmann. "Accelerating dynamics of collective attention." *Nature Communications* 10, 1759, 2019. doi:10.1038/s41467-019-09311-w
-15. Ford, Trenton W., Rachel Krohn, and Tim Weninger. "Competition Dynamics in the Meme Ecosystem." *ACM Transactions on Social Computing* 6(3–4), 2023, pp. 1–19. doi:10.1145/3596213
+7. Shifman, Limor. 「Memes in a Digital World: Reconciling with a Conceptual Troublemaker」. *Journal of Computer-Mediated Communication* 18(3), 2013, pp. 362–377. doi:10.1111/jcc4.12013
+8. Zulli, Diana, and David James Zulli. 「Extending the Internet Meme: Conceptualizing Technological Mimesis and Imitation Publics on the TikTok Platform」. *New Media & Society* 24(8), 2022, pp. 1872–1890. doi:10.1177/1461444820983603
+9. Harper, Paula Clare. 「'Use This Sound'」. *The Oxford Handbook of Pop Music*. Oxford University Press, 2026, pp. 604–621. doi:10.1093/9780197760284.003.0041
+10. Boeker, Maximilian, and Aleksandra Urman. 「An Empirical Investigation of Personalization Factors on TikTok」. *Proceedings of the ACM Web Conference 2022 (WWW '22)*, 2022, pp. 2298–2309. doi:10.1145/3485447.3512102
+11. Vombatkere, Karan, Sepehr Mousavi, Savvas Zannettou, Franziska Roesner, and Krishna P. Gummadi. 「TikTok and the Art of Personalization: Investigating Exploration and Exploitation on Social Media Feeds」. *Proceedings of the ACM Web Conference 2024 (WWW '24)*, 2024, pp. 3789–3797. doi:10.1145/3589334.3645600
+12. Ibrahim, Hazem, et al. 「Systematic partisan content skews in TikTok during the 2024 US elections」. *Nature* 654(8120), 2026, pp. 1004–1011. doi:10.1038/s41586-026-10447-1
+13. Weng, Lilian, Alessandro Flammini, Alessandro Vespignani, and Filippo Menczer. 「Competition among memes in a world with limited attention」. *Scientific Reports* 2, 335, 2012. doi:10.1038/srep00335
+14. Lorenz-Spreen, Philipp, Bjarke Mønsted, Philipp Hövel, and Sune Lehmann. 「Accelerating dynamics of collective attention」. *Nature Communications* 10, 1759, 2019. doi:10.1038/s41467-019-09311-w
+15. Ford, Trenton W., Rachel Krohn, and Tim Weninger. 「Competition Dynamics in the Meme Ecosystem」. *ACM Transactions on Social Computing* 6(3–4), 2023, pp. 1–19. doi:10.1145/3596213
 16. Dawkins, Richard. *The Selfish Gene*. Oxford University Press, 1976.
-17. Chung, Jae-Yup. "The Growth of the Korean Short-Form Content Industry, Consumer Behavior, and Future Prospects: An Industrial, Psychological, and Technological Perspective." *The e-Business Studies* 26(3), 2025, pp. 3–23. doi:10.20462/tebs.2025.6.26.3.3
+17. Chung, Jae-Yup. 「The Growth of the Korean Short-Form Content Industry, Consumer Behavior, and Future Prospects: An Industrial, Psychological, and Technological Perspective」. *The e-Business Studies* 26(3), 2025, pp. 3–23. doi:10.20462/tebs.2025.6.26.3.3
 18. 조세진·한혜원. 「숏폼 플랫폼 기반 디지털 밈의 생성 구조 연구: 틱톡의 챌린지 밈을 중심으로」. 『한국콘텐츠학회논문지』 24(8), 2024, pp. 130–140. doi:10.5392/jkca.2024.24.08.130
-19. TikTok. "How TikTok recommends videos #ForYou." TikTok Newsroom, 2020. 6. 18. newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you
-20. Bhandari, Aparajita, and Sara Bimo. "Why's Everyone on TikTok Now? The Algorithmized Self and the Future of Self-Making on Social Media." *Social Media + Society* 8(1), 2022. doi:10.1177/20563051221086241
-21. 컨슈머인사이트 이동통신 기획조사 제41차(2025년 상반기, 만 14세 이상 3,151명), 지디넷코리아 보도 「숏폼 한 번 보면 20분 넘게…주로 유튜브로 시청」. 2025. 8. 17. v.daum.net/v/20250817073212400
-22. 헤럴드경제(미주). 한국언론진흥재단·한국갤럽 『2025 10대 청소년 미디어 이용 조사』(2,674명) 보도. 2026. 1. 7. heraldk.com/article/2026010705300002778
-23. Pew Research Center. "Teens, Social Media and AI Chatbots 2025." 2025. 12. 9. pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/
-24. Tubefilter. 유튜브 쇼츠 하루 평균 2,000억 회 재생(칸 라이언즈 닐 모핸 발언) 보도. 2025. 6. 18. tubefilter.com/2025/06/18/youtube-shorts-200-billion-daily-views-google-veo-3-ai-neal-mohan/
-25. Salles, Julia. "Affect and prediction in short-video social media recommendation algorithm: TikTok and the missing half-second." *New Media & Society* 28(10), pp. 5093–5111. doi:10.1177/14614448251385086
-26. Zeng, Jing, and Crystal Abidin. "'#OkBoomer, time to meet the Zoomers': studying the memefication of intergenerational politics on TikTok." *Information, Communication & Society* 24(16), 2021, pp. 2459–2481. doi:10.1080/1369118X.2021.1961007
-27. Abidin, Crystal. "Mapping Internet Celebrity on TikTok: Exploring Attention Economies and Visibility Labours." *Cultural Science Journal* 12(1), 2020, pp. 77–103. doi:10.5334/csci.140
-28. Turvy, Alex. "Comparing TikTok and Instagram's sociotechnical environments for cultural production." *Platforms & Society* 2, 2025. doi:10.1177/29768624251359796
-29. Klug, Daniel, Ella Steen, and Kathryn Yurechko. "How Algorithm Awareness Impacts Algospeak Use on TikTok." *Companion Proceedings of the ACM Web Conference 2023*, 2023, pp. 234–237. doi:10.1145/3543873.3587355
-30. Klug, Daniel, Yiluo Qin, Morgan Evans, and Geoff Kaufman. "Trick and Please. A Mixed-Method Study On User Assumptions About the TikTok Algorithm." *13th ACM Web Science Conference 2021*, 2021, pp. 84–92. doi:10.1145/3447535.3462512
-31. Taylor, Samuel Hardman, and Yuchi Anthony Chen. "The lonely algorithm problem: the relationship between algorithmic personalization and social connectedness on TikTok." *Journal of Computer-Mediated Communication* 29(5), 2024, zmae017. doi:10.1093/jcmc/zmae017
-32. Kang, Hyunjin, and Chen Lou. "AI agency vs. human agency: understanding human–AI interactions on TikTok and their implications for user engagement." *Journal of Computer-Mediated Communication* 27(5), 2022, zmac014. doi:10.1093/jcmc/zmac014
-33. Lee, Kangwoo, and Hun Kim. "The Influence of Perception of Re-edited Short-form Video Content on Resistance Intention Toward Original Content: Focusing on Motivation, Substitution and Complementarity, Innovation, and Norms." 『한국방송학보』 39(1), 2025, pp. 97–139. doi:10.22876/kab.2025.39.1.003
-34. Baek, Ji-hye, and Hun Kim. "Does the Use of Re-edited Short-form Drama Content Promote Viewing of Full-length Dramas?" 『방송통신연구』 133호, 2026, pp. 89–124. doi:10.22876/kjbtr.2025..133.003
-35. Coscia, Michele. "Competition and Success in the Meme Pool: A Case Study on Quickmeme.com." *Proceedings of the International AAAI Conference on Web and Social Media* 7(1), 2013, pp. 100–109. doi:10.1609/icwsm.v7i1.14385
-36. Jackson, Fiona. 지브리풍 이미지 유행과 OpenAI 시스템 카드의 생존 작가 화풍 거절 문구 보도. eWeek, 2025. 3. 27. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
-37. CNBC. 「OpenAI shutters short-form video app Sora as company reels in costs」. 2026. 3. 24. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
-38. Dictionary.com. 「Word of the Year 2025: 67」. 2025. 10. 28. dictionary.com/e/word-of-the-year-2025/
-39. Clover, Juli. 「TikTok Adds Toggle to Limit AI Content in For You Feed」. MacRumors, 2025. 11. 19. macrumors.com/2025/11/19/tiktok-ai-content-limits/
-40. KSL.com. 「Australia social media ban hits 4.7 million teen accounts in first month」(호주 인터넷 규제기관 발표 보도). 2026. 1. 15. ksl.com/article/51433618
-41. MacRumors. 「TikTok Avoids US Ban as Joint Venture Deal Officially Closes」. 2026. 1. 23. macrumors.com/2026/01/23/tiktok-avoids-us-ban-deal-officially-closes/
-42. European Commission. 「Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act」. 2026. 2. 6. digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
-43. Ta, Na, Fang Jiao, Cong Lin, and Cuihua Shen. "A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify." *Information, Communication & Society* 29(3), pp. 1041–1059. doi:10.1080/1369118X.2025.2539297
-44. Winkler, Daniel, Christian Hotz-Behofsits, Nils Wlömert, Dominik Papies, and Jūra Liaukonytė. "Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes." *Quantitative Marketing and Economics* 24(1), 2026, article 10. doi:10.1007/s11129-026-09312-2
-45. 손봉석. 「틱톡에서 발견하는 음악, 듣고 즐기고 공유하며 독자적 차트 형성」. 스포츠경향, 2024. 11. 12. sports.khan.co.kr/article/202411122305003
-46. 헤럴드경제(미주). 「로제, 틱톡 '2025 올해의 음악' 국내 1위·글로벌 6위」. 2025. 12. 25. heraldk.com/article/2025122502073960696
-47. Daily Dot. 카피잉(Kapwing) 유튜브 AI 슬롭 조사 보도. 2026. 1. 7. dailydot.com/news/youtube-ai-slop-study/
-48. Gross, Eduard Claudiu, and Alicia J.M. Colson. "AI-Slop and Political Propaganda: The Role of AI-Generated Content in Memes and Influence Campaigns." *EON* 6(3), 2025, pp. 289–298. doi:10.56177/eon.6.3.2025.art.1
-49. 매일신문. 「14세 미만 SNS 못 쓴다?…무한스크롤·추천도 막는다」. 2026. 11. 8. imaeil.com/page/view/2026110807355756594
-50. 아시아경제. 「"SNS에 방치된 아이들, 이대로 둘 수 없어"…與의원 5인, 청소년 SNS 보호법 팔 걷었다」. 2026. 12. 2. view.asiae.co.kr/article/2026120216170554799
-51. 데일리안. 「"광고 등 유료방송 규제 푼다"…청소년 SNS·플랫폼 규제도 속도 [방미통위 업무보고]」. 2026. 7. 16. dailian.co.kr/news/view/1667400/
-52. YTN. 「14세 미만 SNS 가입 제한? 한국도 시작한 '10대 SNS 중독 규제'」. 2026. 8. 3. ytn.co.kr/_ln/0545_202608031530012454
-53. Solarova, Sara, et al. "The DSA's Blind Spot: Algorithmic Audit of Advertising and Minor Profiling on TikTok." *ACM Conference on Fairness, Accountability, and Transparency (FAccT 2026)*, 2026, pp. 4811–4835. doi:10.1145/3805689.3812355
-54. Bekavac, Luka Jure Lars, et al. "Scrutinizing Systemic Risks in Personalized Recommender Systems Through Sock-Puppet Auditing of VLOPs." *ACM Transactions on Recommender Systems* 5(1), 2026, pp. 1–47. doi:10.1145/3795516
+19. TikTok. 「How TikTok recommends videos #ForYou」. TikTok Newsroom, 2020.6.18. newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you
+20. Bhandari, Aparajita, and Sara Bimo. 「Why's Everyone on TikTok Now? The Algorithmized Self and the Future of Self-Making on Social Media」. *Social Media + Society* 8(1), 2022. doi:10.1177/20563051221086241
+21. 컨슈머인사이트 이동통신 기획조사 제41차(2025년 상반기, 만 14세 이상 3,151명), 지디넷코리아 보도 「숏폼 한 번 보면 20분 넘게…주로 유튜브로 시청」. 2025.8.17. v.daum.net/v/20250817073212400
+22. 헤럴드경제(미주). 한국언론진흥재단·한국갤럽 『2025 10대 청소년 미디어 이용 조사』(2,674명) 보도. 2026.1.7. heraldk.com/article/2026010705300002778
+23. Pew Research Center. 「Teens, Social Media and AI Chatbots 2025」. 2025.12.9. pewresearch.org/internet/2025/12/09/teens-social-media-and-ai-chatbots-2025/
+24. Tubefilter. 유튜브 쇼츠 하루 평균 2,000억 회 재생(칸 라이언즈 닐 모핸 발언) 보도. 2025.6.18. tubefilter.com/2025/06/18/youtube-shorts-200-billion-daily-views-google-veo-3-ai-neal-mohan/
+25. Salles, Julia. 「Affect and prediction in short-video social media recommendation algorithm: TikTok and the missing half-second」. *New Media & Society* 28(10), pp. 5093–5111. doi:10.1177/14614448251385086
+26. Zeng, Jing, and Crystal Abidin. 「'#OkBoomer, time to meet the Zoomers': studying the memefication of intergenerational politics on TikTok」. *Information, Communication & Society* 24(16), 2021, pp. 2459–2481. doi:10.1080/1369118X.2021.1961007
+27. Abidin, Crystal. 「Mapping Internet Celebrity on TikTok: Exploring Attention Economies and Visibility Labours」. *Cultural Science Journal* 12(1), 2020, pp. 77–103. doi:10.5334/csci.140
+28. Turvy, Alex. 「Comparing TikTok and Instagram's sociotechnical environments for cultural production」. *Platforms & Society* 2, 2025. doi:10.1177/29768624251359796
+29. Klug, Daniel, Ella Steen, and Kathryn Yurechko. 「How Algorithm Awareness Impacts Algospeak Use on TikTok」. *Companion Proceedings of the ACM Web Conference 2023*, 2023, pp. 234–237. doi:10.1145/3543873.3587355
+30. Klug, Daniel, Yiluo Qin, Morgan Evans, and Geoff Kaufman. 「Trick and Please. A Mixed-Method Study On User Assumptions About the TikTok Algorithm」. *13th ACM Web Science Conference 2021*, 2021, pp. 84–92. doi:10.1145/3447535.3462512
+31. Taylor, Samuel Hardman, and Yuchi Anthony Chen. 「The lonely algorithm problem: the relationship between algorithmic personalization and social connectedness on TikTok」. *Journal of Computer-Mediated Communication* 29(5), 2024, zmae017. doi:10.1093/jcmc/zmae017
+32. Kang, Hyunjin, and Chen Lou. 「AI agency vs. human agency: understanding human–AI interactions on TikTok and their implications for user engagement」. *Journal of Computer-Mediated Communication* 27(5), 2022, zmac014. doi:10.1093/jcmc/zmac014
+33. Lee, Kangwoo, and Hun Kim. 「The Influence of Perception of Re-edited Short-form Video Content on Resistance Intention Toward Original Content: Focusing on Motivation, Substitution and Complementarity, Innovation, and Norms」. 『한국방송학보』 39(1), 2025, pp. 97–139. doi:10.22876/kab.2025.39.1.003
+34. Baek, Ji-hye, and Hun Kim. 「Does the Use of Re-edited Short-form Drama Content Promote Viewing of Full-length Dramas?」 『방송통신연구』 133호, 2026, pp. 89–124. doi:10.22876/kjbtr.2025..133.003
+35. Coscia, Michele. 「Competition and Success in the Meme Pool: A Case Study on Quickmeme.com」. *Proceedings of the International AAAI Conference on Web and Social Media* 7(1), 2013, pp. 100–109. doi:10.1609/icwsm.v7i1.14385
+36. Jackson, Fiona. 지브리풍 이미지 유행과 OpenAI 시스템 카드의 생존 작가 화풍 거절 문구 보도. eWeek, 2025.3.27. eweek.com/news/openai-studio-ghibli-ai-art-copyright/
+37. CNBC. 「OpenAI shutters short-form video app Sora as company reels in costs」. 2026.3.24. cnbc.com/2026/03/24/openai-shutters-short-form-video-app-sora-as-company-reels-in-costs.html
+38. Dictionary.com. 「Word of the Year 2025: 67」. 2025.10.28. dictionary.com/e/word-of-the-year-2025/
+39. Clover, Juli. 「TikTok Adds Toggle to Limit AI Content in For You Feed」. MacRumors, 2025.11.19. macrumors.com/2025/11/19/tiktok-ai-content-limits/
+40. KSL.com. 「Australia social media ban hits 4.7 million teen accounts in first month」(호주 인터넷 규제기관 발표 보도). 2026.1.15. ksl.com/article/51433618
+41. MacRumors. 「TikTok Avoids US Ban as Joint Venture Deal Officially Closes」. 2026.1.23. macrumors.com/2026/01/23/tiktok-avoids-us-ban-deal-officially-closes/
+42. European Commission. 「Commission preliminarily finds TikTok's addictive design in breach of the Digital Services Act」. 2026.2.6. digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
+43. Ta, Na, Fang Jiao, Cong Lin, and Cuihua Shen. 「A computational analysis of the platformization of music: comparing hit songs on TikTok and Spotify」. *Information, Communication & Society* 29(3), pp. 1041–1059. doi:10.1080/1369118X.2025.2539297
+44. Winkler, Daniel, Christian Hotz-Behofsits, Nils Wlömert, Dominik Papies, and Jūra Liaukonytė. 「Does TikTok promote or cannibalize music streaming? Estimands and identification with heavy-tailed outcomes」. *Quantitative Marketing and Economics* 24(1), 2026, article 10. doi:10.1007/s11129-026-09312-2
+45. 손봉석. 「틱톡에서 발견하는 음악, 듣고 즐기고 공유하며 독자적 차트 형성」. 스포츠경향, 2024.11.12. sports.khan.co.kr/article/202411122305003
+46. 헤럴드경제(미주). 「로제, 틱톡 '2025 올해의 음악' 국내 1위·글로벌 6위」. 2025.12.25. heraldk.com/article/2025122502073960696
+47. Daily Dot. 카피잉(Kapwing) 유튜브 AI 슬롭 조사 보도. 2026.1.7. dailydot.com/news/youtube-ai-slop-study/
+48. Gross, Eduard Claudiu, and Alicia J.M. Colson. 「AI-Slop and Political Propaganda: The Role of AI-Generated Content in Memes and Influence Campaigns」. *EON* 6(3), 2025, pp. 289–298. doi:10.56177/eon.6.3.2025.art.1
+49. 매일신문. 「14세 미만 SNS 못 쓴다?…무한스크롤·추천도 막는다」. 2026.11.8. imaeil.com/page/view/2026110807355756594
+50. 아시아경제. 「'SNS에 방치된 아이들, 이대로 둘 수 없어'…與의원 5인, 청소년 SNS 보호법 팔 걷었다」. 2026.12.2. view.asiae.co.kr/article/2026120216170554799
+51. 데일리안. 「'광고 등 유료방송 규제 푼다'…청소년 SNS·플랫폼 규제도 속도 [방미통위 업무보고]」. 2026.7.16. dailian.co.kr/news/view/1667400/
+52. YTN. 「14세 미만 SNS 가입 제한? 한국도 시작한 '10대 SNS 중독 규제'」. 2026.8.3. ytn.co.kr/_ln/0545_202608031530012454
+53. Solarova, Sara, et al. 「The DSA's Blind Spot: Algorithmic Audit of Advertising and Minor Profiling on TikTok」. *ACM Conference on Fairness, Accountability, and Transparency (FAccT 2026)*, 2026, pp. 4811–4835. doi:10.1145/3805689.3812355
+54. Bekavac, Luka Jure Lars, et al. 「Scrutinizing Systemic Risks in Personalized Recommender Systems Through Sock-Puppet Auditing of VLOPs」. *ACM Transactions on Recommender Systems* 5(1), 2026, pp. 1–47. doi:10.1145/3795516
 
 === en
 <p class="kw"><span>Keywords</span> short-form video, memes, challenges, recommendation feed, algorithm audit, remix, spillover to music, meme lifespan, AI-generated video, youth protection rules</p>
