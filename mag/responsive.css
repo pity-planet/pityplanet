@@ -102,7 +102,7 @@ html{overflow-x:clip}
 }
 /* the heading text under the card stays readable at every width */
 .art-text h2.ch.has-shaft .cht{font-size:clamp(22px,2.6vw,30px)}
-.shaft .sh-t .w{display:inline;margin-right:.28em}
+.shaft .sh-t .w{display:inline;margin-right:.06em}
 @media(min-width:1400px){
  .art-text h2.ch.has-shaft .num{font-size:56px}
  .art-text h2.ch.has-shaft .cht{font-size:clamp(26px,2.2vw,32px)}

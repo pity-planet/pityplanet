@@ -673,7 +673,7 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 .shaft .sh-t .w:nth-child(2n),.shaft .sh-t .w:nth-child(3n),.shaft.flip .sh-t .w:nth-child(2n){margin-left:0!important}
 .art-text h2.has-shaft .hl{right:.6rem;top:auto;bottom:.5rem;color:#fff;background:rgba(0,0,0,.55);opacity:.85}
 
-.shaft .sh-t .w,.shaft.flip .sh-t .w:nth-child(2n){margin-right:.28em!important}
+.shaft .sh-t .w,.shaft.flip .sh-t .w:nth-child(2n){margin-right:.06em!important}
 
 .ab-hero .abt-wm{width:min(100%,980px);margin:1.2rem 0 1.6rem}
 .ab-hero .ab-tag{margin:0}
