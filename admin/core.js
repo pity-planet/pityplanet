@@ -75,9 +75,11 @@
     const api = {
       async verify() {
         const u = await gh('/user');
-        if (u.login !== OWNER) throw new Error('이 계정(' + u.login + ')은 관리자가 아니다');
         const r = await gh('/repos/' + REPO);
         if (!r.permissions || !r.permissions.push) throw new Error('이 토큰에는 글을 저장할 권한이 없다 (Contents 읽기/쓰기 필요)');
+        let names = {}; try { const f = await gh(`/repos/${REPO}/contents/content/authors.json?ref=${BRANCH}`); names = JSON.parse(b64dec(f.content)); } catch (e) {}
+        u.penName = names[u.login] || (u.login === OWNER ? '@yhk' : '@' + u.login);
+        u.isOwner = u.login === OWNER;
         return u;
       },
       async head() { const ref = await gh(`/repos/${REPO}/git/ref/heads/${BRANCH}`); const c = await gh(`/repos/${REPO}/git/commits/${ref.object.sha}`); return { commit: ref.object.sha, tree: c.tree.sha }; },

@@ -1,7 +1,7 @@
 (function () {
   const W = window.WW, $app = document.getElementById('app');
   const LS = 'ww_admin_token';
-  let api = null, state = { issues: [], arts: [], filter: 'all' };
+  let api = null, me = null, state = { issues: [], arts: [], filter: 'all' };
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
   const $ = (s, r) => (r || document).querySelector(s);
@@ -17,7 +17,12 @@
 <label for="tk">접근 토큰</label><input id="tk" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…">
 <div class="err" id="er">${esc(err || '')}</div>
 <div class="bar"><button class="pri" id="go">로그인</button></div>
-<details><summary>토큰은 어디서 받나</summary><ol class="hint">
+<details><summary>토큰은 어디서 받나 (운영진 필진)</summary><ol class="hint">
+<li>고문이 보낸 저장소 초대 메일을 열어 수락한다. 본인 GitHub 계정이 필요하다.</li>
+<li>github.com → 오른쪽 위 프로필 → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic).</li>
+<li>Note에 webwobble, Expiration은 90일로 둔다. 체크 칸은 public_repo 하나만 켠다.</li>
+<li>Generate token을 누르고 나온 ghp_로 시작하는 글자를 복사해 위 칸에 붙여 넣는다. 이 화면을 나가면 다시 볼 수 없다.</li></ol></details>
+<details><summary>토큰은 어디서 받나 (고문 계정)</summary><ol class="hint">
 <li>github.com 에 pity-planet 계정으로 로그인한다.</li>
 <li>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token.</li>
 <li>Repository access는 Only select repositories에서 pityplanet 하나만 고른다.</li>
@@ -26,7 +31,7 @@
     $('#go').onclick = async () => {
       const tk = $('#tk').value.trim(); if (!tk) return;
       $('#go').disabled = true; $('#er').textContent = '확인하는 중…';
-      try { const a = W.Api(tk); const u = await a.verify(); localStorage.setItem(LS, tk); api = a; $('#who').textContent = u.login; listView(); }
+      try { const a = W.Api(tk); const u = await a.verify(); localStorage.setItem(LS, tk); api = a; me = u; $('#who').textContent = u.penName; listView(); }
       catch (e) { loginView('로그인하지 못했다: ' + e.message); }
     };
   }
@@ -121,7 +126,7 @@ ${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</bu
     const nums = state.issues.map((i) => i.num);
     const cur = a ? a.issue : (state.filter !== 'all' ? state.filter : nums[0]);
     if (!nums.length) { toast('먼저 호를 만든다'); return issueView(null); }
-    const A = a ? JSON.parse(JSON.stringify({ fm: a.fm, en: a.en, ko: a.ko, draft: a.draft })) : { fm: { date: today(), tag_ko: '기고문', tag_en: 'Essay' }, en: '', ko: '', draft: true };
+    const A = a ? JSON.parse(JSON.stringify({ fm: a.fm, en: a.en, ko: a.ko, draft: a.draft })) : { fm: { date: today(), tag_ko: '기고문', tag_en: 'Essay', author: me ? me.penName : '' }, en: '', ko: '', draft: true };
     const pend = [], del = new Set(); let lang = 'ko';
     const issue = () => state.issues.find((i) => i.num === $('#is').value);
     const nextOrder = (num) => { const it = state.issues.find((i) => i.num === num); return String(Math.max(0, ...it.articles.map((x) => parseInt(x.order, 10))) + 1).padStart(2, '0'); };
@@ -252,7 +257,7 @@ ${f('lede_ko', '소개 문장')}${f('lede_en', '소개 문장 (영어)')}${f('de
     const tk = localStorage.getItem(LS);
     if (!tk) return loginView();
     api = W.Api(tk);
-    try { const u = await api.verify(); $('#who').textContent = u.login; await listView(); openFromHash(); } catch (e) { loginView(e.status === 401 ? '저장된 토큰이 만료되었다. 새로 붙여 넣는다' : '확인하지 못했다: ' + e.message); }
+    try { const u = await api.verify(); me = u; $('#who').textContent = u.penName; await listView(); openFromHash(); } catch (e) { loginView(e.status === 401 ? '저장된 토큰이 만료되었다. 새로 붙여 넣는다' : '확인하지 못했다: ' + e.message); }
   }
   start();
 })();
