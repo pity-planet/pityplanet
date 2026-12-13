@@ -129,26 +129,26 @@ date: 2026-12-26
 
 ## 참고문헌
 
-1. Zittrain, Jonathan, Kendra Albert, and Lawrence Lessig. "Perma: Scoping and Addressing the Problem of Link and Reference Rot in Legal Citations." *Harvard Law Review Forum* 127, 2014, p. 176.
-2. Pew Research Center. "When Online Content Disappears." 2024년 5월 17일. https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/
-3. Spinellis, Diomidis. "The Decay and Failures of Web References." *Communications of the ACM* 46(1), 2003, pp. 71–77.
-4. Zittrain, Jonathan, John Bowers, and Clare Stanton. "The Paper of Record Meets an Ephemeral Web: An Examination of Linkrot and Content Drift within The New York Times." Harvard Law School Library Innovation Lab / Berkman Klein Center, 2021년 5월 17일. https://cyber.harvard.edu/publication/2021/paper-record-meets-ephemeral-web
-5. Internet Archive. "One Trillion Web Pages Archived: Internet Archive Celebrates a Civilization-Scale Milestone." 2025년 10월 31일. https://blog.archive.org/2025/10/31/one-trillion-web-pages-archived-internet-archive-celebrates-a-civilization-scale-milestone/
-6. Zirkelbach, Linda J. "Second Circuit Holds That the Internet Archive's Controlled Digital Lending Is Not Fair Use." Venable LLP, 2024년 9월 11일. https://www.venable.com/insights/publications/2024/09/second-circuit-holds-that-the-internet-archive (판결: *Hachette Book Group, Inc. v. Internet Archive*, 2d Cir., No. 23-1260, 2024년 9월 4일.)
-7. Slashdot. 인터넷 아카이브의 상고 포기 발표 소개, 2024년 12월 5일. https://tech.slashdot.org/story/24/12/05/0141258/
-8. Bloomberg Law. "Sony, Universal Music Settle Internet Archive Copyright Suit." 2025년 9월. https://news.bgov.com/ip-law/record-labels-internet-archive-settle-copyright-suit-over-78s ; Digital Music News. 2025년 9월 16일. https://www.digitalmusicnews.com/2025/09/16/great-78-project-lawsuit-settlement/
-9. PCWorld. "The Wayback Machine is back up after hackers took it down last week." 2024년 10월. https://www.pcworld.com/article/2490061/the-wayback-machine-is-back-up-after-hackers-took-it-down-last-week.html ; Tom's Hardware. 인터넷 아카이브 해킹, 3,100만 계정 유출, 2024년 10월. https://www.tomshardware.com/tech-industry/cyber-security/internet-archive-hacked-and-31-million-user-accounts-leaked-hacking-group-sn-blackmeta-claims-responsibility
-10. 국립중앙도서관. 『온라인 자료 납본·수집 지침』. 2022년 7월 11일. 도서관법 제20조의2, 같은 법 시행령 제13조의2 인용. https://www.nl.go.kr/seoji/resource/form/user/napbon/book/online/online_napboneGuide.pdf
+1. Zittrain, Jonathan, Kendra Albert, and Lawrence Lessig. 「Perma: Scoping and Addressing the Problem of Link and Reference Rot in Legal Citations」. *Harvard Law Review Forum* 127, 2014, p. 176.
+2. Pew Research Center. 「When Online Content Disappears」. 2024.5.17. https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/
+3. Spinellis, Diomidis. 「The Decay and Failures of Web References」. *Communications of the ACM* 46(1), 2003, pp. 71–77.
+4. Zittrain, Jonathan, John Bowers, and Clare Stanton. 「The Paper of Record Meets an Ephemeral Web: An Examination of Linkrot and Content Drift within The New York Times」. Harvard Law School Library Innovation Lab / Berkman Klein Center, 2021.5.17. https://cyber.harvard.edu/publication/2021/paper-record-meets-ephemeral-web
+5. Internet Archive. 「One Trillion Web Pages Archived: Internet Archive Celebrates a Civilization-Scale Milestone」. 2025.10.31. https://blog.archive.org/2025/10/31/one-trillion-web-pages-archived-internet-archive-celebrates-a-civilization-scale-milestone/
+6. Zirkelbach, Linda J. 「Second Circuit Holds That the Internet Archive's Controlled Digital Lending Is Not Fair Use」. Venable LLP, 2024.9.11. https://www.venable.com/insights/publications/2024/09/second-circuit-holds-that-the-internet-archive (판결: *Hachette Book Group, Inc. v. Internet Archive*, 2d Cir., No. 23-1260, 2024.9.4.)
+7. Slashdot. 인터넷 아카이브의 상고 포기 발표 소개, 2024.12.5. https://tech.slashdot.org/story/24/12/05/0141258/
+8. Bloomberg Law. 「Sony, Universal Music Settle Internet Archive Copyright Suit」. 2025년 9월. https://news.bgov.com/ip-law/record-labels-internet-archive-settle-copyright-suit-over-78s ; Digital Music News. 2025.9.16. https://www.digitalmusicnews.com/2025/09/16/great-78-project-lawsuit-settlement/
+9. PCWorld. 「The Wayback Machine is back up after hackers took it down last week」. 2024년 10월. https://www.pcworld.com/article/2490061/the-wayback-machine-is-back-up-after-hackers-took-it-down-last-week.html ; Tom's Hardware. 인터넷 아카이브 해킹, 3,100만 계정 유출, 2024년 10월. https://www.tomshardware.com/tech-industry/cyber-security/internet-archive-hacked-and-31-million-user-accounts-leaked-hacking-group-sn-blackmeta-claims-responsibility
+10. 국립중앙도서관. 『온라인 자료 납본·수집 지침』. 2022.7.11. 도서관법 제20조의2, 같은 법 시행령 제13조의2 인용. https://www.nl.go.kr/seoji/resource/form/user/napbon/book/online/online_napboneGuide.pdf
 11. 「재난기록의 웹 아카이빙에 대한 연구: OASIS 재난아카이브의 역할과 기능을 중심으로」. KoreaScience, 2017. https://koreascience.or.kr/article/JAKO201718836884296.page?lang=ko (국립중앙도서관이 2004년부터 오아시스 사업을 해 왔다고 적은 논문)
-12. 국립중앙도서관 오아시스 누리집. 포괄 수집 시범 실시 안내(https://nl.go.kr/oasis/contents/O5010000.do)와 「년도별 웹자원 수집현황」 표(https://www.nl.go.kr/oasis/contents/O6030100.do). 국립중앙도서관 보도자료 「도서관 미래자원으로서 웹 아카이빙(OASIS) 발전방안 모색」, 2023년 3월 30일(이슈페이퍼 제14호 발간). https://www.nl.go.kr/NL/contents/N50603000000.do?schM=view&id=45512&schBcid=normal0302
+12. 국립중앙도서관 오아시스 누리집. 포괄 수집 시범 실시 안내(https://nl.go.kr/oasis/contents/O5010000.do)와 「년도별 웹자원 수집현황」 표(https://www.nl.go.kr/oasis/contents/O6030100.do). 국립중앙도서관 보도자료 「도서관 미래자원으로서 웹 아카이빙(OASIS) 발전방안 모색」, 2023.3.30(이슈페이퍼 제14호 발간). https://www.nl.go.kr/NL/contents/N50603000000.do?schM=view&id=45512&schBcid=normal0302
 13. 노영희·정영미·손애경·장인호·이경선·차현주. 「해외 주요 도서관 온라인 자료 수집 현황 분석을 통한 국립중앙도서관의 수집 방향성 및 활용 방안 도출 연구」. 『한국도서관·정보학회지』 55(2), 2024, pp. 1–28. doi:10.16981/kliss.55.2.202406.1
-14. 법제처 국가법령정보센터. 도서관법(법률 제21745호, 2026년 6월 2일 일부개정, 2026년 12월 3일 시행). https://www.law.go.kr
-15. 국회 문화체육관광위원장. 「도서관법 일부개정법률안(대안)」. 2026년 4월 22일. https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218534/detailRP
-16. 뉴시스. 「싸이월드 웹페이지·모바일앱 접속 불가」. 2019년 10월 11일. https://mobile.newsis.com/view/NISX20191011_0000796342
-17. 뉴시스. 「싸이월드, 지난 11일 예고 없이 사이트 접속 불가」. 2019년 10월 15일. https://mobile.newsis.com/view/NISX20191015_0000799534
-18. 이투데이. 「싸이월드, 결국 역사 속으로…지난달 폐업처리, "사진 등 자료 복구 어려워"」. 2020년 6월 4일. https://www.etoday.co.kr/news/view/1902246
-19. 세계일보. 「회원 3200만명 사진 170억장 달해」. 2025년 2월 15일. https://www.segye.com/newsView/20250210518386
-20. 디지털인사이트(ditoday). 「말 많고 탈 많은 카카오, 결국 다음 영화 종료한다」. 다음 영화 종료 보도. https://ditoday.com/?p=87155 ; 아시아경제. 「다음 영화 24년 만에 종료」 영문판, 2023년 12월 20일. https://view.asiae.co.kr/en/article/2023122019162411244
+14. 법제처 국가법령정보센터. 도서관법(법률 제21745호, 2026.6.2 일부개정, 2026.12.3 시행). https://www.law.go.kr
+15. 국회 문화체육관광위원장. 「도서관법 일부개정법률안(대안)」. 2026.4.22. https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218534/detailRP
+16. 뉴시스. 「싸이월드 웹페이지·모바일앱 접속 불가」. 2019.10.11. https://mobile.newsis.com/view/NISX20191011_0000796342
+17. 뉴시스. 「싸이월드, 지난 11일 예고 없이 사이트 접속 불가」. 2019.10.15. https://mobile.newsis.com/view/NISX20191015_0000799534
+18. 이투데이. 「싸이월드, 결국 역사 속으로…지난달 폐업처리, '사진 등 자료 복구 어려워'」. 2020.6.4. https://www.etoday.co.kr/news/view/1902246
+19. 세계일보. 「회원 3200만명 사진 170억장 달해」. 2025.2.15. https://www.segye.com/newsView/20250210518386
+20. 디지털인사이트(ditoday). 「말 많고 탈 많은 카카오, 결국 다음 영화 종료한다」. 다음 영화 종료 보도. https://ditoday.com/?p=87155 ; 아시아경제. 「다음 영화 24년 만에 종료」 영문판, 2023.12.20. https://view.asiae.co.kr/en/article/2023122019162411244
 
 === en
 <p class="kw"><span>Keywords</span> link rot, web archive, Internet Archive, National Library of Korea, legal deposit, Cyworld, digital preservation</p>
