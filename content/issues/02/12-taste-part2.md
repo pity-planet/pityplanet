@@ -393,33 +393,33 @@ date: 2026-12-18
 
 ## 참고문헌
 
-1. 스위트스팟. 팝가 집계, 2025년 1~11월 팝업 3,077건. 보도 인용: 바이라인네트워크. 「스위트스팟 “올해 팝업 수 109% 증가…패션 제일 많아”」. 2025.12.10. https://byline.network/2025/12/10_19282873/
+1. 스위트스팟. 팝가 집계, 2025년 1~11월 팝업 3,077건. 보도 인용: 바이라인네트워크. 「스위트스팟 '올해 팝업 수 109% 증가…패션 제일 많아'」. 2025.12.10. https://byline.network/2025/12/10_19282873/
 2. 스위트스팟. 「2026 상반기 팝업스토어 트렌드 리포트」. 보도 인용: 파이낸셜뉴스. 2026.7.7. https://www.fnnews.com/news/202607071046575032
-3. 시사저널. 「[르포] “2시간은 기다려야 돼요”…성수 팝업스토어, 피로도 한계치 왔나」. 2026.5.13. https://v.daum.net/v/20260513112353993
+3. 시사저널. 「[르포] '2시간은 기다려야 돼요'…성수 팝업스토어, 피로도 한계치 왔나」. 2026.5.13. https://v.daum.net/v/20260513112353993
 4. 뉴데일리. 「무신사 '자본·인프라'와 29CM '큐레이션' 결합…온오프라인 연계한 '포스트 백화점' 부상」. 2026.2.20. https://biz.newdaily.co.kr/site/data/html/2026/02/20/2026022000049.html
 5. 마크로밀 엠브레인 트렌드모니터. 「2026 주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명, 조사 2026.7.28~30). 2026.8.18 공표. https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
 6. Goffman, Erving. The Presentation of Self in Everyday Life. New York: Doubleday, 1959.
-7. Hogan, Bernie. "The Presentation of Self in the Age of Social Media: Distinguishing Performances and Exhibitions Online." Bulletin of Science, Technology & Society 30(6) (2010): 377–386. https://doi.org/10.1177/0270467610385893
-8. Marwick, Alice E., and danah boyd. "I Tweet Honestly, I Tweet Passionately: Twitter Users, Context Collapse, and the Imagined Audience." New Media & Society 13(1) (2011): 114–133. https://doi.org/10.1177/1461444810365313
-9. Diehl, Kristin, Gal Zauberman, and Alixandra Barasch. "How Taking Photos Increases Enjoyment of Experiences." Journal of Personality and Social Psychology 111(2) (2016): 119–140. https://doi.org/10.1037/pspa0000055
-10. Barasch, Alixandra, Gal Zauberman, and Kristin Diehl. "How the Intention to Share Can Undermine Enjoyment: Photo-Taking Goals and Evaluation of Experiences." 워킹페이퍼(SSRN), 2018. https://doi.org/10.2139/ssrn.3113448
-11. Berger, Jonah, and Chip Heath. "Where Consumers Diverge from Others: Identity Signaling and Product Domains." Journal of Consumer Research 34(2) (2007): 121–134. https://doi.org/10.1086/519142
+7. Hogan, Bernie. 「The Presentation of Self in the Age of Social Media: Distinguishing Performances and Exhibitions Online」. Bulletin of Science, Technology & Society 30(6) (2010): 377–386. https://doi.org/10.1177/0270467610385893
+8. Marwick, Alice E., and danah boyd. 「I Tweet Honestly, I Tweet Passionately: Twitter Users, Context Collapse, and the Imagined Audience」. New Media & Society 13(1) (2011): 114–133. https://doi.org/10.1177/1461444810365313
+9. Diehl, Kristin, Gal Zauberman, and Alixandra Barasch. 「How Taking Photos Increases Enjoyment of Experiences」. Journal of Personality and Social Psychology 111(2) (2016): 119–140. https://doi.org/10.1037/pspa0000055
+10. Barasch, Alixandra, Gal Zauberman, and Kristin Diehl. 「How the Intention to Share Can Undermine Enjoyment: Photo-Taking Goals and Evaluation of Experiences」. 워킹페이퍼(SSRN), 2018. https://doi.org/10.2139/ssrn.3113448
+11. Berger, Jonah, and Chip Heath. 「Where Consumers Diverge from Others: Identity Signaling and Product Domains」. Journal of Consumer Research 34(2) (2007): 121–134. https://doi.org/10.1086/519142
 12. Veblen, Thorstein. The Theory of the Leisure Class. New York: Macmillan, 1899.
 13. Baudrillard, Jean. The Consumer Society: Myths and Structures. Trans. Chris Turner. London: Sage, 1998. (프랑스어 원저 La Société de consommation, Paris: Denoël, 1970)
 14. Bourdieu, Pierre. Distinction: A Social Critique of the Judgement of Taste. Trans. Richard Nice. Cambridge, MA: Harvard University Press, 1984. (프랑스어 원저 La Distinction, 1979)
-15. Holt, Douglas B. "Does Cultural Capital Structure American Consumption?" Journal of Consumer Research 25(1) (1998): 1–25.
-16. Pine, B. Joseph, II, and James H. Gilmore. "Welcome to the Experience Economy." Harvard Business Review 76(4) (1998): 97–105.
+15. Holt, Douglas B. 「Does Cultural Capital Structure American Consumption?」 Journal of Consumer Research 25(1) (1998): 1–25.
+16. Pine, B. Joseph, II, and James H. Gilmore. 「Welcome to the Experience Economy」. Harvard Business Review 76(4) (1998): 97–105.
 17. Chayka, Kyle. Filterworld: How Algorithms Flattened Culture. New York: Doubleday, 2024.
-18. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856.
+18. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. 「Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market」. Science 311(5762) (2006): 854–856.
 19. 마크로밀 엠브레인 트렌드모니터. 「2025 주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명, 조사 2025.8.19). https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3277&code=0401&trendType=CKOREA
-20. Peterson, Richard A., and Roger M. Kern. "Changing Highbrow Taste: From Snob to Omnivore." American Sociological Review 61(5) (1996): 900–907.
-21. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. "Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'". 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
-22. Festinger, Leon. "A Theory of Social Comparison Processes." Human Relations 7(2) (1954): 117–140.
-23. Belk, Russell W. "Possessions and the Extended Self." Journal of Consumer Research 15(2) (1988): 139–168.
-24. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27.
+20. Peterson, Richard A., and Roger M. Kern. 「Changing Highbrow Taste: From Snob to Omnivore」. American Sociological Review 61(5) (1996): 900–907.
+21. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. 「Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'」. 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
+22. Festinger, Leon. 「A Theory of Social Comparison Processes」. Human Relations 7(2) (1954): 117–140.
+23. Belk, Russell W. 「Possessions and the Extended Self」. Journal of Consumer Research 15(2) (1988): 139–168.
+24. Zajonc, Robert B. 「Attitudinal Effects of Mere Exposure」. Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27.
 25. 뉴시스. 「SNS 세대차이…Z세대는 '인스타그램', 50·60대는 '밴드'」(정보통신정책연구원 「세대별 SNS 이용 현황」, 한국미디어패널조사 기반). 2024.5.21. https://www.newsis.com/view/NISX20240521_0002741833
-26. Kijima, Yoshimasa. "Cultural Omnivorousness of Young People in Japan, South Korea, and the United States: Using Latent Class Analysis." Japanese Journal of Sociology 34(1) (2025): 6–23. https://doi.org/10.1111/ijjs.12175
-27. Hennion, Antoine. "Those Things That Hold Us Together: Taste and Sociology." Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
+26. Kijima, Yoshimasa. 「Cultural Omnivorousness of Young People in Japan, South Korea, and the United States: Using Latent Class Analysis」. Japanese Journal of Sociology 34(1) (2025): 6–23. https://doi.org/10.1111/ijjs.12175
+27. Hennion, Antoine. 「Those Things That Hold Us Together: Taste and Sociology」. Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
 
 === en
 <p class="kw"><span>Keywords</span> taste, display, consumption, sign value, cultural capital, curation, popup store, social media, experience economy</p>
