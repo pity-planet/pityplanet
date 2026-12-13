@@ -223,12 +223,12 @@ date: 2026-12-17
 
 ## 참고문헌
 
-1. 광주예술의전당(현 전남광주통합특별시예술의전당). 누리집 공연안내 > 공연일정, 2025년 1월~12월 월별 목록과 달력, 항목별 상세. 2026년 12월 12일 열람. https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101
-2. 무등일보. 「리모델링 마친 광주예술의전당···달라진 점은?」. 2023년 7월 17일. https://www.mdilbo.com/detail/EHdc4G/699061
+1. 광주예술의전당(현 전남광주통합특별시예술의전당). 누리집 공연안내 > 공연일정, 2025년 1월~12월 월별 목록과 달력, 항목별 상세. 2026.12.12 열람. https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0101
+2. 무등일보. 「리모델링 마친 광주예술의전당···달라진 점은?」. 2023.7.17. https://www.mdilbo.com/detail/EHdc4G/699061
 3. 광주예술의전당. 누리집 대관안내 > 대관절차, 대관비용(사용료). https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0301, https://gjart.gwangju.go.kr/ko/cmd.do?opencode=p0302
 4. 예술경영지원센터. 「2024 공연예술조사(2023년 기준) 주요 결과(요약)」, 시설별 수입 표. https://gokams.or.kr/DATA/GO/2024 공연예술조사 주요결과 요약.pdf
-5. 광주드림. 「올해 광주예술의전당 기획연 상반기 프로그램은?」. 2025년 2월 3일. https://www.gjdream.com/news/articleView.html?idxno=653295
-6. 뉴시스. 「광주예술의전당, 창작극장 탈바꿈…"공연 절반 이상 제작"」. 파이낸셜뉴스 게재, 2025년 8월 11일. https://www.fnnews.com/news/202508111644462821
+5. 광주드림. 「올해 광주예술의전당 기획연 상반기 프로그램은?」. 2025.2.3. https://www.gjdream.com/news/articleView.html?idxno=653295
+6. 뉴시스. 「광주예술의전당, 창작극장 탈바꿈…'공연 절반 이상 제작'」. 파이낸셜뉴스 게재, 2025.8.11. https://www.fnnews.com/news/202508111644462821
 
 === en
 <p class="kw"><span>Keywords</span> Gwangju Arts Center, venue rental, in-house programming, municipal ensembles, ticket prices, free admission</p>
