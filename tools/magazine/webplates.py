@@ -166,3 +166,10 @@ CSS += """
 .fb,.vtabs a,.fc-a,.fc-no,.fd-n,.row .g,.bn-ctl button{font-family:'MagPx','MagKR',sans-serif}
 .dek,.lede,.cat-l,.fc-d,.row .d{text-align:justify;word-break:normal}
 """
+
+CSS += """
+.art-text aside.term,.art-text aside.term p,.art-text p.gloss,.art-text blockquote.rq,.art-text blockquote.rq p{text-align:justify;word-break:normal}
+html[lang] .art-text .ko>p.gloss,html[lang] .art-text .en>p.gloss{text-align:justify}
+main button[data-pal],main button[data-save],main button[data-share],.btn{font-family:'MagPx','MagKR',sans-serif}
+.vtabs a{font-family:'MagPx','MagKR',sans-serif}
+"""
