@@ -37,10 +37,10 @@
 @media(prefers-reduced-motion:reduce){#mpanel a,#sbtn,#lg{transition:none}}
 
 /* ---------- lock-up (menu button + logo in one outlined box) and cream index card ---------- */
-.lock{height:34px;border:1px solid var(--k)}
-#mbtn{width:32px;height:32px;border-right:1px solid var(--k);transition:background .12s}
+.lock{height:34px}
+#mbtn{width:34px;height:34px;transition:background .12s}
 #mbtn:hover,#mbtn[aria-expanded=true]{background:var(--a);color:var(--af,#0B0B0B)}
-.lock .brand.wm{width:151px;padding:0 12px 0 11px}
+.lock .brand.wm{width:128px;margin-left:6px}
 #mpanel{background:var(--p);border-top:1px solid var(--k);border-bottom:1px solid var(--k);box-shadow:0 7px 0 var(--a)}
 #mpanel .in{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:0 56px;padding-top:26px;padding-bottom:0}
 #mpanel .mg{display:block}
@@ -67,8 +67,8 @@
  #sbtn{width:32px;height:32px}
  #lg{height:32px;min-width:40px;padding:0 8px}
  .lock{height:32px}
- #mbtn{width:30px;height:30px}
- .lock .brand.wm{width:130px;padding:0 10px}
+ #mbtn{width:32px;height:32px}
+ .lock .brand.wm{width:108px;margin-left:4px}
  #mpanel{max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px)}
  #mpanel .in{grid-template-columns:minmax(0,1fr);gap:0;padding-top:16px}
  #mpanel .mg{margin-bottom:14px}
