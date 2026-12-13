@@ -150,7 +150,7 @@ date: 2026-12-28
 
 ### 3. 돈은 현장에, 노출은 영상에
 
-표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지를 닫으며 재단은 누구나 쉽게 영상을 만들 수 있게 되었다고 설명했다.[^24] 공연을 여는 비용은 그대로여서, 임대료와 인건비와 음향 장비를 영상 앱이 대신해 주지는 못한다. 한국음악레이블산업협회 회장도 공연장 감소와 인건비 상승을 어려움의 이유로 꼽았다.[^8] 공연을 여는 비용은 그대로인데 영상을 보는 데는 돈이 들지 않으니, 청중이 영상에 머물고 공연장까지 오지 않는 까닭 하나가 여기 있다고 필자는 추정한다.
+표 1의 비대칭은 비용이 놓인 자리와 관련이 있다. 영상을 만드는 비용은 낮아졌다. 온스테이지를 닫으며 재단은 누구나 쉽게 영상을 만들 수 있게 되었다고 설명했다.[^24] 공연을 여는 비용은 그대로여서, 임대료와 인건비와 음향 장비를 영상 앱이 대신해 주지는 못한다. 한국음악레이블산업협회 회장도 공연장 감소와 인건비 상승을 어려움의 이유로 꼽았다.[^8] 영상을 보는 데는 돈이 들지 않으니, 청중이 영상에 머물고 공연장까지 오지 않는 까닭 하나가 여기 있다고 필자는 추정한다.
 
 반대 해석도 가능하다. 영상은 처음부터 공연으로 이끄는 홍보 수단이므로 영상에서 돈이 오가지 않아도 결함이 아니라는 입장이다. 이 입장을 받아들이면 문제는 다른 곳으로 옮겨 간다. 홍보가 공연 관객으로 돌아오는지를 재는 일이 없었다는 점이다. 온스테이지가 내놓은 숫자는 누적 조회(2020년 2억 회, 종료 때 3억 회 이상)였고 공연 관람과 이은 숫자는 없었다.
 
@@ -310,7 +310,7 @@ date: 2026-12-28
 <p class="src">자료: 온스테이지 10주년과 종료 보도. 2023년 값은 "2700여 편"이다. 막대 길이는 3,000편을 끝으로 한다.[^44][^24]</p>
 </figure>
 
-매주 한 편씩 올렸다면 3년에 150편 남짓이지만 실제 증가분은 그 일곱 배가 넘는다. 표 4에서 2020년 뒤 정규 외 건수는 26건뿐이므로, 이 차이는 한 회차의 곡을 따로따로 올린 방식이나 두 보도의 집계 기준 차이에서 왔을 가능성이 크다. 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 2020년 기준으로 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자에는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 백예린, 박문치가 들어 있고, 국악과 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
+매주 한 편씩 올렸다면 3년에 150편 남짓이지만 실제 증가분은 그 일곱 배가 넘는다. 표 4에서 2020년부터 2023년까지 정규 외 건수는 26건뿐이므로, 이 차이는 한 회차의 곡을 따로따로 올린 방식이나 두 보도의 집계 기준 차이에서 왔을 가능성이 크다. 이날치와 앰비규어스 댄스 컴퍼니가 함께한 영상은 2020년 기준으로 408만 회를 넘겼다. 종료 보도가 꼽은 대표 출연자에는 이날치, 잠비나이, 혁오, 잔나비, 새소년, 빈지노, 백예린, 박문치가 들어 있고, 국악과 블루스, 월드 뮤직, 힙합이 한 프로그램에 모였다.
 
 ### 3. 13년의 기록
 
@@ -383,7 +383,7 @@ date: 2026-12-28
 
 비영리 재단 사업이어서 수익 없이도 13년을 이어 갔을 것으로 추정한다. 플랫폼화 이론의 말로 하면 온스테이지는 플랫폼 의존에서 비교적 자유로운 창구였다. 대신 한 재단의 결정에 의존했다. 재단의 방침이 바뀌면 끝나는 구조였고 실제로 그렇게 끝났다.
 
-재단의 설명대로 영상을 만들기는 쉬워졌다. 그러나 이 설명은 제작 쪽 이야기다. 누가 만든 영상을 누가 보게 되는지는 다른 문제다. 영상이 많아질수록 어떤 영상을 믿고 볼지 고르기 어려워진다. 이 점에서 큐레이션의 수요는 오히려 커졌을 수 있다. 반대로 읽는 사람도 있다. 추천 알고리즘이 개인에게 맞는 영상을 찾아 주니 사람의 큐레이션이 필요 없어졌다는 해석이다. 가리려면 신인이 어떤 경로로 발견되는지 따로 조사해야 한다. 온스테이지가 비운 자리를 해외 채널은 어떤 재원과 형식으로 채우고 있는지 다음 장에서 견준다.
+재단의 설명대로 영상을 만들기는 쉬워졌다. 그러나 이 설명은 제작 쪽 이야기다. 누가 만든 영상을 누가 보게 되는지는 다른 문제다. 영상이 많아질수록 어떤 영상을 믿고 볼지 고르기 어려워진다. 이 점에서 큐레이션의 수요는 오히려 커졌을 수 있다. 반대로 읽는 사람도 있다. 추천 알고리즘이 개인에게 맞는 영상을 찾아 주니 사람의 큐레이션이 필요 없어졌다는 해석이다. 어느 쪽이 맞는지 가리려면 신인이 어떤 경로로 발견되는지 따로 조사해야 한다. 온스테이지가 비운 자리를 해외 채널은 어떤 재원과 형식으로 채우고 있는지 다음 장에서 견준다.
 
 ## Ⅵ. 해외 사례
 
@@ -453,7 +453,7 @@ date: 2026-12-28
 
 같은 기사는 한 곡이 한 번 재생될 때 발생하는 금액을 약 7원으로 단순 계산했다. 이 계산에서 작사·작곡 몫은 0.7원, 실연자 몫은 0.4원 안팎이다. 7원은 기사의 가정에 따른 값이며 고정 단가가 있다는 뜻이 아니다. 기사는 국제음반산업협회 자료를 인용해 상위 1%의 트랙이 전체 스트리밍의 80% 이상을 차지한다고 전한다. 비례배분에서는 재생이 쏠릴수록 쏠린 곡이 풀을 가져간다. 재생 수가 적은 곡의 몫은 작다.
 
-대안으로 이용자 중심 정산이 논의된다. 각 이용자의 구독료를 그 이용자가 들은 곡에만 나누는 방식이다. 국내에서는 네이버 바이브가 2020년에 이 방식을 도입했다. 디저가 2023년 유니버설뮤직과 내놓은 방식은 전문 음악가의 재생에 가중치를 주는 아티스트 중심 모델로, 이용자 중심 정산과는 다르다. 업계 전반으로 퍼지지는 않았다.
+대안으로 이용자 중심 정산이 논의된다. 각 이용자의 구독료를 그 이용자가 들은 곡에만 나누는 방식이다. 국내에서는 네이버 바이브가 2020년에 이 방식을 도입했으나 업계 전반으로 퍼지지는 않았다. 디저가 2023년 유니버설뮤직과 내놓은 방식은 전문 음악가의 재생에 가중치를 주는 아티스트 중심 모델로, 이용자 중심 정산과는 다르다.
 
 학술 논의도 한쪽으로 모이지 않는다. Hesmondhalgh는 스트리밍 비판이 곡당 단가에 쏠려 있고 체계 전체를 보지 못한다고 짚으면서, 이용자 중심 정산으로 바꾸는 방안을 따졌다. 그는 지금의 체계가 이전의 음반 체계처럼 불평등과 열악한 노동 조건을 이어 간다고 보고, 더 나은 논의를 위해 서비스와 음악 사업자가 이용과 지급을 투명하게 밝혀야 한다고 제안했다.[^58] Lei는 슈퍼스타의 한계비용이 가장 낮을 때 비례배분이 이용자 중심보다 효율과 공정성에서 앞서며 전환이 오히려 수익 격차를 키울 수 있다는 모형 결과를 냈다.[^59] 어느 방식이 인디 뮤지션에게 낫다고 단정하기 어렵고, 두 연구가 함께 가리키는 것은 이용과 지급을 공개하는 일이다.
 
@@ -599,7 +599,7 @@ date: 2026-12-28
 21. Prey, Robert. "Nothing Personal: Algorithmic Individuation on Music Streaming Platforms." *Media, Culture & Society* 40(7), 2018, pp. 1086–1100. doi:10.1177/0163443717745147
 22. 「네이버 뮤지션 리그의 인디 뮤지션 지원방식」. 『경영과 사례연구』 44(2), 2022, pp. 25–39. doi:10.55685/bcr.2022.44.2.25
 23. 유재선. 「'명함라이브' 사용자 평가를 통한 유튜브 음악 콘텐츠 홍보 및 개선방안 연구」. 『한국엔터테인먼트산업학회논문지』 14(4), 2020, pp. 105–120. doi:10.21184/jkeia.2020.6.14.4.105
-24. 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.13. https://www.newsis.com/view/NISX20231013_0002482467
+24. 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.17. https://www.newsis.com/view/NISX20231013_0002482467
 25. 국민이 말하는 정책(정책기자단). 「보고 싶은 공연도, 타야 할 열차도…암표 때문에 놓치지 않으려면」. 2026.10.29. https://www.korea.kr/news/reporterView.do?newsId=148974501
 26. 서울경제. 「부산 인디공연장 방문 최휘영 "비틀스도 라이브클럽서 시작…현행 제도 개선"」. 2026.11. https://www.sedaily.com/article/20116816
 27. 이재복. 「라이브클럽의 제도주의·규제정책적 해석」. 서울대학교 학위논문, 2026. https://hdl.handle.net/10371/233737
@@ -786,6 +786,8 @@ According to the KOPIS year-end report of the Korea Arts Management Service, tic
 
 The amended Performance Act passed the National Assembly on January 29, 2026 and took effect on August 28. The ministry said that by October 1 about 68,000 scalping reports had reached the reporting bodies, about 2,000 a day and 17 times the previous year's rate.[^25] The issue stands out in large concerts. For small shows the task is the reverse: filling the house.
 
+
+
 ### 2. Dance, and be suspended
 
 A live club is a small venue that sells drinks and food while a band plays on a stage; most are in Hongdae. Most operate as general restaurants under the Food Sanitation Act. A 1999 revision of the Act's enforcement decree made performances by singers and players possible in general restaurants.[^1] Guests may not dance in a general restaurant. The business types in which dancing is allowed are entertainment bars and performance venues. Entertainment bars carry an additional tax of 13% of sales and cannot admit minors. To register as a performance venue a place must stage shows on at least 90 days a year or 30 consecutive days.[^26] In 2015 Mapo District made an ordinance allowing dancing in the seating area of general restaurants that meet safety facility standards.[^3]
@@ -842,7 +844,7 @@ In the Korea Creative Content Agency's 2024 music user survey, 86.1% listened to
 <p class="src">Source: Korea Creative Content Agency, 2024 Music User Survey. Multiple responses allowed. Bar length ends at 70%.[^8][^35]</p>
 </figure>
 
-The share of offline-concert goers who saw indie shows such as those at live clubs fell from 27.5% in 2022 to 15.4% in 2024.
+The share of offline-concert goers who saw indie shows such as those at live clubs fell from 27.5% in 2022 to 15.4% in 2024. 
 
 <figure class="chart" id="fig4">
 <figcaption><b>Figure 4</b> Share who saw indie shows such as live club performances (%)</figcaption>

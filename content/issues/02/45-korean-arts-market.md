@@ -15,7 +15,7 @@ category_en: Culture
 category: culture
 order: 2
 author: 에디터 @yhk
-summary_ko: 2025년 공연 티켓 판매액은 1조 7,326억 원으로 기록을 세웠는데 2026년 3분기에는 비수도권 판매액이 약 37% 줄었고, 미술시장은 2년 연속 감소 뒤 처음 반등해 6,382억 원이 되었다. 이 연구는 늘어난 매출이 어디에 쌓였는지 확인하려고 공연, 미술, 영화, 독서, 음악과 예술인 소득의 최신 자료를 한 해 안에 놓는다.\n방법은 예술경영지원센터의 KOPIS 연간 보고서와 미술시장조사, 영화진흥위원회 결산 보고서, 문화체육관광부의 독서·관람·예술인 조사와 문화체육관광부의 예산 확정 보도자료를 기준 자료로 삼고, 후원과 예산 정부안은 보도된 값을 써서 정의의 차이를 밝히는 것이다.\n공연 판매액 증가는 예매수 10.8%와 단가 7.2%가 함께 만들었고, 판매액의 59.9%가 대중예술에서, 30.7%가 1만 석 이상 공연장에서, 82.7%가 인구의 51.0%인 수도권에서 나왔다. 광주는 판매액이 전국의 1.64%로 인구 비중에 못 미치고 70.8%가 대중음악이어서 2026년에 반기마다 50% 안팎으로 오르내렸다. 미술의 반등은 작품 수가 줄고 평균 가격이 오른 경매가 끌었고 공공 구입은 10.1% 줄었다. 극장 매출은 12.4%, 성인 독서율은 4.5%포인트 내려갔고 예술인의 연평균 수입은 1,055만 원이다.\n시장은 커졌으나 늘어난 돈이 닿는 곳은 좁다. 2027년 확정 예산이 청년문화패스를 361억 원에서 6,855억 원으로 늘리므로 사용처와 지역을 함께 설계하라고 제안한다. 다만 공연 외 수치는 보도 인용이고 2026년 3분기는 잠정값이다.
+summary_ko: 2025년 공연 티켓 판매액은 1조 7,326억 원으로 기록을 세웠는데 2026년 3분기에는 비수도권 판매액이 약 37% 줄었고, 미술시장은 2년 연속 감소 뒤 처음 반등해 6,382억 원이 되었다. 이 연구는 늘어난 매출이 어디에 쌓였는지 확인하려고 공연, 미술, 영화, 독서, 음악과 예술인 소득의 최신 자료를 한 해 안에 놓는다.\n방법은 예술경영지원센터의 KOPIS 연간 보고서와 미술시장조사, 영화진흥위원회 결산 보고서, 문화체육관광부의 독서·관람·예술인 조사와 문화체육관광부의 예산 확정 보도자료를 기준 자료로 삼고, 후원과 예산 정부안은 보도된 값을 써서 정의의 차이를 밝히는 것이다.\n공연 판매액 증가는 예매수 10.8%와 단가 7.2%가 함께 만들었고, 판매액의 59.9%가 대중예술에서, 30.7%가 1만 석 이상 공연장에서, 82.7%가 인구의 51.0%인 수도권에서 나왔다. 광주는 판매액이 전국의 1.64%로 인구 비중에 못 미치고 70.8%가 대중음악이어서, 2026년 상반기에는 판매액이 52.4% 늘고 3분기에는 전남과 합친 단위로 43.8% 줄었다. 미술의 반등은 작품 수가 줄고 평균 가격이 오른 경매가 끌었고 공공 구입은 10.1% 줄었다. 극장 매출은 12.4%, 성인 독서율은 4.5%포인트 내려갔고 예술인의 연평균 수입은 1,055만 원이다.\n시장은 커졌으나 늘어난 돈이 닿는 곳은 좁다. 2027년 확정 예산이 청년문화패스를 361억 원에서 6,855억 원으로 늘리므로 사용처와 지역을 함께 설계하라고 제안한다. 다만 공연 외 수치는 보도 인용이고 2026년 3분기는 잠정값이다.
 summary_en: Performing-arts ticket sales reached a record 1.7326 trillion won in 2025, yet in the third quarter of 2026 sales outside the capital area fell by about 37%, and the art market rose for the first time after two years of decline, to 638.2 billion won. This study asks where the larger pie has settled, and sets recent figures for live performance, art, film, reading, music and artists' income side by side. It reads the KOPIS annual report, the art market survey, the Korean Film Council review and the MCST reading, attendance and artists' surveys in the original, reads the MCST press release on the settled budget, and cites corporate support and the budget proposal through the press, and states where definitions differ. The 18.8% rise in ticket sales came from 10.8% more tickets and a 7.2% higher average price. Popular entertainment produced 59.9% of sales, venues of 10,000 seats or more 30.7%, and the capital area, home to 51.0% of the population, 82.7%. Gwangju accounted for 1.64% of national sales, below its population share, and 70.8% of that was popular music, so its figures swung by about 50% from one half-year to the next in 2026. The art market's rebound was led by auctions, where fewer works sold at higher average prices, while public purchases fell 10.1%. Cinema revenue fell 12.4%, the adult reading rate fell 4.5 points, and artists earn 10.55 million won a year on average. The market has grown, but the money reaches few places. Because the settled 2027 budget raises the Youth Culture Pass from 36.1 billion to 685.5 billion won, the study proposes that where and how it can be spent be designed together. Figures outside live performance are cited from press reports, and the 2026 third-quarter figures are provisional.
 tags: 문화예술 시장 / arts market / 文化芸術市場 / marché de la culture / 공연 / performing arts / 公演 / spectacle vivant / 티켓 판매 / ticket sales / チケット販売 / vente de billets / 수도권 집중 / capital-area concentration / 首都圏集中 / concentration dans la capitale / 미술시장 / art market / 美術市場 / marché de l'art / 광주 / Gwangju / 光州 / Gwangju / 비용병 / cost disease / コスト病 / maladie des coûts / 슈퍼스타 경제학 / economics of superstars / スーパースターの経済学 / économie des superstars / 예술인 소득 / artists' income / 芸術家の所得 / revenu des artistes / 관람률 / attendance rate / 観覧率 / taux de fréquentation / 수요 보조 / demand subsidy / 需要補助 / subvention de la demande / KOPIS / KOPIS / KOPIS / KOPIS
 date: 2026-12-15
@@ -140,7 +140,7 @@ date: 2026-12-15
 
 장르마다 공급과 수요의 모양이 다르다. 연극은 공연 건수가 19.0% 늘었는데 예매수는 4.6%, 판매액은 5.7% 늘어 공급이 수요를 앞질렀다. 클래식은 예매수가 1.2% 늘었고 판매액이 17.2% 줄었으며 1매당 평균이 18.2% 내렸다. 예술경영지원센터는 무료나 저가 공연의 비중이 높아졌기 때문이라고 해석한다. 국악도 예매수가 8.3% 늘고 판매액이 3.8% 줄었다. 뮤지컬은 건수가 13.9%, 판매액이 7.2% 늘었고, 예매수가 약 8.9%로 판매액보다 빨리 늘어 1매당 평균은 1.6% 내렸다(필자 계산).
 
-비용병의 관점으로 보면 클래식, 연극, 국악은 인건비 상승을 입장료로 옮기기 어렵다. 다만 이 장르의 1매당 평균이 낮은 데에는 무료 표도 큰 몫을 한다. 유료 예매 비율로 나누어 유료 표만의 평균을 어림하면 클래식 약 4만 3,700원, 연극 약 3만 900원, 국악 약 1만 7,000원이다(필자 계산). 부족분은 공공 지원이나 대관 수입, 단원의 다른 일이 메워야 한다. 이 부분은 이론에서 끌어온 해석이고 장르별 제작비 자료는 이 연구에 없다.
+비용병의 관점으로 보면 클래식, 연극, 국악은 인건비 상승을 입장료로 옮기기 어렵다. 다만 이 장르의 1매당 평균이 낮은 데에는 무료 표도 큰 몫을 한다. 유료 예매 비율로 나누어 유료 표만의 평균을 어림하면 클래식 약 4만 3,700원, 연극 약 3만 900원, 국악 약 1만 7,000원이다(필자 계산). 입장료로 메우지 못하는 부족분은 공공 지원이나 대관 수입, 단원의 다른 일이 메워야 한다. 이 부분은 이론에서 끌어온 해석이고 장르별 제작비 자료는 이 연구에 없다.
 
 ### 3. 단가가 오르고 상위 공연에 몰린다
 
@@ -167,7 +167,7 @@ date: 2026-12-15
 <p class="src">자료: 예술경영지원센터, 표 7·8에서 필자 계산.[^1] 5,000~1만 석, 300~1,000석, 좌석 미상 구간은 생략했다. 막대 길이는 100%를 끝으로 한다.</p>
 </figure>
 
-이 숫자를 로젠의 슈퍼스타 구조로 읽으려면 한 단계가 더 필요하다. 로젠이 말한 쏠림은 공연자 사이의 쏠림이고, 공연장 규모별 판매액은 그 쏠림을 멀리서 비출 뿐이다. 큰 공연장은 한 회에 파는 표가 많아 회차당 판매액이 클 수밖에 없다. 다만 이 자료만으로는 쏠림이 새로 생긴 일이라고 말할 수 없다. 2021년에는 상위 10개 점유율이 21.6%로 더 높았다. 코로나 직후 공연 수 자체가 적었던 때라서 같은 비교가 어렵다. 2022년 14.6%, 2023년 13.3%에서 2024년 10.6%로 낮아졌다가 2025년에 다시 올랐다.
+이 숫자를 로젠의 슈퍼스타 구조로 읽으려면 한 단계가 더 필요하다. 로젠이 말한 쏠림은 공연자 사이의 쏠림이고, 공연장 규모별 판매액은 그 쏠림을 멀리서 비출 뿐이다. 큰 공연장은 한 회에 파는 표가 많아 회차당 판매액이 클 수밖에 없다. 이 자료만으로는 쏠림이 새로 생긴 일이라고 말할 수도 없다. 2021년에는 상위 10개 점유율이 21.6%로 더 높았다. 코로나 직후 공연 수 자체가 적었던 때라서 같은 비교가 어렵다. 2022년 14.6%, 2023년 13.3%에서 2024년 10.6%로 낮아졌다가 2025년에 다시 올랐다.
 
 ### 4. 2026년의 두 번의 방향 전환
 
@@ -324,7 +324,7 @@ date: 2026-12-15
 
 광주 인구는 2014년 147만 5,000명에서 11년 새 약 7만 8,000명(5.3%) 줄었다. 2024년에 20~39세가 순유출로 6,005명 빠져나갔고 2015년 이후 해마다 같은 방향이었다.[^24] 광주의 공연 관객 연령 자료는 이 연구에 없다. 그래서 청년 유출이 판매액에 미친 영향은 말할 수 없다.
 
-확인된 것만 정리하면 이렇다. 광주에서 열린 공연의 건수는 인구 비중에 가깝고, 광주에서 팔린 표의 판매액은 인구 비중의 6할이다. 수요를 채우는 장르가 한 곳에 치우쳐 있어서 해마다 대형 공연의 유치 여부가 판매액을 정한다. 클래식은 한 해에 절반 넘게 줄었다. 원인은 이 자료로 알 수 없고 지역 공연장의 기획 목록과 대조해야 한다.
+확인된 것만 정리하면 이렇다. 광주에서 열린 공연의 건수는 인구 비중에 가깝고, 광주에서 팔린 표의 판매액은 인구 비중의 6할이다. 판매액을 채우는 장르가 한 곳에 치우쳐 있어서 해마다 대형 공연의 유치 여부가 판매액을 정한다. 클래식은 한 해에 절반 넘게 줄었다. 원인은 이 자료로 알 수 없고 지역 공연장의 기획 목록과 대조해야 한다.
 
 공연 한 분야만으로는 지역 시장의 사정을 다 말할 수 없다. 다음 장은 같은 해 미술 시장을 놓고 쏠림이 다른 분야에서도 나타나는지 확인한다.
 
@@ -440,7 +440,7 @@ date: 2026-12-15
 | 영화 | 한국영화 매출 | 4,191억 원 | -39.4% |
 | 관람 | 직접 관람률 | 60.2% | -2.8%p |
 | 독서 | 성인 종합독서율 | 38.5% | -4.5%p(2023년 대비) |
-| 후원 | 기업 문화예술 지원 | 1,968억 원 | -7.4% |
+| 후원 | 기업 문화예술 지원 | 1,969억 원 | -7.4% |
 
 소비하는 사람의 수가 줄었는데 판매액이 늘었다면, 이 시장에서 일하는 사람에게 돌아가는 몫이 따로 있는지 물어야 한다. 다음 장은 예술인의 소득과 후원을 본다.
 
