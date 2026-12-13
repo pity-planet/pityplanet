@@ -32,7 +32,6 @@
 }
 /* paragraphs: first-line indent 1em; the first paragraph after a heading, figure, table or quote is not indented */
 .art-text .ko>p+p,.art-text .en>p+p{text-indent:1em}
-.art-text .ko>p.src+p,.art-text .en>p.src+p,.art-text p.kw+p,.art-text p.tcap+p{text-indent:0}
 .art-text p.src,.art-text p.tcap,.art-text p.kw{text-indent:0}
 /* card rhythm: compact chapter turns (no full-screen card) */
 .art-text h2.ch.compact{margin:2.6em 0 .9em;padding-top:12px;border-top:1px solid var(--k)}

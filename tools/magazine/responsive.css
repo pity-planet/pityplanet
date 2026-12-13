@@ -136,8 +136,8 @@ html[lang=en] .art-text p,html[lang=en] .art-text li{word-break:normal;hyphens:a
 /* ---- 10. Term notes: `용어*` in the text, `[*] 용어: 설명` under the paragraph, set small and grey ---- */
 sup.gref{color:var(--a);font-size:.8em;line-height:0;margin-left:1px}
 .art-text p.gloss{font-size:.82em;line-height:1.7;color:#55544e;margin:-.5em 0 1.3em;padding-left:1.5em;text-indent:-1.5em;text-align:left}
-html[lang] .art-text .ko>p.gloss,html[lang] .art-text .en>p.gloss,html[lang] .art-text .ko>p.gloss+p,html[lang] .art-text .en>p.gloss+p{text-indent:-1.5em}
-html[lang] .art-text .ko>p.gloss+p,html[lang] .art-text .en>p.gloss+p{text-indent:0}
+html[lang] .art-text .ko>p.gloss,html[lang] .art-text .en>p.gloss{text-indent:-1.5em}
+html[lang] .art-text .ko>p.gloss+p:not(.gloss),html[lang] .art-text .en>p.gloss+p:not(.gloss){text-indent:1em}
 .art-text p.gloss+p.gloss{margin-top:-1em}
 .art-text p.gloss .gm{color:var(--a);margin-right:.4em}
 .art-text p.gloss b{color:#0B0B0B;font-weight:700;margin-right:.3em}

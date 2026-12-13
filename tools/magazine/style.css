@@ -407,7 +407,6 @@ html[data-fs="1"][lang=en] .art-text{font-size:16px}html[data-fs="3"][lang=en] .
 }
 /* paragraph indent (publishing convention: none after a heading, quote, figure, table or box) */
 .art-text .ko>p,.art-text .en>p{text-indent:1em}
-.art-text .ko>:is(h2,h3,h4,blockquote,figure,aside,div,hr,ul,ol,p.kw)+p,.art-text .en>:is(h2,h3,h4,blockquote,figure,aside,div,hr,ul,ol,p.kw)+p,.art-text .ko>p:first-child,.art-text .en>p:first-child{text-indent:0}
 .art-text .ko>p.tcap,.art-text .en>p.tcap,.art-text .ko>p.kw,.art-text .en>p.kw{text-indent:0}
 /* footnote popup */
 .fnpop{position:fixed;z-index:60;max-width:min(340px,calc(100vw - 16px));background:#F7F3EA;color:#0B0B0B;border:1.5px solid #0B0B0B;padding:10px 12px 9px;box-shadow:4px 4px 0 #0B0B0B;font-family:'MagBody','MagBodyKR',serif;font-size:13.5px;line-height:1.6;text-indent:0}

@@ -210,7 +210,6 @@ CSS += r'''
 CSS += r'''
 /* paragraphs: first-line indent 1em, no space between; the first paragraph of a chapter or section is not indented */
 .abody p{margin:0;text-indent:1em}
-.abody h2+p,.abody h3+p,.abody h4+p,.abody p.kw+p,.abody blockquote+p,.abody .tfig+p,.abody figure+p,.abody ul+p,.abody ol+p,.abody .tw+p{text-indent:0}
 .abody p.kw,.abody p.tcap,.abody p.src,.abody .refs p,.abody blockquote p,.abody figure p,.abody li p{text-indent:0}
 .abody h3{margin-top:1.2em}
 '''
@@ -344,3 +343,4 @@ def quote_visual(quote, i, title):
             f'<div style="left:22mm;right:34mm;top:104mm;font:400 {size}pt/1.65 Mj;word-break:keep-all">{esc(q)}</div>'
             f'<div class="ds-cap" style="left:22mm;bottom:15mm"><b style="color:{O}">{i:02d}</b> {esc(title)}</div>')
 CSS += '.osum p+p{margin-top:2.2mm}\n'
+CSS += '.osum p{text-indent:1em}\n'

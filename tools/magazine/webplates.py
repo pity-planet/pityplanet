@@ -63,7 +63,7 @@ CSS = '''
 '''
 
 CSS += """
-.isub{display:block;font-size:.5em;line-height:1.35;font-weight:400;letter-spacing:0;margin-top:.45em;opacity:.85}
+.isub{font-family:'MagPx','MagKR',sans-serif;display:block;font-size:.5em;line-height:1.35;font-weight:400;letter-spacing:0;margin-top:.45em;opacity:.85}
 """
 
 CSS += """
@@ -82,4 +82,8 @@ CSS += """
 
 CSS += """
 #rnd{font-family:'MagPx','MagKR',sans-serif}
+"""
+
+CSS += """
+.summary .sb .sp{text-indent:1em}
 """
