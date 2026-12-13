@@ -315,3 +315,32 @@ CSS += """
 .ab-ms p{margin:0;font-size:1rem;line-height:1.85;text-align:justify;word-break:normal;line-break:strict;text-indent:0}
 @media(max-width:640px){.ab-ms li{grid-template-columns:2.4rem 1fr}}
 """
+
+CSS += """
+/* chapter card already shows number and title: hide the repeated heading line visually, keep it for anchors, TOC and screen readers */
+.art-text h2.has-shaft>.num,.art-text h2.has-shaft>.cht{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;margin:0!important;padding:0!important;border:0!important}
+.art-text h2.has-shaft{display:block;border-top:0;padding-top:0}
+.art-text h2.has-shaft{position:relative}
+.art-text h2.has-shaft .hl{position:absolute;right:.4rem;top:.4rem;z-index:3;font-size:.8rem;padding:.1rem .4rem;background:#f7f3ea;opacity:.7}
+.shaft,.shaft *{text-align:left!important;text-align-last:left!important;text-justify:auto!important;word-spacing:normal!important}
+"""
+
+CSS += """
+.shaft .sh-t .w:nth-child(2n),.shaft .sh-t .w:nth-child(3n),.shaft.flip .sh-t .w:nth-child(2n){margin-left:0!important}
+.art-text h2.has-shaft .hl{right:.6rem;top:auto;bottom:.5rem;color:#fff;background:rgba(0,0,0,.55);opacity:.85}
+"""
+
+CSS += """
+.shaft .sh-t .w,.shaft.flip .sh-t .w:nth-child(2n){margin-right:.28em!important}
+"""
+
+CSS += """
+#sbtn{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;color:inherit}
+#sbtn svg{display:block}
+"""
+
+CSS += """
+.ab-hero .abt-wm{width:min(100%,980px);margin:1.2rem 0 1.6rem}
+.ab-hero .ab-tag{margin:0}
+.ab-hero{padding-bottom:2rem}
+"""

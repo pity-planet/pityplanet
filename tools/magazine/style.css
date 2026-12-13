@@ -1,3 +1,11 @@
+@font-face{font-family:Px;src:url(fonts/Galmuri11.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Px;src:url(fonts/Galmuri11Bold.woff2) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:PxM;src:url(fonts/GalmuriMono11.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Mj;src:url(fonts/ChosunilboMyeongjo.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Unb;src:url(fonts/Unbounded.woff2) format('woff2');font-weight:200 900;font-display:swap}
+@font-face{font-family:'Galmuri11';src:url(fonts/Galmuri11.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Galmuri11';src:url(fonts/Galmuri11Bold.woff2) format('woff2');font-weight:700 900;font-display:swap}
+@font-face{font-family:'Galmuri Mono';src:url(fonts/GalmuriMono11.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'MagPx';src:url(fonts/Galmuri11.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'MagPx';src:url(fonts/Galmuri11Bold.woff2) format('woff2');font-weight:700 900;font-display:swap}
 @font-face{font-family:'MagPxM';src:url(fonts/GalmuriMono11.woff2) format('woff2');font-weight:400;font-display:swap}

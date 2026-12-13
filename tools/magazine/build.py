@@ -620,7 +620,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a></nav><script src="{B}mag/random.js" defer></script>
+<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a><a id="sbtn" href="{B}search/" aria-label="Search / 검색" title="Search / 검색"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><circle cx="10" cy="10" r="6.2"/><path d="M15 15l6 6"/></svg></a></nav><script src="{B}mag/random.js" defer></script>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
@@ -658,7 +658,7 @@ def foot(B):
     return duo_defs() + f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
-<div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
+
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
 {TICK}<div class="lb" id="lb" hidden><button type="button" aria-label="close">×</button><img alt=""></div>
 <script src="{B}mag/mag.js"></script><script src="{B}mag/shaft.js"></script><script src="{B}mag/tocrail.js"></script></body></html>'''
@@ -1360,8 +1360,7 @@ def about_html():
     ko = lambda t: bi(esc(t), esc(t))
     intro = ''.join(f'<p class="ab-p">{ko(t)}</p>' for t in ABOUT_INTRO)
     mis = ''.join(f'<li><span class="ab-n">{i:02d}</span><div><b class="ab-t">{ko(t)}</b><p>{ko(d)}</p></div></li>' for i, (t, d) in enumerate(ABOUT_MISSION, 1))
-    return f'''<div class="ab-tag"><p class="ab-te hdf">Things that wobble on the web.</p><p class="ab-tk">웹에서 흔들리는 것들.</p></div>
-<div class="ab-intro"><p class="ab-lead">{ko(ABOUT_INTRO[0])}</p>{''.join(f'<p class="ab-p">{ko(t)}</p>' for t in ABOUT_INTRO[1:])}</div>
+    return f'''<div class="ab-intro"><p class="ab-lead">{ko(ABOUT_INTRO[0])}</p>{''.join(f'<p class="ab-p">{ko(t)}</p>' for t in ABOUT_INTRO[1:])}</div>
 <section class="ab-sec"><h2 class="ab-h"><span class="ab-hn">1.</span> <span class="hdf">비전</span> <span class="ab-he">Vision</span></h2>
 <p class="ab-st hdf">{ko(ABOUT_VISION[0])}</p><p class="ab-p">{ko(ABOUT_VISION[1])}</p></section>
 <section class="ab-sec"><h2 class="ab-h"><span class="ab-hn">2.</span> <span class="hdf">미션</span> <span class="ab-he">Mission</span></h2>
@@ -1371,9 +1370,9 @@ def about_html():
 
 def page_about(B='../'):
     h = head(B, 'About', '소개', DESC_EN, DESC_KO)
-    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About .webwobble', '.webwobble 소개')}</h1></div></section>
+    body = f'''{nav(B)}<main><section class="pagehd ab-hero"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="sr">{bi('About .webwobble', '.webwobble 소개')}</h1><div class="abt-wm wm">{WM}</div>
+<div class="ab-tag"><p class="ab-te hdf">Things that wobble on the web.</p><p class="ab-tk">웹에서 흔들리는 것들.</p></div></div></section>
 <section class="sec"><div class="in prose">
-<div class="abt-wm wm">{WM}</div>
 {about_html()}
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <section class="wb" id="wobble"><h2 class="hdf">{hd('Make your own', '흔들어 보기')}</h2>
@@ -1395,7 +1394,7 @@ var old=__OLD__;
 if(old.indexOf(top)>-1&&top!==''){location.replace(base+'planet/'+rest+location.search+location.hash);return}
 document.addEventListener('DOMContentLoaded',function(){document.body.hidden=false})})();
 </script><style>body{font:18px/1.6 monospace;background:#F7F6F3;color:#101010;margin:0;padding:60px 24px;text-align:center}a{color:#101010}</style></head>
-<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/pityplanet/">.webwobble</a> · <a href="/pityplanet/planet/">pityplanet</a></p></body></html>'''
+<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/pityplanet/">.webwobble</a></p></body></html>'''
 
 
 def write(path, s):
@@ -1421,7 +1420,7 @@ def fonts(body_text=''):
     latin = list(range(0x20, 0x250)) + [0x2014, 0x2019, 0x201c, 0x201d, 0x2192, 0x2190, 0x273A]
     sub(os.path.join(src, 'Unb.ttf'), os.path.join(d, 'Unbounded.woff2'), unicodes=latin)
     sub(os.path.join(src, 'IT.ttf'), os.path.join(d, 'InterTight.woff2'), unicodes=latin)
-    sub(os.path.join(src, 'NKR.ttf'), os.path.join(d, 'NotoSansKR.woff2'), text=''.join(sorted(KO_HD)) + ' 0123456789.,:-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
+    sub(os.path.join(src, 'NKR.ttf'), os.path.join(d, 'NotoSansKR.woff2'), text=''.join(sorted(set(body_text) | KO_HD)) + ' 0123456789.,:;-/()+?!\'"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ')
     from fontTools.varLib import instancer as _ins
     for _src, _out in (('SS.ttf', 'SourceSerif4.woff2'), ('SSI.ttf', 'SourceSerif4Italic.woff2')):
         _f = _ins.instantiateVariableFont(TTFont(os.path.join(src, _src)), {'opsz': 14, 'wght': (300, 700)})
@@ -1439,7 +1438,7 @@ def fonts(body_text=''):
     gtxt = ''.join(sorted(set(body_text) | KO_HD)) + ''.join(chr(c) for c in range(0x20, 0x7F)) + '·→←↗'
     sub(os.path.join(src, 'Galmuri11.ttf'), os.path.join(d, 'Galmuri11.woff2'), text=gtxt)
     sub(os.path.join(src, 'Galmuri11-Bold.ttf'), os.path.join(d, 'Galmuri11Bold.woff2'), text=gtxt)
-    sub(os.path.join(src, 'GalmuriMono11.ttf'), os.path.join(d, 'GalmuriMono11.woff2'), text=''.join(chr(c) for c in range(0x20, 0x7F)) + ''.join(sorted(asciikit.USED)))
+    sub(os.path.join(src, 'GalmuriMono11.ttf'), os.path.join(d, 'GalmuriMono11.woff2'), text=''.join(chr(c) for c in range(0x20, 0x7F)) + ''.join(sorted(asciikit.USED)) + ''.join(sorted(c for c in set(body_text) | KO_HD if '\uac00' <= c <= '\ud7a3' or c in '·→←↗')))
     shutil.copy(os.path.join(src, 'Galmuri-OFL.txt'), os.path.join(d, 'OFL-Galmuri.txt'))
     for a, b in (('Unb-OFL.txt', 'OFL-Unbounded.txt'), ('IT-OFL.txt', 'OFL-InterTight.txt'), ('NKR-OFL.txt', 'OFL-NotoSansKR.txt'), ('SS-OFL.txt', 'OFL-SourceSerif4.txt'), ('NSK-OFL.txt', 'OFL-NotoSerifKR.txt')):
         shutil.copy(os.path.join(src, a), os.path.join(d, b))
