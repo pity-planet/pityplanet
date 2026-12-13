@@ -87,8 +87,10 @@ def art_03(iss):
 ARTS = {'01': art_01, '02': art_02, '03': art_03}
 # cover-only drawings (adviser 12/13). WW_COVER_ART="01:a,02:b" picks coverart.py variants; WW_ART03=1.6 scales 03's map+ridge.
 for _k, _v in (x.split(':') for x in os.environ.get('WW_COVER_ART', '').split(',') if ':' in x):
-    ARTS[_k] = dict(coverart.VARIANTS[_k])[_v]
-    ARTS[_k] = (lambda f: (lambda iss: f()))(ARTS[_k])
+    if _v == 'c2':
+        ARTS[_k] = coverart.c01_funnel_words
+    else:
+        ARTS[_k] = (lambda f: (lambda iss: f()))(dict(coverart.VARIANTS[_k])[_v])
 A3 = float(os.environ.get('WW_ART03', '1'))
 MODE = {'01': 'paper', '02': 'flood', '03': 'paper'}
 
