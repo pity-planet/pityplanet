@@ -173,3 +173,7 @@ html[lang] .art-text .ko>p.gloss,html[lang] .art-text .en>p.gloss{text-align:jus
 main button[data-pal],main button[data-save],main button[data-share],.btn{font-family:'MagPx','MagKR',sans-serif}
 .vtabs a{font-family:'MagPx','MagKR',sans-serif}
 """
+
+CSS += """
+.ix .row .g,.ix .row .n{font-family:'MagPx','MagKR',sans-serif}
+"""
