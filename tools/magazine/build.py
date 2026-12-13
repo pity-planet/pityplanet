@@ -780,7 +780,7 @@ def rows(issue, base):
             if fm.get('image'):
                 src = f"@@B@@issues/{issue['num']}/files/{fm['image']}"
                 pv = f' data-pv="{src}" data-pv-ko="{src}"'
-            out.append(f'''<a class="row" href="{base}{a['slug']}/"{pv}>
+            out.append(f'''<a class="row" href="{base}{a['slug']}/"{pv}{ordattr(a)}>
 <span class="n">{i:02d}</span><span class="t hdf">{series_chip(a)}{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</span><span class="ar">→</span></a>''')
     return '<div class="ix">' + ''.join(out) + '</div>'
 
@@ -894,12 +894,12 @@ def home_issues(issues, B):
             lrows.append(flat_row(B, it, a, f' data-i="{it["num"]}" data-c="{c["slug"] if c else ""}"'))
             col = esc(str(fm.get('ink') or it['fm'].get('ink') or it['fm'].get('color') or '#FF3D00'))
             media = card_media(it, a)
-            cards.append(f'''<li class="fc" data-i="{it['num']}" data-c="{c['slug'] if c else ''}" style="--ic:{col}"><a href="{B}issues/{it['num']}/{a['slug']}/"><span class="fc-m">{media}<span class="fc-no">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span></span>
+            cards.append(f'''<li class="fc" data-i="{it['num']}" data-c="{c['slug'] if c else ''}"{ordattr(a)} style="--ic:{col}"><a href="{B}issues/{it['num']}/{a['slug']}/"><span class="fc-m">{media}<span class="fc-no">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span></span>
 <span class="fc-b"><span class="fc-cat">{cat_label(c) if c else ''}</span>{series_chip(a)}<strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></span></a></li>''')
     finder = f'''<section class="sec finder" aria-labelledby="fd-h"><div class="in"><div class="kick" id="fd-h">{bi('Find a piece', '글 찾기')}</div>
 <div class="fts" role="group" aria-label="Issue / 호">{itabs}</div><div class="fts" role="group" aria-label="Category / 분류">{ctabs}</div>
 <form class="sf" role="search" action="{B}search/" method="get"><input class="sq" type="search" name="q" autocomplete="off" aria-label="Search / 검색" placeholder="Search / 검색"><button class="sb2" type="submit">{bi("Search", "검색")}</button></form>
-<div class="fd-bar"><p class="fd-n" aria-live="polite"></p><div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb" data-view="list" aria-pressed="false">{bi("List", "목록 보기")}</button><button type="button" class="fb vb on" data-view="cards" aria-pressed="true">{bi("Cards", "카드 보기")}</button></div></div>
+<div class="fd-bar"><p class="fd-n" aria-live="polite"></p>{sortbar('issue')}<div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb" data-view="list" aria-pressed="false">{bi("List", "목록 보기")}</button><button type="button" class="fb vb on" data-view="cards" aria-pressed="true">{bi("Cards", "카드 보기")}</button></div></div>
 <div class="ix fl" hidden>{''.join(lrows)}</div><ul class="fcs">{''.join(cards)}</ul></div></section>'''
     return banner + finder
 
@@ -948,7 +948,7 @@ def page_home(issues, B=''):
     tick = [('.webwobble', '.webwobble'), (issue_name(fm, 'en'), issue_name(fm, 'ko'))] + [(art_title(a, 'en'), art_title(a, 'ko')) for a in iss['arts']]
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
     alltags = fm.get('tags') or ' / '.join(a['fm'].get('tags', '') for a in iss['arts'] if a['fm'].get('tags'))
-    body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}{home_issues(issues, B)}<script src="{B}mag/home.js" defer></script></main>{foot(B)}'''
+    body = f'''{nav(B)}<main>{masthead(B, TAG_EN, TAG_KO, alltags, 5, f"No.{int(iss['num']):02d}", esc(fm.get('date', '')))}{wg_strip(B, iss)}{home_issues(issues, B)}<script src="{B}mag/home.js" defer></script><script src="{B}mag/sort.js" defer></script></main>{foot(B)}'''
     return fix(h + body, B)
 
 
@@ -1015,11 +1015,33 @@ def vtabs(B, cur):
     return '<div class="vtabs">' + ''.join(f'<a href="{B}{u}"{" aria-current=page" if k == cur else ""}>{bi(e, k_)}</a>' for k, e, k_, u in t) + '</div>'
 
 
+
+_ORD = [0]
+
+
+def ordattr(a, num=None):
+    _ORD[0] += 1
+    return f' data-d="{esc(str(a["fm"].get("date", "")))}" data-o="{_ORD[0]}"'
+
+
+def sortbar(mode='news', B='../'):
+    """정렬 버튼. mode news = 최신순·오래된순, issue = 호 순서·최신순·오래된순, rel = 관련도순·최신순·오래된순(검색)"""
+    if mode == 'news':
+        opts = [('new', 'Newest', '최신순', 1), ('old', 'Oldest', '오래된순', 0)]
+    elif mode == 'issue':
+        opts = [('ord', 'By issue', '호 순서', 1), ('new', 'Newest', '최신순', 0), ('old', 'Oldest', '오래된순', 0)]
+    else:
+        opts = [('rel', 'Relevance', '관련도순', 1), ('new', 'Newest', '최신순', 0), ('old', 'Oldest', '오래된순', 0)]
+    b = ''.join(f'<button type="button" class="fb sb{" on" if on else ""}" data-s="{k}" aria-pressed="{"true" if on else "false"}">{bi(e, ko)}</button>' for k, e, ko, on in opts)
+    own = ' data-own="1"' if mode == 'rel' else ''
+    return f'<div class="sortbar" role="group" aria-label="Sort / 정렬"{own}><span class="sb-l">{bi("Sort", "정렬")}</span>{b}</div>'
+
+
 def flat_row(B, iss, a, extra=''):
     fm = a['fm']; num = int(iss['num'])
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     col = iss['fm'].get('color', '#EB4A2D')
-    return f'''<a class="row{' fr' if extra else ''}" href="{B}issues/{iss['num']}/{a['slug']}/"{extra}>
+    return f'''<a class="row{' fr' if extra else ''}" href="{B}issues/{iss['num']}/{a['slug']}/"{extra}{ordattr(a)}>
 <span class="n" style="color:{col}">{bi(f'No.{num}', f'{num}호')}</span><span class="t hdf">{series_chip(a)}{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{esc(str(fm.get('date', '')))}</span><span class="ar">→</span></a>'''
 
 
@@ -1040,7 +1062,7 @@ def page_category(issues, B='../../'):
         its.sort(key=lambda t: str(t[1]['fm'].get('date', '')), reverse=True)
         sec += f'<div class="cat"><h2 class="cat-h">{cat_label(c)}</h2><p class="cat-l">{bi(esc(nbl(c["line_en"])), esc(nbl(c["line_ko"])))}</p></div>' + ''.join(flat_row(B, i, a) for i, a in its)
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('By category', '분류별 보기')}</h1>{vtabs(B, 'category')}</div></section>
-<section class="sec"><div class="in"><div class="ix">{sec}</div></div></section></main>{foot(B)}'''
+<section class="sec"><div class="in">{sortbar('news')}<div class="ix">{sec}</div></div></section></main><script src="{B}mag/sort.js" defer></script>{foot(B)}'''
     return fix(h + body, B)
 
 
@@ -1073,7 +1095,7 @@ def build_search(issues):
                          'sk': summ_ko, 'se': summ_en,
                          'g': clean(fm.get('tags', '')) + ' ' + clean(fm.get('tag_ko', '')) + ' ' + clean(fm.get('tag_en', '')),
                          'a': clean(fm.get('author', '')) or '@yhk',
-                         'c': c.get('slug', ''), 'ck': c.get('ko', ''), 'ce': c.get('en', ''), 'sr': ser.strip()})
+                         'd': str(fm.get('date', '')), 'c': c.get('slug', ''), 'ck': c.get('ko', ''), 'ce': c.get('en', ''), 'sr': ser.strip()})
             body.append(md_plain(a['ko']))
     write('mag/search.json', json.dumps(meta, ensure_ascii=False, separators=(',', ':')))
     write('mag/search-body.json', json.dumps(body, ensure_ascii=False, separators=(',', ':')))
@@ -1083,7 +1105,8 @@ SEARCHJS = r"""(function(){
 var L=function(){return document.documentElement.lang==='ko'?'ko':'en'};
 var q=document.getElementById('sq'),out=document.getElementById('sres'),note=document.getElementById('sn');
 if(!q)return;var base=document.getElementById('sres').dataset.b;
-var M=null,Bd=null,loading=0;
+var M=null,Bd=null,loading=0,sm='rel';
+var sbs=document.querySelectorAll('.sortbar .sb');sbs.forEach(function(b){b.addEventListener('click',function(){sm=b.dataset.s;sbs.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});run()})});
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rx(t){return new RegExp(t.split('').map(function(c){return c.replace(/[.*+?^${}()|[\]\\/]/g,'\$&')}).join('\s*'),'i')}
 function hl(s,rs){var spans=[];rs.forEach(function(r){var g=new RegExp(r.source,'gi'),m;while((m=g.exec(s))&&m[0].length){spans.push([m.index,m.index+m[0].length])}});spans.sort(function(a,b){return a[0]-b[0]});var o='',p=0;spans.forEach(function(x){if(x[0]<p)return;o+=esc(s.slice(p,x[0]))+'<mark>'+esc(s.slice(x[0],x[1]))+'</mark>';p=x[1]});return o+esc(s.slice(p))}
@@ -1100,7 +1123,7 @@ function run(){
   for(var t=0;t<rs.length;t++){var hit=0;for(var f=0;f<fields.length;f++){if(rs[t].test(fields[f][0])){hit=Math.max(hit,fields[f][1])}}if(!hit)return;sc+=hit}
   var ex=snip(su,rs)||snip(de,rs)||snip(Bd[i],rs)||(su||de).slice(0,120);
   res.push({m:m,sc:sc,ti:ti,ex:ex})});
- res.sort(function(a,b){return b.sc-a.sc||b.m.n-a.m.n});
+ res.sort(function(a,b){if(sm==='new')return b.m.d<a.m.d?-1:b.m.d>a.m.d?1:b.m.n-a.m.n;if(sm==='old')return a.m.d<b.m.d?-1:a.m.d>b.m.d?1:a.m.n-b.m.n;return b.sc-a.sc||b.m.n-a.m.n});
  note.textContent=lang==='ko'?res.length+'편':res.length+(res.length===1?' article':' articles');
  out.innerHTML=res.slice(0,60).map(function(r){var m=r.m;return '<li class="sh" style="--ic:'+m.k+'"><a href="'+base+m.u+'"><span class="sh-n">'+(lang==='ko'?m.n+'호':'No.'+m.n)+'</span><span class="sh-c">'+esc(lang==='ko'?m.ck:m.ce)+'</span><span class="sh-t hdf">'+hl(r.ti,rs)+'</span><span class="sh-x">'+hl(r.ex,rs)+'</span></a></li>'}).join('')||'<li class="sh-0">'+(lang==='ko'?'일치하는 글이 없다.':'No matching article.')+'</li>'}
 q.addEventListener('input',run);
@@ -1109,6 +1132,18 @@ new MutationObserver(run).observe(document.documentElement,{attributes:true,attr
 var m=location.search.match(/[?&]q=([^&]*)/);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '))}run();
 })();"""
 
+
+
+SORTJS = r"""(function(){
+var bar=document.querySelector('.sortbar:not([data-own])');if(!bar)return;
+var runs=[];
+var all=[].slice.call(document.querySelectorAll('[data-d][data-o]'));
+all.forEach(function(el){var prev=el.previousElementSibling;if(prev&&prev.hasAttribute('data-o')&&prev.parentNode===el.parentNode){runs[runs.length-1].items.push(el)}else{runs.push({items:[el]})}});
+runs.forEach(function(r){var last=r.items[r.items.length-1];r.parent=last.parentNode;r.after=last.nextSibling});
+function key(el){return el.getAttribute('data-d')||''}
+function sort(m){runs.forEach(function(r){var a=r.items.slice();a.sort(function(x,y){var o=(+x.getAttribute('data-o'))-(+y.getAttribute('data-o'));if(m==='ord')return o;var c=key(x)<key(y)?-1:key(x)>key(y)?1:0;return (m==='new'?-c:c)||o});var f=document.createDocumentFragment();a.forEach(function(e){f.appendChild(e)});r.parent.insertBefore(f,r.after)})}
+var bs=bar.querySelectorAll('.sb');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});sort(b.dataset.s)})})
+})();"""
 
 
 ISSUES_ALL = []
@@ -1180,7 +1215,7 @@ document.querySelectorAll('.art-text h2[id],.art-text h3[id]').forEach(function(
 def page_search(B='../'):
     h = head(B, 'Search', '검색', 'Search every article.', '모든 글에서 찾는다.')
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Search', '검색')}</div><h1 class="hdf">{hd('Search', '글 검색')}</h1></div></section>
-<section class="sec"><div class="in"><form id="sform" class="sf sfl" role="search" action="" method="get"><input id="sq" class="sq" type="search" name="q" autocomplete="off" autofocus aria-label="Search / 검색" placeholder="Search / 검색"></form><p id="sn" class="sn" aria-live="polite"></p><ol id="sres" class="shs" data-b="{B}"></ol></div></section></main>{foot(B)}<script src="{B}mag/search.js" defer></script>'''
+<section class="sec"><div class="in"><form id="sform" class="sf sfl" role="search" action="" method="get"><input id="sq" class="sq" type="search" name="q" autocomplete="off" autofocus aria-label="Search / 검색" placeholder="Search / 검색"></form>{sortbar('rel')}<p id="sn" class="sn" aria-live="polite"></p><ol id="sres" class="shs" data-b="{B}"></ol></div></section></main>{foot(B)}<script src="{B}mag/search.js" defer></script>'''
     return fix(h + body, B)
 
 
@@ -1195,7 +1230,7 @@ def page_all(issues, B='../../'):
     arts.sort(key=lambda t: str(t[1]['fm'].get('date', '')), reverse=True)
     rows_ = ''.join(flat_row(B, i, a) for i, a in arts)
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('All, newest first', '전체 보기 (최신순)')}</h1>{vtabs(B, 'all')}</div></section>
-<section class="sec"><div class="in"><div class="ix">{rows_}</div></div></section></main>{foot(B)}'''
+<section class="sec"><div class="in">{sortbar('news')}<div class="ix">{rows_}</div></div></section></main><script src="{B}mag/sort.js" defer></script>{foot(B)}'''
     return fix(h + body, B)
 
 
@@ -1210,13 +1245,13 @@ def page_archive(issues, B='../'):
                 cv = f'<div class="cvr cvr-img"><img src="{cover_url(B, i)}" alt="{bi_attr(i)}" width="1586" height="2078" loading="lazy"></div>'
             else:
                 cv = ''
-            items += f'''<a class="iss" href="{B}issues/{i['num']}/">{cv}<div class="cvr" {'hidden ' if cv else ''}style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(issue_parts(fm, 'en')[1]), esc(issue_parts(fm, 'ko')[1]))}</em></div>
+            items += f'''<a class="iss" href="{B}issues/{i['num']}/" data-d="{esc(str(fm.get('date', '')))}" data-o="{int(i['num'])}">{cv}<div class="cvr" {'hidden ' if cv else ''}style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(issue_parts(fm, 'en')[1]), esc(issue_parts(fm, 'ko')[1]))}</em></div>
 <div class="tx"><div class="kick">{bi(esc(de), esc(dk))}</div><h2 class="hdf">{ihd(fm)}</h2>
 <p>{bi(esc(g(fm, 'lede', 'en') or g(fm, 'desc', 'en')), esc(g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
     else:
         items = f'<div class="empty"><p class="first">{bi("No issue has been published yet.", "아직 나온 호가 없다.")}</p></div>'
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('By issue', '호별 보기')}</h1>{vtabs(B, 'issue')}</div></section>
-<section class="sec"><div class="in">{items}</div></section></main>{foot(B)}'''
+<section class="sec"><div class="in">{sortbar('news') if issues else ''}{items}</div></section></main>{foot(B)}<script src="{B}mag/sort.js" defer></script>'''
     return fix(h + body, B)
 
 
@@ -1235,7 +1270,7 @@ def page_issue(issue, B='../../'):
     cimg = f'<figure class="ihd-cv"><img src="{cover_url(B, issue)}" alt="{bi_attr(issue)}" width="1586" height="2078"></figure>' if cover_src(issue) else ''
     body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}{' has-cv' if cimg else ''}" style="--ic:{esc(fm.get('ink') or fm.get('color') or '#FF3D00')}"><div class="in">{cimg}<div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{ihd(fm)}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>{printlink(issue, B)}</div></section>
-<section class="sec"><div class="in">{rows(issue, '')}</div></section></main>{foot(B)}'''
+<section class="sec"><div class="in">{sortbar('issue')}{rows(issue, '')}</div></section></main><script src="{B}mag/sort.js" defer></script>{foot(B)}'''
     return inked(fix(h + body, B), issue)
 
 
@@ -1526,7 +1561,7 @@ def main():
     pages['search/index.html'] = page_search()
     pages['saved/index.html'] = page_saved()
     ISSUES_ALL[:] = issues
-    build_search(issues); write('mag/search.js', SEARCHJS); write('mag/extras.js', EXTRASJS); write('mag/engage.js', engage.JS); build_feeds(issues)
+    build_search(issues); write('mag/search.js', SEARCHJS); write('mag/sort.js', SORTJS); write('mag/extras.js', EXTRASJS); write('mag/engage.js', engage.JS); build_feeds(issues)
     for sl in SERIES: pages[f'series/{sl}/index.html'] = page_series(sl)
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)

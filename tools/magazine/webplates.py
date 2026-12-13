@@ -342,3 +342,12 @@ CSS += """
 """
 
 
+
+CSS += """
+/* sort bar (고문 12/13) */
+.sortbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}
+.sortbar .sb-l{font:11px/1 MagPx,sans-serif;letter-spacing:0;color:#6b6a66;margin-right:4px}
+.sortbar .sb{min-height:36px;font-size:.85rem;padding:.3em .9em}
+.fd-bar .sortbar{margin:0 auto 0 16px}
+.fd-bar{flex-wrap:wrap;gap:10px}
+"""
