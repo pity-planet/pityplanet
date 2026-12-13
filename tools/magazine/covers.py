@@ -99,6 +99,27 @@ MODE = {'01': 'paper', '02': 'flood', '03': 'paper'}
 H1 = {'03': 12.6}  # headline size in mm; long names get a smaller size
 
 
+# Titles that wrap leave a hanging indent (second line starts under the title, not the number). A last line of one short
+# word is closed by tightening the letter spacing a little, or opened by loosening it when tightening does not help.
+FIT = '''<script>
+document.fonts.ready.then(function(){
+ function info(li){var tn=[],w=document.createTreeWalker(li,NodeFilter.SHOW_TEXT),n;while(n=w.nextNode())tn.push(n);
+  var tops=[],r=document.createRange();
+  tn.forEach(function(t){for(var i=0;i<t.length;i++){if(/\\s/.test(t.data[i]))continue;r.setStart(t,i);r.setEnd(t,i+1);var q=r.getClientRects()[0];if(q)tops.push(Math.round(q.top))}});
+  var m=Math.max.apply(null,tops),first=Math.min.apply(null,tops),lines=new Set(tops).size;
+  return {lines:lines,last:tops.filter(function(x){return x===m}).length}}
+ document.querySelectorAll('ul li').forEach(function(li){
+  var a=info(li);if(a.lines<2||a.last>3)return;
+  for(var k=1;k<=8;k++){li.style.letterSpacing=(-0.012*k)+'em';var b=info(li);if(b.lines<a.lines||b.last>3&&b.lines===a.lines){if(b.lines<a.lines||true)return}}
+  li.style.letterSpacing='';
+  for(var k=1;k<=6;k++){li.style.letterSpacing=(0.012*k)+'em';var c=info(li);if(c.last>3&&c.lines===a.lines)return;if(c.lines>a.lines)break}
+  li.style.letterSpacing='';
+ });
+ document.body.setAttribute('data-fit','1');
+});
+</script>'''
+
+
 def cover(iss):
     fm, num = iss['fm'], iss['num']
     ink = (fm.get('ink') or '#FF3D00').strip()
@@ -119,7 +140,7 @@ def cover(iss):
     bg, fg, acc = (ink, BLACK, PAPER) if flood else (PAPER, BLACK, ink)
     n = len(pick)
     ncol, fs = (2, 3.0) if n <= 8 else (3, 2.5) if n <= 14 else (3, 2.2)
-    cl = ''.join(f'<li><b>{esc(str(n))}</b> {esc(c)}</li>' for n, c, _ in pick)
+    cl = ''.join(f'<li><b>{esc(str(n))}</b>{esc(c)}</li>' for n, c, _ in pick)
     return f'''<!doctype html><meta charset="utf-8"><style>
 @font-face{{font-family:Px;src:url({FS}/Galmuri11.ttf)}}@font-face{{font-family:Px;font-weight:700;src:url({FS}/Galmuri11-Bold.ttf)}}
 @font-face{{font-family:PxM;src:url({FS}/GalmuriMono11.ttf)}}
@@ -137,7 +158,7 @@ html,body{{margin:0}}
 .ti h2{{margin:3mm 0 0;font:700 6.2mm/1.2 Px;color:{acc}}}
 .art{{position:absolute;left:11mm;right:88mm;top:80mm;}}
 ul{{margin:0;padding:3mm 0 0;list-style:none;border-top:.5mm solid {fg};columns:{ncol};column-gap:6mm;font:400 {fs}mm/1.4 Px}}
-ul li{{break-inside:avoid;margin-bottom:{fs * .45:.2f}mm}} ul b{{color:{acc};margin-right:1.2mm}}
+ul li{{break-inside:avoid;margin-bottom:{fs * .45:.2f}mm;padding-left:1.75em;text-indent:-1.75em;word-break:keep-all;text-wrap:pretty}} ul b{{color:{acc};display:inline-block;width:1.3em;margin-right:.45em;text-indent:0}}
 .ft{{position:absolute;left:11mm;right:11mm;bottom:7mm;display:flex;justify-content:space-between;font:700 2.4mm/1 Px;letter-spacing:.12em}}
 pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i{{font-style:normal}} pre .hi,pre .cur{{color:{acc}}}
 .spec{{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm 4mm}}
@@ -153,7 +174,7 @@ pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i
 <div class="no">{num}</div>
 <div class="art"{' style="right:11mm"' if num == '03' and A3 != 1 else ''}>{ARTS[num](iss)}</div>
 <div class="bt"><div class="ti"><h1>{esc(t.strip())}</h1><h2>{esc(sub.strip())}</h2></div>
-<ul>{cl}</ul></div>
+<ul>{cl}</ul></div>{FIT}
 <div class="ft"><span>{num}호 {esc(fm.get('date_full_ko', ''))}</span><span>웹에서 흔들리는 것들</span></div>
 </div>'''
 
@@ -172,7 +193,7 @@ def main():
         b = p.chromium.launch(**({'executable_path': os.environ['WW_CHROME']} if os.environ.get('WW_CHROME') else {}))
         pg = b.new_page(viewport={'width': 817, 'height': 1062}, device_scale_factor=2)
         for iss in issues:
-            pg.goto('file://' + os.path.join(out, f'cover-{iss["num"]}.html')); pg.wait_for_timeout(500)
+            pg.goto('file://' + os.path.join(out, f'cover-{iss["num"]}.html')); pg.wait_for_timeout(900)
             pg.screenshot(path=os.path.join(out, f'cover-{iss["num"]}.png'), clip={'x': 0, 'y': 0, 'width': 816.4, 'height': 1062})
         b.close()
     print('wrote', out)
