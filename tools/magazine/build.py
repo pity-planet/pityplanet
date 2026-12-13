@@ -443,6 +443,7 @@ import xmap
 import ridge
 import asciikit
 import asciikit2
+import engage
 
 
 def kit_html(a):
@@ -656,7 +657,7 @@ def duo_defs():
 
 def foot(B):
     return duo_defs() + f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
-<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
+<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}saved/">{bi('Saved articles', '저장한 글')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
@@ -1110,12 +1111,6 @@ function copy(t,b){var done=function(){var o=b.textContent;b.textContent=ko()?'�
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done)}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();done()}}
 document.querySelectorAll('.art-text h2[id],.art-text h3[id]').forEach(function(h){var a=document.createElement('button');a.type='button';a.className='hl';a.setAttribute('aria-label','link');a.textContent='#';
  a.addEventListener('click',function(){var u=location.href.split('#')[0]+'#'+h.id;history.replaceState(null,'',u);copy(u,a)});h.appendChild(a)});
-var by=document.querySelector('.byline');
-if(by){var w=document.createElement('span');w.className='shr';
- var c=document.createElement('button');c.type='button';c.className='shb';c.textContent=ko()?'링크 복사':'Copy link';c.addEventListener('click',function(){copy(location.href.split('#')[0],c)});w.appendChild(c);
- var s=document.createElement('button');s.type='button';s.className='shb';s.textContent=ko()?'공유':'Share';s.addEventListener('click',function(){var u=location.href.split('#')[0];if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){})}else{copy(u,s)}});w.appendChild(s);
- by.insertAdjacentElement('afterend',w);
- new MutationObserver(function(){c.textContent=ko()?'링크 복사':'Copy link';s.textContent=ko()?'공유':'Share'}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
 })();"""
 
 
@@ -1124,6 +1119,11 @@ def page_search(B='../'):
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Search', '검색')}</div><h1 class="hdf">{hd('Search', '글 검색')}</h1></div></section>
 <section class="sec"><div class="in"><form id="sform" class="sf sfl" role="search" action="" method="get"><input id="sq" class="sq" type="search" name="q" autocomplete="off" autofocus aria-label="Search / 검색" placeholder="Search / 검색"></form><p id="sn" class="sn" aria-live="polite"></p><ol id="sres" class="shs" data-b="{B}"></ol></div></section></main>{foot(B)}<script src="{B}mag/search.js" defer></script>'''
     return fix(h + body, B)
+
+
+def page_saved(B='../'):
+    h = head(B, 'Saved articles', '저장한 글', 'Articles saved in this browser.', '이 브라우저에 저장한 글.').replace('<meta property="og:type"', '<meta name="robots" content="noindex"><meta property="og:type"', 1)
+    return fix(h + nav(B) + engage.saved_main(B, ) + foot(B) + f'<script src="{B}mag/engage.js" defer></script>', B)
 
 
 def page_all(issues, B='../../'):
@@ -1205,7 +1205,7 @@ def comments_html():
     except Exception: return ''
     if not (cfg.get('repo') and cfg.get('repo_id') and cfg.get('category_id')): return ''
     attrs = ' '.join(f'data-{k.replace("_", "-")}="{esc(str(v))}"' for k, v in cfg.items())
-    return (f'<section class="comments" aria-labelledby="cmt-h" {attrs}><h2 id="cmt-h">{bi("Comments", "댓글")}</h2>'
+    return (f'<section class="comments" id="comments" aria-labelledby="cmt-h" {attrs}><h2 id="cmt-h">{bi("Comments", "댓글")}</h2>'
             f'<p class="cmt-note">{bi("Comments live in GitHub Discussions; signing in with a GitHub account is required to post.", "댓글은 GitHub Discussions에 쌓이고, 쓰려면 GitHub 계정으로 로그인해야 한다.")}</p>'
             f'<button type="button" class="cmt-open">{bi("Open comments", "댓글 열기")}</button><div class="cmt-slot"></div></section>')
 
@@ -1330,11 +1330,14 @@ def page_article(issue, i, B='../../../'):
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en, 'name': ko, 'datePublished': fm.get('date', ''), 'inLanguage': 'ko', 'publisher': {'@type': 'Organization', 'name': '.webwobble'}, 'mainEntityOfPage': '@@CANON@@'}
     if fm.get('author'): ld['author'] = {'@type': 'Person', 'name': fm['author']}
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
+    cmts = comments_html()
+    act_top = engage.bar(B, issue['num'], a, en, ko, 'top', bool(cmts), esc)
+    act_end = engage.bar(B, issue['num'], a, en, ko, 'end', bool(cmts), esc)
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div>{series_chip(issue['arts'][i], True, B)}<h1 class="hdf">{hd(en, ko)}</h1>
-<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
-<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
-{nxt}</article></main>{foot(B)}<script src="{B}mag/extras.js" defer></script>'''
+<p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{act_top}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
+<div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{act_end}{cmts}</div></div>
+{nxt}</article></main>{foot(B)}<script src="{B}mag/extras.js" defer></script><script src="{B}mag/engage.js" defer></script>'''
     return inked(fix(h + body, B), issue)
 
 
@@ -1451,15 +1454,16 @@ def main():
     if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
-    for old in ('issues', 'about', 'projects', 'series', 'search', 'concepts', 'data'):
+    for old in ('issues', 'about', 'projects', 'series', 'search', 'saved', 'concepts', 'data'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     SERIES.clear(); SERIES.update(build_series(issues))
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues), 'issues/category/index.html': page_category(issues), 'issues/all/index.html': page_all(issues),
              'about/index.html': page_about()}
     pages['series/index.html'] = page_series_index()
     pages['search/index.html'] = page_search()
+    pages['saved/index.html'] = page_saved()
     ISSUES_ALL[:] = issues
-    build_search(issues); write('mag/search.js', SEARCHJS); write('mag/extras.js', EXTRASJS); build_feeds(issues)
+    build_search(issues); write('mag/search.js', SEARCHJS); write('mag/extras.js', EXTRASJS); write('mag/engage.js', engage.JS); build_feeds(issues)
     for sl in SERIES: pages[f'series/{sl}/index.html'] = page_series(sl)
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)
@@ -1510,7 +1514,7 @@ def main():
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     for f in ('favicon.svg', 'favicon_32.png', 'favicon_192.png'): shutil.copy(os.path.join(HERE, 'logo', f), os.path.join(ROOT, 'mag', 'img', f))
     import webplates
-    write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read() + webplates.CSS)
+    write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read() + webplates.CSS + engage.CSS)
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
     write('mag/cards.css', open(os.path.join(HERE, 'cards.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
