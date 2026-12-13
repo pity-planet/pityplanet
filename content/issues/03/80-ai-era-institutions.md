@@ -521,16 +521,16 @@ AI 기본법이 AI 결과물에 표시를 요구한다면, 마지막 원칙은 �
 7. 문화체육관광부·한국문화관광연구원. 『2024 예술인 실태조사』. 2025.3.
 8. Moore, Mark H. *Creating Public Value: Strategic Management in Government.* Harvard University Press, 1995.
 9. Crossick, Geoffrey, and Patrycja Kaszynska. *Understanding the Value of Arts & Culture: The AHRC Cultural Value Project.* Arts and Humanities Research Council, 2016.
-10. Benjamin, Walter. "The Work of Art in the Age of Mechanical Reproduction." 1935–36.
-11. Doshi, Anil R., and Oliver P. Hauser. "Generative AI Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content." *Science Advances* 10(28), 2024, eadn5290.
-12. Zhou, Eric, and Dokyun Lee. "Generative Artificial Intelligence, Human Creativity, and Art." *PNAS Nexus* 3(3), 2024, pgae052.
-13. Epstein, Ziv, Aaron Hertzmann, et al. "Art and the Science of Generative AI." *Science* 380(6650), 2023, pp. 1110–1111. doi:10.1126/science.adh4451.
-14. Jiang, Harry H., et al. "AI Art and Its Impact on Artists." *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES '23)*, 2023, pp. 363–374. doi:10.1145/3600211.3604681.
+10. Benjamin, Walter. 「The Work of Art in the Age of Mechanical Reproduction」. 1935–36.
+11. Doshi, Anil R., and Oliver P. Hauser. 「Generative AI Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content」. *Science Advances* 10(28), 2024, eadn5290.
+12. Zhou, Eric, and Dokyun Lee. 「Generative Artificial Intelligence, Human Creativity, and Art」. *PNAS Nexus* 3(3), 2024, pgae052.
+13. Epstein, Ziv, Aaron Hertzmann, et al. 「Art and the Science of Generative AI」. *Science* 380(6650), 2023, pp. 1110–1111. doi:10.1126/science.adh4451.
+14. Jiang, Harry H., et al. 「AI Art and Its Impact on Artists」. *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES '23)*, 2023, pp. 363–374. doi:10.1145/3600211.3604681.
 15. Bakhshi, Hasan, Carl Benedikt Frey, and Michael Osborne. *Creativity vs. Robots: The Creative Economy and the Future of Employment.* Nesta, 2015.
 16. Anholt, Simon. *Competitive Identity: The New Brand Management for Nations, Cities and Regions.* Palgrave Macmillan, 2007.
 17. Landry, Charles. *The Creative City: A Toolkit for Urban Innovators.* Earthscan, 2000.
 18. Matarasso, François. *A Restless Art: How Participation Won, and Why It Matters.* Calouste Gulbenkian Foundation, 2019.
-19. Anantrasirichai, N., and D. Bull. "Artificial Intelligence in the Creative Industries: A Review." *Artificial Intelligence Review* 55, 2022, pp. 589–656. doi:10.1007/s10462-021-10039-7.
+19. Anantrasirichai, N., and D. Bull. 「Artificial Intelligence in the Creative Industries: A Review」. *Artificial Intelligence Review* 55, 2022, pp. 589–656. doi:10.1007/s10462-021-10039-7.
 20. 머니투데이, 「‘K-헤리티지’, AI 학습용으로 푼다」, 2026.1.28.
 21. 남도일보, 「전남광주 조직개편 확정」, 2026.8.
 22. 전라일보, 「전남광주통합특별시, 하반기 조직개편안 입법예고」, 2026.8.
