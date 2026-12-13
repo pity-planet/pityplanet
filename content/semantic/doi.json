@@ -158,6 +158,23 @@
 "ty": "journal-article",
 "y": 2026
 },
+"10.1016/0304-422x(83)90012-8": {
+"a": [
+[
+"Pierre",
+"Bourdieu"
+]
+],
+"c": "Poetics",
+"issn": [
+"0304-422X"
+],
+"pub": "Elsevier BV",
+"src": "crossref",
+"t": "The field of cultural production, or: The economic world reversed",
+"ty": "journal-article",
+"y": 1983
+},
 "10.1016/j.brat.2005.06.006": {
 "a": [
 [
@@ -414,6 +431,24 @@
 "t": "The Role of Misogyny in the 2022 Korean Presidential Election: Understanding the Backlash against Feminism in Industrialized Democracies",
 "ty": "journal-article",
 "y": 2024
+},
+"10.1017/s0261143000001616": {
+"a": [
+[
+"Antoine",
+"Hennion"
+]
+],
+"c": "Popular Music",
+"issn": [
+"0261-1430",
+"1474-0095"
+],
+"pub": "Cambridge University Press (CUP)",
+"src": "crossref",
+"t": "The production of success: an anti-musicology of the pop song",
+"ty": "journal-article",
+"y": 1983
 },
 "10.1037/0003-066x.55.1.68": {
 "a": [
@@ -1327,6 +1362,24 @@
 "ty": "journal-article",
 "y": 2019
 },
+"10.1080/095023899335365": {
+"a": [
+[
+"David",
+"Hesmondhalgh"
+]
+],
+"c": "Cultural Studies",
+"issn": [
+"0950-2386",
+"1466-4348"
+],
+"pub": "Informa UK Limited",
+"src": "crossref",
+"t": "INDIE: THE INSTITUTIONAL POLITICS AND AESTHETICS OF A POPULAR MUSIC GENRE",
+"ty": "journal-article",
+"y": 1999
+},
 "10.1080/10286630500067606": {
 "a": [
 [
@@ -1554,6 +1607,24 @@
 "t": "Self-Compassion: An Alternative Conceptualization of a Healthy Attitude Toward Oneself",
 "ty": "journal-article",
 "y": 2003
+},
+"10.1086/225192": {
+"a": [
+[
+"Paul M.",
+"Hirsch"
+]
+],
+"c": "American Journal of Sociology",
+"issn": [
+"0002-9602",
+"1537-5390"
+],
+"pub": "University of Chicago Press",
+"src": "crossref",
+"t": "Processing Fads and Fashions: An Organization-Set Analysis of Cultural Industry Systems",
+"ty": "journal-article",
+"y": 1972
 },
 "10.1086/226707": {
 "a": [
@@ -2620,6 +2691,28 @@
 "ty": "journal-article",
 "y": 2003
 },
+"10.1146/annurev.soc.30.012703.110557": {
+"a": [
+[
+"Richard A.",
+"Peterson"
+],
+[
+"N.",
+"Anand"
+]
+],
+"c": "Annual Review of Sociology",
+"issn": [
+"0360-0572",
+"1545-2115"
+],
+"pub": "Annual Reviews",
+"src": "crossref",
+"t": "The Production of Culture Perspective",
+"ty": "journal-article",
+"y": 2004
+},
 "10.1159/000365764": {
 "a": [
 [
@@ -2657,6 +2750,64 @@
 "t": "A Meta-Analysis of the Efficacy of Acceptance and Commitment Therapy for Clinically Relevant Mental and Physical Health Problems",
 "ty": "journal-article",
 "y": 2014
+},
+"10.1177/0002764205276617": {
+"a": [
+[
+"Vaughn",
+"Schmutz"
+]
+],
+"c": "American Behavioral Scientist",
+"issn": [
+"0002-7642",
+"1552-3381"
+],
+"pub": "SAGE Publications",
+"src": "crossref",
+"t": "Retrospective Cultural Consecration in Popular Music",
+"ty": "journal-article",
+"y": 2005
+},
+"10.1177/000312240807300501": {
+"a": [
+[
+"Jennifer C.",
+"Lena"
+],
+[
+"Richard A.",
+"Peterson"
+]
+],
+"c": "American Sociological Review",
+"issn": [
+"0003-1224",
+"1939-8271"
+],
+"pub": "SAGE Publications",
+"src": "crossref",
+"t": "Classification as Culture: Types and Trajectories of Music Genres",
+"ty": "journal-article",
+"y": 2008
+},
+"10.1177/0163443706061682": {
+"a": [
+[
+"David",
+"Hesmondhalgh"
+]
+],
+"c": "Media, Culture &amp; Society",
+"issn": [
+"0163-4437",
+"1460-3675"
+],
+"pub": "SAGE Publications",
+"src": "crossref",
+"t": "Bourdieu, the media and cultural production",
+"ty": "journal-article",
+"y": 2006
 },
 "10.1177/0163443717745147": {
 "a": [
@@ -3891,6 +4042,23 @@
 "ty": "journal-article",
 "y": 2022
 },
+"10.18856/jpn.2009..21.010": {
+"a": [
+[
+"",
+"송화숙"
+]
+],
+"c": "Journal of Popular Narrative",
+"issn": [
+"1738-3188"
+],
+"pub": "The Association of Popular Narrative",
+"src": "crossref",
+"t": "“Authenticity” in Pop-Discourse",
+"ty": "journal-article",
+"y": 2009
+},
 "10.20462/tebs.2025.6.26.3.3": {
 "a": [
 [
@@ -4274,6 +4442,44 @@
 "pub": "The Poputation Association of Korea",
 "src": "crossref",
 "t": "Experiences of Regional Youth Who Left and Those Who Stayed: Focusing on the Causes and Consequences of Migration to Metropolitan Areas",
+"ty": "journal-article",
+"y": 2025
+},
+"10.32611/jgcc.2018.6.34.115": {
+"a": [
+[
+"Joo Won",
+"Lee"
+],
+[
+"Sung Kyoo",
+"Hong"
+]
+],
+"c": "Academic Association of Global Cultural Contents",
+"issn": [],
+"pub": "Academic Association of Global Cultural Contents",
+"src": "crossref",
+"t": "A Study on Acceptance Phase of the Foreign Music in Early Korean Modern Folk Music and Its Significance",
+"ty": "journal-article",
+"y": 2018
+},
+"10.32611/jgcc.2025.8.64.1": {
+"a": [
+[
+"",
+"Academic Association of Global Cultural Contents"
+],
+[
+"Yunhwa",
+"Koh"
+]
+],
+"c": "Academic Association of Global Cultural Contents",
+"issn": [],
+"pub": "Academic Association of Global Cultural Contents",
+"src": "crossref",
+"t": "The Invisible Field: The Cultural Co-evolution of K-pop and the Korean Indie Scene",
 "ty": "journal-article",
 "y": 2025
 },

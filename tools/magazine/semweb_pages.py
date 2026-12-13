@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Pages, data files and page patches of the semantic layer. build.py calls extend() once, before it writes the pages.
+"""Pages and page patches of the semantic layer. build.py calls extend() once, before it writes the pages.
 
 Adds
   concepts/            index of entities, one page each, and a link graph (concepts/graph/)
-  data/                graph.jsonld, graph.ttl, articles.json, concepts.json, links.csv, citations.csv and a page that explains them
   article pages        JSON-LD (Article / ScholarlyArticle with about, mentions, citation, isPartOf), a concept block before the related list
-  other pages          JSON-LD for the home page, issues and series; footer links to the index and the data
+  other pages          JSON-LD for the home page, issues and series; footer links to the index and the graph
 """
 import html, json, math, os, re, urllib.parse
 from collections import Counter, defaultdict
@@ -95,7 +94,7 @@ def concept_page(e):
 <h1 class="hdf">{lab_hd(e)}</h1>{('<p class="sx-names">' + ' <i>/</i> '.join(names) + '</p>') if names else ''}
 <dl class="sx-f">{fh}</dl></div></section>
 <section class="sec"><div class="in"><h2 class="sx-h">{bi("Appears in", "나오는 글")} <span class="sx-c">{n}</span></h2><ol class="sx-l">{rows}</ol>{rh}<p class="sx-note">{note}</p>
-<p class="sx-nav"><a href="{P}concepts/">{bi('All entries', '전체 색인')}</a> <i>/</i> <a href="{P}concepts/graph/#{eid}">{bi('Link graph', '연결 그래프')}</a> <i>/</i> <a href="{P}data/">{bi('Data', '데이터')}</a></p></div></section>'''
+<p class="sx-nav"><a href="{P}concepts/">{bi('All entries', '전체 색인')}</a> <i>/</i> <a href="{P}concepts/graph/#{eid}">{bi('Link graph', '연결 그래프')}</a> <i>/</i> <a href="{P}concepts/graph/#walk">{bi('Random walk', '무작위 걷기')}</a></p></div></section>'''
     g = [S.ent_node(M, e)]
     g[0]['subjectOf'] = [S.R(S.iri_article(A)) for A, l in lst if l['kind'] != 'cited']
     if e['type'] == 'Concept': g.append(S.termset_node(M))
@@ -128,9 +127,9 @@ def index_page():
     nart = len(M.arts)
     body = f'''<section class="pagehd sxh"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('Concept index', '개념 색인')}</h1>
 <p class="lede">{bi(f'{total} entries, each linked to the articles where it appears. The number at the right of a row is the count of articles.', f'항목 {total}개를 글과 이어 놓았다. 줄 오른쪽 숫자는 그 항목이 나오는 글의 수다.')}</p>
-<p class="sx-nav"><a href="{P}concepts/graph/">{bi('Link graph', '연결 그래프')}</a> <i>/</i> <a href="{P}data/">{bi('Data files', '데이터 파일')}</a></p></div></section>
+<p class="sx-nav"><a href="{P}concepts/graph/">{bi('Link graph', '연결 그래프')}</a> <i>/</i> <a href="{P}concepts/graph/#walk">{bi('Random walk', '무작위 걷기')}</a> <i>/</i> <a href="#how">{bi('How the links were made', '연결한 방법')}</a></p></div></section>
 <section class="sec"><div class="in"><div class="sx-bar"><label class="sx-s"><span class="sx-sl">{bi('Filter', '찾기')}</span><input id="sxq" type="search" autocomplete="off" placeholder="" aria-label="Filter / 찾기"></label><div class="sx-chips" id="sxt">{chips}</div></div>
-<p class="sx-none" id="sxn" hidden>{bi('No entry matches.', '맞는 항목이 없다.')}</p>{secs}</div></section>
+<p class="sx-none" id="sxn" hidden>{bi('No entry matches.', '맞는 항목이 없다.')}</p>{secs}{method_html()}</div></section>
 <script src="{P}mag/sem.js" defer></script>'''
     return page(P, 'Concept index', '개념 색인', f'{total} concepts, people, organizations, works and places linked to the articles of .webwobble.', f'.webwobble의 글에 나오는 개념, 인물, 기관, 작품, 장소 {total}개와 그 글의 연결.', body)
 
@@ -183,88 +182,25 @@ def layout(W=1200, H=760):
 
 
 def graph_page():
+    import semgraph
     P = '../../'
-    pos, edges, na = layout()
-    ents = graph_ents(); W, H = 1200, 760
-    nodes = []; svg_e = ''; svg_n = ''
-    for ai, A in enumerate(M.arts):
-        x, y = pos[ai]
-        t_ko, t_en = B.art_title(A['a'], 'ko'), B.art_title(A['a'], 'en')
-        col = ink(A['iss'])
-        nodes.append({'t': 'a', 'l': t_ko, 'le': t_en, 'u': f'issues/{A["num"]}/{A["slug"]}/', 'c': col, 'n': int(A['num'])})
-        order = re.match(r'\d+', A['a']['order']).group(0) if re.match(r'\d+', A['a']['order']) else ''
-        svg_n += f'<a class="n a" href="{P}issues/{A["num"]}/{A["slug"]}/" data-i="{ai}" transform="translate({x:.1f} {y:.1f})" tabindex="0"><title>{esc(t_ko)}</title><rect x="-6" y="-6" width="12" height="12" fill="{esc(col)}"/><text y="-10">{A["num"]}·{order}</text></a>'
-    for ei_, eid in enumerate(ents):
-        x, y = pos[na + ei_]
-        e = M.ents[eid]; u = M.use[eid]
-        r = 3 + 1.7 * math.sqrt(u)
-        nodes.append({'t': 'e', 'k': e['type'], 'l': e['ko'], 'le': e.get('en') or e['ko'], 'u': f'concepts/{eid}/', 'id': eid, 'n': u})
-        cls = f'n e t-{e["type"]}' + (' s1' if u == 1 else '') + (' lb' if u >= 4 else '')
-        if e['type'] in ('Organization', 'Law'): shape = f'<rect x="{-r:.1f}" y="{-r:.1f}" width="{2 * r:.1f}" height="{2 * r:.1f}"/>'
-        elif e['type'] in ('Place', 'Event'): shape = f'<path d="M0 {-r * 1.3:.1f} L{r * 1.3:.1f} 0 L0 {r * 1.3:.1f} L{-r * 1.3:.1f} 0Z"/>'
-        else: shape = f'<circle r="{r:.1f}"/>'
-        svg_n += f'<a class="{cls}" href="{P}concepts/{eid}/" data-i="{na + ei_}" data-id="{eid}" transform="translate({x:.1f} {y:.1f})" tabindex="0"><title>{esc(e["ko"])}</title>{shape}<text y="{-r - 4:.1f}">{esc(e["ko"])}</text></a>'
-    for a, b, w in edges:
-        x1, y1 = pos[a]; x2, y2 = pos[b]
-        u = M.use[ents[b - na]]
-        svg_e += f'<line class="l{" w" if w < 1 else ""}{" s1" if u == 1 else ""}" data-a="{a}" data-b="{b}" x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}"/>'
-    legend = ''.join(f'<span class="lg t-{t}"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true">' + (
-        '<rect x="-5" y="-5" width="10" height="10"/>' if t in ('Organization', 'Law') else '<path d="M0 -7 L7 0 L0 7 L-7 0Z"/>' if t in ('Place', 'Event') else '<circle r="5"/>') + f'</svg>{tlabel(t)}</span>' for t in S.TYPE_ORDER)
-    data = json.dumps({'nodes': nodes, 'edges': [[a, b] for a, b, _ in edges], 'w': W, 'h': H}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-    n1 = sum(1 for e in ents if M.use[e] == 1)
-    body = f'''<section class="pagehd sxh"><div class="in"><div class="kick"><a href="{P}concepts/">{bi('Concept index', '개념 색인')}</a></div><h1 class="hdf">{hd('Link graph', '연결 그래프')}</h1>
-<p class="lede">{bi('Squares are articles, colored by issue. The other marks are entries that appear in them. A line means the entry is a subject of the article or is mentioned in it. Select a mark to see what it is linked to.', '사각형은 글이고 호마다 색이 다르다. 나머지 표시는 글에 나오는 항목이다. 선은 그 항목이 글의 주제이거나 글에서 언급된다는 뜻이다. 표시를 누르면 이어진 곳이 나온다.')}</p></div></section>
-<section class="sec sx-gs"><div class="in"><div class="sx-tools"><label class="sx-s"><span class="sx-sl">{bi('Find', '찾기')}</span><input id="gq" type="search" autocomplete="off" aria-label="Find / 찾기"></label>
-<label class="sx-ck"><input id="g1" type="checkbox"> {bi(f'Show the {n1} entries that appear in one article only', f'글 한 편에만 나오는 항목 {n1}개도 보기')}</label>
-<span class="sx-zm"><button type="button" id="gzo" aria-label="zoom out / 줄이기">−</button><button type="button" id="gzi" aria-label="zoom in / 키우기">+</button><button type="button" id="gz0" aria-label="reset / 처음으로">{bi('Reset', '처음으로')}</button></span></div>
-<div class="sx-leg">{legend}</div>
-<div class="sx-gw"><svg id="gsvg" class="hide1" viewBox="0 0 {W} {H}" role="group" aria-label="{esc('Link graph of articles and entries / 글과 항목의 연결 그래프')}"><g class="ge">{svg_e}</g><g class="gn">{svg_n}</g></svg>
-<aside id="ginfo" class="sx-info" aria-live="polite"><p class="sx-hint">{bi('Select a mark.', '표시를 눌러 보라.')}</p></aside></div></div></section>
-<script id="gdata" type="application/json">{data}</script><script src="{P}mag/sem.js" defer></script>'''
-    return page(P, 'Link graph', '연결 그래프', 'Articles of .webwobble and the entries they share, drawn as a graph.', '.webwobble의 글과 글이 공유하는 항목을 그래프로 그렸다.', body)
+    body = semgraph.build(M, B, S, P)
+    return page(P, 'Link graph', '연결 그래프', 'Every article of .webwobble and the entries it shares with the others, drawn as one graph you can walk through.',
+                '.webwobble의 모든 글과 글끼리 함께 쓰는 항목을 한 장의 그래프로 그렸다. 연결을 따라 무작위로 걸어 볼 수 있다.', body, f'<link rel="stylesheet" href="{P}mag/graph.css">')
 
 
-# ------------------------------------------------------------------ data page
-def data_page(files):
-    P = '../'
-    arts_n, ents_n, refs_n = len(M.arts), len(M.ents), len(M.refs)
-    doi_n = sum(1 for r in M.refs.values() if r['doi'])
-    doi_ok = sum(1 for r in M.refs.values() if r['doi'] and M.cr.get(r['doi']) and not M.cr[r['doi']].get('missing'))
-    qid_n = sum(1 for e in M.ents.values() if e.get('qid'))
-    links_n = sum(len(A['links']) for A in M.arts)
-    shared = sum(1 for r in M.refs.values() if len(r['arts']) > 1)
-    rows = ''.join(f'<tr><td><a href="{P}data/{fn}">{fn}</a></td><td>{bi(en, ko)}</td><td class="sx-sz">{size // 1024} KB</td></tr>' for fn, en, ko, size in files)
-    stats = [(bi('Articles', '글'), arts_n), (bi('Entries', '항목'), ents_n), (bi('Entries linked to Wikidata', '위키데이터와 이은 항목'), qid_n), (bi('Article–entry links', '글과 항목의 연결'), links_n),
-             (bi('Distinct references', '서로 다른 참고문헌'), refs_n), (bi('References with a DOI', 'DOI가 있는 참고문헌'), doi_n), (bi('DOIs confirmed at doi.org', 'doi.org에서 확인한 DOI'), doi_ok), (bi('References cited by two or more articles', '둘 이상의 글이 인용한 참고문헌'), shared)]
-    sh = ''.join(f'<div><dt>{k}</dt><dd>{v:,}</dd></div>' for k, v in stats)
-    ex = S.jdump({'@id': S.iri_article(M.arts[0]), '@type': 'ScholarlyArticle', 'about': ['…'], 'mentions': ['…'], 'citation': ['https://doi.org/…']}, 0)
-    method_en = ['Entries come from three sources: the keyword lists of the articles, a list of people, organizations, works and places the editors keep, and Wikidata for identifiers.',
-                 'A Wikidata identifier is attached only after the Wikipedia page or Wikidata item was read and judged to be the same thing. Entries without one have none.',
-                 'An entry is linked to an article as "subject" when it is among the article\'s keywords, appears in the title, deck or summary, or occurs 12 times or more in the body; as "mentioned" when it occurs 3 to 11 times; as "in references" when it occurs only in the reference list.',
-                 'References that carry a DOI are described with the record of the agency that registered it (Crossref, DataCite, or KISTI for most journals indexed in KCI), so titles, authors and journals come from the publisher. The other references keep the text as written in the article.']
-    method_ko = ['항목은 세 곳에서 모았다. 글의 주제어 목록, 편집진이 정리한 인물·기관·작품·장소 목록, 식별자를 달기 위한 위키데이터다.',
-                 '위키데이터 식별자는 위키백과 문서나 위키데이터 항목을 읽고 같은 대상이라고 판단한 뒤에만 붙였다. 확인하지 못한 항목에는 식별자가 없다.',
-                 '글의 주제어이거나 제목·부제·요약에 나오거나 본문에 12번 이상 나오면 그 글의 ‘주제’로, 3번에서 11번 나오면 ‘언급’으로, 참고문헌 목록에만 나오면 ‘참고문헌’으로 이었다.',
-                 'DOI가 있는 참고문헌은 그 DOI를 등록한 기관(Crossref, DataCite, KCI 등재 학술지는 대부분 KISTI)의 기록으로 서술했다. 제목, 저자, 학술지는 출판처가 등록한 값이다. DOI가 없는 참고문헌은 글에 적힌 문장을 그대로 두었다.']
-    mh = '<ol class="sx-me">' + ''.join(f'<li>{bi(esc(a), esc(b))}</li>' for a, b in zip(method_en, method_ko)) + '</ol>'
-    voc = bi('Terms are from schema.org: Periodical, PublicationIssue, Article, ScholarlyArticle, CreativeWorkSeries, DefinedTerm, Person, Organization, Place, Event, MusicGroup. Links use about, mentions, citation, isPartOf, hasPart and sameAs. Every node has a stable address under this site, and an entry that has a Wikidata item lists it in sameAs.',
-             '용어는 schema.org를 따른다. Periodical, PublicationIssue, Article, ScholarlyArticle, CreativeWorkSeries, DefinedTerm, Person, Organization, Place, Event, MusicGroup을 쓰고, 연결에는 about, mentions, citation, isPartOf, hasPart, sameAs를 쓴다. 모든 노드에 이 사이트 안의 고정 주소가 있고, 위키데이터 항목이 있는 항목은 sameAs에 적었다.')
-    body = f'''<section class="pagehd sxh"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('Data', '데이터')}</h1>
-<p class="lede">{bi('The articles, the entries they share and their references, published as linked data. The files are rebuilt with the site.', '글, 글이 공유하는 항목, 참고문헌을 연결된 데이터로 내놓는다. 파일은 사이트를 만들 때마다 다시 만든다.')}</p></div></section>
-<section class="sec"><div class="in"><h2 class="sx-h">{bi('Files', '파일')}</h2><table class="sx-t2"><tbody>{rows}</tbody></table>
-<h2 class="sx-h">{bi('Counts', '규모')}</h2><dl class="sx-f sx-st">{sh}</dl>
-<h2 class="sx-h">{bi('How the links were made', '연결한 방법')}</h2>{mh}
-<h2 class="sx-h">{bi('Vocabulary', '용어')}</h2><p class="sx-p">{voc}</p>
-<p class="sx-nav"><a href="{P}concepts/">{bi('Concept index', '개념 색인')}</a> <i>/</i> <a href="{P}concepts/graph/">{bi('Link graph', '연결 그래프')}</a></p></div></section>'''
-    ds = {'@context': 'https://schema.org', '@type': 'Dataset', '@id': SITE_ + 'data/#dataset', 'name': [S.L('.webwobble 글·개념·참고문헌 그래프', 'ko'), S.L('.webwobble articles, entries and references graph', 'en')],
-          'description': [S.L('글, 글이 공유하는 개념·인물·기관·작품·장소, 참고문헌을 연결한 데이터.', 'ko'), S.L('Articles, the concepts, people, organizations, works and places they share, and their references, as linked data.', 'en')],
-          'url': SITE_ + 'data/', 'creator': S.R(S.iri_publisher()), 'isBasedOn': S.R(S.iri_periodical()), 'inLanguage': ['ko', 'en'],
-          'distribution': [{'@type': 'DataDownload', 'encodingFormat': mt, 'contentUrl': SITE_ + 'data/' + fn} for fn, _, _, _, mt in [(a, b, c, d, MIME[a.rsplit('.', 1)[1]]) for a, b, c, d in files]]}
-    return page(P, 'Data', '데이터', 'Linked data of .webwobble: articles, entries and references as JSON-LD, Turtle, JSON and CSV.', '.webwobble의 연결된 데이터. 글, 항목, 참고문헌을 JSON-LD, Turtle, JSON, CSV로 내놓는다.', body, ldscript(ds))
+# ------------------------------------------------------------------ how the links were made
+METHOD_KO = ['항목은 글마다 붙은 주제어에서 시작했고, 편집부가 따로 정리한 사람, 기관, 작품, 장소 이름을 더했다. 주제어로 달린 항목이나 제목, 부제, 요약에 나오는 항목은 그 글의 주제로 묶었다. 본문에만 나오는 항목은 열두 번 이상 나오면 주제로, 세 번에서 열한 번 사이면 언급으로 보았다. 두 번 이하로 지나가는 이름은 잇지 않았고, 참고문헌에만 이름이 있는 항목은 그래프에서 빼고 항목 페이지에만 적었다.',
+             '위키데이터 번호는 위키백과 문서를 읽어 보고 같은 대상이 맞을 때만 붙였다. 동명이인이 있거나 뜻이 여럿으로 갈리는 말에는 번호를 붙이지 않았다. 참고문헌의 DOI는 등록 기관의 기록과 맞춰 보았고, 제목과 저자는 그 기록을 따랐다.']
+METHOD_EN = ['Entries start from the keywords each article carries, plus names of people, organizations, works and places the editors listed. An entry that is a keyword of an article, or appears in its title, deck or summary, counts as a subject of that article. An entry found only in the body counts as a subject when it appears twelve times or more, and as a mention when it appears three to eleven times. Names that pass once or twice are not linked, and entries that appear only in a reference list are kept off the graph and listed on their own pages.',
+             'A Wikidata number was added only after reading the Wikipedia article and finding that it is the same thing. Names shared by several people or words with several senses have none. DOIs in the references were checked against the record of the agency that registered them, and titles and authors follow that record.']
+
+
+def method_html():
+    return f'<section class="sx-how" id="how"><h2 class="sx-h">{bi("How the links were made", "연결한 방법")}</h2>' + ''.join(f'<p class="sx-p">{bi(esc(a), esc(b))}</p>' for a, b in zip(METHOD_EN, METHOD_KO)) + '</section>'
 
 
 SITE_ = S.SITE
-MIME = {'jsonld': 'application/ld+json', 'ttl': 'text/turtle', 'json': 'application/json', 'csv': 'text/csv'}
 
 
 # ------------------------------------------------------------------ patches of existing pages
@@ -274,7 +210,7 @@ FOOT_RX = re.compile(r'(<a href="((?:\.\./)*|\./)opening/"><span class="en">Open
 def patch_footer(h):
     def f(m):
         P = m.group(2)
-        return m.group(1) + f'<a href="{P}concepts/">{bi("Concept index", "개념 색인")}</a><a href="{P}data/">{bi("Data", "데이터")}</a>'
+        return m.group(1) + f'<a href="{P}concepts/">{bi("Concept index", "개념 색인")}</a><a href="{P}concepts/graph/">{bi("Link graph", "연결 그래프")}</a>'
     return FOOT_RX.sub(f, h, count=1)
 
 
@@ -289,7 +225,7 @@ def concept_block(A, P):
         li = ''.join(f'<li><a href="{P}issues/{k.split("/")[0]}/{k.split("/")[1]}/">{art_title_hd(M.by_key[k])}</a> <span class="sx-m">{bi(f"{n} shared", f"겹치는 참고문헌 {n}건")}</span></li>' for k, n in top)
         sh = f'<div class="sxb-s"><div class="kick">{bi("Articles that cite the same sources", "같은 자료를 인용한 글")}</div><ul class="sx-sl2">{li}</ul></div>'
     return f'''<section class="sxb"><div class="in"><div class="kick">{bi('In this article', '이 글에 나오는 항목')}</div><ul class="sxc">{chips}</ul>{sh}
-<p class="sx-nav"><a href="{P}concepts/">{bi('Concept index', '개념 색인')}</a> <i>/</i> <a href="{P}concepts/graph/">{bi('Link graph', '연결 그래프')}</a> <i>/</i> <a href="{P}data/">{bi('Data', '데이터')}</a></p></div></section>'''
+<p class="sx-nav"><a href="{P}concepts/">{bi('Concept index', '개념 색인')}</a> <i>/</i> <a href="{P}concepts/graph/#a={A['slug']}">{bi('Link graph', '연결 그래프')}</a> <i>/</i> <a href="{P}concepts/graph/#walk">{bi('Random walk', '무작위 걷기')}</a></p></div></section>'''
 
 
 LD_RX = re.compile(r'<script type="application/ld\+json">.*?</script>', re.S)
@@ -299,7 +235,7 @@ def patch_article(h, A):
     P = '../../../'
     doc = S.article_doc(M, A, PLOOK)
     h = LD_RX.sub('', h, count=1)
-    h = h.replace('</head>', f'<link rel="stylesheet" href="{P}mag/sem.css"><link rel="alternate" type="application/ld+json" title="graph" href="{P}data/graph.jsonld">{ldscript(doc)}</head>', 1)
+    h = h.replace('</head>', f'<link rel="stylesheet" href="{P}mag/sem.css">{ldscript(doc)}</head>', 1)
     blk = concept_block(A, P)
     for mk in ('<section class="serblk', '<section class="rel"', '<section class="next"'):
         i = h.find(mk)
@@ -307,6 +243,17 @@ def patch_article(h, A):
             h = h[:i] + blk + h[i:]
             break
     return h
+
+
+MENU_DATA_RX = re.compile(r'<a href="((?:\.\./)*)data/"><span class="en">Data</span><span class="ko">데이터</span></a>')
+
+
+def home_walk(h):
+    """one line under the word block of the home page: into the graph at a random entry"""
+    i = h.find('<p class="tags tl"')
+    if i < 0: return h
+    j = h.find('</p>', i) + 4
+    return h[:j] + f'<p class="hwalk"><a href="concepts/graph/#walk">{bi("Random walk through the links", "연결을 따라 무작위로 걷기")} <span aria-hidden="true">→</span></a></p>' + h[j:]
 
 
 TAGS_RX = re.compile(r'<p class="tags" lang="und">(.*?)</p>', re.S)
@@ -359,7 +306,7 @@ def link_tags(h, P):
 
 def patch_simple(h, nodes, P):
     doc = {'@context': 'https://schema.org', '@graph': nodes}
-    return h.replace('</head>', f'<link rel="alternate" type="application/ld+json" title="graph" href="{P}data/graph.jsonld">{ldscript(doc)}</head>', 1)
+    return h.replace('</head>', f'{ldscript(doc)}</head>', 1)
 
 
 def mini_article(A):
@@ -378,23 +325,10 @@ def extend(pages, issues, build_mod):
         S.SITE = SITE_ = build_mod.SITE.rstrip('/') + '/'
     M = S.build(issues, B)
     PLOOK = S.person_lookup(M)
-    # data files
-    graph = S.full_graph(M)
-    arts, ents = S.flat_exports(M)
-    data = {
-        'graph.jsonld': (S.jdump({'@context': 'https://schema.org', '@graph': graph}), 'JSON-LD graph (schema.org)', '전체 그래프 (JSON-LD, schema.org)'),
-        'graph.ttl': (S.turtle(graph), 'The same graph in Turtle', '같은 그래프를 Turtle로'),
-        'articles.json': (json.dumps(arts, ensure_ascii=False, indent=1), 'Articles with their links, flat', '글과 연결, 평면 JSON'),
-        'concepts.json': (json.dumps(ents, ensure_ascii=False, indent=1), 'Entries with Wikidata identifiers, flat', '항목과 위키데이터 식별자, 평면 JSON'),
-        'links.csv': (S.links_csv(M), 'Article–entry links (kind and counts)', '글과 항목의 연결(종류·횟수), CSV'),
-        'citations.csv': (S.citations_csv(M), 'References, DOIs and the articles that cite them', '참고문헌, DOI, 인용한 글, CSV'),
-    }
-    files = [(fn, en, ko, len(v.encode('utf-8'))) for fn, (v, en, ko) in data.items()]
     # new pages
     for eid, e in M.ents.items(): pages[f'concepts/{eid}/index.html'] = concept_page(e)
     pages['concepts/index.html'] = index_page()
     pages['concepts/graph/index.html'] = graph_page()
-    pages['data/index.html'] = data_page(files)
     # patches
     by = {f"issues/{A['num']}/{A['slug']}/index.html": A for A in M.arts}
     nodes_home = S.periodical_nodes(M) + [{'@id': SITE_ + '#website', '@type': 'WebSite', 'url': SITE_, 'name': '.webwobble', 'inLanguage': ['ko', 'en'], 'publisher': S.R(S.iri_publisher()),
@@ -416,15 +350,22 @@ def extend(pages, issues, build_mod):
                     sn = [s for s in S.series_nodes(M) if s['@id'] == S.iri_series(sl)]
                     h = patch_simple(h, sn + [mini_article(A) for A in M.arts if A['fm'].get('series_ko') and B.series_slug(A['fm']) == sl], '../../')
         h = link_tags(h, '../' * p.count('/'))
+        h = MENU_DATA_RX.sub(lambda m: f'<a href="{m.group(1)}concepts/graph/">{bi("Link graph", "연결 그래프")}</a>', h)
+        if p == 'index.html': h = home_walk(h)
         pages[p] = patch_footer(h)
-    out = {f'data/{fn}': v for fn, (v, _, _) in data.items()}
+    out = {}
     out['mag/sem.css'] = CSS
     out['mag/sem.js'] = JS
+    import semgraph
+    out['mag/graph.css'] = semgraph.CSS
+    out['mag/graph.js'] = semgraph.JS
     return out
 
 
 # ------------------------------------------------------------------ CSS and JS
 CSS = r'''
+.hwalk{font-family:'MagPx','MagKR',sans-serif;font-size:12px;margin:-8px 0 18px;-webkit-font-smoothing:none}.hwalk a{text-decoration:none;color:var(--k);border-bottom:1px solid var(--a);padding-bottom:1px}.hwalk a:hover{color:var(--a)}
+.sx-how{margin:56px 0 0;padding-top:4px;max-width:48em}
 .tags.tl{background:linear-gradient(100deg,#1f9d55 0%,#7fae2e 38%,var(--a) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .tags.tl i{-webkit-text-fill-color:transparent}
 .tags.tl a{color:inherit;text-decoration:none;-webkit-text-fill-color:inherit}
@@ -454,20 +395,7 @@ CSS = r'''
 .sx-none{font-size:15px;color:var(--m)}
 .sx-t2{border-collapse:collapse;width:100%;max-width:900px}.sx-t2 td{border-top:1px solid var(--l);padding:10px 14px 10px 0;font-size:15px;vertical-align:baseline}.sx-t2 a{font-family:'MagPxM','MagPx',monospace;font-size:14px}.sx-sz{text-align:right;color:var(--m);font-family:'MagPx',sans-serif;font-size:12px;white-space:nowrap}
 .sx-me{max-width:48em;padding-left:22px;font-size:16px;line-height:1.75}.sx-me li{margin:0 0 8px}.sx-p{max-width:48em;font-size:16px;line-height:1.75}
-/* graph */
-.sx-gs .in{max-width:1500px}.sx-tools{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin:0 0 14px}.sx-ck{font-size:14px;display:flex;gap:8px;align-items:center;cursor:pointer}.sx-zm{display:flex;gap:6px;margin-left:auto}.sx-zm button{font-family:'MagPx','MagKR',sans-serif;font-size:13px;background:transparent;border:1px solid var(--k);border-radius:999px;padding:3px 13px;cursor:pointer;color:var(--k)}.sx-zm button:hover{background:var(--k);color:var(--p)}
-.sx-leg{display:flex;flex-wrap:wrap;gap:6px 20px;font-family:'MagPx','MagKR',sans-serif;font-size:11px;margin:0 0 12px;color:var(--m)}.lg{display:inline-flex;gap:6px;align-items:center}.lg svg{fill:var(--k);stroke:var(--k)}.lg.t-Concept svg{fill:var(--p)}
-.sx-gw{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
-#gsvg{width:100%;height:auto;background:var(--g);border:1px solid var(--l);touch-action:none;cursor:grab;display:block}#gsvg.drag{cursor:grabbing}
-#gsvg .l{stroke:var(--k);stroke-opacity:.2;stroke-width:.8}#gsvg .l.w{stroke-opacity:.12;stroke-dasharray:3 3}
-#gsvg .n{cursor:pointer;outline:none}#gsvg .n text{display:none;font-family:'MagPx','MagKR',sans-serif;font-size:10px;text-anchor:middle;fill:var(--k);paint-order:stroke;stroke:var(--g);stroke-width:3px;pointer-events:none}
-#gsvg .n.lb text,#gsvg .n.a text,#gsvg .n.on text,#gsvg .n.hit text{display:block}
-#gsvg .e circle,#gsvg .e rect,#gsvg .e path{fill:var(--k);stroke:var(--k);stroke-width:1}#gsvg .e.t-Concept circle{fill:var(--p)}#gsvg .a rect{stroke:none}
-#gsvg.hide1 .s1{display:none}
-#gsvg.dim .n{opacity:.16}#gsvg.dim .l{stroke-opacity:.04}#gsvg.dim .n.on,#gsvg.dim .n.nb{opacity:1}#gsvg.dim .l.on{stroke:var(--a);stroke-opacity:.9;stroke-width:1.4}
-#gsvg .n:focus-visible rect,#gsvg .n:focus-visible circle,#gsvg .n:focus-visible path{stroke:var(--a);stroke-width:3}#gsvg .n.hit circle,#gsvg .n.hit path,#gsvg .n.hit rect{stroke:var(--a);stroke-width:3}
-.sx-info{border-top:1px solid var(--k);padding-top:12px;font-size:14px;line-height:1.6;position:sticky;top:84px}.sx-info h3{font-size:22px;line-height:1.2;margin:4px 0 8px;letter-spacing:-.03em}.sx-info ul{list-style:none;margin:10px 0 0;padding:0;max-height:46vh;overflow:auto}.sx-info li{border-top:1px solid var(--l);padding:5px 0}.sx-info a{text-decoration:none}.sx-info a:hover{color:var(--a)}.sx-hint{color:var(--m)}.sx-info .go{display:inline-block;margin-top:6px;font-family:'MagPx','MagKR',sans-serif;font-size:12px;border-bottom:1px solid var(--k)}
-@media(max-width:980px){.sx-gw{grid-template-columns:1fr}.sx-info{position:static}.sx-r{flex-direction:column;gap:8px}.sx-ix{columns:1}.sx-zm{margin-left:0}}
+@media(max-width:980px){.sx-r{flex-direction:column;gap:8px}.sx-ix{columns:1}.sx-zm{margin-left:0}}
 @media print{.sxb,.sx-bar{display:none}}
 '''
 
@@ -480,38 +408,5 @@ if(q){var secs=$$('.sx-g'),chips=$$('.sx-chip'),none=$('#sxn');
   secs.forEach(function(s){var show=!!on[s.dataset.t],n=0;$$('li',s).forEach(function(li){var ok=!t||li.dataset.q.indexOf(t)>=0;li.hidden=!ok;if(ok)n++});s.hidden=!show||!n;if(!s.hidden)any++});none.hidden=any>0}
  q.addEventListener('input',run);chips.forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('on');run()})});
  if(location.hash.length>1){q.value=decodeURIComponent(location.hash.slice(1));run()}}
-/* link graph */
-var svg=$('#gsvg'),gd=$('#gdata');
-if(svg&&gd){var D=JSON.parse(gd.textContent),N=D.nodes,E=D.edges,W=D.w,H=D.h,nodes=$$('.n',svg),lines=$$('.l',svg),adj=N.map(function(){return[]});
- E.forEach(function(e,i){adj[e[0]].push([e[1],i]);adj[e[1]].push([e[0],i])});
- var info=$('#ginfo'),lang=function(){return document.documentElement.lang==='ko'?'ko':'en'};
- var base=$('link[rel=canonical]');var root=location.href.replace(/concepts\/graph\/.*$/,'');
- function clear(){svg.classList.remove('dim');nodes.forEach(function(n){n.classList.remove('on','nb')});lines.forEach(function(l){l.classList.remove('on')})}
- function name(i){var n=N[i];return lang()==='ko'?n.l:n.le}
- function show(i,pin){clear();svg.classList.add('dim');nodes[i].classList.add('on');
-  adj[i].forEach(function(p){nodes[p[0]].classList.add('nb');lines[p[1]].classList.add('on')});
-  if(pin||!info.dataset.pin){var n=N[i],h='<div class="kick">'+(n.t==='a'?(lang()==='ko'?n.n+'호 글':'Issue '+n.n+' article'):(lang()==='ko'?'항목':'Entry'))+'</div><h3 class="hdf">'+esc(name(i))+'</h3><a class="go" href="'+root+n.u+'">'+(lang()==='ko'?'페이지 열기 →':'Open page →')+'</a><ul>';
-   adj[i].slice().sort(function(a,b){return N[a[0]].t<N[b[0]].t?-1:N[a[0]].t>N[b[0]].t?1:(N[b[0]].n-N[a[0]].n)}).forEach(function(p){var m=N[p[0]];h+='<li><a href="'+root+m.u+'">'+esc(name(p[0]))+'</a></li>'});
-   info.innerHTML=h+'</ul>'}}
- function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
- nodes.forEach(function(n){var i=+n.dataset.i;
-  n.addEventListener('mouseenter',function(){if(!info.dataset.pin)show(i)});n.addEventListener('focus',function(){show(i)});
-  n.addEventListener('mouseleave',function(){if(!info.dataset.pin)clear()});
-  n.addEventListener('click',function(ev){if(moved)return ev.preventDefault();if(info.dataset.pin==String(i))return;ev.preventDefault();info.dataset.pin=i;show(i,true)})});
- svg.addEventListener('click',function(ev){if(ev.target===svg||ev.target.tagName==='g'){delete info.dataset.pin;clear();info.innerHTML='<p class="sx-hint">'+(lang()==='ko'?'표시를 눌러 보라.':'Select a mark.')+'</p>'}});
- $('#g1').addEventListener('change',function(){svg.classList.toggle('hide1',!this.checked)});
- var gq=$('#gq');gq.addEventListener('input',function(){var t=gq.value.trim().toLowerCase(),f=null;nodes.forEach(function(n,i){var m=t&&(N[i].l.toLowerCase().indexOf(t)>=0||N[i].le.toLowerCase().indexOf(t)>=0);n.classList.toggle('hit',!!m);if(m&&!f)f=i});if(f!=null&&N[f].t==='e'&&N[f].n===1)$('#g1').checked||($('#g1').checked=true,svg.classList.remove('hide1'))});
- /* zoom and pan by viewBox */
- var vb={x:0,y:0,w:W,h:H},moved=false;function setvb(){svg.setAttribute('viewBox',vb.x+' '+vb.y+' '+vb.w+' '+vb.h)}
- function zoom(f,cx,cy){var nw=Math.max(W/8,Math.min(W,vb.w*f)),nh=nw*H/W;cx=cx==null?vb.x+vb.w/2:cx;cy=cy==null?vb.y+vb.h/2:cy;vb.x+=(cx-vb.x)*(1-nw/vb.w);vb.y+=(cy-vb.y)*(1-nh/vb.h);vb.w=nw;vb.h=nh;clamp();setvb()}
- function clamp(){vb.x=Math.max(-W*.2,Math.min(W*1.2-vb.w,vb.x));vb.y=Math.max(-H*.2,Math.min(H*1.2-vb.h,vb.y))}
- $('#gzi').onclick=function(){zoom(.7)};$('#gzo').onclick=function(){zoom(1/.7)};$('#gz0').onclick=function(){vb={x:0,y:0,w:W,h:H};setvb()};
- svg.addEventListener('wheel',function(ev){if(!ev.ctrlKey&&!ev.metaKey)return;ev.preventDefault();var r=svg.getBoundingClientRect();zoom(ev.deltaY>0?1.15:.87,vb.x+(ev.clientX-r.left)/r.width*vb.w,vb.y+(ev.clientY-r.top)/r.height*vb.h)},{passive:false});
- var drag=null;svg.addEventListener('pointerdown',function(ev){drag={x:ev.clientX,y:ev.clientY,vx:vb.x,vy:vb.y};moved=false});
- window.addEventListener('pointermove',function(ev){if(!drag)return;var r=svg.getBoundingClientRect(),dx=ev.clientX-drag.x,dy=ev.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4){moved=true;svg.classList.add('drag')}if(moved){vb.x=drag.vx-dx/r.width*vb.w;vb.y=drag.vy-dy/r.height*vb.h;clamp();setvb()}});
- window.addEventListener('pointerup',function(){drag=null;svg.classList.remove('drag');setTimeout(function(){moved=false},0)});
- if(svg.getBoundingClientRect().width<700)zoom(.5);
- var h=decodeURIComponent(location.hash.slice(1));if(h){var k=N.findIndex(function(n){return n.id===h});if(k>=0){var nn=N[k];if(nn.n===1){$('#g1').checked=true;svg.classList.remove('hide1')}info.dataset.pin=k;show(k,true);nodes[k].classList.add('hit')}}
-}
 })();
 '''

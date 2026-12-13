@@ -1563,7 +1563,7 @@ def main():
         sm = os.path.join(ROOT, 'sitemap.xml')
         try:
             x = open(sm, encoding='utf-8').read()
-            extra = ''.join(f'<url><loc>{SITE}{p[:-10]}</loc></url>' for p in pages if p.startswith(('concepts/', 'data/')) and p.endswith('index.html'))
+            extra = ''.join(f'<url><loc>{SITE}{p[:-10]}</loc></url>' for p in pages if p.startswith('concepts/') and p.endswith('index.html'))
             open(sm, 'w', encoding='utf-8').write(x.replace('</urlset>', extra + '</urlset>'))
         except Exception as e: print('sitemap not extended', e)
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
