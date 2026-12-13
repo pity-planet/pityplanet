@@ -130,29 +130,31 @@ date: 2026-10-27
 
 ## 이 글의 한계
 
+> [질문] 이 글의 비교는 어떤 자료의 범위 안에서 성립하는가?
+
 이 글의 비교는 서비스가 공개한 발표문과 도움말, 보도에 근거하며 앱 화면에 실제로 표시되는 방식은 다루지 않았다. 회사 수치는 모두 회사가 직접 집계해 발표한 것으로 독립된 검증이 없다. 디저 탐지기의 정확도 99.8%는 서비스 FAQ에 적힌 값이고, 평가 방법과 표본은 공개되지 않았다. 디저 연구진 논문의 연구용 모델도 같은 99.8%를 냈다. 디저 연구진의 논문과 우와·홈스의 실험은 연구용 모델과 MIDI 렌더링 기악곡에 기반하므로 서비스 현장의 탐지와 실제 음원 감상으로 일반화하는 데 한계가 있다. 'AI 곡'의 정의가 서비스마다 달라 표의 비교는 대략적이며, 한국 서비스의 현황은 2026년 10월 보도 한 건에 근거한다.
 
 ## 참고문헌
 
-1. Deezer. AI 음악 필터(토글) 발표문, 2026. 10. 13., 통계 기준 2026. 8. newsroom-deezer.com/2026/10/deezer-ai-music-toggle/
-2. 김지원. 「유튜브는 'AI 음악' 표시하는데…손놓은 韓 플랫폼」. 서울경제, 2026. 10. 22. sedaily.com/article/20105050
-3. Deezer. 「Deezer deploys cutting-edge AI detection tool for music streaming」, 2025. 1. 24., 2026년 갱신된 FAQ 포함. newsroom-deezer.com/2025/01/deezer-deploys-cutting-edge-ai-detection-tool-for-music-streaming/
-4. Deezer. 「Deezer launches world's first AI tagging system for music streaming」, 2025. 6. 20., 2026. 7. 기준 갱신된 FAQ 포함. newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/
-5. Deezer 최고경영자 로이터 인터뷰(2026. 11. 17.). TechTimes UK 보도 인용. techtimes.co.uk/deezer-filter-hide-ai-generated-music-december-2026-1810084
-6. Afchar, Darius, Gabriel Meseguer-Brocal, and Romain Hennequin. "AI-Generated Music Detection and its Challenges." *ICASSP 2025*. arXiv:2501.10111.
-7. Spotify. 「Spotify Strengthens AI Protections for Artists, Songwriters, and Producers」, Spotify Newsroom, 2025. 9. 25. newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
-8. Dalugdug, Mandy. "Spotify to show AI tags in Song Credits, where artists have chosen to disclose through their label or distributor." *Music Business Worldwide*, 2026. 4. 23.
-9. "Apple Music Rolling Out Disclosure Tags for AI-Made Songs." *MacRumors*, 2026. 3. 5. (Apple의 업계 안내문 보도); Clover, Juli. "Apple Music to Label AI-Generated Songs." *MacRumors*, 2026. 8. 20. (Apple의 업계 이메일 보도, 4월 빌보드 인터뷰의 부사장 발언 인용)
-10. YouTube 고객센터. 변경·합성 콘텐츠 공개 안내(AI 사용 표시). support.google.com/youtube/answer/14328491
-11. YouTube. 「YouTube Music AI labels」, YouTube 공식 블로그, 2026. 10. 14. blog.youtube/news-and-events/youtube-music-ai-labels/
-12. "YouTube Music AI label." *9to5Google*, 2026. 10. 14. 9to5google.com/2026/10/14/youtube-music-ai-label/
-13. Bandcamp. 「Keeping Bandcamp Human」, Bandcamp 블로그, 2026. 1. 13. blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/
-14. 미국 음반산업협회(RIAA), 그래미 측, SAG-AFTRA, Human Artistry Campaign 등 공동 성명(AI 음악 표시 체계), 2026. 7. 11. i95rock.com 전재 기사 "Music Industry Announces Labeling System to Alert Fans of AI Use in Songs" 인용.
-15. "Spotify to slap 'AI Persona' badges on AI-generated artist profiles." 로이터 보도, *The Star*(말레이시아), 2026. 8. 12.
-16. Deezer·Ipsos. AI 음악 인식 조사 발표문, 2025. 11. (조사 2025. 10. 6~10., 8개국 성인 9,000명). newsroom-deezer.com/2025/11/deezer-ipsos-survey-ai-music/
-17. Altay, Sacha, and Fabrizio Gilardi. "People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume full AI automation." *PNAS Nexus* 3(10), 2024, pgae403. doi:10.1093/pnasnexus/pgae403
-18. Wu, Sarah H., and Kevin J. Holmes. "Is there a 'mind' behind the music? Attributing music to AI can suppress narrative meaning-making." *Cognitive Research: Principles and Implications* 11, 2026, article 19. doi:10.1186/s41235-026-00715-z
-19. Regulation (EU) 2024/1689 (AI Act), Article 50. artificialintelligenceact.eu/article/50/
+1. Deezer. AI 음악 필터(토글) 발표문, 2026. 10. 13., 통계 기준 2026. 8. https://newsroom-deezer.com/2026/10/deezer-ai-music-toggle/. 접속일 2026. 12. 12.
+2. 김지원. 「유튜브는 'AI 음악' 표시하는데…손놓은 韓 플랫폼」. 서울경제, 2026. 10. 22. https://www.sedaily.com/article/20105050. 접속일 2026. 12. 12.
+3. Deezer. 「Deezer deploys cutting-edge AI detection tool for music streaming」, 2025. 1. 24., 2026년 갱신된 FAQ 포함. https://newsroom-deezer.com/2025/01/deezer-deploys-cutting-edge-ai-detection-tool-for-music-streaming/. 접속일 2026. 12. 12.
+4. Deezer. 「Deezer launches world's first AI tagging system for music streaming」, 2025. 6. 20., 2026. 7. 기준 갱신된 FAQ 포함. https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/. 접속일 2026. 12. 12.
+5. Deezer 최고경영자 로이터 인터뷰(2026. 11. 17.). TechTimes UK 보도 인용. https://www.techtimes.co.uk/deezer-filter-hide-ai-generated-music-december-2026-1810084. 접속일 2026. 12. 12.
+6. Afchar, Darius, Gabriel Meseguer-Brocal, and Romain Hennequin. "AI-Generated Music Detection and its Challenges." *ICASSP 2025*. arXiv:2501.10111. https://arxiv.org/abs/2501.10111. 접속일 2026. 12. 12.
+7. Spotify. 「Spotify Strengthens AI Protections for Artists, Songwriters, and Producers」, Spotify Newsroom, 2025. 9. 25. https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/. 접속일 2026. 12. 12.
+8. Dalugdug, Mandy. "Spotify to show AI tags in Song Credits, where artists have chosen to disclose through their label or distributor." *Music Business Worldwide*, 2026. 4. 23. https://www.musicbusinessworldwide.com/spotify-to-show-ai-tags-in-song-credits-where-artists-have-chosen-to-disclose-through-their-label-or-distributor/. 접속일 2026. 12. 12.
+9. "Apple Music Rolling Out Disclosure Tags for AI-Made Songs." *MacRumors*, 2026. 3. 5. (Apple의 업계 안내문 보도) https://www.macrumors.com/2026/03/05/apple-music-ai-transparency-tags/ ; Clover, Juli. "Apple Music to Label AI-Generated Songs." *MacRumors*, 2026. 8. 20. (Apple의 업계 이메일 보도, 4월 빌보드 인터뷰의 부사장 발언 인용) https://macrumors.com/2026/08/20/apple-music-to-label-ai-generated-songs. 접속일 2026. 12. 12.(첫째), 2026. 12. 13.(둘째)
+10. YouTube 고객센터. 변경·합성 콘텐츠 공개 안내(AI 사용 표시). https://support.google.com/youtube/answer/14328491. 접속일 2026. 12. 12.
+11. YouTube. 「YouTube Music AI labels」, YouTube 공식 블로그, 2026. 10. 14. https://blog.youtube/news-and-events/youtube-music-ai-labels/. 접속일 2026. 12. 12.
+12. "YouTube Music AI label." *9to5Google*, 2026. 10. 14. https://9to5google.com/2026/10/14/youtube-music-ai-label/. 접속일 2026. 12. 12.
+13. Bandcamp. 「Keeping Bandcamp Human」, Bandcamp 블로그, 2026. 1. 13. https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/. 접속일 2026. 12. 12.
+14. 미국 음반산업협회(RIAA), 그래미 측, SAG-AFTRA, Human Artistry Campaign 등 공동 성명(AI 음악 표시 체계), 2026. 7. 11. i95rock.com 전재 기사 "Music Industry Announces Labeling System to Alert Fans of AI Use in Songs" 인용. https://i95rock.com/ixp/295/p/music-industry-announces-labeling-system-to-alert-fans-of-ai-use-in-songs/. 접속일 2026. 12. 12.
+15. "Spotify to slap 'AI Persona' badges on AI-generated artist profiles." 로이터 보도, *The Star*(말레이시아), 2026. 8. 12. https://www.thestar.com.my/tech/tech-news/2026/08/12/spotify-to-slap-039ai-persona039-badges-on-ai-generated-artist-profiles-. 접속일 2026. 12. 12.
+16. Deezer·Ipsos. AI 음악 인식 조사 발표문, 2025. 11. (조사 2025. 10. 6~10., 8개국 성인 9,000명). https://newsroom-deezer.com/2025/11/deezer-ipsos-survey-ai-music/. 접속일 2026. 12. 12.
+17. Altay, Sacha, and Fabrizio Gilardi. "People are skeptical of headlines labeled as AI-generated, even if true or human-made, because they assume full AI automation." *PNAS Nexus* 3(10), 2024, pgae403. https://doi.org/10.1093/pnasnexus/pgae403. 접속일 2026. 12. 12.
+18. Wu, Sarah H., and Kevin J. Holmes. "Is there a 'mind' behind the music? Attributing music to AI can suppress narrative meaning-making." *Cognitive Research: Principles and Implications* 11, 2026, article 19. https://doi.org/10.1186/s41235-026-00715-z. 접속일 2026. 12. 12.
+19. Regulation (EU) 2024/1689 (AI Act), Article 50. https://artificialintelligenceact.eu/article/50/. 접속일 2026. 12. 12.
 
 === en
 ## Why read it now
