@@ -2,7 +2,8 @@
 var L=function(){return document.documentElement.lang==='ko'?'ko':'en'};
 var q=document.getElementById('sq'),out=document.getElementById('sres'),note=document.getElementById('sn');
 if(!q)return;var base=document.getElementById('sres').dataset.b;
-var M=null,Bd=null,loading=0;
+var M=null,Bd=null,loading=0,sm='rel';
+var sbs=document.querySelectorAll('.sortbar .sb');sbs.forEach(function(b){b.addEventListener('click',function(){sm=b.dataset.s;sbs.forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});run()})});
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rx(t){return new RegExp(t.split('').map(function(c){return c.replace(/[.*+?^${}()|[\]\\/]/g,'\$&')}).join('\s*'),'i')}
 function hl(s,rs){var spans=[];rs.forEach(function(r){var g=new RegExp(r.source,'gi'),m;while((m=g.exec(s))&&m[0].length){spans.push([m.index,m.index+m[0].length])}});spans.sort(function(a,b){return a[0]-b[0]});var o='',p=0;spans.forEach(function(x){if(x[0]<p)return;o+=esc(s.slice(p,x[0]))+'<mark>'+esc(s.slice(x[0],x[1]))+'</mark>';p=x[1]});return o+esc(s.slice(p))}
@@ -19,7 +20,7 @@ function run(){
   for(var t=0;t<rs.length;t++){var hit=0;for(var f=0;f<fields.length;f++){if(rs[t].test(fields[f][0])){hit=Math.max(hit,fields[f][1])}}if(!hit)return;sc+=hit}
   var ex=snip(su,rs)||snip(de,rs)||snip(Bd[i],rs)||(su||de).slice(0,120);
   res.push({m:m,sc:sc,ti:ti,ex:ex})});
- res.sort(function(a,b){return b.sc-a.sc||b.m.n-a.m.n});
+ res.sort(function(a,b){if(sm==='new')return b.m.d<a.m.d?-1:b.m.d>a.m.d?1:b.m.n-a.m.n;if(sm==='old')return a.m.d<b.m.d?-1:a.m.d>b.m.d?1:a.m.n-b.m.n;return b.sc-a.sc||b.m.n-a.m.n});
  note.textContent=lang==='ko'?res.length+'편':res.length+(res.length===1?' article':' articles');
  out.innerHTML=res.slice(0,60).map(function(r){var m=r.m;return '<li class="sh" style="--ic:'+m.k+'"><a href="'+base+m.u+'"><span class="sh-n">'+(lang==='ko'?m.n+'호':'No.'+m.n)+'</span><span class="sh-c">'+esc(lang==='ko'?m.ck:m.ce)+'</span><span class="sh-t hdf">'+hl(r.ti,rs)+'</span><span class="sh-x">'+hl(r.ex,rs)+'</span></a></li>'}).join('')||'<li class="sh-0">'+(lang==='ko'?'일치하는 글이 없다.':'No matching article.')+'</li>'}
 q.addEventListener('input',run);
