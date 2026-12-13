@@ -543,6 +543,10 @@ date: 2026-12-20
 
 12월 2일 마포구는 문화체육관광부에 공문을 보내, 일반음식점으로 영업신고만 하고 공연장 등록 없이 공연을 여는 라이브클럽이 공연법상 공연장에 해당하는지와 법령 개정 전의 행정처리 기준 등 여섯 가지를 물었다.[^36] 문체부 장관은 11월 19일 부산의 라이브클럽을 찾아 법적 지위 마련과 제도 개선을 추진하겠다고 밝혔지만, 개정 방향과 일정은 아직 공개되지 않았다.[^36]
 
+공연장 쪽 사실을 한 줄로 놓으면 간격이 보인다. 해외 무대와 시상식에서 기록을 쌓은 팀이 늘어난 같은 기간에, 그 팀들이 출발한 홍대 앞 클럽은 폐업과 점검으로 줄었다. 명월관이 2020년에 26년 만에 문을 닫았고, 2026년에는 빵을 포함한 클럽들이 위생과 소방 점검, 공동 입장문, 구청장 면담 요청을 겪었다. 빵은 주 5일 공연을 유지하면서 입장료의 절반을 출연자에게 나눈다고 하니,[^7] 시상이나 해외 활동으로 얻은 이름이 이 구조에 얼마나 돌아가는지는 이 글이 모은 기록으로는 알 수 없다. 다만 앞 장의 2006년 전후 팀들이 클럽과 컴필레이션을 거쳐 이름을 얻었다는 점을 떠올리면, 같은 길이 지금도 열려 있는지가 계보의 다음 쟁점이 된다.
+
+파란노을은 이 점에서 다른 경로를 보여 준다. 이 팀은 클럽을 거치지 않고 음원 공유 사이트와 해외 청취자 커뮤니티에서 알려졌으므로,[^33] 공연장 규제가 바뀌어도 이름이 알려지는 길은 영향을 덜 받는다. 잠비나이처럼 공연으로 계보를 넓힌 팀은 공연장의 법적 지위에 직접 닿아 있다. 두 경로가 포스트록이라는 한 이름 아래 놓이면서, 이 이름은 음악의 특징과 함께 팀이 알려지는 방식까지 서로 다른 채로 쓰이게 되었다.
+
 이 글이 따라온 계보는 음반과 공연장, 기록이 서로 다른 시기에 놓인 채 이어져 있다. 음반은 1996년의 스플릿 음반에서 2020년대의 밴드캠프 음반까지 한 줄로 늘어서고, 팀은 전자음과 기타, 혼합의 줄기로 나뉘었다가 2020년대에는 슈게이징과 밴드캠프 쪽의 이웃으로 번졌다. 공연장은 홍대 앞 클럽에서 빵을 거쳐 해외 무대로 옮겨 갔고, 지금은 규제 문제로 되돌아와 있다. 기록 쪽에서는 한국대중음악상이 같은 음악을 크로스오버와 모던록, 록이라는 서로 다른 부문으로 불러 왔고, 웹진 연재는 포스트록이라는 한 이름으로 묶었다.
 
 ## 참고문헌
@@ -574,11 +578,11 @@ date: 2026-12-20
 25. 「Jambinai announce Bella Union debut A Hermitage, unleash "They Keep Silence"」. *The Line of Best Fit*, 2016년 3월. https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence
 26. 「백예린, 한국대중음악상 '올해의 음반' 등 3관왕…잔나비 2관왕」. 『충청투데이』, 2020년 2월. https://www.cctoday.co.kr/news/articleView.html?idxno=2055012
 27. 「2023 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/57002
-28. 「지워진 곳에서 (from the place been erased) (Feat. 선우정아)」. 지니. https://www.genie.co.kr/detail/songInfo?xgnm=98943117
+28. 「지워진 곳에서 (from the place been erased) (Feat. 선우정아)」. 지니. https://www.genie.co.kr/detail/songInfo?xgnm=98943117 (2026년 12월 12일 접속)
 29. 「국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트」. 『뉴시스』, 2025년 2월. https://www.newsis.com/view/NISX20250221_0003074395
 30. 문화체육관광부. 「잠비나이 <적벽>, 2025년 창작산실 올해의신작 전통예술」. https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745
 31. 나원영. 「[우리의 포스트록을 찾아서+]」 연재, *[weiv]*: 퓨어디지털사일런스(2019년 8월 21일, https://www.weiv.co.kr/archives/24206), 잠(2019년 12월 9일, https://www.weiv.co.kr/archives/24267), 조월(2020년 1월 23일, https://www.weiv.co.kr/archives/24284).
-32. 「Parannoul」. Bandcamp. https://parannoul.bandcamp.com/
+32. 「Parannoul」. Bandcamp. https://parannoul.bandcamp.com/ (2026년 12월 12일 접속)
 33. Sharples, Grant. 「To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem」. *Consequence*, 2021년 3월 30일. https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/
 34. 「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020년 9월 8일. https://news.nate.com/view/20200908n40629
 35. 「홍대 라이브클럽 연합 "반복 민원, 운영 위기 수준... 마포구 면담요청"」. 『뉴스Q』, 2026년 11월 26일. https://www.newsq.co.kr/news/articleView.html?idxno=501076
