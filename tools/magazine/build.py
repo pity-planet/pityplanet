@@ -581,8 +581,19 @@ def cover_files(issue):
     y = H - 40 - 150
     d.rectangle((60, y, W - 60 - cw - 30, H - 40), fill=(11, 11, 11))
     d.text((84, y + 24), f"{int(issue['num'])}호", font=fs, fill=(247, 243, 234))
-    d.text((84, y + 58), name.strip(), font=f, fill=(247, 243, 234))
-    if sub.strip(): d.text((84, y + 112), sub.strip(), font=fs, fill=(247, 243, 234))
+    from fontTools.ttLib import TTFont
+    has = TTFont(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf')).getBestCmap()
+    reg = os.path.join(HERE, 'fonts-src', 'Galmuri11.ttf')
+
+    def say(xy, s, fnt):  # Galmuri Bold lacks some hanja (神): those letters fall back to the regular cut, drawn twice for weight
+        x, y0 = xy; fr = ImageFont.truetype(reg, fnt.size)
+        for c in s:
+            if ord(c) in has: d.text((x, y0), c, font=fnt, fill=(247, 243, 234))
+            else:
+                for dx in (0, 1): d.text((x + dx, y0), c, font=fr, fill=(247, 243, 234))
+            x += (fnt if ord(c) in has else fr).getlength(c)
+    say((84, y + 58), name.strip(), f)
+    if sub.strip(): say((84, y + 112), sub.strip(), fs)
     og.save(os.path.join(ROOT, 'mag', 'img', f"og-issue-{issue['num']}.png"), optimize=True)
 
 
