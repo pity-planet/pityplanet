@@ -281,25 +281,25 @@ date: 2026-12-26
 
 ## 참고문헌
 
-1. 벅스. 「33 / 혁오(HYUKOH)」 앨범 정보, 수록곡 작곡·작사·편곡 크레디트. 2026년 11월 25일. https://music.bugs.co.kr/album/41152639
-2. 롤링스톤 코리아. 2026년 11월 25일. 「혁오(HYUKOH), 오늘(25일) 6년 만의 정규 앨범 〈33〉 발매」. https://rollingstone.co.kr/main/$/24958
-3. 신효은. 「기다림은 6년, 음악은 73분...혁오가 돌아왔다」. ㅍㅍㅅㅅ. 2026년 11월 25일. https://www.ppss.kr/news/articleView.html?idxno=322900
+1. 벅스. 「33 / 혁오(HYUKOH)」 앨범 정보, 수록곡 작곡·작사·편곡 크레디트. 2026.11.25. https://music.bugs.co.kr/album/41152639
+2. 롤링스톤 코리아. 2026.11.25. 「혁오(HYUKOH), 오늘(25일) 6년 만의 정규 앨범 〈33〉 발매」. https://rollingstone.co.kr/main/$/24958
+3. 신효은. 「기다림은 6년, 음악은 73분...혁오가 돌아왔다」. ㅍㅍㅅㅅ. 2026.11.25. https://www.ppss.kr/news/articleView.html?idxno=322900
 4. Apple Music. 「33」, 곡 목록과 곡 길이, 곡별 참여 표기. 2026년. https://itunes.apple.com/lookup?id=6830586251&entity=song&country=us
-5. 이현파. 「돌아온 혁오, 73분 동안 노래한 33살의 감성」. 오마이스타. 2026년 11월 27일. https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003288909
-6. 한국일보. 「혁오, YG 산하 하이그라운드와 전속계약」 보도. 2015년 7월 21일. https://www.hankookilbo.com/news/article/201507211757076634
+5. 이현파. 「돌아온 혁오, 73분 동안 노래한 33살의 감성」. 오마이스타. 2026.11.27. https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003288909
+6. 한국일보. 「혁오, YG 산하 하이그라운드와 전속계약」 보도. 2015.7.21. https://www.hankookilbo.com/news/article/201507211757076634
 7. 「Hyukoh」(영어). Wikipedia. https://en.wikipedia.org/wiki/Hyukoh
-8. 한국대중음악상. 2018년 2월 28일. 「혁오 〈Tomboy〉」 수상 정보. https://koreanmusicawards.com/project/혁오-tomboy-2/
-9. iDownloadBlog. Apple iPhone X Animoji ad with Hyukoh's Citizen Kane(영어). 2018년 5월 21일. https://www.idownloadblog.com/2018/05/21/apple-ad-hyukoh/
-10. 네이트 뉴스. 혁오 임동건 입대 보도. 2021년 4월 22일. https://news.nate.com/view/20210422n20722
-11. 「HYUKOH accept the sorrows of life」(영어). The FADER. 2026년 11월 25일. https://www.thefader.com/2026/11/25/hyukoh-33-album-interview
+8. 한국대중음악상. 2018.2.28. 「혁오 〈Tomboy〉」 수상 정보. https://koreanmusicawards.com/project/혁오-tomboy-2/
+9. iDownloadBlog. Apple iPhone X Animoji ad with Hyukoh's Citizen Kane(영어). 2018.5.21. https://www.idownloadblog.com/2018/05/21/apple-ad-hyukoh/
+10. 네이트 뉴스. 혁오 임동건 입대 보도. 2021.4.22. https://news.nate.com/view/20210422n20722
+11. 「HYUKOH accept the sorrows of life」(영어). The FADER. 2026.11.25. https://www.thefader.com/2026/11/25/hyukoh-33-album-interview
 12. 「Sunset Rollercoaster」(영어). Wikipedia. https://en.wikipedia.org/wiki/Sunset_Rollercoaster
-13. 「혁오, 6년의 시간 새긴 '33'…상실과 불안 지나 곁을 지키는 사랑」. 네이트 연예. 2026년 11월 25일. https://m.news.nate.com/view/20261125n31567
+13. 「혁오, 6년의 시간 새긴 '33'…상실과 불안 지나 곁을 지키는 사랑」. 네이트 연예. 2026.11.25. https://m.news.nate.com/view/20261125n31567
 14. Apple Music. 「23」, 곡 목록과 곡 길이. 2017년. https://itunes.apple.com/lookup?id=1450778313&entity=song&country=us
-15. Carmen Chin. 「With '33', Hyukoh enter a new, more assured era」(영어). NME. 2026년 11월 24일. https://www.nme.com/features/music-interviews/hyukoh-33-interview-3976768
-16. 「HYUKOH, At A New Pace」(영어). Wonderland. 2026년 11월 26일. https://www.wonderlandmagazine.com/2026/11/26/interview-hyukoh/
+15. Carmen Chin. 「With '33', Hyukoh enter a new, more assured era」(영어). NME. 2026.11.24. https://www.nme.com/features/music-interviews/hyukoh-33-interview-3976768
+16. 「HYUKOH, At A New Pace」(영어). Wonderland. 2026.11.26. https://www.wonderlandmagazine.com/2026/11/26/interview-hyukoh/
 17. 「혁오, 정규 '33'으로 월드 투어 나선다…2027년 1월 서울서 시작」. 파이낸셜투데이. https://www.ftoday.co.kr/news/articleView.html?idxno=369060
 18. 「Oh Hyuk」(영어). Wikipedia. https://en.wikipedia.org/wiki/Oh_Hyuk
-19. 한국일보. 「김민기 별세」 부고 기사. 2024년 7월 22일. https://www.hankookilbo.com/News/Read/A2024072210040001243
+19. 한국일보. 「김민기 별세」 부고 기사. 2024.7.22. https://www.hankookilbo.com/News/Read/A2024072210040001243
 20. 「Korean indie」(영어). Wikipedia. https://en.wikipedia.org/wiki/Korean_indie
 21. 「The Black Skirts」(영어). Wikipedia. https://en.wikipedia.org/wiki/The_Black_Skirts
 22. 「The Whitest Boy Alive」(영어). Wikipedia. https://en.wikipedia.org/wiki/The_Whitest_Boy_Alive
@@ -308,8 +308,8 @@ date: 2026-12-26
 25. 「Black Messiah (album)」(영어). Wikipedia. https://en.wikipedia.org/wiki/Black_Messiah_(album)
 26. 「Yaeji」(영어). Wikipedia. https://en.wikipedia.org/wiki/Yaeji
 27. Real World Studios. 공식 사이트. https://realworldstudios.com/
-28. 농민신문. 김민기 별세 보도. 2024년 7월 22일. https://www.nongmin.com/article/20240722500318
-29. 최이정. 「6년 기다린 혁오의 시간, 정규 '33'으로 터졌다…'숫자 계보' 이을 대작 탄생」. OSEN, 코리아데일리 게재. 2026년 11월 28일. https://www.koreadaily.com/article/20261128140851729
+28. 농민신문. 김민기 별세 보도. 2024.7.22. https://www.nongmin.com/article/20240722500318
+29. 최이정. 「6년 기다린 혁오의 시간, 정규 '33'으로 터졌다…'숫자 계보' 이을 대작 탄생」. OSEN, 코리아데일리 게재. 2026.11.28. https://www.koreadaily.com/article/20261128140851729
 
 === en
 <p class="kw"><span>Keywords</span> Hyukoh, 33, number titles, JNKYRD, Kim Min-ki, Saebyeokgil, post-rock, dialect</p>
