@@ -677,6 +677,11 @@ def past_issues(old, B):
     return f'<section class="sec"><div class="in"><div class="kick">{bi("Back issues", "지난 호")}</div><div class="ix">{lines}</div></div></section>'
 
 
+def issue_track(issues, B):
+    cards = ''.join(f'<div class="trk-i">{cover_card(B, i, f"{B}issues/{i[chr(110)+chr(117)+chr(109)]}/")}<p class="trk-n">{bi(esc(issue_name(i["fm"], "en")), esc(issue_name(i["fm"], "ko")))}</p></div>' for i in sorted(issues, key=lambda x: x['num']))
+    return f'<section class="sec"><div class="in"><div class="kick">{bi("Issues", "호별")}</div><div class="trk" data-auto>{cards}</div></div></section>'
+
+
 def page_home(issues, B=''):
     h = head(B, '.webwobble', '.webwobble', DESC_EN, DESC_KO)
     if not issues:
@@ -699,7 +704,7 @@ def page_home(issues, B=''):
 <h1 class="hdf">{ihd(fm)}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>
 <a class="btn" href="{base}">{bi('Read the issue', '이번 호 읽기')} →</a></div></div></section>
-<section class="sec"><div class="in prose"><div class="kick">{bi('About the magazine', '매거진 소개')}</div><p class="first">{bi(DESC_EN, DESC_KO)}</p><p>{bi('It reads what shifts on the web, from recommendation to shutdowns to place names, through papers and primary sources, in plain language. Issues come out on the web and in print together.', '추천과 서비스 종료, 지명처럼 웹에서 움직이는 일을 논문과 1차 자료로 읽고 쉬운 말로 쓴다. 한 호는 웹과 인쇄본으로 함께 낸다.')}</p><a class="btn" href="{B}about/">{bi('About .webwobble', '.webwobble 소개')} →</a></div></section>
+{issue_track(issues, B)}
 <section class="sec"><div class="in"><div class="kick">{bi('In this issue', '이번 호')}</div>{rows(iss, base)}</div></section>{past_issues(issues[1:], B)}</main>{foot(B)}'''
     return fix(h + body, B)
 
@@ -904,22 +909,14 @@ def page_about(B='../'):
 <div class="abt-wm wm">{WM}</div>
 <p class="first">{bi(TAG_EN, TAG_KO)}</p>
 <h2 class="hdf">{hd('Mission', '미션')}</h2>
-<p>{bi('To read, at length and in plain language, the changes the web brings to taste, records and institutions, resting on papers and primary sources.', '웹이 취향과 기록, 제도에 일으키는 변화를 논문과 1차 자료에 기대어 길게, 쉬운 말로 읽는다.')}</p>
+<p>{bi('To read at length, in plain language and on the strength of papers and primary sources, what the web does to taste, records and institutions.', '웹이 취향과 기록, 제도에 일으키는 변화를 논문과 1차 자료로 뒷받침하며 길게, 쉬운 말로 읽는다.')}</p>
 <h2 class="hdf">{hd('Vision', '비전')}</h2>
 <p>{bi('An independent culture magazine that stays on a shifting subject until it is understood, on the web and in print.', '움직이는 주제를 이해가 될 때까지 따라가는 독립 문화 매거진이 된다. 웹과 인쇄본으로 함께 낸다.')}</p>
 <h2 class="hdf">{hd('Subjects', '주제')}</h2>
 <p>{bi('Taste and recommendation, platforms and internet culture, archives that disappear, cultural policy and regional institutions. The name takes .web and adds wobble, the shake of a spinning top before it falls.', '취향과 추천, 플랫폼과 인터넷 문화, 사라지는 기록, 문화정책과 지역 제도를 다룬다. 이름은 .web에 wobble을 붙인 것으로, wobble은 팽이가 쓰러지기 직전에 떠는 모양이다.')}</p>
 <p>{bi('Editor: @yhk. Every page has an English and a Korean version.', '에디터는 @yhk다. 모든 페이지에 영어판과 한국어판이 있다.')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
-<h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
-<p>{bi('The masthead and labels are set in the bitmap font Galmuri. Headlines are set in Unbounded, Inter Tight and Noto Sans KR. English body text is set in Source Serif 4 and Korean body text in Chosunilbo Myeongjo, with Noto Serif KR as the fallback. All except Chosunilbo Myeongjo are under the SIL Open Font License 1.1.', '제호와 표지 글자는 비트맵 글꼴 갈무리로 짠다. 제목은 Unbounded, Inter Tight, Noto Sans KR로 짠다. 영문 본문은 Source Serif 4로, 한글 본문은 조선일보명조로 짜고 빠진 글자는 Noto Serif KR로 채운다. 조선일보명조를 뺀 글꼴은 SIL Open Font License 1.1을 따른다.')}</p>
-<ul class="lic"><li>Unbounded, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Unbounded.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Inter Tight, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-InterTight.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Noto Sans KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSansKR.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Galmuri, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-Galmuri.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Source Serif 4, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-SourceSerif4.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>Noto Serif KR, SIL Open Font License 1.1. <a href="{B}mag/fonts/OFL-NotoSerifKR.txt">{bi('License text', '라이선스 전문')}</a></li>
-<li>{bi('Chosunilbo Myeongjo (ChosunilboNM), © The Chosun Ilbo. Provided free of charge to individuals and companies.', '조선일보명조(ChosunilboNM), © 조선일보. 개인과 기업에 무료로 제공된다.')} <a href="{B}mag/fonts/ChosunilboMyeongjo-LICENSE.txt">{bi('Terms', '이용 조건')}</a></li></ul>
+<p class="abt-colo" id="fonts">© 2026 .webwobble / @yhk. All rights reserved.<br>{bi('Typefaces: Unbounded, Inter Tight, Noto Sans KR, Galmuri, Source Serif 4, Noto Serif KR (SIL OFL 1.1), Chosunilbo Myeongjo (© The Chosun Ilbo).', '글꼴: Unbounded, Inter Tight, Noto Sans KR, 갈무리, Source Serif 4, Noto Serif KR(SIL OFL 1.1), 조선일보명조(© 조선일보).')} <a href="{B}mag/fonts/OFL-Unbounded.txt">OFL</a> · <a href="{B}mag/fonts/ChosunilboMyeongjo-LICENSE.txt">{bi('Terms', '이용 조건')}</a></p>
 </div></section></main>{foot(B)}'''
     return fix(h + body, B)
 
