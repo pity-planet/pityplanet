@@ -161,7 +161,7 @@ date: 2026-12-12
 > [질문] 같은 심리적 습관을 가진 사람들이 모인 사회라도 능력주의 논쟁의 강도는 다르다. 한국에서 이 말이 이토록 격하게 쓰이는 데에는 어떤 조건이 겹쳐 있을까?
 
 <figure class="plate" id="ph1">
-<img src="img/16-classroom.jpg" data-print="photo/issue01/print/16-classroom_print_gray.jpg" alt="학생 책상과 의자가 줄지어 놓인 시험장 교실" loading="lazy">
+<img src="img/16-classroom.jpg" data-pt="60,55,30,34" data-print="photo/issue01/print/16-classroom_print_gray.jpg" alt="학생 책상과 의자가 줄지어 놓인 시험장 교실" loading="lazy">
 <figcaption><b>사진 1</b> 2018학년도 수능 시험장으로 쓰인 고등학교 교실. 2017년 11월.</figcaption>
 <p class="src">사진: 고려, 2017년 11월 23일. 출처: Wikimedia Commons, ‘The exam location (Puhung High School), for The South Korea College Scholastic Ability Test, 2018.jpg’. CC BY 4.0.</p>
 </figure>

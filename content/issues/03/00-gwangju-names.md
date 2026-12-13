@@ -24,7 +24,7 @@ date: 2026-12-05
 <p class="kw"><span>주제어</span> 전남광주통합특별시, 행정통합, 이름, 흔적, 아카이브, 유령론, 자크 데리다, 5·18</p>
 
 <figure class="plate" id="ph1">
-<img src="img/00-cityhall-sign.jpg" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="광주광역시청 청사. 건물 옥상에 광주광역시청 글자가 보이고 앞 도로변에 현수막이 걸려 있다" loading="lazy">
+<img src="img/00-cityhall-sign.jpg" data-pt="63,35,20,50" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="광주광역시청 청사. 건물 옥상에 광주광역시청 글자가 보이고 앞 도로변에 현수막이 걸려 있다" loading="lazy">
 <figcaption><b>사진 1</b> 광주광역시청 청사. 옥상에 ‘광주광역시청’ 글자가 보인다.</figcaption>
 <p class="src">사진: Neoalpha, 2016년 12월 10일 촬영. 출처: Wikimedia Commons, ‘Gwangju Metropolitan City Hall.jpg’. CC0.</p>
 </figure>
@@ -160,7 +160,7 @@ date: 2026-12-05
 사진 2의 도로변에는 이름이 놓이는 곳이 한꺼번에 찍혀 있다. 화물차 번호판에 '광주'가 있고 뒤쪽 상가에는 간판 글자가 줄지어 있다. 이름은 건물과 차량과 서류와 표지판에 각기 다른 방식으로 새겨지고 바꾸는 주체도 속도도 다르다. 청사 현판은 6월 30일에 내려왔고, 표지판 2만5천여 개의 교체는 내년 6월까지 잡혀 있다.
 
 <figure class="plate" id="ph2">
-<img src="img/00-gwangju-street.jpg" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="광주 시내 도로변에 선 화물차. 번호판에 광주라는 글자가 보이고 뒤로 상가 간판이 이어진다" loading="lazy">
+<img src="img/00-gwangju-street.jpg" data-pt="48,55,28,40" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="광주 시내 도로변에 선 화물차. 번호판에 광주라는 글자가 보이고 뒤로 상가 간판이 이어진다" loading="lazy">
 <figcaption><b>사진 2</b> 광주 시내 도로변. 화물차 번호판에 ‘광주’가 적혀 있다. 2011년 8월.</figcaption>
 <p class="src">사진: Jirka Matousek, 2011년 8월 5일. 출처: Flickr, 사진 번호 8415331992. CC BY 2.0.</p>
 </figure>
@@ -174,7 +174,7 @@ date: 2026-12-05
 > [질문] 5·18 관련 조문에서 폐지되는 이름과 이어야 할 가치는 어떻게 한 문서에 놓였을까?
 
 <figure class="plate" id="ph3">
-<img src="img/00-518-park.jpg" data-print="photo/issue01/print/00-518-park_print_gray.jpg" alt="5·18기념공원 입구의 둥근 보도 광장과 계단 위로 서 있는 돌기둥들" loading="lazy">
+<img src="img/00-518-park.jpg" data-pt="72,48,22,18" data-print="photo/issue01/print/00-518-park_print_gray.jpg" alt="5·18기념공원 입구의 둥근 보도 광장과 계단 위로 서 있는 돌기둥들" loading="lazy">
 <figcaption><b>사진 3</b> 5·18기념공원 입구. 2025년 6월.</figcaption>
 <p class="src">사진: 이강철, 2025년 6월 29일. 출처: 위키미디어 커먼즈, ‘5·18기념공원 입구.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
 </figure>
@@ -405,7 +405,7 @@ date: 2026-12-05
 <p class="kw"><span>Keywords</span> Jeonnam-Gwangju Special City, administrative merger, names, trace, archive, hauntology, Jacques Derrida, May 18</p>
 
 <figure class="plate" id="ph1">
-<img src="img/00-cityhall-sign.jpg" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="Gwangju City Hall. The words Gwangju Metropolitan City Hall are on the roof, and banners hang along the road in front" loading="lazy">
+<img src="img/00-cityhall-sign.jpg" data-pt="63,35,20,50" data-print="photo/issue01/print/00-cityhall-sign_print_gray.jpg" alt="Gwangju City Hall. The words Gwangju Metropolitan City Hall are on the roof, and banners hang along the road in front" loading="lazy">
 <figcaption><b>Photo 1</b> Gwangju City Hall. The words “Gwangju Metropolitan City Hall” stand on the roof.</figcaption>
 <p class="src">Photo: Neoalpha, taken 10 December 2016. Source: Wikimedia Commons, “Gwangju Metropolitan City Hall.jpg”. CC0.</p>
 </figure>
@@ -496,7 +496,7 @@ In Gwangju after 30 June the fever shows in the signboards. No one has said wher
 The roadside in Photo 2 shows the places a name sits all at once. "Gwangju" is on the lorry's number plate, and shop signs run along behind. Names are cut into buildings, vehicles, documents and road signs in different ways, and who changes them and how fast differs for each. The City Hall signboard came down on 30 June, while the 25,000-odd signs are scheduled through next June.
 
 <figure class="plate" id="ph2">
-<img src="img/00-gwangju-street.jpg" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="A lorry parked on a Gwangju street, its number plate reading Gwangju, with shop signs behind" loading="lazy">
+<img src="img/00-gwangju-street.jpg" data-pt="48,55,28,40" data-print="photo/issue01/print/00-gwangju-street_print_gray.jpg" alt="A lorry parked on a Gwangju street, its number plate reading Gwangju, with shop signs behind" loading="lazy">
 <figcaption><b>Photo 2</b> A street in Gwangju. The lorry's number plate reads “Gwangju”, August 2011.</figcaption>
 <p class="src">Photo: Jirka Matousek, 5 August 2011. Source: Flickr photo 8415331992. CC BY 2.0.</p>
 </figure>
@@ -507,7 +507,7 @@ The roadside in Photo 2 shows the places a name sits all at once. "Gwangju" is o
 > [Question] How do the names being abolished and the value that must be carried on sit together in the May 18 provisions?
 
 <figure class="plate" id="ph3">
-<img src="img/00-518-park.jpg" data-print="photo/issue01/print/00-518-park_print_gray.jpg" alt="The round paved plaza at the entrance of the May 18 Memorial Park, with stone pillars beside the steps" loading="lazy">
+<img src="img/00-518-park.jpg" data-pt="72,48,22,18" data-print="photo/issue01/print/00-518-park_print_gray.jpg" alt="The round paved plaza at the entrance of the May 18 Memorial Park, with stone pillars beside the steps" loading="lazy">
 <figcaption><b>Photo 3</b> The entrance of the May 18 Memorial Park, June 2025.</figcaption>
 <p class="src">Photo: Lee Kang-cheol, 29 June 2025. Source: Wikimedia Commons, “5·18기념공원 입구.jpg”. CC BY-SA 4.0. The black-and-white version is shared under the same licence (CC BY-SA 4.0).</p>
 </figure>

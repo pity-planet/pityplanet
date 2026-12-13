@@ -28,7 +28,7 @@ date: 2026-12-17
 > [질문] 무엇을 기준으로 극장의 한 해를 셌을까?
 
 <figure class="plate" id="ph1">
-<img src="img/65-theater.jpg" data-print="photo/issue01/print/65-theater_print_gray.jpg" alt="포스터 게시판과 현수막이 걸린 극장 건물 입구 앞에 사람 둘이 서 있다" loading="lazy">
+<img src="img/65-theater.jpg" data-pt="70,28,22,18" data-print="photo/issue01/print/65-theater_print_gray.jpg" alt="포스터 게시판과 현수막이 걸린 극장 건물 입구 앞에 사람 둘이 서 있다" loading="lazy">
 <figcaption><b>사진 1</b> ‘14회 광주독립영화제’ 현수막이 걸린 극장 건물 입구. 2025년 6월.</figcaption>
 <p class="src">사진: @yhk, 2025년 6월 26일.</p>
 </figure>
@@ -242,7 +242,7 @@ date: 2026-12-17
 > [Question] By what standard was the theatre's year counted?
 
 <figure class="plate" id="ph1">
-<img src="img/65-theater.jpg" data-print="photo/issue01/print/65-theater_print_gray.jpg" alt="Two people standing in front of a theatre entrance with a poster board and a festival banner" loading="lazy">
+<img src="img/65-theater.jpg" data-pt="70,28,22,18" data-print="photo/issue01/print/65-theater_print_gray.jpg" alt="Two people standing in front of a theatre entrance with a poster board and a festival banner" loading="lazy">
 <figcaption><b>Photo 1</b> The entrance of a theatre building with a “14th Gwangju Independent Film Festival” banner, June 2025.</figcaption>
 <p class="src">Photo: @yhk, 26 June 2025.</p>
 </figure>

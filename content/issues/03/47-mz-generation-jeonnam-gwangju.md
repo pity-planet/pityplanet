@@ -126,7 +126,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 > [질문] 통합특별시에는 청년이 얼마나 있고, 특별법은 청년에게 무엇을 의무로 정했는가?
 
 <figure class="plate" id="ph1">
-<img src="img/47-gwangcheon.jpg" data-print="photo/issue01/print/47-gwangcheon_print_gray.jpg" alt="간판이 빽빽한 상가 건물과 사거리를 지나는 버스와 승용차" loading="lazy">
+<img src="img/47-gwangcheon.jpg" data-pt="72,65,22,28" data-print="photo/issue01/print/47-gwangcheon_print_gray.jpg" alt="간판이 빽빽한 상가 건물과 사거리를 지나는 버스와 승용차" loading="lazy">
 <figcaption><b>사진 1</b> 서구 광천사거리의 상가와 도로. 2008년 1월.</figcaption>
 <p class="src">사진: LWYang, 2008년 1월 13일. 출처: Flickr. CC BY 2.0.</p>
 </figure>
@@ -772,7 +772,7 @@ With the principles set, the study returns to the city of its first year. How ma
 > [Question] How many young people does the Special City have, and what did the special act make a duty toward them?
 
 <figure class="plate" id="ph1">
-<img src="img/47-gwangcheon.jpg" data-print="photo/issue01/print/47-gwangcheon_print_gray.jpg" alt="A crossroads with a bus and cars in front of shop buildings crowded with signs" loading="lazy">
+<img src="img/47-gwangcheon.jpg" data-pt="72,65,22,28" data-print="photo/issue01/print/47-gwangcheon_print_gray.jpg" alt="A crossroads with a bus and cars in front of shop buildings crowded with signs" loading="lazy">
 <figcaption><b>Photo 1</b> Shops and roads at Gwangcheon crossroads, Seo District, January 2008.</figcaption>
 <p class="src">Photo: LWYang, 13 January 2008. Source: Flickr. CC BY 2.0.</p>
 </figure>

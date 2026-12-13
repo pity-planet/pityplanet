@@ -82,7 +82,7 @@ date: 2026-10-12
 > [질문] 열 가지 예술의 분류는 무엇을 견주는 틀로 쓸 수 있고, 스타일과 기법, 문법과 미학은 어떻게 갈리는가?
 
 <figure class="plate" id="ph1">
-<img src="img/70-fountain.jpg" data-print="photo/issue01/print/70-fountain_print_gray.jpg" alt="‘R. MUTT 1917’이라는 서명이 쓰인 흰 도기 소변기를 찍은 흑백 사진" loading="lazy">
+<img src="img/70-fountain.jpg" data-pt="47,33,32,28" data-print="photo/issue01/print/70-fountain_print_gray.jpg" alt="‘R. MUTT 1917’이라는 서명이 쓰인 흰 도기 소변기를 찍은 흑백 사진" loading="lazy">
 <figcaption><b>사진 1</b> 마르셀 뒤샹, 「샘」. 알프레드 스티글리츠가 찍은 1917년 사진이다.</figcaption>
 <p class="src">사진: Alfred Stieglitz, 1917년. 출처: Wikimedia Commons, ‘Marcel Duchamp, 1917, Fountain, photograph by Alfred Stieglitz.jpg’. 퍼블릭 도메인.</p>
 </figure>
@@ -349,7 +349,7 @@ To test this question across ten arts, we first have to settle what to call a gr
 > [Question] What can the ten-arts classification serve as a frame for comparing, and how do style, technique, grammar and aesthetics differ?
 
 <figure class="plate" id="ph1">
-<img src="img/70-fountain.jpg" data-print="photo/issue01/print/70-fountain_print_gray.jpg" alt="A black-and-white photograph of a white porcelain urinal signed R. MUTT 1917" loading="lazy">
+<img src="img/70-fountain.jpg" data-pt="47,33,32,28" data-print="photo/issue01/print/70-fountain_print_gray.jpg" alt="A black-and-white photograph of a white porcelain urinal signed R. MUTT 1917" loading="lazy">
 <figcaption><b>Photo 1</b> Marcel Duchamp, Fountain. A 1917 photograph by Alfred Stieglitz.</figcaption>
 <p class="src">Photo: Alfred Stieglitz, 1917. Source: Wikimedia Commons, “Marcel Duchamp, 1917, Fountain, photograph by Alfred Stieglitz.jpg”. Public domain.</p>
 </figure>

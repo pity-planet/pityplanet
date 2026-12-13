@@ -28,7 +28,7 @@ date: 2026-12-21
 > [질문] 『삶의 불꽃을 위하여』는 어떤 책이고, 이 글은 그 책의 무엇을 읽는 걸까?
 
 <figure class="plate" id="ph1">
-<img src="img/79a_gitanjali.jpg" data-print="photo/issue01/print/79a_gitanjali_print_gray.jpg" alt="『기탄잘리』 영역본의 속표지" loading="lazy">
+<img src="img/79a_gitanjali.jpg" data-pt="50,18,34,14" data-print="photo/issue01/print/79a_gitanjali_print_gray.jpg" alt="『기탄잘리』 영역본의 속표지" loading="lazy">
 <figcaption><b>사진 1</b> 『기탄잘리(Song Offerings)』* 영역본 속표지. 1913년 런던 맥밀런판이다.</figcaption>
 <p class="src">출처: Wikimedia Commons, ‘Gitanjali title page Rabindranath Tagore.jpg’. 퍼블릭 도메인(1913년 간행물).</p>
 </figure>
@@ -60,7 +60,7 @@ date: 2026-12-21
 > [질문] 한국에서 타고르는 어떤 이름으로 읽혀 왔을까?
 
 <figure class="plate" id="ph2">
-<img src="img/79b_tagore.jpg" data-print="photo/issue01/print/79b_tagore_print_gray.jpg" alt="흰 수염의 라빈드라나트 타고르가 어두운 옷을 입고 앉아 있다" loading="lazy">
+<img src="img/79b_tagore.jpg" data-pt="46,30,26,26" data-print="photo/issue01/print/79b_tagore_print_gray.jpg" alt="흰 수염의 라빈드라나트 타고르가 어두운 옷을 입고 앉아 있다" loading="lazy">
 <figcaption><b>사진 2</b> 라빈드라나트 타고르. 1926년.</figcaption>
 <p class="src">사진: Georges Chevalier, 1926년. 출처: Wikimedia Commons, ‘1926 Rabindrath Tagore.jpg’. CC BY 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY 4.0)으로 공개한다.</p>
 </figure>
@@ -389,7 +389,7 @@ date: 2026-12-21
 > [Question] What kind of book is *For the Flame of Life*, and what does this review read in it?
 
 <figure class="plate" id="ph1">
-<img src="img/79a_gitanjali.jpg" data-print="photo/issue01/print/79a_gitanjali_print_gray.jpg" alt="The title page of the English Gitanjali" loading="lazy">
+<img src="img/79a_gitanjali.jpg" data-pt="50,18,34,14" data-print="photo/issue01/print/79a_gitanjali_print_gray.jpg" alt="The title page of the English Gitanjali" loading="lazy">
 <figcaption><b>Photo 1</b> Title page of the English Gitanjali (Song Offerings), Macmillan, London, 1913.</figcaption>
 <p class="src">Source: Wikimedia Commons, “Gitanjali title page Rabindranath Tagore.jpg”. Public domain (1913 publication).</p>
 </figure>
@@ -423,7 +423,7 @@ The 1982 book already holds both directions in one volume. Part Two takes up sch
 > [Question] Under what name has Tagore been read in Korea?
 
 <figure class="plate" id="ph2">
-<img src="img/79b_tagore.jpg" data-print="photo/issue01/print/79b_tagore_print_gray.jpg" alt="Rabindranath Tagore with a white beard, seated in dark robes" loading="lazy">
+<img src="img/79b_tagore.jpg" data-pt="46,30,26,26" data-print="photo/issue01/print/79b_tagore_print_gray.jpg" alt="Rabindranath Tagore with a white beard, seated in dark robes" loading="lazy">
 <figcaption><b>Photo 2</b> Rabindranath Tagore, 1926.</figcaption>
 <p class="src">Photo: Georges Chevalier, 1926. Source: Wikimedia Commons, “1926 Rabindrath Tagore.jpg”. CC BY 4.0. The black-and-white version is shared under the same licence (CC BY 4.0).</p>
 </figure>

@@ -30,7 +30,7 @@ date: 2026-10-28
 **개인 사이트가 다시 늘고 있다는 말은 흔하지만, 무엇이 어떻게 늘었는지는 흐릿하게 쓰이는 일이 많다**. 이 글은 세 가지를 묻는다. 왜 하필 지금일까? 네오시티즈, 인디웹, 디지털 정원, 스몰 웹 검색처럼 한 줄에 놓이는 사례들은 같은 흐름일까, 저마다 다른 동기일까? 한국에서 개인 사이트는 어디에 서 있을까?
 
 <figure class="plate" id="ph1">
-<img src="img/62-handmade-sign.jpg" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="손으로 꾸민 가게 간판과 장식이 달린 낡은 건물 앞면" loading="lazy">
+<img src="img/62-handmade-sign.jpg" data-pt="40,40,30,22" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="손으로 꾸민 가게 간판과 장식이 달린 낡은 건물 앞면" loading="lazy">
 <figcaption><b>사진 1</b> 손으로 꾸민 가게 간판. 2025년 7월.</figcaption>
 <p class="src">사진: @yhk, 2025년 7월 24일.</p>
 </figure>
@@ -169,7 +169,7 @@ date: 2026-10-28
 It is common to say that personal sites are growing again, but what has grown, and how, is often left vague. This note asks three things. Why now? Do the cases that tend to be listed together, Neocities, the IndieWeb, digital gardens and small-web search, belong to one movement, or do they answer different motives? And where do personal sites stand in Korea?
 
 <figure class="plate" id="ph1">
-<img src="img/62-handmade-sign.jpg" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="The front of an old building with a hand-decorated shop sign" loading="lazy">
+<img src="img/62-handmade-sign.jpg" data-pt="40,40,30,22" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="The front of an old building with a hand-decorated shop sign" loading="lazy">
 <figcaption><b>Photo 1</b> A hand-decorated shop sign, July 2025.</figcaption>
 <p class="src">Photo: @yhk, 24 July 2025.</p>
 </figure>

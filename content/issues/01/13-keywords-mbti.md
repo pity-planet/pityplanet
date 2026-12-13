@@ -57,7 +57,7 @@ date: 2026-10-12
 > [질문] 네 글자의 유형은 누가 어떤 목적으로 만들었고, 한국에는 언제 어떤 경로로 들어왔을까?
 
 <figure class="plate" id="ph1">
-<img src="img/13-briggs-myers.jpg" data-print="photo/issue01/print/13-briggs-myers_print_gray.jpg" alt="캐서린 브릭스와 딸 이저벨 브릭스 마이어스의 사진" loading="lazy">
+<img src="img/13-briggs-myers.jpg" data-pt="70,30,26,26" data-print="photo/issue01/print/13-briggs-myers_print_gray.jpg" alt="캐서린 브릭스와 딸 이저벨 브릭스 마이어스의 사진" loading="lazy">
 <figcaption><b>사진 1</b> 캐서린 브릭스와 딸 이저벨 브릭스 마이어스.</figcaption>
 <p class="src">출처: Wikimedia Commons, ‘Katharine Briggs and Isabel Briggs-Myers.jpg’. 퍼블릭 도메인(미상, Katharine Myers 제공).</p>
 </figure>
@@ -606,7 +606,7 @@ Terms are fixed first. "MBTI" means the official test whose rights are held by t
 > [Question] Who made the four-letter types and for what purpose, and when and by what route did they reach Korea?
 
 <figure class="plate" id="ph1">
-<img src="img/13-briggs-myers.jpg" data-print="photo/issue01/print/13-briggs-myers_print_gray.jpg" alt="A photograph of Katharine Briggs and her daughter Isabel Briggs Myers" loading="lazy">
+<img src="img/13-briggs-myers.jpg" data-pt="70,30,26,26" data-print="photo/issue01/print/13-briggs-myers_print_gray.jpg" alt="A photograph of Katharine Briggs and her daughter Isabel Briggs Myers" loading="lazy">
 <figcaption><b>Photo 1</b> Katharine Briggs and her daughter Isabel Briggs Myers.</figcaption>
 <p class="src">Source: Wikimedia Commons, “Katharine Briggs and Isabel Briggs-Myers.jpg”. Public domain (author unknown, courtesy of Katharine Myers).</p>
 </figure>

@@ -287,7 +287,7 @@ date: 2026-12-20
 > [질문] 누군가 이것이 좋다고 말할 때, 그 말이 자기 취향의 표현이 되려면 무엇이 갖춰져야 하는 걸까?
 
 <figure class="plate" id="ph1">
-<img src="img/12-kant.jpg" data-print="photo/issue01/print/12-kant_print_gray.jpg" alt="가발을 쓰고 갈색 외투를 입은 임마누엘 칸트의 초상화" loading="lazy">
+<img src="img/12-kant.jpg" data-pt="52,33,24,24" data-print="photo/issue01/print/12-kant_print_gray.jpg" alt="가발을 쓰고 갈색 외투를 입은 임마누엘 칸트의 초상화" loading="lazy">
 <figcaption><b>사진 1</b> 임마누엘 칸트. 요한 크리스토프 프리슈가 그린 초상이다.</figcaption>
 <p class="src">그림: Johann Christoph Frisch, 18세기. 출처: Wikimedia Commons, ‘Immanuel Kant by Johann Christoph Frisch.jpg’. 퍼블릭 도메인.</p>
 </figure>
@@ -628,7 +628,7 @@ The three needs also collide. If one fits one's taste to win recognition in a co
 > [Question] When someone says "this is good," what must be in place for the statement to be an expression of their own taste?
 
 <figure class="plate" id="ph1">
-<img src="img/12-kant.jpg" data-print="photo/issue01/print/12-kant_print_gray.jpg" alt="A portrait of Immanuel Kant in a wig and brown coat" loading="lazy">
+<img src="img/12-kant.jpg" data-pt="52,33,24,24" data-print="photo/issue01/print/12-kant_print_gray.jpg" alt="A portrait of Immanuel Kant in a wig and brown coat" loading="lazy">
 <figcaption><b>Photo 1</b> Immanuel Kant, portrait by Johann Christoph Frisch.</figcaption>
 <p class="src">Painting: Johann Christoph Frisch, eighteenth century. Source: Wikimedia Commons, “Immanuel Kant by Johann Christoph Frisch.jpg”. Public domain.</p>
 </figure>

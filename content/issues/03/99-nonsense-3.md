@@ -36,7 +36,7 @@ date: 2026-12-28
 > [질문] 소소한 행복에는 값이 매겨지는 걸까?
 
 <figure class="plate" id="ph1">
-<img src="img/99-cat.jpg" data-print="photo/issue01/print/99-cat_print_gray.jpg" alt="소파 위에서 몸을 말고 자는 고양이" loading="lazy">
+<img src="img/99-cat.jpg" data-pt="45,65,28,26" data-print="photo/issue01/print/99-cat_print_gray.jpg" alt="소파 위에서 몸을 말고 자는 고양이" loading="lazy">
 <figcaption><b>사진 1</b> 소파에서 몸을 말고 자는 고양이.</figcaption>
 <p class="src">사진: Sonkiki. 출처: Wikimedia Commons, ‘Cat-sleeping-curled-up.jpg’. CC0.</p>
 </figure>

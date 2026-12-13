@@ -26,7 +26,7 @@ date: 2026-10-27
 > [질문] 디저의 표시 하나를 왜 길게 읽을까?
 
 <figure class="plate" id="ph1">
-<img src="img/50-deezer-app.jpg" data-print="photo/issue01/print/50-deezer-app_print_gray.jpg" alt="한 손에 든 스마트폰 화면에 디저 앱의 로그인 화면이 떠 있다" loading="lazy">
+<img src="img/50-deezer-app.jpg" data-pt="47,38,26,26" data-print="photo/issue01/print/50-deezer-app_print_gray.jpg" alt="한 손에 든 스마트폰 화면에 디저 앱의 로그인 화면이 떠 있다" loading="lazy">
 <figcaption><b>사진 1</b> 스마트폰의 디저 앱 시작 화면. 2016년 1월.</figcaption>
 <p class="src">사진: freestocks.org, 2016년 1월 13일. 출처: Flickr, 사진 번호 24309664121. CC0.</p>
 </figure>
@@ -162,7 +162,7 @@ date: 2026-10-27
 > [Question] Why read a single Deezer label at length?
 
 <figure class="plate" id="ph1">
-<img src="img/50-deezer-app.jpg" data-print="photo/issue01/print/50-deezer-app_print_gray.jpg" alt="A hand holding a smartphone that shows the Deezer app log-in screen" loading="lazy">
+<img src="img/50-deezer-app.jpg" data-pt="47,38,26,26" data-print="photo/issue01/print/50-deezer-app_print_gray.jpg" alt="A hand holding a smartphone that shows the Deezer app log-in screen" loading="lazy">
 <figcaption><b>Photo 1</b> The start screen of the Deezer app on a smartphone, January 2016.</figcaption>
 <p class="src">Photo: freestocks.org, 13 January 2016. Source: Flickr photo 24309664121. CC0.</p>
 </figure>

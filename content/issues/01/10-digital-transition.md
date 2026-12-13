@@ -94,7 +94,7 @@ In an environment flooded with recommendations the first condition wavers, where
 Walter Benjamin held that reproduction technology weakens the aura of a work.[^5] Aura is the sense, when standing before a work, that this exists here and now and only once. That sense comes from the history the work has passed through, while reproduction technology lifts a work from its original place and puts it before more people. As access widens, the authority a work carries and the way people receive it also change. Benjamin wrote that the weight of art shifts from the value it had in ritual to the value of being put on show.
 
 <figure class="plate" id="pl1">
-<img src="img/01-printing.jpg" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="Engraving of people setting type and printing paper inside a print shop, around 1600" loading="lazy">
+<img src="img/01-printing.jpg" data-pt="60,35,25,30" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="Engraving of people setting type and printing paper inside a print shop, around 1600" loading="lazy">
 <figcaption><b>Plate 1</b> Jan Collaert I, "The Invention of Book Printing" from Nova Reperta, ca. 1600, engraving.</figcaption>
 <p class="src">Collection: The Metropolitan Museum of Art, accession no. 34.30(5). Harris Brisbane Dick Fund, 1934. Source: metmuseum.org/art/collection/search/659683. Public domain (CC0, Met Open Access). The print edition converts the original to grayscale.</p>
 </figure>
@@ -114,7 +114,7 @@ Herbert A. Simon* wrote in 1971 that when information becomes plentiful, somethi
 [*] An economist and cognitive scientist who received the Nobel Prize in Economics in 1978.
 
 <figure class="plate" id="pl2">
-<img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="Oil painting of a woman at a window holding a water pitcher, one hand on the window" loading="lazy">
+<img src="img/01-vermeer.jpg" data-pt="42,33,22,28" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="Oil painting of a woman at a window holding a water pitcher, one hand on the window" loading="lazy">
 <figcaption><b>Plate 2</b> Johannes Vermeer, Young Woman with a Water Pitcher, ca. 1662, oil on canvas.</figcaption>
 <p class="src">Collection: The Metropolitan Museum of Art, accession no. 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. Source: metmuseum.org/art/collection/search/437881. Public domain (CC0, Met Open Access). The print edition converts the original to grayscale.</p>
 </figure>
@@ -507,7 +507,7 @@ This study has limits. First, the premise that affect has thinned is a working h
 발터 벤야민(Walter Benjamin)은 복제 기술이 작품의 아우라를 약화한다고 보았다.[^5] 작품이 지금 여기에 하나뿐으로 있다는 사실을 진품성의 바탕으로 보았고, 아우라를 아무리 가까이 있어도 먼 것이 한 번 나타나는 현상이라고 썼다. **아우라는 작품이 거쳐 온 역사에서 나오는데, 복제 기술은 작품을 원래 놓인 곳에서 떼어 더 많은 사람 앞에 놓는다**. 접근이 넓어지면 작품이 지닌 권위와 사람들이 작품을 받아들이는 방식도 달라진다. 벤야민은 예술의 무게가 의례에 쓰이던 가치에서 사람들 앞에 내보이는 가치로 옮겨 간다고 썼다.
 
 <figure class="plate" id="pl1">
-<img src="img/01-printing.jpg" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="1600년경 인쇄소 안에서 활자를 짜고 종이를 찍는 사람들을 그린 동판화" loading="lazy">
+<img src="img/01-printing.jpg" data-pt="60,35,25,30" data-print="photo/issue01/print/01-printing_print_gray.jpg" alt="1600년경 인쇄소 안에서 활자를 짜고 종이를 찍는 사람들을 그린 동판화" loading="lazy">
 <figcaption><b>도판 1</b> 얀 콜라에르트 1세, 〈새로운 발명품들(노바 레페르타)〉 중 ‘책 인쇄의 발명’, 1600년경, 동판화.</figcaption>
 <p class="src">소장: 메트로폴리탄미술관, 소장번호 34.30(5). Harris Brisbane Dick Fund, 1934. 출처: metmuseum.org/art/collection/search/659683. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>
@@ -529,7 +529,7 @@ This study has limits. First, the premise that affect has thinned is a working h
 [*] 경제학자이자 인지과학자로, 1978년 노벨 경제학상을 받았다.
 
 <figure class="plate" id="pl2">
-<img src="img/01-vermeer.jpg" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
+<img src="img/01-vermeer.jpg" data-pt="42,33,22,28" data-print="photo/issue01/print/01-vermeer_print_gray.jpg" alt="창가에서 한 손으로 창을 잡고 물주전자를 든 여성을 그린 유화" loading="lazy">
 <figcaption><b>도판 2</b> 요하네스 페르메이르, 〈물주전자를 든 젊은 여인〉, 1662년경, 캔버스에 유채.</figcaption>
 <p class="src">소장: 메트로폴리탄미술관, 소장번호 89.15.21. Marquand Collection, Gift of Henry G. Marquand, 1889. 출처: metmuseum.org/art/collection/search/437881. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>

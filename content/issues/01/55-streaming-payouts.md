@@ -28,7 +28,7 @@ date: 2026-10-06
 > [질문] 정산 규칙은 왜 잇달아 바뀌었을까?
 
 <figure class="plate" id="ph1">
-<img src="img/55-spotify-app.jpg" data-print="photo/issue01/print/55-spotify-app_print_gray.jpg" alt="한 손에 든 스마트폰 화면에 스포티파이 시작 화면이 떠 있다" loading="lazy">
+<img src="img/55-spotify-app.jpg" data-pt="50,42,28,36" data-print="photo/issue01/print/55-spotify-app_print_gray.jpg" alt="한 손에 든 스마트폰 화면에 스포티파이 시작 화면이 떠 있다" loading="lazy">
 <figcaption><b>사진 1</b> 스마트폰의 스포티파이 앱 시작 화면. 2016년 1월.</figcaption>
 <p class="src">사진: freestocks.org, 2016년 1월 13일. 출처: 위키미디어 커먼즈, ‘Spotify App (23745887894).jpg’. CC0.</p>
 </figure>
@@ -190,7 +190,7 @@ date: 2026-10-06
 > [Question] Why did payout rules change all at once?
 
 <figure class="plate" id="ph1">
-<img src="img/55-spotify-app.jpg" data-print="photo/issue01/print/55-spotify-app_print_gray.jpg" alt="A hand holding a smartphone that shows the Spotify start screen" loading="lazy">
+<img src="img/55-spotify-app.jpg" data-pt="50,42,28,36" data-print="photo/issue01/print/55-spotify-app_print_gray.jpg" alt="A hand holding a smartphone that shows the Spotify start screen" loading="lazy">
 <figcaption><b>Photo 1</b> The start screen of the Spotify app on a smartphone, January 2016.</figcaption>
 <p class="src">Photo: freestocks.org, 13 January 2016. Source: Wikimedia Commons, “Spotify App (23745887894).jpg”. CC0.</p>
 </figure>

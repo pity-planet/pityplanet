@@ -60,7 +60,7 @@ date: 2026-12-16
 > [질문] 법은 IP를 어떻게 정의하고, 산업은 같은 낱말에 무엇을 더하는가?
 
 <figure class="plate" id="ph1">
-<img src="img/44-pororo.jpg" data-print="photo/issue01/print/44-pororo_print_gray.jpg" alt="쇼핑몰 무대 앞에 관객이 가득 모여 캐릭터 공연을 보고 있다" loading="lazy">
+<img src="img/44-pororo.jpg" data-pt="62,40,22,26" data-print="photo/issue01/print/44-pororo_print_gray.jpg" alt="쇼핑몰 무대 앞에 관객이 가득 모여 캐릭터 공연을 보고 있다" loading="lazy">
 <figcaption><b>사진 1</b> 쇼핑몰 무대에서 열린 캐릭터 「뽀로로」 공연. 2013년 12월, 싱가포르.</figcaption>
 <p class="src">사진: ProjectManhattan, 2013년 12월 15일. 출처: Wikimedia Commons, ‘Pororo the Little Penguin performance, Nex, Singapore - 20131215.jpg’. CC BY-SA 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
 </figure>
@@ -508,7 +508,7 @@ The next chapter reads the distinction on which the whole study rests, the legal
 > [Question] How does the law define IP, and what does industry add to the same word?
 
 <figure class="plate" id="ph1">
-<img src="img/44-pororo.jpg" data-print="photo/issue01/print/44-pororo_print_gray.jpg" alt="A crowd gathered in front of a shopping-mall stage for a character show" loading="lazy">
+<img src="img/44-pororo.jpg" data-pt="62,40,22,26" data-print="photo/issue01/print/44-pororo_print_gray.jpg" alt="A crowd gathered in front of a shopping-mall stage for a character show" loading="lazy">
 <figcaption><b>Photo 1</b> A show of the character Pororo on a shopping-mall stage in Singapore, December 2013.</figcaption>
 <p class="src">Photo: ProjectManhattan, 15 December 2013. Source: Wikimedia Commons, “Pororo the Little Penguin performance, Nex, Singapore - 20131215.jpg”. CC BY-SA 3.0. The black-and-white version is shared under the same licence (CC BY-SA 3.0).</p>
 </figure>

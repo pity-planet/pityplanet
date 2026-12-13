@@ -139,7 +139,7 @@ The current data show that AI output is already common and that its resemblance 
 Carl G. Jung held that beneath each person's private unconscious lies a layer shared by all humans, the collective unconscious. Its innate forms are archetypes, such as the mother or the wise old man. Jung said an archetype is an empty form. What is inherited is the capacity to form a picture, and the picture itself is left to experience.[^1]
 
 <figure class="plate" id="pl1">
-<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="Three standing figures with arms folded or held at the chest: Cycladic marble, Japanese earthenware, Inca silver" loading="lazy">
+<img src="img/02-three-figures.jpg" data-pt="50,50,20,46" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="Three standing figures with arms folded or held at the chest: Cycladic marble, Japanese earthenware, Inca silver" loading="lazy">
 <figcaption><b>Plate 1</b> Left to right: Cycladic marble female figure (2600–2400 BCE); Dogū earthenware figurine, Japan (undated); Inca silver female figurine (1400–1533).</figcaption>
 <p class="src">Collection of The Metropolitan Museum of Art, accession 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. Source: metmuseum.org/art/collection/search/255275, metmuseum.org/art/collection/search/53625, metmuseum.org/art/collection/search/312558. Public domain (CC0, Met Open Access). Print edition converted to grayscale from the original.</p>
 </figure>
@@ -581,7 +581,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 칼 구스타프 융은 개인의 무의식 아래에 모든 사람이 공유하는 층이 있다고 보고 집단무의식이라 불렀다. 이 층에 타고난 틀이 원형이고, 어머니나 현명한 노인이 그 예다. 융은 원형을 내용이 빠진 빈 틀로 보았다. 물려받는 것은 그림을 만들어 내는 능력이고 그림 자체는 경험이 채운다는 뜻이다.[^1]
 
 <figure class="plate" id="pl1">
-<img src="img/02-three-figures.jpg" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="두 팔을 가슴께에 모은 세 점의 서 있는 인물상. 키클라데스 대리석, 일본 토제, 잉카 은제" loading="lazy">
+<img src="img/02-three-figures.jpg" data-pt="50,50,20,46" data-print="photo/issue01/print/02-three-figures_print_gray.jpg" alt="두 팔을 가슴께에 모은 세 점의 서 있는 인물상. 키클라데스 대리석, 일본 토제, 잉카 은제" loading="lazy">
 <figcaption><b>도판 1</b> 왼쪽부터 키클라데스 대리석 여인상(기원전 2600~2400년), 일본 도구(土偶) 토제 인형(연대 미상), 잉카 은제 여인상(1400~1533년).</figcaption>
 <p class="src">소장: 메트로폴리탄미술관, 소장번호 68.148 / 1978.346 / 1979.206.336. Gifts of Christos G. Bastis, 1968; Mr. and Mrs. Jerome Koizim, 1978; The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979. 출처: metmuseum.org/art/collection/search/255275, metmuseum.org/art/collection/search/53625, metmuseum.org/art/collection/search/312558. 퍼블릭 도메인(CC0, 메트 오픈 액세스). 인쇄판은 원본을 흑백으로 처리했다.</p>
 </figure>

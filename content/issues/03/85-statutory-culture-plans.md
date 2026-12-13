@@ -658,7 +658,7 @@ date: 2026-12-19
 > [질문] 국가의 기본계획 아래에서 시·도가 세우게 되어 있는 시행계획을 광주와 전남은 얼마나 세웠고, 이행은 어떻게 관리했는가?
 
 <figure class="plate" id="ph1">
-<img src="img/85-gwangju-museum.jpg" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="광주시립미술관 건물 외관" loading="lazy">
+<img src="img/85-gwangju-museum.jpg" data-pt="62,40,28,40" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="광주시립미술관 건물 외관" loading="lazy">
 <figcaption><b>사진 1</b> 광주시립미술관. 2016년 12월.</figcaption>
 <p class="src">사진: Trainholic, 2016년 12월 8일. 출처: Wikimedia Commons, ‘Gwangju Museum of Art.jpg’. CC BY-SA 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
 </figure>
@@ -1889,7 +1889,7 @@ How visible a plan is depends on whether the law requires publication and which 
 > [Question] Under the national basic plans, how many of the implementation plans that provinces must draw up did Gwangju and Jeonnam make, and how did they manage delivery?
 
 <figure class="plate" id="ph1">
-<img src="img/85-gwangju-museum.jpg" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="Exterior of the Gwangju Museum of Art" loading="lazy">
+<img src="img/85-gwangju-museum.jpg" data-pt="62,40,28,40" data-print="photo/issue01/print/85-gwangju-museum_print_gray.jpg" alt="Exterior of the Gwangju Museum of Art" loading="lazy">
 <figcaption><b>Photo 1</b> The Gwangju Museum of Art, December 2016.</figcaption>
 <p class="src">Photo: Trainholic, 8 December 2016. Source: Wikimedia Commons, “Gwangju Museum of Art.jpg”. CC BY-SA 3.0. The black-and-white version is shared under the same licence (CC BY-SA 3.0).</p>
 </figure>

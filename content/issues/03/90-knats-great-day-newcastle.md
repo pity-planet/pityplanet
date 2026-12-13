@@ -185,7 +185,7 @@ date: 2026-12-09
 > [질문] 앨범은 뉴캐슬을 어떻게 담았을까?
 
 <figure class="plate" id="ph1">
-<img src="img/90-newcastle.jpg" data-print="photo/issue01/print/90-newcastle_print_gray.jpg" alt="타인강 위로 여러 다리가 겹쳐 보이는 뉴캐슬 강변" loading="lazy">
+<img src="img/90-newcastle.jpg" data-pt="75,55,22,30" data-print="photo/issue01/print/90-newcastle_print_gray.jpg" alt="타인강 위로 여러 다리가 겹쳐 보이는 뉴캐슬 강변" loading="lazy">
 <figcaption><b>사진 1</b> 타인강의 다리들과 뉴캐슬 강변. 2008년 9월.</figcaption>
 <p class="src">사진: Wilka Hudson, 2008년 9월 4일. 출처: Wikimedia Commons, ‘Newcastle Quayside with bridges.jpg’. CC BY 2.0.</p>
 </figure>
@@ -442,7 +442,7 @@ Bigg Market Scrappa is short yet the most-cited pick. Clash and Far Out both nam
 > [Question] How does the album hold Newcastle?
 
 <figure class="plate" id="ph1">
-<img src="img/90-newcastle.jpg" data-print="photo/issue01/print/90-newcastle_print_gray.jpg" alt="Newcastle quayside with several bridges over the River Tyne" loading="lazy">
+<img src="img/90-newcastle.jpg" data-pt="75,55,22,30" data-print="photo/issue01/print/90-newcastle_print_gray.jpg" alt="Newcastle quayside with several bridges over the River Tyne" loading="lazy">
 <figcaption><b>Photo 1</b> The bridges over the River Tyne and the Newcastle quayside, September 2008.</figcaption>
 <p class="src">Photo: Wilka Hudson, 4 September 2008. Source: Wikimedia Commons, “Newcastle Quayside with bridges.jpg”. CC BY 2.0.</p>
 </figure>

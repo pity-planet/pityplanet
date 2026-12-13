@@ -32,7 +32,7 @@ date: 2026-12-23
 2026년 6월에 나온 로이터저널리즘연구소*(Reuters Institute for the Study of Journalism, 이하 로이터연구소)의 『디지털 뉴스 리포트 2026』에서 소셜미디어와 동영상 네트워크가 처음으로 온라인 뉴스의 가장 큰 관문이 되었다. 48개 시장 9만 7,520명을 조사했더니 뉴스를 얻는 길로 이 네트워크를 꼽은 사람이 54%로, 뉴스 사이트·앱(51%)을 앞섰다. TV는 52%였다.[^1] 온라인 뉴스 영상을 매주 보는 사람은 77%였다. 같은 연구소의 2025년 보고서에서는 소셜 영상으로 뉴스를 매주 본다는 비율이 2020년 52%에서 65%로 올라 있었다.[^2]
 
 <figure class="plate" id="ph1">
-<img src="img/22-shutter-text.jpg" data-print="photo/issue01/print/22-shutter-text_print_gray.jpg" alt="내려진 셔터에 손글씨로 주차금지 24시라고 쓰여 있다" loading="lazy">
+<img src="img/22-shutter-text.jpg" data-pt="48,90,28,14" data-print="photo/issue01/print/22-shutter-text_print_gray.jpg" alt="내려진 셔터에 손글씨로 주차금지 24시라고 쓰여 있다" loading="lazy">
 <figcaption><b>사진 1</b> 셔터에 손으로 쓴 ‘주차금지 24시’. 2025년 5월.</figcaption>
 <p class="src">사진: @yhk, 2025년 5월 26일.</p>
 </figure>
@@ -509,7 +509,7 @@ AI 생성물이 피드를 채우자 규제 논의도 빨라졌다. 규제가 손
 In June 2026 the Reuters Institute for the Study of Journalism* (hereafter the Reuters Institute) published its *Digital News Report 2026*, and for the first time social media and video networks became the largest online gateway to news. Across 48 markets and 97,520 respondents, 54% used them for news, ahead of news sites and apps at 51%. Television stood at 52%.[^1] Seventy-seven percent watched online news video every week. The institute's 2025 report had already shown that the share watching news in social video each week rose from 52% in 2020 to 65% in 2025.[^2]
 
 <figure class="plate" id="ph1">
-<img src="img/22-shutter-text.jpg" data-print="photo/issue01/print/22-shutter-text_print_gray.jpg" alt="A lowered shutter with the handwritten words No Parking, 24 hours" loading="lazy">
+<img src="img/22-shutter-text.jpg" data-pt="48,90,28,14" data-print="photo/issue01/print/22-shutter-text_print_gray.jpg" alt="A lowered shutter with the handwritten words No Parking, 24 hours" loading="lazy">
 <figcaption><b>Photo 1</b> “No parking, 24 hours” written by hand on a shutter, May 2025.</figcaption>
 <p class="src">Photo: @yhk, 26 May 2025.</p>
 </figure>

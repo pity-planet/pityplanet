@@ -28,7 +28,7 @@ date: 2026-12-14
 > [질문] 하루와 한 해를 이야기로 정리해 보여 주는 장치가 일상이 된 때에, 이야기 없이 사는 일은 가능할까?
 
 <figure class="plate" id="ph1">
-<img src="img/17-street.jpg" data-print="photo/issue01/print/17-street_print_gray.jpg" alt="간판이 이어진 상가 거리와 지나가는 차량" loading="lazy">
+<img src="img/17-street.jpg" data-pt="25,55,26,22" data-print="photo/issue01/print/17-street_print_gray.jpg" alt="간판이 이어진 상가 거리와 지나가는 차량" loading="lazy">
 <figcaption><b>사진 1</b> 간판이 이어진 상가 거리. 2025년 6월.</figcaption>
 <p class="src">사진: @yhk, 2025년 6월 25일.</p>
 </figure>
@@ -376,7 +376,7 @@ date: 2026-12-14
 > [Question] Now that devices that sum up a day or a year as a story have become part of everyday life, is it still possible to live without a story?
 
 <figure class="plate" id="ph1">
-<img src="img/17-street.jpg" data-print="photo/issue01/print/17-street_print_gray.jpg" alt="A shopping street lined with signs, with cars passing" loading="lazy">
+<img src="img/17-street.jpg" data-pt="25,55,26,22" data-print="photo/issue01/print/17-street_print_gray.jpg" alt="A shopping street lined with signs, with cars passing" loading="lazy">
 <figcaption><b>Photo 1</b> A shopping street lined with signs, June 2025.</figcaption>
 <p class="src">Photo: @yhk, 25 June 2025.</p>
 </figure>

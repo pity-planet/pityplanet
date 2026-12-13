@@ -31,7 +31,7 @@ date: 2026-12-12
 > [질문] 삶의 선택지가 늘어난 사회에서 외로움과 소진이 함께 늘었다면, 이를 개인의 몫으로 읽는 말은 무엇을 설명하고 무엇을 놓치는 걸까?
 
 <figure class="plate" id="ph1">
-<img src="img/18-bench.jpg" data-print="photo/issue01/print/18-bench_print_gray.jpg" alt="해 질 녘 산책로 가에 놓인 빈 벤치" loading="lazy">
+<img src="img/18-bench.jpg" data-pt="38,70,22,22" data-print="photo/issue01/print/18-bench_print_gray.jpg" alt="해 질 녘 산책로 가에 놓인 빈 벤치" loading="lazy">
 <figcaption><b>사진 1</b> 해 질 녘 산책로의 빈 벤치.</figcaption>
 <p class="src">사진: Scott Van Daalen, 2015년 1월 28일. 출처: Wikimedia Commons, ‘Empty park bench at dusk (Unsplash).jpg’. CC0.</p>
 </figure>

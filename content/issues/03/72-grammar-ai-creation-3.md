@@ -30,7 +30,7 @@ date: 2026-12-12
 > [질문] 만화와 비디오게임은 읽기와 행동의 규칙을 어떻게 설계하는가?
 
 <figure class="plate" id="ph1">
-<img src="img/71-nes.jpg" data-print="photo/issue01/print/71-nes_print_gray.jpg" alt="회색과 검은색 줄무늬가 있는 가정용 게임기 본체" loading="lazy">
+<img src="img/71-nes.jpg" data-pt="52,45,32,38" data-print="photo/issue01/print/71-nes_print_gray.jpg" alt="회색과 검은색 줄무늬가 있는 가정용 게임기 본체" loading="lazy">
 <figcaption><b>사진 1</b> 닌텐도 패미컴의 북미판 NES 본체. 1985년 출시된 가정용 게임기다.</figcaption>
 <p class="src">사진: Evan-Amos, 2016년 7월 27일. 출처: Wikimedia Commons, ‘Nintendo-Entertainment-System-NES-Console-FL.jpg’. 퍼블릭 도메인.</p>
 </figure>
@@ -424,7 +424,7 @@ AI 시대의 새 창작자에게도 같은 기준을 댈 수 있다. 2회에서 
 > [Question] How do comics and video games design the rules of reading and of action?
 
 <figure class="plate" id="ph1">
-<img src="img/71-nes.jpg" data-print="photo/issue01/print/71-nes_print_gray.jpg" alt="A grey home game console with black stripes" loading="lazy">
+<img src="img/71-nes.jpg" data-pt="52,45,32,38" data-print="photo/issue01/print/71-nes_print_gray.jpg" alt="A grey home game console with black stripes" loading="lazy">
 <figcaption><b>Photo 1</b> The North American Nintendo Entertainment System console, released in 1985.</figcaption>
 <p class="src">Photo: Evan-Amos, 27 July 2016. Source: Wikimedia Commons, “Nintendo-Entertainment-System-NES-Console-FL.jpg”. Public domain.</p>
 </figure>

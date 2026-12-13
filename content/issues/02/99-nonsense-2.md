@@ -76,7 +76,7 @@ date: 2026-12-30
 > [질문] 쉬기에 알맞은 곳은 어떤 곳일까?
 
 <figure class="plate" id="ph1">
-<img src="img/99-hammock.jpg" data-print="photo/issue01/print/99-hammock_print_gray.jpg" alt="호숫가 소나무 사이에 걸린 붉은 해먹" loading="lazy">
+<img src="img/99-hammock.jpg" data-pt="47,55,18,18" data-print="photo/issue01/print/99-hammock_print_gray.jpg" alt="호숫가 소나무 사이에 걸린 붉은 해먹" loading="lazy">
 <figcaption><b>사진 1</b> 호숫가 소나무 사이에 걸린 해먹.</figcaption>
 <p class="src">사진: Jarle Hammen Knudsen. 출처: Wikimedia Commons, ‘Hammock in the wild.jpg’. CC BY 4.0.</p>
 </figure>

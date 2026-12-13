@@ -42,7 +42,7 @@ date: 2026-10-30
 > [질문] 좋아하는 것이 많은 사람은 서점에서 무엇을 하는 걸까?
 
 <figure class="plate" id="ph1">
-<img src="img/99-bookstore.jpg" data-print="photo/issue01/print/99-bookstore_print_gray.jpg" alt="책이 평대와 서가에 가득 놓인 대형 서점의 통로" loading="lazy">
+<img src="img/99-bookstore.jpg" data-pt="47,40,24,34" data-print="photo/issue01/print/99-bookstore_print_gray.jpg" alt="책이 평대와 서가에 가득 놓인 대형 서점의 통로" loading="lazy">
 <figcaption><b>사진 1</b> 대형 서점의 통로.</figcaption>
 <p class="src">사진: Teemeah. 출처: Wikimedia Commons, ‘Kyobo bookstore, Seoul.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
 </figure>
