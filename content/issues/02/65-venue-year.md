@@ -27,6 +27,12 @@ date: 2026-12-17
 
 > [질문] 무엇을 기준으로 극장의 한 해를 셌는가?
 
+<figure class="plate" id="ph1">
+<img src="img/65-theater.jpg" data-print="photo/issue01/print/65-theater_print_gray.jpg" alt="포스터 게시판과 현수막이 걸린 극장 건물 입구 앞에 사람 둘이 서 있다" loading="lazy">
+<figcaption><b>사진 1</b> ‘14회 광주독립영화제’ 현수막이 걸린 극장 건물 입구. 2025년 6월.</figcaption>
+<p class="src">사진: @yhk, 2025년 6월 26일.</p>
+</figure>
+
 공연 통계는 대개 전국이나 시도 단위로 나온다. 같은 숫자 안에 서울에서 내려온 전국투어와 동네 합창단의 정기연주회가 함께 들어 있다. 이 노트는 단위를 극장 하나로 줄인다. 대상은 광주 북구의 광주예술의전당이고, 2025년 1월부터 12월까지 누리집 공연일정에 오른 공연 249건을 하나씩 읽었다.[^1] 누리집은 지금 전남광주통합특별시예술의전당이라는 이름을 쓰지만, 이 글은 2025년 이름인 광주예술의전당으로 부른다. 극장이 직접 고른 공연과 빌려 준 무대를 나누어 세고, 표값이 얼마였는지와 값을 받지 않은 공연이 몇 건인지 본다.
 
 이 호의 연구 「한국 문화예술 시장 2025~2026」은 광주의 2025년 공연 티켓 판매액이 전국의 1.64%이고 그 가운데 70.8%가 대중음악이라고 밝혔다. 시 전체 통계로는 그 돈이 어떤 무대에서 나왔는지 알 수 없다. 극장 하나의 목록으로 시 전체를 설명하지는 못해도, 그 극장 무대에 누가 섰는지는 알 수 있다.
@@ -138,6 +144,12 @@ date: 2026-12-17
 ## Subject and counting basis
 
 > [Question] By what standard was the theatre's year counted?
+
+<figure class="plate" id="ph1">
+<img src="img/65-theater.jpg" data-print="photo/issue01/print/65-theater_print_gray.jpg" alt="Two people standing in front of a theatre entrance with a poster board and a festival banner" loading="lazy">
+<figcaption><b>Photo 1</b> The entrance of a theatre building with a “14th Gwangju Independent Film Festival” banner, June 2025.</figcaption>
+<p class="src">Photo: @yhk, 26 June 2025.</p>
+</figure>
 
 Performance statistics usually come at the national or provincial level. The same figure holds a national tour from Seoul and the regular concert of a neighborhood choir. This note shrinks the unit to one venue. It reads, one by one, the 249 programs that Gwangju Arts Center in Buk District listed on the schedule of its website from January to December 2025.[^1] The website is now named Jeonnam-Gwangju Special City Arts Center, and this note uses the name of 2025. It counts how many programs the venue chose itself and how many it lent its stage for, and also checks ticket prices and the number of programs that charged nothing.
 
