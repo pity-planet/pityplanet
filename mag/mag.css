@@ -581,3 +581,20 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 .summary .sb .sp,.sr-d{text-wrap:pretty}
 
 .isub,.cat-l,.lede,.fc-d,.row .d,.summary .sb .sp{text-wrap:pretty}
+
+.sf{display:flex;gap:.5rem;margin:0 0 1rem;max-width:34rem}
+.sq{flex:1;min-width:0;font:inherit;font-size:1rem;padding:.55rem .8rem;border:1px solid #101010;border-radius:0;background:transparent;color:inherit}
+.sb2{font-family:'MagPx','MagKR',sans-serif;font-size:.85rem;padding:.5rem .9rem;border:1px solid #101010;background:#101010;color:#f7f3ea;cursor:pointer}
+.sfl{margin-top:1.4rem;max-width:44rem}.sfl .sq{font-size:1.15rem;padding:.7rem .9rem}
+.sn{font-family:'MagPx','MagKR',sans-serif;font-size:.85rem;margin:.4rem 0 1rem;min-height:1.2em}
+.shs{list-style:none;margin:0;padding:0;border-top:2px solid #101010}
+.sh{border-bottom:1px solid #101010}
+.sh a{display:grid;grid-template-columns:4.2rem 7rem 1fr;gap:.25rem 1rem;padding:1rem .4rem;color:inherit;text-decoration:none;align-items:baseline}
+.sh a:hover{background:rgba(16,16,16,.05)}
+.sh-n{font-family:'MagPx','MagKR',sans-serif;color:var(--ic)}
+.sh-c{font-family:'MagPx','MagKR',sans-serif;font-size:.8rem}
+.sh-t{font-size:1.25rem;line-height:1.35}
+.sh-x{grid-column:3;font-size:1rem;line-height:1.7;opacity:.85;word-break:normal}
+.sh mark{background:transparent;color:var(--ic);box-shadow:inset 0 -.45em 0 color-mix(in srgb,var(--ic) 22%,transparent);font-weight:inherit}
+.sh-0{padding:1rem .4rem}
+@media(max-width:640px){.sh a{grid-template-columns:3.4rem 1fr}.sh-c{display:none}.sh-t,.sh-x{grid-column:2}}
