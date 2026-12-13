@@ -20,7 +20,6 @@ summary_en: This piece asks why Hex, the 1994 debut of the London band Bark Psyc
 tags: 바크 사이코시스 / Bark Psychosis / バーク・サイコシス / Bark Psychosis / 포스트록 / post-rock / ポストロック / post-rock / 세인트 존 교회 / St John's Church / セント・ジョンズ教会 / église St John / 사이먼 레이놀즈 / Simon Reynolds / サイモン・レイノルズ / Simon Reynolds / 토크 토크 / Talk Talk / トーク・トーク / Talk Talk / 스튜디오 녹음 / studio recording / スタジオ録音 / enregistrement en studio / 그레이엄 서튼 / Graham Sutton / グレアム・サットン / Graham Sutton
 video_urls: https://www.youtube.com/watch?v=pC2acsStw9s, https://www.youtube.com/watch?v=9MiuqyWVQ44, https://www.youtube.com/watch?v=k-6lvU3O6kM, https://www.youtube.com/watch?v=fVDuq1vaphw, https://www.youtube.com/watch?v=jtFgAisNn1A, https://www.youtube.com/watch?v=SWtCF-X967A, https://www.youtube.com/watch?v=qyONLHsYeYQ, https://www.youtube.com/watch?v=PLaP8HRD1Nw, https://www.youtube.com/watch?v=9G91aZ9SHIc, https://www.youtube.com/watch?v=6_J9MLDrC3M, https://www.youtube.com/watch?v=DVFBd7UEIhA, https://www.youtube.com/watch?v=KWjfzy3NHiU
 date: 2026-12-12
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 바크 사이코시스, 〈Hex〉, 포스트록, 사이먼 레이놀즈, 그레이엄 서튼, 스튜디오 녹음, 토크 토크, 세인트 존 교회</p>
