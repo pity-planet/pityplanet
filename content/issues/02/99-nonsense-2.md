@@ -277,13 +277,13 @@ date: 2026-12-30
 
 ## 참고문헌
 
-1. Wilson, Timothy D., David A. Reinhard, Erin C. Westgate, Daniel T. Gilbert, Nicole Ellerbeck, Cheryl Hahn, Casey L. Brown, and Adi Shaked. "Just Think: The Challenges of the Disengaged Mind." *Science* 345(6192), 2014, pp. 75–77.
-2. Fox, Kieran C. R., Evan Thompson, Jessica R. Andrews-Hanna, and Kalina Christoff. "Is Thinking Really Aversive? A Commentary on Wilson et al.'s 'Just Think: The Challenges of the Disengaged Mind.'" *Frontiers in Psychology* 5, article 1427, 2014. https://doi.org/10.3389/fpsyg.2014.01427
-3. 경향신문. "제1회 멍때리기 대회 성황리 개최…우승자는?" 2014년 10월 27일. http://m.khan.co.kr/view.html?art_id=201410271500001 ; 한국경제. "멍때리기 대회, 우승자는 초등학생?…뭐길래?" 2014년 10월 27일. https://www.hankyung.com/article/2014102776627
-4. Raichle, Marcus E., Ann Mary MacLeod, Abraham Z. Snyder, William J. Powers, Debra A. Gusnard, and Gordon L. Shulman. "A Default Mode of Brain Function." *Proceedings of the National Academy of Sciences* 98(2), 2001, pp. 676–682.
-5. Killingsworth, Matthew A., and Daniel T. Gilbert. "A Wandering Mind Is an Unhappy Mind." *Science* 330(6006), 2010, p. 932.
-6. Franklin, Benjamin. "Advice to a Young Tradesman, Written by an Old One." 1748. George Fisher, *The American Instructor*, 1748에 실림.
-7. Weber, Max. "Die protestantische Ethik und der 'Geist' des Kapitalismus." *Archiv für Sozialwissenschaft und Sozialpolitik* 20–21, 1904–1905.
+1. Wilson, Timothy D., David A. Reinhard, Erin C. Westgate, Daniel T. Gilbert, Nicole Ellerbeck, Cheryl Hahn, Casey L. Brown, and Adi Shaked. 「Just Think: The Challenges of the Disengaged Mind」. *Science* 345(6192), 2014, pp. 75–77.
+2. Fox, Kieran C. R., Evan Thompson, Jessica R. Andrews-Hanna, and Kalina Christoff. 「Is Thinking Really Aversive? A Commentary on Wilson et al.'s 'Just Think: The Challenges of the Disengaged Mind.'」 *Frontiers in Psychology* 5, article 1427, 2014. https://doi.org/10.3389/fpsyg.2014.01427
+3. 경향신문. 「제1회 멍때리기 대회 성황리 개최…우승자는?」 2014.10.27. http://m.khan.co.kr/view.html?art_id=201410271500001 ; 한국경제. 「멍때리기 대회, 우승자는 초등학생?…뭐길래?」 2014.10.27. https://www.hankyung.com/article/2014102776627
+4. Raichle, Marcus E., Ann Mary MacLeod, Abraham Z. Snyder, William J. Powers, Debra A. Gusnard, and Gordon L. Shulman. 「A Default Mode of Brain Function」. *Proceedings of the National Academy of Sciences* 98(2), 2001, pp. 676–682.
+5. Killingsworth, Matthew A., and Daniel T. Gilbert. 「A Wandering Mind Is an Unhappy Mind」. *Science* 330(6006), 2010, p. 932.
+6. Franklin, Benjamin. 「Advice to a Young Tradesman, Written by an Old One」. 1748. George Fisher, *The American Instructor*, 1748에 실림.
+7. Weber, Max. 「Die protestantische Ethik und der 'Geist' des Kapitalismus」. *Archiv für Sozialwissenschaft und Sozialpolitik* 20–21, 1904–1905.
 
 === en
 Some people draw up a schedule for their day off. Once they have written rest in the morning and more rest in the afternoon, resting becomes an appointment. An appointment can be missed, and a day on which you missed your appointment to rest leaves you feeling behind, even though you rested. Even people who do not do this tend to have a phone in hand when they say they are resting on the sofa. There is a fair chance that the screen is playing a video that teaches them how to rest.
