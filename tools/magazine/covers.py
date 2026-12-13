@@ -16,7 +16,7 @@ import html, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import build as B  # noqa: E402
-import asciikit, asciikit2, xmap, ridge  # noqa: E402
+import asciikit, asciikit2, xmap, ridge, coverart  # noqa: E402
 
 FS = 'file://' + os.path.join(HERE, 'fonts-src')
 PAPER, BLACK = '#F7F6F3', '#0B0B0B'
@@ -85,6 +85,11 @@ def art_03(iss):
 
 
 ARTS = {'01': art_01, '02': art_02, '03': art_03}
+# cover-only drawings (adviser 12/13). WW_COVER_ART="01:a,02:b" picks coverart.py variants; WW_ART03=1.6 scales 03's map+ridge.
+for _k, _v in (x.split(':') for x in os.environ.get('WW_COVER_ART', '').split(',') if ':' in x):
+    ARTS[_k] = dict(coverart.VARIANTS[_k])[_v]
+    ARTS[_k] = (lambda f: (lambda iss: f()))(ARTS[_k])
+A3 = float(os.environ.get('WW_ART03', '1'))
 MODE = {'01': 'paper', '02': 'flood', '03': 'paper'}
 
 
@@ -129,14 +134,15 @@ pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i
 .spec{{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm 4mm}}
 .tile{{border-top:.35mm solid {fg};padding-top:1.4mm;overflow:hidden;height:22mm}} .tile pre{{font-size:1.15mm;line-height:1.18}} .tile span{{display:block;font:700 1.9mm/1 Px;margin-top:1mm;color:{acc}}}
 .box{{font-size:3.3mm;line-height:1.16;color:{fg}}} .box .hi{{color:{PAPER}}}
-.xm pre{{font-size:1.18mm;line-height:1.1}} .xm .xo{{color:{fg}}} .xm .xb{{color:#8c8c8c}} .xm .xy{{color:{fg}}} .xm .xz{{color:{acc}}}
-.rd{{margin-top:-6mm}} .rd pre{{font-size:1.12mm;line-height:1.05}}
+.ca{{font-size:{1.6 if flood else 1.9}mm;line-height:1.1;color:{PAPER if flood else fg}}} .ca .hi{{color:{BLACK if flood else acc}}}
+.xm pre{{font-size:{1.18 * A3:.3f}mm;line-height:1.1}} .xm .xo{{color:{fg}}} .xm .xb{{color:#8c8c8c}} .xm .xy{{color:{fg}}} .xm .xz{{color:{acc}}}
+.rd{{margin-top:{-6 * A3:.2f}mm}} .rd pre{{font-size:{1.12 * A3:.3f}mm;line-height:1.05}}
 </style><div class="cv">
 <div class="lgw">{logo(PAPER if flood else ink, BLACK)}</div>
 <div class="mh"><span>ISSUE {num} · {esc(fm.get('date', ''))}</span><span>{esc(' '.join(dict.fromkeys('.' + a['fm'].get('category', '') for a in iss['arts'] if a['fm'].get('category'))))}</span></div>
 <div class="tg" lang="und">{tg}</div>
 <div class="no">{num}</div>
-<div class="art">{ARTS[num](iss)}</div>
+<div class="art"{' style="right:11mm"' if num == '03' and A3 != 1 else ''}>{ARTS[num](iss)}</div>
 <div class="ti"><h1>{esc(t.strip())}</h1><h2>{esc(sub.strip())}</h2></div>
 <ul>{cl}</ul>
 <div class="ft"><span>{num}호 {esc(fm.get('date_full_ko', ''))}</span><span>웹에서 흔들리는 것들</span></div>
