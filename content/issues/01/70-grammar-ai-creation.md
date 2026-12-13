@@ -1,6 +1,6 @@
 ---
 title_en: Creative Grammar in the Age of AI; A Genre-Centred Analysis 1
-title_ko: "열 갈래 예술로 나눠 보면 조형 예술에서 AI의 문법은 어떤 모습일까?"
+title_ko: "조형 예술에서 AI의 문법은 어떤 모습일까?"
 series_ko: "AI 시대의 창작 문법; 장르 중심 분석"
 series_en: "Creative Grammar in the Age of AI"
 series_no: 1
