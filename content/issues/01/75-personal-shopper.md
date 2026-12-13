@@ -216,12 +216,6 @@ date: 2026-11-18
 
 칸 영화제 공식 페이지에 따르면 「퍼스널 쇼퍼」의 상영 시간은 105분이고, 촬영은 요릭 르 소(Yorick Le Saux), 편집은 마리옹 모니에(Marion Monnier), 미술은 프랑수아르노 라바르트가 맡았다. 제작은 CG 시네마가 주도했고 뵈르텍스 수트라(프랑스), 시레나 필름(체코), 디테일필름(독일), 아르테 프랑스, 아르테 도이칠란트/WDR이 함께했다. 출연은 크리스틴 스튜어트(모린), 라스 아이딩어(잉고), 지그리 부아지(라라), 노라 폰 발트슈테텐(키라), 안데르스 다니엘센 리에(에르빈) 등이다.[^2]
 
-<figure class="plate" id="ph1">
-<img src="img/75-assayas.jpg" data-print="photo/issue01/print/75-assayas_print_gray.jpg" alt="무대 위 의자에 앉아 진행자와 대화하는 올리비에 아사야스" loading="lazy">
-<figcaption><b>사진 1</b> 올리비에 아사야스(오른쪽). 2023년 랭스 폴라르 영화제 행사.</figcaption>
-<p class="src">사진: G.Garitan, 2023년 4월 6일. 출처: Wikimedia Commons, ‘Olivier assayas 1511040.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
-</figure>
-
 아사야스는 이 영화를 만들 때 충격에서 회복하고 있었다고 인터뷰에서 말했다. 그가 준비하던 「아이돌스 아이」가 촬영 전날, 장비가 이미 트럭에 실린 상태에서 엎어진 일을 가리킨다.[^4] 모린이 잃은 반쪽과 감독이 잃은 영화를 곧바로 이을 필요는 없다. 다만 감독이 직접 작업의 배경으로 꺼낸 이야기이므로 적어 둔다.
 
 ## 참고문헌
@@ -437,12 +431,6 @@ The expectation that first produced the boos, an expectation of a conventional e
 ## The makers and the film's place
 
 According to the Cannes festival's official page, Personal Shopper runs 105 minutes, with Yorick Le Saux as cinematographer, Marion Monnier as editor and François-Renaud Labarthe as production designer. CG Cinéma was the main producer, with Vortex Sutra (France), Sirena Film (Czech Republic), Detailfilm (Germany), Arte France and Arte Deutschland/WDR. The cast includes Kristen Stewart (Maureen), Lars Eidinger (Ingo), Sigrid Bouaziz (Lara), Nora von Waldstätten (Kyra) and Anders Danielsen Lie (Erwin).[^2]
-
-<figure class="plate" id="ph1">
-<img src="img/75-assayas.jpg" data-print="photo/issue01/print/75-assayas_print_gray.jpg" alt="Olivier Assayas seated on a stage next to a moderator" loading="lazy">
-<figcaption><b>Photo 1</b> Olivier Assayas (right) at the Reims Polar festival, 2023.</figcaption>
-<p class="src">Photo: G.Garitan, 6 April 2023. Source: Wikimedia Commons, “Olivier assayas 1511040.jpg”. CC BY-SA 4.0. The black-and-white version is shared under the same licence (CC BY-SA 4.0).</p>
-</figure>
 
 Assayas said in an interview that he was recovering from a shock while making the film. He was referring to the collapse of Idol's Eye, a film he had been preparing, just before completion.[^4] There is no need to connect what Maureen lost directly to what the director lost. It is noted here because the director himself named it as the background to his work.
 
