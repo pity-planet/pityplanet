@@ -725,6 +725,21 @@ def lantern():
     return cv.pre('ltn')
 
 
+# ------------------------------------------------------------------ 20 self-esteem: James's fraction
+def fraction():
+    cv = Cv(60, 9)
+    cv.put(0, 0, '성공', '')
+    cv.put(6, 0, '█' * 8)
+    cv.put(0, 2, '─' * 14 + '━' * 0, '')
+    cv.put(0, 2, '─' * 14)
+    cv.put(0, 4, '포부')
+    cv.put(6, 4, '█' * 20, HI)
+    cv.put(31, 2, '= 자존감', HI)
+    cv.put(0, 6, '1890, 제임스의 공식')
+    cv.put(0, 7, '밑이 길수록 값은 작다')
+    return cv.pre('frc')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
@@ -733,6 +748,7 @@ FUNCS = {
     'mz-generation-jeonnam-gwangju': flap, 'streaming-payouts': splitbar, 'venue-year': seats,
     'nanobanana-1': wall_label, 'nanobanana-2': promptflow, 'nanobanana-3': tugrope, 'nanobanana-4': stairs11,
     'nanobanana-5': venn,
+    'keywords-self-esteem': fraction,
     'archetypes-zeitgeist-ai': ruler245, 'gwangju-names': signboard,
     'grammar-ai-creation': tiles, 'grammar-ai-creation-2': filmstrip, 'grammar-ai-creation-3': drift, 'keywords-meritocracy': balance,
     'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
@@ -795,6 +811,8 @@ CAP = {
                      '그림: 열 가지 예술의 계단 열 칸과 점선으로 남은 열한 번째 칸.'),
     'nanobanana-5': ('Drawing: two circles, subculture and cultural administration, and the question of whether anything stands where they overlap.',
                      '그림: 하위문화와 문화행정의 두 원. 겹치는 자리에 서 있는 것이 있는가를 묻는다.'),
+    'keywords-self-esteem': ('Drawing: James\'s formula of 1890, self-esteem as success over aspiration. The longer the aspiration below, the smaller the value.',
+                             '그림: 1890년 제임스의 공식, 자존감은 성공을 포부로 나눈 값이다. 아래의 포부가 길수록 값은 작아진다.'),
     'ai-era-institutions': ('Drawing: a temple front with ten columns, one for each project of the proposal (2027 to 2030). The pediment carries the three words of chapter V: memory, judgment, meeting.',
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
