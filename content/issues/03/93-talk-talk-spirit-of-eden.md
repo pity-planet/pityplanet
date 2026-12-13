@@ -241,6 +241,18 @@ date: 2026-12-12
 
 판매 결과는 앞서 본 대로다. 앨범은 영국 19위에 다섯 주 머물렀고 실버 인증을 받았다. 음반사가 판매에서 만족했는지는 알 수 없고, 영국 음악 매체 『파 아웃』은 이 앨범이 겨우 손익을 맞춘 정도라고 적었으나 근거를 밝히지 않았다.[^12] 그러나 음반이 시장에서 얻은 것과 평단에서 얻은 것은 다른 이야기이다. 평단은 이 앨범을 어떻게 읽었을까?
 
+## 가사는 늦게 쓰였고 해석은 닫혀 있었다
+
+> [질문] 홀리스의 가사는 어떻게 쓰이고 어떻게 읽혔을까?
+
+〈Spirit of Eden〉의 가사는 앨범에서 가장 나중에 정해진 부분이다. 엔지니어 필 브라운(Phill Brown)은 완성된 가사가 녹음이 시작되고 일곱 달이나 여덟 달이 지나서야 나왔고 보컬은 1988년 초에 가장 늦게 녹음된 부분이었다고 회고한다.[^1][^21] 연주와 편집으로 소리의 틀이 먼저 만들어지고 말이 그 안에 들어갔다는 순서다. 홀리스는 가사를 쓰는 데 석 달이 걸렸고 열 마디로 말하는 일이 천 마디를 쓸 수 있을 때보다 어렵다고 했으며, 가사의 뜻을 묻는 질문에는 설명하면 다른 사람이 거기서 무엇을 발견할 수 있겠느냐고 되물었다.[^9][^17] 말을 줄이고 뜻은 닫아 둔 태도를 이 앨범은 인쇄물에서도 보인다. 속지에는 홀리스가 손으로 쓴 가사가 실렸다.[^1] 손글씨는 활자보다 읽기 어렵고, 가사를 노래 옆의 설명서로 두기보다 앨범의 그림과 같은 층의 물건으로 두는 방식이다. 이 해석은 필자의 것이다.
+
+가사의 성격에 관한 홀리스의 말은 두 가지로 전해진다. 하나는 가사가 종교적이고 영적이지만 특정한 신앙에 묶여 있지 않으며 스스로는 인도주의적이라고 부르고 싶다는 말이다. 위키백과는 이 발언을 로브 영(Rob Young)이 『와이어』 1998년 1월호에 쓴 글에서 옮겼다.[^1] 다른 하나는 〈I Believe in You〉가 헤로인에 반대하는 노래라는 말이다. 홀리스는 『오르』에서 헤로인이 낳는 비참함을 보았고 그 때문에 삶이 무너진 사람들을 알았다고 했고, 『인터내셔널 뮤지션』에서는 이 곡이 자신에게 큰 의미라고 했다.[^22][^9][^11] 동시에 가사가 개인의 경험에서 나왔느냐는 물음에는 부인했다고 한다.[^1] 한 곡의 주제는 밝히면서 경험의 직접성은 부인하는 이 답은 가사의 해석을 한 곳에서 닫고 다른 곳에서는 열어 두는 방식이다. 가디언의 그레이엄 톰슨(Graeme Thomson)은 이 곡을 깊은 개인적 상실이 느껴지는 밴드의 가장 슬프고 가장 곧은 노래로 읽었다.[^22]
+
+곡별 가사의 읽기는 평자의 몫이었다. 팝매터스의 마크 래거(Mark Lager)는 〈The Rainbow〉의 가사가 사회의 부패와 법정을 들어 인류의 불의를 말하고, 그 불의가 낙원을 잃게 했다고 슬퍼한다고 읽는다. 〈Eden〉은 이 어둠에 맞서는 신성한 빛의 곡이고, 〈Inheritance〉는 자연을 신으로 보는 범신론적 이미지로 이어지다 축복이자 기도로 끝나는 곡이며, 〈Wealth〉는 앰비언트 가스펠이자 앨범을 맺는 조용하고 평온한 장례로 읽힌다.[^43] 같은 글은 이 앨범의 가사가 발매 당시 너무 불투명하다고 여겨졌다고 적는다.[^43] 1988년 『사운즈』의 로이 윌킨슨(Roy Wilkinson)은 가사가 때로 어색하다고 보면서도 앨범은 더없이 아름답다고 평했고, 2019년 피치포크의 제러미 라슨(Jeremy D. Larson)은 록과 팝이 오래 내뱉던 종교적 감정을 이 앨범이 들이마신다고 썼다.[^1]
+
+이 읽기들을 문화사회학의 틀에 놓으면 가사가 한 일이 보인다. 부르디외의 말로 하면 상업적 이익을 부인하는 것이 순수한 생산의 장에서 상징적 이익을 얻는 길이다. 앨범은 히트곡 〈It's My Life〉를 낸 밴드의 것이었으나 가사의 어휘는 낙원과 기도, 장례였고 홀리스는 이 말을 설명하지 않았다.[^5] 설명하지 않는 가사는 해석의 권한을 평자와 청자에게 넘기고, 그 열린 해석이 훗날 앨범의 평판을 쌓는 재료가 되었다. 홀리스 단독 작가의 이미지는 협업의 결과를 한 이름으로 모으는 관행이 만들었다. 가사의 침묵은 같은 관행의 다른 면이며, 이 글은 이 연결을 가설로 제시한다. 이 장의 읽기는 인터뷰와 평이 옮긴 해석에 한정되며, 곡별 가사 전문은 다루지 않는다.
+
 ## 1988년의 평은 어땠을까?
 
 > [질문] 앨범이 나온 직후의 평은 앨범을 어떻게 받아들였고, 발견되었다는 이야기와 얼마나 맞을까?
@@ -475,3 +487,4 @@ date: 2026-12-12
 40. Will Schube. 「Two New Clips From 'Talk Talk: In A Silent Way' Documentary Have Been Released」(영어). uDiscover Music. 2021.10.27. https://www.udiscovermusic.com/news/talk-talk-in-a-silent-way-documentary/
 41. Aline Iramina. 「Given the lack of evidence on the impact of reversion and contract adjustment rights, will the UK prioritise the adoption of voluntary measures?」(영어). Kluwer Copyright Blog. 2024.2.14. https://legalblogs.wolterskluwer.com/copyright-blog/given-the-lack-of-evidence-on-the-impact-of-reversion-and-contract-adjustment-rights-will-the-uk-prioritise-the-adoption-of-voluntary-measures/
 42. Tatiana Tenreyro. 「Halsey says their label won't let them release a new song unless they make a viral TikTok」(영어). The FADER. 2022.5.24. https://www.thefader.com/2022/05/24/halsey-viral-tiktok
+43. Mark Lager. 「Talk Talk's Mark Hollis and His Experimental, Innovative Legacy on 'Spirit of Eden's' 30th Anniversary」(영어). PopMatters. 2018.9.17. https://www.popmatters.com/talk-talk-spirit-of-eden-2605693111.html
