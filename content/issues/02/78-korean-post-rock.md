@@ -734,14 +734,14 @@ The series dates the start to 1996. The author takes that year as the real begin
 
 The author calls *Our Nation 1* "the most historic record," the first to come out under the system called "indie."[^1] Because it carries the first version of Crying Nut's "Let's Ride the Horse" it is mostly remembered as a punk document, but it is a split record*, two bands sharing one disc, and the other half is Yellow Kitchen.[^1] Na takes this band as the starting point of Korean post-rock and cites tracks filled with experimental noise guitar, such as "Fuzzy Sorrows," as proof.[^1]
 
+[*] Split record: a record that two acts fill together. Often one act takes the A side and the other the B side.
+
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/POIwfO-HG6M" title="Crying Nut Let's Ride the Horse 1997 Drug live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
 <figcaption><b>Video 1</b> Crying Nut, "Let's Ride the Horse" (1997 performance at Drug). Video on the band's official channel (CRYING NUT Official Channel). https://www.youtube.com/watch?v=POIwfO-HG6M</figcaption>
 </figure>
-
-[*] Split record: a record that two acts fill together. Often one act takes the A side and the other the B side.
 
 Yellow Kitchen's later career turns quickly. According to the author, the next year the band issued a split record with 99, the band Sung Ki-wan belonged to, called *99 and Yellow Kitchen*, bringing electronic music such as IDM* and ambient into the guitar noise. Their 1998 first full-length *Mushroom, Echoway, Kleidose* gathered noise, electronics and shoegaze together.[^1] The band was active from 1996 to 2002, and the author notes that the streaming files for the album are blocked and the record has long been out of print.[^1] Sung Ki-wan of 99 later formed 3호선 버터플라이 (Line 3 Butterfly).[^1] That band, which Sung led as a modern-rock group until 2016, is a side branch in this lineage.
 
