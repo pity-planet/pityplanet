@@ -472,3 +472,31 @@ sup.fn a[aria-expanded=true]{background:var(--a);color:#fff}
 #rnd{font-family:'MagPx','MagKR',sans-serif}
 
 .summary .sb .sp{text-indent:1em}
+
+.banner{position:relative}
+.bn-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.bn-track::-webkit-scrollbar{display:none}
+.bn-slide{flex:0 0 100%;scroll-snap-align:start}
+.bn-track:focus-visible,.bn-ctl button:focus-visible,.fb:focus-visible,.fc a:focus-visible{outline:3px solid #101010;outline-offset:3px}
+.bn-ctl{display:flex;align-items:center;justify-content:center;gap:1rem;padding-top:.5rem;padding-bottom:1rem}
+.bn-ctl button{min-width:44px;min-height:44px;border:1px solid #101010;background:transparent;color:#101010;font:inherit;font-size:1.2rem;cursor:pointer}
+.bn-dots{display:flex;gap:.5rem}
+.bn-dot{min-width:44px!important;min-height:44px!important;border:0!important;position:relative}
+.bn-dot::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border:2px solid #101010;border-radius:50%}
+.bn-dot[aria-current=true]::after{background:#101010}
+.fts{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .8rem}
+.fb{min-height:44px;padding:.3em 1em;border:1px solid #101010;background:transparent;color:#101010;font:inherit;font-size:1rem;cursor:pointer}
+.fb.on{background:#101010;color:#F7F3EA}
+.fd-n{font-size:.95rem;margin:.5rem 0 1rem}
+.fcs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1rem}
+.fc[hidden]{display:none}
+.fc a{display:flex;flex-direction:column;gap:.5rem;height:100%;padding:1rem;border:1px solid #101010;color:inherit;text-decoration:none}
+.fc a:hover{background:rgba(16,16,16,.05)}
+.fc-top{display:flex;justify-content:space-between;gap:.5rem;font-size:.95rem}
+.fc-t{font-size:1.25rem;line-height:1.3}
+.fc-d{font-size:1rem;line-height:1.65}
+.fc-a{font-size:.95rem;margin-top:auto}
+
+.fts{align-items:flex-start}
+.fb{display:inline-flex;align-items:center;gap:.4em;height:auto;line-height:1.3;padding-top:.5em;padding-bottom:.5em}
+.fb .cl{display:inline-flex;align-items:baseline;gap:.35em}
