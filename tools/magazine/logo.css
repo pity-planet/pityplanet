@@ -34,3 +34,18 @@
 .trk-i{flex-basis:min(78vw,440px)}
 .trk .icover .ic-lines{display:none}
 .trk .icover .ic-theme,html[lang=ko] .trk .icover .ic-theme{font-size:11cqw}
+
+@font-face{font-family:WwPx;src:url(../opening/fonts/Galmuri11Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:WwPx;src:url(../opening/fonts/Galmuri11.woff2) format('woff2');font-weight:400;font-display:swap}
+.wb{margin:72px 0 0;max-width:760px}
+.wbm{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:24px;align-items:start;margin-top:20px}
+.wbm canvas{width:100%;height:auto;aspect-ratio:1;display:block;border:1px solid #101010}
+.wbc{display:flex;flex-direction:column;gap:12px}
+.wbc input{font:inherit;font-size:18px;padding:10px 12px;border:1px solid #101010;background:#fff;border-radius:0;width:100%}
+.wbp{display:flex;gap:8px;flex-wrap:wrap}
+.wbp button{font:inherit;font-size:14px;padding:8px 14px;border:1px solid #101010;background:transparent;color:#101010;border-radius:999px;cursor:pointer}
+.wbp button[aria-pressed=true],.wbp button[data-save]{background:#101010;color:#F7F6F3}
+.wbl{font-size:13px;color:#6d6c66}
+.sr{position:absolute;left:-9999px}
+@media(max-width:640px){.wbm{grid-template-columns:1fr}}
+.wb{margin-bottom:48px}

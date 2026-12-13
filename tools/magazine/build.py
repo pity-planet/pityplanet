@@ -605,7 +605,7 @@ idle=setTimeout(start,4000)})();"""
 def nav(B):
     return f'''<header class="top"><div class="in">
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a></nav><script src="{B}mag/random.js" defer></script>
+<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a></nav><script src="{B}mag/random.js" defer></script>
 <button id="lg" type="button" aria-label="language"></button></div></header>'''
 
 
@@ -629,7 +629,7 @@ def ticker_html(issues):
 
 def foot(B):
     return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
-<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
+<p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
 <div><h4>{bi('Fonts', '글꼴')}</h4><p class="sm">Unbounded, Inter Tight, Noto Sans KR, Source Serif 4, Noto Serif KR, Galmuri (SIL OFL 1.1). 조선일보명조. <a href="{B}about/#fonts">{bi('Licenses', '라이선스')}</a></p></div></div><div class="colo"><span>{COLO}</span><a href="#top" class="up">{bi('Back to top', '맨 위로')} ↑</a></div></div></footer>
@@ -987,6 +987,13 @@ def page_about(B='../'):
 <p>{bi('Taste and recommendation, platforms and internet culture, archives that disappear, cultural policy and regional institutions. The name takes .web and adds wobble, the shake of a spinning top before it falls.', '취향과 추천, 플랫폼과 인터넷 문화, 사라지는 기록, 문화정책과 지역 제도를 다룬다. 이름은 .web에 wobble을 붙인 것으로, wobble은 팽이가 쓰러지기 직전에 떠는 모양이다.')}</p>
 <p>{bi('Editor: @yhk. Every page has an English and a Korean version.', '에디터는 @yhk다. 모든 페이지에 영어판과 한국어판이 있다.')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
+<section class="wb" id="wobble"><h2 class="hdf">{hd('Make your own', '흔들어 보기')}</h2>
+<p>{bi('Type a short line and it is set the .webwobble way: wavy letters, the spot colour and a pixel face. Save it as an image or share it.', '짧은 문구를 넣으면 .webwobble 방식으로 흔들린다. 물결 글자, 별색, 픽셀 글꼴이 적용되고 이미지로 저장하거나 공유할 수 있다.')}</p>
+<div id="wobble-maker" class="wbm"><canvas aria-label="preview"></canvas><div class="wbc"><label class="sr" for="wbt">text</label><input id="wbt" type="text" maxlength="24" value=".webwobble" autocomplete="off">
+<div class="wbp"><button type="button" data-pal="paper" aria-pressed="true">{bi('Paper', '종이')}</button><button type="button" data-pal="ink" aria-pressed="false">{bi('Ink', '먹')}</button><button type="button" data-pal="orange" aria-pressed="false">{bi('Orange', '주황')}</button></div>
+<div class="wbp"><button type="button" data-save>{bi('Save image', '이미지 저장')}</button><button type="button" data-share hidden>{bi('Share', '공유')}</button></div>
+<a class="wbl" href="{B}opening/tool.html">{bi('Image effects tool', '이미지 효과 도구')} →</a></div></div>
+<script src="{B}mag/wobble.js" defer></script></section>
 <p class="abt-colo" id="fonts">© 2026 .webwobble / @yhk. All rights reserved.<br>{bi('Typefaces: Unbounded, Inter Tight, Noto Sans KR, Galmuri, Source Serif 4, Noto Serif KR (SIL OFL 1.1), Chosunilbo Myeongjo (© The Chosun Ilbo).', '글꼴: Unbounded, Inter Tight, Noto Sans KR, 갈무리, Source Serif 4, Noto Serif KR(SIL OFL 1.1), 조선일보명조(© 조선일보).')} <a href="{B}mag/fonts/OFL-Unbounded.txt">OFL</a> · <a href="{B}mag/fonts/ChosunilboMyeongjo-LICENSE.txt">{bi('Terms', '이용 조건')}</a></p>
 </div></section></main>{foot(B)}'''
     return fix(h + body, B)
@@ -1090,6 +1097,7 @@ def main():
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
     write('mag/tocrail.js', open(os.path.join(HERE, 'tocrail.js'), encoding='utf-8').read())
     write('mag/responsive.css', open(os.path.join(HERE, 'responsive.css'), encoding='utf-8').read())
+    write('mag/wobble.js', open(os.path.join(HERE, 'wobble.js'), encoding='utf-8').read())
     write('mag/mag.js', open(os.path.join(HERE, 'script.js'), encoding='utf-8').read())
     old = sorted(n for n in os.listdir(PL) if os.path.isdir(os.path.join(PL, n)))
     write('404.html', NOT_FOUND.replace('__OLD__', json.dumps(old + ['explore.html'])))
