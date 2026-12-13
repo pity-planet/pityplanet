@@ -120,36 +120,36 @@ date: 2026-10-28
 
 ## 참고문헌
 
-1. Neocities. "Making the Web Fun Again." 2013년 5월 28일. https://blog.neocities.org/blog/2013/05/28/making-the-web-fun-again.html
-2. Neocities. "Introducing the New Neocities." 2015년 4월 22일. https://blog.neocities.org/blog/2015/04/22/the-new-neocities.html
-3. Neocities. "Neocities Is Blocked by Bing." 2026년 1월 27일. https://blog.neocities.org/blog/2026/01/27/bing-block.html
-4. Doctorow, Cory. "Tiktok's enshittification." Pluralistic, 2023년 1월 21일. https://pluralistic.net/2023/01/21/potemkin-ai/
-5. IndieWeb. "Principles." https://indieweb.org/principles
-6. Archive Team. "GeoCities." https://wiki.archiveteam.org/index.php/GeoCities
-7. Pew Research Center. "When Online Content Disappears." 2024년 5월 17일. https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/
-8. Pew Research Center. "Google users are less likely to click on links when an AI summary appears in the results." 2025년 7월 22일. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
-9. Jamieson, Jack. "Depending on Other in the IndieWeb: Navigating Holistic and Prescriptive Building in a Decentralized Social Network." *What Would Ursula Franklin Say?* (Humanities Commons), 2022. DOI 10.17613/z0qp-3487. 원고 쪽수 기준 1쪽(초록), 3쪽(포괄적·규정적 기술의 구분), 4쪽(인디웹 규모 "적어도 수천 곳"), 5쪽(2017~2020년 관찰, 기여자 15명 면담). https://hcommons.org/deposits/item/hc:46071/
-10. IndieWeb. "Founders." https://indieweb.org/founders
-11. IndieWeb. "IndieWebCamps." https://indieweb.org/IndieWebCamps
-12. IndieWeb. "Webmention." https://indieweb.org/Webmention
-13. IndieWeb. "Microformats." https://indieweb.org/microformats
-14. IndieWeb. "POSSE." https://indieweb.org/POSSE
-15. Neocities. "About." https://neocities.org/about
-16. Casey, "Web Rings: An Alternative to Search Engines." *College & Research Libraries News*, 1998년 11월 1일. https://crln.acrl.org/index.php/crlnews/article/view/22105
-17. Villar-Onrubia, Daniel, and Victoria I. Marín. "Independently-hosted web publishing." *Internet Policy Review* 11(2), 2022년 4월 26일. https://policyreview.info/glossary/independently-hosted-web-publishing
-18. Caulfield, Mike. "The Garden and the Stream: A Technopastoral." Hapgood, 2015년 10월 17일. https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/
-19. Appleton, Maggie. "A Brief History & Ethos of the Digital Garden." https://maggieappleton.com/garden-history
-20. Archiwaranguprok, Toahchoodee. "On Digital Gardening: A Feral Hypertext in Practice." *Proceedings of the 35th ACM Conference on Hypertext and Social Media (HT '24)*, 2024, 197–202쪽. https://dl.acm.org/doi/10.1145/3648188.3675138
-21. Are.na. "About." https://www.are.na/about
-22. "작은 웹 재발견 (2020)." GeekNews(news.hada.io), 2024년 9월 1일. https://news.hada.io/topic?id=16558
-23. Kagi. "Kagi Small Web." 2023년 9월 7일. https://blog.kagi.com/small-web
-24. Marginalia Search. "About" (2022년 12월 23일 게시). https://www.marginalia.nu/marginalia-search/about/
-25. 한국경제. "블로그가 대세 1030세대 몰렸다…네이버, 역대급 기록." 2025년 12월 22일(네이버 2025 블로그 리포트 보도). https://www.hankyung.com/article/202512229068g
-26. 이항우. "미니홈피와 비공식적 공적 생활의 조건: 공/사 경계의 조율." 《한국사회학》 40권 3호, 2006, 124–154쪽. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001016615
-27. 뉴시스. "부활한 미니홈피, 근데 친구들 어딨니…'싸이월드' 접속해보니." 2022년 4월 2일. https://www.newsis.com/view/NISX20220402_0001818242
-28. 한국인터넷정보센터(KRNIC). ".kr, .한국 연도별 등록 현황." 2026년 11월까지. https://krnic.or.kr/jsp/eng/domain/kr/statistics.jsp
-29. quiple. "Galmuri." GitHub. https://github.com/quiple/galmuri
-30. NeoDunggeunmo. "README." GitHub. https://github.com/neodgm/neodgm/blob/main/README.en.md
+1. Neocities. 「Making the Web Fun Again」. 2013.5.28. https://blog.neocities.org/blog/2013/05/28/making-the-web-fun-again.html
+2. Neocities. 「Introducing the New Neocities」. 2015.4.22. https://blog.neocities.org/blog/2015/04/22/the-new-neocities.html
+3. Neocities. 「Neocities Is Blocked by Bing」. 2026.1.27. https://blog.neocities.org/blog/2026/01/27/bing-block.html
+4. Doctorow, Cory. 「Tiktok's enshittification」. Pluralistic, 2023.1.21. https://pluralistic.net/2023/01/21/potemkin-ai/
+5. IndieWeb. 「Principles」. https://indieweb.org/principles
+6. Archive Team. 「GeoCities」. https://wiki.archiveteam.org/index.php/GeoCities
+7. Pew Research Center. 「When Online Content Disappears」. 2024.5.17. https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/
+8. Pew Research Center. 「Google users are less likely to click on links when an AI summary appears in the results」. 2025.7.22. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+9. Jamieson, Jack. 「Depending on Other in the IndieWeb: Navigating Holistic and Prescriptive Building in a Decentralized Social Network」. *What Would Ursula Franklin Say?* (Humanities Commons), 2022. DOI 10.17613/z0qp-3487. 원고 쪽수 기준 1쪽(초록), 3쪽(포괄적·규정적 기술의 구분), 4쪽(인디웹 규모 「적어도 수천 곳」), 5쪽(2017~2020년 관찰, 기여자 15명 면담). https://hcommons.org/deposits/item/hc:46071/
+10. IndieWeb. 「Founders」. https://indieweb.org/founders
+11. IndieWeb. 「IndieWebCamps」. https://indieweb.org/IndieWebCamps
+12. IndieWeb. 「Webmention」. https://indieweb.org/Webmention
+13. IndieWeb. 「Microformats」. https://indieweb.org/microformats
+14. IndieWeb. 「POSSE」. https://indieweb.org/POSSE
+15. Neocities. 「About」. https://neocities.org/about
+16. Casey, 「Web Rings: An Alternative to Search Engines」. *College & Research Libraries News*, 1998.11.1. https://crln.acrl.org/index.php/crlnews/article/view/22105
+17. Villar-Onrubia, Daniel, and Victoria I. Marín. 「Independently-hosted web publishing」. *Internet Policy Review* 11(2), 2022.4.26. https://policyreview.info/glossary/independently-hosted-web-publishing
+18. Caulfield, Mike. 「The Garden and the Stream: A Technopastoral」. Hapgood, 2015.10.17. https://hapgood.us/2015/10/17/the-garden-and-the-stream-a-technopastoral/
+19. Appleton, Maggie. 「A Brief History & Ethos of the Digital Garden」. https://maggieappleton.com/garden-history
+20. Archiwaranguprok, Toahchoodee. 「On Digital Gardening: A Feral Hypertext in Practice」. *Proceedings of the 35th ACM Conference on Hypertext and Social Media (HT '24)*, 2024, 197–202쪽. https://dl.acm.org/doi/10.1145/3648188.3675138
+21. Are.na. 「About」. https://www.are.na/about
+22. 「작은 웹 재발견 (2020)」. GeekNews(news.hada.io), 2024.9.1. https://news.hada.io/topic?id=16558
+23. Kagi. 「Kagi Small Web」. 2023.9.7. https://blog.kagi.com/small-web
+24. Marginalia Search. 「About」 (2022.12.23 게시). https://www.marginalia.nu/marginalia-search/about/
+25. 한국경제. 「블로그가 대세 1030세대 몰렸다…네이버, 역대급 기록」. 2025.12.22(네이버 2025 블로그 리포트 보도). https://www.hankyung.com/article/202512229068g
+26. 이항우. 「미니홈피와 비공식적 공적 생활의 조건: 공/사 경계의 조율」. 《한국사회학》 40권 3호, 2006, 124–154쪽. https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001016615
+27. 뉴시스. 「부활한 미니홈피, 근데 친구들 어딨니…'싸이월드' 접속해보니」. 2022.4.2. https://www.newsis.com/view/NISX20220402_0001818242
+28. 한국인터넷정보센터(KRNIC). 「.kr, .한국 연도별 등록 현황」. 2026년 11월까지. https://krnic.or.kr/jsp/eng/domain/kr/statistics.jsp
+29. quiple. 「Galmuri」. GitHub. https://github.com/quiple/galmuri
+30. NeoDunggeunmo. 「README」. GitHub. https://github.com/neodgm/neodgm/blob/main/README.en.md
 
 === en
 <p class="kw"><span>Keywords</span> personal website, IndieWeb, small web, Neocities, digital garden, Cyworld, Naver Blog</p>
