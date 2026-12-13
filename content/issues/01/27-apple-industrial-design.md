@@ -13,7 +13,7 @@ topic: 문화
 category_ko: 문화
 category_en: Culture
 category: culture
-order: 5
+order: 6
 author: 에디터 @yhk
 summary_ko: 애플의 산업디자인은 1977년 애플 II의 케이스에서 출발하여, 1980년대 프로그디자인이 만든 스노화이트, 1990년대 사내 디자인 그룹, 1998년 아이맥으로 시작된 조너선 아이브의 시기, 2019년 아이브 퇴사 이후의 부서 체제를 거쳐 2025년 리퀴드 글래스와 아이폰 에어에 이르렀다. 이 글은 이 반세기를 시기별로 나누어, 각 시기의 디자인 언어와 그것을 이끈 조직을 함께 살핀다.\n제품 사실은 애플의 발표문과 법원 문서, 당시 보도로 소재, 두께, 가격을 맞추었고, 디터 람스와의 계보, 삼성과의 디자인 특허 소송, 아이브 퇴사 뒤의 키보드 논란과 포트 복귀, LoveFrom과 OpenAI의 하드웨어를 차례로 다룬다. 계보를 따질 때에는 닮음과 계승을 구분하여, 증언으로 뒷받침되는 것만 계승으로 적었다.\n디자인 언어가 바뀐 시점마다 조직이 먼저 바뀌었고, 그 결정으로 색과 소재가 구매의 이유가 되고 얇음이 경쟁의 척도가 되었으며 디자인이 법적 자산으로 다루어졌다. 2026년 10월까지의 흐름을 기준으로 다음 국면의 쟁점도 짚는다.
 summary_en: Apple's industrial design runs from the Apple II case of 1977 through frogdesign's Snow White in the 1980s, the in-house team of the 1990s, the Ive period that began with the iMac in 1998, the departmental structure after 2019, and Liquid Glass and the iPhone Air in 2025. Matching Apple's announcements, court documents and contemporary reporting, this piece checks the materials, thickness and prices of each product and examines the lineage from Dieter Rams, the Samsung design-patent litigation, the keyboard dispute and return of ports after Ive's exit, and the hardware of LoveFrom and OpenAI. The organization changed before the language did at each turn, and the decisions made color and material reasons to buy, made thinness a measure of competition and made design a legal asset.

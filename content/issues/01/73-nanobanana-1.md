@@ -13,7 +13,7 @@ topic: 문화
 category_ko: 문화
 category_en: Culture
 category: culture
-order: 3
+order: 4
 author: 에디터 @yhk
 summary_ko: 프롬프트 몇 줄이면 기계가 그림을 그려 주는 시대에 솔 르윗의 말, 아이디어가 예술을 만드는 기계가 된다는 문장은 제품 설명서처럼 읽힌다. 그런데 카텔란의 바나나는 620만 달러에 낙찰되었고 AI로 만든 작업은 여전히 예술이라는 이름 앞에서 의심을 받는다. 이 연재는 AI를 쓴 작업이 예술이 되는 조건과 예술로 받아들여지는 조건을 열 개의 장으로 따진다.\n여는 글은 두 조건을 세운다. 예술이 되는 조건은 들뢰즈가 말한 차이를 낳는 반복이고, 예술로 받아들여지는 조건은 보증과 인정, 정당성을 갖춘 권위이다. 가설은 AI 활용이 예술이 된다면 결과를 얻는 수단이 아니라 기계에 무엇을 맡기고 무엇을 떠안는지 묻는 사유실험으로서의 사용이라는 것이다.\n1장은 실행을 지시와 절차, 기계에 맡긴 앞선 예술들이 두 조건을 어떻게 갖췄는지 따진다. 권위는 작가의 보증과 제도의 인정이 기록으로 이어질 때 성립한다. 2장부터는 AI 예술이 그 기준을 어디까지 채우는지 묻는다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
