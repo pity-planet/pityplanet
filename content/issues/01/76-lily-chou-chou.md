@@ -278,13 +278,13 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 1. 작품 본편. 이와이 슌지, 「リリイ・シュシュのすべて」(2001). 줄거리와 장면 서술은 본편에 따랐다.
 2. 「リリイ・シュシュのすべて (2001)」. シネマトゥデイ. https://www.cinematoday.jp/movie/T0000646
-3. O'Hehir, Andrew. "All About Lily Chou-Chou." *Salon*, 2002년 7월 24일. https://salon.com/2002/07/24/lily
-4. Hoover, Travis Mackenzie. 「All About Lily Chou-Chou」 DVD 평. *Exclaim!*, 2005년 4월 1일. https://exclaim.ca/film/article/all_about_lily_chou-chou-shunji_iwai
-5. 「岩井俊二監督が語る―フィルムルック探求の変遷、そしていま8K映像に感じること」. *Video SALON*, 2019년 9월 12일. https://videosalon.jp/news/astrodesign_8k_seminar/
+3. O'Hehir, Andrew. 「All About Lily Chou-Chou」. *Salon*, 2002.7.24. https://salon.com/2002/07/24/lily
+4. Hoover, Travis Mackenzie. 「All About Lily Chou-Chou」 DVD 평. *Exclaim!*, 2005.4.1. https://exclaim.ca/film/article/all_about_lily_chou-chou-shunji_iwai
+5. 「岩井俊二監督が語る―フィルムルック探求の変遷、そしていま8K映像に感じること」. *Video SALON*, 2019.9.12. https://videosalon.jp/news/astrodesign_8k_seminar/
 6. 「Shunji Iwai Interview」. Subway Cinema. 링컨 센터 상영 뒤 진행된 인터뷰. https://www.subwaycinema.com/shunji-iwai-interview
-7. Osmond, Andrew. 「Interview: Shunji Iwai」. All the Anime 블로그, 2021년 1월 29일. https://blog.alltheanime.com/interview-shunji-iwai/
-8. Powell, Luke. 「A Masterpiece Forever: The Soundtrack of “All About Lily Chou-Chou”」. *sabukaru*, 2022년 11월 13일. https://sabukaru.online/articles/lilly-chou-chou
-9. Coll, Thomas. 「'All About Lily Chou-Chou': Shunji Iwai's internet age drama」. *Far Out*, 2024년 4월 23일. https://faroutmagazine.co.uk/all-about-lily-chou-chou-shunji-iwai-internet-generation/
+7. Osmond, Andrew. 「Interview: Shunji Iwai」. All the Anime 블로그, 2021.1.29. https://blog.alltheanime.com/interview-shunji-iwai/
+8. Powell, Luke. 「A Masterpiece Forever: The Soundtrack of 'All About Lily Chou-Chou'」. *sabukaru*, 2022.11.13. https://sabukaru.online/articles/lilly-chou-chou
+9. Coll, Thomas. 「'All About Lily Chou-Chou': Shunji Iwai's internet age drama」. *Far Out*, 2024.4.23. https://faroutmagazine.co.uk/all-about-lily-chou-chou-shunji-iwai-internet-generation/
 
 === en
 <p class="kw"><span>Keywords</span> Shunji Iwai, All About Lily Chou-Chou, youth film, school cruelty, internet novel, bulletin board, ether, Japan around 2000</p>
