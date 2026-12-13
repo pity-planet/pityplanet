@@ -11,10 +11,10 @@ date_full_ko: 2026년 11월
 color: #EB4A2D
 ink: #FF3D00
 cover_text: light
-lede_en: Now that summarizing, recommending and generating have become the algorithm's defaults, this issue reads what changed in affect, creative grammar, taste and personality types, music labels and personal sites, through philosophy, culture, reviews and internet culture.
-lede_ko: 알고리즘이 요약하고 추천하고 만들어 주는 일이 당연해진 뒤로 감정과 창작 문법, 취향과 성격 유형, 곡의 표시와 개인 사이트가 어떻게 달라졌는지 철학과 문화, 평론, 인터넷 문화로 나누어 읽는다.
-desc_en: Issue 01, The Age of Dataism. Philosophy, creative grammar, taste, reviews, internet culture.
-desc_ko: 1호 「데이터교의 시대」. 철학, 창작 문법, 취향, 평론, 인터넷 문화.
+lede_en: In an age when algorithms recommend, summarize and generate by default, how much of my taste do I actually choose? Issue 01 tests the question on feeling, creative grammar, taste, personality types, AI-music labels and personal sites, and looks for the conditions under which choosing stays ours.
+lede_ko: 알고리즘이 추천하고 요약하고 만들어 주는 일이 당연해진 시대에, 내 취향은 어디까지 내가 고른 것일까? 1호는 이 물음을 감정과 창작 문법, 취향과 성격 유형, 음악 서비스의 AI 곡 표시와 개인 사이트에서 따져 보고, 알고리즘이 건네는 것을 그대로 받지 않고 내가 고르는 몫을 지킬 조건을 찾는다.
+desc_en: Issue 01, The Age of Dataism. How much of my taste is mine when algorithms recommend?
+desc_ko: 1호 「데이터교의 시대」. 알고리즘이 추천하는 시대에 내 취향은 어디까지 내 것인지 묻는다.
 line_철학: 감정과 원형 같은 오래된 개념을 오늘의 자료로 다시 읽는다.
 line_문화: 공연과 음악, 창작이 어떻게 만들어지고 퍼지는지.
 line_인터넷문화: 웹에서 퍼졌다가 사라지는 것들.
