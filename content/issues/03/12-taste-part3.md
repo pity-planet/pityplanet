@@ -437,14 +437,14 @@ date: 2026-12-12
 7. Holtz, David, Ben Carterette, Praveen Chandar, Zahra Nazari, Henriette Cramer, and Sinan Aral. "The Engagement-Diversity Connection: Evidence from a Field Experiment on Spotify." SSRN 워킹페이퍼, 2020. https://doi.org/10.2139/ssrn.3555927
 8. 뉴데일리. 「무신사 '자본·인프라'와 29CM '큐레이션' 결합…온오프라인 연계한 '포스트 백화점' 부상」. 2026.2.20. https://biz.newdaily.co.kr/site/data/html/2026/02/20/2026022000049.html
 9. Chayka, Kyle. Filterworld: How Algorithms Flattened Culture. New York: Doubleday, 2024.
-10. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856.
+10. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856. https://doi.org/10.1126/science.1121066
 11. Iyengar, Sheena S., and Mark R. Lepper. "When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?" Journal of Personality and Social Psychology 79(6) (2000): 995–1006. https://doi.org/10.1037/0022-3514.79.6.995
 12. Scheibehenne, Benjamin, Rainer Greifeneder, and Peter M. Todd. "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload." Journal of Consumer Research 37(3) (2010): 409–425. https://doi.org/10.1086/651235
 13. Chernev, Alexander, Ulf Böckenholt, and Joseph Goodman. "Choice Overload: A Conceptual Review and Meta-Analysis." Journal of Consumer Psychology 25(2) (2015): 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
 14. Hagger, Martin S., et al. "A Multilab Preregistered Replication of the Ego-Depletion Effect." Perspectives on Psychological Science 11(4) (2016): 546–573. https://doi.org/10.1177/1745691616652873
 15. 한병철. 『피로사회』. 김태환 옮김. 문학과지성사, 2012. (독일어 원저 Müdigkeitsgesellschaft, 2010)
 16. 마크로밀 엠브레인 트렌드모니터. 「2026 주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명, 조사 2026.7.28~30). 2026.8.18 공표. https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
-17. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27.
+17. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27. https://doi.org/10.1037/h0025848
 18. Deci, Edward L., and Richard M. Ryan. "The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior." Psychological Inquiry 11(4) (2000): 227–268. https://doi.org/10.1207/s15327965pli1104_01
 19. Ryan, Richard M., and Edward L. Deci. "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being." American Psychologist 55(1) (2000): 68–78. https://doi.org/10.1037/0003-066X.55.1.68
 20. Lepper, Mark R., David Greene, and Richard E. Nisbett. "Undermining Children's Intrinsic Interest with Extrinsic Reward: A Test of the 'Overjustification' Hypothesis." Journal of Personality and Social Psychology 28(1) (1973): 129–137. https://doi.org/10.1037/h0035519
@@ -716,14 +716,14 @@ At the close of Essays on Taste, one request is made of the reader. Choose one t
 7. Holtz, David, Ben Carterette, Praveen Chandar, Zahra Nazari, Henriette Cramer, and Sinan Aral. "The Engagement-Diversity Connection: Evidence from a Field Experiment on Spotify." SSRN working paper, 2020. https://doi.org/10.2139/ssrn.3555927
 8. NewDaily. "Musinsa's 'capital and infrastructure' joined with 29CM's 'curation'... emerging as an online-offline 'post department store'" (in Korean). 20 February 2026. https://biz.newdaily.co.kr/site/data/html/2026/02/20/2026022000049.html
 9. Chayka, Kyle. Filterworld: How Algorithms Flattened Culture. New York: Doubleday, 2024.
-10. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856.
+10. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856. https://doi.org/10.1126/science.1121066
 11. Iyengar, Sheena S., and Mark R. Lepper. "When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?" Journal of Personality and Social Psychology 79(6) (2000): 995–1006. https://doi.org/10.1037/0022-3514.79.6.995
 12. Scheibehenne, Benjamin, Rainer Greifeneder, and Peter M. Todd. "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload." Journal of Consumer Research 37(3) (2010): 409–425. https://doi.org/10.1086/651235
 13. Chernev, Alexander, Ulf Böckenholt, and Joseph Goodman. "Choice Overload: A Conceptual Review and Meta-Analysis." Journal of Consumer Psychology 25(2) (2015): 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
 14. Hagger, Martin S., et al. "A Multilab Preregistered Replication of the Ego-Depletion Effect." Perspectives on Psychological Science 11(4) (2016): 546–573. https://doi.org/10.1177/1745691616652873
 15. Han, Byung-Chul. The Burnout Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015. (German original Müdigkeitsgesellschaft, 2010)
 16. Macromill Embrain Trend Monitor. 2026 Survey on Mainstream vs. Non-mainstream Culture (in Korean; 1,200 men and women aged 13 to 69, fieldwork 28–30 July 2026; released 18 August 2026). https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
-17. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27.
+17. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27. https://doi.org/10.1037/h0025848
 18. Deci, Edward L., and Richard M. Ryan. "The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior." Psychological Inquiry 11(4) (2000): 227–268. https://doi.org/10.1207/s15327965pli1104_01
 19. Ryan, Richard M., and Edward L. Deci. "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being." American Psychologist 55(1) (2000): 68–78. https://doi.org/10.1037/0003-066X.55.1.68
 20. Lepper, Mark R., David Greene, and Richard E. Nisbett. "Undermining Children's Intrinsic Interest with Extrinsic Reward: A Test of the 'Overjustification' Hypothesis." Journal of Personality and Social Psychology 28(1) (1973): 129–137. https://doi.org/10.1037/h0035519
