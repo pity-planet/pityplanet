@@ -156,3 +156,8 @@ CSS += """
 CSS += """
 .in.prose p,.summary .sb .sp{text-align:justify}
 """
+
+CSS += """
+html[lang=ko] .art-text li:not(.refl li){text-align:justify;word-break:normal}
+html[lang=ko] .art-text ol.refl li{text-align:left}
+"""
