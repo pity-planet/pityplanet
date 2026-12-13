@@ -55,3 +55,9 @@ r.addEventListener('mousemove',function(e){var x=Math.min(e.clientX+28,innerWidt
     var map={repo:'data-repo',repoId:'data-repo-id',category:'data-category',categoryId:'data-category-id',mapping:'data-mapping',strict:'data-strict',reactionsEnabled:'data-reactions-enabled',emitMetadata:'data-emit-metadata',inputPosition:'data-input-position',theme:'data-theme'};
     Object.keys(map).forEach(function(k){if(d[k]!==undefined)s.setAttribute(map[k],d[k])});
     s.setAttribute('data-lang',document.documentElement.lang==='ko'?'ko':'en');c.querySelector('.cmt-slot').appendChild(s);b.remove();c.querySelector('.cmt-note').remove()})})();
+
+(function(){var t=document.querySelector('.trk[data-auto]');if(!t||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var hold=false,dir=1,acc=0;['mouseenter','touchstart','focusin','pointerdown'].forEach(function(e){t.addEventListener(e,function(){hold=true})});
+['mouseleave','touchend','focusout','pointerup'].forEach(function(e){t.addEventListener(e,function(){setTimeout(function(){hold=false},2500)})});
+setInterval(function(){if(hold||document.hidden)return;var m=t.scrollWidth-t.clientWidth;if(m<=0)return;acc+=dir*0.5;if(Math.abs(acc)>=1){t.scrollLeft+=Math.trunc(acc);acc-=Math.trunc(acc)}
+if(t.scrollLeft>=m-1)dir=-1;else if(t.scrollLeft<=0)dir=1},30)})();

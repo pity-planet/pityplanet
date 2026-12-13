@@ -24,3 +24,13 @@
 
 .abt-wm{display:block;width:min(100%,460px);margin:0 0 28px;font-size:0}
 .abt-wm svg.wmk{display:block;width:100%;height:auto;overflow:visible}
+
+.abt-colo{margin:72px 0 0;font:12px/1.7 var(--mono,monospace);color:#6d6c66;max-width:640px}
+.abt-colo a{color:inherit}
+.trk{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 0 18px;-webkit-overflow-scrolling:touch}
+.trk-i{flex:0 0 min(78vw,360px);scroll-snap-align:start}
+.trk-i .icover{width:100%}
+.trk-n{margin:12px 0 0;font-size:15px;line-height:1.5}
+.trk-i{flex-basis:min(78vw,440px)}
+.trk .icover .ic-lines{display:none}
+.trk .icover .ic-theme,html[lang=ko] .trk .icover .ic-theme{font-size:11cqw}
