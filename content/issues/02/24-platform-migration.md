@@ -250,6 +250,8 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 커뮤니티는 뉴스로 가는 길목도 차지한다. 시밀러웹이 2026년 3월에 집계한 한국의 뉴스·미디어 웹사이트 순위에서 커뮤니티 성격이 강한 에펨코리아가 네이버 뉴스 다음인 2위였다.[^44] 뉴스 이용이 영상과 숏폼으로 옮겨 가는 흐름은 이 호의 「[분석] 그 밈, 어디서 와서 어디로 갔나」가 로이터연구소의 2026년 보고서로 다룬다.
 
+재단 조사의 증감을 퍼센트포인트로 바꾸면 방향이 더 분명하다. 포털 뉴스를 본 비율은 2021년보다 12.7%포인트 내려갔고, 영상 플랫폼으로 뉴스를 본 비율은 11.6%포인트, 숏폼 뉴스는 11.8%포인트 올랐다. 질문이 여러 경로를 함께 고르게 하는 복수 응답이면 세 수치를 더해 이동한 사람의 몫으로 읽을 수는 없으나, 포털이 잃은 폭과 영상이 얻은 폭이 비슷하다는 점은 뉴스 관문의 무게중심이 포털에서 영상으로 옮겨 가는 중임을 시사한다. 한국의 커뮤니티 이동을 읽을 때 소셜미디어 사이의 이동만이 아니라 글 중심 서비스에서 영상 중심 서비스로 가는 이동도 함께 봐야 하는 까닭이다.[^44]
+
 ### 2. 앱 이용자의 이동
 
 아이지에이웍스의 모바일인덱스는 2025년 1월과 11월의 월간 이용자를 앱별로 견주었고, 표 3은 그 결과다.
@@ -346,6 +348,8 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 머니투데이는 2026년 2월 팬 참여 플랫폼의 세계 시장 규모를 2024년 59억 달러(약 8조 6,000억 원)로 보고, 연 16.3% 성장하리라는 시장조사 업체 GM 인사이츠(GM Insights)의 전망을 전했다. 위버스컴퍼니의 2024년 매출은 2,556억 원이었다.[^33] 한 달에 팬클럽 연회비 3만 원, 새 앨범 3만 원, 공식 굿즈 15만 원을 쓴 28세 방탄소년단 팬의 사례도 이 보도에 나온다.[^33]
 
 돈이 된다는 것이 확인되자 경쟁이 붙는다. 디어유의 2026년 3분기 잠정 실적을 보면 매출은 228억 3,900만 원으로 1년 전보다 2%, 영업이익은 92억 500만 원으로 6% 늘었다. 그러나 순손실은 74억 2,600만 원으로 적자 전환했다. 회사는 이유를 선급한 아티스트 최소 보증금(MG, 아티스트가 계약하는 대가로 미리 지급하는 돈)의 손상차손과 원화 강세에 따른 달러 예금의 평가손실로 설명했다.[^42] 평균 구독자는 197만 명으로 전 분기와 같았다. 배우 이광수가 10월 문을 연 '버블 포 스타쉽'은 열흘 만에 구독 2만 명을 넘겼고 한 주 안에 애플 앱스토어 무료 앱 1위에 올랐다.[^42]
+
+숫자를 이어 보면 적자 전환의 폭이 드러난다. 매출 228억 3,900만 원에 영업이익 92억 500만 원이면 영업이익률은 약 40%로 본업은 이익을 내고 있다. 그러나 순손실이 74억 2,600만 원이므로 영업이익에서 순손실까지 약 166억 원이 빠져나간 셈이다. 회사가 든 두 가지 원인은 모두 영업 바깥의 회계 항목이므로, 구독 사업이 흔들렸다기보다 아티스트를 데려오며 미리 낸 돈과 환율이 한 분기 실적을 눌렀다고 읽는 편이 자료와 맞는다.[^42]
 
 아티스트를 데려오는 경쟁은 디어유의 실적에 비용으로 잡혀 있다. 플랫폼 경쟁을 양면 시장으로 보면,[^14] 선급한 최소 보증금은 아티스트라는 한쪽을 먼저 모으려고 치르는 값으로 읽힌다. 최소 보증금이 높아지면 그 비용이 구독료나 부가 상품 가격에 얹힐 수 있다. 이는 필자의 전망이고, 근거는 선급 보증금을 손실로 처리한 한 회사의 한 분기 실적이다.
 
@@ -779,6 +783,8 @@ DC Inside opened the same year, 1999. A May 2023 broadcast report said nearly a 
 
 The influence of communities is clearest in news use. In Similarweb's March 2026 ranking of Korean news and media websites, first place went to Naver News and second to FM Korea, a site with a strong community character, followed by Dong-A Ilbo, Nate News and Chosun Ilbo. In the Korea Press Foundation's Digital News Report 2025, cited in the same report, 6% of Korean users said they mainly use news websites or apps, the lowest among 48 countries surveyed, against an average of 23%. In the foundation's 2025 survey, the share who had seen portal news in the past week was 66.5%, down from the 2021 peak of 79.2%, while the share who saw news on video platforms rose from 18.4% to 30.0% and short-form news from 11.1% to 22.9%.[^44] The gateways to news are concentrated in portals and communities, while use is growing toward video and short-form.
 
+Converting the foundation's changes into percentage points makes the direction clearer. The share who saw portal news fell 12.7 points from 2021, while the share who saw news on video platforms rose 11.6 points and short-form news rose 11.8 points. If the question lets respondents choose several routes at once, the three figures cannot be added up as a share of people who moved, but that the portal's loss and the video routes' gains are of similar size suggests the weight of the gateway to news is shifting from portals toward video. This is why, in reading Korean community migration, one has to watch not only moves between social media but also moves from text-centered to video-centered services.[^44]
+
 ### 2. How App Users Moved
 
 IGAWorks' Mobile Index compared monthly users by app in January and November 2025, and Table 3 shows the result.
@@ -875,6 +881,8 @@ The two Korean studies are small qualitative ones. Set beside a report that 87% 
 In February 2026 Money Today reported the global market for fan-engagement platforms at 5.9 billion dollars (about 8.6 trillion won) in 2024, with a forecast from the research firm GM Insights of 16.3% annual growth. Weverse Company's 2024 revenue was 255.6 billion won.[^33] The same report included the case of a 28-year-old BTS fan who spent 30,000 won a month on fan club dues, 30,000 won on a new album and 150,000 won on official merchandise.[^33]
 
 Once money is confirmed, competition follows. In Dear U's preliminary results for the third quarter of 2026, revenue was 22.839 billion won, up 2% from a year earlier, and operating profit was 9.205 billion won, up 6%. Net income, however, turned to a loss of 7.426 billion won. The company explained the cause as an impairment loss on minimum guarantees (MG, money paid in advance to an artist in return for joining) and a valuation loss on dollar deposits caused by the stronger won.[^42] Average subscribers were 1.97 million, unchanged from the previous quarter. "Bubble for Starship," opened in October by actor Lee Kwang-soo, passed 20,000 subscribers within ten days and reached first place among free apps on Apple's App Store within a week.[^42]
+
+Linking the numbers shows the width of the swing to a loss. With revenue of 22.839 billion won and operating profit of 9.205 billion won, the operating margin is about 40%, so the core business is making money. Yet the net loss is 7.426 billion won, which means about 16.6 billion won slipped away between operating profit and net result. Both causes the company gave are accounting items outside operations, so it fits the data better to read it as money paid in advance to bring artists in, together with exchange rates, weighing on one quarter than as the subscription business faltering.[^42]
 
 The competition to bring artists in is booked in Dear U's results as a cost. Seen as competition between two-sided platforms,[^14] an advance minimum guarantee reads as the price of gathering one side, the artists, first. When the minimum guarantees rise, the cost can be added to subscription fees or the prices of extra products. This is the author's outlook, and the basis is one company's one quarter in which advance guarantees were booked as a loss.
 
