@@ -618,7 +618,7 @@ def ticker_html(issues):
 
 
 def foot(B):
-    return f'''<footer class="fb"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
+    return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
@@ -758,18 +758,20 @@ def home_issues(issues, B):
     cats = [c for c in CATS if any((cat_of(a['fm']) or {}).get('slug') == c['slug'] for it in its for a in it['arts'])]
     itabs = f'<button type="button" class="fb on" data-k="i" data-v="" aria-pressed="true">{bi("All issues", "전체 호")}</button>' + ''.join(f'<button type="button" class="fb" data-k="i" data-v="{it["num"]}" aria-pressed="false">{bi("No." + str(int(it["num"])), str(int(it["num"])) + "호")}</button>' for it in its)
     ctabs = f'<button type="button" class="fb on" data-k="c" data-v="" aria-pressed="true">{bi("All categories", "전체 분류")}</button>' + ''.join(f'<button type="button" class="fb" data-k="c" data-v="{c["slug"]}" aria-pressed="false">{cat_label(c)}</button>' for c in cats)
-    cards = []
+    cards = []; lrows = []
     for it in its:
         for a in it['arts']:
             fm = a['fm']; c = cat_of(fm)
             one_ko = g(fm, 'dek', 'ko') or (sum_paras(fm.get('summary_ko', '')) or [''])[0]
             one_en = g(fm, 'dek', 'en') or (sum_paras(fm.get('summary_en', '')) or [''])[0]
             au = fm.get('author', '').strip() or '에디터 @yhk'
+            lrows.append(flat_row(B, it, a, f' data-i="{it["num"]}" data-c="{c["slug"] if c else ""}"'))
             cards.append(f'''<li class="fc" data-i="{it['num']}" data-c="{c['slug'] if c else ''}"><a href="{B}issues/{it['num']}/{a['slug']}/"><span class="fc-top"><span class="fc-no">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span>{('<span class="fc-cat">' + cat_label(c) + '</span>') if c else ''}</span>
 <strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></a></li>''')
     finder = f'''<section class="sec finder" aria-labelledby="fd-h"><div class="in"><div class="kick" id="fd-h">{bi('Find a piece', '글 찾기')}</div>
 <div class="fts" role="group" aria-label="Issue / 호">{itabs}</div><div class="fts" role="group" aria-label="Category / 분류">{ctabs}</div>
-<p class="fd-n" aria-live="polite"></p><ul class="fcs">{''.join(cards)}</ul></div></section>'''
+<div class="fd-bar"><p class="fd-n" aria-live="polite"></p><div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb on" data-view="list" aria-pressed="true">{bi("List", "목록 보기")}</button><button type="button" class="fb vb" data-view="cards" aria-pressed="false">{bi("Cards", "카드 보기")}</button></div></div>
+<div class="ix fl">{''.join(lrows)}</div><ul class="fcs" hidden>{''.join(cards)}</ul></div></section>'''
     return banner + finder
 
 HOMEJS = """(function(){
@@ -788,10 +790,13 @@ var bn=document.querySelector('.banner');['mouseenter','focusin','touchstart','p
 ['mouseleave','focusout'].forEach(function(e){bn.addEventListener(e,rel)});
 tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur+1,true)}if(e.key==='ArrowLeft'){go(cur-1,true)}});
 mark();play()}
-var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc')),note=document.querySelector('.fd-n');
-function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok)v++});
-if(note)note.textContent=v+' / '+cards.length}
-document.querySelectorAll('.fb').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
+var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc,.fr')),note=document.querySelector('.fd-n');
+function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok&&c.classList.contains('fr'))v++});
+if(note)note.textContent=v+' / '+(cards.length/2)}
+document.querySelectorAll('.fb[data-k]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
+function view(v){var fl=document.querySelector('.fl'),fc=document.querySelector('.fcs');if(!fl||!fc)return;fl.hidden=v==='cards';fc.hidden=v!=='cards';document.querySelectorAll('.vb').forEach(function(x){var on=x.dataset.view===v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});try{localStorage.setItem('ww_view',v)}catch(e){}}
+document.querySelectorAll('.vb').forEach(function(b){b.addEventListener('click',function(){view(b.dataset.view)})});
+var sv='list';try{sv=localStorage.getItem('ww_view')||'list'}catch(e){}view(sv);
 apply()})();"""
 
 
@@ -821,11 +826,11 @@ def vtabs(B, cur):
     return '<div class="vtabs">' + ''.join(f'<a href="{B}{u}"{" aria-current=page" if k == cur else ""}>{bi(e, k_)}</a>' for k, e, k_, u in t) + '</div>'
 
 
-def flat_row(B, iss, a):
+def flat_row(B, iss, a, extra=''):
     fm = a['fm']; num = int(iss['num'])
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     col = iss['fm'].get('color', '#EB4A2D')
-    return f'''<a class="row" href="{B}issues/{iss['num']}/{a['slug']}/">
+    return f'''<a class="row{' fr' if extra else ''}" href="{B}issues/{iss['num']}/{a['slug']}/"{extra}>
 <span class="n" style="color:{col}">{bi(f'No.{num}', f'{num}호')}</span><span class="t hdf">{series_chip(a)}{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{esc(str(fm.get('date', '')))}</span><span class="ar">→</span></a>'''
 
 

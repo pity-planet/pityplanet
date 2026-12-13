@@ -119,3 +119,10 @@ CSS += """
 .fb{display:inline-flex;align-items:center;gap:.4em;height:auto;line-height:1.3;padding-top:.5em;padding-bottom:.5em}
 .fb .cl{display:inline-flex;align-items:baseline;gap:.35em}
 """
+
+CSS += """
+.fd-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.vw{display:flex;gap:.5rem}
+.fl[hidden]{display:none}
+.row.fr[hidden]{display:none}
+"""
