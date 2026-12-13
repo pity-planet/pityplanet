@@ -581,6 +581,7 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 01,keywords-mbti,hiring,Concept,about,0,1,0,0
 01,keywords-mbti,saju,Concept,about,0,1,0,0
 01,keywords-mbti,social-categorization,Concept,about,0,1,0,0
+01,keywords-mbti,feedback-loop,Concept,mention,7,0,0,0
 01,keywords-mbti,carl-jung,Person,mention,6,0,0,1
 01,keywords-mbti,authority,Concept,mention,3,0,0,0
 01,keywords-mbti,covid-19,Event,mention,3,0,0,0
