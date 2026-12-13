@@ -407,34 +407,34 @@ MBTI 같은 유형 검사가 자기 이해의 도구인지 고정관념의 도�
 ## 참고문헌
 
 1. 마크로밀 엠브레인 트렌드모니터. 「2026 주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명, 조사 2026.7.28~30). 2026.8.18 공표. https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
-2. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. "Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'". 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
-3. 엠브레인 트렌드모니터. 「자아 정체성 및 MBTI 인식 조사」(전국 19~59세 성인 1,000명). 보도 인용: 아시아경제. "MBTI Replacing Blood Types... 'It's a Tool to Understand Others'". 2023.5.8. https://www.asiae.co.kr/en/article/2023050816001086349
-4. 아시아경제. "Neighborhood Friend-Making 'Danggeun Meeting'... Surpasses 15 Million Users". 2024.7.31. https://www.asiae.co.kr/en/article/2024073109393063348
-5. Hume, David. "Of the Standard of Taste." In Four Dissertations. London: A. Millar, 1757.
-6. Hennion, Antoine. "Those Things That Hold Us Together: Taste and Sociology." Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
+2. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. 「Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'」. 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
+3. 엠브레인 트렌드모니터. 「자아 정체성 및 MBTI 인식 조사」(전국 19~59세 성인 1,000명). 보도 인용: 아시아경제. 「MBTI Replacing Blood Types... 'It's a Tool to Understand Others'」. 2023.5.8. https://www.asiae.co.kr/en/article/2023050816001086349
+4. 아시아경제. 「Neighborhood Friend-Making 'Danggeun Meeting'... Surpasses 15 Million Users」. 2024.7.31. https://www.asiae.co.kr/en/article/2024073109393063348
+5. Hume, David. 「Of the Standard of Taste」. In Four Dissertations. London: A. Millar, 1757.
+6. Hennion, Antoine. 「Those Things That Hold Us Together: Taste and Sociology」. Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
 7. Bourdieu, Pierre. Distinction: A Social Critique of the Judgement of Taste. Trans. Richard Nice. Cambridge, MA: Harvard University Press, 1984. (프랑스어 원저 La Distinction, 1979)
-8. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27.
-9. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856.
-10. Campbell, Jennifer D., Paul D. Trapnell, Steven J. Heine, Ilana M. Katz, Loraine F. Lavallee, and Darrin R. Lehman. "Self-Concept Clarity: Measurement, Personality Correlates, and Cultural Boundaries." Journal of Personality and Social Psychology 70(1) (1996): 141–156.
-11. Jiang, Wanting. "Evaluation of the MBTI Popularity in South Korea: An Analysis Based on Media Coverage." International Journal of Advanced Culture Technology 12(1) (2024): 26–33. https://koreascience.kr/article/JAKO202411643865525.page
+8. Zajonc, Robert B. 「Attitudinal Effects of Mere Exposure」. Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27.
+9. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. 「Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market」. Science 311(5762) (2006): 854–856.
+10. Campbell, Jennifer D., Paul D. Trapnell, Steven J. Heine, Ilana M. Katz, Loraine F. Lavallee, and Darrin R. Lehman. 「Self-Concept Clarity: Measurement, Personality Correlates, and Cultural Boundaries」. Journal of Personality and Social Psychology 70(1) (1996): 141–156.
+11. Jiang, Wanting. 「Evaluation of the MBTI Popularity in South Korea: An Analysis Based on Media Coverage」. International Journal of Advanced Culture Technology 12(1) (2024): 26–33. https://koreascience.kr/article/JAKO202411643865525.page
 12. Giddens, Anthony. Modernity and Self-Identity: Self and Society in the Late Modern Age. Stanford: Stanford University Press, 1991.
 13. Taylor, Charles. The Ethics of Authenticity. Cambridge, MA: Harvard University Press, 1991.
 14. Reckwitz, Andreas. The Society of Singularities. Trans. Valentine Pakis. Cambridge: Polity, 2020. (독일어 원저 Die Gesellschaft der Singularitäten, Suhrkamp, 2017)
-15. Markus, Hazel Rose, and Shinobu Kitayama. "Culture and the Self: Implications for Cognition, Emotion, and Motivation." Psychological Review 98(2) (1991): 224–253.
-16. Kim, Heejung, and Hazel Rose Markus. "Deviance or Uniqueness, Harmony or Conformity? A Cultural Analysis." Journal of Personality and Social Psychology 77(4) (1999): 785–800.
-17. Otterbring, Tobias, Roopali Bhatnagar, and Michal Folwarczny. "Selecting the Special or Choosing the Common? A High-Powered Conceptual Replication of Kim and Markus' (1999) Pen Study." Journal of Social Psychology 164(2) (2024): 244–250. (온라인 게재 2022) https://doi.org/10.1080/00224545.2022.2036670
+15. Markus, Hazel Rose, and Shinobu Kitayama. 「Culture and the Self: Implications for Cognition, Emotion, and Motivation」. Psychological Review 98(2) (1991): 224–253.
+16. Kim, Heejung, and Hazel Rose Markus. 「Deviance or Uniqueness, Harmony or Conformity? A Cultural Analysis」. Journal of Personality and Social Psychology 77(4) (1999): 785–800.
+17. Otterbring, Tobias, Roopali Bhatnagar, and Michal Folwarczny. 「Selecting the Special or Choosing the Common? A High-Powered Conceptual Replication of Kim and Markus' (1999) Pen Study」. Journal of Social Psychology 164(2) (2024): 244–250. (온라인 게재 2022) https://doi.org/10.1080/00224545.2022.2036670
 18. 한병철. 『피로사회』. 김태환 옮김. 문학과지성사, 2012. (독일어 원저 Müdigkeitsgesellschaft, 2010)
 19. Ehrenberg, Alain. La Fatigue d'être soi: Dépression et société. Paris: Odile Jacob, 1998.
-20. Baumeister, Roy F., and Mark R. Leary. "The Need to Belong: Desire for Interpersonal Attachments as a Fundamental Human Motivation." Psychological Bulletin 117(3) (1995): 497–529.
-21. Tajfel, Henri, and John C. Turner. "The Social Identity Theory of Intergroup Behavior." In Psychology of Intergroup Relations, edited by Stephen Worchel and William G. Austin, 7–24. Chicago: Nelson-Hall, 1986.
+20. Baumeister, Roy F., and Mark R. Leary. 「The Need to Belong: Desire for Interpersonal Attachments as a Fundamental Human Motivation」. Psychological Bulletin 117(3) (1995): 497–529.
+21. Tajfel, Henri, and John C. Turner. 「The Social Identity Theory of Intergroup Behavior」. In Psychology of Intergroup Relations, edited by Stephen Worchel and William G. Austin, 7–24. Chicago: Nelson-Hall, 1986.
 22. 김현정. 「취향공동체의 사회적 역할에 관한 논의: 방탄소년단 팬덤 사례를 중심으로」. 『한국과 국제사회』 5(1). 2021. 77~102쪽. https://db.koreascholar.com/Article/Detail/405409
-23. Brewer, Marilynn B. "The Social Self: On Being the Same and Different at the Same Time." Personality and Social Psychology Bulletin 17(5) (1991): 475–482.
-24. Snyder, C. R., and Howard L. Fromkin. "Abnormality as a Positive Characteristic: The Development and Validation of a Scale Measuring Need for Uniqueness." Journal of Abnormal Psychology 86(5) (1977): 518–527.
-25. Peterson, Richard A., and Roger M. Kern. "Changing Highbrow Taste: From Snob to Omnivore." American Sociological Review 61(5) (1996): 900–907.
-26. Festinger, Leon. "A Theory of Social Comparison Processes." Human Relations 7(2) (1954): 117–140.
-27. Berger, Jonah, and Chip Heath. "Where Consumers Diverge from Others: Identity Signaling and Product Domains." Journal of Consumer Research 34(2) (2007): 121–134. https://doi.org/10.1086/519142
-28. Leary, Mark R., and Robin M. Kowalski. "Impression Management: A Literature Review and Two-Component Model." Psychological Bulletin 107(1) (1990): 34–47.
-29. Belk, Russell W. "Possessions and the Extended Self." Journal of Consumer Research 15(2) (1988): 139–168.
+23. Brewer, Marilynn B. 「The Social Self: On Being the Same and Different at the Same Time」. Personality and Social Psychology Bulletin 17(5) (1991): 475–482.
+24. Snyder, C. R., and Howard L. Fromkin. 「Abnormality as a Positive Characteristic: The Development and Validation of a Scale Measuring Need for Uniqueness」. Journal of Abnormal Psychology 86(5) (1977): 518–527.
+25. Peterson, Richard A., and Roger M. Kern. 「Changing Highbrow Taste: From Snob to Omnivore」. American Sociological Review 61(5) (1996): 900–907.
+26. Festinger, Leon. 「A Theory of Social Comparison Processes」. Human Relations 7(2) (1954): 117–140.
+27. Berger, Jonah, and Chip Heath. 「Where Consumers Diverge from Others: Identity Signaling and Product Domains」. Journal of Consumer Research 34(2) (2007): 121–134. https://doi.org/10.1086/519142
+28. Leary, Mark R., and Robin M. Kowalski. 「Impression Management: A Literature Review and Two-Component Model」. Psychological Bulletin 107(1) (1990): 34–47.
+29. Belk, Russell W. 「Possessions and the Extended Self」. Journal of Consumer Research 15(2) (1988): 139–168.
 
 === en
 <p class="kw"><span>Keywords</span> taste, identity, self-concept, taste community, optimal distinctiveness, social comparison, MBTI, authenticity, self-improvement</p>
