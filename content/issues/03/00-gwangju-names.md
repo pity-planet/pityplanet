@@ -385,7 +385,7 @@ date: 2026-12-05
 6. 한국학중앙연구원, 디지털광주문화대전, 「광주시」 항목(dh.aks.ac.kr), 2026년 12월 조회. 지방자치법 제정 1949.7.4, 시행 1949.8.15, 광주직할시 설치 1986.11.1(법률 제3808호).
 7. 한국학중앙연구원, 디지털광주문화대전, 「광주광역시 광산구」·「송정동」 항목(dh.aks.ac.kr), 2026년 12월 조회.
 8. 김재환, 「‘광주전남특별시’ 없던 일로··· 통합 명칭 ‘전남광주특별시’ 확정」, 여성신문, 2026.1.27.
-9. Jacques Derrida, “Différance,” in *Speech and Phenomena and Other Essays on Husserl’s Theory of Signs*, trans. David B. Allison, Evanston: Northwestern University Press, 1973, p. 156.
+9. Jacques Derrida, 「Différance」, in *Speech and Phenomena and Other Essays on Husserl’s Theory of Signs*, trans. David B. Allison, Evanston: Northwestern University Press, 1973, p. 156.
 10. 경향신문, 「명칭 먼저, 상징물은 나중···전남광주 통합에 간판, 두 번 손보나」, 2026.7.25.
 11. 뉴시스, 「전남·광주 다시 하나로…분리 이후 40년, 통합론 역사는」, 2026.
 12. 노정연, 「5·18 상징 ‘옛 전남도청’ 18일 개관…민주주의의 성지, 시민 품으로」, 경향신문, 2026.5.18.
