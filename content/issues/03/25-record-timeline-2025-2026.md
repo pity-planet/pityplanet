@@ -123,26 +123,26 @@ date: 2026-12-21
 ## 참고문헌
 
 1. 국가법령정보센터. 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」. 법률 제20676호. 2025.1.21. 제정, 2026.1.22. 시행. https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543
-2. European Commission. "AI Act." 적용 일정 안내. 2026.12.12. 열람. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
-3. *Music Business Worldwide*. Tencer, Daniel. "South Korea's largest music copyright collective just banned registration of songs created with AI." 2025.4.2. https://musicbusinessworldwide.com/south-koreas-largest-music-copyright-collective-just-banned-registration-of-songs-created-with-ai
-4. U.S. Copyright Office. "Copyright and Artificial Intelligence." 2026.12.12. 열람. https://www.copyright.gov/ai/
-5. Deezer. "Deezer launches world's first AI tagging system for music streaming." 2025.6.20. 질의응답은 2026.7. 갱신. https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/
+2. European Commission. 「AI Act」. 적용 일정 안내. 2026.12.12. 열람. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+3. *Music Business Worldwide*. Tencer, Daniel. 「South Korea's largest music copyright collective just banned registration of songs created with AI」. 2025.4.2. https://musicbusinessworldwide.com/south-koreas-largest-music-copyright-collective-just-banned-registration-of-songs-created-with-ai
+4. U.S. Copyright Office. 「Copyright and Artificial Intelligence」. 2026.12.12. 열람. https://www.copyright.gov/ai/
+5. Deezer. 「Deezer launches world's first AI tagging system for music streaming」. 2025.6.20. 질의응답은 2026.7. 갱신. https://newsroom-deezer.com/2025/06/deezer-launches-worlds-first-ai-tagging-system-for-music-streaming/
 6. 문화체육관광부. 보도자료 「문체부 2026년 예산안 약 7조 8천억 원 편성, '케이-컬처' 300조 원 시대를 향한 출발」. 2025.9.5. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21980
 7. Spotify. 인공지능 보호 조치 강화 발표문. 2025.9.25. https://newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
-8. *Claims Journal*. "Universal Music Settles Copyright Lawsuit With AI Startup Udio." 2025.10.30. https://www.claimsjournal.com/news/national/2025/10/30/333812.htm
-9. *Legal Tribune Online*. "LG München I: GEMA siegt gegen OpenAI im Streit um Liedtexte." 2025.11.11. 판결: Landgericht München I, Urteil vom 11.11.2025, Az. 42 O 14139/24. https://www.lto.de/recht/nachrichten/n/42o1413924-lg-muenchen-i-gema-openai-chatgpt-songtexte-ki
+8. *Claims Journal*. 「Universal Music Settles Copyright Lawsuit With AI Startup Udio」. 2025.10.30. https://www.claimsjournal.com/news/national/2025/10/30/333812.htm
+9. *Legal Tribune Online*. 「LG München I: GEMA siegt gegen OpenAI im Streit um Liedtexte」. 2025.11.11. 판결: Landgericht München I, Urteil vom 11.11.2025, Az. 42 O 14139/24. https://www.lto.de/recht/nachrichten/n/42o1413924-lg-muenchen-i-gema-openai-chatgpt-songtexte-ki
 10. European Commission. COM(2025) 836 final. 2025.11.19. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52025PC0836
-11. *Claims Journal*. "Warner Music Settles Lawsuit With AI Music Startup Suno." 2025.11.26. https://www.claimsjournal.com/news/national/2025/11/26/334294.htm
+11. *Claims Journal*. 「Warner Music Settles Lawsuit With AI Music Startup Suno」. 2025.11.26. https://www.claimsjournal.com/news/national/2025/11/26/334294.htm
 12. 문화체육관광부. 보도자료 「문체부 2026년 예산 7조 8,555억 원으로 확정」. 2025.12.3. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22139
 13. 헤럴드경제. 「내년 문체부 예산 11.2% 늘어난 7조8555억원…콘텐츠 27% 증액」. 2025.12.3. https://www.heraldk.com/article/2025120314074750642
-14. Bandcamp. "Keeping Bandcamp Human." 2026.1.13. https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/
+14. Bandcamp. 「Keeping Bandcamp Human」. 2026.1.13. https://blog.bandcamp.com/2026/01/13/keeping-bandcamp-human/
 15. 과학기술정보통신부. 「'인공지능기본법' 22일 시행…생성형 AI 결과물 '워터마크' 표시 의무」. 2026.1.21. https://korea.kr/news/policyNewsView.do?newsId=148958380
 16. 문화체육관광부. 보도자료 「올해 19~20세 여러분, '청년 문화예술패스'로 공연과 전시, 영화까지 즐기세요」. 2026.2.9. https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22234
 17. 문화체육관광부. 공연법·국민체육진흥법 암표 관련 개정 정책 안내(국회 본회의 통과 2026.1.29., 공포 2026.2.28.). https://www.mcst.go.kr/site/s_policy/govPolicy/performView.jsp?pSeq=1115
 18. 광주광역시. 자치법규 입법예고(공고 제2026-22호). 2026.6.4. https://opinion.lawmaking.go.kr/gcom/sgLmPp/338651
-19. *TechCrunch*. Mehta, Ivan. "Music streamer Deezer says more than 50% of daily uploads are AI-generated." 2026.7.21. https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/
+19. *TechCrunch*. Mehta, Ivan. 「Music streamer Deezer says more than 50% of daily uploads are AI-generated」. 2026.7.21. https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/
 20. Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 (Digital Omnibus on AI). 서명 2026.7.8., 관보 게재 2026.7.24. https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202601744
-21. IFPI. "IFPI rolls out global principles for the eligibility of recordings developed using AI in official music charts worldwide." 2026.7.30. https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/
+21. IFPI. 「IFPI rolls out global principles for the eligibility of recordings developed using AI in official music charts worldwide」. 2026.7.30. https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/
 22. 전자신문. 「국내 첫 AI 음악 등록 기준 마련…창작자 주도적 기여 관건」. 2026.8.4. https://m.etnews.com/20260804000210
 23. 아시아경제. 「음저협 자체 기준 22일 만에 철회」. 2026.9.7. https://view.asiae.co.kr/article/2026083116360854659
 24. 한국경제. 「인디 밴드 공연하던 '오방가르드', 2개월간 영업정지」. 2026.8.31. https://www.hankyung.com/article/202608314196i
