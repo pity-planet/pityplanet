@@ -615,13 +615,13 @@ date: 2026-12-15
 5. 헤럴드경제. 「청년문화패스 전면 확대·대작 IP 위주 지원…문체부 내년 예산안 9.6조 '역대 최대'」. 2026.9.3. https://www.heraldk.com/article/2026090317205484155
 6. 영화진흥위원회. 『2025년 한국 영화산업 결산』(KOFIC 연구 2026-01, 수정본). 2026. https://kofic.or.kr/kofic/business/board/selectBoardDetail.do?boardNumber=2&boardSeqNumber=71603
 7. 문화체육관광부. 「’25년 연간 종합독서율 학생 94.6%, 성인 38.5%」(2025년 국민 독서실태 조사 결과 보도자료). 2026.3.6. https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22278
-8. Baumol, William J., and William G. Bowen. *Performing Arts: The Economic Dilemma*. Twentieth Century Fund, 1966. (논문판: "On the Performing Arts: The Anatomy of Their Economic Problems." *American Economic Review* 55(1/2), 1965, pp. 495–502.)
+8. Baumol, William J., and William G. Bowen. *Performing Arts: The Economic Dilemma*. Twentieth Century Fund, 1966. (논문판: 「On the Performing Arts: The Anatomy of Their Economic Problems」. *American Economic Review* 55(1/2), 1965, pp. 495–502.)
 9. 임찬묵, 김현희. 「한국 대극장 뮤지컬의 제작비 구조와 변화 분석: 2008년~2017년 10년간 공연된 작품을 중심으로」. 『예술교육연구』 17(2), 2019, 95–111쪽.
 10. 김희석. 「'공연 실황중계' 모델과 비용질병: 영국 국립극단 'NT Live'에 대한 생산성 분석」. 『예술경영연구』 39, 2016, 67–101쪽.
-11. Rosen, Sherwin. "The Economics of Superstars." *American Economic Review* 71(5), 1981, pp. 845–858.
+11. Rosen, Sherwin. 「The Economics of Superstars」. *American Economic Review* 71(5), 1981, pp. 845–858.
 12. Bourdieu, Pierre. *Distinction: A Social Critique of the Judgement of Taste*. Harvard University Press, 1984.
-13. Peterson, Richard A., and Roger M. Kern. "Changing Highbrow Taste: From Snob to Omnivore." *American Sociological Review* 61(5), 1996, pp. 900–907.
-14. Menger, Pierre-Michel. "Artistic Labor Markets and Careers." *Annual Review of Sociology* 25, 1999, pp. 541–574.
+13. Peterson, Richard A., and Roger M. Kern. 「Changing Highbrow Taste: From Snob to Omnivore」. *American Sociological Review* 61(5), 1996, pp. 900–907.
+14. Menger, Pierre-Michel. 「Artistic Labor Markets and Careers」. *Annual Review of Sociology* 25, 1999, pp. 541–574.
 15. Abbing, Hans. *Why Are Artists Poor? The Exceptional Economy of the Arts*. Amsterdam University Press, 2002.
 16. 윤수영·김수경·정인혜·이다운. 『변동가격제가 공연단체 매출에 미친 영향 분석』. 한국문화관광연구원 협력연구 2024-02. 2025. https://www.kcti.re.kr
 17. 뉴시스. 「상반기 연극 티켓판매액 2배 늘었다…공연시장 5년 연속 성장」. 2026.7.31. https://mobile.newsis.com/view/NISX20260731_0003731712
@@ -635,19 +635,19 @@ date: 2026-12-15
 25. 문화체육관광부·예술경영지원센터. 『2025 미술시장조사(2024년 기준)』. 2025. https://www.gokams.or.kr/05_know/data_view.aspx?Idx=1261
 26. 헤럴드경제. 「키아프리즈 선전·경매 회복…미술 시장 반등하나」(한국미술시가감정협회·아트프라이스 결산 보도). 2025.12.30. https://www.heraldk.com/article/2025123015285462556
 27. 머니투데이. 「수십억 작품도 턱턱…키아프리즈 흥행, 커지는 '1조원 시대' 기대감」. 2026.9.7. https://www.mt.co.kr/culture/2026/09/07/2026090714180775495
-28. 서울신문. 「상반기 미술시장 가늠자 '화랑미술제' 5만명 찾아…"시장 회복 기대감 보였다"」. 2026.4.13. https://www.seoul.co.kr/news/life/exhibition/2026/04/13/20260413500243
+28. 서울신문. 「상반기 미술시장 가늠자 '화랑미술제' 5만명 찾아…'시장 회복 기대감 보였다'」. 2026.4.13. https://www.seoul.co.kr/news/life/exhibition/2026/04/13/20260413500243
 29. MTN. 「제16회 광주비엔날레 5일 개막…'72일 대장정' 돌입」. 2026.9.7. https://news.mtn.co.kr/news-detail/2026090710114525610
 30. Art Basel and UBS. *The Art Basel and UBS Global Art Market Report 2026*. Clare McAndrew, Arts Economics, 2026. https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
 31. 아시아경제. 「지난해 1969억원…전년대비 7.4% 줄어」(한국메세나협회 조사 보도). 2026.6.30. https://view.asiae.co.kr/article/2026063012560935656
 32. 문화체육관광부. 「능동적으로 누린 2025년 문화·여가 활동」(2025년 국민문화예술활동조사 결과 보도자료). 2025.12.26. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22169
 33. 경향신문. 대한출판문화협회 2025 출판 통계 보도(72개 출판사). 2026.4.30. https://www.khan.co.kr/article/202604301451001
-34. 아시아경제. "Last Year's Content Industry Revenue Hits 161 Trillion Won... Strong Growth in Music and Comics"(한국콘텐츠진흥원 보고서 보도). 2026.4.30. https://view.asiae.co.kr/en/article/2026043008302523575
+34. 아시아경제. 「Last Year's Content Industry Revenue Hits 161 Trillion Won... Strong Growth in Music and Comics」(한국콘텐츠진흥원 보고서 보도). 2026.4.30. https://view.asiae.co.kr/en/article/2026043008302523575
 35. 문화체육관광부. 「예술인 활동 3년 전보다 소득과 계약체결률 모두 증가」(2024 예술인 실태조사 결과 보도자료). 2025.3.6. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21689
 36. 경향신문. 「소수가 소득 독점하는 연예계 '슈퍼스타경제학' 갈수록 심화」. 2017.10.17.
-37. 아시아경제. "Performing Arts Market Size Reaches 1.5259 Trillion Won in 2024, Up 7.3% from 2023"(2025 공연예술 실태조사 보도). 2025.12.29. https://view.asiae.co.kr/en/article/2025122911094705401
+37. 아시아경제. 「Performing Arts Market Size Reaches 1.5259 Trillion Won in 2024, Up 7.3% from 2023」(2025 공연예술 실태조사 보도). 2025.12.29. https://view.asiae.co.kr/en/article/2025122911094705401
 38. 한국문화관광연구원. 『예술의 가치와 영향 2: 예술기업을 중심으로』. 정책연구 2024-06. 2024. https://doi.org/10.16937/kcti.rep.2024.e16
 39. 미국 주예술기관협의회(NASAA) Pam Breaux. *Testimony on the Arts and Cultural Production Satellite Account*. 2026.8. https://nasaa-arts.org/wp-content/uploads/2026/08/1-FromPrez0826-Testimony-to-Subcommittee.pdf
-40. HM Government(영국 정부). "Government response to the recommendations from the independent review of Arts Council England." Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
+40. HM Government(영국 정부). 「Government response to the recommendations from the independent review of Arts Council England」. Updated 2026.3.26. https://www.gov.uk/government/publications/arts-council-england-an-independent-review-by-baroness-margaret-hodg
 41. 장훈·노영순. 『지역 문화통계체계 구축방안 연구』. 한국문화관광연구원 정책연구 2022-03. 2022. https://www.kcti.re.kr
 
 === en
