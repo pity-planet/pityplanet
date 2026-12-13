@@ -1,0 +1,5718 @@
+[
+ {
+  "id": "pierre-bourdieu",
+  "type": "Person",
+  "ko": "피에르 부르디외",
+  "en": "Pierre Bourdieu",
+  "a": [
+   "피에르 부르디외",
+   "부르디외"
+  ],
+  "ae": [
+   "Pierre Bourdieu",
+   "Bourdieu"
+  ],
+  "match": true,
+  "qid": "Q156268"
+ },
+ {
+  "id": "walter-benjamin",
+  "type": "Person",
+  "ko": "발터 벤야민",
+  "en": "Walter Benjamin",
+  "a": [
+   "발터 벤야민",
+   "벤야민"
+  ],
+  "ae": [
+   "Walter Benjamin",
+   "Benjamin, Walter"
+  ],
+  "match": true,
+  "qid": "Q61078",
+  "tag": true,
+  "ja": "ベンヤミン",
+  "fr": "Benjamin"
+ },
+ {
+  "id": "byung-chul-han",
+  "type": "Person",
+  "ko": "한병철",
+  "en": "Byung-Chul Han",
+  "a": [
+   "한병철"
+  ],
+  "ae": [
+   "Byung-Chul Han"
+  ],
+  "match": true,
+  "qid": "Q495875"
+ },
+ {
+  "id": "gilles-deleuze",
+  "type": "Person",
+  "ko": "질 들뢰즈",
+  "en": "Gilles Deleuze",
+  "a": [
+   "질 들뢰즈",
+   "들뢰즈"
+  ],
+  "ae": [
+   "Gilles Deleuze",
+   "Deleuze"
+  ],
+  "match": true,
+  "qid": "Q184226",
+  "tag": true,
+  "ja": "ドゥルーズ",
+  "fr": "Deleuze"
+ },
+ {
+  "id": "felix-guattari",
+  "type": "Person",
+  "ko": "펠릭스 가타리",
+  "en": "Félix Guattari",
+  "a": [
+   "펠릭스 가타리",
+   "가타리"
+  ],
+  "ae": [
+   "Félix Guattari",
+   "Guattari"
+  ],
+  "match": true,
+  "qid": "Q352465"
+ },
+ {
+  "id": "carl-jung",
+  "type": "Person",
+  "ko": "카를 융",
+  "en": "Carl Gustav Jung",
+  "a": [
+   "카를 융",
+   "융",
+   "칼 구스타프 융",
+   "카를 구스타프 융",
+   "Jung, C. G"
+  ],
+  "ae": [
+   "Carl Gustav Jung",
+   "Jung, C. G",
+   "Carl Jung",
+   "C. G. Jung"
+  ],
+  "match": true,
+  "qid": "Q41532",
+  "tag": true,
+  "ja": "ユング",
+  "fr": "Jung"
+ },
+ {
+  "id": "leon-festinger",
+  "type": "Person",
+  "ko": "레온 페스팅거",
+  "en": "Leon Festinger",
+  "a": [
+   "레온 페스팅거",
+   "페스팅거"
+  ],
+  "ae": [
+   "Leon Festinger",
+   "Festinger"
+  ],
+  "match": true,
+  "qid": "Q315916"
+ },
+ {
+  "id": "herbert-simon",
+  "type": "Person",
+  "ko": "허버트 사이먼",
+  "en": "Herbert A. Simon",
+  "a": [
+   "허버트 사이먼",
+   "사이먼"
+  ],
+  "ae": [
+   "Herbert A. Simon",
+   "Simon, Herbert"
+  ],
+  "match": true,
+  "qid": "Q181529"
+ },
+ {
+  "id": "antoine-hennion",
+  "type": "Person",
+  "ko": "앙투안 에니옹",
+  "en": "Antoine Hennion",
+  "a": [
+   "앙투안 에니옹",
+   "에니옹"
+  ],
+  "ae": [
+   "Antoine Hennion",
+   "Hennion"
+  ],
+  "match": true
+ },
+ {
+  "id": "paul-ricoeur",
+  "type": "Person",
+  "ko": "폴 리쾨르",
+  "en": "Paul Ricœur",
+  "a": [
+   "폴 리쾨르",
+   "리쾨르"
+  ],
+  "ae": [
+   "Paul Ricœur",
+   "Ricœur",
+   "Ricoeur"
+  ],
+  "match": true,
+  "qid": "Q192066"
+ },
+ {
+  "id": "alasdair-macintyre",
+  "type": "Person",
+  "ko": "알래스데어 매킨타이어",
+  "en": "Alasdair MacIntyre",
+  "a": [
+   "알래스데어 매킨타이어",
+   "매킨타이어"
+  ],
+  "ae": [
+   "Alasdair MacIntyre",
+   "MacIntyre"
+  ],
+  "match": true,
+  "qid": "Q310178"
+ },
+ {
+  "id": "galen-strawson",
+  "type": "Person",
+  "ko": "갤런 스트로슨",
+  "en": "Galen Strawson",
+  "a": [
+   "갤런 스트로슨",
+   "스트로슨"
+  ],
+  "ae": [
+   "Galen Strawson",
+   "Strawson"
+  ],
+  "match": true,
+  "qid": "Q1491810"
+ },
+ {
+  "id": "eva-illouz",
+  "type": "Person",
+  "ko": "에바 일루즈",
+  "en": "Eva Illouz",
+  "a": [
+   "에바 일루즈",
+   "일루즈"
+  ],
+  "ae": [
+   "Eva Illouz",
+   "Illouz"
+  ],
+  "match": true,
+  "qid": "Q48868"
+ },
+ {
+  "id": "danah-boyd",
+  "type": "Person",
+  "ko": "다나 보이드",
+  "en": "danah boyd",
+  "a": [
+   "다나 보이드",
+   "보이드"
+  ],
+  "ae": [
+   "danah boyd",
+   "boyd"
+  ],
+  "match": true,
+  "qid": "Q5214897"
+ },
+ {
+  "id": "immanuel-kant",
+  "type": "Person",
+  "ko": "이마누엘 칸트",
+  "en": "Immanuel Kant",
+  "a": [
+   "이마누엘 칸트",
+   "칸트"
+  ],
+  "ae": [
+   "Immanuel Kant",
+   "Kant"
+  ],
+  "match": true,
+  "qid": "Q9312",
+  "tag": true,
+  "ja": "カント",
+  "fr": "Kant"
+ },
+ {
+  "id": "jacques-derrida",
+  "type": "Person",
+  "ko": "자크 데리다",
+  "en": "Jacques Derrida",
+  "a": [
+   "자크 데리다",
+   "데리다"
+  ],
+  "ae": [
+   "Jacques Derrida",
+   "Derrida"
+  ],
+  "match": true,
+  "qid": "Q130631",
+  "tag": true,
+  "ja": "デリダ",
+  "fr": "Derrida"
+ },
+ {
+  "id": "rabindranath-tagore",
+  "type": "Person",
+  "ko": "라빈드라나트 타고르",
+  "en": "Rabindranath Tagore",
+  "a": [
+   "라빈드라나트 타고르",
+   "타고르"
+  ],
+  "ae": [
+   "Rabindranath Tagore",
+   "Tagore"
+  ],
+  "match": true,
+  "qid": "Q7241",
+  "tag": true,
+  "ja": "タゴール",
+  "fr": "Tagore"
+ },
+ {
+  "id": "shunji-iwai",
+  "type": "Person",
+  "ko": "이와이 슌지",
+  "en": "Shunji Iwai",
+  "a": [
+   "이와이 슌지"
+  ],
+  "ae": [
+   "Shunji Iwai",
+   "Iwai"
+  ],
+  "match": true,
+  "qid": "Q1323347",
+  "tag": true,
+  "ja": "岩井俊二",
+  "fr": "Shunji Iwai"
+ },
+ {
+  "id": "olivier-assayas",
+  "type": "Person",
+  "ko": "올리비에 아사야스",
+  "en": "Olivier Assayas",
+  "a": [
+   "올리비에 아사야스",
+   "아사야스"
+  ],
+  "ae": [
+   "Olivier Assayas",
+   "Assayas"
+  ],
+  "match": true,
+  "qid": "Q550717",
+  "tag": true,
+  "ja": "オリヴィエ・アサイヤス",
+  "fr": "Olivier Assayas"
+ },
+ {
+  "id": "jony-ive",
+  "type": "Person",
+  "ko": "조너선 아이브",
+  "en": "Jony Ive",
+  "a": [
+   "조너선 아이브",
+   "조니 아이브"
+  ],
+  "ae": [
+   "Jony Ive",
+   "Ive"
+  ],
+  "match": true,
+  "qid": "Q164750",
+  "tag": true,
+  "ja": "ジョナサン・アイブ",
+  "fr": "Jony Ive"
+ },
+ {
+  "id": "dieter-rams",
+  "type": "Person",
+  "ko": "디터 람스",
+  "en": "Dieter Rams",
+  "a": [
+   "디터 람스",
+   "람스"
+  ],
+  "ae": [
+   "Dieter Rams",
+   "Rams"
+  ],
+  "match": true,
+  "qid": "Q76427",
+  "tag": true,
+  "ja": "ディーター・ラムス",
+  "fr": "Dieter Rams"
+ },
+ {
+  "id": "steve-jobs",
+  "type": "Person",
+  "ko": "스티브 잡스",
+  "en": "Steve Jobs",
+  "a": [
+   "스티브 잡스",
+   "잡스"
+  ],
+  "ae": [
+   "Steve Jobs",
+   "Jobs"
+  ],
+  "match": true,
+  "qid": "Q19837"
+ },
+ {
+  "id": "kim-min-ki",
+  "type": "Person",
+  "ko": "김민기",
+  "en": "Kim Min-ki",
+  "a": [
+   "김민기"
+  ],
+  "ae": [
+   "Kim Min-ki"
+  ],
+  "match": true,
+  "qid": "Q6409173",
+  "tag": true,
+  "ja": "キム・ミンギ",
+  "fr": "Kim Min-ki"
+ },
+ {
+  "id": "lee-jae-myung",
+  "type": "Person",
+  "ko": "이재명",
+  "en": "Lee Jae-myung",
+  "a": [
+   "이재명"
+  ],
+  "ae": [
+   "Lee Jae-myung"
+  ],
+  "match": true,
+  "qid": "Q12612463"
+ },
+ {
+  "id": "walter-mischel",
+  "type": "Person",
+  "ko": "월터 미셸",
+  "en": "Walter Mischel",
+  "a": [
+   "월터 미셸",
+   "미셸"
+  ],
+  "ae": [
+   "Walter Mischel",
+   "Mischel"
+  ],
+  "match": true,
+  "qid": "Q215978"
+ },
+ {
+  "id": "robert-zajonc",
+  "type": "Person",
+  "ko": "로버트 자이언스",
+  "en": "Robert B. Zajonc",
+  "a": [
+   "로버트 자이언스",
+   "자이언스",
+   "자이온스"
+  ],
+  "ae": [
+   "Robert B. Zajonc",
+   "Zajonc"
+  ],
+  "match": true,
+  "qid": "Q914495"
+ },
+ {
+  "id": "sheena-iyengar",
+  "type": "Person",
+  "ko": "쉬나 아이엔가",
+  "en": "Sheena S. Iyengar",
+  "a": [
+   "쉬나 아이엔가",
+   "아이엔가"
+  ],
+  "ae": [
+   "Sheena S. Iyengar",
+   "Iyengar"
+  ],
+  "match": true,
+  "qid": "Q29752"
+ },
+ {
+  "id": "richard-peterson",
+  "type": "Person",
+  "ko": "리처드 피터슨",
+  "en": "Richard A. Peterson",
+  "a": [
+   "리처드 피터슨",
+   "피터슨"
+  ],
+  "ae": [
+   "Richard A. Peterson",
+   "Peterson"
+  ],
+  "match": true
+ },
+ {
+  "id": "matthew-salganik",
+  "type": "Person",
+  "ko": "매슈 살가닉",
+  "en": "Matthew J. Salganik",
+  "a": [
+   "매슈 살가닉",
+   "살가닉"
+  ],
+  "ae": [
+   "Matthew J. Salganik",
+   "Salganik"
+  ],
+  "match": true,
+  "qid": "Q56273186"
+ },
+ {
+  "id": "duncan-watts",
+  "type": "Person",
+  "ko": "던컨 와츠",
+  "en": "Duncan J. Watts",
+  "a": [
+   "던컨 와츠",
+   "와츠"
+  ],
+  "ae": [
+   "Duncan J. Watts",
+   "Watts"
+  ],
+  "match": true,
+  "qid": "Q1265475"
+ },
+ {
+  "id": "anthony-giddens",
+  "type": "Person",
+  "ko": "앤서니 기든스",
+  "en": "Anthony Giddens",
+  "a": [
+   "앤서니 기든스",
+   "기든스"
+  ],
+  "ae": [
+   "Anthony Giddens",
+   "Giddens"
+  ],
+  "match": true,
+  "qid": "Q220008"
+ },
+ {
+  "id": "ulrich-beck",
+  "type": "Person",
+  "ko": "울리히 벡",
+  "en": "Ulrich Beck",
+  "a": [
+   "울리히 벡"
+  ],
+  "ae": [
+   "Ulrich Beck",
+   "Beck"
+  ],
+  "match": true,
+  "qid": "Q76844"
+ },
+ {
+  "id": "michael-young",
+  "type": "Person",
+  "ko": "마이클 영",
+  "en": "Michael Young",
+  "a": [
+   "마이클 영"
+  ],
+  "ae": [
+   "Michael Young"
+  ],
+  "match": true
+ },
+ {
+  "id": "michael-sandel",
+  "type": "Person",
+  "ko": "마이클 샌델",
+  "en": "Michael J. Sandel",
+  "a": [
+   "마이클 샌델",
+   "샌델"
+  ],
+  "ae": [
+   "Michael J. Sandel",
+   "Sandel"
+  ],
+  "match": true,
+  "qid": "Q381044"
+ },
+ {
+  "id": "jean-baudrillard",
+  "type": "Person",
+  "ko": "장 보드리야르",
+  "en": "Jean Baudrillard",
+  "a": [
+   "장 보드리야르",
+   "보드리야르"
+  ],
+  "ae": [
+   "Jean Baudrillard",
+   "Baudrillard"
+  ],
+  "match": true,
+  "qid": "Q182847"
+ },
+ {
+  "id": "roland-barthes",
+  "type": "Person",
+  "ko": "롤랑 바르트",
+  "en": "Roland Barthes",
+  "a": [
+   "롤랑 바르트",
+   "바르트"
+  ],
+  "ae": [
+   "Roland Barthes",
+   "Barthes"
+  ],
+  "match": true,
+  "qid": "Q179109"
+ },
+ {
+  "id": "michel-foucault",
+  "type": "Person",
+  "ko": "미셸 푸코",
+  "en": "Michel Foucault",
+  "a": [
+   "미셸 푸코",
+   "푸코"
+  ],
+  "ae": [
+   "Michel Foucault",
+   "Foucault"
+  ],
+  "match": true,
+  "qid": "Q44272"
+ },
+ {
+  "id": "sigmund-freud",
+  "type": "Person",
+  "ko": "지그문트 프로이트",
+  "en": "Sigmund Freud",
+  "a": [
+   "지그문트 프로이트",
+   "프로이트"
+  ],
+  "ae": [
+   "Sigmund Freud",
+   "Freud"
+  ],
+  "match": true,
+  "qid": "Q9215"
+ },
+ {
+  "id": "viktor-frankl",
+  "type": "Person",
+  "ko": "빅터 프랭클",
+  "en": "Viktor Frankl",
+  "a": [
+   "빅터 프랭클",
+   "프랭클"
+  ],
+  "ae": [
+   "Viktor Frankl",
+   "Frankl"
+  ],
+  "match": true,
+  "qid": "Q154723"
+ },
+ {
+  "id": "mihaly-csikszentmihalyi",
+  "type": "Person",
+  "ko": "미하이 칙센트미하이",
+  "en": "Mihaly Csikszentmihalyi",
+  "a": [
+   "미하이 칙센트미하이",
+   "칙센트미하이"
+  ],
+  "ae": [
+   "Mihaly Csikszentmihalyi",
+   "Csikszentmihalyi"
+  ],
+  "match": true,
+  "qid": "Q316147"
+ },
+ {
+  "id": "sherry-turkle",
+  "type": "Person",
+  "ko": "셰리 터클",
+  "en": "Sherry Turkle",
+  "a": [
+   "셰리 터클",
+   "터클"
+  ],
+  "ae": [
+   "Sherry Turkle",
+   "Turkle"
+  ],
+  "match": true,
+  "qid": "Q52919"
+ },
+ {
+  "id": "jean-twenge",
+  "type": "Person",
+  "ko": "진 트웬지",
+  "en": "Jean M. Twenge",
+  "a": [
+   "진 트웬지",
+   "트웬지"
+  ],
+  "ae": [
+   "Jean M. Twenge",
+   "Twenge"
+  ],
+  "match": true,
+  "qid": "Q32979574"
+ },
+ {
+  "id": "brian-eno",
+  "type": "Person",
+  "ko": "브라이언 이노",
+  "en": "Brian Eno",
+  "a": [
+   "브라이언 이노",
+   "이노"
+  ],
+  "ae": [
+   "Brian Eno",
+   "Eno"
+  ],
+  "match": true,
+  "qid": "Q569003"
+ },
+ {
+  "id": "bong-joon-ho",
+  "type": "Person",
+  "ko": "봉준호",
+  "en": "Bong Joon-ho",
+  "a": [
+   "봉준호"
+  ],
+  "ae": [
+   "Bong Joon-ho"
+  ],
+  "match": true,
+  "qid": "Q495980"
+ },
+ {
+  "id": "han-kang",
+  "type": "Person",
+  "ko": "한강",
+  "en": "Han Kang",
+  "a": [
+   "한강"
+  ],
+  "ae": [
+   "Han Kang"
+  ],
+  "match": true
+ },
+ {
+  "id": "bts",
+  "type": "Person",
+  "ko": "방탄소년단",
+  "en": "BTS",
+  "a": [
+   "방탄소년단",
+   "BTS"
+  ],
+  "ae": [
+   "BTS"
+  ],
+  "match": true,
+  "qid": "Q13580495"
+ },
+ {
+  "id": "keigo-oyamada",
+  "type": "Person",
+  "ko": "오야마다 게이고",
+  "en": "Keigo Oyamada",
+  "a": [
+   "오야마다 게이고",
+   "코넬리어스"
+  ],
+  "ae": [
+   "Keigo Oyamada",
+   "Cornelius",
+   "Oyamada"
+  ],
+  "match": true,
+  "qid": "Q778539"
+ },
+ {
+  "id": "kenji-ozawa",
+  "type": "Person",
+  "ko": "오자와 겐지",
+  "en": "Kenji Ozawa",
+  "a": [
+   "오자와 겐지"
+  ],
+  "ae": [
+   "Kenji Ozawa",
+   "Ozawa"
+  ],
+  "match": true,
+  "qid": "Q5370082"
+ },
+ {
+  "id": "spotify",
+  "type": "Organization",
+  "ko": "스포티파이",
+  "en": "Spotify",
+  "a": [
+   "스포티파이"
+  ],
+  "ae": [
+   "Spotify"
+  ],
+  "match": true,
+  "qid": "Q689141"
+ },
+ {
+  "id": "deezer",
+  "type": "Organization",
+  "ko": "디저",
+  "en": "Deezer",
+  "a": [
+   "디저"
+  ],
+  "ae": [
+   "Deezer"
+  ],
+  "match": true,
+  "qid": "Q602243",
+  "tag": true,
+  "ja": "ディーザー",
+  "fr": "Deezer"
+ },
+ {
+  "id": "apple",
+  "type": "Organization",
+  "ko": "애플",
+  "en": "Apple",
+  "a": [
+   "애플"
+  ],
+  "ae": [
+   "Apple"
+  ],
+  "match": true,
+  "qid": "Q312",
+  "tag": true,
+  "ja": "アップル",
+  "fr": "Apple"
+ },
+ {
+  "id": "youtube",
+  "type": "Organization",
+  "ko": "유튜브",
+  "en": "YouTube",
+  "a": [
+   "유튜브"
+  ],
+  "ae": [
+   "YouTube"
+  ],
+  "match": true,
+  "qid": "Q866"
+ },
+ {
+  "id": "instagram",
+  "type": "Organization",
+  "ko": "인스타그램",
+  "en": "Instagram",
+  "a": [
+   "인스타그램"
+  ],
+  "ae": [
+   "Instagram"
+  ],
+  "match": true,
+  "qid": "Q209330"
+ },
+ {
+  "id": "facebook",
+  "type": "Organization",
+  "ko": "페이스북",
+  "en": "Facebook",
+  "a": [
+   "페이스북"
+  ],
+  "ae": [
+   "Facebook"
+  ],
+  "match": true,
+  "qid": "Q355"
+ },
+ {
+  "id": "twitter",
+  "type": "Organization",
+  "ko": "트위터",
+  "en": "Twitter",
+  "a": [
+   "트위터"
+  ],
+  "ae": [
+   "Twitter"
+  ],
+  "match": true,
+  "qid": "Q918"
+ },
+ {
+  "id": "naver",
+  "type": "Organization",
+  "ko": "네이버",
+  "en": "Naver",
+  "a": [
+   "네이버"
+  ],
+  "ae": [
+   "Naver"
+  ],
+  "match": true,
+  "qid": "Q485639"
+ },
+ {
+  "id": "kakao",
+  "type": "Organization",
+  "ko": "카카오",
+  "en": "Kakao",
+  "a": [
+   "카카오"
+  ],
+  "ae": [
+   "Kakao"
+  ],
+  "match": true,
+  "qid": "Q17684312"
+ },
+ {
+  "id": "melon",
+  "type": "Organization",
+  "ko": "멜론",
+  "en": "Melon",
+  "a": [
+   "멜론"
+  ],
+  "ae": [
+   "Melon"
+  ],
+  "match": true
+ },
+ {
+  "id": "bandcamp",
+  "type": "Organization",
+  "ko": "밴드캠프",
+  "en": "Bandcamp",
+  "a": [
+   "밴드캠프"
+  ],
+  "ae": [
+   "Bandcamp"
+  ],
+  "match": true,
+  "qid": "Q545966"
+ },
+ {
+  "id": "weverse",
+  "type": "Organization",
+  "ko": "위버스",
+  "en": "Weverse",
+  "a": [
+   "위버스"
+  ],
+  "ae": [
+   "Weverse"
+  ],
+  "match": true,
+  "qid": "Q91219994",
+  "tag": true,
+  "ja": "Weverse",
+  "fr": "Weverse"
+ },
+ {
+  "id": "cyworld",
+  "type": "Organization",
+  "ko": "싸이월드",
+  "en": "Cyworld",
+  "a": [
+   "싸이월드"
+  ],
+  "ae": [
+   "Cyworld"
+  ],
+  "match": true,
+  "qid": "Q29760",
+  "tag": true,
+  "ja": "サイワールド",
+  "fr": "Cyworld"
+ },
+ {
+  "id": "discord",
+  "type": "Organization",
+  "ko": "디스코드",
+  "en": "Discord",
+  "a": [
+   "디스코드"
+  ],
+  "ae": [
+   "Discord"
+  ],
+  "match": true,
+  "qid": "Q22907849",
+  "tag": true,
+  "ja": "Discord",
+  "fr": "Discord"
+ },
+ {
+  "id": "openai",
+  "type": "Organization",
+  "ko": "오픈AI",
+  "en": "OpenAI",
+  "a": [
+   "오픈AI",
+   "오픈에이아이"
+  ],
+  "ae": [
+   "OpenAI"
+  ],
+  "match": true,
+  "qid": "Q21708200"
+ },
+ {
+  "id": "chatgpt",
+  "type": "Organization",
+  "ko": "챗GPT",
+  "en": "ChatGPT",
+  "a": [
+   "챗GPT",
+   "ChatGPT"
+  ],
+  "ae": [
+   "ChatGPT"
+  ],
+  "match": true,
+  "qid": "Q115564437"
+ },
+ {
+  "id": "google",
+  "type": "Organization",
+  "ko": "구글",
+  "en": "Google",
+  "a": [
+   "구글"
+  ],
+  "ae": [
+   "Google"
+  ],
+  "match": true,
+  "qid": "Q95"
+ },
+ {
+  "id": "tiktok",
+  "type": "Organization",
+  "ko": "틱톡",
+  "en": "TikTok",
+  "a": [
+   "틱톡"
+  ],
+  "ae": [
+   "TikTok"
+  ],
+  "match": true,
+  "qid": "Q48938223"
+ },
+ {
+  "id": "netflix",
+  "type": "Organization",
+  "ko": "넷플릭스",
+  "en": "Netflix",
+  "a": [
+   "넷플릭스"
+  ],
+  "ae": [
+   "Netflix"
+  ],
+  "match": true,
+  "qid": "Q907311"
+ },
+ {
+  "id": "suno",
+  "type": "Organization",
+  "ko": "수노",
+  "en": "Suno",
+  "a": [
+   "수노"
+  ],
+  "ae": [
+   "Suno"
+  ],
+  "match": true,
+  "qid": "Q124313865"
+ },
+ {
+  "id": "tumblr",
+  "type": "Organization",
+  "ko": "텀블러",
+  "en": "Tumblr",
+  "a": [
+   "텀블러"
+  ],
+  "ae": [
+   "Tumblr"
+  ],
+  "match": true,
+  "qid": "Q384060"
+ },
+ {
+  "id": "geocities",
+  "type": "Organization",
+  "ko": "지오시티스",
+  "en": "GeoCities",
+  "a": [
+   "지오시티스"
+  ],
+  "ae": [
+   "GeoCities"
+  ],
+  "match": true,
+  "qid": "Q968598"
+ },
+ {
+  "id": "internet-archive",
+  "type": "Organization",
+  "ko": "인터넷 아카이브",
+  "en": "Internet Archive",
+  "a": [
+   "인터넷 아카이브"
+  ],
+  "ae": [
+   "Internet Archive"
+  ],
+  "match": true,
+  "qid": "Q461",
+  "tag": true,
+  "ja": "インターネットアーカイブ",
+  "fr": "Internet Archive"
+ },
+ {
+  "id": "pew-research-center",
+  "type": "Organization",
+  "ko": "퓨리서치센터",
+  "en": "Pew Research Center",
+  "a": [
+   "퓨리서치센터",
+   "퓨리서치"
+  ],
+  "ae": [
+   "Pew Research Center"
+  ],
+  "match": true,
+  "qid": "Q1635722"
+ },
+ {
+  "id": "embrain",
+  "type": "Organization",
+  "ko": "엠브레인",
+  "en": "Embrain",
+  "a": [
+   "엠브레인"
+  ],
+  "ae": [
+   "Embrain"
+  ],
+  "match": true,
+  "qid": "Q12606814"
+ },
+ {
+  "id": "onstage",
+  "type": "Organization",
+  "ko": "온스테이지",
+  "en": "Onstage",
+  "a": [
+   "온스테이지"
+  ],
+  "ae": [
+   "Onstage"
+  ],
+  "match": true,
+  "tag": true,
+  "ja": "オンステージ",
+  "fr": "Onstage"
+ },
+ {
+  "id": "mcst",
+  "type": "Organization",
+  "ko": "문화체육관광부",
+  "en": "Ministry of Culture, Sports and Tourism",
+  "a": [
+   "문화체육관광부"
+  ],
+  "ae": [
+   "Ministry of Culture, Sports and Tourism"
+  ],
+  "match": true,
+  "qid": "Q488744"
+ },
+ {
+  "id": "kocca",
+  "type": "Organization",
+  "ko": "한국콘텐츠진흥원",
+  "en": "Korea Creative Content Agency",
+  "a": [
+   "한국콘텐츠진흥원"
+  ],
+  "ae": [
+   "Korea Creative Content Agency"
+  ],
+  "match": true,
+  "qid": "Q11664005"
+ },
+ {
+  "id": "kcti",
+  "type": "Organization",
+  "ko": "한국문화관광연구원",
+  "en": "Korea Culture and Tourism Institute",
+  "a": [
+   "한국문화관광연구원"
+  ],
+  "ae": [
+   "Korea Culture and Tourism Institute"
+  ],
+  "match": true,
+  "qid": "Q12623085"
+ },
+ {
+  "id": "kams",
+  "type": "Organization",
+  "ko": "예술경영지원센터",
+  "en": "Korea Arts Management Service",
+  "a": [
+   "예술경영지원센터"
+  ],
+  "ae": [
+   "Korea Arts Management Service"
+  ],
+  "match": true,
+  "qid": "Q12607644"
+ },
+ {
+  "id": "arko",
+  "type": "Organization",
+  "ko": "한국문화예술위원회",
+  "en": "Arts Council Korea",
+  "a": [
+   "한국문화예술위원회",
+   "문화예술위원회"
+  ],
+  "ae": [
+   "Arts Council Korea"
+  ],
+  "match": true,
+  "qid": "Q16192401"
+ },
+ {
+  "id": "nabo",
+  "type": "Organization",
+  "ko": "국회예산정책처",
+  "en": "National Assembly Budget Office",
+  "a": [
+   "국회예산정책처"
+  ],
+  "ae": [
+   "National Assembly Budget Office"
+  ],
+  "match": true,
+  "qid": "Q6431880"
+ },
+ {
+  "id": "national-assembly",
+  "type": "Organization",
+  "ko": "국회",
+  "en": "National Assembly of Korea",
+  "a": [
+   "국회"
+  ],
+  "ae": [
+   "National Assembly of Korea",
+   "National Assembly"
+  ],
+  "match": true,
+  "qid": "Q494162"
+ },
+ {
+  "id": "kofic",
+  "type": "Organization",
+  "ko": "영화진흥위원회",
+  "en": "Korean Film Council",
+  "a": [
+   "영화진흥위원회"
+  ],
+  "ae": [
+   "Korean Film Council"
+  ],
+  "match": true,
+  "qid": "Q16180220"
+ },
+ {
+  "id": "nlk",
+  "type": "Organization",
+  "ko": "국립중앙도서관",
+  "en": "National Library of Korea",
+  "a": [
+   "국립중앙도서관"
+  ],
+  "ae": [
+   "National Library of Korea"
+  ],
+  "match": true,
+  "qid": "Q495005",
+  "tag": true,
+  "ja": "国立中央図書館",
+  "fr": "Bibliothèque nationale de Corée"
+ },
+ {
+  "id": "statistics-korea",
+  "type": "Organization",
+  "ko": "통계청",
+  "en": "Statistics Korea",
+  "a": [
+   "통계청"
+  ],
+  "ae": [
+   "Statistics Korea"
+  ],
+  "match": true,
+  "qid": "Q11233101"
+ },
+ {
+  "id": "ministry-science-ict",
+  "type": "Organization",
+  "ko": "과학기술정보통신부",
+  "en": "Ministry of Science and ICT",
+  "a": [
+   "과학기술정보통신부"
+  ],
+  "ae": [
+   "Ministry of Science and ICT"
+  ],
+  "match": true,
+  "qid": "Q33366149"
+ },
+ {
+  "id": "gwangju",
+  "type": "Place",
+  "ko": "광주",
+  "en": "Gwangju",
+  "a": [
+   "광주",
+   "광주광역시"
+  ],
+  "ae": [
+   "Gwangju"
+  ],
+  "match": true,
+  "qid": "Q41283",
+  "ja": "光州",
+  "fr": "Gwangju"
+ },
+ {
+  "id": "jeonnam",
+  "type": "Place",
+  "ko": "전남",
+  "en": "Jeollanam-do",
+  "a": [
+   "전남",
+   "전라남도",
+   "전남도"
+  ],
+  "ae": [
+   "Jeollanam-do",
+   "Jeonnam"
+  ],
+  "match": true,
+  "qid": "Q41161"
+ },
+ {
+  "id": "seoul",
+  "type": "Place",
+  "ko": "서울",
+  "en": "Seoul",
+  "a": [
+   "서울"
+  ],
+  "ae": [
+   "Seoul"
+  ],
+  "match": true,
+  "qid": "Q8684"
+ },
+ {
+  "id": "busan",
+  "type": "Place",
+  "ko": "부산",
+  "en": "Busan",
+  "a": [
+   "부산"
+  ],
+  "ae": [
+   "Busan"
+  ],
+  "match": true,
+  "qid": "Q16520"
+ },
+ {
+  "id": "daegu",
+  "type": "Place",
+  "ko": "대구",
+  "en": "Daegu",
+  "a": [
+   "대구"
+  ],
+  "ae": [
+   "Daegu"
+  ],
+  "match": true,
+  "qid": "Q20927"
+ },
+ {
+  "id": "incheon",
+  "type": "Place",
+  "ko": "인천",
+  "en": "Incheon",
+  "a": [
+   "인천"
+  ],
+  "ae": [
+   "Incheon"
+  ],
+  "match": true,
+  "qid": "Q20934"
+ },
+ {
+  "id": "hongdae",
+  "type": "Place",
+  "ko": "홍대",
+  "en": "Hongdae",
+  "a": [
+   "홍대",
+   "홍대 앞"
+  ],
+  "ae": [
+   "Hongdae"
+  ],
+  "match": true
+ },
+ {
+  "id": "newcastle",
+  "type": "Place",
+  "ko": "뉴캐슬",
+  "en": "Newcastle upon Tyne",
+  "a": [
+   "뉴캐슬"
+  ],
+  "ae": [
+   "Newcastle upon Tyne",
+   "Newcastle"
+  ],
+  "match": true,
+  "qid": "Q1425428",
+  "tag": true,
+  "ja": "ニューカッスル",
+  "fr": "Newcastle"
+ },
+ {
+  "id": "tokyo",
+  "type": "Place",
+  "ko": "도쿄",
+  "en": "Tokyo",
+  "a": [
+   "도쿄"
+  ],
+  "ae": [
+   "Tokyo"
+  ],
+  "match": true,
+  "qid": "Q1490"
+ },
+ {
+  "id": "shibuya",
+  "type": "Place",
+  "ko": "시부야",
+  "en": "Shibuya",
+  "a": [
+   "시부야"
+  ],
+  "ae": [
+   "Shibuya"
+  ],
+  "match": true,
+  "qid": "Q193638"
+ },
+ {
+  "id": "london",
+  "type": "Place",
+  "ko": "런던",
+  "en": "London",
+  "a": [
+   "런던"
+  ],
+  "ae": [
+   "London"
+  ],
+  "match": true,
+  "qid": "Q84"
+ },
+ {
+  "id": "paris",
+  "type": "Place",
+  "ko": "파리",
+  "en": "Paris",
+  "a": [
+   "파리"
+  ],
+  "ae": [
+   "Paris"
+  ],
+  "match": true,
+  "qid": "Q90"
+ },
+ {
+  "id": "new-york",
+  "type": "Place",
+  "ko": "뉴욕",
+  "en": "New York City",
+  "a": [
+   "뉴욕"
+  ],
+  "ae": [
+   "New York City",
+   "New York"
+  ],
+  "match": true,
+  "qid": "Q60"
+ },
+ {
+  "id": "santiniketan",
+  "type": "Place",
+  "ko": "산티니케탄",
+  "en": "Santiniketan",
+  "a": [
+   "산티니케탄"
+  ],
+  "ae": [
+   "Santiniketan"
+  ],
+  "match": true,
+  "qid": "Q1026431",
+  "tag": true,
+  "ja": "シャンティニケタン",
+  "fr": "Santiniketan"
+ },
+ {
+  "id": "mudeungsan",
+  "type": "Place",
+  "ko": "무등산",
+  "en": "Mudeungsan",
+  "a": [
+   "무등산"
+  ],
+  "ae": [
+   "Mudeungsan",
+   "Mudeung"
+  ],
+  "match": true,
+  "qid": "Q6931712"
+ },
+ {
+  "id": "jeonju",
+  "type": "Place",
+  "ko": "전주",
+  "en": "Jeonju",
+  "a": [
+   "전주"
+  ],
+  "ae": [
+   "Jeonju"
+  ],
+  "match": true,
+  "qid": "Q42140"
+ },
+ {
+  "id": "daejeon",
+  "type": "Place",
+  "ko": "대전",
+  "en": "Daejeon",
+  "a": [
+   "대전"
+  ],
+  "ae": [
+   "Daejeon"
+  ],
+  "match": true,
+  "qid": "Q20921"
+ },
+ {
+  "id": "gwangju-uprising",
+  "type": "Event",
+  "ko": "5·18 광주민주화운동",
+  "en": "Gwangju Uprising",
+  "a": [
+   "5·18 광주민주화운동",
+   "5·18",
+   "5.18",
+   "오일팔"
+  ],
+  "ae": [
+   "Gwangju Uprising",
+   "May 18"
+  ],
+  "match": true,
+  "qid": "Q174990"
+ },
+ {
+  "id": "covid-19",
+  "type": "Event",
+  "ko": "코로나19",
+  "en": "COVID-19 pandemic",
+  "a": [
+   "코로나19",
+   "코로나 19",
+   "코로나"
+  ],
+  "ae": [
+   "COVID-19 pandemic",
+   "COVID-19",
+   "Covid-19"
+  ],
+  "match": true,
+  "qid": "Q81068910"
+ },
+ {
+  "id": "culture-blacklist",
+  "type": "Event",
+  "ko": "문화예술계 블랙리스트 사건",
+  "en": "Korean cultural blacklist scandal",
+  "a": [
+   "문화예술계 블랙리스트 사건",
+   "블랙리스트"
+  ],
+  "ae": [
+   "Korean cultural blacklist scandal",
+   "blacklist"
+  ],
+  "match": true,
+  "qid": "Q28698484",
+  "tag": true,
+  "ja": "ブラックリスト",
+  "fr": "liste noire"
+ },
+ {
+  "id": "content-industry-promotion-act",
+  "type": "Law",
+  "ko": "콘텐츠산업 진흥법",
+  "en": "Content Industry Promotion Act",
+  "a": [
+   "콘텐츠산업 진흥법",
+   "콘텐츠산업진흥법"
+  ],
+  "ae": [
+   "Content Industry Promotion Act"
+  ],
+  "match": true
+ },
+ {
+  "id": "performance-act",
+  "type": "Law",
+  "ko": "공연법",
+  "en": "Performance Act",
+  "a": [
+   "공연법"
+  ],
+  "ae": [
+   "Performance Act"
+  ],
+  "match": true
+ },
+ {
+  "id": "ai-framework-act",
+  "type": "Law",
+  "ko": "인공지능기본법",
+  "en": "AI Framework Act",
+  "a": [
+   "인공지능기본법",
+   "인공지능 기본법"
+  ],
+  "ae": [
+   "AI Framework Act"
+  ],
+  "match": true,
+  "tag": true,
+  "ja": "AI基本法",
+  "fr": "loi-cadre sur l'IA"
+ },
+ {
+  "id": "copyright-act",
+  "type": "Law",
+  "ko": "저작권법",
+  "en": "Copyright Act",
+  "a": [
+   "저작권법"
+  ],
+  "ae": [
+   "Copyright Act"
+  ],
+  "match": true
+ },
+ {
+  "id": "culture-framework-act",
+  "type": "Law",
+  "ko": "문화기본법",
+  "en": "Framework Act on Culture",
+  "a": [
+   "문화기본법"
+  ],
+  "ae": [
+   "Framework Act on Culture"
+  ],
+  "match": true
+ },
+ {
+  "id": "artists-welfare-act",
+  "type": "Law",
+  "ko": "예술인복지법",
+  "en": "Artists Welfare Act",
+  "a": [
+   "예술인복지법"
+  ],
+  "ae": [
+   "Artists Welfare Act"
+  ],
+  "match": true
+ },
+ {
+  "id": "all-about-lily-chou-chou",
+  "type": "Work",
+  "ko": "릴리 슈슈의 모든 것",
+  "en": "All About Lily Chou-Chou",
+  "a": [
+   "릴리 슈슈의 모든 것"
+  ],
+  "ae": [
+   "All About Lily Chou-Chou"
+  ],
+  "match": true,
+  "qid": "Q1329381",
+  "tag": true,
+  "ja": "リリイ・シュシュのすべて",
+  "fr": "Tout sur Lily Chou-Chou"
+ },
+ {
+  "id": "personal-shopper",
+  "type": "Work",
+  "ko": "퍼스널 쇼퍼",
+  "en": "Personal Shopper",
+  "a": [
+   "퍼스널 쇼퍼"
+  ],
+  "ae": [
+   "Personal Shopper"
+  ],
+  "match": true,
+  "qid": "Q23823461",
+  "tag": true,
+  "ja": "パーソナル・ショッパー",
+  "fr": "Personal Shopper"
+ },
+ {
+  "id": "distinction",
+  "type": "Work",
+  "ko": "구별짓기",
+  "en": "Distinction: A Social Critique of the Judgement of Taste",
+  "a": [
+   "구별짓기"
+  ],
+  "ae": [
+   "Distinction: A Social Critique of the Judgement of Taste",
+   "Distinction"
+  ],
+  "match": true,
+  "qid": "Q846730",
+  "tag": true,
+  "ja": "卓越化",
+  "fr": "distinction"
+ },
+ {
+  "id": "after-virtue",
+  "type": "Work",
+  "ko": "덕의 상실",
+  "en": "After Virtue",
+  "a": [
+   "덕의 상실"
+  ],
+  "ae": [
+   "After Virtue"
+  ],
+  "match": true,
+  "qid": "Q4690583"
+ },
+ {
+  "id": "spotify-wrapped",
+  "type": "Work",
+  "ko": "스포티파이 랩트",
+  "en": "Spotify Wrapped",
+  "a": [
+   "스포티파이 랩트",
+   "랩트",
+   "Wrapped"
+  ],
+  "ae": [
+   "Spotify Wrapped",
+   "Wrapped"
+  ],
+  "match": true,
+  "qid": "Q109591569"
+ },
+ {
+  "id": "mbti-instrument",
+  "type": "Work",
+  "ko": "MBTI 검사",
+  "en": "Myers–Briggs Type Indicator",
+  "a": [
+   "MBTI 검사",
+   "MBTI"
+  ],
+  "ae": [
+   "Myers–Briggs Type Indicator",
+   "MBTI"
+  ],
+  "match": true,
+  "qid": "Q897939",
+  "tag": true,
+  "ja": "MBTI",
+  "fr": "MBTI"
+ },
+ {
+  "id": "gitanjali",
+  "type": "Work",
+  "ko": "기탄잘리",
+  "en": "Gitanjali",
+  "a": [
+   "기탄잘리"
+  ],
+  "ae": [
+   "Gitanjali"
+  ],
+  "match": true,
+  "qid": "Q2358930"
+ },
+ {
+  "id": "imac",
+  "type": "Work",
+  "ko": "아이맥",
+  "en": "iMac",
+  "a": [
+   "아이맥"
+  ],
+  "ae": [
+   "iMac"
+  ],
+  "match": true,
+  "qid": "Q14091",
+  "tag": true
+ },
+ {
+  "id": "liquid-glass",
+  "type": "Work",
+  "ko": "리퀴드 글래스",
+  "en": "Liquid Glass",
+  "a": [
+   "리퀴드 글래스"
+  ],
+  "ae": [
+   "Liquid Glass"
+  ],
+  "match": true,
+  "qid": "Q134784675",
+  "tag": true
+ },
+ {
+  "id": "snow-white-design",
+  "type": "Work",
+  "ko": "스노화이트",
+  "en": "Snow White design language",
+  "a": [
+   "스노화이트"
+  ],
+  "ae": [
+   "Snow White design language",
+   "Snow White"
+  ],
+  "match": true,
+  "qid": "Q7548361",
+  "tag": true
+ },
+ {
+  "id": "the-work-of-art-reproduction",
+  "type": "Work",
+  "ko": "기술복제시대의 예술작품",
+  "en": "The Work of Art in the Age of Mechanical Reproduction",
+  "a": [
+   "기술복제시대의 예술작품",
+   "기술 복제 시대의 예술작품"
+  ],
+  "ae": [
+   "The Work of Art in the Age of Mechanical Reproduction",
+   "Mechanical Reproduction"
+  ],
+  "match": true,
+  "qid": "Q1169425"
+ },
+ {
+  "id": "hyukoh",
+  "type": "Band",
+  "ko": "혁오",
+  "en": "Hyukoh",
+  "a": [
+   "혁오"
+  ],
+  "ae": [
+   "Hyukoh"
+  ],
+  "match": true,
+  "qid": "Q20668424",
+  "tag": true,
+  "ja": "ヒョゴ",
+  "fr": "Hyukoh"
+ },
+ {
+  "id": "jambinai",
+  "type": "Band",
+  "ko": "잠비나이",
+  "en": "Jambinai",
+  "a": [
+   "잠비나이"
+  ],
+  "ae": [
+   "Jambinai"
+  ],
+  "match": true,
+  "qid": "Q19694577",
+  "tag": true,
+  "ja": "ジャンビナイ",
+  "fr": "Jambinai"
+ },
+ {
+  "id": "knats",
+  "type": "Band",
+  "ko": "냇츠",
+  "en": "Knats",
+  "a": [
+   "냇츠"
+  ],
+  "ae": [
+   "Knats"
+  ],
+  "match": true,
+  "qid": "Q141457884",
+  "tag": true,
+  "ja": "ナッツ",
+  "fr": "Knats"
+ },
+ {
+  "id": "fishmans",
+  "type": "Band",
+  "ko": "피쉬만즈",
+  "en": "Fishmans",
+  "a": [
+   "피쉬만즈"
+  ],
+  "ae": [
+   "Fishmans"
+  ],
+  "match": true,
+  "qid": "Q5455118",
+  "tag": true,
+  "ja": "フィッシュマンズ",
+  "fr": "Fishmans"
+ },
+ {
+  "id": "polaris-band",
+  "type": "Band",
+  "ko": "폴라리스",
+  "en": "Polaris (Japanese band)",
+  "a": [
+   "폴라리스"
+  ],
+  "ae": [
+   "Polaris (Japanese band)",
+   "Polaris"
+  ],
+  "match": true,
+  "tag": true,
+  "ja": "ポラリス",
+  "fr": "Polaris"
+ },
+ {
+  "id": "kuchu-camp",
+  "type": "Band",
+  "ko": "공중캠프",
+  "en": "Kuchu-Camp",
+  "a": [
+   "공중캠프"
+  ],
+  "ae": [
+   "Kuchu-Camp"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "bulssajo",
+  "type": "Band",
+  "ko": "불싸조",
+  "en": "Bulssajo",
+  "a": [
+   "불싸조"
+  ],
+  "ae": [
+   "Bulssajo"
+  ],
+  "match": true,
+  "qid": "Q17313780",
+  "tag": true,
+  "ja": "ブルサジョ",
+  "fr": "Bulssajo"
+ },
+ {
+  "id": "sunset-rollercoaster",
+  "type": "Band",
+  "ko": "선셋 롤러코스터",
+  "en": "Sunset Rollercoaster",
+  "a": [
+   "선셋 롤러코스터"
+  ],
+  "ae": [
+   "Sunset Rollercoaster"
+  ],
+  "match": true,
+  "qid": "Q85883489",
+  "tag": true,
+  "ja": "サンセット・ローラーコースター",
+  "fr": "Sunset Rollercoaster"
+ },
+ {
+  "id": "yellow-kitchen",
+  "type": "Band",
+  "ko": "옐로우키친",
+  "en": "Yellow Kitchen",
+  "a": [
+   "옐로우키친"
+  ],
+  "ae": [
+   "Yellow Kitchen"
+  ],
+  "match": true,
+  "qid": "Q16180716",
+  "tag": true,
+  "ja": "클럽 빵",
+  "fr": "Club Bbang"
+ },
+ {
+  "id": "jeonnam-gwangju",
+  "type": "Place",
+  "ko": "전남광주통합특별시",
+  "en": "Jeonnam-Gwangju Special City",
+  "a": [
+   "전남광주통합특별시",
+   "전남광주특별시",
+   "전남광주통합",
+   "전남광주"
+  ],
+  "ae": [
+   "Jeonnam-Gwangju Special City",
+   "Jeonnam-Gwangju"
+  ],
+  "match": true,
+  "qid": "Q138870299",
+  "ja": "全南光州統合特別市",
+  "fr": "Ville spéciale de Jeonnam-Gwangju"
+ },
+ {
+  "id": "dataism",
+  "type": "Concept",
+  "ko": "데이터교",
+  "en": "dataism",
+  "ja": "データ教",
+  "fr": "dataïsme",
+  "a": [
+   "데이터교"
+  ],
+  "ae": [
+   "dataism"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q31273854"
+ },
+ {
+  "id": "algorithm",
+  "type": "Concept",
+  "ko": "알고리즘",
+  "en": "algorithm",
+  "ja": "アルゴリズム",
+  "fr": "algorithme",
+  "a": [
+   "알고리즘"
+  ],
+  "ae": [
+   "algorithm"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q8366"
+ },
+ {
+  "id": "recommendation",
+  "type": "Concept",
+  "ko": "추천",
+  "en": "recommendation",
+  "ja": "推薦",
+  "fr": "recommandation",
+  "a": [
+   "추천"
+  ],
+  "ae": [
+   "recommendation"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "taste",
+  "type": "Concept",
+  "ko": "취향",
+  "en": "taste",
+  "ja": "好み",
+  "fr": "goût",
+  "a": [
+   "취향"
+  ],
+  "ae": [
+   "taste"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "digital-transition",
+  "type": "Concept",
+  "ko": "디지털 전환",
+  "en": "digital transition",
+  "ja": "デジタル転換",
+  "fr": "transition numérique",
+  "a": [
+   "디지털 전환"
+  ],
+  "ae": [
+   "digital transition"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q109284136"
+ },
+ {
+  "id": "affect",
+  "type": "Concept",
+  "ko": "정서",
+  "en": "affect",
+  "ja": "感情",
+  "fr": "affect",
+  "a": [
+   "정서"
+  ],
+  "ae": [
+   "affect"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q9415"
+ },
+ {
+  "id": "object",
+  "type": "Concept",
+  "ko": "대상",
+  "en": "object",
+  "ja": "対象",
+  "fr": "objet",
+  "a": [
+   "대상"
+  ],
+  "ae": [
+   "object"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "platform",
+  "type": "Concept",
+  "ko": "플랫폼",
+  "en": "platform",
+  "ja": "プラットフォーム",
+  "fr": "plateforme",
+  "a": [
+   "플랫폼"
+  ],
+  "ae": [
+   "platform"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "aura",
+  "type": "Concept",
+  "ko": "아우라",
+  "en": "aura",
+  "ja": "オーラ",
+  "fr": "aura",
+  "a": [
+   "아우라"
+  ],
+  "ae": [
+   "aura"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "reproduction",
+  "type": "Concept",
+  "ko": "복제",
+  "en": "reproduction",
+  "ja": "複製",
+  "fr": "reproduction",
+  "a": [
+   "복제"
+  ],
+  "ae": [
+   "reproduction"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "generation",
+  "type": "Concept",
+  "ko": "생성",
+  "en": "generation",
+  "ja": "生成",
+  "fr": "génération",
+  "a": [
+   "생성"
+  ],
+  "ae": [
+   "generation"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "authenticity",
+  "type": "Concept",
+  "ko": "진정성",
+  "en": "authenticity",
+  "ja": "真正性",
+  "fr": "authenticité",
+  "a": [
+   "진정성"
+  ],
+  "ae": [
+   "authenticity"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "classic",
+  "type": "Concept",
+  "ko": "고전",
+  "en": "classic",
+  "ja": "古典",
+  "fr": "classique",
+  "a": [
+   "고전"
+  ],
+  "ae": [
+   "classic"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "preservation",
+  "type": "Concept",
+  "ko": "보존",
+  "en": "preservation",
+  "ja": "保存",
+  "fr": "conservation",
+  "a": [
+   "보존"
+  ],
+  "ae": [
+   "preservation"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "digital-heritage",
+  "type": "Concept",
+  "ko": "디지털 유산",
+  "en": "digital heritage",
+  "ja": "デジタル遺産",
+  "fr": "patrimoine numérique",
+  "a": [
+   "디지털 유산"
+  ],
+  "ae": [
+   "digital heritage"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q21087315"
+ },
+ {
+  "id": "archive",
+  "type": "Concept",
+  "ko": "아카이브",
+  "en": "archive",
+  "ja": "アーカイブ",
+  "fr": "archive",
+  "a": [
+   "아카이브"
+  ],
+  "ae": [
+   "archive"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q166118"
+ },
+ {
+  "id": "attention",
+  "type": "Concept",
+  "ko": "주의",
+  "en": "attention",
+  "ja": "注意",
+  "fr": "attention",
+  "a": [
+   "주의"
+  ],
+  "ae": [
+   "attention"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q6501338"
+ },
+ {
+  "id": "memory",
+  "type": "Concept",
+  "ko": "기억",
+  "en": "memory",
+  "ja": "記憶",
+  "fr": "mémoire",
+  "a": [
+   "기억"
+  ],
+  "ae": [
+   "memory"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q492"
+ },
+ {
+  "id": "identity",
+  "type": "Concept",
+  "ko": "정체성",
+  "en": "identity",
+  "ja": "アイデンティティ",
+  "fr": "identité",
+  "a": [
+   "정체성"
+  ],
+  "ae": [
+   "identity"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q2254571"
+ },
+ {
+  "id": "self-concept",
+  "type": "Concept",
+  "ko": "자기개념",
+  "en": "self-concept",
+  "ja": "自己概念",
+  "fr": "concept de soi",
+  "a": [
+   "자기개념"
+  ],
+  "ae": [
+   "self-concept"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1860557"
+ },
+ {
+  "id": "taste-community",
+  "type": "Concept",
+  "ko": "취향 공동체",
+  "en": "taste community",
+  "ja": "趣味共同体",
+  "fr": "communauté de goût",
+  "a": [
+   "취향 공동체"
+  ],
+  "ae": [
+   "taste community"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "optimal-distinctiveness",
+  "type": "Concept",
+  "ko": "최적 차별성",
+  "en": "optimal distinctiveness",
+  "ja": "最適弁別性",
+  "fr": "distinctivité optimale",
+  "a": [
+   "최적 차별성"
+  ],
+  "ae": [
+   "optimal distinctiveness"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "personality-type",
+  "type": "Concept",
+  "ko": "성격 유형",
+  "en": "personality type",
+  "ja": "性格タイプ",
+  "fr": "type de personnalité",
+  "a": [
+   "성격 유형"
+  ],
+  "ae": [
+   "personality type"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q786753"
+ },
+ {
+  "id": "barnum-effect",
+  "type": "Concept",
+  "ko": "바넘 효과",
+  "en": "Barnum effect",
+  "ja": "バーナム効果",
+  "fr": "effet Barnum",
+  "a": [
+   "바넘 효과"
+  ],
+  "ae": [
+   "Barnum effect"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q653175"
+ },
+ {
+  "id": "social-categorization",
+  "type": "Concept",
+  "ko": "사회적 범주화",
+  "en": "social categorization",
+  "ja": "社会的カテゴリー化",
+  "fr": "catégorisation sociale",
+  "a": [
+   "사회적 범주화"
+  ],
+  "ae": [
+   "social categorization"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "hiring",
+  "type": "Concept",
+  "ko": "채용",
+  "en": "hiring",
+  "ja": "採用",
+  "fr": "recrutement",
+  "a": [
+   "채용"
+  ],
+  "ae": [
+   "hiring"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "saju",
+  "type": "Concept",
+  "ko": "사주",
+  "en": "saju",
+  "ja": "四柱推命",
+  "fr": "saju",
+  "a": [
+   "사주"
+  ],
+  "ae": [
+   "saju"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "gaslighting",
+  "type": "Concept",
+  "ko": "가스라이팅",
+  "en": "gaslighting",
+  "ja": "ガスライティング",
+  "fr": "gaslighting",
+  "a": [
+   "가스라이팅"
+  ],
+  "ae": [
+   "gaslighting"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1225041"
+ },
+ {
+  "id": "coercive-control",
+  "type": "Concept",
+  "ko": "강압적 통제",
+  "en": "coercive control",
+  "ja": "強制的支配",
+  "fr": "contrôle coercitif",
+  "a": [
+   "강압적 통제"
+  ],
+  "ae": [
+   "coercive control"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q17009621"
+ },
+ {
+  "id": "epistemic-injustice",
+  "type": "Concept",
+  "ko": "인식적 불의",
+  "en": "epistemic injustice",
+  "ja": "認識的不正義",
+  "fr": "injustice épistémique",
+  "a": [
+   "인식적 불의"
+  ],
+  "ae": [
+   "epistemic injustice"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q48970669"
+ },
+ {
+  "id": "concept-creep",
+  "type": "Concept",
+  "ko": "개념 팽창",
+  "en": "concept creep",
+  "ja": "概念クリープ",
+  "fr": "extension conceptuelle",
+  "a": [
+   "개념 팽창"
+  ],
+  "ae": [
+   "concept creep"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q59492538"
+ },
+ {
+  "id": "psychological-domination",
+  "type": "Concept",
+  "ko": "심리적 지배",
+  "en": "psychological domination",
+  "ja": "心理的支配",
+  "fr": "emprise psychologique",
+  "a": [
+   "심리적 지배"
+  ],
+  "ae": [
+   "psychological domination"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "archetype",
+  "type": "Concept",
+  "ko": "원형",
+  "en": "archetype",
+  "ja": "元型",
+  "fr": "archétype",
+  "a": [
+   "원형"
+  ],
+  "ae": [
+   "archetype"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q131714"
+ },
+ {
+  "id": "collective-unconscious",
+  "type": "Concept",
+  "ko": "집단무의식",
+  "en": "collective unconscious",
+  "ja": "集合的無意識",
+  "fr": "inconscient collectif",
+  "a": [
+   "집단무의식"
+  ],
+  "ae": [
+   "collective unconscious"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q28995"
+ },
+ {
+  "id": "zeitgeist",
+  "type": "Concept",
+  "ko": "시대정신",
+  "en": "Zeitgeist",
+  "ja": "時代精神",
+  "fr": "esprit du temps",
+  "a": [
+   "시대정신"
+  ],
+  "ae": [
+   "Zeitgeist"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q211679"
+ },
+ {
+  "id": "multiple-discovery",
+  "type": "Concept",
+  "ko": "동시 발견",
+  "en": "multiple discovery",
+  "ja": "同時発見",
+  "fr": "découverte simultanée",
+  "a": [
+   "동시 발견"
+  ],
+  "ae": [
+   "multiple discovery"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1645643"
+ },
+ {
+  "id": "generative-ai",
+  "type": "Concept",
+  "ko": "생성형 AI",
+  "en": "generative AI",
+  "ja": "生成AI",
+  "fr": "IA générative",
+  "a": [
+   "생성형 AI",
+   "생성형 인공지능"
+  ],
+  "ae": [
+   "generative AI"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q117246174"
+ },
+ {
+  "id": "cultural-attractor",
+  "type": "Concept",
+  "ko": "문화적 끌개",
+  "en": "cultural attractor",
+  "ja": "文化的アトラクター",
+  "fr": "attracteur culturel",
+  "a": [
+   "문화적 끌개"
+  ],
+  "ae": [
+   "cultural attractor"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "homogenization",
+  "type": "Concept",
+  "ko": "동질화",
+  "en": "homogenization",
+  "ja": "均質化",
+  "fr": "homogénéisation",
+  "a": [
+   "동질화"
+  ],
+  "ae": [
+   "homogenization"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "feedback-loop",
+  "type": "Concept",
+  "ko": "되먹임",
+  "en": "feedback loop",
+  "ja": "フィードバック",
+  "fr": "boucle de rétroaction",
+  "a": [
+   "되먹임"
+  ],
+  "ae": [
+   "feedback loop"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q183635"
+ },
+ {
+  "id": "axial-age",
+  "type": "Concept",
+  "ko": "축의 시대",
+  "en": "Axial Age",
+  "ja": "枢軸時代",
+  "fr": "âge axial",
+  "a": [
+   "축의 시대"
+  ],
+  "ae": [
+   "Axial Age"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q340742"
+ },
+ {
+  "id": "merton",
+  "type": "Person",
+  "ko": "머튼",
+  "en": "Merton",
+  "ja": "マートン",
+  "fr": "Merton",
+  "a": [
+   "머튼"
+  ],
+  "ae": [
+   "Merton"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "diffusion-model",
+  "type": "Concept",
+  "ko": "확산 모델",
+  "en": "diffusion model",
+  "ja": "拡散モデル",
+  "fr": "modèle de diffusion",
+  "a": [
+   "확산 모델"
+  ],
+  "ae": [
+   "diffusion model"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q114617315"
+ },
+ {
+  "id": "industrial-design",
+  "type": "Concept",
+  "ko": "산업디자인",
+  "en": "industrial design",
+  "ja": "工業デザイン",
+  "fr": "design industriel",
+  "a": [
+   "산업디자인"
+  ],
+  "ae": [
+   "industrial design"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q243606"
+ },
+ {
+  "id": "ai-music-label",
+  "type": "Concept",
+  "ko": "AI 음악 라벨",
+  "en": "AI music label",
+  "ja": "AI音楽ラベル",
+  "fr": "étiquette musique IA",
+  "a": [
+   "AI 음악 라벨"
+  ],
+  "ae": [
+   "AI music label"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "detection",
+  "type": "Concept",
+  "ko": "탐지",
+  "en": "detection",
+  "ja": "検出",
+  "fr": "détection",
+  "a": [
+   "탐지"
+  ],
+  "ae": [
+   "detection"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "streaming",
+  "type": "Concept",
+  "ko": "스트리밍",
+  "en": "streaming",
+  "ja": "ストリーミング",
+  "fr": "streaming",
+  "a": [
+   "스트리밍"
+  ],
+  "ae": [
+   "streaming"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q220499"
+ },
+ {
+  "id": "transparency",
+  "type": "Concept",
+  "ko": "투명성",
+  "en": "transparency",
+  "ja": "透明性",
+  "fr": "transparence",
+  "a": [
+   "투명성"
+  ],
+  "ae": [
+   "transparency"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "streaming-payout",
+  "type": "Concept",
+  "ko": "스트리밍 정산",
+  "en": "streaming payout",
+  "ja": "ストリーミング分配",
+  "fr": "répartition du streaming",
+  "a": [
+   "스트리밍 정산"
+  ],
+  "ae": [
+   "streaming payout"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "pro-rata",
+  "type": "Concept",
+  "ko": "비례배분",
+  "en": "pro-rata",
+  "ja": "按比例分配",
+  "fr": "au prorata",
+  "a": [
+   "비례배분"
+  ],
+  "ae": [
+   "pro-rata"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q3386209"
+ },
+ {
+  "id": "user-centric",
+  "type": "Concept",
+  "ko": "이용자 중심 정산",
+  "en": "user-centric",
+  "ja": "ユーザー中心",
+  "fr": "centrée sur l'utilisateur",
+  "a": [
+   "이용자 중심 정산"
+  ],
+  "ae": [
+   "user-centric"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "per-person-settlement",
+  "type": "Concept",
+  "ko": "인별정산",
+  "en": "per-person settlement",
+  "ja": "人別精算",
+  "fr": "règlement par personne",
+  "a": [
+   "인별정산"
+  ],
+  "ae": [
+   "per-person settlement"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "artist-centric",
+  "type": "Concept",
+  "ko": "아티스트 중심",
+  "en": "artist-centric",
+  "ja": "アーティスト中心",
+  "fr": "centrée sur l'artiste",
+  "a": [
+   "아티스트 중심"
+  ],
+  "ae": [
+   "artist-centric"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "personal-website",
+  "type": "Concept",
+  "ko": "개인 웹사이트",
+  "en": "personal website",
+  "ja": "個人サイト",
+  "fr": "site personnel",
+  "a": [
+   "개인 웹사이트"
+  ],
+  "ae": [
+   "personal website"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2737701"
+ },
+ {
+  "id": "indieweb",
+  "type": "Concept",
+  "ko": "인디웹",
+  "en": "IndieWeb",
+  "ja": "インディーウェブ",
+  "fr": "IndieWeb",
+  "a": [
+   "인디웹"
+  ],
+  "ae": [
+   "IndieWeb"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q18216860"
+ },
+ {
+  "id": "small-web",
+  "type": "Concept",
+  "ko": "스몰 웹",
+  "en": "small web",
+  "ja": "スモールウェブ",
+  "fr": "petit web",
+  "a": [
+   "스몰 웹"
+  ],
+  "ae": [
+   "small web"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "digital-garden",
+  "type": "Concept",
+  "ko": "디지털 정원",
+  "en": "digital garden",
+  "ja": "デジタルガーデン",
+  "fr": "jardin numérique",
+  "a": [
+   "디지털 정원"
+  ],
+  "ae": [
+   "digital garden"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "bitmap-font",
+  "type": "Concept",
+  "ko": "비트맵 서체",
+  "en": "bitmap font",
+  "ja": "ビットマップフォント",
+  "fr": "police bitmap",
+  "a": [
+   "비트맵 서체"
+  ],
+  "ae": [
+   "bitmap font"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "creative-grammar",
+  "type": "Concept",
+  "ko": "창작 문법",
+  "en": "creative grammar",
+  "ja": "創作文法",
+  "fr": "grammaire créative",
+  "a": [
+   "창작 문법"
+  ],
+  "ae": [
+   "creative grammar"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "shaft",
+  "type": "Organization",
+  "ko": "샤프트",
+  "en": "SHAFT",
+  "ja": "シャフト",
+  "fr": "SHAFT",
+  "a": [
+   "샤프트"
+  ],
+  "ae": [
+   "SHAFT"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "ten-arts",
+  "type": "Concept",
+  "ko": "열 가지 예술",
+  "en": "ten arts",
+  "ja": "十の芸術",
+  "fr": "dix arts",
+  "a": [
+   "열 가지 예술"
+  ],
+  "ae": [
+   "ten arts"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "style",
+  "type": "Concept",
+  "ko": "스타일",
+  "en": "style",
+  "ja": "スタイル",
+  "fr": "style",
+  "a": [
+   "스타일"
+  ],
+  "ae": [
+   "style"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "technique",
+  "type": "Concept",
+  "ko": "기법",
+  "en": "technique",
+  "ja": "技法",
+  "fr": "technique",
+  "a": [
+   "기법"
+  ],
+  "ae": [
+   "technique"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "aesthetics",
+  "type": "Concept",
+  "ko": "미학",
+  "en": "aesthetics",
+  "ja": "美学",
+  "fr": "esthétique",
+  "a": [
+   "미학"
+  ],
+  "ae": [
+   "aesthetics"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q35986"
+ },
+ {
+  "id": "emerging-creators",
+  "type": "Concept",
+  "ko": "신진 창작자",
+  "en": "emerging creators",
+  "ja": "新進クリエイター",
+  "fr": "créateurs émergents",
+  "a": [
+   "신진 창작자"
+  ],
+  "ae": [
+   "emerging creators"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "originality",
+  "type": "Concept",
+  "ko": "독창성",
+  "en": "originality",
+  "ja": "独創性",
+  "fr": "originalité",
+  "a": [
+   "독창성"
+  ],
+  "ae": [
+   "originality"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2914681"
+ },
+ {
+  "id": "audience",
+  "type": "Concept",
+  "ko": "관객",
+  "en": "audience",
+  "ja": "観客",
+  "fr": "public",
+  "a": [
+   "관객"
+  ],
+  "ae": [
+   "audience"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q211198"
+ },
+ {
+  "id": "ai-art",
+  "type": "Concept",
+  "ko": "AI 예술",
+  "en": "AI art",
+  "ja": "AI芸術",
+  "fr": "art IA",
+  "a": [
+   "AI 예술"
+  ],
+  "ae": [
+   "AI art"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q65066631"
+ },
+ {
+  "id": "conceptual-art",
+  "type": "Concept",
+  "ko": "개념예술",
+  "en": "conceptual art",
+  "ja": "コンセプチュアル・アート",
+  "fr": "art conceptuel",
+  "a": [
+   "개념예술"
+  ],
+  "ae": [
+   "conceptual art"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q203209"
+ },
+ {
+  "id": "authority",
+  "type": "Concept",
+  "ko": "권위",
+  "en": "authority",
+  "ja": "権威",
+  "fr": "autorité",
+  "a": [
+   "권위"
+  ],
+  "ae": [
+   "authority"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q174834"
+ },
+ {
+  "id": "thought-experiment",
+  "type": "Concept",
+  "ko": "사유실험",
+  "en": "thought experiment",
+  "ja": "思考実験",
+  "fr": "expérience de pensée",
+  "a": [
+   "사유실험"
+  ],
+  "ae": [
+   "thought experiment"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q147027"
+ },
+ {
+  "id": "prompt",
+  "type": "Concept",
+  "ko": "프롬프트",
+  "en": "prompt",
+  "ja": "プロンプト",
+  "fr": "prompt",
+  "a": [
+   "프롬프트"
+  ],
+  "ae": [
+   "prompt"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "artwork",
+  "type": "Concept",
+  "ko": "작품",
+  "en": "artwork",
+  "ja": "作品",
+  "fr": "œuvre",
+  "a": [
+   "작품"
+  ],
+  "ae": [
+   "artwork"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q838948"
+ },
+ {
+  "id": "subculture",
+  "type": "Concept",
+  "ko": "하위문화",
+  "en": "subculture",
+  "ja": "サブカルチャー",
+  "fr": "sous-culture",
+  "a": [
+   "하위문화"
+  ],
+  "ae": [
+   "subculture"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q264965"
+ },
+ {
+  "id": "spiritism",
+  "type": "Concept",
+  "ko": "심령술",
+  "en": "spiritism",
+  "ja": "心霊主義",
+  "fr": "spiritisme",
+  "a": [
+   "심령술"
+  ],
+  "ae": [
+   "spiritism"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "text-message",
+  "type": "Concept",
+  "ko": "문자 메시지",
+  "en": "text message",
+  "ja": "テキストメッセージ",
+  "fr": "message texte",
+  "a": [
+   "문자 메시지"
+  ],
+  "ae": [
+   "text message"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q17166101"
+ },
+ {
+  "id": "internet-novel",
+  "type": "Concept",
+  "ko": "인터넷 소설",
+  "en": "internet novel",
+  "ja": "インターネット小説",
+  "fr": "roman sur internet",
+  "a": [
+   "인터넷 소설"
+  ],
+  "ae": [
+   "internet novel"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2552040"
+ },
+ {
+  "id": "bulletin-board",
+  "type": "Concept",
+  "ko": "게시판",
+  "en": "bulletin board",
+  "ja": "電子掲示板",
+  "fr": "forum",
+  "a": [
+   "게시판"
+  ],
+  "ae": [
+   "bulletin board"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "shibuya-kei",
+  "type": "Concept",
+  "ko": "시부야계",
+  "en": "Shibuya-kei",
+  "ja": "渋谷系",
+  "fr": "Shibuya-kei",
+  "a": [
+   "시부야계"
+  ],
+  "ae": [
+   "Shibuya-kei"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1207347"
+ },
+ {
+  "id": "dub-pop",
+  "type": "Concept",
+  "ko": "덥 팝",
+  "en": "dub pop",
+  "ja": "ダブポップ",
+  "fr": "dub pop",
+  "a": [
+   "덥 팝"
+  ],
+  "ae": [
+   "dub pop"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "choice-overload",
+  "type": "Concept",
+  "ko": "선택 과부하",
+  "en": "choice overload",
+  "ja": "選択のオーバーロード",
+  "fr": "surcharge de choix",
+  "a": [
+   "선택 과부하"
+  ],
+  "ae": [
+   "choice overload"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2233384"
+ },
+ {
+  "id": "preference",
+  "type": "Concept",
+  "ko": "선호",
+  "en": "preference",
+  "ja": "選好",
+  "fr": "préférence",
+  "a": [
+   "선호"
+  ],
+  "ae": [
+   "preference"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q908656"
+ },
+ {
+  "id": "nonsense",
+  "type": "Concept",
+  "ko": "헛소리",
+  "en": "nonsense",
+  "ja": "戯言",
+  "fr": "sornettes",
+  "a": [
+   "헛소리"
+  ],
+  "ae": [
+   "nonsense"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q600499"
+ },
+ {
+  "id": "moving-boxes",
+  "type": "Concept",
+  "ko": "이삿짐",
+  "en": "moving boxes",
+  "ja": "引越し",
+  "fr": "déménagement",
+  "a": [
+   "이삿짐"
+  ],
+  "ae": [
+   "moving boxes"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "vanishing-web",
+  "type": "Concept",
+  "ko": "사라지는 웹",
+  "en": "vanishing web",
+  "ja": "消えるウェブ",
+  "fr": "web disparu",
+  "a": [
+   "사라지는 웹"
+  ],
+  "ae": [
+   "vanishing web"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "display",
+  "type": "Concept",
+  "ko": "전시",
+  "en": "display",
+  "ja": "展示",
+  "fr": "exposition",
+  "a": [
+   "전시"
+  ],
+  "ae": [
+   "display"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "consumption",
+  "type": "Concept",
+  "ko": "소비",
+  "en": "consumption",
+  "ja": "消費",
+  "fr": "consommation",
+  "a": [
+   "소비"
+  ],
+  "ae": [
+   "consumption"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q192270"
+ },
+ {
+  "id": "popup-store",
+  "type": "Concept",
+  "ko": "팝업스토어",
+  "en": "popup store",
+  "ja": "ポップアップストア",
+  "fr": "boutique éphémère",
+  "a": [
+   "팝업스토어"
+  ],
+  "ae": [
+   "popup store"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1638773"
+ },
+ {
+  "id": "curation",
+  "type": "Concept",
+  "ko": "큐레이션",
+  "en": "curation",
+  "ja": "キュレーション",
+  "fr": "curation",
+  "a": [
+   "큐레이션"
+  ],
+  "ae": [
+   "curation"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "meritocracy",
+  "type": "Concept",
+  "ko": "능력주의",
+  "en": "meritocracy",
+  "ja": "能力主義",
+  "fr": "méritocratie",
+  "a": [
+   "능력주의"
+  ],
+  "ae": [
+   "meritocracy"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q178079"
+ },
+ {
+  "id": "fairness",
+  "type": "Concept",
+  "ko": "공정",
+  "en": "fairness",
+  "ja": "公正",
+  "fr": "équité",
+  "a": [
+   "공정"
+  ],
+  "ae": [
+   "fairness"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "attribution",
+  "type": "Concept",
+  "ko": "귀인",
+  "en": "attribution",
+  "ja": "帰属",
+  "fr": "attribution",
+  "a": [
+   "귀인"
+  ],
+  "ae": [
+   "attribution"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "belief-in-a-just-world",
+  "type": "Concept",
+  "ko": "공정세계 믿음",
+  "en": "belief in a just world",
+  "ja": "公正世界信念",
+  "fr": "croyance en un monde juste",
+  "a": [
+   "공정세계 믿음"
+  ],
+  "ae": [
+   "belief in a just world"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1511079"
+ },
+ {
+  "id": "self-stigma",
+  "type": "Concept",
+  "ko": "자기 낙인",
+  "en": "self-stigma",
+  "ja": "自己スティグマ",
+  "fr": "auto-stigmatisation",
+  "a": [
+   "자기 낙인"
+  ],
+  "ae": [
+   "self-stigma"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "narrative-identity",
+  "type": "Concept",
+  "ko": "서사적 정체성",
+  "en": "narrative identity",
+  "ja": "物語的アイデンティティ",
+  "fr": "identité narrative",
+  "a": [
+   "서사적 정체성"
+  ],
+  "ae": [
+   "narrative identity"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q6966209"
+ },
+ {
+  "id": "happiness",
+  "type": "Concept",
+  "ko": "행복",
+  "en": "happiness",
+  "ja": "幸福",
+  "fr": "bonheur",
+  "a": [
+   "행복"
+  ],
+  "ae": [
+   "happiness"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q8"
+ },
+ {
+  "id": "acquiescence",
+  "type": "Concept",
+  "ko": "승복",
+  "en": "acquiescence",
+  "ja": "承服",
+  "fr": "acquiescement",
+  "a": [
+   "승복"
+  ],
+  "ae": [
+   "acquiescence"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "action",
+  "type": "Concept",
+  "ko": "행위",
+  "en": "action",
+  "ja": "行為",
+  "fr": "acte",
+  "a": [
+   "행위"
+  ],
+  "ae": [
+   "action"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "flow",
+  "type": "Concept",
+  "ko": "몰입",
+  "en": "flow",
+  "ja": "フロー",
+  "fr": "flux",
+  "a": [
+   "몰입"
+  ],
+  "ae": [
+   "flow"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "wu-wei",
+  "type": "Concept",
+  "ko": "무위",
+  "en": "wu-wei",
+  "ja": "無為",
+  "fr": "wu-wei",
+  "a": [
+   "무위"
+  ],
+  "ae": [
+   "wu-wei"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q878084"
+ },
+ {
+  "id": "everyday-life",
+  "type": "Concept",
+  "ko": "일상",
+  "en": "everyday life",
+  "ja": "日常",
+  "fr": "vie quotidienne",
+  "a": [
+   "일상"
+  ],
+  "ae": [
+   "everyday life"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q1129653"
+ },
+ {
+  "id": "year-end-recap",
+  "type": "Concept",
+  "ko": "연말 결산",
+  "en": "year-end recap",
+  "ja": "年間まとめ",
+  "fr": "bilan annuel",
+  "a": [
+   "연말 결산"
+  ],
+  "ae": [
+   "year-end recap"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "self-improvement",
+  "type": "Concept",
+  "ko": "자기계발",
+  "en": "self-improvement",
+  "ja": "自己啓発",
+  "fr": "développement personnel",
+  "a": [
+   "자기계발"
+  ],
+  "ae": [
+   "self-improvement"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q10998095"
+ },
+ {
+  "id": "god-saeng",
+  "type": "Concept",
+  "ko": "갓생",
+  "en": "god-saeng",
+  "ja": "ゴッセン",
+  "fr": "god-saeng",
+  "a": [
+   "갓생"
+  ],
+  "ae": [
+   "god-saeng"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "stoicism",
+  "type": "Concept",
+  "ko": "스토아",
+  "en": "Stoicism",
+  "ja": "ストア派",
+  "fr": "stoïcisme",
+  "a": [
+   "스토아"
+  ],
+  "ae": [
+   "Stoicism"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q48235"
+ },
+ {
+  "id": "individualization",
+  "type": "Concept",
+  "ko": "개인화",
+  "en": "individualization",
+  "ja": "個人化",
+  "fr": "individualisation",
+  "a": [
+   "개인화"
+  ],
+  "ae": [
+   "individualization"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "self-responsibility",
+  "type": "Concept",
+  "ko": "자기 책임",
+  "en": "self-responsibility",
+  "ja": "自己責任",
+  "fr": "responsabilité individuelle",
+  "a": [
+   "자기 책임"
+  ],
+  "ae": [
+   "self-responsibility"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "compressed-modernity",
+  "type": "Concept",
+  "ko": "압축적 근대",
+  "en": "compressed modernity",
+  "ja": "圧縮された近代",
+  "fr": "modernité comprimée",
+  "a": [
+   "압축적 근대"
+  ],
+  "ae": [
+   "compressed modernity"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "social-isolation",
+  "type": "Concept",
+  "ko": "사회적 고립",
+  "en": "social isolation",
+  "ja": "社会的孤立",
+  "fr": "isolement social",
+  "a": [
+   "사회적 고립"
+  ],
+  "ae": [
+   "social isolation"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1778765"
+ },
+ {
+  "id": "locus-of-control",
+  "type": "Concept",
+  "ko": "통제 소재",
+  "en": "locus of control",
+  "ja": "統制の所在",
+  "fr": "lieu de contrôle",
+  "a": [
+   "통제 소재"
+  ],
+  "ae": [
+   "locus of control"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q534589"
+ },
+ {
+  "id": "short-form-video",
+  "type": "Concept",
+  "ko": "숏폼",
+  "en": "short-form video",
+  "ja": "ショート動画",
+  "fr": "vidéo courte",
+  "a": [
+   "숏폼"
+  ],
+  "ae": [
+   "short-form video"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q133890886"
+ },
+ {
+  "id": "meme",
+  "type": "Concept",
+  "ko": "밈",
+  "en": "meme",
+  "ja": "ミーム",
+  "fr": "mème",
+  "a": [
+   "밈"
+  ],
+  "ae": [
+   "meme"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q978"
+ },
+ {
+  "id": "challenge",
+  "type": "Concept",
+  "ko": "챌린지",
+  "en": "challenge",
+  "ja": "チャレンジ",
+  "fr": "défi",
+  "a": [
+   "챌린지"
+  ],
+  "ae": [
+   "challenge"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "recommendation-feed",
+  "type": "Concept",
+  "ko": "추천 피드",
+  "en": "recommendation feed",
+  "ja": "おすすめフィード",
+  "fr": "flux de recommandation",
+  "a": [
+   "추천 피드"
+  ],
+  "ae": [
+   "recommendation feed"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "algorithm-audit",
+  "type": "Concept",
+  "ko": "알고리즘 감사",
+  "en": "algorithm audit",
+  "ja": "アルゴリズム監査",
+  "fr": "audit d'algorithme",
+  "a": [
+   "알고리즘 감사"
+  ],
+  "ae": [
+   "algorithm audit"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "remix",
+  "type": "Concept",
+  "ko": "리믹스",
+  "en": "remix",
+  "ja": "リミックス",
+  "fr": "remix",
+  "a": [
+   "리믹스"
+  ],
+  "ae": [
+   "remix"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q214272"
+ },
+ {
+  "id": "spillover-to-music",
+  "type": "Concept",
+  "ko": "음원 전이",
+  "en": "spillover to music",
+  "ja": "音楽への波及",
+  "fr": "retombées sur la musique",
+  "a": [
+   "음원 전이"
+  ],
+  "ae": [
+   "spillover to music"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "ai-slop",
+  "type": "Concept",
+  "ko": "AI 슬롭",
+  "en": "AI slop",
+  "ja": "AIスロップ",
+  "fr": "bouillie d'IA",
+  "a": [
+   "AI 슬롭"
+  ],
+  "ae": [
+   "AI slop"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q126720803"
+ },
+ {
+  "id": "platform-migration",
+  "type": "Concept",
+  "ko": "플랫폼 이동",
+  "en": "platform migration",
+  "ja": "プラットフォーム移行",
+  "fr": "migration de plateforme",
+  "a": [
+   "플랫폼 이동"
+  ],
+  "ae": [
+   "platform migration"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "online-community",
+  "type": "Concept",
+  "ko": "온라인 커뮤니티",
+  "en": "online community",
+  "ja": "オンラインコミュニティ",
+  "fr": "communauté en ligne",
+  "a": [
+   "온라인 커뮤니티"
+  ],
+  "ae": [
+   "online community"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q6576792"
+ },
+ {
+  "id": "fandom-platform",
+  "type": "Concept",
+  "ko": "팬덤 플랫폼",
+  "en": "fandom platform",
+  "ja": "ファンダムプラットフォーム",
+  "fr": "plateforme de fandom",
+  "a": [
+   "팬덤 플랫폼"
+  ],
+  "ae": [
+   "fandom platform"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "network-effects",
+  "type": "Concept",
+  "ko": "네트워크 효과",
+  "en": "network effects",
+  "ja": "ネットワーク効果",
+  "fr": "effets de réseau",
+  "a": [
+   "네트워크 효과"
+  ],
+  "ae": [
+   "network effects"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q649124"
+ },
+ {
+  "id": "multi-homing",
+  "type": "Concept",
+  "ko": "병행 이용",
+  "en": "multi-homing",
+  "ja": "併用",
+  "fr": "usage multiple",
+  "a": [
+   "병행 이용"
+  ],
+  "ae": [
+   "multi-homing"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1662626"
+ },
+ {
+  "id": "threads",
+  "type": "Organization",
+  "ko": "스레드",
+  "en": "Threads",
+  "ja": "Threads",
+  "fr": "Threads",
+  "a": [
+   "스레드"
+  ],
+  "ae": [
+   "Threads"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "indie-music",
+  "type": "Concept",
+  "ko": "인디 음악",
+  "en": "indie music",
+  "ja": "インディーズ音楽",
+  "fr": "musique indépendante",
+  "a": [
+   "인디 음악"
+  ],
+  "ae": [
+   "indie music"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q42201"
+ },
+ {
+  "id": "live-performance",
+  "type": "Concept",
+  "ko": "라이브 공연",
+  "en": "live performance",
+  "ja": "ライブ公演",
+  "fr": "spectacle vivant",
+  "a": [
+   "라이브 공연"
+  ],
+  "ae": [
+   "live performance"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "distribution",
+  "type": "Concept",
+  "ko": "유통",
+  "en": "distribution",
+  "ja": "流通",
+  "fr": "distribution",
+  "a": [
+   "유통"
+  ],
+  "ae": [
+   "distribution"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "live-club",
+  "type": "Concept",
+  "ko": "라이브 클럽",
+  "en": "live club",
+  "ja": "ライブハウス",
+  "fr": "club live",
+  "a": [
+   "라이브 클럽"
+  ],
+  "ae": [
+   "live club"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q3083079"
+ },
+ {
+  "id": "performance-subsidy",
+  "type": "Concept",
+  "ko": "공연 지원",
+  "en": "performance subsidy",
+  "ja": "公演支援",
+  "fr": "aide au spectacle",
+  "a": [
+   "공연 지원"
+  ],
+  "ae": [
+   "performance subsidy"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "arts-market",
+  "type": "Concept",
+  "ko": "문화예술 시장",
+  "en": "arts market",
+  "ja": "文化芸術市場",
+  "fr": "marché de la culture",
+  "a": [
+   "문화예술 시장"
+  ],
+  "ae": [
+   "arts market"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "performing-arts",
+  "type": "Concept",
+  "ko": "공연",
+  "en": "performing arts",
+  "ja": "公演",
+  "fr": "spectacle vivant",
+  "a": [
+   "공연"
+  ],
+  "ae": [
+   "performing arts"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q184485"
+ },
+ {
+  "id": "ticket-sales",
+  "type": "Concept",
+  "ko": "티켓 판매",
+  "en": "ticket sales",
+  "ja": "チケット販売",
+  "fr": "vente de billets",
+  "a": [
+   "티켓 판매"
+  ],
+  "ae": [
+   "ticket sales"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "capital-area-concentration",
+  "type": "Concept",
+  "ko": "수도권 집중",
+  "en": "capital-area concentration",
+  "ja": "首都圏集中",
+  "fr": "concentration dans la capitale",
+  "a": [
+   "수도권 집중"
+  ],
+  "ae": [
+   "capital-area concentration"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "art-market",
+  "type": "Concept",
+  "ko": "미술시장",
+  "en": "art market",
+  "ja": "美術市場",
+  "fr": "marché de l'art",
+  "a": [
+   "미술시장"
+  ],
+  "ae": [
+   "art market"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1239532"
+ },
+ {
+  "id": "cost-disease",
+  "type": "Concept",
+  "ko": "비용병",
+  "en": "cost disease",
+  "ja": "コスト病",
+  "fr": "maladie des coûts",
+  "a": [
+   "비용병"
+  ],
+  "ae": [
+   "cost disease"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q791514"
+ },
+ {
+  "id": "economics-of-superstars",
+  "type": "Concept",
+  "ko": "슈퍼스타 경제학",
+  "en": "economics of superstars",
+  "ja": "スーパースターの経済学",
+  "fr": "économie des superstars",
+  "a": [
+   "슈퍼스타 경제학"
+  ],
+  "ae": [
+   "economics of superstars"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "artists-income",
+  "type": "Concept",
+  "ko": "예술인 소득",
+  "en": "artists' income",
+  "ja": "芸術家の所得",
+  "fr": "revenu des artistes",
+  "a": [
+   "예술인 소득"
+  ],
+  "ae": [
+   "artists' income"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "attendance-rate",
+  "type": "Concept",
+  "ko": "관람률",
+  "en": "attendance rate",
+  "ja": "観覧率",
+  "fr": "taux de fréquentation",
+  "a": [
+   "관람률"
+  ],
+  "ae": [
+   "attendance rate"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "demand-subsidy",
+  "type": "Concept",
+  "ko": "수요 보조",
+  "en": "demand subsidy",
+  "ja": "需要補助",
+  "fr": "subvention de la demande",
+  "a": [
+   "수요 보조"
+  ],
+  "ae": [
+   "demand subsidy"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "kopis",
+  "type": "Organization",
+  "ko": "KOPIS",
+  "en": "KOPIS",
+  "ja": "KOPIS",
+  "fr": "KOPIS",
+  "a": [
+   "KOPIS"
+  ],
+  "ae": [
+   "KOPIS"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "link-rot",
+  "type": "Concept",
+  "ko": "링크 부패",
+  "en": "link rot",
+  "ja": "リンク腐敗",
+  "fr": "pourriture des liens",
+  "a": [
+   "링크 부패"
+  ],
+  "ae": [
+   "link rot"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1193907"
+ },
+ {
+  "id": "web-archive",
+  "type": "Concept",
+  "ko": "웹 아카이브",
+  "en": "web archive",
+  "ja": "ウェブアーカイブ",
+  "fr": "archive du web",
+  "a": [
+   "웹 아카이브"
+  ],
+  "ae": [
+   "web archive"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2062069"
+ },
+ {
+  "id": "legal-deposit",
+  "type": "Concept",
+  "ko": "납본",
+  "en": "legal deposit",
+  "ja": "納本",
+  "fr": "dépôt légal",
+  "a": [
+   "납본"
+  ],
+  "ae": [
+   "legal deposit"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q384840"
+ },
+ {
+  "id": "digital-preservation",
+  "type": "Concept",
+  "ko": "디지털 보존",
+  "en": "digital preservation",
+  "ja": "デジタル保存",
+  "fr": "conservation numérique",
+  "a": [
+   "디지털 보존"
+  ],
+  "ae": [
+   "digital preservation"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q632897"
+ },
+ {
+  "id": "venue",
+  "type": "Concept",
+  "ko": "공연장",
+  "en": "venue",
+  "ja": "公演会場",
+  "fr": "salle de spectacle",
+  "a": [
+   "공연장"
+  ],
+  "ae": [
+   "venue"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q20780028"
+ },
+ {
+  "id": "venue-rental",
+  "type": "Concept",
+  "ko": "대관",
+  "en": "venue rental",
+  "ja": "貸館",
+  "fr": "location de salle",
+  "a": [
+   "대관"
+  ],
+  "ae": [
+   "venue rental"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "in-house-programming",
+  "type": "Concept",
+  "ko": "기획공연",
+  "en": "in-house programming",
+  "ja": "企画公演",
+  "fr": "programmation maison",
+  "a": [
+   "기획공연"
+  ],
+  "ae": [
+   "in-house programming"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "municipal-ensembles",
+  "type": "Concept",
+  "ko": "시립예술단",
+  "en": "municipal ensembles",
+  "ja": "市立芸術団",
+  "fr": "ensembles municipaux",
+  "a": [
+   "시립예술단"
+  ],
+  "ae": [
+   "municipal ensembles"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "ticket-prices",
+  "type": "Concept",
+  "ko": "티켓 가격",
+  "en": "ticket prices",
+  "ja": "チケット価格",
+  "fr": "prix des billets",
+  "a": [
+   "티켓 가격"
+  ],
+  "ae": [
+   "ticket prices"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "free-admission",
+  "type": "Concept",
+  "ko": "무료 공연",
+  "en": "free admission",
+  "ja": "無料公演",
+  "fr": "entrée libre",
+  "a": [
+   "무료 공연"
+  ],
+  "ae": [
+   "free admission"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "post-rock",
+  "type": "Concept",
+  "ko": "포스트록",
+  "en": "post-rock",
+  "ja": "ポストロック",
+  "fr": "post-rock",
+  "a": [
+   "포스트록",
+   "포스트 록"
+  ],
+  "ae": [
+   "post-rock"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q209137"
+ },
+ {
+  "id": "korean-indie",
+  "type": "Concept",
+  "ko": "한국 인디",
+  "en": "Korean indie",
+  "ja": "韓国インディー",
+  "fr": "indie coréen",
+  "a": [
+   "한국 인디"
+  ],
+  "ae": [
+   "Korean indie"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q60743281"
+ },
+ {
+  "id": "essays",
+  "type": "Concept",
+  "ko": "수상록",
+  "en": "essays",
+  "ja": "随想録",
+  "fr": "essais",
+  "a": [
+   "수상록"
+  ],
+  "ae": [
+   "essays"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "letters",
+  "type": "Concept",
+  "ko": "편지",
+  "en": "letters",
+  "ja": "書簡",
+  "fr": "lettres",
+  "a": [
+   "편지"
+  ],
+  "ae": [
+   "letters"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q133492"
+ },
+ {
+  "id": "translation-reception",
+  "type": "Concept",
+  "ko": "번역 수용",
+  "en": "translation reception",
+  "ja": "翻訳受容",
+  "fr": "réception",
+  "a": [
+   "번역 수용"
+  ],
+  "ae": [
+   "translation reception"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "rasa",
+  "type": "Concept",
+  "ko": "라사",
+  "en": "rasa",
+  "ja": "ラサ",
+  "fr": "rasa",
+  "a": [
+   "라사"
+  ],
+  "ae": [
+   "rasa"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "album-33",
+  "type": "Work",
+  "ko": "33",
+  "en": "33 (Hyukoh album)",
+  "ja": "33",
+  "fr": "33",
+  "a": [
+   "33"
+  ],
+  "ae": [
+   "33"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "number-titles",
+  "type": "Concept",
+  "ko": "숫자 제목",
+  "en": "number titles",
+  "ja": "数字のタイトル",
+  "fr": "titres numériques",
+  "a": [
+   "숫자 제목"
+  ],
+  "ae": [
+   "number titles"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "dialect",
+  "type": "Concept",
+  "ko": "사투리",
+  "en": "dialect",
+  "ja": "方言",
+  "fr": "dialecte",
+  "a": [
+   "사투리"
+  ],
+  "ae": [
+   "dialect"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q33384"
+ },
+ {
+  "id": "rest",
+  "type": "Concept",
+  "ko": "휴식",
+  "en": "rest",
+  "ja": "休息",
+  "fr": "repos",
+  "a": [
+   "휴식"
+  ],
+  "ae": [
+   "rest"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "space-out",
+  "type": "Concept",
+  "ko": "멍때리기",
+  "en": "space out",
+  "ja": "ぼんやり",
+  "fr": "rêverie",
+  "a": [
+   "멍때리기"
+  ],
+  "ae": [
+   "space out"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "guilt",
+  "type": "Concept",
+  "ko": "죄책감",
+  "en": "guilt",
+  "ja": "罪悪感",
+  "fr": "culpabilité",
+  "a": [
+   "죄책감"
+  ],
+  "ae": [
+   "guilt"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q628939"
+ },
+ {
+  "id": "names",
+  "type": "Concept",
+  "ko": "이름",
+  "en": "names",
+  "ja": "名前",
+  "fr": "noms",
+  "a": [
+   "이름"
+  ],
+  "ae": [
+   "names"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q82799"
+ },
+ {
+  "id": "trace",
+  "type": "Concept",
+  "ko": "흔적",
+  "en": "trace",
+  "ja": "痕跡",
+  "fr": "trace",
+  "a": [
+   "흔적"
+  ],
+  "ae": [
+   "trace"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "hauntology",
+  "type": "Concept",
+  "ko": "유령론",
+  "en": "hauntology",
+  "ja": "憑在論",
+  "fr": "hantologie",
+  "a": [
+   "유령론"
+  ],
+  "ae": [
+   "hauntology"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q3127084"
+ },
+ {
+  "id": "funeral",
+  "type": "Concept",
+  "ko": "장례식",
+  "en": "funeral",
+  "ja": "葬式",
+  "fr": "funérailles",
+  "a": [
+   "장례식"
+  ],
+  "ae": [
+   "funeral"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q201676"
+ },
+ {
+  "id": "regret-of-the-era",
+  "type": "Concept",
+  "ko": "시대유감",
+  "en": "regret of the era",
+  "ja": "時代遺憾",
+  "fr": "regret de l'époque",
+  "a": [
+   "시대유감"
+  ],
+  "ae": [
+   "regret of the era"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "administrative-merger",
+  "type": "Concept",
+  "ko": "행정통합",
+  "en": "administrative merger",
+  "ja": "行政統合",
+  "fr": "fusion administrative",
+  "a": [
+   "행정통합"
+  ],
+  "ae": [
+   "administrative merger"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "trend",
+  "type": "Concept",
+  "ko": "유행",
+  "en": "trend",
+  "ja": "流行",
+  "fr": "tendance",
+  "a": [
+   "유행"
+  ],
+  "ae": [
+   "trend"
+  ],
+  "match": false,
+  "tag": true,
+  "qid": "Q13427002"
+ },
+ {
+  "id": "autonomy",
+  "type": "Concept",
+  "ko": "자율성",
+  "en": "autonomy",
+  "ja": "自律",
+  "fr": "autonomie",
+  "a": [
+   "자율성"
+  ],
+  "ae": [
+   "autonomy"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q484105"
+ },
+ {
+  "id": "far-right-turn",
+  "type": "Concept",
+  "ko": "극우화",
+  "en": "far-right turn",
+  "ja": "極右化",
+  "fr": "radicalisation d'extrême droite",
+  "a": [
+   "극우화"
+  ],
+  "ae": [
+   "far-right turn"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "mz-generation",
+  "type": "Concept",
+  "ko": "MZ세대",
+  "en": "MZ generation",
+  "ja": "MZ世代",
+  "fr": "génération MZ",
+  "a": [
+   "MZ세대"
+  ],
+  "ae": [
+   "MZ generation"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q141865101"
+ },
+ {
+  "id": "non-ideology",
+  "type": "Concept",
+  "ko": "비-이데올로기",
+  "en": "non-ideology",
+  "ja": "非イデオロギー",
+  "fr": "non-idéologie",
+  "a": [
+   "비-이데올로기"
+  ],
+  "ae": [
+   "non-ideology"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "political-disaffection",
+  "type": "Concept",
+  "ko": "정치혐오",
+  "en": "political disaffection",
+  "ja": "政治嫌悪",
+  "fr": "désaffection politique",
+  "a": [
+   "정치혐오"
+  ],
+  "ae": [
+   "political disaffection"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "cynicism",
+  "type": "Concept",
+  "ko": "냉소",
+  "en": "cynicism",
+  "ja": "冷笑",
+  "fr": "cynisme",
+  "a": [
+   "냉소"
+  ],
+  "ae": [
+   "cynicism"
+  ],
+  "match": false,
+  "tag": true
+ },
+ {
+  "id": "live-streaming",
+  "type": "Concept",
+  "ko": "라이브 스트리밍",
+  "en": "live streaming",
+  "ja": "ライブ配信",
+  "fr": "diffusion en direct",
+  "a": [
+   "라이브 스트리밍"
+  ],
+  "ae": [
+   "live streaming"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q3027665"
+ },
+ {
+  "id": "relational-density",
+  "type": "Concept",
+  "ko": "관계적 밀도",
+  "en": "relational density",
+  "ja": "関係的密度",
+  "fr": "densité relationnelle",
+  "a": [
+   "관계적 밀도"
+  ],
+  "ae": [
+   "relational density"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "young-men",
+  "type": "Concept",
+  "ko": "청년 남성",
+  "en": "young men",
+  "ja": "若い男性",
+  "fr": "jeunes hommes",
+  "a": [
+   "청년 남성"
+  ],
+  "ae": [
+   "young men"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "trauma",
+  "type": "Concept",
+  "ko": "트라우마",
+  "en": "trauma",
+  "ja": "トラウマ",
+  "fr": "traumatisme",
+  "a": [
+   "트라우마"
+  ],
+  "ae": [
+   "trauma"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q654426"
+ },
+ {
+  "id": "post-traumatic-stress-disorder",
+  "type": "Concept",
+  "ko": "외상 후 스트레스 장애",
+  "en": "post-traumatic stress disorder",
+  "ja": "心的外傷後ストレス障害",
+  "fr": "trouble de stress post-traumatique",
+  "a": [
+   "외상 후 스트레스 장애"
+  ],
+  "ae": [
+   "post-traumatic stress disorder"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q202387"
+ },
+ {
+  "id": "resilience",
+  "type": "Concept",
+  "ko": "회복탄력성",
+  "en": "resilience",
+  "ja": "レジリエンス",
+  "fr": "résilience",
+  "a": [
+   "회복탄력성"
+  ],
+  "ae": [
+   "resilience"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q4105337"
+ },
+ {
+  "id": "disaster-mental-health-support",
+  "type": "Concept",
+  "ko": "재난 심리 지원",
+  "en": "disaster mental health support",
+  "ja": "災害時の心理支援",
+  "fr": "soutien psychologique en cas de catastrophe",
+  "a": [
+   "재난 심리 지원"
+  ],
+  "ae": [
+   "disaster mental health support"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "self-esteem",
+  "type": "Concept",
+  "ko": "자존감",
+  "en": "self-esteem",
+  "ja": "自尊心",
+  "fr": "estime de soi",
+  "a": [
+   "자존감"
+  ],
+  "ae": [
+   "self-esteem"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q10981881"
+ },
+ {
+  "id": "self-evaluation",
+  "type": "Concept",
+  "ko": "자기 평가",
+  "en": "self-evaluation",
+  "ja": "自己評価",
+  "fr": "auto-évaluation",
+  "a": [
+   "자기 평가"
+  ],
+  "ae": [
+   "self-evaluation"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1602656"
+ },
+ {
+  "id": "contingent-self-worth",
+  "type": "Concept",
+  "ko": "조건부 자존감",
+  "en": "contingent self-worth",
+  "ja": "条件付きの自己価値",
+  "fr": "estime de soi conditionnelle",
+  "a": [
+   "조건부 자존감"
+  ],
+  "ae": [
+   "contingent self-worth"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q5165367"
+ },
+ {
+  "id": "issue-timeline",
+  "type": "Concept",
+  "ko": "쟁점 연표",
+  "en": "issue timeline",
+  "ja": "論点年表",
+  "fr": "chronologie des enjeux",
+  "a": [
+   "쟁점 연표"
+  ],
+  "ae": [
+   "issue timeline"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "arts-budget",
+  "type": "Concept",
+  "ko": "문화예술 예산",
+  "en": "arts budget",
+  "ja": "文化芸術予算",
+  "fr": "budget de la culture",
+  "a": [
+   "문화예술 예산"
+  ],
+  "ae": [
+   "arts budget"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "ticket-scalping",
+  "type": "Concept",
+  "ko": "암표",
+  "en": "ticket scalping",
+  "ja": "ダフ屋行為",
+  "fr": "revente de billets",
+  "a": [
+   "암표"
+  ],
+  "ae": [
+   "ticket scalping"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2522563"
+ },
+ {
+  "id": "ai-music",
+  "type": "Concept",
+  "ko": "AI 음악",
+  "en": "AI music",
+  "ja": "AI音楽",
+  "fr": "musique générée par IA",
+  "a": [
+   "AI 음악"
+  ],
+  "ae": [
+   "AI music"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q16254165"
+ },
+ {
+  "id": "statutory-plans",
+  "type": "Concept",
+  "ko": "법정계획",
+  "en": "statutory plans",
+  "ja": "法定計画",
+  "fr": "plans statutaires",
+  "a": [
+   "법정계획"
+  ],
+  "ae": [
+   "statutory plans"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "cultural-policy",
+  "type": "Concept",
+  "ko": "문화정책",
+  "en": "cultural policy",
+  "ja": "文化政策",
+  "fr": "politique culturelle",
+  "a": [
+   "문화정책"
+  ],
+  "ae": [
+   "cultural policy"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1711347"
+ },
+ {
+  "id": "culture-budget",
+  "type": "Concept",
+  "ko": "문화예산",
+  "en": "culture budget",
+  "ja": "文化予算",
+  "fr": "budget de la culture",
+  "a": [
+   "문화예산"
+  ],
+  "ae": [
+   "culture budget"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "youth-culture-pass",
+  "type": "Law",
+  "ko": "청년문화예술패스",
+  "en": "Youth Culture Pass",
+  "ja": "青年文化芸術パス",
+  "fr": "pass culture des jeunes",
+  "a": [
+   "청년문화예술패스"
+  ],
+  "ae": [
+   "Youth Culture Pass"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "arm-s-length-principle",
+  "type": "Concept",
+  "ko": "팔길이 원칙",
+  "en": "arm's-length principle",
+  "ja": "アームズ・レングスの原則",
+  "fr": "principe de distance",
+  "a": [
+   "팔길이 원칙"
+  ],
+  "ae": [
+   "arm's-length principle"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "future-response-fund",
+  "type": "Law",
+  "ko": "미래대응기금",
+  "en": "Future Response Fund",
+  "ja": "未来対応基金",
+  "fr": "fonds de réponse future",
+  "a": [
+   "미래대응기금"
+  ],
+  "ae": [
+   "Future Response Fund"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "intellectual-property",
+  "type": "Concept",
+  "ko": "지식재산",
+  "en": "intellectual property",
+  "ja": "知的財産",
+  "fr": "propriété intellectuelle",
+  "a": [
+   "지식재산"
+  ],
+  "ae": [
+   "intellectual property"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q131257"
+ },
+ {
+  "id": "content-ip",
+  "type": "Concept",
+  "ko": "콘텐츠 IP",
+  "en": "content IP",
+  "ja": "コンテンツIP",
+  "fr": "PI des contenus",
+  "a": [
+   "콘텐츠 IP"
+  ],
+  "ae": [
+   "content IP"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "policy-finance",
+  "type": "Concept",
+  "ko": "정책금융",
+  "en": "policy finance",
+  "ja": "政策金融",
+  "fr": "finance publique",
+  "a": [
+   "정책금융"
+  ],
+  "ae": [
+   "policy finance"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "copyright",
+  "type": "Concept",
+  "ko": "저작권",
+  "en": "copyright",
+  "ja": "著作権",
+  "fr": "droit d'auteur",
+  "a": [
+   "저작권"
+  ],
+  "ae": [
+   "copyright"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1297822"
+ },
+ {
+  "id": "standard-contract",
+  "type": "Concept",
+  "ko": "표준계약서",
+  "en": "standard contract",
+  "ja": "標準契約書",
+  "fr": "contrat type",
+  "a": [
+   "표준계약서"
+  ],
+  "ae": [
+   "standard contract"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "youth-migration",
+  "type": "Concept",
+  "ko": "청년 인구 이동",
+  "en": "youth migration",
+  "ja": "若者の人口移動",
+  "fr": "migration des jeunes",
+  "a": [
+   "청년 인구 이동"
+  ],
+  "ae": [
+   "youth migration"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "youth-employment",
+  "type": "Concept",
+  "ko": "청년 고용",
+  "en": "youth employment",
+  "ja": "若者の雇用",
+  "fr": "emploi des jeunes",
+  "a": [
+   "청년 고용"
+  ],
+  "ae": [
+   "youth employment"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "cultural-participation",
+  "type": "Concept",
+  "ko": "문화 향유",
+  "en": "cultural participation",
+  "ja": "文化享受",
+  "fr": "participation culturelle",
+  "a": [
+   "문화 향유"
+  ],
+  "ae": [
+   "cultural participation"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "generational-discourse",
+  "type": "Concept",
+  "ko": "세대론",
+  "en": "generational discourse",
+  "ja": "世代論",
+  "fr": "discours générationnel",
+  "a": [
+   "세대론"
+  ],
+  "ae": [
+   "generational discourse"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "5-18-distortion",
+  "type": "Concept",
+  "ko": "5·18 왜곡",
+  "en": "5·18 distortion",
+  "ja": "5·18歪曲",
+  "fr": "distorsion du 5·18",
+  "a": [
+   "5·18 왜곡"
+  ],
+  "ae": [
+   "5·18 distortion"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "no-jam-city",
+  "type": "Concept",
+  "ko": "노잼도시",
+  "en": "no-jam city",
+  "ja": "ノジェム都市",
+  "fr": "ville ennuyeuse",
+  "a": [
+   "노잼도시"
+  ],
+  "ae": [
+   "no-jam city"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "platform-liability",
+  "type": "Concept",
+  "ko": "플랫폼 책임",
+  "en": "platform liability",
+  "ja": "プラットフォーム責任",
+  "fr": "responsabilité des plateformes",
+  "a": [
+   "플랫폼 책임"
+  ],
+  "ae": [
+   "platform liability"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "place-names",
+  "type": "Concept",
+  "ko": "지역 이름",
+  "en": "place names",
+  "ja": "地域名",
+  "fr": "noms de lieux",
+  "a": [
+   "지역 이름"
+  ],
+  "ae": [
+   "place names"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q485762"
+ },
+ {
+  "id": "cultural-institution",
+  "type": "Concept",
+  "ko": "문화예술 기관",
+  "en": "cultural institution",
+  "ja": "文化機関",
+  "fr": "institution culturelle",
+  "a": [
+   "문화예술 기관"
+  ],
+  "ae": [
+   "cultural institution"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q3152824"
+ },
+ {
+  "id": "artificial-intelligence",
+  "type": "Concept",
+  "ko": "인공지능",
+  "en": "artificial intelligence",
+  "ja": "人工知能",
+  "fr": "intelligence artificielle",
+  "a": [
+   "인공지능"
+  ],
+  "ae": [
+   "artificial intelligence"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q11660"
+ },
+ {
+  "id": "city-branding",
+  "type": "Concept",
+  "ko": "도시 브랜딩",
+  "en": "city branding",
+  "ja": "都市ブランディング",
+  "fr": "image de la ville",
+  "a": [
+   "도시 브랜딩"
+  ],
+  "ae": [
+   "city branding"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q2090622"
+ },
+ {
+  "id": "basic-plans",
+  "type": "Concept",
+  "ko": "기본계획",
+  "en": "basic plans",
+  "ja": "基本計画",
+  "fr": "plans de base",
+  "a": [
+   "기본계획"
+  ],
+  "ae": [
+   "basic plans"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "sourcebook",
+  "type": "Concept",
+  "ko": "자료집",
+  "en": "sourcebook",
+  "ja": "資料集",
+  "fr": "recueil de sources",
+  "a": [
+   "자료집"
+  ],
+  "ae": [
+   "sourcebook"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "geordie-jazz",
+  "type": "Concept",
+  "ko": "게오르디 재즈",
+  "en": "Geordie jazz",
+  "ja": "ジョーディ・ジャズ",
+  "fr": "jazz geordie",
+  "a": [
+   "게오르디 재즈"
+  ],
+  "ae": [
+   "Geordie jazz"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "spoken-word",
+  "type": "Concept",
+  "ko": "낭독 시",
+  "en": "spoken word",
+  "ja": "詩の朗読",
+  "fr": "poésie parlée",
+  "a": [
+   "낭독 시"
+  ],
+  "ae": [
+   "spoken word"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1428637"
+ },
+ {
+  "id": "messiaen-s-modes",
+  "type": "Concept",
+  "ko": "메시앙 선법",
+  "en": "Messiaen's modes",
+  "ja": "メシアンの旋法",
+  "fr": "modes de Messiaen",
+  "a": [
+   "메시앙 선법"
+  ],
+  "ae": [
+   "Messiaen's modes"
+  ],
+  "match": true,
+  "tag": true
+ },
+ {
+  "id": "mercury-prize",
+  "type": "Concept",
+  "ko": "머큐리 프라이즈",
+  "en": "Mercury Prize",
+  "ja": "マーキュリー賞",
+  "fr": "Mercury Prize",
+  "a": [
+   "머큐리 프라이즈"
+  ],
+  "ae": [
+   "Mercury Prize"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q501876"
+ },
+ {
+  "id": "coal-mining",
+  "type": "Concept",
+  "ko": "탄광",
+  "en": "coal mining",
+  "ja": "炭鉱",
+  "fr": "mine de charbon",
+  "a": [
+   "탄광"
+  ],
+  "ae": [
+   "coal mining"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q12880211"
+ },
+ {
+  "id": "small-but-certain-happiness",
+  "type": "Concept",
+  "ko": "소확행",
+  "en": "small but certain happiness",
+  "ja": "小確幸",
+  "fr": "petit bonheur",
+  "a": [
+   "소확행"
+  ],
+  "ae": [
+   "small but certain happiness"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q76543079"
+ },
+ {
+  "id": "satisficing",
+  "type": "Concept",
+  "ko": "만족화",
+  "en": "satisficing",
+  "ja": "満足化",
+  "fr": "satisficing",
+  "a": [
+   "만족화"
+  ],
+  "ae": [
+   "satisficing"
+  ],
+  "match": true,
+  "tag": true,
+  "qid": "Q1578122"
+ },
+ {
+  "id": "meaning",
+  "type": "Concept",
+  "ko": "의미",
+  "en": "meaning",
+  "ja": "意味",
+  "fr": "sens",
+  "a": [
+   "의미"
+  ],
+  "ae": [
+   "meaning"
+  ],
+  "match": false,
+  "tag": true
+ }
+]

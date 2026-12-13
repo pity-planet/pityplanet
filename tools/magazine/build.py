@@ -1452,7 +1452,7 @@ def main():
     if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
-    for old in ('issues', 'about', 'projects', 'series', 'search'):
+    for old in ('issues', 'about', 'projects', 'series', 'search', 'concepts', 'data'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     SERIES.clear(); SERIES.update(build_series(issues))
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues), 'issues/category/index.html': page_category(issues), 'issues/all/index.html': page_all(issues),
@@ -1492,7 +1492,22 @@ def main():
             pages[f'issues/{old}/index.html'] = (f'<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>.webwobble</title>'
                 f'<link rel="canonical" href="{u}"><meta http-equiv="refresh" content="0;url={u}"><meta name="robots" content="noindex">'
                 f'<script>location.replace({json.dumps(u)}+location.hash)</script></head><body><p><a href="{u}">{u}</a></p></body></html>')
+    # semantic layer: concept pages, linked data files, JSON-LD (tools/magazine/semweb*.py)
+    sem_files = {}
+    try:
+        import semweb_pages
+        sem_files = semweb_pages.extend(pages, issues, sys.modules[__name__])
+    except Exception as e:
+        import traceback; traceback.print_exc(); print('semantic layer skipped:', e)
     for p, s in pages.items(): write(p, s.replace('@@CANON@@', SITE + (p[:-10] if p.endswith('index.html') else p)))
+    for p, s in sem_files.items(): write(p, s)
+    if sem_files:
+        sm = os.path.join(ROOT, 'sitemap.xml')
+        try:
+            x = open(sm, encoding='utf-8').read()
+            extra = ''.join(f'<url><loc>{SITE}{p[:-10]}</loc></url>' for p in pages if p.startswith(('concepts/', 'data/')) and p.endswith('index.html'))
+            open(sm, 'w', encoding='utf-8').write(x.replace('</urlset>', extra + '</urlset>'))
+        except Exception as e: print('sitemap not extended', e)
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     for f in ('favicon.svg', 'favicon_32.png', 'favicon_192.png'): shutil.copy(os.path.join(HERE, 'logo', f), os.path.join(ROOT, 'mag', 'img', f))
     import webplates
