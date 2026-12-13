@@ -164,3 +164,9 @@
 .pagehd.has-cv .ihd-cv{grid-column:2;grid-row:1/span 8;margin:0}
 .pagehd.has-cv .ihd-cv img{display:block;width:100%;height:auto;image-rendering:auto;outline:1px solid rgba(11,11,11,.35);box-shadow:0 30px 60px -30px rgba(11,11,11,.55)}
 @media(max-width:980px){.pagehd.has-cv>.in{display:block}.pagehd.has-cv .ihd-cv{max-width:420px;margin:0 0 28px}}
+
+/* ---- series sticker above titles (adviser 12/13) ---- */
+.ser{display:table;margin:0 0 .5em;padding:.42em .7em .34em;background:var(--a,#FF3D00);color:#F7F3EA;font:700 12px/1.25 'MagPx','MagKR',sans-serif;letter-spacing:.02em;transform:rotate(-1.6deg);transform-origin:left center;box-shadow:2px 2px 0 #0B0B0B;max-width:100%;white-space:normal;word-break:keep-all}
+.ser-l{font-size:15px;margin-bottom:.9em}
+.row .t .ser{font-size:11px}
+@media(max-width:600px){.ser{font-size:11px}.ser-l{font-size:13px}}
