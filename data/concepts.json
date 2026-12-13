@@ -92,7 +92,7 @@
   "ja": "",
   "fr": "",
   "wikidata": "Q181529",
-  "articles": 2,
+  "articles": 1,
   "page": "https://pity-planet.github.io/pityplanet/concepts/herbert-simon/"
  },
  {
@@ -416,7 +416,7 @@
   "ja": "",
   "fr": "",
   "wikidata": "Q569003",
-  "articles": 1,
+  "articles": 2,
   "page": "https://pity-planet.github.io/pityplanet/concepts/brian-eno/"
  },
  {
@@ -956,7 +956,7 @@
   "ja": "",
   "fr": "",
   "wikidata": "Q84",
-  "articles": 2,
+  "articles": 3,
   "page": "https://pity-planet.github.io/pityplanet/concepts/london/"
  },
  {
@@ -2900,7 +2900,7 @@
   "ja": "公演",
   "fr": "spectacle vivant",
   "wikidata": "Q184485",
-  "articles": 16,
+  "articles": 17,
   "page": "https://pity-planet.github.io/pityplanet/concepts/performing-arts/"
  },
  {
@@ -3140,7 +3140,7 @@
   "ja": "ポストロック",
   "fr": "post-rock",
   "wikidata": "Q209137",
-  "articles": 5,
+  "articles": 6,
   "page": "https://pity-planet.github.io/pityplanet/concepts/post-rock/"
  },
  {
@@ -4136,7 +4136,7 @@
   "ja": "ベース",
   "fr": "basse",
   "wikidata": null,
-  "articles": 6,
+  "articles": 7,
   "page": "https://pity-planet.github.io/pityplanet/concepts/bass-guitar/"
  },
  {
@@ -4160,7 +4160,7 @@
   "ja": "トーク・トーク",
   "fr": "Talk Talk",
   "wikidata": null,
-  "articles": 3,
+  "articles": 4,
   "page": "https://pity-planet.github.io/pityplanet/concepts/talk-talk/"
  },
  {
@@ -4258,5 +4258,65 @@
   "wikidata": null,
   "articles": 1,
   "page": "https://pity-planet.github.io/pityplanet/concepts/dynamic-range/"
+ },
+ {
+  "id": "bark-psychosis",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/#thing",
+  "type": "Concept",
+  "ko": "바크 사이코시스",
+  "en": "Bark Psychosis",
+  "ja": "バーク・サイコシス",
+  "fr": "Bark Psychosis",
+  "wikidata": null,
+  "articles": 2,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/"
+ },
+ {
+  "id": "st-john-s-church",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/st-john-s-church/#thing",
+  "type": "Concept",
+  "ko": "세인트 존 교회",
+  "en": "St John's Church",
+  "ja": "セント・ジョンズ教会",
+  "fr": "église St John",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/st-john-s-church/"
+ },
+ {
+  "id": "simon-reynolds",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/simon-reynolds/#thing",
+  "type": "Concept",
+  "ko": "사이먼 레이놀즈",
+  "en": "Simon Reynolds",
+  "ja": "サイモン・レイノルズ",
+  "fr": "Simon Reynolds",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/simon-reynolds/"
+ },
+ {
+  "id": "studio-recording",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/studio-recording/#thing",
+  "type": "Concept",
+  "ko": "스튜디오 녹음",
+  "en": "studio recording",
+  "ja": "スタジオ録音",
+  "fr": "enregistrement en studio",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/studio-recording/"
+ },
+ {
+  "id": "graham-sutton",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/graham-sutton/#thing",
+  "type": "Concept",
+  "ko": "그레이엄 서튼",
+  "en": "Graham Sutton",
+  "ja": "グレアム・サットン",
+  "fr": "Graham Sutton",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/graham-sutton/"
  }
 ]

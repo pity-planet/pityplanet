@@ -138,7 +138,7 @@
         schema:issueNumber 3 ;
         schema:name "3호 〈장례식〉"@ko, "Issue 03 “Funeral”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/kim-min-gi/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-laughing-stock/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/kim-min-gi/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-laughing-stock/#article>, <https://pity-planet.github.io/pityplanet/issues/03/bark-psychosis-hex/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2027-01" ;
         schema:description "2026년 7월 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 없어진 뒤에도 그 이름으로 해 온 일을 어떻게 이어 가고 기록할지를 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관의 역할에서 따져 본다. 영국 재즈 앨범 한 장이 한 도시를 적은 방식도 함께 읽는다."@ko, "In July 2026 the name Gwangju Metropolitan City disappeared from the law. Issue 03 asks how the work done under that name can continue and be recorded, through the culture budget, statutory culture plans, and the roles of young people and arts institutions. It also reads how one British jazz album wrote down a city."@en ;
@@ -416,11 +416,34 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
         schema:keywords "토크 토크", "포스트록", "마크 홀리스", "거리 마이킹", "즉흥 연주", "버브 레코드", "다이내믹 레인지", "Talk Talk", "post-rock", "Mark Hollis", "distance miking", "improvisation", "Verve Records", "dynamic range" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/improvisation/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mark-hollis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/distance-miking/#thing>, <https://pity-planet.github.io/pityplanet/concepts/dynamic-range/#thing>, <https://pity-planet.github.io/pityplanet/concepts/verve-records/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/herbert-simon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/paris/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/paris/#thing> ;
         schema:citation <https://consequence.net/2023/02/best-post-rock-albums/3/>, <https://en.wikipedia.org/wiki/Post-rock>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <https://en.wikipedia.org/wiki/Laughing_Stock>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://en.wikipedia.org/wiki/Talk_Talk>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <http://www.snowinberlin.com/laughingstock.html>, <https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/>, <https://thequietus.com/?p=6963>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://dr.loudness-war.info/album/view/220287>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://www.cdc.gov/niosh/noise/about/noise.html>, <https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports>, <https://pity-planet.github.io/pityplanet/data/#ref-e91f1666cb>, <https://en.wikipedia.org/wiki/Mark_Hollis> ;
         schema:wordCount 3967 ;
         schema:timeRequired "PT27M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-talk-talk-laughing-stock.png" .
+
+<https://pity-planet.github.io/pityplanet/issues/03/bark-psychosis-hex/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/03/bark-psychosis-hex/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/03/bark-psychosis-hex/" ;
+        schema:headline "Bark Psychosis(바크 사이코시스) 〈Hex〉, 교회와 스튜디오를 옮겨 다니며 만든 앨범은 왜 포스트록의 출발점으로 불릴까?"@ko, "Bark Psychosis, Hex: Why Is an Album Built Across a Church and Studios Called the Start of Post-Rock?"@en ;
+        schema:name "Bark Psychosis(바크 사이코시스) 〈Hex〉, 교회와 스튜디오를 옮겨 다니며 만든 앨범은 왜 포스트록의 출발점으로 불릴까?"@ko, "Bark Psychosis, Hex: Why Is an Album Built Across a Church and Studios Called the Start of Post-Rock?"@en ;
+        schema:alternativeHeadline "1994년 2월에 나온 바크 사이코시스의 첫 앨범 〈Hex〉는 교회와 여러 스튜디오, 서튼의 집에서 조각을 쌓아 만들어졌고, 평론가 사이먼 레이놀즈가 포스트록이라는 말을 퍼뜨릴 때 가장 먼저 든 앨범 가운데 하나이다."@ko, "Hex (1994) was assembled piece by piece in a church, several studios and a private flat, and critic Simon Reynolds named post-rock while writing about it."@en ;
+        schema:abstract "〈Hex〉가 포스트록의 출발점으로 불리는 것은 어떤 고정된 소리 때문이라기보다, 교회와 여러 스튜디오, 작곡가 서튼의 집을 옮겨 다니며 조각을 쌓아 올린 만드는 방식 때문이라고 읽는 것이 자료와 가장 잘 맞는다는 것이 이 글의 결론이다. 포스트록이라는 말은 처음부터 정해진 장르 이름이 아니었다. 평론가 사이먼 레이놀즈가 1990년대 초 영국의 실험적인 록을 묶으려고 쓴 말이었고, 뒤에 기악 위주의 웅장한 록을 가리키는 쪽으로 좁아졌다. 영향 관계는 서튼과 시넷의 인터뷰, 앨범 크레디트로 확인되는 것과 평론가가 곁에 놓은 비교로 나누어 읽는다. 장르 이름이 어떻게 붙고 굳어지는지, 한 장의 앨범이 어떻게 기원으로 불리게 되는지 궁금한 독자에게 권한다."@ko, "This piece asks why Hex, the 1994 debut of the London band Bark Psychosis, is called a starting point of post-rock, and through what process the album was actually made. It concludes that Hex was assembled piece by piece across a church, several studios and a private flat, and that the term post-rock is best read as naming that way of building more than any fixed sound. The term was not a settled genre name at first. The critic Simon Reynolds used it in the early 1990s to group experimental British guitar bands, and it later narrowed to epic instrumental rock. The article follows the band's formation and the single Scum, the five-stage recording process, the loss of members during the sessions, and the seven tracks in order. It then separates lineage that the musicians and the credits confirm from comparisons that critics have made, traces the origin of the term, compares the reception in 1994 with the 2017 reissue, and follows what Graham Sutton did afterwards. Interviews with Sutton and Simnett, the album credits and contemporary and later reviews are the evidence; points on which sources disagree are set out in the last chapter."@en ;
+        schema:datePublished "2026-12-12" ;
+        schema:inLanguage "ko" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/03/#issue> ;
+        schema:articleSection "소개"@ko, "Reviews"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
+        schema:keywords "바크 사이코시스", "포스트록", "세인트 존 교회", "사이먼 레이놀즈", "토크 토크", "스튜디오 녹음", "그레이엄 서튼", "Bark Psychosis", "post-rock", "St John's Church", "Simon Reynolds", "Talk Talk", "studio recording", "Graham Sutton" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/simon-reynolds/#thing>, <https://pity-planet.github.io/pityplanet/concepts/graham-sutton/#thing>, <https://pity-planet.github.io/pityplanet/concepts/st-john-s-church/#thing>, <https://pity-planet.github.io/pityplanet/concepts/studio-recording/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/brian-eno/#thing>, <https://pity-planet.github.io/pityplanet/concepts/london/#thing> ;
+        schema:citation <https://musicbrainz.org/release/6c13438f-0179-3d15-b6c8-03da5231d3fa>, <https://www.electronicsound.co.uk/features/long-reads/bark-psychosis-lets-talk-about-hex-baby/>, <https://post-rock.lv/bark2.htm>, <https://thequietus.com/interviews/bark-psychosis-hex-graham-sutton-interview/>, <https://stereogum.com/2031861/bark-psychosis-hex-turns-25/columns/sounding-board>, <https://theshfl.com/guide/The-Double-Birth-of-PostRock>, <https://pitchfork.com/reviews/albums/bark-psychosis-hex/>, <http://www.factmag.com/2017/07/06/post-rock-pioneers-bark-psychosis-reissue-legendary-debut-album-hex/>, <https://www.officialcharts.com/charts/independent-albums-chart/20170922/131/>, <https://recordcollectormag.com/articles/under-the-radar-bark-psychosis>, <https://blissout.blogspot.com/2017/08/post-rock-post-rock-rock-pre-post-rock.html>, <https://thequietus.com/quietus-reviews/bark-psychosis-hex-album-review/>, <https://insheepsclothinghifi.com/bark-psychosis-to-boymerang/>, <https://www.headheritage.co.uk/unsung/reviews/bark-psychosis-hex>, <https://musicbrainz.org/release-group/3278dfb5-2346-38f5-86d8-3ce249afc7dc>, <https://www.sicmagazine.net/15536/the-sound-of-the-underground-bark-psychosis-hex-revisited/>, <https://www.officialcharts.com/albums/talk-talk-spirit-of-eden/>, <https://www.officialcharts.com/albums/talk-talk-laughing-stock/>, <https://www.sibetrans.com/etno/public/docs/13-fellone_1.pdf>, <https://fastnbulbous.com/lucky-94/>, <https://blissout.blogspot.com/2005/07/bizzare-confluence-of-pieces-on-uk.html>, <https://atomicworkshop.net/consequence-of-sound-the-semantics-of-post-rock/>, <https://pity-planet.github.io/pityplanet/data/#ref-574cbeb3eb>, <https://en.wikipedia.org/wiki/Post-rock>, <https://www.officialcharts.com/albums/blur-parklife/>, <https://www.officialcharts.com/albums/oasis-definitely-maybe/>, <https://en.wikipedia.org/wiki/Hex_(Bark_Psychosis_album>, <https://blissout.blogspot.com/2010/03/even-earlier-post-rock-david-griffiths.html> ;
+        schema:wordCount 5630 ;
+        schema:timeRequired "PT38M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-bark-psychosis-hex.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>
     a schema:ScholarlyArticle ;
@@ -4080,6 +4103,41 @@
         schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
         schema:termCode "dynamic-range" .
 
+<https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/#thing>
+    a schema:DefinedTerm ;
+        schema:name "바크 사이코시스"@ko, "Bark Psychosis"@en, "バーク・サイコシス"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/bark-psychosis/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "bark-psychosis" .
+
+<https://pity-planet.github.io/pityplanet/concepts/st-john-s-church/#thing>
+    a schema:DefinedTerm ;
+        schema:name "세인트 존 교회"@ko, "St John's Church"@en, "セント・ジョンズ教会"@ja, "église St John"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/st-john-s-church/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "st-john-s-church" .
+
+<https://pity-planet.github.io/pityplanet/concepts/simon-reynolds/#thing>
+    a schema:DefinedTerm ;
+        schema:name "사이먼 레이놀즈"@ko, "Simon Reynolds"@en, "サイモン・レイノルズ"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/simon-reynolds/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "simon-reynolds" .
+
+<https://pity-planet.github.io/pityplanet/concepts/studio-recording/#thing>
+    a schema:DefinedTerm ;
+        schema:name "스튜디오 녹음"@ko, "studio recording"@en, "スタジオ録音"@ja, "enregistrement en studio"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/studio-recording/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "studio-recording" .
+
+<https://pity-planet.github.io/pityplanet/concepts/graham-sutton/#thing>
+    a schema:DefinedTerm ;
+        schema:name "그레이엄 서튼"@ko, "Graham Sutton"@en, "グレアム・サットン"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/graham-sutton/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "graham-sutton" .
+
 <https://www.ytn.co.kr/_ln/0103_202501211912005758>
     a schema:CreativeWork ;
         schema:name "법원 폭동 체포 절반이 2030...앞장선 ‘젊은 극우’" ;
@@ -6128,6 +6186,188 @@
         schema:name "Mark Hollis" ;
         schema:url "https://en.wikipedia.org/wiki/Mark_Hollis" ;
         schema:description "위키백과. 「Mark Hollis」(영어). https://en.wikipedia.org/wiki/Mark_Hollis" .
+
+<https://musicbrainz.org/release/6c13438f-0179-3d15-b6c8-03da5231d3fa>
+    a schema:CreativeWork ;
+        schema:name "Hex" ;
+        schema:url "https://musicbrainz.org/release/6c13438f-0179-3d15-b6c8-03da5231d3fa" ;
+        schema:datePublished "1994" ;
+        schema:description "MusicBrainz. 「Hex」 영국판(Circa, CIRCD 29, 1994.2.14)의 곡 길이와 프로듀서 표기. https://musicbrainz.org/release/6c13438f-0179-3d15-b6c8-03da5231d3fa" .
+
+<https://www.electronicsound.co.uk/features/long-reads/bark-psychosis-lets-talk-about-hex-baby/>
+    a schema:CreativeWork ;
+        schema:name "Bark Psychosis: Let's Talk About 'Hex', Baby" ;
+        schema:url "https://www.electronicsound.co.uk/features/long-reads/bark-psychosis-lets-talk-about-hex-baby/" ;
+        schema:datePublished "2017" ;
+        schema:description "Mat Smith. 「Bark Psychosis: Let's Talk About 'Hex', Baby」(영어). Electronic Sound. 2017.9.14. https://www.electronicsound.co.uk/features/long-reads/bark-psychosis-lets-talk-about-hex-baby/" .
+
+<https://post-rock.lv/bark2.htm>
+    a schema:CreativeWork ;
+        schema:name "Interview with Graham Sutton" ;
+        schema:url "https://post-rock.lv/bark2.htm" ;
+        schema:datePublished "1994" ;
+        schema:description "「Interview with Graham Sutton」(영어). 미국 팬진 Audrie's Diary, 1994. post-rock.lv 전재. 같은 쪽에 〈Hex〉와 〈Game Over〉 평, 밴드 이력이 함께 실려 있다. https://post-rock.lv/bark2.htm" .
+
+<https://thequietus.com/interviews/bark-psychosis-hex-graham-sutton-interview/>
+    a schema:CreativeWork ;
+        schema:name "I Put A Spell On You: The Story Of Bark Psychosis & Hex" ;
+        schema:url "https://thequietus.com/interviews/bark-psychosis-hex-graham-sutton-interview/" ;
+        schema:datePublished "2014" ;
+        schema:description "Wyndham Wallace. 「I Put A Spell On You: The Story Of Bark Psychosis & Hex」(영어). The Quietus. 2014.8.14. 서튼과 시넷, 레너드, 조시 인터뷰를 엮은 취재기이다. 이 자료에 기댄 대목의 다수는 인터뷰에 응한 당사자들의 회고이다. https://thequietus.com/interviews/bark-psychosis-hex-graham-sutton-interview/" .
+
+<https://stereogum.com/2031861/bark-psychosis-hex-turns-25/columns/sounding-board>
+    a schema:CreativeWork ;
+        schema:name "Post Mortem: The Legacy Of Bark Psychosis' Hex At 25" ;
+        schema:url "https://stereogum.com/2031861/bark-psychosis-hex-turns-25/columns/sounding-board" ;
+        schema:datePublished "2019" ;
+        schema:description "Ian King. 「Post Mortem: The Legacy Of Bark Psychosis' Hex At 25」(영어). Stereogum. 2019.2.14. https://stereogum.com/2031861/bark-psychosis-hex-turns-25/columns/sounding-board" .
+
+<https://theshfl.com/guide/The-Double-Birth-of-PostRock>
+    a schema:CreativeWork ;
+        schema:name "The Double Birth of Post-Rock" ;
+        schema:url "https://theshfl.com/guide/The-Double-Birth-of-PostRock" ;
+        schema:description "「The Double Birth of Post-Rock」(영어). Shfl. https://theshfl.com/guide/The-Double-Birth-of-PostRock" .
+
+<https://pitchfork.com/reviews/albums/bark-psychosis-hex/>
+    a schema:CreativeWork ;
+        schema:name "Bark Psychosis: Hex Album Review" ;
+        schema:url "https://pitchfork.com/reviews/albums/bark-psychosis-hex/" ;
+        schema:datePublished "2024" ;
+        schema:description "Colin Joyce. 「Bark Psychosis: Hex Album Review」(영어). Pitchfork. 2024.4.21. https://pitchfork.com/reviews/albums/bark-psychosis-hex/" .
+
+<http://www.factmag.com/2017/07/06/post-rock-pioneers-bark-psychosis-reissue-legendary-debut-album-hex/>
+    a schema:CreativeWork ;
+        schema:name "Post-rock pioneers Bark Psychosis reissue legendary debut album Hex" ;
+        schema:url "http://www.factmag.com/2017/07/06/post-rock-pioneers-bark-psychosis-reissue-legendary-debut-album-hex/" ;
+        schema:datePublished "2017" ;
+        schema:description "「Post-rock pioneers Bark Psychosis reissue legendary debut album Hex」(영어). FACT. 2017.7.6. http://www.factmag.com/2017/07/06/post-rock-pioneers-bark-psychosis-reissue-legendary-debut-album-hex/" .
+
+<https://www.officialcharts.com/charts/independent-albums-chart/20170922/131/>
+    a schema:CreativeWork ;
+        schema:name "Official Independent Albums Chart on 22/9/2017" ;
+        schema:url "https://www.officialcharts.com/charts/independent-albums-chart/20170922/131/" ;
+        schema:datePublished "2017" ;
+        schema:description "Official Charts Company. 「Official Independent Albums Chart on 22/9/2017」(영어). 48위 신규 진입 표기. https://www.officialcharts.com/charts/independent-albums-chart/20170922/131/" .
+
+<https://recordcollectormag.com/articles/under-the-radar-bark-psychosis>
+    a schema:CreativeWork ;
+        schema:name "Under The Radar: Bark Psychosis" ;
+        schema:url "https://recordcollectormag.com/articles/under-the-radar-bark-psychosis" ;
+        schema:description "Chris Wheatley. 「Under The Radar: Bark Psychosis」(영어). Record Collector 587호. https://recordcollectormag.com/articles/under-the-radar-bark-psychosis" .
+
+<https://blissout.blogspot.com/2017/08/post-rock-post-rock-rock-pre-post-rock.html>
+    a schema:CreativeWork ;
+        schema:name "post-rock / post-rock-rock / pre-post-rock" ;
+        schema:url "https://blissout.blogspot.com/2017/08/post-rock-post-rock-rock-pre-post-rock.html" ;
+        schema:datePublished "2017" ;
+        schema:description "Simon Reynolds. 「post-rock / post-rock-rock / pre-post-rock」(영어). Blissblog. 2017.8.9. https://blissout.blogspot.com/2017/08/post-rock-post-rock-rock-pre-post-rock.html" .
+
+<https://thequietus.com/quietus-reviews/bark-psychosis-hex-album-review/>
+    a schema:CreativeWork ;
+        schema:name "Bark Psychosis — Hex" ;
+        schema:url "https://thequietus.com/quietus-reviews/bark-psychosis-hex-album-review/" ;
+        schema:datePublished "2017" ;
+        schema:description "Lottie Brazier. 「Bark Psychosis — Hex」(영어). The Quietus. 2017.9.22. https://thequietus.com/quietus-reviews/bark-psychosis-hex-album-review/" .
+
+<https://insheepsclothinghifi.com/bark-psychosis-to-boymerang/>
+    a schema:CreativeWork ;
+        schema:name "From Bark Psychosis to Boymerang and Beyond: Graham Sutton's Move from Post-Rock to Drum 'n Bass (and Back Again)" ;
+        schema:url "https://insheepsclothinghifi.com/bark-psychosis-to-boymerang/" ;
+        schema:description "「From Bark Psychosis to Boymerang and Beyond: Graham Sutton's Move from Post-Rock to Drum 'n Bass (and Back Again)」(영어). In Sheep's Clothing. https://insheepsclothinghifi.com/bark-psychosis-to-boymerang/" .
+
+<https://www.headheritage.co.uk/unsung/reviews/bark-psychosis-hex>
+    a schema:CreativeWork ;
+        schema:name "Bark Psychosis – Hex" ;
+        schema:url "https://www.headheritage.co.uk/unsung/reviews/bark-psychosis-hex" ;
+        schema:description "「Bark Psychosis – Hex」(영어). Head Heritage, Unsung 리뷰. https://www.headheritage.co.uk/unsung/reviews/bark-psychosis-hex" .
+
+<https://musicbrainz.org/release-group/3278dfb5-2346-38f5-86d8-3ce249afc7dc>
+    a schema:CreativeWork ;
+        schema:name "A Street Scene" ;
+        schema:url "https://musicbrainz.org/release-group/3278dfb5-2346-38f5-86d8-3ce249afc7dc" ;
+        schema:datePublished "1994" ;
+        schema:description "MusicBrainz. 「A Street Scene」 싱글(1994.1.10). https://musicbrainz.org/release-group/3278dfb5-2346-38f5-86d8-3ce249afc7dc" .
+
+<https://www.sicmagazine.net/15536/the-sound-of-the-underground-bark-psychosis-hex-revisited/>
+    a schema:CreativeWork ;
+        schema:name "The sound of the underground – Bark Psychosis', Hex revisited" ;
+        schema:url "https://www.sicmagazine.net/15536/the-sound-of-the-underground-bark-psychosis-hex-revisited/" ;
+        schema:datePublished "2021" ;
+        schema:description "Jon Attwood. 「The sound of the underground – Bark Psychosis', Hex revisited」(영어). [sic] Magazine. 2021.5.30. https://www.sicmagazine.net/15536/the-sound-of-the-underground-bark-psychosis-hex-revisited/" .
+
+<https://www.officialcharts.com/albums/talk-talk-spirit-of-eden/>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk — Spirit of Eden" ;
+        schema:url "https://www.officialcharts.com/albums/talk-talk-spirit-of-eden/" ;
+        schema:datePublished "1988" ;
+        schema:description "Official Charts Company. 「Talk Talk — Spirit of Eden」(영어). 첫 차트 진입 1988.9.24, 최고 19위. https://www.officialcharts.com/albums/talk-talk-spirit-of-eden/" .
+
+<https://www.officialcharts.com/albums/talk-talk-laughing-stock/>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk — Laughing Stock" ;
+        schema:url "https://www.officialcharts.com/albums/talk-talk-laughing-stock/" ;
+        schema:datePublished "1991" ;
+        schema:description "Official Charts Company. 「Talk Talk — Laughing Stock」(영어). 첫 차트 진입 1991.9.28, 최고 26위. https://www.officialcharts.com/albums/talk-talk-laughing-stock/" .
+
+<https://www.sibetrans.com/etno/public/docs/13-fellone_1.pdf>
+    a schema:CreativeWork ;
+        schema:name "El estudio de grabación como elemento clave en la concepción del post-rock de Simon Reynolds" ;
+        schema:url "https://www.sibetrans.com/etno/public/docs/13-fellone_1.pdf" ;
+        schema:datePublished "2020" ;
+        schema:description "Ugo Fellone. 「El estudio de grabación como elemento clave en la concepción del post-rock de Simon Reynolds」(스페인어). Cuadernos de Etnomusicología 15(2), 2020. 레이놀즈의 멜로디 메이커(1993.10), 모조(1994.3), 더 와이어 123호(1994.5, 28~35쪽) 글을 분석한 논문. https://www.sibetrans.com/etno/public/docs/13-fellone_1.pdf" .
+
+<https://fastnbulbous.com/lucky-94/>
+    a schema:CreativeWork ;
+        schema:name "Fester's Lucky 13: 1994" ;
+        schema:url "https://fastnbulbous.com/lucky-94/" ;
+        schema:datePublished "1994" ;
+        schema:description "A.S. Van Dorston. 「Fester's Lucky 13: 1994」(영어). Fast 'n' Bulbous. 2024.3.29. https://fastnbulbous.com/lucky-94/" .
+
+<https://blissout.blogspot.com/2005/07/bizzare-confluence-of-pieces-on-uk.html>
+    a schema:CreativeWork ;
+        schema:name "Bizzare confluence of pieces on UK music in the early-to-mid Nineties" ;
+        schema:url "https://blissout.blogspot.com/2005/07/bizzare-confluence-of-pieces-on-uk.html" ;
+        schema:datePublished "2005" ;
+        schema:description "Simon Reynolds. 「Bizzare confluence of pieces on UK music in the early-to-mid Nineties」(영어). Blissblog. 2005.7.14. https://blissout.blogspot.com/2005/07/bizzare-confluence-of-pieces-on-uk.html" .
+
+<https://atomicworkshop.net/consequence-of-sound-the-semantics-of-post-rock/>
+    a schema:CreativeWork ;
+        schema:name "Consequence of Sound's Aux Out: The Semantics of Post Rock" ;
+        schema:url "https://atomicworkshop.net/consequence-of-sound-the-semantics-of-post-rock/" ;
+        schema:description "Kenny Bloggins. 「Consequence of Sound's Aux Out: The Semantics of Post Rock」(영어). Atomic Workshop. 슬린트와 포스트록의 정의를 둘러싼 칼럼과 스콧 테넌트 인터뷰. https://atomicworkshop.net/consequence-of-sound-the-semantics-of-post-rock/" .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-574cbeb3eb>
+    a schema:CreativeWork ;
+        schema:name "Post-Rock" ;
+        schema:datePublished "2004" ;
+        schema:description "Simon Reynolds. 「Post-Rock」. Christoph Cox·Daniel Warner 엮음, 『Audio Culture: Readings in Modern Music』(영어). Continuum, 2004, 358~364쪽." .
+
+<https://www.officialcharts.com/albums/blur-parklife/>
+    a schema:CreativeWork ;
+        schema:name "Blur — Parklife" ;
+        schema:url "https://www.officialcharts.com/albums/blur-parklife/" ;
+        schema:datePublished "1994" ;
+        schema:description "Official Charts Company. 「Blur — Parklife」(영어). 첫 차트 진입 1994.5.7, 최고 1위. https://www.officialcharts.com/albums/blur-parklife/" .
+
+<https://www.officialcharts.com/albums/oasis-definitely-maybe/>
+    a schema:CreativeWork ;
+        schema:name "Oasis — Definitely Maybe" ;
+        schema:url "https://www.officialcharts.com/albums/oasis-definitely-maybe/" ;
+        schema:datePublished "1994" ;
+        schema:description "Official Charts Company. 「Oasis — Definitely Maybe」(영어). 첫 차트 진입 1994.9.10, 최고 1위. https://www.officialcharts.com/albums/oasis-definitely-maybe/" .
+
+<https://en.wikipedia.org/wiki/Hex_(Bark_Psychosis_album>
+    a schema:CreativeWork ;
+        schema:name "Hex (Bark Psychosis album)" ;
+        schema:url "https://en.wikipedia.org/wiki/Hex_(Bark_Psychosis_album" ;
+        schema:description "「Hex (Bark Psychosis album)」(영어). Wikipedia. 앨범 소개 가운데 교회 한 곳만 녹음 장소로 적은 서술의 확인용이며, 다른 사실의 근거로 쓰지 않았다. https://en.wikipedia.org/wiki/Hex_(Bark_Psychosis_album)" .
+
+<https://blissout.blogspot.com/2010/03/even-earlier-post-rock-david-griffiths.html>
+    a schema:CreativeWork ;
+        schema:name "an even earlier post-rock" ;
+        schema:url "https://blissout.blogspot.com/2010/03/even-earlier-post-rock-david-griffiths.html" ;
+        schema:datePublished "2010" ;
+        schema:description "Simon Reynolds. 「an even earlier post-rock」(영어). Blissblog. 2010.3.12. 독자 David Griffiths가 찾은 Time 1967.9.22 기사 인용. https://blissout.blogspot.com/2010/03/even-earlier-post-rock-david-griffiths.html" .
 
 <https://www.ytn.co.kr/_ln/0102_202605182255568619>
     a schema:CreativeWork ;
