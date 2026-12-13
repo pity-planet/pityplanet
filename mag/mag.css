@@ -529,3 +529,6 @@ sup.fn a[aria-expanded=true]{background:var(--a);color:#fff}
 .fc-blk b{font-family:'MagPx','MagKR',sans-serif;font-size:14cqw;color:#fff;letter-spacing:-.02em}
 
 .in.prose p,.summary .sb .sp{text-align:justify}
+
+html[lang=ko] .art-text li:not(.refl li){text-align:justify;word-break:normal}
+html[lang=ko] .art-text ol.refl li{text-align:left}
