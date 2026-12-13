@@ -1,10 +1,10 @@
 ---
 title_en: "A Share of Whim"
-title_ko: "추천 목록 속 내 취향은 얼마만큼 반영되었을까?"
+title_ko: "유튜브 추천 알고리즘 속, 내 취향은 얼마만큼 반영되었을까?"
 dek_en: Opening letter for Issue 1.
 dek_ko: 만드는 쪽에서 고르는 쪽으로 옮겨 간 기획의 흐름, 그리고 1호 「시대의 변덕」.
 cover_en: A Share of Whim
-cover_ko: 추천 목록 속 내 취향은 얼마만큼 반영되었을까?
+cover_ko: 유튜브 추천 알고리즘 속, 내 취향은 얼마만큼 반영되었을까?
 tag_en: Opening
 tag_ko: 여는 글
 section: 여는 글

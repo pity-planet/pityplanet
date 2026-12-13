@@ -1,6 +1,6 @@
 ---
 title_en: The MZ Generation and Jeonnam-Gwangju, 2025–2026
-title_ko: MZ세대와 전남광주 2025~2026
+title_ko: "20대가 빠져나가는 광주, MZ세대와 전남광주 2025~2026"
 dek_en: Gwangju's net migration rate for people in their twenties is -3.0%, and its musical attendance rate is a tenth of Seoul's.
 dek_ko: 광주의 20대 순이동률은 -3.0%이고, 광주 시민의 뮤지컬 관람률은 서울의 10분의 1이다.
 cover_en: Gwangju, twenties net migration -3.0%

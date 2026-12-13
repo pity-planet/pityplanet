@@ -1,6 +1,6 @@
 ---
 title_en: The Korean Arts Market, 2025–2026
-title_ko: 한국 문화예술 시장 2025~2026
+title_ko: "공연 티켓 판매액 사상 최고, 늘어난 돈은 어디에 쌓였나"
 dek_en: 82.7% of ticket sales came from the capital area, and the art market sits at 79% of its 2022 peak.
 dek_ko: 공연 판매액의 82.7%는 수도권에서 나왔고 미술시장은 2022년 고점의 79%에 머문다.
 cover_en: 82.7% of ticket sales in the capital area
