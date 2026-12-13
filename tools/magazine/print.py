@@ -383,6 +383,7 @@ i{font-style:normal}
 .osum{border-top:2pt solid #000;border-bottom:.6pt solid #000;padding:4mm 0 4.5mm;display:grid;grid-template-columns:20mm 1fr;gap:0 5mm}
 .slab{font:700 11pt Px}
 .osum p{margin:0;font:10pt/1.8 Mj;text-align:justify}
+.osum p,.odek,.dek{text-wrap:pretty}
 .opener .tg,.tg{margin:0;font:6.6pt/1.65 Px;word-break:break-all}
 .tg i{color:#000;font-weight:700}
 

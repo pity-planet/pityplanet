@@ -215,3 +215,10 @@ CSS += """
 html[lang=ko] .art-text strong,html[lang=ko] .summary strong,html[lang=ko] .prose strong{font-weight:400;-webkit-text-stroke:.045em currentColor;paint-order:stroke fill}
 html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 """
+
+CSS += """
+/* widows/orphans: balanced dek, pretty body-ish text; last two words are bound by NBSP at build time */
+.dek,.lede,.row .d,.fc-d,.cat-l{text-wrap:pretty}
+.dek{text-wrap:balance}
+.summary .sb .sp,.sr-d{text-wrap:pretty}
+"""

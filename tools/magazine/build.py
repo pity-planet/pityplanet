@@ -50,7 +50,14 @@ def ihd(fm):
 def sum_paras(t):
     """요약문 문단 나누기: front matter 한 줄의 글자 \\n, 실제 줄바꿈, 빈 줄 모두 문단 구분"""
     t = (t or '').replace('\\n', '\n')
-    return [x.strip() for x in re.split(r'\n+', t) if x.strip()]
+    return [nbl(x.strip()) for x in re.split(r'\n+', t) if x.strip()]
+
+
+def nbl(t):
+    """마지막 두 어절을 줄바꿈 없이 묶음(과부·고아 줄 방지): 마지막 공백을 NBSP로"""
+    t = t or ''
+    i = t.rfind(' ')
+    return t if i < 1 or i > len(t) - 2 or ' ' not in t[:i] and len(t) < 8 else t[:i] + '\u00a0' + t[i + 1:]
 
 
 def sum_flat(t): return ' '.join(sum_paras(t))
@@ -390,7 +397,8 @@ def load():
 
 
 def g(fm, key, lang):
-    return fm.get(f'{key}_{lang}') or fm.get(f'{key}_en') or fm.get(f'{key}_ko') or fm.get(key, '')
+    v = fm.get(f'{key}_{lang}') or fm.get(f'{key}_en') or fm.get(f'{key}_ko') or fm.get(key, '')
+    return nbl(v) if key in ('dek', 'lede') and isinstance(v, str) else v
 
 
 # ---------------------------------------------------------------- bitmap / ascii / pixel-sort (static, generated)
