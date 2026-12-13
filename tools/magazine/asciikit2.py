@@ -23,6 +23,7 @@ Techniques in use (see also asciikit.py; the running list is in /mnt/project-fil
   tiles      (70 grammar of AI)        the ten arts as element tiles
   temple     (80 AI-era institutions)  a temple front of ten columns, the three functions in the pediment
   gantt      (85 statutory plans)      four plans' periods on one time axis, the gap years shaded
+  cassette   (91 Kim Min-gi)           a cassette of Lights of the Factory, side A the song-gut, the reverse only the accompaniment
   nametag    (99 nonsense 1)           a name tag filled in
   hammock    (99 nonsense 2)           a hammock between two trees
   level      (99 nonsense 3)           a spirit level, the bubble off centre but inside the mark
@@ -826,6 +827,26 @@ def wessex():
     return cv.pre('wsx')
 
 
+def cassette():
+    """The cassette of Lights of the Factory (1978): side A the song-gut, side B the accompaniment only. 2,000 copies in the first run."""
+    cv = Cv(58, 17)
+    cv.box(0, 0, 58, 17)
+    cv.put(4, 1, 'A면', HI)
+    cv.put(9, 1, '노래굿 〈공장의 불빛〉')
+    cv.put(4, 2, '1978년 겨울 녹음, 21장면에 노래 21곡')
+    cv.box(6, 4, 46, 7, style='sq')
+    for cx in (15, 41):
+        cv.put(cx - 3, 6, ' .---. ')
+        cv.put(cx - 3, 7, '(  o  )')
+        cv.put(cx - 3, 8, " '---' ")
+    cv.put(19, 7, '=' * 19)
+    cv.put(10, 11, '\\___[ ]______________________[ ]___/')
+    cv.put(4, 13, '초판 2,000개', HI)
+    cv.put(4, 14, '뒷면은 반주만 담아 따라 부르게 했다')
+    cv.put(4, 15, '반주는 동방의 빛이 하룻밤에 21곡을 녹음했다')
+    return cv.pre('cas')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
@@ -843,10 +864,13 @@ FUNCS = {
     'talk-talk-spirit-of-eden': cassette,
     'talk-talk-laughing-stock': wessex,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
+    'kim-min-gi': cassette,
 }
 
 
 CAP = {
+    'kim-min-gi': ('Drawing: the cassette of Lights of the Factory (1978). Side A holds the song-gut of 21 scenes and 21 songs; the reverse carries only the accompaniment so that workers could sing along. The first run was 2,000 copies.',
+                   '그림: 〈공장의 불빛〉(1978) 카세트테이프. 앞면에는 21장면 21곡의 노래굿이, 뒷면에는 따라 부를 수 있도록 반주만 담겼고, 초판은 2,000개였다.'),
     'internet-culture-jeonnam-gwangju': ('Drawing: a browser address bar and the seven candidate addresses for the integrated city website, polled from 9 to 30 April 2026. The second, the one with both names, is the temporary address that opened on 1 July.',
                                          '그림: 브라우저 주소창과 통합특별시 누리집 주소 후보 일곱 개. 2026년 4월 9~30일에 설문으로 물었고, 두 이름이 모두 들어간 둘째 주소가 7월 1일 문을 연 임시 누리집이다.'),
     'digital-transition': ('Drawing: the portrait that sold at Christie\'s in 2018 for 432,500 dollars, against an estimate of 7,000 to 10,000, redrawn as a blur of ten tones in a frame.',
