@@ -2,7 +2,7 @@
 title_en: Archetypes and the Zeitgeist in the Age of Generative AI
 title_ko: AI 시대의 원형과 시대정신
 dek_en: A study of archetypes and feedback loops inside generative AI, and the direction they point.
-dek_ko: 생성형 AI에서 원형이 어떻게 드러나는지, 사람과 AI가 서로 영향을 주고받는 고리가 어떻게 돌아가는지 살피고, 앞으로 필요한 방향을 생각해 본다.
+dek_ko: 생성형 AI에서 원형이 어떻게 드러나는지, 사람과 AI가 서로 어떤 영향을 주고받는지 살피고, 앞으로 필요한 방향을 생각해 본다.
 cover_en: Stories written with the same AI ideas grow more alike
 cover_ko: 같은 AI 아이디어에서 시작한 이야기는 서로 닮아 간다
 tag_en: Research
