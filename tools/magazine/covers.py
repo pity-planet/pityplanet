@@ -32,7 +32,14 @@ def logo(ink, word=BLACK):
 
 
 def kit(a):
-    r = asciikit2.for_article(a['slug'], a) or asciikit.for_article(a['slug'], a)
+    r = None
+    for m in (asciikit2, asciikit):
+        try:
+            r = m.for_article(a['slug'], a)
+        except KeyError:
+            r = None
+        if r:
+            break
     return r[0] if r else ''
 
 
@@ -44,16 +51,19 @@ def lines_of(pre):
     return ls
 
 
+def ink_n(p):
+    s = re.sub('<[^>]+>', '', '\n'.join(lines_of(p)[:22]))
+    return sum(1 for c in s if c not in ' \n')
+
+
 def art_01(iss):
-    tiles = []
+    # one article's drawing, cropped by the window; the full set stays on the web
+    best = ''
     for a in iss['arts']:
         p = kit(a)
-        if not p: continue
-        ls = lines_of(p)[:9]
-        body = B._balance('\n'.join(ls))
-        no = re.match(r'(\d+)', os.path.basename(a.get('file', '') or a['slug'])) if a.get('file') else None
-        tiles.append(f'<div class="tile"><pre>{body}</pre><span>{esc(a["fm"].get("category_ko", ""))}</span></div>')
-    return f'<div class="spec">{"".join(tiles[:12])}</div>'
+        if p and ink_n(p) > (ink_n(best) if best else 0):
+            best = p
+    return f'<div class="one"><pre>{B._balance(chr(10).join(lines_of(best)))}</pre></div>' if best else ''
 
 
 def art_02(iss):
@@ -77,8 +87,44 @@ def art_03(iss):
     return f'<div class="xm">{pre}</div><div class="rd">{ridge.html_pre(106, 16)}</div>'
 
 
+def pixelsort_bg(path, ink, seed):
+    """The site's original cover ground (build.pixelsort), redrawn in two inks: black, the issue colour and its tints."""
+    import numpy as np
+    from PIL import Image
+    rng = np.random.default_rng(seed)
+    w, h = 240, 320
+    y, x = np.mgrid[0:h, 0:w].astype(float)
+    v = (np.sin(x / 23 + np.sin(y / 31) * 2.2) + np.sin((x + y) / 37) + np.sin(y / 19 + x / 83) * .8) / 3.6 + .5
+    v = np.clip(v + rng.normal(0, .06, v.shape), 0, 1)
+    c = np.array([int(ink[i:i + 2], 16) for i in (1, 3, 5)], float)
+    paper = np.array([247, 243, 234], float)
+    pal = np.array([[11, 11, 11], c * .45 + 11 * .55, c, c * .45 + paper * .55, paper], float)
+    idx = v * (len(pal) - 1); i0 = np.clip(idx.astype(int), 0, len(pal) - 2); f = (idx - i0)[..., None]
+    img = pal[i0] * (1 - f) + pal[i0 + 1] * f
+    lum = img.sum(2)
+    lo, hi = np.percentile(lum, 30), np.percentile(lum, 85)
+    for col_i in range(w):
+        col = img[:, col_i].copy(); l = lum[:, col_i]
+        m = (l > lo) & (l < hi)
+        r = 0
+        while r < h:
+            if m[r]:
+                e = r
+                while e < h and m[e]: e += 1
+                if e - r > 3:
+                    o = np.argsort(l[r:e]); col[r:e] = col[r:e][o]
+                r = e
+            else:
+                r += 1
+        img[:, col_i] = col
+    for _ in range(14):
+        a = int(rng.integers(0, h - 20)); b = a + int(rng.integers(4, 22)); sh = int(rng.integers(-60, 60))
+        img[a:b] = np.roll(img[a:b], sh, axis=1)
+    Image.fromarray(img.astype('uint8')).resize((w * 4, h * 4), Image.NEAREST).save(path, optimize=True)
+
+
 ARTS = {'01': art_01, '02': art_02, '03': art_03}
-MODE = {'01': 'paper', '02': 'flood', '03': 'paper'}
+MODE = {'01': 'sort', '02': 'sort', '03': 'sort'}  # adviser 12/13: back to the original pixel-sort ground
 
 
 def cover(iss):
@@ -97,39 +143,41 @@ def cover(iss):
             x = x.strip()
             if x and x not in tags: tags.append(x)
     tg = ' <i>/</i> '.join(esc(x) for x in tags[:60])
-    flood = MODE[num] == 'flood'
-    bg, fg, acc = (ink, BLACK, PAPER) if flood else (PAPER, BLACK, ink)
+    flood = False
+    bg, fg, acc = PAPER, BLACK, ink
     cl = ''.join(f'<li><b>{esc(str(n))}</b> {esc(c)}</li>' for n, c, _ in pick)
     return f'''<!doctype html><meta charset="utf-8"><style>
 @font-face{{font-family:Px;src:url({FS}/Galmuri11.ttf)}}@font-face{{font-family:Px;font-weight:700;src:url({FS}/Galmuri11-Bold.ttf)}}
 @font-face{{font-family:PxM;src:url({FS}/GalmuriMono11.ttf)}}
 @page{{size:216mm 281mm;margin:0}}
 html,body{{margin:0}}
-.cv{{position:relative;width:216mm;height:281mm;overflow:hidden;background:{bg};color:{fg};font-family:Px,sans-serif;-webkit-font-smoothing:none}}
+.cv{{position:relative;width:216mm;height:281mm;overflow:hidden;background:{BLACK} url(bg-{num}.png) center/cover no-repeat;image-rendering:pixelated;color:{fg};font-family:Px,sans-serif;-webkit-font-smoothing:none}}
 .trim{{position:absolute;inset:3mm;}}
-.lgw{{position:absolute;left:11mm;right:11mm;top:12mm}} .lg{{width:100%;height:auto;display:block}}
-.mh{{position:absolute;left:11mm;right:11mm;top:43mm;display:flex;justify-content:space-between;font:700 3.1mm/1 Px;letter-spacing:.12em;border-top:.5mm solid {fg};padding-top:2.2mm}}
-.tg{{position:absolute;left:11mm;width:112mm;top:52mm;font:400 2.15mm/3.2mm Px;text-align:justify;overflow:hidden;max-height:22.4mm}} .tg i{{font-style:normal;color:{acc}}}
-.no{{position:absolute;right:5mm;top:60mm;font:700 72mm/.8 Px;letter-spacing:-.04em;color:{acc};transform:rotate(-7deg);transform-origin:80% 90%}}
-.ti{{position:absolute;left:11mm;right:11mm;bottom:58mm;}}
+.lgw{{position:absolute;left:8mm;right:8mm;top:9mm;background:{BLACK};padding:4mm 4mm 3mm}} .lg{{width:100%;height:auto;display:block}}
+.mh{{position:absolute;left:8mm;right:8mm;top:42mm;display:flex;justify-content:space-between;font:700 3.1mm/1 Px;letter-spacing:.12em;background:{BLACK};color:{PAPER};padding:2.4mm 4mm}}
+.tg{{position:absolute;left:8mm;width:104mm;top:52mm;font:400 2.15mm/3.2mm Px;text-align:justify;overflow:hidden;max-height:19.2mm;background:{PAPER};padding:2mm 4mm}} .tg i{{font-style:normal;color:{acc}}}
+.no{{position:absolute;right:5mm;top:62mm;font:700 72mm/.8 Px;letter-spacing:-.04em;color:{BLACK};transform:rotate(-7deg);transform-origin:80% 90%}}
+.ti{{position:absolute;left:8mm;bottom:52mm;background:{PAPER};padding:4mm 5mm 4mm;max-width:172mm}}
 .ti h1{{margin:0;font:700 21mm/1.02 Px;letter-spacing:-.03em;word-break:keep-all}}
 .ti h2{{margin:3mm 0 0;font:700 6.2mm/1.2 Px;color:{acc}}}
-.art{{position:absolute;left:11mm;right:88mm;top:80mm;}}
-ul{{position:absolute;left:11mm;right:11mm;bottom:13mm;margin:0;padding:3mm 0 0;list-style:none;border-top:.5mm solid {fg};columns:2;column-gap:8mm;font:400 3mm/1.45 Px}}
+.art{{position:absolute;left:8mm;width:96mm;top:80mm;height:58mm;overflow:hidden;background:{PAPER};padding:4mm 4mm;box-sizing:border-box}}
+ul{{position:absolute;left:8mm;right:8mm;bottom:13mm;margin:0;padding:3mm 4mm 2mm;list-style:none;background:{PAPER};columns:2;column-gap:8mm;font:400 3mm/1.45 Px}}
 ul li{{break-inside:avoid;margin-bottom:1.2mm}} ul b{{color:{acc};margin-right:1.4mm}}
-.ft{{position:absolute;left:11mm;right:11mm;bottom:7mm;display:flex;justify-content:space-between;font:700 2.4mm/1 Px;letter-spacing:.12em}}
+.ft{{position:absolute;left:8mm;right:8mm;bottom:6mm;display:flex;justify-content:space-between;font:700 2.4mm/1 Px;letter-spacing:.12em;background:{BLACK};color:{PAPER};padding:1.6mm 4mm}}
 pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i{{font-style:normal}} pre .hi,pre .cur{{color:{acc}}}
+.artin{{transform:translate(-14mm,-6mm);width:150mm}}
 .spec{{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm 4mm}}
 .tile{{border-top:.35mm solid {fg};padding-top:1.4mm;overflow:hidden;height:22mm}} .tile pre{{font-size:1.15mm;line-height:1.18}} .tile span{{display:block;font:700 1.9mm/1 Px;margin-top:1mm;color:{acc}}}
-.box{{font-size:3.3mm;line-height:1.16;color:{fg}}} .box .hi{{color:{PAPER}}}
+.one pre{{font-size:4.6mm;line-height:1.12;margin:0}}
+.box{{font-size:3.3mm;line-height:1.16;color:{fg}}} .box .hi{{color:{acc}}}
 .xm pre{{font-size:1.18mm;line-height:1.1}} .xm .xo{{color:{fg}}} .xm .xb{{color:#8c8c8c}} .xm .xy{{color:{fg}}} .xm .xz{{color:{acc}}}
 .rd{{margin-top:-6mm}} .rd pre{{font-size:1.12mm;line-height:1.05}}
 </style><div class="cv">
-<div class="lgw">{logo(PAPER if flood else ink, BLACK)}</div>
-<div class="mh"><span>ISSUE {num} · {esc(fm.get('date', ''))}</span><span>{esc(fm.get('theme_ko', ''))}</span></div>
+<div class="lgw">{logo(ink, PAPER)}</div>
+<div class="mh"><span>ISSUE {num} · {esc(fm.get('date', ''))}</span><span>{esc(' '.join(dict.fromkeys('.' + a['fm'].get('category', '') for a in iss['arts'] if a['fm'].get('category'))))}</span></div>
 <div class="tg" lang="und">{tg}</div>
 <div class="no">{num}</div>
-<div class="art">{ARTS[num](iss)}</div>
+<div class="art"><div class="artin">{ARTS[num](iss)}</div></div>
 <div class="ti"><h1>{esc(t.strip())}</h1><h2>{esc(sub.strip())}</h2></div>
 <ul>{cl}</ul>
 <div class="ft"><span>{num}호 {esc(fm.get('date_full_ko', ''))}</span><span>웹에서 흔들리는 것들</span></div>
@@ -144,6 +192,7 @@ def main():
         iss['arts'] = [a for a in iss['arts'] if not B.is_draft(a['fm'])]
         for a in iss['arts']:
             a['num'] = a.get('order', '')
+        pixelsort_bg(os.path.join(out, f'bg-{iss["num"]}.png'), (iss['fm'].get('ink') or '#FF3D00').strip(), 11 + int(iss['num']))
         open(os.path.join(out, f'cover-{iss["num"]}.html'), 'w', encoding='utf-8').write(cover(iss))
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
