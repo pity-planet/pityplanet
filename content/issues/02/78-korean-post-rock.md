@@ -5,11 +5,11 @@ dek_en: From Yellow Kitchen to Jambinai. From a 1996 split record to the Hongdae
 dek_ko: 1996년 스플릿 음반부터 2026년 홍대 라이브클럽까지, 음반과 공연장, 시상 기록을 맞춰 보고 각 팀이 해외의 어떤 음악과 나란히 불렸는지 살핀다.
 cover_en: Two 1996 bands shared one record
 cover_ko: 1996년, 두 팀이 한 장의 음반을 나눠 채웠다
-tag_en: Review
-tag_ko: 소개
-section: 소개
-kind: review
-topic: 소개
+tag_en: Feature
+tag_ko: 특집
+section: 특집
+kind: article
+topic: 기획기사
 category_ko: 기획기사
 category_en: Special Report
 category: report
