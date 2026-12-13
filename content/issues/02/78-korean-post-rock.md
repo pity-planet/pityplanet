@@ -551,42 +551,42 @@ date: 2026-12-20
 
 ## 참고문헌
 
-1. 나원영. 「[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친」. *[weiv]*, 2016년 7월 5일. https://www.weiv.co.kr/archives/22626 ; 같은 연재는 모두 15회(2016년 7월~2017년 9월).
-2. 나원영. 「[우리의 포스트록을 찾아서] 02. 퓨어디지털사일런스, 피와꽃, 잠」. *[weiv]*, 2016년 7월 12일. https://www.weiv.co.kr/archives/22655
-3. 나원영. 「[우리의 포스트록을 찾아서] 05. 불싸조」. *[weiv]*, 2016년 9월 26일. https://www.weiv.co.kr/archives/22832
-4. 나원영. 「[우리의 포스트록을 찾아서] 03. 우리는 속옷도 생겼고 여자도 늘었다네」. *[weiv]*, 2016년 8월 3일. https://www.weiv.co.kr/archives/22714
-5. 나원영. 「[우리의 포스트록을 찾아서] 06. 할로우 잰」. *[weiv]*, 2016년 11월 17일. https://www.weiv.co.kr/archives/22924
-6. 중림동 새우젓. 「그 음악은 모두 '빵'에서 태어났다」. 『시사IN』 436호, 2016년 1월 29일. https://www.sisain.co.kr/news/articleView.html?idxno=25287
-7. 서성일. 「인디뮤지션의 성지, '클럽빵'을 아시나요? [포토 다큐]」. 『경향신문』, 2023년 11월 30일. https://www.khan.co.kr/article/202311301552001
-8. 나원영. 「[우리의 포스트록을 찾아서] 07. 프렌지」. *[weiv]*, 2017년 1월 18일. https://www.weiv.co.kr/archives/23077
-9. 나원영. 「[우리의 포스트록을 찾아서] 08. 로로스」. *[weiv]*, 2017년 2월 2일. https://www.weiv.co.kr/archives/23107
-10. 나원영. 「[우리의 포스트록을 찾아서] 11. 데이드림」. *[weiv]*, 2017년 3월 24일. https://www.weiv.co.kr/archives/23210
-11. 나원영. 「[우리의 포스트록을 찾아서] 09. 아폴로18」. *[weiv]*, 2017년 2월 13일. https://www.weiv.co.kr/archives/23137
-12. 나원영. 「[우리의 포스트록을 찾아서] 13. 노 리스펙트 포 뷰티」. *[weiv]*, 2017년 6월 10일. https://www.weiv.co.kr/archives/23314
-13. 나원영. 「[우리의 포스트록을 찾아서] 15. 2010년대의 포스트록 (下)」. *[weiv]*, 2017년 9월 25일. https://www.weiv.co.kr/archives/23437
-14. 나원영. 「[우리의 포스트록을 찾아서] 12. 글리터링 블랙니스, 폴」. *[weiv]*, 2017년 5월 23일. https://www.weiv.co.kr/archives/23285
-15. 나원영. 「[우리의 포스트록을 찾아서] 14. 2010년대의 포스트록 (上)」. *[weiv]*, 2017년 9월 3일. https://www.weiv.co.kr/archives/23388
-16. 나원영. 「[우리의 포스트록을 찾아서] 04. 푸른새벽」. *[weiv]*, 2016년 8월 24일. https://www.weiv.co.kr/archives/22768
-17. 나원영. 「[우리의 포스트록을 찾아서] 10. 조월」. *[weiv]*, 2017년 2월 18일. https://www.weiv.co.kr/archives/23176
-18. 공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016년 1월 15일. https://kuchu-camp.net/xe/board_free/60410
-19. 「[3시의 인디살롱] 이상의 날개, 역시 최우수모던록 음반상 밴드다운」. 『OSEN』, 2017년 12월 11일. https://www.osen.co.kr/article/G1110793601
+1. 나원영. 「[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친」. *[weiv]*, 2016.7.5. https://www.weiv.co.kr/archives/22626 ; 같은 연재는 모두 15회(2016년 7월~2017년 9월).
+2. 나원영. 「[우리의 포스트록을 찾아서] 02. 퓨어디지털사일런스, 피와꽃, 잠」. *[weiv]*, 2016.7.12. https://www.weiv.co.kr/archives/22655
+3. 나원영. 「[우리의 포스트록을 찾아서] 05. 불싸조」. *[weiv]*, 2016.9.26. https://www.weiv.co.kr/archives/22832
+4. 나원영. 「[우리의 포스트록을 찾아서] 03. 우리는 속옷도 생겼고 여자도 늘었다네」. *[weiv]*, 2016.8.3. https://www.weiv.co.kr/archives/22714
+5. 나원영. 「[우리의 포스트록을 찾아서] 06. 할로우 잰」. *[weiv]*, 2016.11.17. https://www.weiv.co.kr/archives/22924
+6. 중림동 새우젓. 「그 음악은 모두 '빵'에서 태어났다」. 『시사IN』 436호, 2016.1.29. https://www.sisain.co.kr/news/articleView.html?idxno=25287
+7. 서성일. 「인디뮤지션의 성지, '클럽빵'을 아시나요? [포토 다큐]」. 『경향신문』, 2023.11.30. https://www.khan.co.kr/article/202311301552001
+8. 나원영. 「[우리의 포스트록을 찾아서] 07. 프렌지」. *[weiv]*, 2017.1.18. https://www.weiv.co.kr/archives/23077
+9. 나원영. 「[우리의 포스트록을 찾아서] 08. 로로스」. *[weiv]*, 2017.2.2. https://www.weiv.co.kr/archives/23107
+10. 나원영. 「[우리의 포스트록을 찾아서] 11. 데이드림」. *[weiv]*, 2017.3.24. https://www.weiv.co.kr/archives/23210
+11. 나원영. 「[우리의 포스트록을 찾아서] 09. 아폴로18」. *[weiv]*, 2017.2.13. https://www.weiv.co.kr/archives/23137
+12. 나원영. 「[우리의 포스트록을 찾아서] 13. 노 리스펙트 포 뷰티」. *[weiv]*, 2017.6.10. https://www.weiv.co.kr/archives/23314
+13. 나원영. 「[우리의 포스트록을 찾아서] 15. 2010년대의 포스트록 (下)」. *[weiv]*, 2017.9.25. https://www.weiv.co.kr/archives/23437
+14. 나원영. 「[우리의 포스트록을 찾아서] 12. 글리터링 블랙니스, 폴」. *[weiv]*, 2017.5.23. https://www.weiv.co.kr/archives/23285
+15. 나원영. 「[우리의 포스트록을 찾아서] 14. 2010년대의 포스트록 (上)」. *[weiv]*, 2017.9.3. https://www.weiv.co.kr/archives/23388
+16. 나원영. 「[우리의 포스트록을 찾아서] 04. 푸른새벽」. *[weiv]*, 2016.8.24. https://www.weiv.co.kr/archives/22768
+17. 나원영. 「[우리의 포스트록을 찾아서] 10. 조월」. *[weiv]*, 2017.2.18. https://www.weiv.co.kr/archives/23176
+18. 공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016.1.15. https://kuchu-camp.net/xe/board_free/60410
+19. 「[3시의 인디살롱] 이상의 날개, 역시 최우수모던록 음반상 밴드다운」. 『OSEN』, 2017.12.11. https://www.osen.co.kr/article/G1110793601
 20. 「2022 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/51993
-21. 「공감리포트: 잠비나이」. 문화포털, 2014년 5월 20일. https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051
-22. 「Korean Experimental Post-Rock Trio Jambinai Makes New Music with an Old Soul」. *Vice*, 2016년 5월 18일. https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock
-23. 한동윤. 「눈에 띄는 국악 퓨전 밴드」. 『주간경향』, 2017년 5월 22일. https://weekly.khan.co.kr/article/201705221614181
-24. 「Meet the Korean Musicians who Rocked the PyeongChang Closing Ceremony」. *The Peninsula* (Korea Economic Institute of America), 2018년 2월 26일. https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/
-25. 「Jambinai announce Bella Union debut A Hermitage, unleash "They Keep Silence"」. *The Line of Best Fit*, 2016년 3월. https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence
+21. 「공감리포트: 잠비나이」. 문화포털, 2014.5.20. https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051
+22. 「Korean Experimental Post-Rock Trio Jambinai Makes New Music with an Old Soul」. *Vice*, 2016.5.18. https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock
+23. 한동윤. 「눈에 띄는 국악 퓨전 밴드」. 『주간경향』, 2017.5.22. https://weekly.khan.co.kr/article/201705221614181
+24. 「Meet the Korean Musicians who Rocked the PyeongChang Closing Ceremony」. *The Peninsula* (Korea Economic Institute of America), 2018.2.26. https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/
+25. 「Jambinai announce Bella Union debut A Hermitage, unleash 'They Keep Silence'」. *The Line of Best Fit*, 2016년 3월. https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence
 26. 「백예린, 한국대중음악상 '올해의 음반' 등 3관왕…잔나비 2관왕」. 『충청투데이』, 2020년 2월. https://www.cctoday.co.kr/news/articleView.html?idxno=2055012
 27. 「2023 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/57002
-28. 「지워진 곳에서 (from the place been erased) (Feat. 선우정아)」. 지니. https://www.genie.co.kr/detail/songInfo?xgnm=98943117 (2026년 12월 12일 접속)
+28. 「지워진 곳에서 (from the place been erased) (Feat. 선우정아)」. 지니. https://www.genie.co.kr/detail/songInfo?xgnm=98943117 (2026.12.12 접속)
 29. 「국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트」. 『뉴시스』, 2025년 2월. https://www.newsis.com/view/NISX20250221_0003074395
 30. 문화체육관광부. 「잠비나이 <적벽>, 2025년 창작산실 올해의신작 전통예술」. https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745
-31. 나원영. 「[우리의 포스트록을 찾아서+]」 연재, *[weiv]*: 퓨어디지털사일런스(2019년 8월 21일, https://www.weiv.co.kr/archives/24206), 잠(2019년 12월 9일, https://www.weiv.co.kr/archives/24267), 조월(2020년 1월 23일, https://www.weiv.co.kr/archives/24284).
-32. 「Parannoul」. Bandcamp. https://parannoul.bandcamp.com/ (2026년 12월 12일 접속)
-33. Sharples, Grant. 「To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem」. *Consequence*, 2021년 3월 30일. https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/
-34. 「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020년 9월 8일. https://news.nate.com/view/20200908n40629
-35. 「홍대 라이브클럽 연합 "반복 민원, 운영 위기 수준... 마포구 면담요청"」. 『뉴스Q』, 2026년 11월 26일. https://www.newsq.co.kr/news/articleView.html?idxno=501076
-36. 「홍대 라이브클럽 "공연장 미등록" 혼선…마포구, 문체부에 기준 질의」. 『아시아경제』, 2026년 12월 3일. https://view.asiae.co.kr/article/2026120307284422438
+31. 나원영. 「[우리의 포스트록을 찾아서+]」 연재, *[weiv]*: 퓨어디지털사일런스(2019.8.21, https://www.weiv.co.kr/archives/24206), 잠(2019.12.9, https://www.weiv.co.kr/archives/24267), 조월(2020.1.23, https://www.weiv.co.kr/archives/24284).
+32. 「Parannoul」. Bandcamp. https://parannoul.bandcamp.com/ (2026.12.12 접속)
+33. Sharples, Grant. 「To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem」. *Consequence*, 2021.3.30. https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/
+34. 「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020.9.8. https://news.nate.com/view/20200908n40629
+35. 「홍대 라이브클럽 연합 '반복 민원, 운영 위기 수준... 마포구 면담요청'」. 『뉴스Q』, 2026.11.26. https://www.newsq.co.kr/news/articleView.html?idxno=501076
+36. 「홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의」. 『아시아경제』, 2026.12.3. https://view.asiae.co.kr/article/2026120307284422438
 
 === en
 <p class="kw"><span>Keywords</span> post-rock, Korean indie, Yellow Kitchen, Bulssajo, Club Bbang, references, Korean Music Awards, Jambinai, lineage</p>
