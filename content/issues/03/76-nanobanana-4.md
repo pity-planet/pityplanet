@@ -6,7 +6,7 @@ series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
 series_no: 4
 series_of: 5
 dek_en: A serial in Korean on when work made with AI becomes art.
-dek_ko: 정당성의 최소 조건, 대중이 AI 결과물을 깎아 보는 이유, 열한 번째 예술의 가능성.
+dek_ko: AI 예술이 정당하려면 최소한 무엇이 필요한지, 사람들은 왜 AI 결과물을 쓰면서도 낮게 평가하는지, 독립된 예술이 될 수 있는지 따진다.
 cover_en: Nano Banana and the taped banana, Part 4
 cover_ko: 소비하면서 깎아 보는 사람들
 tag_en: Contribution

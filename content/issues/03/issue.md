@@ -12,7 +12,7 @@ color: #EB4A2D
 ink: #C8102E
 cover_text: light
 lede_en: Starting from the names Gwangju loses in the merger, the issue reads the larger culture budget, statutory plans, young people and institutions through the lens of policy, and ends on how a British jazz album writes a city's name.
-lede_ko: 통합으로 사라지는 광주의 이름에서 출발해 늘어난 문화예산, 법이 정한 계획, 청년과 기관이 맡을 일을 제도로 읽고, 한 영국 재즈 앨범으로 한 도시의 이름을 적는 법을 본다.
+lede_ko: 행정통합으로 없어지는 광주의 이름에서 출발해 늘어난 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관이 맡을 일을 살피고, 영국 재즈 앨범 한 장이 한 도시를 어떻게 기록했는지도 본다.
 desc_en: Issue 03, Funeral. The Gwangju name, culture budget, statutory plans, young people, institutions, intellectual property.
 desc_ko: 3호 「장례식」. 광주의 이름, 문화예산, 법정계획, 청년, 기관, 지식재산.
 line_철학: 감정과 원형 같은 오래된 개념을 오늘의 자료로 다시 읽는다.

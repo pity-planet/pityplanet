@@ -8,7 +8,7 @@ series_of: 3
 dek_en: Essays on Taste, Part 3. The half-life of a dessert craze fell from 163 days for the croffle to 17 days for the Dubai chewy cookie. This essay asks under what conditions taste can still stand on one's own judgment when recommendation and reaction make choosing easy.
 dek_ko: 「취향에 관한 소고」 3부. 유행의 반감기는 크로플 163일에서 두바이 쫀득쿠키 17일로 줄었다. 추천과 반응이 선택을 쉽게 만든 환경에서 취향이 스스로의 판단으로 설 조건을 따진다.
 cover_en: Half-life of a craze, 13 days
-cover_ko: 유행의 반감기 13일
+cover_ko: 유행의 반감기 163일에서 17일로
 tag_en: Research
 tag_ko: 연구
 section: 연구

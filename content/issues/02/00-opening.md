@@ -2,7 +2,7 @@
 title_en: "What Does Not Fit in the Box"
 title_ko: "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?"
 dek_en: Opening letter for Issue 2.
-dek_ko: 온스테이지처럼 서비스가 문을 닫으면 짐은 옮겨도 이웃은 따라오지 않는다. 사라지는 웹의 이사를 따라간다.
+dek_ko: 온스테이지 같은 서비스가 문을 닫으면 그동안 올린 영상과 댓글, 함께하던 사람들은 어디로 가는지 살펴본다.
 cover_en: What Does Not Fit in the Box
 cover_ko: 서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?
 tag_en: Opening
@@ -14,7 +14,7 @@ category_ko: 여는 글
 category_en: Opening
 order: 0
 author: @yhk
-summary_ko: 서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아온다.\n짐은 옮겨도 이웃은 따라오지 않는 웹의 이사를 2호 이름 '이삿짐'에 담은 까닭과, 1호에서 이어진 흐름을 밝힙니다.
+summary_ko: 서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아온다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않는다.\n2호 이름을 '디지털 아카이브 이삿짐'으로 정한 까닭과, 1호에서 2호로 이어진 흐름을 설명합니다.
 summary_en: An opening letter on why Issue 2 is named for moving boxes: the export file is all a closing service leaves behind, and neighbors do not move with the belongings.
 tags: 이삿짐 / moving boxes / 引越し / déménagement / 아카이브 / archive / アーカイブ / archives / 사라지는 웹 / vanishing web / 消えるウェブ / web disparu
 date: 2026-12-01
