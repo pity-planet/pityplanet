@@ -2,7 +2,7 @@
 title_en: Digital Transition and the Reconstruction of Affect
 title_ko: 디지털 전환과 정서의 재구성
 dek_en: When copying is easy and attention is scattered, where does feeling settle, and what keeps a work alive?
-dek_ko: 복제가 쉽고 주의가 흩어진 환경에서 감정은 어디에 머물고, 작품은 무엇으로 오래 이어지는가?
+dek_ko: AI 곡이 하루 5만 곡씩 쏟아지고 사람들의 주의가 흩어진 지금, 감정은 어디에 머물고 작품은 무엇으로 오래 이어질까?
 cover_en: How long a feeling stays on one object
 cover_ko: 감정은 한 대상에 얼마나 머무는가?
 tag_en: Research

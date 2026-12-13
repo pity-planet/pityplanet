@@ -6,7 +6,7 @@ series_en: "Creative Grammar in the Age of AI"
 series_no: 2
 series_of: 3
 dek_en: When anyone can make things, who builds a language of their own?
-dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
+dek_ko: 시각예술, 음악, 문학, 공연, 영화에서 문법을 바꾼 창작자들을 같은 방식으로 견준다. 연재 2회.
 cover_en: How picture and sound, word and body, and editing and technology became grammar
 cover_ko: 그림과 소리, 말과 몸, 편집과 기술은 어떻게 문법이 되었나
 tag_en: Contribution

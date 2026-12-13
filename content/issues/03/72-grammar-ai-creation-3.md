@@ -6,7 +6,7 @@ series_en: "Creative Grammar in the Age of AI"
 series_no: 3
 series_of: 3
 dek_en: When anyone can make things, who builds a language of their own?
-dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
+dek_ko: 만화와 비디오게임까지 열 가지 사례에서 공통점을 뽑고, AI가 따라 하기 어려운 창작자의 조건을 따진다. 연재 3회.
 cover_en: Where does a creator's distinctiveness remain in front of generative AI?
 cover_ko: 생성형 AI 앞에서 창작자의 고유성은 어디에 있을까?
 tag_en: Contribution

@@ -2,7 +2,7 @@
 title_en: "A Share of Whim"
 title_ko: "유튜브 추천 알고리즘 속, 내 취향은 얼마만큼 반영되었을까?"
 dek_en: Opening letter for Issue 1.
-dek_ko: 만드는 쪽에서 고르는 쪽으로 옮겨 간 기획의 흐름, 그리고 1호 「시대의 변덕」.
+dek_ko: 하루 5만 곡의 AI 곡이 쏟아지는 시대에, 추천 목록에서 내가 고른 곡과 건네받은 곡을 가려 본다. 1호 「시대의 변덕」을 여는 글.
 cover_en: A Share of Whim
 cover_ko: 유튜브 추천 알고리즘 속, 내 취향은 얼마만큼 반영되었을까?
 tag_en: Opening

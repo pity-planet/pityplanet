@@ -6,7 +6,7 @@ series_en: "Creative Grammar in the Age of AI"
 series_no: 1
 series_of: 3
 dek_en: When anyone can make things, who builds a language of their own?
-dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
+dek_ko: 애니메이션 제작사 샤프트가 자기만의 연출 문법을 만든 과정을 건축과 조각에서도 찾아본다. 연재 1회.
 cover_en: How SHAFT-style direction became convention
 cover_ko: 샤프트식 연출은 어떻게 관습이 되었나
 tag_en: Contribution

@@ -5,7 +5,7 @@ series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 2
 dek_en: Merriam-Webster’s 2022 word of the year spread in Korea through crime reports and courtrooms, and 68.5% of people who experienced domestic violence took no action.
-dek_ko: 2022년 올해의 단어가 한국에서 범죄 보도와 법정을 거쳐 퍼지는 동안, 배우자나 파트너에게 폭력을 겪은 사람의 68.5%는 아무 대응도 하지 않았다.
+dek_ko: 2022년 올해의 단어로 뽑힌 '가스라이팅'이 한국에서 범죄 보도와 법정을 거쳐 퍼지는 동안, 배우자나 파트너에게 폭력을 겪은 사람의 68.5%는 아무 대응도 하지 않았다.
 cover_en: 68.5% took no action
 cover_ko: 배우자나 파트너의 폭력에 대응하지 않은 사람 68.5%
 tag_en: Research

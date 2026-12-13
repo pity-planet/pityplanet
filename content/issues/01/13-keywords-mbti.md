@@ -5,7 +5,7 @@ series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 1
 dek_en: More than half of Koreans have taken the test, yet only 7.8% of unmarried adults say they weigh it when dating.
-dek_ko: 성인의 45%가 검사를 받았지만, 연애에서 유형을 조건으로 꼽은 미혼 남녀는 7.8%였다.
+dek_ko: MBTI 검사를 받은 성인은 45%인데, 연애에서 유형을 조건으로 꼽은 미혼 남녀는 7.8%였다.
 cover_en: 7.8% weigh MBTI when dating
 cover_ko: 연애 조건으로 MBTI를 꼽은 사람은 7.8%
 tag_en: Research
