@@ -89,16 +89,16 @@ html{overflow-x:clip}
 .shaft .sh-f{position:static;display:block;margin-top:14px;font-size:11px}
 .art-text h2.ch.has-shaft{margin:0 0 .8em}
 /* B: every third card is a thin band on the heading line */
-.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft{padding:10px 16px;display:flex;align-items:baseline;gap:14px;min-height:0}
-.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-g,.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-f{display:none}
-.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-n{position:static;transform:none;font-size:34px;line-height:1;order:-1;margin:0}
-.art-text h2.ch.has-shaft:nth-of-type(3n) .shaft .sh-t{font-size:24px;max-width:none;margin:0}
+.art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n) .shaft{padding:10px 16px;display:flex;align-items:baseline;gap:14px;min-height:0}
+.art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n) .shaft .sh-g,.art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n) .shaft .sh-f{display:none}
+.art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n) .shaft .sh-n{position:static;transform:none;font-size:34px;line-height:1;order:-1;margin:0}
+.art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n) .shaft .sh-t{font-size:24px;max-width:none;margin:0}
 /* C: every third card (offset) is a narrow tab on the left of the column, no float, so nothing can overlap it */
 @media(min-width:760px){
- .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft{width:min(62%,420px)!important;padding:12px 16px}
- .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-g,.art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-f{display:none}
- .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-n{font-size:64px}
- .art-text h2.ch.has-shaft:nth-of-type(3n+2) .shaft .sh-t{font-size:30px}
+ .art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n+2) .shaft{width:min(62%,420px)!important;padding:12px 16px}
+ .art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n+2) .shaft .sh-g,.art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n+2) .shaft .sh-f{display:none}
+ .art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n+2) .shaft .sh-n{font-size:64px}
+ .art-text h2.ch.has-shaft:not(.vx):nth-of-type(3n+2) .shaft .sh-t{font-size:30px}
 }
 /* the heading text under the card stays readable at every width */
 .art-text h2.ch.has-shaft .cht{font-size:clamp(22px,2.6vw,30px)}
