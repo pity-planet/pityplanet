@@ -19,7 +19,7 @@ category_en: Culture
 category: culture
 order: 3
 author: @yhk
-summary_ko: 생성형 AI가 결과물의 겉모습으로 창작자를 가리기 어렵게 만든 지금, 창작자를 알아보는 기준은 그가 장르의 문법을 어떻게 바꾸었는가에 있다는 것이 이 연재의 출발점이다. 1회는 샤프트의 연출이 제작사의 문법이 되고 성공한 뒤 관습이 된 과정을 보여 준다.\n이어 건축과 조각에서 문법을 바꾼 창작자들이 어떤 규칙을 어기고 어떤 제약을 새 규칙으로 삼았는지 확인한다. 나머지 예술과 AI와의 관계는 2회와 3회로 이어진다. 창작의 고유성이 무엇으로 정해지는지 궁금한 독자가 이 연재의 첫 글로 읽을 수 있다.
+summary_ko: 생성형 AI가 결과물의 겉모습으로 창작자를 가리기 어렵게 만든 지금, 창작자를 알아보는 기준은 그가 장르의 문법을 어떻게 바꾸었는가에 있다. 1회는 샤프트의 연출이 제작사의 문법이 되고 성공한 뒤 관습이 된 과정을 보여 준다.\n이어 건축과 조각에서 문법을 바꾼 창작자들이 어떤 규칙을 어기고 어떤 제약을 새 규칙으로 삼았는지 확인한다. 나머지 예술과 AI와의 관계는 2회와 3회로 이어진다. 창작의 고유성이 무엇으로 정해지는지 궁금한 독자가 이 연재의 첫 글로 읽을 수 있다.
 summary_en: Generative AI has cut the cost of making images, music, text and film so far that a creator can hardly be told apart by the look of the result. This series analyses the problem genre by genre and runs in three parts.\nPart 1 starts with the Japanese animation studio SHAFT and asks how Akiyuki Shinbo's direction became the studio's grammar and, once it succeeded, a convention. To widen the question to ten arts it fixes the concept of grammar and a classification, then picks creators in France, Japan, Korea and the English-speaking world who changed the grammar of architecture and sculpture, and checks which rules they broke and which materials and constraints they made into grammar.\nThe other arts continue in Parts 2 and 3, and what the ten share, the relation to generative AI, new criteria and limits in Part 3. This is a research essay, and the limits section in Part 3 states how far each artist's account was checked against primary sources.
 tags: 창작 문법 / creative grammar / 創作文法 / grammaire créative / 생성형 AI / generative AI / 生成AI / IA générative / 샤프트 / SHAFT / シャフト / SHAFT / 열 가지 예술 / ten arts / 十の芸術 / dix arts / 스타일 / style / スタイル / style / 기법 / technique / 技法 / technique / 미학 / aesthetics / 美学 / esthétique / 신진 창작자 / emerging creators / 新進クリエイター / créateurs émergents / 독창성 / originality / 独創性 / originalité / 관객 / audience / 観客 / public
 date: 2026-10-12
@@ -116,7 +116,7 @@ date: 2026-10-12
 
 따라서 이 글에서 열 가지 예술은 서로 다른 매체가 독자적인 표현 언어를 만들어 온 과정을 견주는 분석 틀이며, 예술 사이의 위계를 전제하지 않는다.
 
-이 글은 분류의 순서를 쓰지 않는다. 각 예술이 이전 수단으로 다루기 어렵던 경험을 어떤 형식으로 짰는지 보려고 이 틀을 빌린다.
+각 예술이 이전 수단으로 다루기 어렵던 경험을 어떤 형식으로 짰는지 보려고 이 틀을 빌린다.
 
 영화는 사진의 연속만으로 설명할 수 없는 시간과 편집의 언어를 만들었다. 만화는 그림과 글을 나란히 놓는 데서 나아가 칸과 칸 사이의 생략으로 독자의 상상력을 움직였다. 비디오게임은 이미지와 서사를 넘어 이용자의 행동과 규칙을 작품의 구성 요소로 받아들였다.
 

@@ -15,7 +15,7 @@ category_en: Internet Culture
 category: net
 order: 13
 author: @yhk
-summary_ko: 플랫폼을 옮기는 일은 이웃을 따라 번지는 일이어서, 다 같이 옮겼는데 나만 못 옮기는 일이 생긴다는 것이 이 글의 설명이다. 트위터에서 블루스카이로 옮긴 사례의 63.6%가 단순 전염이었고, 대다수는 옛 곳을 지우지 않고 겹쳐 쓴다.\n이동은 규칙 집행, 소유 변경, 수익 방식, 화면 개편의 네 계기에서 시작되며, 한국에서는 팬 플랫폼에서 회사가 이동의 날짜를 정한다. 아티스트를 데려오는 경쟁의 비용이 팬에게 넘어가는지가 다음 쟁점이다. 서비스를 옮길 때 사람이 따라오지 않는 이유를 알고 싶은 독자에게 권한다.
+summary_ko: 플랫폼을 옮기는 일은 이웃을 따라 번지는 일이어서, 다 같이 옮겼는데 나만 못 옮기는 일이 생긴다. 트위터에서 블루스카이로 옮긴 사례의 63.6%가 단순 전염이었고, 대다수는 옛 곳을 지우지 않고 겹쳐 쓴다.\n이동은 규칙 집행, 소유 변경, 수익 방식, 화면 개편의 네 계기에서 시작되며, 한국에서는 팬 플랫폼에서 회사가 이동의 날짜를 정한다. 아티스트를 데려오는 경쟁의 비용이 팬에게 넘어가는지가 다음 쟁점이다. 서비스를 옮길 때 사람이 따라오지 않는 이유를 알고 싶은 독자에게 권한다.
 summary_en: In autumn 2025 Threads passed X in daily mobile users, by Similarweb's estimate Bluesky's quarterly average of monthly users fell from about 22.1 million in the fourth quarter of 2024 to about 10.7 million in the second quarter of 2026, and KakaoTalk made the friend list the default screen again 12 weeks after its September 23, 2025 redesign. This study traces how communities and fandoms change platforms, using eight international migration studies and Korean data. Moves spread along ties (63.6% of the analyzed cases among academics who moved from Twitter to Bluesky fit simple contagion), most people keep the old account and use both (only 2.26% of those who moved to Mastodon deleted their Twitter account), and moves begin with one of four triggers, which are rule enforcement, a change of owner, a change in how the platform earns money, and a redesign. In Korea, messengers, Threads and Discord have grown on top of portal cafes and anonymous boards, and on fan platforms it is the company, not the fans, that sets the date of a move. Weverse reached 13.4 million monthly users in the first quarter of 2026, and 87% of its visits in the third quarter of 2024 came from abroad. Age checks and automated accounts may add friction to moves, and the next question is whether the cost of competing for artists is passed on to fans.
 tags: 플랫폼 이동 / platform migration / プラットフォーム移行 / migration de plateforme / 온라인 커뮤니티 / online community / オンラインコミュニティ / communauté en ligne / 팬덤 플랫폼 / fandom platform / ファンダムプラットフォーム / plateforme de fandom / 네트워크 효과 / network effects / ネットワーク効果 / effets de réseau / 병행 이용 / multi-homing / 併用 / usage multiple / 위버스 / Weverse / Weverse / Weverse / 스레드 / Threads / Threads / Threads / 디스코드 / Discord / Discord / Discord
 date: 2026-11-23
@@ -44,7 +44,7 @@ date: 2026-11-23
 
 트위터 안의 프로젝트로 출발해 엑스의 대안으로 주목받은 소셜 서비스 블루스카이(Bluesky)는 사정이 다르다. 시밀러웹 자료를 인용한 테크크런치(TechCrunch)에 따르면 블루스카이 모바일 앱의 분기 평균 월간 이용자는 미국 대선 직후 엑스를 떠난 사람이 몰린 2024년 4분기 약 2,210만 명에서 2026년 2분기 약 1,070만 명으로 절반 넘게 줄었다. 등록 계정은 공개 통계로 약 4,600만 개다.[^3] 등록 계정이 지금 모바일 앱을 쓰는 사람의 네 배를 넘는다.
 
-한국의 숫자는 또 다르다. 아이지에이웍스(IGAWorks)의 모바일인덱스로 2025년 1월과 11월을 견주면 스레드의 월간 이용자는 480만 명에서 587만 명으로 22.3% 늘었고, 엑스도 667만 명에서 719만 명으로 7.8% 늘었다.[^4] 세계 추정치와 한국 앱 통계는 기간이 달라서 곧바로 견줄 수 없다. 그래도 한국에서 엑스가 줄었다는 근거는 이 자료에 없다. 이 글이 한국의 이동을 따로 보려는 첫째 이유다.
+한국의 숫자는 또 다르다. 아이지에이웍스(IGAWorks)의 모바일인덱스로 2025년 1월과 11월을 견주면 스레드의 월간 이용자는 480만 명에서 587만 명으로 22.3% 늘었고, 엑스도 667만 명에서 719만 명으로 7.8% 늘었다.[^4] 세계 추정치와 한국 앱 통계는 기간이 달라서 곧바로 견줄 수 없다. 그래도 한국에서 엑스가 줄었다는 근거는 이 자료에 없다. 한국의 이동을 따로 보아야 하는 첫째 이유다.
 
 이동은 소셜미디어 앱에만 일어나지 않는다. 카카오는 2025년 9월 23일 카카오톡의 친구 탭을 피드 형태로 바꾸었다가 이용자의 반발을 샀고, 9월 29일 친구 목록을 첫 화면으로 되살리겠다고 밝힌 뒤 12월 16일 25.11.0 버전에서 목록을 기본으로 돌려놓았다.[^5][^6] 디스코드(Discord)는 2026년 2월 모든 계정을 성인 인증 전까지 청소년용 환경으로 두겠다고 했다가 2월 24일 시행을 2026년 하반기로 미루었고 9월 22일 시행을 시작했다.[^7] 팬덤 쪽에서는 하이브의 위버스(Weverse)가 2026년 1분기에 월간 이용자 1,340만 명에 이르렀고,[^8] 카카오엔터테인먼트가 2025년 3월 25일 문을 연 베리즈(Berriz)는 1주년에 202개국 가입, 해외 가입자 비중 80%를 내세웠다.[^9] 2026년 1월 다시 문을 연 디그*(Digg)는 두 달 만인 3월에 인력을 줄여 소규모 핵심 팀만 남겼다.[^10][^11]
 
@@ -76,7 +76,7 @@ date: 2026-11-23
 
 ### 2. 떠남, 항의, 충성
 
-앨버트 허시먼*(Albert Hirschman)은 1970년 책 『떠남, 항의, 충성(Exit, Voice, and Loyalty)』에서 조직의 품질이 떨어질 때 구성원이 취하는 길을 둘로 나누었다. 떠나거나(exit), 머물며 목소리를 내는 것(voice)이다. 충성(loyalty)은 둘 가운데 어느 쪽을 고를지에 영향을 준다.[^16] 허시먼은 떠나기 쉬운 곳에서는 품질에 가장 민감한 사람부터 빠져나가 항의할 사람이 줄어든다고도 보았다. 이 글은 이 틀을 플랫폼에 옮겨, 항의가 통하지 않을 때 이동이 일어난다는 순서로 읽는다. 2023년 6월 레딧**(Reddit)에서 수천 개의 서브레딧이 문을 닫는 방식으로 벌인 항의, 2025년 9월 카카오톡 앱스토어에 쏟아진 1점 리뷰가 모두 항의에 해당한다. 항의가 받아들여지면 이동은 일어나지 않거나 미뤄진다. 카카오는 항의를 받아들였지만 레딧은 요금 계획을 그대로 밀고 나갔다.
+앨버트 허시먼*(Albert Hirschman)은 1970년 책 『떠남, 항의, 충성(Exit, Voice, and Loyalty)』에서 조직의 품질이 떨어질 때 구성원이 취하는 길을 둘로 나누었다. 떠나거나(exit), 머물며 목소리를 내는 것(voice)이다. 충성(loyalty)은 둘 가운데 어느 쪽을 고를지에 영향을 준다.[^16] 허시먼은 떠나기 쉬운 곳에서는 품질에 가장 민감한 사람부터 빠져나가 항의할 사람이 줄어든다고도 보았다. 이 틀을 플랫폼에 옮기면 항의가 통하지 않을 때 이동이 일어나는 순서가 된다. 2023년 6월 레딧**(Reddit)에서 수천 개의 서브레딧이 문을 닫는 방식으로 벌인 항의, 2025년 9월 카카오톡 앱스토어에 쏟아진 1점 리뷰가 모두 항의에 해당한다. 항의가 받아들여지면 이동은 일어나지 않거나 미뤄진다. 카카오는 항의를 받아들였지만 레딧은 요금 계획을 그대로 밀고 나갔다.
 
 [*] 독일에서 태어나 미국에서 활동한 경제학자다.
 
@@ -483,7 +483,7 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 ## Ⅺ. 연구 설계의 한계
 
-> [질문] 이 글의 결론은 어디까지 적용되는 걸까?
+> [질문] 이 결론은 어디까지 적용될까?
 
 이 글이 쓴 이용자 수 자료는 출처마다 기준이 다르다. 시밀러웹은 추정치이고, 아이지에이웍스의 모바일인덱스와 와이즈앱은 앱 이용자를 표본으로 집계하며, 팬 플랫폼의 수치는 회사 발표와 증권사 보고서에 나온 것이다. 서로 합산하거나 직접 견줄 수 없어서 이 글은 각 수치를 해당 출처의 기간과 기준으로만 인용했다. 같은 사람이 여러 앱이나 웹과 앱에 겹쳐 잡히므로 이동한 사람의 수를 추정하는 데도 쓸 수 없다.
 

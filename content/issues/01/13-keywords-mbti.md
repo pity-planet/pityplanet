@@ -18,7 +18,7 @@ category_en: Culture
 category: culture
 order: 8
 author: @yhk
-summary_ko: MBTI가 한국에서 사람을 설명하는 말이 된 것은 검사가 성격을 얼마나 정확히 재는지와 사람들이 검사를 어떻게 쓰는지는 서로 다른 문제라는 것이 이 글의 판단이다. 성인의 45%가 검사를 받았지만 연애에서 유형을 따진다는 사람은 7.8%, 채용에 쓰는 기업은 3.1%에 그쳐, 유행의 크기와 실제 영향력은 따로 보아야 한다.\n검사의 정확도와 사람들이 검사를 쓰는 방식은 다른 문제이며 사회로만, 심리로만 설명하면 한쪽으로 기운다는 점을 짚는다. MBTI 이야기가 왜 이렇게 널리 퍼졌는지 따져 보고 싶은 독자가 읽을 글이다.
+summary_ko: MBTI가 한국에서 사람을 설명하는 말이 된 것은 검사가 성격을 얼마나 정확히 재는지와 사람들이 검사를 어떻게 쓰는지는 서로 다른 문제다. 성인의 45%가 검사를 받았지만 연애에서 유형을 따진다는 사람은 7.8%, 채용에 쓰는 기업은 3.1%에 그쳐, 유행의 크기와 실제 영향력은 따로 보아야 한다.\n검사의 정확도와 사람들이 검사를 쓰는 방식은 다른 문제이며 사회로만, 심리로만 설명하면 한쪽으로 기운다는 점을 짚는다. MBTI 이야기가 왜 이렇게 널리 퍼졌는지 따져 보고 싶은 독자가 읽을 글이다.
 summary_en: MBTI is a personality test built by Myers and Briggs on Jung's typology. In McCrae and Costa's 1989 study no evidence appeared that people split into two kinds and the test was measuring continuous personality dimensions, and the test's publisher itself reports that about 50% keep all four letters on retest. In Korea it was standardized in 1990, used in corporate training, and spread in 2020 through free quick tests; in a December 2021 Hankook Research survey more than half of Koreans, and about 90% of those aged 18 to 29, had taken it. In a survey of the same period only 7.8% of unmarried adults said they consider type when dating, and in a 2022 Ministry of Employment and Labor survey 23 of 752 firms (3.1%) used MBTI in hiring and 7 (0.9%) said it actually had an effect. In 2026, 68.0% of people in their twenties and thirties said they were interested in saju, which suggests that the same desire may continue in another form without proving a replacement. This study reads the test's psychometrics and the fashion's social use as separate layers, examines the reductions that sociological and psychological explanations are each prone to, and turns in the next piece to gaslighting, a word for judging relationships.
 tags: MBTI / MBTI / MBTI / MBTI / 성격 유형 / personality type / 性格タイプ / type de personnalité / 바넘 효과 / Barnum effect / バーナム効果 / effet Barnum / 사회적 범주화 / social categorization / 社会的カテゴリー化 / catégorisation sociale / 채용 / hiring / 採用 / recrutement / 사주 / saju / 四柱推命 / saju
 date: 2026-10-12
@@ -34,7 +34,7 @@ date: 2026-10-12
 
 2026년 5월 아시아경제에 실린 칼럼은 20·30대가 자기와 타인을 설명하는 말을 어디서 가져오는지가 달라지고 있다고 썼다. 트렌드모니터 조사에서 20·30대의 68.0%가 사주에, 67.5%가 타로에 관심이 있다고 답했고, 틴더는 한국 이용자 프로필에서 '사주'라는 단어가 전년보다 약 네 배 늘었다고 밝혔다.[^1] 칼럼은 사주와 별자리가 MBTI가 앞서던 위치를 이어받고 있다고 정리했다. 몇 해 전 같은 위치에는 알파벳 네 글자가 있었다. 2021년 12월 한국리서치 조사에서 검사를 직접 해 본 사람은 응답자의 45%였고, 18~29세에서는 90%였다.[^2][^3][^4] 이듬해 대통령선거에서는 후보들이 자기 유형을 공개해 청년층의 관심을 끌려 했다.[^3]
 
-이 글은 MBTI를 소재로 삼되, 검사가 맞는지 틀린지를 가리는 데 목적을 두지 않는다. 검사의 심리측정 성적은 1980년대 말부터 학술지에서 다루어 왔고, 그 결과는 Ⅲ장에서 읽는다. 이 글은 미국에서 만들어진 성격 유형 검사의 언어가 어떤 경로로 한국 사회에 퍼져 인사말, 연애의 조건, 채용 서류의 문항이 되었는지, 그 언어를 쓴 사람들은 무엇을 얻고 어떤 비용을 치렀는지를 묻는다.
+검사의 심리측정 성적은 1980년대 말부터 학술지에서 다루어 왔고, 그 결과는 Ⅲ장에서 읽는다. 이 글은 미국에서 만들어진 성격 유형 검사의 언어가 어떤 경로로 한국 사회에 퍼져 인사말, 연애의 조건, 채용 서류의 문항이 되었는지, 그 언어를 쓴 사람들은 무엇을 얻고 어떤 비용을 치렀는지를 묻는다.
 
 지금 이 질문을 던지는 데는 시점의 이유가 있다. 유행을 이끌던 몫을 사주와 타로가 나누어 갖기 시작했다는 관찰이 나왔고, **유행의 한가운데였던 2022년의 채용 논란은 정부 조사의 숫자로 확인되어 있어 보도 속 인상과 실제 규모를 견줄 수 있다**. 2025년에는 1999~2024년의 MBTI 연구 193편을 모아 읽은 종합 검토가 발표되었고, 같은 해 한국에서 공식 검사를 공급하고 교육하는 기관의 운영도 정리되었다.[^5][^6]
 
@@ -42,7 +42,7 @@ date: 2026-10-12
 
 ### 2. 연구 질문
 
-이 글은 다섯 가지를 묻는다. MBTI는 어디서 왔고 무엇을 재겠다고 주장할까? 심리학 연구는 그 주장을 얼마나 뒷받침하는 걸까? 한국에서는 어떤 조건에서 언제 퍼졌을까? 연애, 일터, 정치의 장면에서 이 언어는 어떻게 쓰였고 그 영향은 얼마나 컸을까? 그리고 사회적 조건으로 유행을 읽는 방식과 심리학으로 이용자를 읽는 방식은 어디까지 믿을 만할까?
+MBTI는 어디서 왔고 무엇을 재겠다고 주장할까? 심리학 연구는 그 주장을 얼마나 뒷받침하는 걸까? 한국에서는 어떤 조건에서 언제 퍼졌을까? 연애, 일터, 정치의 장면에서 이 언어는 어떻게 쓰였고 그 영향은 얼마나 컸을까? 그리고 사회적 조건으로 유행을 읽는 방식과 심리학으로 이용자를 읽는 방식은 어디까지 믿을 만할까?
 
 ### 3. 방법과 자료
 
@@ -492,7 +492,7 @@ MBTI는 응답자가 자기 행동과 선호를 스스로 평가해 답하는 �
 
 ### 7. 읽는 사람의 위치
 
-이 글의 설명도 한 편의 이야기라는 점을 밝혀 둔다. 사회학의 설명은 사람들이 네 글자를 쓰는 이유를 불안과 소속과 낯선 사람 앞의 비용 같은 말로 정리한다. 이 정리는 유행을 이해하는 데 도움이 되지만, 정작 네 글자를 쓴 사람들이 자기 행동을 이렇게 이해하는 것은 아니다. 그들에게 유형은 재미있고 때로는 위안이 되는 것일 뿐이고, 사회학이 그 위에 덧씌운 구조는 바깥에서 본 해석이다. 바깥의 해석이 틀렸다는 뜻은 아니지만, 쓰는 사람의 경험을 대신하지도 못한다. 같은 이유로 이 글의 결론은 유행을 좋다거나 나쁘다고 평가하는 데 쓰이지 않으며, 어떤 조건에서 어떤 효과가 생겼는지를 서술하는 데 머문다. 평가는 쓰는 사람과 쓰이는 장면에 따라 달라지기 때문이다. 
+이 글의 설명도 한 편의 이야기라는 점을 밝혀 둔다. 사회학의 설명은 사람들이 네 글자를 쓰는 이유를 불안과 소속과 낯선 사람 앞의 비용 같은 말로 정리한다. 이 정리는 유행을 이해하는 데 도움이 되지만, 정작 네 글자를 쓴 사람들이 자기 행동을 이렇게 이해하는 것은 아니다. 그들에게 유형은 재미있고 때로는 위안이 되는 것일 뿐이고, 사회학이 그 위에 덧씌운 구조는 바깥에서 본 해석이다. 바깥의 해석이 틀렸다는 뜻은 아니지만, 쓰는 사람의 경험을 대신하지도 못한다. 같은 이유로 결론은 유행을 좋다거나 나쁘다고 평가하는 데 쓰이지 않으며, 어떤 조건에서 어떤 효과가 생겼는지를 서술하는 데 머문다. 평가는 쓰는 사람과 쓰이는 장면에 따라 달라지기 때문이다. 
 
 ## Ⅷ. 전망
 

@@ -15,7 +15,7 @@ category_en: Region
 category: local
 order: 20
 author: @yhk
-summary_ko: 복제하고 생성하고 추천하는 도구가 흔해진 시대에 전남광주의 문화예술 기관이 맡을 일은 기억과 판단과 만남으로 좁혀야 하며, 새 행정 체계가 문화 조직과 AI 기준을 정하는 지금이 그 바탕을 놓을 때라는 것이 이 글의 제안이다. 광주 동구 예술인의 창작 소득은 월 67만 2천 원이었다.\n보존, 생산, 매개, 교육, 보호의 다섯 기능마다 AI의 영향을 살피고, 2027년부터 2030년까지 열 개 사업, 200억 원 안팎의 4년 계획을 내놓는다. 예산과 목표치는 필자의 추정이며 근거를 함께 밝혔다.
+summary_ko: 복제하고 생성하고 추천하는 도구가 흔해진 시대에 전남광주의 문화예술 기관이 맡을 일은 기억과 판단과 만남으로 좁혀야 하며, 새 행정 체계가 문화 조직과 AI 기준을 정하는 지금이 그 바탕을 놓을 때다. 광주 동구 예술인의 창작 소득은 월 67만 2천 원이었다.\n보존, 생산, 매개, 교육, 보호의 다섯 기능마다 AI의 영향을 살피고, 2027년부터 2030년까지 열 개 사업, 200억 원 안팎의 4년 계획을 내놓는다. 예산과 목표치는 필자의 추정이며 근거를 함께 밝혔다.
 summary_en: On 1 July 2026 Jeollanam-do and Gwangju Metropolitan City were abolished and a special city of 3.2 million took their place. The AI Basic Act took effect in January, and a 2024 study commissioned by the International Confederation of Societies of Authors and Composers (CISAC) projected that music creators could lose 24% of their income by 2028, a figure UNESCO repeated in its February 2026 report. A 2026 survey in Gwangju's Dong District put local artists' creative income at 672,000 won a month. The new administration is still setting its cultural bureaus and its symbols, and institutions have no shared rule for AI, so what is decided now becomes the base for later projects. The article divides what cultural institutions do into five functions, preservation, production, mediation, education and protection, and asks how AI touches each. It narrows the mission of culture to memory, judgment and encounter, then reviews the region's cultural base and branding. The sources show that three things are needed first: published institutional rules, a record of creators' income, and stated terms for public materials. The article therefore proposes ten projects over 2027 to 2030, roughly 20 billion won in total. Budget and targets are the author's estimates, with their basis and arithmetic stated.
 tags: 문화예술 기관 / cultural institution / 文化機関 / institution culturelle / 인공지능 / artificial intelligence / 人工知能 / intelligence artificielle / 전남광주 / Jeonnam-Gwangju / 全南光州 / Jeonnam-Gwangju / 도시 브랜딩 / city branding / 都市ブランディング / image de la ville / 예술인 소득 / artists' income / 芸術家の所得 / revenus des artistes / 아카이브 / archive / アーカイブ / archive
 date: 2026-12-12
@@ -480,7 +480,7 @@ AI 기본법이 AI 결과물에 표시를 요구한다면, 마지막 원칙은 �
 
 > [질문] 그래서 먼저 할 일은 무엇인가?
 
-이 글은 AI 시기에 문화예술 기관이 맡을 일과 전남광주통합특별시가 정리할 순서를 검토했다. 결과는 다섯 가지다.
+결과는 다섯 가지다.
 
 첫째, 필자의 판단으로는 다섯 기능 가운데 보호가 가장 비어 있다. 이 판단은 소득 조사의 첫 결과가 나오면 다시 따지는 전제이며, 그 조사가 사업 3이다.
 

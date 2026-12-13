@@ -18,7 +18,7 @@ category_en: Culture
 category: culture
 order: 5
 author: @yhk
-summary_ko: 트라우마라는 말은 몸의 상처에서 진단명을 거쳐 일상어로 넓어지면서 사람을 돕던 말이 설명을 흐리게 되었으므로, 충격과 반응과 증상을 나누어 말하자는 것이 이 글의 제안이다. 2023년 서울 시민 조사에서 외상 사건을 겪은 사람은 98.8%였지만 평가를 거친 뒤 장애 가능성이 있는 사람은 약 9%였다.\n사건 자체보다 받아들이고 대처하는 방식이 반응을 정하고 대부분은 회복한다. 다만 말이 넓어진 것이 아픔을 인정하는 진전이기도 하다는 반례를 함께 밝힌다. 트라우마라는 말을 쉽게 쓰게 되는 때에 읽을 글이다.
+summary_ko: 트라우마라는 말은 몸의 상처에서 진단명을 거쳐 일상어로 넓어지면서 사람을 돕던 말이 설명을 흐리게 되었으므로, 충격과 반응과 증상을 나누어 말해야 한다. 2023년 서울 시민 조사에서 외상 사건을 겪은 사람은 98.8%였지만 평가를 거친 뒤 장애 가능성이 있는 사람은 약 9%였다.\n사건 자체보다 받아들이고 대처하는 방식이 반응을 정하고 대부분은 회복한다. 다만 말이 넓어진 것이 아픔을 인정하는 진전이기도 하다는 반례를 함께 밝힌다. 트라우마라는 말을 쉽게 쓰게 되는 때에 읽을 글이다.
 summary_en: Trauma began as a word for bodily wounds, became the diagnosis of PTSD in 1980, and now covers everything from a bad memory after a company dinner to the symptoms of disaster survivors. This study traces how its range widened and where a concept that helps people turns into a trap. In a 2023 Seoul survey 98.8% reported a potentially traumatic event, 236 screened positive and 90 were judged likely cases.
 tags: 트라우마 / trauma / トラウマ / traumatisme / 개념 팽창 / concept creep / 概念の拡張 / élargissement conceptuel / 외상 후 스트레스 장애 / post-traumatic stress disorder / 心的外傷後ストレス障害 / trouble de stress post-traumatique / 회복탄력성 / resilience / レジリエンス / résilience / 재난 심리 지원 / disaster mental health support / 災害時の心理支援 / soutien psychologique en cas de catastrophe
 date: 2026-12-05

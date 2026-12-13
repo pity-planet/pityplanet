@@ -18,7 +18,7 @@ category_en: Culture
 category: culture
 order: 9
 author: @yhk
-summary_ko: 가스라이팅은 피해에 이름을 붙여 주는 말이면서, 뜻이 지나치게 넓어지면 낙인이나 책임 떠넘기기의 도구도 된다는 것이 이 글의 결론이다. 이 말은 연극에서 임상 문헌, 한국의 범죄 보도와 법정을 거치며 쓰임이 달라졌고, 분야마다 다른 뜻으로 쓰인다.\n폭력을 겪고도 대응하지 않은 사람이 68.5%에 이르는 통계는 가스라이팅의 규모를 말해 주지 못하고 피해에 대응하기 어려운 환경을 보여 줄 뿐이다. 이 말을 쓰기 전에 어떤 관계를 가리키는지 먼저 따져 보자고 권하는 글이다.
+summary_ko: 가스라이팅은 피해에 이름을 붙여 주는 말이면서, 뜻이 지나치게 넓어지면 낙인이나 책임 떠넘기기의 도구도 된다. 이 말은 연극에서 임상 문헌, 한국의 범죄 보도와 법정을 거치며 쓰임이 달라졌고, 분야마다 다른 뜻으로 쓰인다.\n폭력을 겪고도 대응하지 않은 사람이 68.5%에 이르는 통계는 가스라이팅의 규모를 말해 주지 못하고 피해에 대응하기 어려운 환경을 보여 줄 뿐이다. 이 말을 쓰기 전에 어떤 관계를 가리키는지 먼저 따져 보자고 권하는 글이다.
 summary_en: Gaslighting comes from the 1938 play Gas Light. Barton and Whitehead brought it into clinical literature in 1969, Abramson (2014) defined it as repeatedly signaling that another person’s reactions lack standing until she doubts her own judgment, and Sweet (2019) as an attempt to place the other in a “surreal” environment within unequal intimate relationships. In Korea it spread through allegation reporting in 2021 and 2022 and the “valley murder” investigation; in an analysis of 869 crime articles mentioning gaslighting from 2019 to 2023, 50.9% of cases were sexual crimes. In the valley murder trial the courts did not accept direct murder through psychological domination and recognized homicide by omission. In the 2025 Domestic Violence Survey the share who experienced violence and took no action rose from 45.6% (2019) to 53.3% (2022) and 68.5% (2025), mostly because they wanted to get through the moment (36.3%) or thought it not serious (34.0%). The survey does not ask about gaslighting directly and cannot give its scale. This study separates clinical, philosophical, sociological, and criminal uses, weighs how the word can be the name of harm and also a tool of stigma and individualization, and the problem of concept creep, then turns in the next piece to how sociological concepts become everyday words.
 tags: 가스라이팅 / gaslighting / ガスライティング / gaslighting / 강압적 통제 / coercive control / 強制的支配 / contrôle coercitif / 인식적 불의 / epistemic injustice / 認識的不正義 / injustice épistémique / 개념 팽창 / concept creep / 概念クリープ / extension conceptuelle / 심리적 지배 / psychological domination / 心理的支配 / emprise psychologique
 date: 2026-10-16
@@ -525,7 +525,7 @@ date: 2026-10-16
 
 가스라이팅은 1938년의 희곡에서 시작해 임상 논문과 철학, 사회학을 거쳐 한국의 일상어가 되었다. 이 과정에서 정의는 의도적 조작에서 반응 정당성의 의심으로, 다시 불평등한 관계의 구조로 이동했고, 한국의 보도에서는 위계가 있는 관계 전반으로 넓어졌다. 심리적 작동은 반복되는 부정이 자기 신뢰를 줄인다는 설명이 가장 널리 받아들여지나, 그 경로를 직접 측정한 증거는 약하다. 2025년 실태조사에서 배우자나 파트너에게 폭력을 겪고도 대응하지 않은 사람은 68.5%였다. 이 수치가 이름 없는 피해의 누적을 뜻하는지 가벼운 경험이 늘어난 결과인지는 이 글의 자료로 가릴 수 없다. 동시에 같은 말이 낙인이 되고, 해결을 개인의 기술로 옮기며, 법정에서는 입증의 벽을 만나는 점도 확인되었다.
 
-앞 글의 질문은 관계의 갈등이 어떤 말로 판정되는가였다. 이 글의 답은 가스라이팅이라는 말이 피해를 설명하는 데 필요하고 동시에 판정을 앞당기는 데도 쓰인다는 것이다. **이 말이 퍼진 배경에는 개인이 경험한 일을 설명해 줄 사회적 언어가 부족했다는 사정이 있다**. 개인의 괴로움이 사회학의 어휘로 번역되어 일상어가 되는 현상은 가스라이팅에 그치지 않는다.
+앞 글의 질문은 관계의 갈등이 어떤 말로 판정되는가였다. 가스라이팅이라는 말은 피해를 설명하는 데 필요하고 동시에 판정을 앞당기는 데도 쓰인다. **이 말이 퍼진 배경에는 개인이 경험한 일을 설명해 줄 사회적 언어가 부족했다는 사정이 있다**. 개인의 괴로움이 사회학의 어휘로 번역되어 일상어가 되는 현상은 가스라이팅에 그치지 않는다.
 
 가스라이팅이라는 말은 희곡에서 임상으로, 임상에서 일상으로 옮겨 오는 사이에 정의의 조건을 하나씩 잃었고, 그 대신 쓰는 사람의 수와 호소의 힘을 얻었다. 법정은 이 말을 받아들이지 않고 사기, 공갈, 강요, 상해 같은 행위의 이름으로 풀어 쓴다. 정부 조사는 이 말이 필요할 수 있는 상황, 곧 배우자나 파트너에게 폭력을 겪고도 대응하지 않은 사람이 68.5%에 이르는 현실을 가리킨다. 세 영역은 서로를 대신하지 못한다.
 

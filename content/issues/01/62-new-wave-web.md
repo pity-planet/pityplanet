@@ -15,7 +15,7 @@ category_en: Internet Culture
 category: net
 order: 14
 author: @yhk
-summary_ko: 개인 사이트가 다시 늘어난 것은 글을 쓰는 곳이 불안해지고 링크가 끊겨 글이 사라지며 검색 결과의 클릭이 줄어든 환경에서 규모를 줄이고 통제를 얻으려는 선택이라는 것이 이 글의 해석이다. 네오시티즈의 사이트는 2015년 약 4만 3,500곳에서 2026년 150만 곳 넘게 늘었다.\n다만 규모가 필요한 발견의 문제에서는 규정이 되돌아온다. 한국은 블로그 글이 모두 플랫폼 안에 있고 .kr 통계가 개인과 법인을 나누지 않아 같은 흐름인지 말하기 어렵다. 홈페이지를 다시 만드는 사람들이 왜 생겼는지 알고 싶은 독자에게 권한다.
+summary_ko: 개인 사이트가 다시 늘어난 것은 글을 쓰는 곳이 불안해지고 링크가 끊겨 글이 사라지며 검색 결과의 클릭이 줄어든 환경에서 규모를 줄이고 통제를 얻으려는 선택이다. 네오시티즈의 사이트는 2015년 약 4만 3,500곳에서 2026년 150만 곳 넘게 늘었다.\n다만 규모가 필요한 발견의 문제에서는 규정이 되돌아온다. 한국은 블로그 글이 모두 플랫폼 안에 있고 .kr 통계가 개인과 법인을 나누지 않아 같은 흐름인지 말하기 어렵다. 홈페이지를 다시 만드는 사람들이 왜 생겼는지 알고 싶은 독자에게 권한다.
 summary_en: The number of sites that Neocities, which lets anyone open a site for free, reports grew from about 43,500 in April 2015 to more than 1.5 million in January 2026. This note asks three questions. The criticism of platform decline, link rot, and the fall in the click rate on result links from 15% to 8% where an artificial intelligence (AI) summary appears bear on where people write, how long writing lasts, and how readers reach it, and they read as a background to the growth of personal sites. The IndieWeb, digital gardens, small-web search and bitmap fonts are better sorted by four different motives, ownership, form, discovery and look. Read through Jack Jamieson's use of holistic and prescriptive technology, a personal site trades scale for control, and where scale is needed, as in discovery, prescription returns. In Korea Naver counted 330 million blog posts in 2025, but all of them sit inside the platform, and the .kr domain statistics do not separate individuals from companies.
 tags: 개인 웹사이트 / personal website / 個人サイト / site personnel / 인디웹 / IndieWeb / インディーウェブ / IndieWeb / 스몰 웹 / small web / スモールウェブ / petit web / 디지털 정원 / digital garden / デジタルガーデン / jardin numérique / 비트맵 서체 / bitmap font / ビットマップフォント / police bitmap / 싸이월드 / Cyworld / サイワールド / Cyworld
 date: 2026-10-28
@@ -27,7 +27,7 @@ date: 2026-10-28
 
 > [질문] 개인 사이트가 늘었다는 말은 무엇을 센 것이고, 어떤 물음으로 나눠 볼 수 있을까?
 
-**개인 사이트가 다시 늘고 있다는 말은 흔하지만, 무엇이 어떻게 늘었는지는 흐릿하게 쓰이는 일이 많다**. 이 글은 세 가지를 묻는다. 왜 하필 지금일까? 네오시티즈, 인디웹, 디지털 정원, 스몰 웹 검색처럼 한 줄에 놓이는 사례들은 같은 흐름일까, 저마다 다른 동기일까? 한국에서 개인 사이트는 어디에 서 있을까?
+**개인 사이트가 다시 늘고 있다는 말은 흔하지만, 무엇이 어떻게 늘었는지는 흐릿하게 쓰이는 일이 많다**.왜 하필 지금일까? 네오시티즈, 인디웹, 디지털 정원, 스몰 웹 검색처럼 한 줄에 놓이는 사례들은 같은 흐름일까, 저마다 다른 동기일까? 한국에서 개인 사이트는 어디에 서 있을까?
 
 <figure class="plate" id="ph1">
 <img src="img/62-handmade-sign.jpg" data-pt="40,40,30,22" data-print="photo/issue01/print/62-handmade-sign_print_gray.jpg" alt="손으로 꾸민 가게 간판과 장식이 달린 낡은 건물 앞면" loading="lazy">

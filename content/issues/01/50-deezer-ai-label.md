@@ -16,7 +16,7 @@ category: net
 order: 13
 author: @yhk
 summary_en: Since June 2025 the music service Deezer has tagged albums that contain fully AI-generated tracks and has dropped those tracks from recommendations, and in October 2026 it announced a switch to hide them from search. This note reads Deezer's public documents beside the policies of Spotify, YouTube, Apple Music and Bandcamp and asks what a label settles and what it does not. The label began as the service's own sorting tool against fraudulent streaming and catalogue overload, and only later became information for listeners. A detector's label speaks only for what the detector caught, and the absence of a label means something different on each service. Research suggests the label itself changes how a song is heard. For a label to be useful, services need to say who decided, what the object was, what absence means and who corrects an error.
-summary_ko: 디저의 'AI 곡' 표시는 듣는 사람을 위한 안내이기 전에 가짜 재생과 과잉 업로드를 정리하려는 운영 조치였고, 그래서 표시가 없다는 사실은 사람이 만든 곡이라는 보증이 되지 못한다는 것이 이 글의 판단이다. 탐지기가 잡아낸 곡만 표시되고, 표시가 없을 때의 뜻은 서비스마다 다르다.\n표시가 쓸모 있으려면 누가 판정했는지, 무엇이 대상인지, 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다고 요구한다. 추천 목록에서 AI 곡 표시를 믿어도 되는지 궁금한 독자에게 필요한 글이다.
+summary_ko: 디저의 'AI 곡' 표시는 듣는 사람을 위한 안내이기 전에 가짜 재생과 과잉 업로드를 정리하려는 운영 조치였고, 그래서 표시가 없다는 사실은 사람이 만든 곡이라는 보증이 되지 못한다. 탐지기가 잡아낸 곡만 표시되고, 표시가 없을 때의 뜻은 서비스마다 다르다.\n표시가 쓸모 있으려면 누가 판정했는지, 무엇이 대상인지, 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다고 요구한다. 추천 목록에서 AI 곡 표시를 믿어도 되는지 궁금한 독자에게 필요한 글이다.
 tags: AI 음악 라벨 / AI music label / AI音楽ラベル / étiquette musique IA / 탐지 / detection / 検出 / détection / 스트리밍 / streaming / ストリーミング / streaming / 추천 / recommendation / レコメンド / recommandation / 투명성 / transparency / 透明性 / transparence / 디저 / Deezer / ディーザー / Deezer
 date: 2026-10-27
 ---

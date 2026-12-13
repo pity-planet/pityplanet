@@ -16,7 +16,7 @@ category_en: Reviews
 category: play
 order: 10
 author: @yhk
-summary_ko: 냇츠의 〈A Great Day in Newcastle〉은 낭독 시와 메시앙의 선법, 스무 명 남짓한 연주자를 한 도시의 이야기에 묶어 아홉 곡으로 뉴캐슬을 적은 앨범이라는 것이 이 글의 읽기이다. 2026년 머큐리 프라이즈 최종 후보에 올랐다.\n팀의 경위와 선배 음악과의 계보에서 출발해 낭독 시가 곡의 짜임을 바꾼 과정, 아홉 곡의 구성과 악기, 평단의 엇갈린 반응을 다룬다. 서술은 공개된 크레디트와 곡 길이, 발언에서 확인되는 범위로 한정했다. 도시를 앨범으로 적는 방법이 궁금한 독자에게 권한다.
+summary_ko: 냇츠의 〈A Great Day in Newcastle〉은 낭독 시와 메시앙의 선법, 스무 명 남짓한 연주자를 한 도시의 이야기에 묶어 아홉 곡으로 뉴캐슬을 적은 앨범이다. 2026년 머큐리 프라이즈 최종 후보에 올랐다.\n팀의 경위와 선배 음악과의 계보에서 출발해 낭독 시가 곡의 짜임을 바꾼 과정, 아홉 곡의 구성과 악기, 평단의 엇갈린 반응을 다룬다. 서술은 공개된 크레디트와 곡 길이, 발언에서 확인되는 범위로 한정했다. 도시를 앨범으로 적는 방법이 궁금한 독자에게 권한다.
 summary_en: This piece reads Knats' second album, A Great Day in Newcastle, released on 1 May 2026 by the Newcastle jazz group. The album has nine tracks, Geordie Greep produced it, and the poet Cooper Robson's spoken verse runs through the record. The article follows how the group formed, how the poetry changed the shape of the songs, the layout and instrumentation of the nine tracks, the Messiaen-based Wor Jackie, and the divided critical response. Statements about musical structure are limited to what the published credits, track lengths and remarks by players and critics support.
 tags: 냇츠 / Knats / ナッツ / Knats / 게오르디 재즈 / Geordie jazz / ジョーディ・ジャズ / jazz geordie / 낭독 시 / spoken word / 詩の朗読 / poésie parlée / 메시앙 선법 / Messiaen's modes / メシアンの旋法 / modes de Messiaen / 머큐리 프라이즈 / Mercury Prize / マーキュリー賞 / Mercury Prize / 뉴캐슬 / Newcastle / ニューカッスル / Newcastle / 탄광 / coal mining / 炭鉱 / mine de charbon
 video_urls: https://www.youtube.com/watch?v=HZfD2EjD04k, https://www.youtube.com/watch?v=49ksAtJFVdg
@@ -33,7 +33,7 @@ date: 2026-12-03
 
 [\*] 머큐리 프라이즈: 영국과 아일랜드에서 한 해 동안 나온 앨범 가운데 열두 장을 후보로 올리고 그중 한 장에 주는 음악상이다.[^4]
 
-후보 발표 전에 이미 앨범은 여러 매체에서 평을 받았다. 피치포크는 10점 만점에 7.7점을 주었고, 클래시는 8점, 팔 아웃(Far Out)은 별 다섯 개 중 4.5개를 주었다.[^1][^6][^7] 평가가 모두 좋았던 것은 아니다. 한 뉴스레터는 다운비트의 평자가 별 두 개를 주었다고 전한다.[^8] 이 글은 앨범이 어떻게 짜였는지 곡 순서대로 따라간다. 곡에 관한 서술은 공개된 크레디트와 곡 길이, 연주자의 발언, 평자들이 곡마다 적어 놓은 관찰에 기댄다.
+후보 발표 전에 이미 앨범은 여러 매체에서 평을 받았다. 피치포크는 10점 만점에 7.7점을 주었고, 클래시는 8점, 팔 아웃(Far Out)은 별 다섯 개 중 4.5개를 주었다.[^1][^6][^7] 평가가 모두 좋았던 것은 아니다. 한 뉴스레터는 다운비트의 평자가 별 두 개를 주었다고 전한다.곡에 관한 서술은 공개된 크레디트와 곡 길이, 연주자의 발언, 평자들이 곡마다 적어 놓은 관찰에 기댄다.
 
 ## 왜 지금 이 앨범일까?
 

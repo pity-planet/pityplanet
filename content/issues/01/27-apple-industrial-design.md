@@ -15,7 +15,7 @@ category_en: Culture
 category: culture
 order: 6
 author: @yhk
-summary_ko: 애플의 산업디자인은 디자인 언어가 바뀐 때마다 조직이 먼저 바뀌었다는 것이 이 글이 반세기를 훑어 얻은 결론이다. 그 결정으로 색과 소재가 구매의 이유가 되고 얇음이 경쟁의 척도가 되었으며 디자인은 법적 자산이 되었다.\n글은 디터 람스와의 계보 같은 흔한 이야기도 닮음과 계승을 구분해 증언이 있는 것만 계승으로 적고, 아이브 퇴사 이후와 인공지능 기기까지 다음 국면의 쟁점을 짚는다. 제품 겉모양의 변화를 조직과 시장의 사정에서 읽고 싶은 독자가 볼 글이다.
+summary_ko: 애플의 산업디자인은 디자인 언어가 바뀐 때마다 조직이 먼저 바뀌었다. 그 결정으로 색과 소재가 구매의 이유가 되고 얇음이 경쟁의 척도가 되었으며 디자인은 법적 자산이 되었다.\n글은 디터 람스와의 계보 같은 흔한 이야기도 닮음과 계승을 구분해 증언이 있는 것만 계승으로 적고, 아이브 퇴사 이후와 인공지능 기기까지 다음 국면의 쟁점을 짚는다. 제품 겉모양의 변화를 조직과 시장의 사정에서 읽고 싶은 독자가 볼 글이다.
 summary_en: Apple's industrial design runs from the Apple II case of 1977 through frogdesign's Snow White in the 1980s, the in-house team of the 1990s, the Ive period that began with the iMac in 1998, the departmental structure after 2019, and Liquid Glass and the iPhone Air in 2025. Matching Apple's announcements, court documents and contemporary reporting, this piece checks the materials, thickness and prices of each product and examines the lineage from Dieter Rams, the Samsung design-patent litigation, the keyboard dispute and return of ports after Ive's exit, and the hardware of LoveFrom and OpenAI. The organization changed before the language did at each turn, and the decisions made color and material reasons to buy, made thinness a measure of competition and made design a legal asset.
 tags: 애플 / Apple / アップル / Apple / 산업디자인 / industrial design / 工業デザイン / design industriel / 조너선 아이브 / Jony Ive / ジョナサン・アイブ / Jony Ive / 디터 람스 / Dieter Rams / ディーター・ラムス / Dieter Rams / 스노화이트 / Snow White / 아이맥 / iMac / 리퀴드 글래스 / Liquid Glass
 date: 2026-10-10

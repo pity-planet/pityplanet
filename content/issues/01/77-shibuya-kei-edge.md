@@ -15,7 +15,7 @@ category_en: Reviews
 category: play
 author: @yhk
 order: 12
-summary_ko: 피쉬만즈와 폴라리스는 시부야계의 경계에 선 팀으로 불리지만, 두 팀은 하피 엔도에서 갈라진 서로 다른 계보에 속하며 어느 쪽에 놓이는지는 안과 밖이 쓰는 기준에 따라 바뀐다는 것이 이 글의 결론이다. 곡명에 적힌 참조와 음반 안에서 실제로 들리는 것을 구분해 이 결론에 이른다.\n일본어 문서의 분류, 두 밴드의 이력, 서울에서 이름이 읽힌 방식을 차례로 맞춰, 장르 이름이 어떻게 붙고 퍼지는지도 보여 준다. 장르 딱지를 믿기 전에 확인해 보고 싶은 독자에게 필요한 글이다.
+summary_ko: 피쉬만즈와 폴라리스는 시부야계의 경계에 선 팀으로 불리지만, 두 팀은 하피 엔도에서 갈라진 서로 다른 계보에 속하며 어느 쪽에 놓이는지는 안과 밖이 쓰는 기준에 따라 바뀐다. 곡명에 적힌 참조와 음반 안에서 실제로 들리는 것을 구분해 본다.\n일본어 문서의 분류, 두 밴드의 이력, 서울에서 이름이 읽힌 방식을 차례로 맞춰, 장르 이름이 어떻게 붙고 퍼지는지도 보여 준다. 장르 딱지를 믿기 전에 확인해 보고 싶은 독자에게 필요한 글이다.
 summary_en: Shibuya-kei took its name from shops and magazines in early-1990s Tokyo, and Fishmans and Polaris are often mentioned near it. Setting Japanese-language classifications, the two bands' careers, their lineage from earlier music and their reception in Seoul side by side, this piece shows that they stand on a different branch from Happy End and that whether they are inside or outside depends on the standard used.
 tags: 시부야계 / Shibuya-kei / 渋谷系 / Shibuya-kei / 피쉬만즈 / Fishmans / フィッシュマンズ / Fishmans / 폴라리스 / Polaris / ポラリス / Polaris / 덥 팝 / dub pop / ダブポップ / dub pop / 공중캠프 / Kuchu-Camp
 date: 2026-10-22
