@@ -152,3 +152,7 @@ CSS += """
 .fc-blk{display:flex;align-items:center;justify-content:center}
 .fc-blk b{font-family:'MagPx','MagKR',sans-serif;font-size:14cqw;color:#fff;letter-spacing:-.02em}
 """
+
+CSS += """
+.in.prose p,.summary .sb .sp{text-align:justify}
+"""
