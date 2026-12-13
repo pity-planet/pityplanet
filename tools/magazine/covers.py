@@ -126,11 +126,11 @@ def pixelsort_bg(path, ink, seed):
 
 PHOTO = {  # adviser 12/13: issue 01 keeps the pixel-sort ground, 02 and 03 use @yhk's own Lightroom photos (photo/issue01/rights.csv)
     '02': ('photo/issue01/original/35-stage.jpg', .5, .4, .62),
-    '03': ('photo/issue01/original/22-shutter-text.jpg', .5, 1.0, .5),
+    '03': ('photo/issue01/original/22-shutter-text.jpg', .5, 1.0, .5, 1.45)  # zoomed so no building name shows,
 }
 
 
-def photo_bg(path, src, fx, fy, k, ink):
+def photo_bg(path, src, fx, fy, k, zoom=1.0, ink='#FF3D00'):
     """Photo ground with a Lightroom-style grade: lifted blacks, soft S-curve, split tone toward the issue ink."""
     import numpy as np
     from PIL import Image
@@ -140,6 +140,7 @@ def photo_bg(path, src, fx, fy, k, ink):
         cw, ch = int(H * ar), H
     else:
         cw, ch = W, int(W / ar)
+    cw, ch = int(cw / zoom), int(ch / zoom)
     x0 = int(min(max(fx * W - cw / 2, 0), W - cw)); y0 = int(min(max(fy * H - ch / 2, 0), H - ch))
     im = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((2552, int(2552 / ar)), Image.LANCZOS)
     a = np.asarray(im, float) / 255
