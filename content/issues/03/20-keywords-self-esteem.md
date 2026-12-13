@@ -1,6 +1,6 @@
 ---
 title_en: "Self-Esteem: How Self-Evaluation Became a Concept"
-title_ko: "자존감, 자기 평가가 개념이 되는 과정"
+title_ko: "자존감이라는 말은 어디서 와서 어떻게 퍼졌을까?"
 series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 6

@@ -1,6 +1,6 @@
 ---
 title_en: "Meritocracy: The Language That Explains Inequality"
-title_ko: "능력주의, 불평등을 설명하는 말"
+title_ko: "능력주의라는 말은 불평등을 어떻게 설명해 왔나"
 series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 3

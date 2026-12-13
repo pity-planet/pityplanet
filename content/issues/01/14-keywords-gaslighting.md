@@ -1,6 +1,6 @@
 ---
 title_en: "Gaslighting: The Language of Relationship Diagnosis"
-title_ko: "가스라이팅, 관계를 진단하는 말"
+title_ko: "가스라이팅은 어떤 관계를 가리키는 말일까?"
 series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 2

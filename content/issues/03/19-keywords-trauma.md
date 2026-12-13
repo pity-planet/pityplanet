@@ -1,6 +1,6 @@
 ---
 title_en: "Trauma: How Pain Becomes a Concept"
-title_ko: "트라우마, 고통이 개념으로 팽창하는 과정"
+title_ko: "트라우마라는 말은 어떻게 이렇게 넓어졌을까?"
 series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 5
@@ -18,7 +18,7 @@ category_en: Culture
 category: culture
 order: 5
 author: 에디터 @yhk
-summary_ko: 트라우마는 몸의 상처를 뜻하던 말에서 출발해 1980년 외상 후 스트레스 장애라는 진단명이 되었고, 지금은 회식 다음 날의 불쾌한 기억에서 재난 생존자의 증상까지 한 단어로 쓰인다. 이 말은 어떤 계보에서 범위를 넓혀 왔고, 넓어진 말은 사람을 돕는 도구에서 설명을 흐리는 함정으로 바뀌는 지점에 이르렀다.\n해즐럼의 개념 팽창 논의와 진단 기준 A의 개정사를 따라 개념의 이력을 정리하고, 심리학에서는 사건 자체보다 평가와 대처가 반응을 정한다는 점, 대부분의 사람이 회복한다는 점, 이름이 위안과 기대를 함께 준다는 점, 사건 뒤의 관계와 화면으로 접하는 충격이 미치는 영향을 차례로 살핀다.\n한국에서는 세월호와 이태원, 비상계엄과 광주의 5·18 트라우마센터를 사례로 들고, 2023년 서울 시민 1,000명 조사에서 외상 사건을 겪은 사람 98.8%, 선별 양성 236명, 평가를 거친 가능성 90명으로 이어지는 거리를 읽는다. 2024년 12월 계엄 이후 응답자의 66.2%가 트라우마를 경험했다고 답한 조사는 임상 진단과 다른 질문의 답임을 구분한다.\n끝으로 개념의 확장이 인정의 진전이기도 하다는 반례와 자료의 한계를 짚고, 충격과 반응과 증상을 나누어 말하자는 제안으로 논의를 맺는다.
+summary_ko: 트라우마는 몸의 상처를 뜻하던 말에서 출발해 1980년 외상 후 스트레스 장애라는 진단명이 되었고, 지금은 회식 다음 날의 불쾌한 기억에서 재난 생존자의 증상까지 한 단어로 쓰인다. 이 말은 어떤 계보에서 범위를 넓혀 왔고, 말이 넓어질수록 사람을 돕던 도구가 오히려 설명을 흐리는 쪽으로 기울고 있다.\n해즐럼이 말한 개념 팽창과 진단 기준 A가 고쳐진 과정을 따라 이 말의 이력을 정리한 뒤, 심리학이 말하는 반응의 조건을 차례로 살핀다. 사건 자체보다 어떻게 받아들이고 대처하느냐가 반응을 정하고, 대부분의 사람은 회복하며, 이름을 붙이는 일은 위안과 기대를 함께 주고, 사건 뒤의 관계와 화면으로 접한 충격도 영향을 준다.\n한국에서는 세월호와 이태원, 비상계엄과 광주의 5·18 트라우마센터를 사례로 들고, 2023년 서울 시민 1,000명 조사에서 외상 사건을 겪은 사람 98.8%, 선별 양성 236명, 평가를 거친 가능성 90명으로 이어지는 거리를 읽는다. 2024년 12월 계엄 이후 응답자의 66.2%가 트라우마를 경험했다고 답한 조사는 임상 진단과 다른 질문의 답임을 구분한다.\n끝으로 개념의 확장이 인정의 진전이기도 하다는 반례와 자료의 한계를 짚고, 충격과 반응과 증상을 나누어 말하자는 제안으로 논의를 맺는다.
 summary_en: Trauma began as a word for bodily wounds, became the diagnosis of PTSD in 1980, and now covers everything from a bad memory after a company dinner to the symptoms of disaster survivors. This study traces how its range widened and where a concept that helps people turns into a trap. In a 2023 Seoul survey 98.8% reported a potentially traumatic event, 236 screened positive and 90 were judged likely cases.
 tags: 트라우마 / trauma / トラウマ / traumatisme / 개념 팽창 / concept creep / 概念の拡張 / élargissement conceptuel / 외상 후 스트레스 장애 / post-traumatic stress disorder / 心的外傷後ストレス障害 / trouble de stress post-traumatique / 회복탄력성 / resilience / レジリエンス / résilience / 재난 심리 지원 / disaster mental health support / 災害時の心理支援 / soutien psychologique en cas de catastrophe
 date: 2026-12-12

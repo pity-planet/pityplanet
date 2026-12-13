@@ -2,7 +2,7 @@
 title_en: "Apple's Industrial Design, from Snow White to Liquid Glass"
 title_ko: 애플 산업디자인의 변천사, 스노화이트에서 리퀴드 글래스까지
 dek_en: From the Apple II case of 1977 to the OpenAI device of 2027, this piece follows what each period's look was made of, who led it, and what it changed outside the products.
-dek_ko: 1977년의 애플 II 케이스에서 2027년 출하 예정인 OpenAI 기기까지, 시기마다 제품의 겉모양이 무엇으로 이루어졌고 누가 이끌었으며 제품 바깥에 무엇을 바꾸었는지를 따라간다.
+dek_ko: 1977년 애플 II 케이스부터 2027년 출하 예정인 OpenAI 기기까지, 제품의 겉모양이 무엇으로 만들어졌고 누가 이끌었는지, 제품 밖의 세상은 무엇이 달라졌는지 따라간다.
 cover_en: Thickness, 9.3 mm to 5.6 mm in fifteen years
 cover_ko: 15년 사이 아이폰의 두께가 9.3mm에서 5.6mm로 줄었다
 tag_en: Research

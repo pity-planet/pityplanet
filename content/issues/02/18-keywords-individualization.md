@@ -1,6 +1,6 @@
 ---
 title_en: "Individualization: The Language That Explains Social Structure"
-title_ko: "개인화, 사회구조를 설명하는 말"
+title_ko: "'개인화'는 사회가 달라진 모습을 어떻게 설명하나"
 series_ko: "세계를 설명하는 키워드들"
 series_en: "Keywords That Explain the World"
 series_no: 4
