@@ -8,7 +8,7 @@
   "ja": "",
   "fr": "",
   "wikidata": "Q156268",
-  "articles": 3,
+  "articles": 4,
   "page": "https://pity-planet.github.io/pityplanet/concepts/pierre-bourdieu/"
  },
  {
@@ -286,6 +286,18 @@
   "wikidata": "Q914495",
   "articles": 1,
   "page": "https://pity-planet.github.io/pityplanet/concepts/robert-zajonc/"
+ },
+ {
+  "id": "richard-peterson",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/richard-peterson/#thing",
+  "type": "Person",
+  "ko": "리처드 피터슨",
+  "en": "Richard A. Peterson",
+  "ja": "",
+  "fr": "",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/richard-peterson/"
  },
  {
   "id": "matthew-salganik",
@@ -1460,7 +1472,7 @@
   "ja": "真正性",
   "fr": "authenticité",
   "wikidata": null,
-  "articles": 5,
+  "articles": 6,
   "page": "https://pity-planet.github.io/pityplanet/concepts/authenticity/"
  },
  {
@@ -2888,7 +2900,7 @@
   "ja": "公演",
   "fr": "spectacle vivant",
   "wikidata": "Q184485",
-  "articles": 14,
+  "articles": 15,
   "page": "https://pity-planet.github.io/pityplanet/concepts/performing-arts/"
  },
  {
@@ -3128,7 +3140,7 @@
   "ja": "ポストロック",
   "fr": "post-rock",
   "wikidata": "Q209137",
-  "articles": 3,
+  "articles": 4,
   "page": "https://pity-planet.github.io/pityplanet/concepts/post-rock/"
  },
  {
@@ -3356,7 +3368,7 @@
   "ja": "自律",
   "fr": "autonomie",
   "wikidata": "Q484105",
-  "articles": 2,
+  "articles": 3,
   "page": "https://pity-planet.github.io/pityplanet/concepts/autonomy/"
  },
  {
@@ -4054,5 +4066,65 @@
   "wikidata": null,
   "articles": 1,
   "page": "https://pity-planet.github.io/pityplanet/concepts/sunmo/"
+ },
+ {
+  "id": "talk-talk",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing",
+  "type": "Concept",
+  "ko": "토크 토크",
+  "en": "Talk Talk",
+  "ja": "トーク・トーク",
+  "fr": "Talk Talk",
+  "wikidata": null,
+  "articles": 2,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/talk-talk/"
+ },
+ {
+  "id": "spirit-of-eden",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/spirit-of-eden/#thing",
+  "type": "Concept",
+  "ko": "스피릿 오브 에덴",
+  "en": "Spirit of Eden",
+  "ja": "スピリット・オブ・エデン",
+  "fr": "Spirit of Eden",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/spirit-of-eden/"
+ },
+ {
+  "id": "mark-hollis",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/mark-hollis/#thing",
+  "type": "Concept",
+  "ko": "마크 홀리스",
+  "en": "Mark Hollis",
+  "ja": "マーク・ホリス",
+  "fr": "Mark Hollis",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/mark-hollis/"
+ },
+ {
+  "id": "field-of-cultural-production",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/field-of-cultural-production/#thing",
+  "type": "Concept",
+  "ko": "문화생산의 장",
+  "en": "field of cultural production",
+  "ja": "文化生産の場",
+  "fr": "champ de production culturelle",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/field-of-cultural-production/"
+ },
+ {
+  "id": "option-clause",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/option-clause/#thing",
+  "type": "Concept",
+  "ko": "옵션 조항",
+  "en": "option clause",
+  "ja": "オプション条項",
+  "fr": "clause d'option",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/option-clause/"
  }
 ]

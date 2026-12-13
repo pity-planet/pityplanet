@@ -96,6 +96,17 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 03,woo-huijun-rookie,rookie-of-the-year,Concept,about,6,1,1,0
 03,woo-huijun-rookie,singer-songwriter,Concept,about,1,1,0,0
 03,woo-huijun-rookie,korean-indie,Concept,mention,3,0,0,0
+03,talk-talk-spirit-of-eden,talk-talk,Concept,about,13,1,1,0
+03,talk-talk-spirit-of-eden,pierre-bourdieu,Person,about,12,0,1,0
+03,talk-talk-spirit-of-eden,post-rock,Concept,about,6,1,1,0
+03,talk-talk-spirit-of-eden,option-clause,Concept,about,5,1,0,0
+03,talk-talk-spirit-of-eden,performing-arts,Concept,about,5,0,1,0
+03,talk-talk-spirit-of-eden,autonomy,Concept,about,4,0,1,0
+03,talk-talk-spirit-of-eden,richard-peterson,Person,about,4,0,1,0
+03,talk-talk-spirit-of-eden,field-of-cultural-production,Concept,about,2,1,1,0
+03,talk-talk-spirit-of-eden,mark-hollis,Concept,about,1,1,0,0
+03,talk-talk-spirit-of-eden,spirit-of-eden,Concept,about,0,1,0,0
+03,talk-talk-spirit-of-eden,authenticity,Concept,mention,8,0,0,0
 03,internet-culture-jeonnam-gwangju,gwangju-uprising,Event,about,63,0,1,0
 03,internet-culture-jeonnam-gwangju,gwangju,Place,about,54,0,1,0
 03,internet-culture-jeonnam-gwangju,jeonnam,Place,about,23,0,1,0
@@ -443,6 +454,7 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 02,korean-post-rock,performing-arts,Concept,mention,8,0,0,0
 02,korean-post-rock,bandcamp,Organization,mention,5,0,0,0
 02,korean-post-rock,bass-guitar,Concept,mention,5,0,0,0
+02,korean-post-rock,talk-talk,Concept,mention,3,0,0,0
 02,korean-post-rock,covid-19,Event,cited,2,0,0,1
 02,korean-post-rock,kuchu-camp,Band,cited,2,0,0,1
 02,korean-post-rock,mcst,Organization,cited,1,0,0,1

@@ -138,7 +138,7 @@
         schema:issueNumber 3 ;
         schema:name "3호 〈장례식〉"@ko, "Issue 03 “Funeral”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2027-01" ;
         schema:description "2026년 7월 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 없어진 뒤에도 그 이름으로 해 온 일을 어떻게 이어 가고 기록할지를 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관의 역할에서 따져 본다. 영국 재즈 앨범 한 장이 한 도시를 적은 방식도 함께 읽는다."@ko, "In July 2026 the name Gwangju Metropolitan City disappeared from the law. Issue 03 asks how the work done under that name can continue and be recorded, through the culture budget, statutory culture plans, and the roles of young people and arts institutions. It also reads how one British jazz album wrote down a city."@en ;
@@ -352,6 +352,29 @@
         schema:wordCount 4110 ;
         schema:timeRequired "PT27M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-woo-huijun-rookie.png" .
+
+<https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/" ;
+        schema:headline "Talk Talk(토크 토크) 〈Spirit of Eden〉, 안 팔린 음반은 어떻게 명반이 되었을까?"@ko, "Talk Talk, Spirit of Eden (1988): How an Unsold Album Became a Masterpiece"@en ;
+        schema:name "Talk Talk(토크 토크) 〈Spirit of Eden〉, 안 팔린 음반은 어떻게 명반이 되었을까?"@ko, "Talk Talk, Spirit of Eden (1988): How an Unsold Album Became a Masterpiece"@en ;
+        schema:alternativeHeadline "1988년 영국 차트 19위에 그친 〈Spirit of Eden〉이 명반으로 불리기까지를 옵션 계약, 1989년 항소법원 판결, 당대 평, 오늘의 카탈로그 시장에서 따라간다."@ko, "Spirit of Eden reached No. 19 in the UK in 1988 under a five-period option contract. This article follows the contract, the 1989 court ruling, the 1988 reviews and the market that later turned the album into a catalogue asset."@en ;
+        schema:abstract "〈Spirit of Eden〉이 발매 당시 외면받다가 뒤늦게 발견된 앨범이라는 통념은 증거와 맞지 않는다는 것이 이 글의 출발점이다. 1988년 영국 매체의 평은 대체로 호의적이었고, 평자들은 이 앨범을 미래가 아니라 1970년대 초 록의 전통에 이어 읽었으며, 시장에서 청취자에게 닿지 못한 까닭은 싱글과 공연 없이 성인 청취자에게 가는 길이 좁았던 데서 찾는 편이 근거에 맞는다. 앨범이 누린 자율성은 앞선 앨범들의 판매와 음반사 안의 교차 보조, 프로듀서 팀 프리즈그린과 연주자 열일곱 명의 노동 위에서 가능했다. 1981년의 다섯 기간짜리 옵션 계약과 '만족스러운 완성'이라는 문구는 밴드와 음반사의 관계를 정했고, 1989년 항소법원은 앨범의 가치를 가리지 않은 채 날짜만 계산해 밴드를 옵션에서 풀어 주었다. 명반이라는 평판은 모음집과 순위 목록, 포스트록이라는 장르 이름, 재발매와 기록 영화, 작가의 퇴장이 겹치며 쌓였고, 오래된 음반이 수익의 중심이 된 오늘의 카탈로그 시장과 맞물린다. 부르디외의 문화생산의 장, 베커의 예술 세계, 피터슨의 제작 문화 관점으로 이 과정을 읽는다."@ko, "The popular story that Spirit of Eden was ignored on release and rediscovered later does not fit the evidence: most 1988 British reviews were favourable. Its autonomy rested on earlier hit albums, cross-subsidy inside EMI, and the labour of the producer and seventeen musicians. The 1981 option contract and the 1989 Court of Appeal's counting of dates shaped the band's legal position. The album's later standing was built by compilations, lists, the genre name post-rock, reissues and the author's withdrawal, and it fits today's catalogue-driven market. The reading uses Bourdieu, Becker and the production-of-culture perspective."@en ;
+        schema:datePublished "2026-12-12" ;
+        schema:inLanguage "ko" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/03/#issue> ;
+        schema:articleSection "소개"@ko, "Reviews"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
+        schema:keywords "토크 토크", "스피릿 오브 에덴", "마크 홀리스", "포스트록", "문화생산의 장", "옵션 조항", "Talk Talk", "Spirit of Eden", "Mark Hollis", "post-rock", "field of cultural production", "option clause" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/pierre-bourdieu/#thing>, <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/option-clause/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/autonomy/#thing>, <https://pity-planet.github.io/pityplanet/concepts/richard-peterson/#thing>, <https://pity-planet.github.io/pityplanet/concepts/field-of-cultural-production/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mark-hollis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/spirit-of-eden/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/authenticity/#thing> ;
+        schema:citation <https://en.wikipedia.org/wiki/Spirit_of_Eden>, <https://www.officialcharts.com/artist/19546/talk-talk/>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <https://concerts.consequence.net/articles/talk-talk-spirit-of-eden-half-speed-remaster>, <https://doi.org/10.1016/0304-422x(83)90012-8>, <https://pity-planet.github.io/pityplanet/data/#ref-af7a6ac103>, <https://pity-planet.github.io/pityplanet/data/#ref-df6e39f651>, <https://doi.org/10.1146/annurev.soc.30.012703.110557>, <http://www.snowinberlin.com/spiritofeden.html>, <http://www.snowinberlin.com/spiritofeden.html>, <http://www.snowinberlin.com/spiritofeden.html>, <https://faroutmagazine.co.uk/talk-talk-masterpiece-bankruptcy-modern-industry/>, <http://www.snowinberlin.com/spiritofeden.html>, <https://www.gov.uk/government/publications/economics-of-streaming-contract-adjustment-and-rights-reversion>, <http://www.snowinberlin.com/spiritofeden.html>, <https://thequietus.com/opinion-and-essays/anniversary/talk-talk-laughing-stock/>, <http://www.snowinberlin.com/spiritofeden.html>, <http://www.snowinberlin.com/spiritofeden.html>, <http://www.snowinberlin.com/spiritofeden.html>, <https://doi.org/10.18856/jpn.2009..21.010>, <https://tapeop.com/interviews/12/phill-brown>, <https://en.wikipedia.org/wiki/I_Believe_in_You_(Talk_Talk_song>, <https://doi.org/10.1086/225192>, <https://doi.org/10.1017/s0261143000001616>, <https://pity-planet.github.io/pityplanet/data/#ref-73c68e73d6>, <http://www.snowinberlin.com/spiritofeden.html>, <http://www.snowinberlin.com/spiritofeden.html>, <http://www.snowinberlin.com/spiritofeden.html>, <https://pity-planet.github.io/pityplanet/data/#ref-502c159063>, <https://www.musicbusinessworldwide.com/scared-hitless/>, <https://pity-planet.github.io/pityplanet/data/#ref-a7234c397e>, <https://doi.org/10.1177/000312240807300501>, <https://doi.org/10.1177/0002764205276617>, <https://www.stereogum.com/2033468/mark-hollis-talk-talk-dead-at-64/obit/>, <https://pity-planet.github.io/pityplanet/data/#ref-5f7de38c76>, <https://doi.org/10.1177/0163443706061682>, <https://doi.org/10.1080/095023899335365>, <https://doi.org/10.32611/jgcc.2025.8.64.1>, <https://www.musicbusinessworldwide.com/global-recorded-music-revenues-hit-31-7bn-in-2025-up-6-4-yoy-users-of-paid-music-subscriptions-reach-837m/>, <https://www.udiscovermusic.com/news/talk-talk-in-a-silent-way-documentary/>, <https://legalblogs.wolterskluwer.com/copyright-blog/given-the-lack-of-evidence-on-the-impact-of-reversion-and-contract-adjustment-rights-will-the-uk-prioritise-the-adoption-of-voluntary-measures/>, <https://www.thefader.com/2022/05/24/halsey-viral-tiktok> ;
+        schema:wordCount 5114 ;
+        schema:timeRequired "PT34M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-talk-talk-spirit-of-eden.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>
     a schema:ScholarlyArticle ;
@@ -923,7 +946,7 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-report> ;
         schema:keywords "포스트록", "한국 인디", "잠비나이", "불싸조", "옐로우키친", "post-rock", "Korean indie", "Jambinai", "Bulssajo", "Yellow Kitchen" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bulssajo/#thing>, <https://pity-planet.github.io/pityplanet/concepts/venue/#thing>, <https://pity-planet.github.io/pityplanet/concepts/jambinai/#thing>, <https://pity-planet.github.io/pityplanet/concepts/yellow-kitchen/#thing>, <https://pity-planet.github.io/pityplanet/concepts/hongdae/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bandcamp/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bandcamp/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing> ;
         schema:citation <https://www.weiv.co.kr/archives/22626>, <https://www.weiv.co.kr/archives/22655>, <https://www.weiv.co.kr/archives/22832>, <https://www.weiv.co.kr/archives/22714>, <https://www.weiv.co.kr/archives/22924>, <https://www.sisain.co.kr/news/articleView.html?idxno=25287>, <https://www.khan.co.kr/article/202311301552001>, <https://www.weiv.co.kr/archives/23077>, <https://www.weiv.co.kr/archives/23107>, <https://www.weiv.co.kr/archives/23210>, <https://www.weiv.co.kr/archives/23137>, <https://www.weiv.co.kr/archives/23314>, <https://www.weiv.co.kr/archives/23437>, <https://www.weiv.co.kr/archives/23285>, <https://www.weiv.co.kr/archives/23388>, <https://www.weiv.co.kr/archives/22768>, <https://www.weiv.co.kr/archives/23176>, <https://kuchu-camp.net/xe/board_free/60410>, <https://www.osen.co.kr/article/G1110793601>, <https://music.bugs.co.kr/musicpd/albumview/51993>, <https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051>, <https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock>, <https://weekly.khan.co.kr/article/201705221614181>, <https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/>, <https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence>, <https://www.cctoday.co.kr/news/articleView.html?idxno=2055012>, <https://music.bugs.co.kr/musicpd/albumview/57002>, <https://www.genie.co.kr/detail/songInfo?xgnm=98943117>, <https://www.newsis.com/view/NISX20250221_0003074395>, <https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745>, <https://www.weiv.co.kr/archives/24206>, <https://parannoul.bandcamp.com/>, <https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/>, <https://news.nate.com/view/20200908n40629>, <https://www.newsq.co.kr/news/articleView.html?idxno=501076>, <https://view.asiae.co.kr/article/2026120307284422438> ;
         schema:wordCount 4040 ;
         schema:timeRequired "PT28M" ;
@@ -1531,6 +1554,11 @@
         schema:url "https://pity-planet.github.io/pityplanet/concepts/robert-zajonc/" ;
         schema:sameAs <http://www.wikidata.org/entity/Q914495>, <https://en.wikipedia.org/wiki/Robert_Zajonc> ;
         schema:description "American social psychologist"@en .
+
+<https://pity-planet.github.io/pityplanet/concepts/richard-peterson/#thing>
+    a schema:Person ;
+        schema:name "리처드 피터슨"@ko, "Richard A. Peterson"@en ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/richard-peterson/" .
 
 <https://pity-planet.github.io/pityplanet/concepts/matthew-salganik/#thing>
     a schema:Person ;
@@ -3894,6 +3922,41 @@
         schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
         schema:termCode "sunmo" .
 
+<https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing>
+    a schema:DefinedTerm ;
+        schema:name "토크 토크"@ko, "Talk Talk"@en, "トーク・トーク"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/talk-talk/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "talk-talk" .
+
+<https://pity-planet.github.io/pityplanet/concepts/spirit-of-eden/#thing>
+    a schema:DefinedTerm ;
+        schema:name "스피릿 오브 에덴"@ko, "Spirit of Eden"@en, "スピリット・オブ・エデン"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/spirit-of-eden/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "spirit-of-eden" .
+
+<https://pity-planet.github.io/pityplanet/concepts/mark-hollis/#thing>
+    a schema:DefinedTerm ;
+        schema:name "마크 홀리스"@ko, "Mark Hollis"@en, "マーク・ホリス"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/mark-hollis/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "mark-hollis" .
+
+<https://pity-planet.github.io/pityplanet/concepts/field-of-cultural-production/#thing>
+    a schema:DefinedTerm ;
+        schema:name "문화생산의 장"@ko, "field of cultural production"@en, "文化生産の場"@ja, "champ de production culturelle"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/field-of-cultural-production/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "field-of-cultural-production" .
+
+<https://pity-planet.github.io/pityplanet/concepts/option-clause/#thing>
+    a schema:DefinedTerm ;
+        schema:name "옵션 조항"@ko, "option clause"@en, "オプション条項"@ja, "clause d'option"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/option-clause/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "option-clause" .
+
 <https://www.ytn.co.kr/_ln/0103_202501211912005758>
     a schema:CreativeWork ;
         schema:name "법원 폭동 체포 절반이 2030...앞장선 ‘젊은 극우’" ;
@@ -5419,6 +5482,229 @@
         schema:name "우희준 선모 Comments" ;
         schema:url "https://overtone.kr/comment/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8" ;
         schema:description "overtone. 「우희준 선모 Comments」. https://overtone.kr/comment/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8" .
+
+<https://en.wikipedia.org/wiki/Spirit_of_Eden>
+    a schema:CreativeWork ;
+        schema:name "Spirit of Eden" ;
+        schema:url "https://en.wikipedia.org/wiki/Spirit_of_Eden" ;
+        schema:description "「Spirit of Eden」(영어). Wikipedia. https://en.wikipedia.org/wiki/Spirit_of_Eden" .
+
+<https://www.officialcharts.com/artist/19546/talk-talk/>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk" ;
+        schema:url "https://www.officialcharts.com/artist/19546/talk-talk/" ;
+        schema:datePublished "1988" ;
+        schema:description "영국 오피셜 차트 컴퍼니. 「Talk Talk」 아티스트 페이지와 「Spirit of Eden」 앨범 차트 이력(영국 공식 앨범 차트 1988.9.24~10.22, 2019.3.7, 오피셜 바이닐 앨범 차트·음반 매장 차트 2026.2.19). https://www.officialcharts.com/artist/19546/talk-talk/ 및 https://www.officialcharts.com/albums/talk-talk-spirit-of-eden/" .
+
+<https://en.wikipedia.org/wiki/Talk_Talk_discography>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk discography" ;
+        schema:url "https://en.wikipedia.org/wiki/Talk_Talk_discography" ;
+        schema:description "「Talk Talk discography」(영어). Wikipedia. https://en.wikipedia.org/wiki/Talk_Talk_discography" .
+
+<https://concerts.consequence.net/articles/talk-talk-spirit-of-eden-half-speed-remaster>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk's Spirit of Eden Receives New Vinyl Reissue" ;
+        schema:url "https://concerts.consequence.net/articles/talk-talk-spirit-of-eden-half-speed-remaster" ;
+        schema:datePublished "2025" ;
+        schema:description "Scott Sterling. 「Talk Talk's Spirit of Eden Receives New Vinyl Reissue」(영어). Consequence. 2025.11.13. https://concerts.consequence.net/articles/talk-talk-spirit-of-eden-half-speed-remaster" .
+
+<https://doi.org/10.1016/0304-422x(83)90012-8>
+    a schema:CreativeWork ;
+        schema:name "The field of cultural production, or: The economic world reversed" ;
+        schema:identifier "https://doi.org/10.1016/0304-422x(83)90012-8" ;
+        schema:sameAs <https://doi.org/10.1016/0304-422x(83)90012-8> ;
+        schema:datePublished "1983" ;
+        schema:description "Bourdieu, P. 1983. 「The field of cultural production, or: The economic world reversed」(영어). Poetics 12(4–5): 311–356. doi:10.1016/0304-422X(83)90012-8" .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-af7a6ac103>
+    a schema:CreativeWork ;
+        schema:datePublished "1993" ;
+        schema:description "Bourdieu, P. 1993. The Field of Cultural Production: Essays on Art and Literature, ed. Randal Johnson(영어). Columbia University Press." .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-df6e39f651>
+    a schema:CreativeWork ;
+        schema:datePublished "1982" ;
+        schema:description "Becker, H. S. 1982. Art Worlds(영어). University of California Press." .
+
+<https://doi.org/10.1146/annurev.soc.30.012703.110557>
+    a schema:CreativeWork ;
+        schema:name "The production of culture perspective" ;
+        schema:identifier "https://doi.org/10.1146/annurev.soc.30.012703.110557" ;
+        schema:sameAs <https://doi.org/10.1146/annurev.soc.30.012703.110557> ;
+        schema:datePublished "2004" ;
+        schema:description "Peterson, R. A., Anand, N. 2004. 「The production of culture perspective」(영어). Annual Review of Sociology 30: 311–334. doi:10.1146/annurev.soc.30.012703.110557" .
+
+<http://www.snowinberlin.com/spiritofeden.html>
+    a schema:CreativeWork ;
+        schema:name "Oor" ;
+        schema:url "http://www.snowinberlin.com/spiritofeden.html" ;
+        schema:datePublished "1988" ;
+        schema:description "『Oor』 1988.9.24, 토크 토크 기사와 인터뷰(네덜란드어). 전재문 기준(스노 인 베를린, 원문 대조 전). http://www.snowinberlin.com/spiritofeden.html" .
+
+<https://faroutmagazine.co.uk/talk-talk-masterpiece-bankruptcy-modern-industry/>
+    a schema:CreativeWork ;
+        schema:name "Why 'Spirit of Eden' by Talk Talk wouldn't happen in the modern day" ;
+        schema:url "https://faroutmagazine.co.uk/talk-talk-masterpiece-bankruptcy-modern-industry/" ;
+        schema:datePublished "2023" ;
+        schema:description "Jordan Potter. 「Why 'Spirit of Eden' by Talk Talk wouldn't happen in the modern day」(영어). Far Out. 2023.10.17. https://faroutmagazine.co.uk/talk-talk-masterpiece-bankruptcy-modern-industry/" .
+
+<https://www.gov.uk/government/publications/economics-of-streaming-contract-adjustment-and-rights-reversion>
+    a schema:CreativeWork ;
+        schema:name "Economics of streaming: contract adjustment and rights reversion" ;
+        schema:url "https://www.gov.uk/government/publications/economics-of-streaming-contract-adjustment-and-rights-reversion" ;
+        schema:datePublished "2023" ;
+        schema:description "Osborne, Sun. 「Economics of streaming: contract adjustment and rights reversion」(영어). 영국 지식재산청. 2023.2.6. https://www.gov.uk/government/publications/economics-of-streaming-contract-adjustment-and-rights-reversion" .
+
+<https://thequietus.com/opinion-and-essays/anniversary/talk-talk-laughing-stock/>
+    a schema:CreativeWork ;
+        schema:name "After The Flood: Talk Talk's Laughing Stock 30 Years On" ;
+        schema:url "https://thequietus.com/opinion-and-essays/anniversary/talk-talk-laughing-stock/" ;
+        schema:datePublished "2019" ;
+        schema:description "Wyndham Wallace. 「After The Flood: Talk Talk's Laughing Stock 30 Years On」(영어). The Quietus. 2019.2.26(2011.9.12 최초 게재). https://thequietus.com/opinion-and-essays/anniversary/talk-talk-laughing-stock/" .
+
+<https://doi.org/10.18856/jpn.2009..21.010>
+    a schema:CreativeWork ;
+        schema:name "대중음악에서의 진정성(Authenticity)개념" ;
+        schema:identifier "https://doi.org/10.18856/jpn.2009..21.010" ;
+        schema:sameAs <https://doi.org/10.18856/jpn.2009..21.010> ;
+        schema:datePublished "2009" ;
+        schema:description "송화숙. 2009. 「대중음악에서의 진정성(Authenticity)개념」. 대중서사연구 21: 345–370. doi:10.18856/jpn.2009..21.010" .
+
+<https://tapeop.com/interviews/12/phill-brown>
+    a schema:CreativeWork ;
+        schema:name "Phill Brown" ;
+        schema:url "https://tapeop.com/interviews/12/phill-brown" ;
+        schema:datePublished "1999" ;
+        schema:description "Chris Eckman, Larry Crane. 「Phill Brown」 인터뷰(영어). 『Tape Op』 12호. 1999년 3·4월. https://tapeop.com/interviews/12/phill-brown" .
+
+<https://en.wikipedia.org/wiki/I_Believe_in_You_(Talk_Talk_song>
+    a schema:CreativeWork ;
+        schema:name "I Believe in You (Talk Talk song)" ;
+        schema:url "https://en.wikipedia.org/wiki/I_Believe_in_You_(Talk_Talk_song" ;
+        schema:description "「I Believe in You (Talk Talk song)」(영어). Wikipedia. https://en.wikipedia.org/wiki/I_Believe_in_You_(Talk_Talk_song)" .
+
+<https://doi.org/10.1086/225192>
+    a schema:CreativeWork ;
+        schema:name "Processing fads and fashions: An organization-set analysis of cultural industry systems" ;
+        schema:identifier "https://doi.org/10.1086/225192" ;
+        schema:sameAs <https://doi.org/10.1086/225192> ;
+        schema:datePublished "1972" ;
+        schema:description "Hirsch, P. M. 1972. 「Processing fads and fashions: An organization-set analysis of cultural industry systems」(영어). American Journal of Sociology 77(4): 639–659. doi:10.1086/225192" .
+
+<https://doi.org/10.1017/s0261143000001616>
+    a schema:CreativeWork ;
+        schema:name "The production of success: An anti-musicology of the pop song" ;
+        schema:identifier "https://doi.org/10.1017/s0261143000001616" ;
+        schema:sameAs <https://doi.org/10.1017/s0261143000001616> ;
+        schema:datePublished "1983" ;
+        schema:description "Hennion, A. 1983. 「The production of success: An anti-musicology of the pop song」(영어). Popular Music 3: 159–193. doi:10.1017/S0261143000001616" .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-73c68e73d6>
+    a schema:CreativeWork ;
+        schema:name "Music & Media" ;
+        schema:datePublished "1989" ;
+        schema:description "Hugh Fielder. 영국 1989년 음반 출하 통계 기사(영어). 『Music & Media』 7권 9호. 1990.3.3, 1면. worldradiohistory.com 소장본." .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-502c159063>
+    a schema:CreativeWork ;
+        schema:name "Reconsidering rock" ;
+        schema:datePublished "2001" ;
+        schema:description "Keightley, K. 2001. 「Reconsidering rock」(영어). Frith, S., Straw, W., Street, J. (eds.), The Cambridge Companion to Pop and Rock. Cambridge University Press. 109–142쪽." .
+
+<https://www.musicbusinessworldwide.com/scared-hitless/>
+    a schema:CreativeWork ;
+        schema:name "Scared Hitless?" ;
+        schema:url "https://www.musicbusinessworldwide.com/scared-hitless/" ;
+        schema:datePublished "2026" ;
+        schema:description "Tim Ingham. 「Scared Hitless?」(영어). Music Business Worldwide. 2026.2.9. https://www.musicbusinessworldwide.com/scared-hitless/" .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-a7234c397e>
+    a schema:CreativeWork ;
+        schema:name "El estudio de grabación como elemento clave en la concepción del post-rock de Simon Reynolds" ;
+        schema:datePublished "2020" ;
+        schema:description "Fellone, U. 2020. 「El estudio de grabación como elemento clave en la concepción del post-rock de Simon Reynolds」(스페인어). Cuadernos de Etnomusicología 15(2): 247–269. 시몬 레이놀즈, 「Shaking the Rock Narcotic」, The Wire 123호(1994.5), 28–35쪽 인용." .
+
+<https://doi.org/10.1177/000312240807300501>
+    a schema:CreativeWork ;
+        schema:name "Classification as culture: Types and trajectories of music genres" ;
+        schema:identifier "https://doi.org/10.1177/000312240807300501" ;
+        schema:sameAs <https://doi.org/10.1177/000312240807300501> ;
+        schema:datePublished "2008" ;
+        schema:description "Lena, J. C., Peterson, R. A. 2008. 「Classification as culture: Types and trajectories of music genres」(영어). American Sociological Review 73(5): 697–718. doi:10.1177/000312240807300501" .
+
+<https://doi.org/10.1177/0002764205276617>
+    a schema:CreativeWork ;
+        schema:name "Retrospective cultural consecration in popular music: Rolling Stone's greatest albums of all time" ;
+        schema:identifier "https://doi.org/10.1177/0002764205276617" ;
+        schema:sameAs <https://doi.org/10.1177/0002764205276617> ;
+        schema:datePublished "2005" ;
+        schema:description "Schmutz, V. 2005. 「Retrospective cultural consecration in popular music: Rolling Stone's greatest albums of all time」(영어). American Behavioral Scientist 48(11): 1510–1523. doi:10.1177/0002764205276617" .
+
+<https://www.stereogum.com/2033468/mark-hollis-talk-talk-dead-at-64/obit/>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk's Mark Hollis Dead At 64" ;
+        schema:url "https://www.stereogum.com/2033468/mark-hollis-talk-talk-dead-at-64/obit/" ;
+        schema:datePublished "2019" ;
+        schema:description "Ryan Leas. 「Talk Talk's Mark Hollis Dead At 64」(영어). Stereogum. 2019.2.26. https://www.stereogum.com/2033468/mark-hollis-talk-talk-dead-at-64/obit/" .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-5f7de38c76>
+    a schema:CreativeWork ;
+        schema:name "Mark Hollis: reluctant pop star who redefined rock" ;
+        schema:datePublished "2019" ;
+        schema:description "Alexis Petridis. 「Mark Hollis: reluctant pop star who redefined rock」(영어). The Guardian. 2019.2.26. 위키백과 「Mark Hollis」 출처 목록에서 재인용." .
+
+<https://doi.org/10.1177/0163443706061682>
+    a schema:CreativeWork ;
+        schema:name "Bourdieu, the media and cultural production" ;
+        schema:identifier "https://doi.org/10.1177/0163443706061682" ;
+        schema:sameAs <https://doi.org/10.1177/0163443706061682> ;
+        schema:datePublished "2006" ;
+        schema:description "Hesmondhalgh, D. 2006. 「Bourdieu, the media and cultural production」(영어). Media, Culture & Society 28(2): 211–231. doi:10.1177/0163443706061682" .
+
+<https://doi.org/10.1080/095023899335365>
+    a schema:CreativeWork ;
+        schema:name "Indie: The institutional politics and aesthetics of a popular music genre" ;
+        schema:identifier "https://doi.org/10.1080/095023899335365" ;
+        schema:sameAs <https://doi.org/10.1080/095023899335365> ;
+        schema:datePublished "1999" ;
+        schema:description "Hesmondhalgh, D. 1999. 「Indie: The institutional politics and aesthetics of a popular music genre」(영어). Cultural Studies 13(1): 34–61. doi:10.1080/095023899335365" .
+
+<https://doi.org/10.32611/jgcc.2025.8.64.1>
+    a schema:CreativeWork ;
+        schema:name "보이지 않는 장(Field): K-pop과 인디 신(Indie Scene)의 문화적 공진화" ;
+        schema:identifier "https://doi.org/10.32611/jgcc.2025.8.64.1" ;
+        schema:sameAs <https://doi.org/10.32611/jgcc.2025.8.64.1> ;
+        schema:datePublished "2025" ;
+        schema:description "고윤화. 2025. 「보이지 않는 장(Field): K-pop과 인디 신(Indie Scene)의 문화적 공진화」. 글로벌문화콘텐츠 64: 1–19. doi:10.32611/jgcc.2025.8.64.1" .
+
+<https://www.musicbusinessworldwide.com/global-recorded-music-revenues-hit-31-7bn-in-2025-up-6-4-yoy-users-of-paid-music-subscriptions-reach-837m/>
+    a schema:CreativeWork ;
+        schema:name "IFPI: Global recorded music revenues hit $31.7B in 2025, up 6.4% YoY; users of paid music subscriptions reach 837M" ;
+        schema:url "https://www.musicbusinessworldwide.com/global-recorded-music-revenues-hit-31-7bn-in-2025-up-6-4-yoy-users-of-paid-music-subscriptions-reach-837m/" ;
+        schema:datePublished "2025" ;
+        schema:description "Murray Stassen. 「IFPI: Global recorded music revenues hit $31.7B in 2025, up 6.4% YoY; users of paid music subscriptions reach 837M」(영어). Music Business Worldwide. 2026.3.18. https://www.musicbusinessworldwide.com/global-recorded-music-revenues-hit-31-7bn-in-2025-up-6-4-yoy-users-of-paid-music-subscriptions-reach-837m/ 및 「IFPI's Global Music Report 2026: 10 quick (and crucial) takeaways」. https://www.musicbusinessworldwide.com/10-quick-and-crucial-takeaways-from-ifpis-global-music-report-2026/" .
+
+<https://www.udiscovermusic.com/news/talk-talk-in-a-silent-way-documentary/>
+    a schema:CreativeWork ;
+        schema:name "Two New Clips From 'Talk Talk: In A Silent Way' Documentary Have Been Released" ;
+        schema:url "https://www.udiscovermusic.com/news/talk-talk-in-a-silent-way-documentary/" ;
+        schema:datePublished "2021" ;
+        schema:description "Will Schube. 「Two New Clips From 'Talk Talk: In A Silent Way' Documentary Have Been Released」(영어). uDiscover Music. 2021.10.27. https://www.udiscovermusic.com/news/talk-talk-in-a-silent-way-documentary/" .
+
+<https://legalblogs.wolterskluwer.com/copyright-blog/given-the-lack-of-evidence-on-the-impact-of-reversion-and-contract-adjustment-rights-will-the-uk-prioritise-the-adoption-of-voluntary-measures/>
+    a schema:CreativeWork ;
+        schema:name "Given the lack of evidence on the impact of reversion and contract adjustment rights, will the UK prioritise the adoption of voluntary measures?" ;
+        schema:url "https://legalblogs.wolterskluwer.com/copyright-blog/given-the-lack-of-evidence-on-the-impact-of-reversion-and-contract-adjustment-rights-will-the-uk-prioritise-the-adoption-of-voluntary-measures/" ;
+        schema:datePublished "2024" ;
+        schema:description "Aline Iramina. 「Given the lack of evidence on the impact of reversion and contract adjustment rights, will the UK prioritise the adoption of voluntary measures?」(영어). Kluwer Copyright Blog. 2024.2.14. https://legalblogs.wolterskluwer.com/copyright-blog/given-the-lack-of-evidence-on-the-impact-of-reversion-and-contract-adjustment-rights-will-the-uk-prioritise-the-adoption-of-voluntary-measures/" .
+
+<https://www.thefader.com/2022/05/24/halsey-viral-tiktok>
+    a schema:CreativeWork ;
+        schema:name "Halsey says their label won't let them release a new song unless they make a viral TikTok" ;
+        schema:url "https://www.thefader.com/2022/05/24/halsey-viral-tiktok" ;
+        schema:datePublished "2022" ;
+        schema:description "Tatiana Tenreyro. 「Halsey says their label won't let them release a new song unless they make a viral TikTok」(영어). The FADER. 2022.5.24. https://www.thefader.com/2022/05/24/halsey-viral-tiktok" .
 
 <https://www.ytn.co.kr/_ln/0102_202605182255568619>
     a schema:CreativeWork ;
