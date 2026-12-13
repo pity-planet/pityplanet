@@ -222,3 +222,7 @@ CSS += """
 .dek{text-wrap:balance}
 .summary .sb .sp,.sr-d{text-wrap:pretty}
 """
+
+CSS += """
+.isub,.cat-l,.lede,.fc-d,.row .d,.summary .sb .sp{text-wrap:pretty}
+"""

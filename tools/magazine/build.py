@@ -40,7 +40,7 @@ def issue_name(fm, lang):
 def issue_html(fm, lang):
     n, m, sub = issue_parts(fm, lang)
     h = esc(issue_name(fm, lang))
-    if sub: h += f'<small class="isub">{esc(sub)}</small>'
+    if sub: h += f'<small class="isub">{esc(nbl(sub))}</small>'
     return h
 
 def ihd(fm):
@@ -54,10 +54,15 @@ def sum_paras(t):
 
 
 def nbl(t):
-    """마지막 두 어절을 줄바꿈 없이 묶음(과부·고아 줄 방지): 마지막 공백을 NBSP로"""
+    """과부·고아 줄 방지: 마지막 두 어절 사이를 NBSP로, 마지막 어절의 끝 글자들은 WORD JOINER로 묶음"""
     t = t or ''
-    i = t.rfind(' ')
-    return t if i < 1 or i > len(t) - 2 or ' ' not in t[:i] and len(t) < 8 else t[:i] + '\u00a0' + t[i + 1:]
+    m = re.search(r'(\S+) (\S+)$', t)
+    if not m or len(t) < 8: return t
+    w1, w2 = m.group(1), m.group(2)
+    if re.search(r'[\uac00-\ud7a3]', w2):
+        k = len(w2) if len(w2) <= 6 else 4
+        w2 = w2[:len(w2) - k] + '\u2060'.join(w2[len(w2) - k:])
+    return t[:m.start()] + w1 + '\u00a0' + w2
 
 
 def sum_flat(t): return ' '.join(sum_paras(t))
@@ -685,7 +690,7 @@ def rows(issue, base):
     out = []
     for cat, items, ck in groups:
         if cat:
-            out.append(f'<div class="cat"><h2 class="cat-h">{cat_label(cat)}</h2><p class="cat-l">{bi(esc(cat["line_en"]), esc(cat["line_ko"]))}</p></div>')
+            out.append(f'<div class="cat"><h2 class="cat-h">{cat_label(cat)}</h2><p class="cat-l">{bi(esc(nbl(cat["line_en"])), esc(nbl(cat["line_ko"])))}</p></div>')
         elif ck:
             out.append(f'<div class="cat"><h2 class="cat-h">{esc(ck)}</h2></div>')
         for i, a in items:
@@ -942,7 +947,7 @@ def page_category(issues, B='../../'):
         its = [(i, a) for i, a in arts if (cat_of(a['fm']) or {}).get('slug') == c['slug']]
         if not its: continue
         its.sort(key=lambda t: str(t[1]['fm'].get('date', '')), reverse=True)
-        sec += f'<div class="cat"><h2 class="cat-h">{cat_label(c)}</h2><p class="cat-l">{bi(esc(c["line_en"]), esc(c["line_ko"]))}</p></div>' + ''.join(flat_row(B, i, a) for i, a in its)
+        sec += f'<div class="cat"><h2 class="cat-h">{cat_label(c)}</h2><p class="cat-l">{bi(esc(nbl(c["line_en"])), esc(nbl(c["line_ko"])))}</p></div>' + ''.join(flat_row(B, i, a) for i, a in its)
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('By category', '분류별 보기')}</h1>{vtabs(B, 'category')}</div></section>
 <section class="sec"><div class="in"><div class="ix">{sec}</div></div></section></main>{foot(B)}'''
     return fix(h + body, B)
