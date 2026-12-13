@@ -323,8 +323,10 @@ PLOOK = None
 
 def extend(pages, issues, build_mod):
     """add the semantic pages to `pages` (path -> html), patch the existing ones, return the data files to write"""
-    global B, M, PLOOK
+    global B, M, PLOOK, SITE_
     B = build_mod
+    if getattr(build_mod, 'SITE', None):
+        S.SITE = SITE_ = build_mod.SITE.rstrip('/') + '/'
     M = S.build(issues, B)
     PLOOK = S.person_lookup(M)
     # data files

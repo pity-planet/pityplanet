@@ -16,7 +16,15 @@ from collections import Counter, OrderedDict, defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 SEM = os.path.join(ROOT, 'content', 'semantic')
-SITE = 'https://pity-planet.github.io/pityplanet/'
+def _site():
+    """The site address is defined once, as SITE in build.py; read it from there so the two never differ."""
+    try:
+        m = re.search(r"^SITE\s*=\s*['\"]([^'\"]+)['\"]", open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build.py'), encoding='utf-8').read(), re.M)
+        if m: return m.group(1).rstrip('/') + '/'
+    except OSError:
+        pass
+    return 'https://webwobble.kr/'
+SITE = _site()
 HAN = re.compile(r'[\uac00-\ud7a3]')
 
 TYPE_KO = {'Concept': '개념', 'Person': '인물', 'Organization': '기관·기업', 'Place': '장소', 'Event': '사건', 'Law': '법·제도', 'Work': '작품·저작', 'Band': '음악가·밴드'}
