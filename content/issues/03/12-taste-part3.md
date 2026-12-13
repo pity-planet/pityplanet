@@ -430,28 +430,28 @@ date: 2026-12-20
 
 1. 연합뉴스 분석 보도: 아시아경제. 「크로플·탕후루·두쫀쿠로 본 소비 변화」. 김은하. 2026.2.8. https://view.asiae.co.kr/article/2026020810004309195
 2. 마크로밀 엠브레인 트렌드모니터. 「2026 ‘나’와 ‘타인’에 대한 관심 및 평판 관련 인식 조사」(전국 만 13~59세 남녀 1,000명, 조사 2026.8.19~21). https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3379&code=0401&trendType=CKOREA
-3. Gomez-Uribe, Carlos A., and Neil Hunt. "The Netflix Recommender System: Algorithms, Business Value, and Innovation." ACM Transactions on Management Information Systems 6(4) (2015): 1–19. https://doi.org/10.1145/2843948
-4. Fleder, Daniel, and Kartik Hosanagar. "Blockbuster Culture's Next Rise or Fall: The Impact of Recommender Systems on Sales Diversity." Management Science 55(5) (2009): 697–712. (워킹페이퍼 판: SSRN, 2007. https://doi.org/10.2139/ssrn.955984)
-5. Hosanagar, Kartik, Daniel Fleder, Dokyun Lee, and Andreas Buja. "Will the Global Village Fracture into Tribes? Recommender Systems and Their Effects on Consumer Fragmentation." Management Science 60(4) (2014): 805–823. https://doi.org/10.1287/mnsc.2013.1808
-6. Anderson, Ashton, Lucas Maystre, Ian Anderson, Rishabh Mehrotra, and Mounia Lalmas. "Algorithmic Effects on the Diversity of Consumption on Spotify." Proceedings of The Web Conference 2020 (WWW '20) (2020): 2155–2165. https://doi.org/10.1145/3366423.3380281
-7. Holtz, David, Ben Carterette, Praveen Chandar, Zahra Nazari, Henriette Cramer, and Sinan Aral. "The Engagement-Diversity Connection: Evidence from a Field Experiment on Spotify." SSRN 워킹페이퍼, 2020. https://doi.org/10.2139/ssrn.3555927
+3. Gomez-Uribe, Carlos A., and Neil Hunt. 「The Netflix Recommender System: Algorithms, Business Value, and Innovation」. ACM Transactions on Management Information Systems 6(4) (2015): 1–19. https://doi.org/10.1145/2843948
+4. Fleder, Daniel, and Kartik Hosanagar. 「Blockbuster Culture's Next Rise or Fall: The Impact of Recommender Systems on Sales Diversity」. Management Science 55(5) (2009): 697–712. (워킹페이퍼 판: SSRN, 2007. https://doi.org/10.2139/ssrn.955984)
+5. Hosanagar, Kartik, Daniel Fleder, Dokyun Lee, and Andreas Buja. 「Will the Global Village Fracture into Tribes? Recommender Systems and Their Effects on Consumer Fragmentation」. Management Science 60(4) (2014): 805–823. https://doi.org/10.1287/mnsc.2013.1808
+6. Anderson, Ashton, Lucas Maystre, Ian Anderson, Rishabh Mehrotra, and Mounia Lalmas. 「Algorithmic Effects on the Diversity of Consumption on Spotify」. Proceedings of The Web Conference 2020 (WWW '20) (2020): 2155–2165. https://doi.org/10.1145/3366423.3380281
+7. Holtz, David, Ben Carterette, Praveen Chandar, Zahra Nazari, Henriette Cramer, and Sinan Aral. 「The Engagement-Diversity Connection: Evidence from a Field Experiment on Spotify」. SSRN 워킹페이퍼, 2020. https://doi.org/10.2139/ssrn.3555927
 8. 뉴데일리. 「무신사 '자본·인프라'와 29CM '큐레이션' 결합…온오프라인 연계한 '포스트 백화점' 부상」. 2026.2.20. https://biz.newdaily.co.kr/site/data/html/2026/02/20/2026022000049.html
 9. Chayka, Kyle. Filterworld: How Algorithms Flattened Culture. New York: Doubleday, 2024.
-10. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." Science 311(5762) (2006): 854–856. https://doi.org/10.1126/science.1121066
-11. Iyengar, Sheena S., and Mark R. Lepper. "When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?" Journal of Personality and Social Psychology 79(6) (2000): 995–1006. https://doi.org/10.1037/0022-3514.79.6.995
-12. Scheibehenne, Benjamin, Rainer Greifeneder, and Peter M. Todd. "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload." Journal of Consumer Research 37(3) (2010): 409–425. https://doi.org/10.1086/651235
-13. Chernev, Alexander, Ulf Böckenholt, and Joseph Goodman. "Choice Overload: A Conceptual Review and Meta-Analysis." Journal of Consumer Psychology 25(2) (2015): 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
-14. Hagger, Martin S., et al. "A Multilab Preregistered Replication of the Ego-Depletion Effect." Perspectives on Psychological Science 11(4) (2016): 546–573. https://doi.org/10.1177/1745691616652873
+10. Salganik, Matthew J., Peter Sheridan Dodds, and Duncan J. Watts. 「Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market」. Science 311(5762) (2006): 854–856. https://doi.org/10.1126/science.1121066
+11. Iyengar, Sheena S., and Mark R. Lepper. 「When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?」 Journal of Personality and Social Psychology 79(6) (2000): 995–1006. https://doi.org/10.1037/0022-3514.79.6.995
+12. Scheibehenne, Benjamin, Rainer Greifeneder, and Peter M. Todd. 「Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload」. Journal of Consumer Research 37(3) (2010): 409–425. https://doi.org/10.1086/651235
+13. Chernev, Alexander, Ulf Böckenholt, and Joseph Goodman. 「Choice Overload: A Conceptual Review and Meta-Analysis」. Journal of Consumer Psychology 25(2) (2015): 333–358. https://doi.org/10.1016/j.jcps.2014.08.002
+14. Hagger, Martin S., et al. 「A Multilab Preregistered Replication of the Ego-Depletion Effect」. Perspectives on Psychological Science 11(4) (2016): 546–573. https://doi.org/10.1177/1745691616652873
 15. 한병철. 『피로사회』. 김태환 옮김. 문학과지성사, 2012. (독일어 원저 Müdigkeitsgesellschaft, 2010)
 16. 마크로밀 엠브레인 트렌드모니터. 「2026 주류 vs 비주류 문화 관련 인식 조사」(전국 만 13~69세 남녀 1,200명, 조사 2026.7.28~30). 2026.8.18 공표. https://www.trendmonitor.co.kr/tmweb/trend/allTrend/detail.do?bIdx=3374&code=0401&trendType=CKOREA
-17. Zajonc, Robert B. "Attitudinal Effects of Mere Exposure." Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27. https://doi.org/10.1037/h0025848
-18. Deci, Edward L., and Richard M. Ryan. "The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior." Psychological Inquiry 11(4) (2000): 227–268. https://doi.org/10.1207/s15327965pli1104_01
-19. Ryan, Richard M., and Edward L. Deci. "Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being." American Psychologist 55(1) (2000): 68–78. https://doi.org/10.1037/0003-066X.55.1.68
-20. Lepper, Mark R., David Greene, and Richard E. Nisbett. "Undermining Children's Intrinsic Interest with Extrinsic Reward: A Test of the 'Overjustification' Hypothesis." Journal of Personality and Social Psychology 28(1) (1973): 129–137. https://doi.org/10.1037/h0035519
-21. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. "Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'". 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
+17. Zajonc, Robert B. 「Attitudinal Effects of Mere Exposure」. Journal of Personality and Social Psychology 9(2, Pt. 2) (1968): 1–27. https://doi.org/10.1037/h0025848
+18. Deci, Edward L., and Richard M. Ryan. 「The 'What' and 'Why' of Goal Pursuits: Human Needs and the Self-Determination of Behavior」. Psychological Inquiry 11(4) (2000): 227–268. https://doi.org/10.1207/s15327965pli1104_01
+19. Ryan, Richard M., and Edward L. Deci. 「Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being」. American Psychologist 55(1) (2000): 68–78. https://doi.org/10.1037/0003-066X.55.1.68
+20. Lepper, Mark R., David Greene, and Richard E. Nisbett. 「Undermining Children's Intrinsic Interest with Extrinsic Reward: A Test of the 'Overjustification' Hypothesis」. Journal of Personality and Social Psychology 28(1) (1973): 129–137. https://doi.org/10.1037/h0035519
+21. 문화체육관광부. 「2026 사회문화 트렌드」. 2025.12.31. 보도 인용: 아시아경제. 「Keywords Set to Lead Korean Sociocultural Trends: 'AI, Authenticity, Wellness, K-Culture'」. 2025.12.31. https://www.asiae.co.kr/en/article/2025123110105553083
 22. Kant, Immanuel. Kritik der Urteilskraft. 1790. 임마누엘 칸트. 『판단력비판』. 백종현 옮김. 아카넷, 2009.
-23. Hennion, Antoine. "Those Things That Hold Us Together: Taste and Sociology." Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
-24. Gilovich, Thomas, Victoria Husted Medvec, and Kenneth Savitsky. "The Spotlight Effect in Social Judgment: An Egocentric Bias in Estimates of the Salience of One's Own Actions and Appearance." Journal of Personality and Social Psychology 78(2) (2000): 211–222. https://doi.org/10.1037/0022-3514.78.2.211
+23. Hennion, Antoine. 「Those Things That Hold Us Together: Taste and Sociology」. Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
+24. Gilovich, Thomas, Victoria Husted Medvec, and Kenneth Savitsky. 「The Spotlight Effect in Social Judgment: An Egocentric Bias in Estimates of the Salience of One's Own Actions and Appearance」. Journal of Personality and Social Psychology 78(2) (2000): 211–222. https://doi.org/10.1037/0022-3514.78.2.211
 
 === en
 <p class="kw"><span>Keywords</span> taste, algorithmic recommendation, choice overload, half-life of trends, self-determination theory, intrinsic motivation, Kant, judgment of taste, common sense</p>
