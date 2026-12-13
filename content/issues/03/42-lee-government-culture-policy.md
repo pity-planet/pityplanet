@@ -248,9 +248,9 @@ date: 2026-12-14
 | 문화다양성 기본계획(문화다양성의 보호와 증진에 관한 법률 제6조) | 4년 | 1차 2021~2024(2021.5.26 발표), 2차 2025~2028(2025.10.31 발표) | 법 시행(2014.11) 6년 반 뒤에 1차, 2차는 기간이 시작되고 10개월 뒤 발표 | 박근혜·문재인 정부, 윤석열에서 이재명 정부로 넘어간 해 |
 | 예술인 복지정책 기본계획(예술인 복지법 제4조의2) | 5년 | 1차 2023~2027(2023.1.19 발표), 문체부 표현으로 "역대 정부 최초" | 법 제정 12년 만에 첫 계획 | 이명박·박근혜·문재인 정부에는 없음 |
 | 미술진흥 기본계획(미술진흥법 제5조) | 5년 | 1차 2025~2029, 2025.4.10 수립 방향 토론회에서 7월 확정을 예고 | 법 시행(2024.7.26) 뒤 1년 8개월 지난 2026년 3월에도 하위법령 마련 보도만 있음 | 이재명 정부 |
-| 국악진흥기본계획(국악진흥법) | 조문 미확인 | 1차 2025~2029, 2025.4.17 수립 방향 논의 | 확정 발표 없이 2026년 국악방송과 전통공연예술진흥재단 통합 추진 | 이재명 정부 |
+| 국악진흥기본계획(국악진흥법 제5조) | 5년 | 1차 2025~2029, 2025.4.17 수립 방향 논의 | 법 시행(2024.7.26)에서 8개월 반 만에 수립 방향을 논의했고 확정 발표 없이 2026년 국악방송과 전통공연예술진흥재단 통합 추진 | 이재명 정부 |
 
-<p class="src">자료: 문체부 보도자료,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] 서울신문,[^52] 국가법령정보센터.[^53] 기간과 발표일은 보도자료 기준이고, 법정 주기는 각 법 조문이다. 콘텐츠산업 진흥 기본계획의 법정 주기와 수립 이력은 위원회 개최 시점과 계획 차수로 확인했고, 국악진흥법은 계획 조항이 표에 오를 만큼 뚜렷하지 않아 뺐다.</p>
+<p class="src">자료: 문체부 보도자료,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] 서울신문,[^52] 국가법령정보센터.[^53] 기간과 발표일은 보도자료 기준이고, 법정 주기는 각 법 조문이다. 콘텐츠산업 진흥 기본계획의 법정 주기와 수립 이력은 위원회 개최 시점과 계획 차수로 확인했고, 국악진흥법 제5조는 기본계획을 5년마다, 시행계획을 해마다 세우도록 정하고 있으며, 1차 계획은 수립 방향 논의 보도까지만 확인되어 그 단계까지 적었다.</p>
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 법정 계획이 비어 있던 기간 (년)</figcaption>
@@ -816,9 +816,9 @@ Table 3 lists plans whose adoption ran past the statutory cycle or broke off.
 | Cultural Diversity Plan (Act on the Protection and Promotion of Cultural Diversity, Art. 6) | 4 years | 1st 2021–2024 (2021.5.26); 2nd 2025–2028 (2025.10.31) | First plan six and a half years after the act took effect (2014.11); the 2nd was announced ten months into its period | Park and Moon; the Yoon to Lee JM handover year |
 | Artist Welfare Policy Plan (Artist Welfare Act, Art. 4-2) | 5 years | 1st 2023–2027 (2023.1.19), described by the ministry as the first of any government | First plan 12 years after the act | None under Lee MB, Park or Moon |
 | Art Promotion Plan (Art Promotion Act, Art. 5) | 5 years | 1st 2025–2029; a direction-setting forum on 2025.4.10 promised approval in July | In March 2026, 20 months after the act took effect (2024.7.26), only reports on subordinate rules | Lee JM |
-| Gugak Promotion Plan (Gugak Promotion Act) | Article not confirmed | 1st 2025–2029; direction discussed 2025.4.17 | No approval announced; in 2026 a merger of the gugak broadcaster and the traditional performing arts foundation was pushed | Lee JM |
+| Gugak Promotion Plan (Gugak Promotion Act, Art. 5) | 5 years | 1st 2025–2029; direction discussed 2025.4.17 | Direction discussed eight and a half months after the act took effect (2024.7.26); no approval announced; in 2026 a merger of the gugak broadcaster and the traditional performing arts foundation was pushed | Lee JM |
 
-<p class="src">Source: MCST press releases,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] Seoul Shinmun,[^52] National Law Information Center.[^53] Periods and dates follow the releases, and cycles follow the statutes. For the content plan, the cycle and history were confirmed from committee meeting dates and plan numbers, and the gugak act's planning clause is not confirmed and is left blank.</p>
+<p class="src">Source: MCST press releases,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] Seoul Shinmun,[^52] National Law Information Center.[^53] Periods and dates follow the releases, and cycles follow the statutes. For the content plan, the cycle and history were confirmed from committee meeting dates and plan numbers, and Article 5 of the Gugak Promotion Act requires a basic plan every five years and an implementation plan every year, and for the first plan only the discussion of its direction is confirmed, so the table stops there.</p>
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Years in which a statutory plan was missing</figcaption>
