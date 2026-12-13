@@ -126,7 +126,7 @@
         schema:issueNumber 2 ;
         schema:name "2호 〈디지털 아카이브 이삿짐〉"@ko, "Issue 02 “Digital Archive Moving Day”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/02/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/02/living-without-story/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-arts-market/#article>, <https://pity-planet.github.io/pityplanet/issues/02/venue-year/#article>, <https://pity-planet.github.io/pityplanet/issues/02/grammar-ai-creation-2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nanobanana-3/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-meritocracy/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-individualization/#article>, <https://pity-planet.github.io/pityplanet/issues/02/taste-part2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/#article>, <https://pity-planet.github.io/pityplanet/issues/02/tagore-flame-of-life/#article>, <https://pity-planet.github.io/pityplanet/issues/02/hyukoh-33/#article>, <https://pity-planet.github.io/pityplanet/issues/02/short-form-meme-circulation/#article>, <https://pity-planet.github.io/pityplanet/issues/02/platform-migration/#article>, <https://pity-planet.github.io/pityplanet/issues/02/disappearing-web/#article>, <https://pity-planet.github.io/pityplanet/issues/02/indie-distribution/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nonsense-2/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/02/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/02/living-without-story/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-arts-market/#article>, <https://pity-planet.github.io/pityplanet/issues/02/venue-year/#article>, <https://pity-planet.github.io/pityplanet/issues/02/grammar-ai-creation-2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nanobanana-3/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-meritocracy/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-individualization/#article>, <https://pity-planet.github.io/pityplanet/issues/02/taste-part2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/#article>, <https://pity-planet.github.io/pityplanet/issues/02/tagore-flame-of-life/#article>, <https://pity-planet.github.io/pityplanet/issues/02/knats-great-day-newcastle/#article>, <https://pity-planet.github.io/pityplanet/issues/02/hyukoh-33/#article>, <https://pity-planet.github.io/pityplanet/issues/02/short-form-meme-circulation/#article>, <https://pity-planet.github.io/pityplanet/issues/02/platform-migration/#article>, <https://pity-planet.github.io/pityplanet/issues/02/disappearing-web/#article>, <https://pity-planet.github.io/pityplanet/issues/02/indie-distribution/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nonsense-2/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2026-12" ;
         schema:description "서비스가 문을 닫으면 올려 둔 기록은 압축 파일로 받아 갈 수 있어도 함께하던 사람들은 따라오지 않는다. 2호는 이 문제를 인디 공연의 유통과 공연 시장, 공연장, 사라지는 웹 페이지의 보관에서 따져, 기록과 관계를 지키려면 누가 무엇을 맡아야 하는지 짚는다. 팝업스토어에서 취향이 팔리는 방식과 줄거리 없는 하루의 철학도 함께 읽는다."@ko, "When a service closes, users can download their records as an archive but the people they shared them with do not come along. Issue 02 follows this problem through indie-gig distribution, the performance market, venues and web archiving, and asks who has to take on what to keep records and relationships. It also reads how taste is sold in pop-up stores and a philosophy of days without a plot."@en ;
@@ -138,7 +138,7 @@
         schema:issueNumber 3 ;
         schema:name "3호 〈장례식〉"@ko, "Issue 03 “Funeral”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/knats-great-day-newcastle/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2027-01" ;
         schema:description "2026년 7월 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 없어진 뒤에도 그 이름으로 해 온 일을 어떻게 이어 가고 기록할지를 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관의 역할에서 따져 본다. 영국 재즈 앨범 한 장이 한 도시를 적은 방식도 함께 읽는다."@ko, "In July 2026 the name Gwangju Metropolitan City disappeared from the law. Issue 03 asks how the work done under that name can continue and be recorded, through the culture budget, statutory culture plans, and the roles of young people and arts institutions. It also reads how one British jazz album wrote down a city."@en ;
@@ -329,29 +329,6 @@
         schema:wordCount 7804 ;
         schema:timeRequired "PT47M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-taste-part3.png" .
-
-<https://pity-planet.github.io/pityplanet/issues/03/knats-great-day-newcastle/#article>
-    a schema:ScholarlyArticle ;
-        schema:url "https://pity-planet.github.io/pityplanet/issues/03/knats-great-day-newcastle/" ;
-        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/03/knats-great-day-newcastle/" ;
-        schema:headline "냇츠 〈A Great Day in Newcastle〉, 뉴캐슬을 아홉 곡으로 적는 법"@ko, "Knats, A Great Day in Newcastle: Writing Newcastle in Nine Tracks"@en ;
-        schema:name "냇츠 〈A Great Day in Newcastle〉, 뉴캐슬을 아홉 곡으로 적는 법"@ko, "Knats, A Great Day in Newcastle: Writing Newcastle in Nine Tracks"@en ;
-        schema:alternativeHeadline "냇츠의 두 번째 앨범 〈A Great Day in Newcastle〉은 낭독 시, 스무 명 남짓한 연주자, 메시앙의 선법을 한 도시의 이야기에 묶었고 2026년 머큐리 프라이즈 최종 후보에 올랐다."@ko, "Knats' second album, A Great Day in Newcastle, ties spoken verse, a two-dozen-player band and Messiaen's modes to one city's stories, and it reached the 2026 Mercury Prize shortlist."@en ;
-        schema:abstract "냇츠의 〈A Great Day in Newcastle〉은 낭독 시와 메시앙의 선법, 스무 명 남짓한 연주자를 한 도시의 이야기에 묶어 아홉 곡으로 뉴캐슬을 적은 앨범이라는 것이 이 글의 읽기이다. 2026년 머큐리 프라이즈 최종 후보에 올랐다. 팀의 경위와 선배 음악과의 계보에서 출발해 낭독 시가 곡의 짜임을 바꾼 과정, 아홉 곡의 구성과 악기, 평단의 엇갈린 반응을 다룬다. 서술은 공개된 크레디트와 곡 길이, 발언에서 확인되는 범위로 한정했다. 도시를 앨범으로 적는 방법이 궁금한 독자에게 권한다."@ko, "This piece reads Knats' second album, A Great Day in Newcastle, released on 1 May 2026 by the Newcastle jazz group. The album has nine tracks, Geordie Greep produced it, and the poet Cooper Robson's spoken verse runs through the record. The article follows how the group formed, how the poetry changed the shape of the songs, the layout and instrumentation of the nine tracks, the Messiaen-based Wor Jackie, and the divided critical response. Statements about musical structure are limited to what the published credits, track lengths and remarks by players and critics support."@en ;
-        schema:datePublished "2026-12-03" ;
-        schema:inLanguage "ko", "en" ;
-        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
-        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
-        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/03/#issue> ;
-        schema:articleSection "소개"@ko, "Reviews"@en ;
-        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
-        schema:keywords "냇츠", "게오르디 재즈", "낭독 시", "메시앙 선법", "머큐리 프라이즈", "뉴캐슬", "탄광", "Knats", "Geordie jazz", "spoken word", "Messiaen's modes", "Mercury Prize", "Newcastle", "coal mining" ;
-        schema:about <https://pity-planet.github.io/pityplanet/concepts/newcastle/#thing>, <https://pity-planet.github.io/pityplanet/concepts/knats/#thing>, <https://pity-planet.github.io/pityplanet/concepts/london/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mercury-prize/#thing>, <https://pity-planet.github.io/pityplanet/concepts/coal-mining/#thing>, <https://pity-planet.github.io/pityplanet/concepts/geordie-jazz/#thing>, <https://pity-planet.github.io/pityplanet/concepts/spoken-word/#thing>, <https://pity-planet.github.io/pityplanet/concepts/messiaen-s-modes/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing> ;
-        schema:citation <https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/>, <https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle>, <https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana>, <https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/>, <https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/>, <https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/>, <https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/>, <https://joelnewman971826.substack.com/p/a-great-day-in-newcastle>, <https://en.wikipedia.org/wiki/Mercury_Prize>, <https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize>, <https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841>, <https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview>, <https://freecityrhymes.substack.com/p/knats>, <https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/>, <https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle>, <https://en.wikipedia.org/wiki/Knats>, <https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love>, <https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep>, <https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain>, <https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/>, <https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album>, <https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579>, <https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/>, <https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/>, <https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer>, <https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked>, <https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258>, <https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting>, <https://www.youtube.com/watch?v=48YiuaY2FqY> ;
-        schema:wordCount 4179 ;
-        schema:timeRequired "PT27M" ;
-        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-knats-great-day-newcastle.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>
     a schema:ScholarlyArticle ;
@@ -813,6 +790,29 @@
         schema:wordCount 7749 ;
         schema:timeRequired "PT48M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-02-tagore-flame-of-life.png" .
+
+<https://pity-planet.github.io/pityplanet/issues/02/knats-great-day-newcastle/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/02/knats-great-day-newcastle/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/02/knats-great-day-newcastle/" ;
+        schema:headline "Knats(냇츠) 〈A Great Day in Newcastle〉, 뉴캐슬을 아홉 곡으로 적는 법"@ko, "Knats, A Great Day in Newcastle: Writing Newcastle in Nine Tracks"@en ;
+        schema:name "Knats(냇츠) 〈A Great Day in Newcastle〉, 뉴캐슬을 아홉 곡으로 적는 법"@ko, "Knats, A Great Day in Newcastle: Writing Newcastle in Nine Tracks"@en ;
+        schema:alternativeHeadline "냇츠의 두 번째 앨범 〈A Great Day in Newcastle〉은 낭독 시, 스무 명 남짓한 연주자, 메시앙의 선법을 한 도시의 이야기에 묶었고 2026년 머큐리 프라이즈 최종 후보에 올랐다."@ko, "Knats' second album, A Great Day in Newcastle, ties spoken verse, a two-dozen-player band and Messiaen's modes to one city's stories, and it reached the 2026 Mercury Prize shortlist."@en ;
+        schema:abstract "냇츠의 〈A Great Day in Newcastle〉은 낭독 시와 메시앙의 선법, 스무 명 남짓한 연주자를 한 도시의 이야기에 묶어 아홉 곡으로 뉴캐슬을 적은 앨범이라는 것이 이 글의 읽기이다. 2026년 머큐리 프라이즈 최종 후보에 올랐다. 팀의 경위와 선배 음악과의 계보에서 출발해 낭독 시가 곡의 짜임을 바꾼 과정, 아홉 곡의 구성과 악기, 평단의 엇갈린 반응을 다룬다. 서술은 공개된 크레디트와 곡 길이, 발언에서 확인되는 범위로 한정했다. 도시를 앨범으로 적는 방법이 궁금한 독자에게 권한다."@ko, "This piece reads Knats' second album, A Great Day in Newcastle, released on 1 May 2026 by the Newcastle jazz group. The album has nine tracks, Geordie Greep produced it, and the poet Cooper Robson's spoken verse runs through the record. The article follows how the group formed, how the poetry changed the shape of the songs, the layout and instrumentation of the nine tracks, the Messiaen-based Wor Jackie, and the divided critical response. Statements about musical structure are limited to what the published credits, track lengths and remarks by players and critics support."@en ;
+        schema:datePublished "2026-12-03" ;
+        schema:inLanguage "ko", "en" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/02/#issue> ;
+        schema:articleSection "소개"@ko, "Reviews"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
+        schema:keywords "냇츠", "게오르디 재즈", "낭독 시", "메시앙 선법", "머큐리 프라이즈", "뉴캐슬", "탄광", "Knats", "Geordie jazz", "spoken word", "Messiaen's modes", "Mercury Prize", "Newcastle", "coal mining" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/newcastle/#thing>, <https://pity-planet.github.io/pityplanet/concepts/knats/#thing>, <https://pity-planet.github.io/pityplanet/concepts/london/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mercury-prize/#thing>, <https://pity-planet.github.io/pityplanet/concepts/coal-mining/#thing>, <https://pity-planet.github.io/pityplanet/concepts/geordie-jazz/#thing>, <https://pity-planet.github.io/pityplanet/concepts/spoken-word/#thing>, <https://pity-planet.github.io/pityplanet/concepts/messiaen-s-modes/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing> ;
+        schema:citation <https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/>, <https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle>, <https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana>, <https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/>, <https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/>, <https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/>, <https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/>, <https://joelnewman971826.substack.com/p/a-great-day-in-newcastle>, <https://en.wikipedia.org/wiki/Mercury_Prize>, <https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize>, <https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841>, <https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview>, <https://freecityrhymes.substack.com/p/knats>, <https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/>, <https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle>, <https://en.wikipedia.org/wiki/Knats>, <https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love>, <https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep>, <https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain>, <https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/>, <https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album>, <https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579>, <https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/>, <https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/>, <https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer>, <https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked>, <https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258>, <https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting>, <https://www.youtube.com/watch?v=48YiuaY2FqY> ;
+        schema:wordCount 4179 ;
+        schema:timeRequired "PT27M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-02-knats-great-day-newcastle.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/02/hyukoh-33/#article>
     a schema:ScholarlyArticle ;
@@ -5154,198 +5154,6 @@
         schema:isPartOf <urn:issn:1939-1315> ;
         schema:publisher [ a schema:Organization ; schema:name "American Psychological Association (APA)" ] ;
         schema:description "Gilovich, Thomas, Victoria Husted Medvec, and Kenneth Savitsky. 「The Spotlight Effect in Social Judgment: An Egocentric Bias in Estimates of the Salience of One's Own Actions and Appearance」. Journal of Personality and Social Psychology 78(2) (2000): 211–222. https://doi.org/10.1037/0022-3514.78.2.211" .
-
-<https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/>
-    a schema:CreativeWork ;
-        schema:name "Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…" ;
-        schema:url "https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/" ;
-        schema:datePublished "2026" ;
-        schema:description "Nick Loss-Eaton Media. 「Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…」(영어). 2026.5.1. 곡 목록, 크레디트, 평 발췌. https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/" .
-
-<https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle>
-    a schema:CreativeWork ;
-        schema:name "Knats announce Geordie Greep-produced album, A Great Day In Newcastle" ;
-        schema:url "https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle" ;
-        schema:datePublished "2026" ;
-        schema:description "The Line of Best Fit. 「Knats announce Geordie Greep-produced album, A Great Day In Newcastle」(영어). 2026.1.9. https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle" .
-
-<https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana>
-    a schema:CreativeWork ;
-        schema:name "Knats sign to Fontana, reveal new release date for Geordie Greep-produced album" ;
-        schema:url "https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana" ;
-        schema:description "The Line of Best Fit. 「Knats sign to Fontana, reveal new release date for Geordie Greep-produced album」(영어). https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana" .
-
-<https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/>
-    a schema:CreativeWork ;
-        schema:name "Mercury Prize 2026 shortlist revealed: See the 12 nominated albums" ;
-        schema:url "https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/" ;
-        schema:datePublished "2026" ;
-        schema:description "Radio X. 2026.7.30. 「Mercury Prize 2026 shortlist revealed: See the 12 nominated albums」(영어). https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/" .
-
-<https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/>
-    a schema:CreativeWork ;
-        schema:name "RAYE announced as winner of 2026 Mercury Prize" ;
-        schema:url "https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/" ;
-        schema:datePublished "2026" ;
-        schema:description "Official Charts. 2026.10.22. 「RAYE announced as winner of 2026 Mercury Prize」(영어). https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/" .
-
-<https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/>
-    a schema:CreativeWork ;
-        schema:name "Knats – A Great Day In Newcastle" ;
-        schema:url "https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/" ;
-        schema:datePublished "2026" ;
-        schema:description "Nick Roseblade. 「Knats – A Great Day In Newcastle」(영어). Clash. 2026.5.1. https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/" .
-
-<https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/>
-    a schema:CreativeWork ;
-        schema:name "Knats – A Great Day in Newcastle" ;
-        schema:url "https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/" ;
-        schema:datePublished "2026" ;
-        schema:description "Maddi Fearn. 「Knats – A Great Day in Newcastle」(영어). Far Out. 2026.5.7. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/" .
-
-<https://joelnewman971826.substack.com/p/a-great-day-in-newcastle>
-    a schema:CreativeWork ;
-        schema:name "A Great Day in Newcastle" ;
-        schema:url "https://joelnewman971826.substack.com/p/a-great-day-in-newcastle" ;
-        schema:datePublished "2026" ;
-        schema:description "Joel Newman. 「A Great Day in Newcastle」(영어). Amplify: Journeys in Jazz. 2026.5.27. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle" .
-
-<https://en.wikipedia.org/wiki/Mercury_Prize>
-    a schema:CreativeWork ;
-        schema:name "Mercury Prize" ;
-        schema:url "https://en.wikipedia.org/wiki/Mercury_Prize" ;
-        schema:description "「Mercury Prize」(영어). Wikipedia. https://en.wikipedia.org/wiki/Mercury_Prize" .
-
-<https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize>
-    a schema:CreativeWork ;
-        schema:name "New Forms: Roni Size, Reprazent and the 1997 Mercury Prize" ;
-        schema:url "https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize" ;
-        schema:datePublished "1997" ;
-        schema:description "「New Forms: Roni Size, Reprazent and the 1997 Mercury Prize」(영어). d-n-b.co.uk. https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize" .
-
-<https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841>
-    a schema:CreativeWork ;
-        schema:name "Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'" ;
-        schema:url "https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841" ;
-        schema:datePublished "2023" ;
-        schema:description "「Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'」(영어). NME. https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841" .
-
-<https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview>
-    a schema:CreativeWork ;
-        schema:name "Stan Woodward and Cooper Robson of Knats: Mercury Prize interview" ;
-        schema:url "https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview" ;
-        schema:description "Newcastle United. 「Stan Woodward and Cooper Robson of Knats: Mercury Prize interview」(영어). https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview" .
-
-<https://freecityrhymes.substack.com/p/knats>
-    a schema:CreativeWork ;
-        schema:name "Knats" ;
-        schema:url "https://freecityrhymes.substack.com/p/knats" ;
-        schema:description "Marshall Gu. 「Knats」(영어). Free City Rhymes. https://freecityrhymes.substack.com/p/knats" .
-
-<https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/>
-    a schema:CreativeWork ;
-        schema:name "Knats Present Their Guide To Newcastle" ;
-        schema:url "https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/" ;
-        schema:description "Clash. 「Knats Present Their Guide To Newcastle」(영어). https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/" .
-
-<https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle>
-    a schema:CreativeWork ;
-        schema:name "Long Read // Newcastle jazz wizards Knats on their upcoming album" ;
-        schema:url "https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle" ;
-        schema:datePublished "2026" ;
-        schema:description "Jay Cohen. 「Long Read // Newcastle jazz wizards Knats on their upcoming album」(영어). When The Horn Blows. 2026.5.6. https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle" .
-
-<https://en.wikipedia.org/wiki/Knats>
-    a schema:CreativeWork ;
-        schema:name "Knats" ;
-        schema:url "https://en.wikipedia.org/wiki/Knats" ;
-        schema:description "「Knats」(영어). Wikipedia. https://en.wikipedia.org/wiki/Knats" .
-
-<https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love>
-    a schema:CreativeWork ;
-        schema:name "Knats: From Newcastle with Lotsa Love" ;
-        schema:url "https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love" ;
-        schema:description "「Knats: From Newcastle with Lotsa Love」(영어). DownBeat. https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love" .
-
-<https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep>
-    a schema:CreativeWork ;
-        schema:name "Knats announce new album ‘A Great Day In Newcastle’ produced by and featuring Geordie Greep" ;
-        schema:url "https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep" ;
-        schema:description "Prescription Music PR. 「Knats announce new album ‘A Great Day In Newcastle’ produced by and featuring Geordie Greep」(영어). https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep" .
-
-<https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain>
-    a schema:CreativeWork ;
-        schema:name "Knats Are the Best Band in Britain" ;
-        schema:url "https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain" ;
-        schema:description "Loick Tyson. 「Knats Are the Best Band in Britain」(영어). Noisemelt. https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain" .
-
-<https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/>
-    a schema:CreativeWork ;
-        schema:name "Knats – A Great Day in Newcastle Review" ;
-        schema:url "https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/" ;
-        schema:datePublished "2026" ;
-        schema:description "Ewan Gleadow. 「Knats – A Great Day in Newcastle Review」(영어). Cult Following. 2026.5.1. https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/" .
-
-<https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album>
-    a schema:CreativeWork ;
-        schema:name "Stories from the North: Knats’ A Great Day In Newcastle (2026)" ;
-        schema:url "https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album" ;
-        schema:datePublished "2026" ;
-        schema:description "Frank Wilkins. 「Stories from the North: Knats’ A Great Day In Newcastle (2026)」(영어). Reel Reviews. 2026.7.6. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album" .
-
-<https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579>
-    a schema:CreativeWork ;
-        schema:name "A Great Day In Newcastle" ;
-        schema:url "https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579" ;
-        schema:description "Apple Music. 「A Great Day In Newcastle」 곡 목록과 곡 길이(영어). https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579" .
-
-<https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/>
-    a schema:CreativeWork ;
-        schema:name "ORGAN THING: Well Knats and their Jazz is always worth checking out…" ;
-        schema:url "https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/" ;
-        schema:datePublished "2026" ;
-        schema:description "「ORGAN THING: Well Knats and their Jazz is always worth checking out…」(영어). Organ Thing. 2026.1.9. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/" .
-
-<https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/>
-    a schema:CreativeWork ;
-        schema:name "'Wor Jackie' Knats" ;
-        schema:url "https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/" ;
-        schema:datePublished "2026" ;
-        schema:description "Directors' Library. 「'Wor Jackie' Knats」(영어). 2026년 2월. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/" .
-
-<https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer>
-    a schema:CreativeWork ;
-        schema:name "Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’" ;
-        schema:url "https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer" ;
-        schema:description "Prescription Music PR. 「Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’」(영어). https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer" .
-
-<https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked>
-    a schema:CreativeWork ;
-        schema:name "The Best Albums of 2026 Ranked" ;
-        schema:url "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked" ;
-        schema:datePublished "2026" ;
-        schema:description "The Line of Best Fit. 「The Best Albums of 2026 Ranked」(영어). https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked" .
-
-<https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258>
-    a schema:CreativeWork ;
-        schema:name "Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'" ;
-        schema:url "https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258" ;
-        schema:datePublished "2022" ;
-        schema:description "「Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'」(영어). NME. https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258" .
-
-<https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting>
-    a schema:CreativeWork ;
-        schema:name "Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting" ;
-        schema:url "https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting" ;
-        schema:datePublished "2026" ;
-        schema:description "All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026.11.20. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting" .
-
-<https://www.youtube.com/watch?v=48YiuaY2FqY>
-    a schema:CreativeWork ;
-        schema:name "Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026" ;
-        schema:url "https://www.youtube.com/watch?v=48YiuaY2FqY" ;
-        schema:datePublished "2026" ;
-        schema:description "BBC Music. 「Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026」(영어). YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY" .
 
 <https://www.ytn.co.kr/_ln/0102_202605182255568619>
     a schema:CreativeWork ;
@@ -10078,6 +9886,198 @@
         schema:url "https://www.gutenberg.org/ebooks/22217" ;
         schema:datePublished "1917" ;
         schema:description "Rabindranath Tagore. 『My Reminiscences』. London: Macmillan, 1917. 프로젝트 구텐베르크 전자책. https://www.gutenberg.org/ebooks/22217" .
+
+<https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/>
+    a schema:CreativeWork ;
+        schema:name "Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…" ;
+        schema:url "https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/" ;
+        schema:datePublished "2026" ;
+        schema:description "Nick Loss-Eaton Media. 「Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…」(영어). 2026.5.1. 곡 목록, 크레디트, 평 발췌. https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/" .
+
+<https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle>
+    a schema:CreativeWork ;
+        schema:name "Knats announce Geordie Greep-produced album, A Great Day In Newcastle" ;
+        schema:url "https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle" ;
+        schema:datePublished "2026" ;
+        schema:description "The Line of Best Fit. 「Knats announce Geordie Greep-produced album, A Great Day In Newcastle」(영어). 2026.1.9. https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle" .
+
+<https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana>
+    a schema:CreativeWork ;
+        schema:name "Knats sign to Fontana, reveal new release date for Geordie Greep-produced album" ;
+        schema:url "https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana" ;
+        schema:description "The Line of Best Fit. 「Knats sign to Fontana, reveal new release date for Geordie Greep-produced album」(영어). https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana" .
+
+<https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/>
+    a schema:CreativeWork ;
+        schema:name "Mercury Prize 2026 shortlist revealed: See the 12 nominated albums" ;
+        schema:url "https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/" ;
+        schema:datePublished "2026" ;
+        schema:description "Radio X. 2026.7.30. 「Mercury Prize 2026 shortlist revealed: See the 12 nominated albums」(영어). https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/" .
+
+<https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/>
+    a schema:CreativeWork ;
+        schema:name "RAYE announced as winner of 2026 Mercury Prize" ;
+        schema:url "https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/" ;
+        schema:datePublished "2026" ;
+        schema:description "Official Charts. 2026.10.22. 「RAYE announced as winner of 2026 Mercury Prize」(영어). https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/" .
+
+<https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/>
+    a schema:CreativeWork ;
+        schema:name "Knats – A Great Day In Newcastle" ;
+        schema:url "https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/" ;
+        schema:datePublished "2026" ;
+        schema:description "Nick Roseblade. 「Knats – A Great Day In Newcastle」(영어). Clash. 2026.5.1. https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/" .
+
+<https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/>
+    a schema:CreativeWork ;
+        schema:name "Knats – A Great Day in Newcastle" ;
+        schema:url "https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/" ;
+        schema:datePublished "2026" ;
+        schema:description "Maddi Fearn. 「Knats – A Great Day in Newcastle」(영어). Far Out. 2026.5.7. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/" .
+
+<https://joelnewman971826.substack.com/p/a-great-day-in-newcastle>
+    a schema:CreativeWork ;
+        schema:name "A Great Day in Newcastle" ;
+        schema:url "https://joelnewman971826.substack.com/p/a-great-day-in-newcastle" ;
+        schema:datePublished "2026" ;
+        schema:description "Joel Newman. 「A Great Day in Newcastle」(영어). Amplify: Journeys in Jazz. 2026.5.27. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle" .
+
+<https://en.wikipedia.org/wiki/Mercury_Prize>
+    a schema:CreativeWork ;
+        schema:name "Mercury Prize" ;
+        schema:url "https://en.wikipedia.org/wiki/Mercury_Prize" ;
+        schema:description "「Mercury Prize」(영어). Wikipedia. https://en.wikipedia.org/wiki/Mercury_Prize" .
+
+<https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize>
+    a schema:CreativeWork ;
+        schema:name "New Forms: Roni Size, Reprazent and the 1997 Mercury Prize" ;
+        schema:url "https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize" ;
+        schema:datePublished "1997" ;
+        schema:description "「New Forms: Roni Size, Reprazent and the 1997 Mercury Prize」(영어). d-n-b.co.uk. https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize" .
+
+<https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841>
+    a schema:CreativeWork ;
+        schema:name "Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'" ;
+        schema:url "https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841" ;
+        schema:datePublished "2023" ;
+        schema:description "「Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'」(영어). NME. https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841" .
+
+<https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview>
+    a schema:CreativeWork ;
+        schema:name "Stan Woodward and Cooper Robson of Knats: Mercury Prize interview" ;
+        schema:url "https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview" ;
+        schema:description "Newcastle United. 「Stan Woodward and Cooper Robson of Knats: Mercury Prize interview」(영어). https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview" .
+
+<https://freecityrhymes.substack.com/p/knats>
+    a schema:CreativeWork ;
+        schema:name "Knats" ;
+        schema:url "https://freecityrhymes.substack.com/p/knats" ;
+        schema:description "Marshall Gu. 「Knats」(영어). Free City Rhymes. https://freecityrhymes.substack.com/p/knats" .
+
+<https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/>
+    a schema:CreativeWork ;
+        schema:name "Knats Present Their Guide To Newcastle" ;
+        schema:url "https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/" ;
+        schema:description "Clash. 「Knats Present Their Guide To Newcastle」(영어). https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/" .
+
+<https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle>
+    a schema:CreativeWork ;
+        schema:name "Long Read // Newcastle jazz wizards Knats on their upcoming album" ;
+        schema:url "https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle" ;
+        schema:datePublished "2026" ;
+        schema:description "Jay Cohen. 「Long Read // Newcastle jazz wizards Knats on their upcoming album」(영어). When The Horn Blows. 2026.5.6. https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle" .
+
+<https://en.wikipedia.org/wiki/Knats>
+    a schema:CreativeWork ;
+        schema:name "Knats" ;
+        schema:url "https://en.wikipedia.org/wiki/Knats" ;
+        schema:description "「Knats」(영어). Wikipedia. https://en.wikipedia.org/wiki/Knats" .
+
+<https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love>
+    a schema:CreativeWork ;
+        schema:name "Knats: From Newcastle with Lotsa Love" ;
+        schema:url "https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love" ;
+        schema:description "「Knats: From Newcastle with Lotsa Love」(영어). DownBeat. https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love" .
+
+<https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep>
+    a schema:CreativeWork ;
+        schema:name "Knats announce new album ‘A Great Day In Newcastle’ produced by and featuring Geordie Greep" ;
+        schema:url "https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep" ;
+        schema:description "Prescription Music PR. 「Knats announce new album ‘A Great Day In Newcastle’ produced by and featuring Geordie Greep」(영어). https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep" .
+
+<https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain>
+    a schema:CreativeWork ;
+        schema:name "Knats Are the Best Band in Britain" ;
+        schema:url "https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain" ;
+        schema:description "Loick Tyson. 「Knats Are the Best Band in Britain」(영어). Noisemelt. https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain" .
+
+<https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/>
+    a schema:CreativeWork ;
+        schema:name "Knats – A Great Day in Newcastle Review" ;
+        schema:url "https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/" ;
+        schema:datePublished "2026" ;
+        schema:description "Ewan Gleadow. 「Knats – A Great Day in Newcastle Review」(영어). Cult Following. 2026.5.1. https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/" .
+
+<https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album>
+    a schema:CreativeWork ;
+        schema:name "Stories from the North: Knats’ A Great Day In Newcastle (2026)" ;
+        schema:url "https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album" ;
+        schema:datePublished "2026" ;
+        schema:description "Frank Wilkins. 「Stories from the North: Knats’ A Great Day In Newcastle (2026)」(영어). Reel Reviews. 2026.7.6. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album" .
+
+<https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579>
+    a schema:CreativeWork ;
+        schema:name "A Great Day In Newcastle" ;
+        schema:url "https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579" ;
+        schema:description "Apple Music. 「A Great Day In Newcastle」 곡 목록과 곡 길이(영어). https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579" .
+
+<https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/>
+    a schema:CreativeWork ;
+        schema:name "ORGAN THING: Well Knats and their Jazz is always worth checking out…" ;
+        schema:url "https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/" ;
+        schema:datePublished "2026" ;
+        schema:description "「ORGAN THING: Well Knats and their Jazz is always worth checking out…」(영어). Organ Thing. 2026.1.9. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/" .
+
+<https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/>
+    a schema:CreativeWork ;
+        schema:name "'Wor Jackie' Knats" ;
+        schema:url "https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/" ;
+        schema:datePublished "2026" ;
+        schema:description "Directors' Library. 「'Wor Jackie' Knats」(영어). 2026년 2월. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/" .
+
+<https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer>
+    a schema:CreativeWork ;
+        schema:name "Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’" ;
+        schema:url "https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer" ;
+        schema:description "Prescription Music PR. 「Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’」(영어). https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer" .
+
+<https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked>
+    a schema:CreativeWork ;
+        schema:name "The Best Albums of 2026 Ranked" ;
+        schema:url "https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked" ;
+        schema:datePublished "2026" ;
+        schema:description "The Line of Best Fit. 「The Best Albums of 2026 Ranked」(영어). https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked" .
+
+<https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258>
+    a schema:CreativeWork ;
+        schema:name "Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'" ;
+        schema:url "https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258" ;
+        schema:datePublished "2022" ;
+        schema:description "「Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'」(영어). NME. https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258" .
+
+<https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting>
+    a schema:CreativeWork ;
+        schema:name "Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting" ;
+        schema:url "https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting" ;
+        schema:datePublished "2026" ;
+        schema:description "All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026.11.20. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting" .
+
+<https://www.youtube.com/watch?v=48YiuaY2FqY>
+    a schema:CreativeWork ;
+        schema:name "Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026" ;
+        schema:url "https://www.youtube.com/watch?v=48YiuaY2FqY" ;
+        schema:datePublished "2026" ;
+        schema:description "BBC Music. 「Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026」(영어). YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY" .
 
 <https://music.bugs.co.kr/album/41152639>
     a schema:CreativeWork ;
