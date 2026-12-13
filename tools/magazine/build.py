@@ -964,7 +964,17 @@ def comments_html():
             f'<button type="button" class="cmt-open">{bi("Open comments", "댓글 열기")}</button><div class="cmt-slot"></div></section>')
 
 
+def svg_ids(h, lang):
+    """SVG pattern/gradient/marker ids per language block. With one manuscript the en and ko blocks repeat the same ids,
+    url(#id) then points at the hidden block and the fill (e.g. hatching) is not painted."""
+    ids = set(re.findall(r'<(?:pattern|linearGradient|radialGradient|marker|clipPath|mask|filter)\b[^>]*\sid="([^"]+)"', h))
+    for i in ids:
+        h = h.replace(f'id="{i}"', f'id="{i}-{lang}"').replace(f'url(#{i})', f'url(#{i}-{lang})').replace(f'href="#{i}"', f'href="#{i}-{lang}"')
+    return h
+
+
 def anchor(h, lang):
+    h = svg_ids(h, lang)
     k = [0]
     def f(m):
         k[0] += 1
