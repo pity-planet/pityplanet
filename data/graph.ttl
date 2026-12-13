@@ -3876,11 +3876,14 @@
         schema:description "아시아경제. 「청년 남녀 이념 성향은 비슷…남성 투표 가른 건 ‘역차별 인식’」. 2026.12.2. (국회미래연구원 2025년 청년종합조사 분석 브리프 보도) https://view.asiae.co.kr/article/2026120208420402398" .
 
 <https://doi.org/10.22813/kssi.2026..128.442>
-    a schema:CreativeWork ;
-        schema:name "‘보수화’의 이면: 가시적 소수와 미지근한 다수, 동남권 청년의 정치 감각" ;
+    a schema:ScholarlyArticle ;
+        schema:name "Behind ‘Youth Conservatization’: The Visible Few, the Lukewarm Many, and Political Sensibilities in Southeastern Korea" ;
         schema:identifier "https://doi.org/10.22813/kssi.2026..128.442" ;
         schema:sameAs <https://doi.org/10.22813/kssi.2026..128.442> ;
         schema:datePublished "2026" ;
+        schema:author [ a schema:Person ; schema:name "Chang, Minwook" ; schema:familyName "Chang, Minwook" ], [ a schema:Person ; schema:name "SeungHoon Yang" ; schema:familyName "SeungHoon Yang" ] ;
+        schema:isPartOf [ a schema:Periodical ; schema:name "Journal of Korean Social Trend and Perspective" ] ;
+        schema:publisher [ a schema:Organization ; schema:name "한국사회과학연구회" ] ;
         schema:description "장민욱·양승훈. 「‘보수화’의 이면: 가시적 소수와 미지근한 다수, 동남권 청년의 정치 감각」. 『동향과 전망』 128. 2026. 442~477쪽. https://doi.org/10.22813/kssi.2026..128.442" .
 
 <https://pity-planet.github.io/pityplanet/data/#ref-8a0d8602f2>
@@ -4115,11 +4118,14 @@
         schema:description "Dean, Jodi. 「Communicative Capitalism: Circulation and the Foreclosure of Politics」. Cultural Politics 1(1) (2005): 51–74." .
 
 <https://doi.org/10.23356/ppo.2021.29..005>
-    a schema:CreativeWork ;
-        schema:name "20대 남성의 보수화 논의, 그 역사와 함의" ;
+    a schema:ScholarlyArticle ;
+        schema:name "Discussion on the Conservatization of Men in Their 20s, Their History and Implications" ;
         schema:identifier "https://doi.org/10.23356/ppo.2021.29..005" ;
         schema:sameAs <https://doi.org/10.23356/ppo.2021.29..005> ;
         schema:datePublished "2021" ;
+        schema:author [ a schema:Person ; schema:name "Han, Guiyoung" ; schema:familyName "Han, Guiyoung" ] ;
+        schema:isPartOf [ a schema:Periodical ; schema:name "Politics & Public Opinion" ] ;
+        schema:publisher [ a schema:Organization ; schema:name "(사)한국정치평론학회" ] ;
         schema:description "한귀영. 「20대 남성의 보수화 논의, 그 역사와 함의」. 『정치와 공론』 29. 2021. 165~202쪽. https://doi.org/10.23356/ppo.2021.29..005" .
 
 <https://doi.org/10.3389/fpos.2026.1921944>
@@ -6299,11 +6305,14 @@
         schema:description "문화체육관광부. 보도자료(2010년도 예산안). 2009.9.30. https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=10200" .
 
 <https://doi.org/10.22862/kjsr.2024.25.2.003>
-    a schema:CreativeWork ;
-        schema:name "윤석열 정부의 문화정책 방향성에 대한 재검토: 'K-콘텐츠'와 '지역개발'이라는 발전틀, 그리고 문화예술" ;
+    a schema:ScholarlyArticle ;
+        schema:name "Reflections on the Direction of the Yoon Goverment Cultural Policies : The Development Framework of ‘K-culture’ and ‘Regional Development’, and the Arts and Culture" ;
         schema:identifier "https://doi.org/10.22862/kjsr.2024.25.2.003" ;
         schema:sameAs <https://doi.org/10.22862/kjsr.2024.25.2.003> ;
         schema:datePublished "2024" ;
+        schema:author [ a schema:Person ; schema:name "Kim Soel Ah" ; schema:familyName "Kim Soel Ah" ] ;
+        schema:isPartOf [ a schema:Periodical ; schema:name "한국사회" ] ;
+        schema:publisher [ a schema:Organization ; schema:name "고려대학교 한국사회연구소" ] ;
         schema:description "김설아. 「윤석열 정부의 문화정책 방향성에 대한 재검토: 'K-콘텐츠'와 '지역개발'이라는 발전틀, 그리고 문화예술」. 『한국사회』 25(2): 79–112. 2024. https://doi.org/10.22862/kjsr.2024.25.2.003" .
 
 <https://pity-planet.github.io/pityplanet/data/#ref-58ae244d67>
@@ -7673,12 +7682,20 @@
         schema:datePublished "2025" ;
         schema:description "「호남지역 20대 청년 위주로 인구 순유출 지속」. 2025.11.17(호남지방통계청 2025년 3분기 호남권 지역경제동향 인용). https://v.daum.net/v/20251117173716433" .
 
+<urn:issn:1229-201X>
+    a schema:Periodical ;
+        schema:name "Journal of Industrial Economics and Business" ;
+        schema:issn "1229-201X" .
+
 <https://doi.org/10.22558/jieb.2018.04.31.2.707>
-    a schema:CreativeWork ;
-        schema:name "연령대별 인구유출입 결정요인 분석" ;
+    a schema:ScholarlyArticle ;
+        schema:name "An Analysis on the Determinants of Population Migration by Age" ;
         schema:identifier "https://doi.org/10.22558/jieb.2018.04.31.2.707" ;
         schema:sameAs <https://doi.org/10.22558/jieb.2018.04.31.2.707> ;
         schema:datePublished "2018" ;
+        schema:author [ a schema:Person ; schema:name "Chanyoung Lee" ; schema:givenName "Chanyoung" ; schema:familyName "Lee" ] ;
+        schema:isPartOf <urn:issn:1229-201X> ;
+        schema:publisher [ a schema:Organization ; schema:name "The Korean Industrial Economic Association" ] ;
         schema:description "이찬영. 「연령대별 인구유출입 결정요인 분석」. 『산업경제연구』 31(2). 2018. pp. 707–729. https://doi.org/10.22558/jieb.2018.04.31.2.707" .
 
 <urn:issn:1226-2986>
@@ -7714,11 +7731,14 @@
         schema:description "정의솔·황경란. 「청년 여성이 지역을 떠난 이유, 남은 이유, 돌아온 이유」. 『페미니즘연구』 25(1). 2025. pp. 39–77. https://doi.org/10.21287/iif.2025.4.25.1.39" .
 
 <https://doi.org/10.21026/jlgs.2022.34.2.261>
-    a schema:CreativeWork ;
-        schema:name "지역균형발전을 위한 청년세대의 지방 정주의사 영향요인 연구: 청년정책과 생활 인프라를 중심으로" ;
+    a schema:ScholarlyArticle ;
+        schema:name "An Empirical Study of the Predictors of Settlement Intention in Youth Generation: Focusing on Youth Policy and Living infrastructure" ;
         schema:identifier "https://doi.org/10.21026/jlgs.2022.34.2.261" ;
         schema:sameAs <https://doi.org/10.21026/jlgs.2022.34.2.261> ;
         schema:datePublished "2022" ;
+        schema:author [ a schema:Person ; schema:name "KIMHWAYEON" ; schema:familyName "KIMHWAYEON" ], [ a schema:Person ; schema:name "Lee, Daewoong" ; schema:familyName "Lee, Daewoong" ] ;
+        schema:isPartOf [ a schema:Periodical ; schema:name "Journal of Local Government Studies" ] ;
+        schema:publisher [ a schema:Organization ; schema:name "한국지방자치학회" ] ;
         schema:description "김화연·이대웅. 「지역균형발전을 위한 청년세대의 지방 정주의사 영향요인 연구: 청년정책과 생활 인프라를 중심으로」. 『한국지방자치학회보』 34(2). 2022. pp. 261–288. https://doi.org/10.21026/jlgs.2022.34.2.261" .
 
 <https://www.sidae.com/article/2025112611330318452>
@@ -11284,11 +11304,14 @@
         schema:description "국립중앙도서관 오아시스 누리집. 포괄 수집 시범 실시 안내(https://nl.go.kr/oasis/contents/O5010000.do)와 「년도별 웹자원 수집현황」 표(https://www.nl.go.kr/oasis/contents/O6030100.do). 국립중앙도서관 보도자료 「도서관 미래자원으로서 웹 아카이빙(OASIS) 발전방안 모색」, 2023.3.30(이슈페이퍼 제14호 발간). https://www.nl.go.kr/NL/contents/N50603000000.do?schM=view&id=45512&schBcid=normal0302" .
 
 <https://doi.org/10.16981/kliss.55.2.202406.1>
-    a schema:CreativeWork ;
-        schema:name "해외 주요 도서관 온라인 자료 수집 현황 분석을 통한 국립중앙도서관의 수집 방향성 및 활용 방안 도출 연구" ;
+    a schema:ScholarlyArticle ;
+        schema:name "A Study on the National Library’s Collection Strategy and Utilization Plan through the Analysis of Online Material Collection Status of Major Libraries Abroad" ;
         schema:identifier "https://doi.org/10.16981/kliss.55.2.202406.1" ;
         schema:sameAs <https://doi.org/10.16981/kliss.55.2.202406.1> ;
         schema:datePublished "2024" ;
+        schema:author [ a schema:Person ; schema:name "Younghee Noh" ; schema:familyName "Younghee Noh" ], [ a schema:Person ; schema:name "Hyunju Cha" ; schema:familyName "Hyunju Cha" ], [ a schema:Person ; schema:name "Inho Chang" ; schema:familyName "Inho Chang" ], [ a schema:Person ; schema:name "Lee, Kyung Sun" ; schema:familyName "Lee, Kyung Sun" ], [ a schema:Person ; schema:name "Youngmi Jung" ; schema:familyName "Youngmi Jung" ], [ a schema:Person ; schema:name "Aekyoung Son" ; schema:familyName "Aekyoung Son" ] ;
+        schema:isPartOf [ a schema:Periodical ; schema:name "Journal of Korean Library and Information Science Society" ] ;
+        schema:publisher [ a schema:Organization ; schema:name "한국도서관·정보학회" ] ;
         schema:description "노영희·정영미·손애경·장인호·이경선·차현주. 「해외 주요 도서관 온라인 자료 수집 현황 분석을 통한 국립중앙도서관의 수집 방향성 및 활용 방안 도출 연구」. 『한국도서관·정보학회지』 55(2), 2024, pp. 1–28. doi:10.16981/kliss.55.2.202406.1" .
 
 <https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2218534/detailRP>
@@ -13222,11 +13245,14 @@
         schema:description "Emre, Merve. 『The Personality Brokers: The Strange History of Myers-Briggs and the Birth of Personality Testing』. New York: Doubleday. 2018." .
 
 <https://doi.org/10.17703/ijact.2024.12.1.26>
-    a schema:CreativeWork ;
-        schema:name "Evaluation of the MBTI Popularity in South Korea: An Analysis Based on Media Coverage" ;
+    a schema:ScholarlyArticle ;
+        schema:name "Evaluation of the MBTI Popularity in South Korea -- An Analysis Based on Media Coverage" ;
         schema:identifier "https://doi.org/10.17703/ijact.2024.12.1.26" ;
         schema:sameAs <https://doi.org/10.17703/ijact.2024.12.1.26> ;
         schema:datePublished "2024" ;
+        schema:author [ a schema:Person ; schema:name "Wanting Jiang" ; schema:givenName "Wanting" ; schema:familyName "Jiang" ] ;
+        schema:isPartOf [ a schema:Periodical ; schema:name "International Journal of Advanced Culture Technology" ] ;
+        schema:publisher [ a schema:Organization ; schema:name "국제문화기술진흥원" ] ;
         schema:description "Jiang, Wanting. 「Evaluation of the MBTI Popularity in South Korea: An Analysis Based on Media Coverage」. 『International Journal of Advanced Culture Technology』 12(1). 2024. pp. 26–33. https://doi.org/10.17703/IJACT.2024.12.1.26" .
 
 <https://www.etoday.co.kr/news/view/1961155>
