@@ -20,7 +20,6 @@ summary_en: Consequence ranked Talk Talk's Laughing Stock (1991) fourth on its 2
 tags: 토크 토크 / Talk Talk / トーク・トーク / Talk Talk / 포스트록 / post-rock / ポストロック / post-rock / 마크 홀리스 / Mark Hollis / マーク・ホリス / Mark Hollis / 거리 마이킹 / distance miking / 離れたマイク録音 / prise de son à distance / 즉흥 연주 / improvisation / 即興演奏 / improvisation / 버브 레코드 / Verve Records / ヴァーヴ・レコード / Verve Records / 다이내믹 레인지 / dynamic range / ダイナミックレンジ / dynamique
 video_urls: https://www.youtube.com/watch?v=cFH5JgyZK1I, https://www.youtube.com/watch?v=EpZ05rnRaIM, https://www.youtube.com/watch?v=ckNZljhwLfs, https://www.youtube.com/watch?v=sGHwWwQw3tc, https://www.youtube.com/watch?v=O9HsGsB-MCM, https://www.youtube.com/watch?v=piG59eSi6DY, https://www.youtube.com/watch?v=LuYNidNgQic, https://www.youtube.com/watch?v=GFAtr81C8kE, https://www.youtube.com/watch?v=7G5-fn5SMkg, https://www.youtube.com/watch?v=NyYsz6IExsY
 date: 2026-12-13
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 토크 토크, Laughing Stock, 포스트록, 마크 홀리스, 거리 마이킹, 컨시퀀스 목록</p>
