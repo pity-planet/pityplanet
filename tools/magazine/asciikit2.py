@@ -847,6 +847,25 @@ def cassette():
     return cv.pre('cas')
 
 
+# ------------------------------------------------------------------ 94 Bark Psychosis, Hex
+def nave():
+    """The nave of St John's, Stratford: keyboards played through a PA at one end, microphones at the other."""
+    cv = Cv(60, 10)
+    cv.box(0, 0, 60, 10, '', 'dbl')
+    cv.put(4, 1, '교회 한쪽 끝')
+    cv.put(40, 1, '반대쪽 끝')
+    cv.put(4, 3, '건반')
+    cv.put(9, 3, '──▶')
+    cv.put(16, 3, '▐█▌', HI)
+    cv.put(23, 3, ')))   )))   )))   )))', HI)
+    cv.put(47, 3, '●  ●  ●')
+    cv.put(18, 4, 'PA', HI)
+    cv.put(46, 4, '마이크 여럿')
+    cv.put(4, 6, '교회 안을 건너온 소리를 다시 녹음했다')
+    cv.put(4, 7, '믹스에서는 스테레오 좌우 두 페이더면 됐다')
+    return cv.pre('nav')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
@@ -864,6 +883,7 @@ FUNCS = {
     'talk-talk-spirit-of-eden': cassette,
     'talk-talk-laughing-stock': wessex,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
+    'bark-psychosis-hex': nave,
     'kim-min-gi': cassette,
 }
 
@@ -939,6 +959,8 @@ CAP = {
                                  '그림: 토크 토크가 1988년 2월 24일부터 3월 1일 사이에 EMI에 건넨 카세트와 여섯 곡의 길이(모두 40분 41초). 릴 옆에는 석 달을 세는 두 방법을 적었다. 법원은 2월 28일부터, EMI는 3월 25일부터 셌고, 통지는 6월 14일에 왔다.'),
     'talk-talk-laughing-stock': ('Drawing: the live room of Wessex Studio One seen from above, to scale (15 m by 10 m). The drum microphone stood about 30 feet (9.1 m) from the kit, near the control-room window, so the sound reached it some 26.7 milliseconds late.',
                                  '그림: 웨섹스 스튜디오 1번 방을 위에서 본 도면(15m×10m, 축척대로). 드럼 마이크는 드럼에서 30피트(약 9.1m) 떨어진 조정실 창 가까이에 있었고, 소리는 26.7밀리초 늦게 닿았다.'),
+    'bark-psychosis-hex': ('Drawing: the nave of St John\'s Church in Stratford. The keyboards were played through a PA at one end and re-recorded by microphones at the other, as Graham Sutton described it in 1994.',
+                           '그림: 스트랫퍼드 세인트 존 교회의 본당. 건반 소리를 한쪽 끝의 PA로 틀고 반대쪽 끝에 세운 마이크로 다시 녹음했다. 1994년 그레이엄 서튼의 설명을 그렸다.'),
     'nonsense-1': ('Drawing: a name tag, filled in.', '그림: 이름표. 칸을 채웠다.'),
     'nonsense-2': ('Drawing: a hammock between two trees.', '그림: 나무 두 그루 사이에 건 해먹.'),
     'nonsense-3': ('Drawing: a spirit level. The bubble is off the centre marks and inside the outer ones.', '그림: 수평계. 기포는 가운데 눈금에서 벗어났지만 바깥 눈금 안에 있다.'),
