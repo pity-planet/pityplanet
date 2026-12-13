@@ -138,7 +138,7 @@
         schema:issueNumber 3 ;
         schema:name "3호 〈장례식〉"@ko, "Issue 03 “Funeral”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2027-01" ;
         schema:description "2026년 7월 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 없어진 뒤에도 그 이름으로 해 온 일을 어떻게 이어 가고 기록할지를 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관의 역할에서 따져 본다. 영국 재즈 앨범 한 장이 한 도시를 적은 방식도 함께 읽는다."@ko, "In July 2026 the name Gwangju Metropolitan City disappeared from the law. Issue 03 asks how the work done under that name can continue and be recorded, through the culture budget, statutory culture plans, and the roles of young people and arts institutions. It also reads how one British jazz album wrote down a city."@en ;
@@ -329,6 +329,29 @@
         schema:wordCount 7804 ;
         schema:timeRequired "PT47M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-taste-part3.png" .
+
+<https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/" ;
+        schema:headline "우희준은 첫 앨범을 내고 10개월 만에 어떻게 한국대중음악상 '올해의 신인'이 되었을까?"@ko, "How Did Woo Huijun Become the Korean Music Awards' Rookie of the Year Ten Months After Her Debut Album?"@en ;
+        schema:name "우희준은 첫 앨범을 내고 10개월 만에 어떻게 한국대중음악상 '올해의 신인'이 되었을까?"@ko, "How Did Woo Huijun Become the Korean Music Awards' Rookie of the Year Ten Months After Her Debut Album?"@en ;
+        schema:alternativeHeadline "세션 베이시스트로 일하던 우희준은 2025년 4월 첫 정규 앨범을 낸 뒤 EP 두 장을 더 냈고, 2026년 2월 제23회 한국대중음악상에서 올해의 신인과 최우수 얼터너티브 록 노래를 받았다. 크레디트와 선정위원의 글, 인터뷰와 평론으로 그 한 해와 두 번째 정규작 〈선모〉까지를 읽는다."@ko, "A session bassist released her first album in April 2025, followed by two EPs, and won Rookie of the Year and Best Alternative Rock Song at the 23rd Korean Music Awards. This piece reads that year and her second album, Sunmo, through credits, jurors' texts, interviews and reviews."@en ;
+        schema:abstract "우희준이 첫 앨범을 낸 지 열 달 만에 올해의 신인이 된 근거는 한 해 동안 정규 한 장과 EP 두 장으로 보여 준 일관된 세계라는 것이 이 글의 판단이다. 선정위원들이 든 이유는 동요처럼 맑은 목소리와 철학적인 가사의 낙차, 투박한 로파이 질감, 편성이 가장 작은데도 해석이 갈린 곡 〈넓은 집〉이다. 영향 관계는 출처에 따라 둘로 갈린다. 본인은 제이딜라, INU, 가네코 아야노 같은 외국 음악과 시몬 베유, 아베 코보 같은 문학과 철학을 말했고, 평론가는 산울림, 이랑, 이민휘, 파라솔 같은 한국 선배를 붙였다. 두 목록에서 겹치는 이름은 산울림 하나이다. 두 번째 정규작 〈선모〉에서는 콘트라베이스가 중심에 서고 연주곡이 늘어, 가사로 묻던 질문이 침묵 쪽으로 옮겨 갔다고 평론가들은 읽는다. 해석을 열어 두는 방식이 호기심이 될지 진입 장벽이 될지가 다음 앨범을 읽을 때의 쟁점이다."@ko, "Woo Huijun became Rookie of the Year ten months after her debut album because of the consistent world she showed in one year, two EPs and a full-length. Jurors cited the gap between a childlike voice and philosophical lyrics, a rough lo-fi texture, and Spacious House, the smallest arrangement on the record and the song read most differently. Influences split by source. She names foreign music such as J Dilla, INU and Ayano Kaneko and literature and philosophy such as Simone Weil and Abe Kobo; critics name Korean elders such as Sanullim, Lee Lang, Lee Min-hwi and Parasol. Only Sanullim appears on both lists. On her second album, Sunmo, the double bass moves to the centre and instrumentals increase; critics read the question as moving from words toward silence. Whether leaving interpretation open draws listeners in or keeps them out is the issue for her next record."@en ;
+        schema:datePublished "2026-12-12" ;
+        schema:inLanguage "ko" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/03/#issue> ;
+        schema:articleSection "소개"@ko, "Reviews"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
+        schema:keywords "우희준", "올해의 신인", "한국대중음악상", "얼터너티브 록", "싱어송라이터", "베이스", "선모", "Woo Huijun", "Rookie of the Year", "Korean Music Awards", "alternative rock", "singer-songwriter", "bass guitar", "Sunmo" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/woo-huijun/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/#thing>, <https://pity-planet.github.io/pityplanet/concepts/sunmo/#thing>, <https://pity-planet.github.io/pityplanet/concepts/alternative-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/rookie-of-the-year/#thing>, <https://pity-planet.github.io/pityplanet/concepts/singer-songwriter/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing> ;
+        schema:citation <https://poclanos.com/album/%EC%84%A0%EB%AA%A8/>, <https://music.bugs.co.kr/album/20718449>, <https://music.bugs.co.kr/album/20738512>, <https://music.bugs.co.kr/album/20765532>, <https://www.sisain.co.kr/news/articleView.html?idxno=56919>, <https://www.newsis.com/view/NISX20260226_0003528557>, <https://music.bugs.co.kr/album/20827142>, <https://www.enpnow.com/news/articleView.html?idxno=110142>, <https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88-2/>, <https://overtone.kr/interview/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B3%A0%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%82%B4%EC%95%84%EB%82%A8%EC%95%84-%EB%B3%BC%EC%9D%84-%EB%A7%9E%EB%8C%80%EA%B8%B0>, <https://mobile.newsis.com/view/NISX20260126_0003489379>, <https://www.genie.co.kr/magazine/subMain?mgz_seq=15154>, <https://rollingstonejapan.com/articles/detail/44559>, <https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88/>, <https://overtone.kr/full-review/%EC%83%9D%EA%B3%BC-%EC%82%AC-%ED%8B%88%EC%9D%98-%ED%91%9C%EB%A5%98-%EC%9A%B0%ED%9D%AC%EC%A4%80%EC%9D%98-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88>, <https://v.daum.net/v/pJkUcmvaWG>, <https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91/>, <https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91-2/>, <https://mobile.newsis.com/view/NISX20251221_0003449159>, <https://www.genie.co.kr/magazine/subMain?mgz_seq=15696>, <https://overtone.kr/full-review/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8-%EB%AF%B8%EB%AF%B8%ED%95%9C-%EC%B2%9C%EC%82%AC%EC%99%80-%EC%86%8C%EC%84%A4%EC%A0%81%EC%9D%B8-%EC%A7%84%EC%8B%A4>, <https://www.tenasia.co.kr/article/2026020687244>, <https://sports.khan.co.kr/article/202604281001003>, <https://www.newsis.com/view/NISX20260805_0003737721>, <https://www.yes24.com/Product/Goods/194398504>, <https://www.kpopalbums.com/products/woo-huijun-album-lp>, <https://music.bugs.co.kr/album/20837424>, <https://music.bugs.co.kr/album/20821942>, <https://overtone.kr/comment/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8> ;
+        schema:wordCount 4110 ;
+        schema:timeRequired "PT27M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-woo-huijun-rookie.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>
     a schema:ScholarlyArticle ;
@@ -784,7 +807,7 @@
         schema:articleSection "소개"@ko, "Reviews"@en ;
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
         schema:keywords "냇츠", "게오르디 재즈", "낭독 시", "메시앙 선법", "머큐리 프라이즈", "뉴캐슬", "탄광", "Knats", "Geordie jazz", "spoken word", "Messiaen's modes", "Mercury Prize", "Newcastle", "coal mining" ;
-        schema:about <https://pity-planet.github.io/pityplanet/concepts/newcastle/#thing>, <https://pity-planet.github.io/pityplanet/concepts/knats/#thing>, <https://pity-planet.github.io/pityplanet/concepts/london/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mercury-prize/#thing>, <https://pity-planet.github.io/pityplanet/concepts/coal-mining/#thing>, <https://pity-planet.github.io/pityplanet/concepts/geordie-jazz/#thing>, <https://pity-planet.github.io/pityplanet/concepts/spoken-word/#thing>, <https://pity-planet.github.io/pityplanet/concepts/messiaen-s-modes/#thing> ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/newcastle/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/knats/#thing>, <https://pity-planet.github.io/pityplanet/concepts/london/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mercury-prize/#thing>, <https://pity-planet.github.io/pityplanet/concepts/coal-mining/#thing>, <https://pity-planet.github.io/pityplanet/concepts/geordie-jazz/#thing>, <https://pity-planet.github.io/pityplanet/concepts/spoken-word/#thing>, <https://pity-planet.github.io/pityplanet/concepts/messiaen-s-modes/#thing> ;
         schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing> ;
         schema:citation <https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/>, <https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle>, <https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana>, <https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/>, <https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/>, <https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/>, <https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/>, <https://joelnewman971826.substack.com/p/a-great-day-in-newcastle>, <https://en.wikipedia.org/wiki/Mercury_Prize>, <https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize>, <https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841>, <https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview>, <https://freecityrhymes.substack.com/p/knats>, <https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/>, <https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle>, <https://en.wikipedia.org/wiki/Knats>, <https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love>, <https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep>, <https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain>, <https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/>, <https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album>, <https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579>, <https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/>, <https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/>, <https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer>, <https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked>, <https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258>, <https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting>, <https://www.youtube.com/watch?v=48YiuaY2FqY> ;
         schema:wordCount 4179 ;
@@ -808,7 +831,7 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
         schema:keywords "혁오", "33", "숫자 제목", "선셋 롤러코스터", "포스트 록", "김민기", "사투리", "Hyukoh", "number titles", "Sunset Rollercoaster", "post-rock", "Kim Min-ki", "dialect" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/hyukoh/#thing>, <https://pity-planet.github.io/pityplanet/concepts/seoul/#thing>, <https://pity-planet.github.io/pityplanet/concepts/kim-min-ki/#thing>, <https://pity-planet.github.io/pityplanet/concepts/sunset-rollercoaster/#thing>, <https://pity-planet.github.io/pityplanet/concepts/dialect/#thing>, <https://pity-planet.github.io/pityplanet/concepts/number-titles/#thing>, <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/album-33/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/apple/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/new-york/#thing>, <https://pity-planet.github.io/pityplanet/concepts/incheon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing>, <https://pity-planet.github.io/pityplanet/concepts/tokyo/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/apple/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/new-york/#thing>, <https://pity-planet.github.io/pityplanet/concepts/incheon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing>, <https://pity-planet.github.io/pityplanet/concepts/tokyo/#thing> ;
         schema:citation <https://music.bugs.co.kr/album/41152639>, <https://rollingstone.co.kr/main/$/24958>, <https://www.ppss.kr/news/articleView.html?idxno=322900>, <https://itunes.apple.com/lookup?id=6830586251&entity=song&country=us>, <https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003288909>, <https://www.hankookilbo.com/news/article/201507211757076634>, <https://en.wikipedia.org/wiki/Hyukoh>, <https://koreanmusicawards.com/project/혁오-tomboy-2/>, <https://www.idownloadblog.com/2018/05/21/apple-ad-hyukoh/>, <https://news.nate.com/view/20210422n20722>, <https://www.thefader.com/2026/11/25/hyukoh-33-album-interview>, <https://en.wikipedia.org/wiki/Sunset_Rollercoaster>, <https://m.news.nate.com/view/20261125n31567>, <https://itunes.apple.com/lookup?id=1450778313&entity=song&country=us>, <https://www.nme.com/features/music-interviews/hyukoh-33-interview-3976768>, <https://www.wonderlandmagazine.com/2026/11/26/interview-hyukoh/>, <https://www.ftoday.co.kr/news/articleView.html?idxno=369060>, <https://en.wikipedia.org/wiki/Oh_Hyuk>, <https://www.hankookilbo.com/News/Read/A2024072210040001243>, <https://en.wikipedia.org/wiki/Korean_indie>, <https://en.wikipedia.org/wiki/The_Black_Skirts>, <https://en.wikipedia.org/wiki/The_Whitest_Boy_Alive>, <https://en.wikipedia.org/wiki/Tropic%C3%A1lia>, <https://en.wikipedia.org/wiki/Arthur_Verocai>, <https://en.wikipedia.org/wiki/Black_Messiah_(album>, <https://en.wikipedia.org/wiki/Yaeji>, <https://realworldstudios.com/>, <https://www.nongmin.com/article/20240722500318>, <https://www.koreadaily.com/article/20261128140851729> ;
         schema:wordCount 4183 ;
         schema:timeRequired "PT28M" ;
@@ -900,7 +923,7 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-report> ;
         schema:keywords "포스트록", "한국 인디", "잠비나이", "불싸조", "옐로우키친", "post-rock", "Korean indie", "Jambinai", "Bulssajo", "Yellow Kitchen" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bulssajo/#thing>, <https://pity-planet.github.io/pityplanet/concepts/venue/#thing>, <https://pity-planet.github.io/pityplanet/concepts/jambinai/#thing>, <https://pity-planet.github.io/pityplanet/concepts/yellow-kitchen/#thing>, <https://pity-planet.github.io/pityplanet/concepts/hongdae/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bandcamp/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bandcamp/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing> ;
         schema:citation <https://www.weiv.co.kr/archives/22626>, <https://www.weiv.co.kr/archives/22655>, <https://www.weiv.co.kr/archives/22832>, <https://www.weiv.co.kr/archives/22714>, <https://www.weiv.co.kr/archives/22924>, <https://www.sisain.co.kr/news/articleView.html?idxno=25287>, <https://www.khan.co.kr/article/202311301552001>, <https://www.weiv.co.kr/archives/23077>, <https://www.weiv.co.kr/archives/23107>, <https://www.weiv.co.kr/archives/23210>, <https://www.weiv.co.kr/archives/23137>, <https://www.weiv.co.kr/archives/23314>, <https://www.weiv.co.kr/archives/23437>, <https://www.weiv.co.kr/archives/23285>, <https://www.weiv.co.kr/archives/23388>, <https://www.weiv.co.kr/archives/22768>, <https://www.weiv.co.kr/archives/23176>, <https://kuchu-camp.net/xe/board_free/60410>, <https://www.osen.co.kr/article/G1110793601>, <https://music.bugs.co.kr/musicpd/albumview/51993>, <https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051>, <https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock>, <https://weekly.khan.co.kr/article/201705221614181>, <https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/>, <https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence>, <https://www.cctoday.co.kr/news/articleView.html?idxno=2055012>, <https://music.bugs.co.kr/musicpd/albumview/57002>, <https://www.genie.co.kr/detail/songInfo?xgnm=98943117>, <https://www.newsis.com/view/NISX20250221_0003074395>, <https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745>, <https://www.weiv.co.kr/archives/24206>, <https://parannoul.bandcamp.com/>, <https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/>, <https://news.nate.com/view/20200908n40629>, <https://www.newsq.co.kr/news/articleView.html?idxno=501076>, <https://view.asiae.co.kr/article/2026120307284422438> ;
         schema:wordCount 4040 ;
         schema:timeRequired "PT28M" ;
@@ -1244,7 +1267,7 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
         schema:keywords "시부야계", "피쉬만즈", "폴라리스", "덥 팝", "공중캠프", "Shibuya-kei", "Fishmans", "Polaris", "dub pop", "Kuchu-Camp" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/fishmans/#thing>, <https://pity-planet.github.io/pityplanet/concepts/polaris-band/#thing>, <https://pity-planet.github.io/pityplanet/concepts/shibuya-kei/#thing>, <https://pity-planet.github.io/pityplanet/concepts/kuchu-camp/#thing>, <https://pity-planet.github.io/pityplanet/concepts/seoul/#thing>, <https://pity-planet.github.io/pityplanet/concepts/dub-pop/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/taste/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/shibuya/#thing>, <https://pity-planet.github.io/pityplanet/concepts/tokyo/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/taste/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/shibuya/#thing>, <https://pity-planet.github.io/pityplanet/concepts/tokyo/#thing> ;
         schema:citation <https://neojaponisme.com/2004/11/16/the-legacy-of-shibuya-kei-part-two/>, <https://neojaponisme.com/2004/11/15/the-legacy-of-shibuya-kei-part-one/>, <https://www.fishmans.jp/biography/>, <https://www.tapthepop.net/story/90984>, <https://www.fishmans.jp/discography/detail.php?id=4&genre=disc>, <https://www.fishmans.jp/discography/>, <https://www.fishmans.jp/discography/detail.php?id=9&genre=disc>, <https://www.fishmans.jp/discography/detail.php?id=10&genre=disc>, <https://www.fishmans.jp/discography/detail.php?id=11&genre=disc>, <https://mastered.jp/feature/lee-101-standard-22-polaris/>, <https://polaris-web.com/news/5923>, <https://polaris-web.com/biography>, <https://www.fishmans.jp/news/>, <https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367>, <https://polaris-web.com/discography/4335>, <https://polaris-web.com/discography/4231>, <https://polaris-web.com/discography/4773>, <https://polaris-web.com/discography/5286>, <https://polaris-web.com/discography/6512>, <https://kuchu-camp.net/xe/page_about>, <http://kuchu-camp.net/xe/page_history>, <https://kuchu-camp.net/xe/board_free/60410> ;
         schema:wordCount 3950 ;
         schema:timeRequired "PT27M" ;
@@ -3822,6 +3845,55 @@
         schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
         schema:termCode "meaning" .
 
+<https://pity-planet.github.io/pityplanet/concepts/woo-huijun/#thing>
+    a schema:DefinedTerm ;
+        schema:name "우희준"@ko, "Woo Huijun"@en, "ウ・ヒジュン"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/woo-huijun/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "woo-huijun" .
+
+<https://pity-planet.github.io/pityplanet/concepts/rookie-of-the-year/#thing>
+    a schema:DefinedTerm ;
+        schema:name "올해의 신인"@ko, "Rookie of the Year"@en, "新人賞"@ja, "Révélation de l'année"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/rookie-of-the-year/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "rookie-of-the-year" .
+
+<https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/#thing>
+    a schema:DefinedTerm ;
+        schema:name "한국대중음악상"@ko, "Korean Music Awards"@en, "韓国大衆音楽賞"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "korean-music-awards" .
+
+<https://pity-planet.github.io/pityplanet/concepts/alternative-rock/#thing>
+    a schema:DefinedTerm ;
+        schema:name "얼터너티브 록"@ko, "alternative rock"@en, "オルタナティブ・ロック"@ja, "rock alternatif"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/alternative-rock/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "alternative-rock" .
+
+<https://pity-planet.github.io/pityplanet/concepts/singer-songwriter/#thing>
+    a schema:DefinedTerm ;
+        schema:name "싱어송라이터"@ko, "singer-songwriter"@en, "シンガーソングライター"@ja, "auteur-compositeur-interprète"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/singer-songwriter/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "singer-songwriter" .
+
+<https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>
+    a schema:DefinedTerm ;
+        schema:name "베이스"@ko, "bass guitar"@en, "ベース"@ja, "basse"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/bass-guitar/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "bass-guitar" .
+
+<https://pity-planet.github.io/pityplanet/concepts/sunmo/#thing>
+    a schema:DefinedTerm ;
+        schema:name "선모"@ko, "Sunmo"@en, "ソンモ"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/sunmo/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "sunmo" .
+
 <https://www.ytn.co.kr/_ln/0103_202501211912005758>
     a schema:CreativeWork ;
         schema:name "법원 폭동 체포 절반이 2030...앞장선 ‘젊은 극우’" ;
@@ -5154,6 +5226,199 @@
         schema:isPartOf <urn:issn:1939-1315> ;
         schema:publisher [ a schema:Organization ; schema:name "American Psychological Association (APA)" ] ;
         schema:description "Gilovich, Thomas, Victoria Husted Medvec, and Kenneth Savitsky. 「The Spotlight Effect in Social Judgment: An Egocentric Bias in Estimates of the Salience of One's Own Actions and Appearance」. Journal of Personality and Social Psychology 78(2) (2000): 211–222. https://doi.org/10.1037/0022-3514.78.2.211" .
+
+<https://poclanos.com/album/%EC%84%A0%EB%AA%A8/>
+    a schema:CreativeWork ;
+        schema:name "선모" ;
+        schema:url "https://poclanos.com/album/%EC%84%A0%EB%AA%A8/" ;
+        schema:description "포크라노스(POCLANOS). 「선모」 앨범 소개. https://poclanos.com/album/%EC%84%A0%EB%AA%A8/" .
+
+<https://music.bugs.co.kr/album/20718449>
+    a schema:CreativeWork ;
+        schema:name "심장의 펌핑은 고문질 / 우희준" ;
+        schema:url "https://music.bugs.co.kr/album/20718449" ;
+        schema:datePublished "2025" ;
+        schema:description "벅스. 「심장의 펌핑은 고문질 / 우희준」 앨범 정보와 크레디트. 2025.4.17. https://music.bugs.co.kr/album/20718449" .
+
+<https://music.bugs.co.kr/album/20738512>
+    a schema:CreativeWork ;
+        schema:name "또 다시 살아남아 볼을 맞댄다 / 우희준" ;
+        schema:url "https://music.bugs.co.kr/album/20738512" ;
+        schema:datePublished "2025" ;
+        schema:description "벅스. 「또 다시 살아남아 볼을 맞댄다 / 우희준」 앨범 정보와 크레디트. 2025.7.15. https://music.bugs.co.kr/album/20738512" .
+
+<https://music.bugs.co.kr/album/20765532>
+    a schema:CreativeWork ;
+        schema:name "아, 진실이라는 모래알이 내 발밑을 찔러서 따갑다! / 우희준" ;
+        schema:url "https://music.bugs.co.kr/album/20765532" ;
+        schema:datePublished "2025" ;
+        schema:description "벅스. 「아, 진실이라는 모래알이 내 발밑을 찔러서 따갑다! / 우희준」 앨범 정보와 크레디트. 2025.11.6. https://music.bugs.co.kr/album/20765532" .
+
+<https://www.sisain.co.kr/news/articleView.html?idxno=56919>
+    a schema:CreativeWork ;
+        schema:name "‘흠결’이 빚어낸 미학, 2025년 한국 음악의 얼굴들 [단편선과 플리들]" ;
+        schema:url "https://www.sisain.co.kr/news/articleView.html?idxno=56919" ;
+        schema:datePublished "2025" ;
+        schema:description "단편선. 「‘흠결’이 빚어낸 미학, 2025년 한국 음악의 얼굴들 [단편선과 플리들]」. 시사IN. 2025.12.21. https://www.sisain.co.kr/news/articleView.html?idxno=56919" .
+
+<https://www.newsis.com/view/NISX20260226_0003528557>
+    a schema:CreativeWork ;
+        schema:name "추다혜차지스, ‘한국대중음악상’ 올해의앨범…한로로 ‘올해의음악인’·이찬혁 ‘올해의 노래’" ;
+        schema:url "https://www.newsis.com/view/NISX20260226_0003528557" ;
+        schema:datePublished "2026" ;
+        schema:description "뉴시스. 「추다혜차지스, ‘한국대중음악상’ 올해의앨범…한로로 ‘올해의음악인’·이찬혁 ‘올해의 노래’」. 2026.2.26. https://www.newsis.com/view/NISX20260226_0003528557" .
+
+<https://music.bugs.co.kr/album/20827142>
+    a schema:CreativeWork ;
+        schema:name "선모 / 우희준" ;
+        schema:url "https://music.bugs.co.kr/album/20827142" ;
+        schema:datePublished "2026" ;
+        schema:description "벅스. 「선모 / 우희준」 앨범 정보와 크레디트. 2026.7.28. https://music.bugs.co.kr/album/20827142" .
+
+<https://www.enpnow.com/news/articleView.html?idxno=110142>
+    a schema:CreativeWork ;
+        schema:name "염소의뿔개의심장·우희준, ‘헬로루키’ 본선 진출…카더가든 “올해 최고 무대”" ;
+        schema:url "https://www.enpnow.com/news/articleView.html?idxno=110142" ;
+        schema:description "EPN엔피나우. 「염소의뿔개의심장·우희준, ‘헬로루키’ 본선 진출…카더가든 “올해 최고 무대”」. https://www.enpnow.com/news/articleView.html?idxno=110142" .
+
+<https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88-2/>
+    a schema:CreativeWork ;
+        schema:name "우희준" ;
+        schema:url "https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88-2/" ;
+        schema:description "한국대중음악상. 「우희준」 제23회 올해의 신인 후보 소개와 선정의 변. https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88-2/" .
+
+<https://overtone.kr/interview/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B3%A0%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%82%B4%EC%95%84%EB%82%A8%EC%95%84-%EB%B3%BC%EC%9D%84-%EB%A7%9E%EB%8C%80%EA%B8%B0>
+    a schema:CreativeWork ;
+        schema:name "우희준 인터뷰 : 고문으로 살아남아 볼을 맞대기" ;
+        schema:url "https://overtone.kr/interview/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B3%A0%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%82%B4%EC%95%84%EB%82%A8%EC%95%84-%EB%B3%BC%EC%9D%84-%EB%A7%9E%EB%8C%80%EA%B8%B0" ;
+        schema:datePublished "2025" ;
+        schema:description "overtone(이승원 정리). 「우희준 인터뷰 : 고문으로 살아남아 볼을 맞대기」. 2025.8.18. https://overtone.kr/interview/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%9D%B8%ED%84%B0%EB%B7%B0-%EA%B3%A0%EB%AC%B8%EC%9C%BC%EB%A1%9C-%EC%82%B4%EC%95%84%EB%82%A8%EC%95%84-%EB%B3%BC%EC%9D%84-%EB%A7%9E%EB%8C%80%EA%B8%B0" .
+
+<https://mobile.newsis.com/view/NISX20260126_0003489379>
+    a schema:CreativeWork ;
+        schema:name "우희준, ‘시의 언어’로 꿈꾸고 ‘철학의 눈’으로 걷는다" ;
+        schema:url "https://mobile.newsis.com/view/NISX20260126_0003489379" ;
+        schema:datePublished "2026" ;
+        schema:description "이재훈. 「우희준, ‘시의 언어’로 꿈꾸고 ‘철학의 눈’으로 걷는다」. 뉴시스. 2026.1.26. https://mobile.newsis.com/view/NISX20260126_0003489379" .
+
+<https://www.genie.co.kr/magazine/subMain?mgz_seq=15154>
+    a schema:CreativeWork ;
+        schema:name "우희준 정규 1집 [심장의 펌핑은 고문질] 발매 기념 인터뷰" ;
+        schema:url "https://www.genie.co.kr/magazine/subMain?mgz_seq=15154" ;
+        schema:description "지니뮤직 매거진. 「우희준 정규 1집 [심장의 펌핑은 고문질] 발매 기념 인터뷰」. https://www.genie.co.kr/magazine/subMain?mgz_seq=15154" .
+
+<https://rollingstonejapan.com/articles/detail/44559>
+    a schema:CreativeWork ;
+        schema:name "Woo Huijunが語る、人生の過酷さを天真爛漫に歌う「放浪者" ;
+        schema:url "https://rollingstonejapan.com/articles/detail/44559" ;
+        schema:datePublished "2026" ;
+        schema:description "Rolling Stone Japan. 「Woo Huijunが語る、人生の過酷さを天真爛漫に歌う「放浪者」としての歩み」. 2026.4.6. https://rollingstonejapan.com/articles/detail/44559" .
+
+<https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88/>
+    a schema:CreativeWork ;
+        schema:name "우희준 [심장의 펌핑은 고문질]" ;
+        schema:url "https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88/" ;
+        schema:description "한국대중음악상. 「우희준 [심장의 펌핑은 고문질]」 후보 소개. https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88/" .
+
+<https://overtone.kr/full-review/%EC%83%9D%EA%B3%BC-%EC%82%AC-%ED%8B%88%EC%9D%98-%ED%91%9C%EB%A5%98-%EC%9A%B0%ED%9D%AC%EC%A4%80%EC%9D%98-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88>
+    a schema:CreativeWork ;
+        schema:name "생과 사 틈의 표류, 우희준의" ;
+        schema:url "https://overtone.kr/full-review/%EC%83%9D%EA%B3%BC-%EC%82%AC-%ED%8B%88%EC%9D%98-%ED%91%9C%EB%A5%98-%EC%9A%B0%ED%9D%AC%EC%A4%80%EC%9D%98-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88" ;
+        schema:datePublished "2025" ;
+        schema:description "overtone(권도엽). 「생과 사 틈의 표류, 우희준의 」. 2025.4.21. https://overtone.kr/full-review/%EC%83%9D%EA%B3%BC-%EC%82%AC-%ED%8B%88%EC%9D%98-%ED%91%9C%EB%A5%98-%EC%9A%B0%ED%9D%AC%EC%A4%80%EC%9D%98-%EC%8B%AC%EC%9E%A5%EC%9D%98-%ED%8E%8C%ED%95%91%EC%9D%80-%EA%B3%A0%EB%AC%B8%EC%A7%88" .
+
+<https://v.daum.net/v/pJkUcmvaWG>
+    a schema:CreativeWork ;
+        schema:name "“나는 넓은 집에 살기 싫어요” [단편선과 플리들]" ;
+        schema:url "https://v.daum.net/v/pJkUcmvaWG" ;
+        schema:datePublished "2025" ;
+        schema:description "단편선. 「“나는 넓은 집에 살기 싫어요” [단편선과 플리들]」. 시사IN. 2025.6.22. https://v.daum.net/v/pJkUcmvaWG" .
+
+<https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91/>
+    a schema:CreativeWork ;
+        schema:name "우희준 ‘넓은 집’" ;
+        schema:url "https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91/" ;
+        schema:description "한국대중음악상. 「우희준 ‘넓은 집’」 후보 소개와 최우수 얼터너티브 록 노래 선정의 변. https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91/" .
+
+<https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91-2/>
+    a schema:CreativeWork ;
+        schema:name "우희준 ‘넓은 집’" ;
+        schema:url "https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91-2/" ;
+        schema:description "한국대중음악상. 「우희준 ‘넓은 집’」 올해의 노래 후보 소개. https://koreanmusicawards.com/project/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EB%84%93%EC%9D%80-%EC%A7%91-2/" .
+
+<https://mobile.newsis.com/view/NISX20251221_0003449159>
+    a schema:CreativeWork ;
+        schema:name "우희준·에피·추다혜차지스·엔믹스·오아시스…올해의 음반·노래·공연" ;
+        schema:url "https://mobile.newsis.com/view/NISX20251221_0003449159" ;
+        schema:datePublished "2025" ;
+        schema:description "뉴시스. 「우희준·에피·추다혜차지스·엔믹스·오아시스…올해의 음반·노래·공연」. 2025.12.21. https://mobile.newsis.com/view/NISX20251221_0003449159" .
+
+<https://www.genie.co.kr/magazine/subMain?mgz_seq=15696>
+    a schema:CreativeWork ;
+        schema:name "우희준 [아, 진실이라는 모래알이 내 발밑을 찔러서 따갑다!] 앨범 코멘터리" ;
+        schema:url "https://www.genie.co.kr/magazine/subMain?mgz_seq=15696" ;
+        schema:datePublished "2025" ;
+        schema:description "지니뮤직 매거진. 「우희준 [아, 진실이라는 모래알이 내 발밑을 찔러서 따갑다!] 앨범 코멘터리」. 2025.11. https://www.genie.co.kr/magazine/subMain?mgz_seq=15696" .
+
+<https://overtone.kr/full-review/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8-%EB%AF%B8%EB%AF%B8%ED%95%9C-%EC%B2%9C%EC%82%AC%EC%99%80-%EC%86%8C%EC%84%A4%EC%A0%81%EC%9D%B8-%EC%A7%84%EC%8B%A4>
+    a schema:CreativeWork ;
+        schema:name "우희준 - : 미미한 천사와 소설적인 진실" ;
+        schema:url "https://overtone.kr/full-review/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8-%EB%AF%B8%EB%AF%B8%ED%95%9C-%EC%B2%9C%EC%82%AC%EC%99%80-%EC%86%8C%EC%84%A4%EC%A0%81%EC%9D%B8-%EC%A7%84%EC%8B%A4" ;
+        schema:datePublished "2026" ;
+        schema:description "overtone(이승원). 「우희준 - : 미미한 천사와 소설적인 진실」. 2026.8.28. https://overtone.kr/full-review/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8-%EB%AF%B8%EB%AF%B8%ED%95%9C-%EC%B2%9C%EC%82%AC%EC%99%80-%EC%86%8C%EC%84%A4%EC%A0%81%EC%9D%B8-%EC%A7%84%EC%8B%A4" .
+
+<https://www.tenasia.co.kr/article/2026020687244>
+    a schema:CreativeWork ;
+        schema:name "한대음, 제니·이찬혁 5개 부문 노미네이트…26일 시상" ;
+        schema:url "https://www.tenasia.co.kr/article/2026020687244" ;
+        schema:datePublished "2026" ;
+        schema:description "텐아시아. 「한대음, 제니·이찬혁 5개 부문 노미네이트…26일 시상」. 2026.2.6. https://www.tenasia.co.kr/article/2026020687244" .
+
+<https://sports.khan.co.kr/article/202604281001003>
+    a schema:CreativeWork ;
+        schema:name "녹이녹·산만한시선, ‘5월의 헬로루키’ 선정" ;
+        schema:url "https://sports.khan.co.kr/article/202604281001003" ;
+        schema:datePublished "2026" ;
+        schema:description "스포츠경향. 「녹이녹·산만한시선, ‘5월의 헬로루키’ 선정」. 2026.4.28. https://sports.khan.co.kr/article/202604281001003" .
+
+<https://www.newsis.com/view/NISX20260805_0003737721>
+    a schema:CreativeWork ;
+        schema:name "우희준, 말로 다 전하기 힘든 감정…정규 2집 ‘선모’" ;
+        schema:url "https://www.newsis.com/view/NISX20260805_0003737721" ;
+        schema:datePublished "2026" ;
+        schema:description "뉴시스. 「우희준, 말로 다 전하기 힘든 감정…정규 2집 ‘선모’」. 2026.8.5. https://www.newsis.com/view/NISX20260805_0003737721" .
+
+<https://www.yes24.com/Product/Goods/194398504>
+    a schema:CreativeWork ;
+        schema:name "우희준 - 선모 [LP]" ;
+        schema:url "https://www.yes24.com/Product/Goods/194398504" ;
+        schema:description "예스24. 「우희준 - 선모 [LP]」 상품 정보와 크레디트. https://www.yes24.com/Product/Goods/194398504" .
+
+<https://www.kpopalbums.com/products/woo-huijun-album-lp>
+    a schema:CreativeWork ;
+        schema:name "WOO HUIJUN – [선모] Album LP" ;
+        schema:url "https://www.kpopalbums.com/products/woo-huijun-album-lp" ;
+        schema:description "kpopalbums. 「WOO HUIJUN – [선모] Album LP」. https://www.kpopalbums.com/products/woo-huijun-album-lp" .
+
+<https://music.bugs.co.kr/album/20837424>
+    a schema:CreativeWork ;
+        schema:name "상냥한 마음 (やさしみ) / 우희준" ;
+        schema:url "https://music.bugs.co.kr/album/20837424" ;
+        schema:datePublished "2026" ;
+        schema:description "벅스. 「상냥한 마음 (やさしみ) / 우희준」 앨범 정보와 크레디트. 2026.9.9. https://music.bugs.co.kr/album/20837424" .
+
+<https://music.bugs.co.kr/album/20821942>
+    a schema:CreativeWork ;
+        schema:name "즐거운 사라 / 우희준" ;
+        schema:url "https://music.bugs.co.kr/album/20821942" ;
+        schema:datePublished "2026" ;
+        schema:description "벅스. 「즐거운 사라 / 우희준」 앨범 정보와 크레디트. 2026.7.5. https://music.bugs.co.kr/album/20821942" .
+
+<https://overtone.kr/comment/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8>
+    a schema:CreativeWork ;
+        schema:name "우희준 선모 Comments" ;
+        schema:url "https://overtone.kr/comment/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8" ;
+        schema:description "overtone. 「우희준 선모 Comments」. https://overtone.kr/comment/%EC%9A%B0%ED%9D%AC%EC%A4%80-%EC%84%A0%EB%AA%A8" .
 
 <https://www.ytn.co.kr/_ln/0102_202605182255568619>
     a schema:CreativeWork ;

@@ -87,6 +87,15 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 03,taste-part3,taste-community,Concept,mention,3,0,0,0
 03,taste-part3,byung-chul-han,Person,cited,2,0,0,1
 03,taste-part3,mcst,Organization,cited,1,0,0,1
+03,woo-huijun-rookie,woo-huijun,Concept,about,83,1,1,0
+03,woo-huijun-rookie,performing-arts,Concept,about,19,0,0,0
+03,woo-huijun-rookie,bass-guitar,Concept,about,18,1,0,0
+03,woo-huijun-rookie,korean-music-awards,Concept,about,14,1,1,0
+03,woo-huijun-rookie,sunmo,Concept,about,13,1,1,0
+03,woo-huijun-rookie,alternative-rock,Concept,about,10,1,1,0
+03,woo-huijun-rookie,rookie-of-the-year,Concept,about,6,1,1,0
+03,woo-huijun-rookie,singer-songwriter,Concept,about,1,1,0,0
+03,woo-huijun-rookie,korean-indie,Concept,mention,3,0,0,0
 03,internet-culture-jeonnam-gwangju,gwangju-uprising,Event,about,63,0,1,0
 03,internet-culture-jeonnam-gwangju,gwangju,Place,about,54,0,1,0
 03,internet-culture-jeonnam-gwangju,jeonnam,Place,about,23,0,1,0
@@ -352,6 +361,7 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 02,tagore-flame-of-life,gitanjali,Work,mention,9,0,0,0
 02,tagore-flame-of-life,nlk,Organization,mention,5,0,0,2
 02,knats-great-day-newcastle,newcastle,Place,about,30,1,1,0
+02,knats-great-day-newcastle,bass-guitar,Concept,about,19,0,0,0
 02,knats-great-day-newcastle,knats,Band,about,19,1,1,0
 02,knats-great-day-newcastle,london,Place,about,13,0,0,0
 02,knats-great-day-newcastle,mercury-prize,Concept,about,8,1,1,0
@@ -370,6 +380,7 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 02,hyukoh-33,album-33,Work,about,0,1,0,0
 02,hyukoh-33,apple,Organization,mention,7,0,0,0
 02,hyukoh-33,performing-arts,Concept,mention,7,0,0,0
+02,hyukoh-33,bass-guitar,Concept,mention,5,0,0,0
 02,hyukoh-33,new-york,Place,mention,5,0,0,0
 02,hyukoh-33,incheon,Place,mention,3,0,0,0
 02,hyukoh-33,korean-indie,Concept,mention,3,0,0,0
@@ -428,8 +439,10 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 02,korean-post-rock,yellow-kitchen,Band,about,9,1,1,0
 02,korean-post-rock,hongdae,Place,about,6,0,1,0
 02,korean-post-rock,korean-indie,Concept,about,0,1,0,0
+02,korean-post-rock,korean-music-awards,Concept,mention,8,0,0,0
 02,korean-post-rock,performing-arts,Concept,mention,8,0,0,0
 02,korean-post-rock,bandcamp,Organization,mention,5,0,0,0
+02,korean-post-rock,bass-guitar,Concept,mention,5,0,0,0
 02,korean-post-rock,covid-19,Event,cited,2,0,0,1
 02,korean-post-rock,kuchu-camp,Band,cited,2,0,0,1
 02,korean-post-rock,mcst,Organization,cited,1,0,0,1
@@ -616,6 +629,7 @@ issue,article,entity,entity_type,kind,body_mentions,tagged,in_title_or_summary,c
 01,shibuya-kei-edge,post-rock,Concept,mention,7,0,0,0
 01,shibuya-kei-edge,taste,Concept,mention,6,0,0,0
 01,shibuya-kei-edge,performing-arts,Concept,mention,5,0,0,0
+01,shibuya-kei-edge,bass-guitar,Concept,mention,4,0,0,0
 01,shibuya-kei-edge,shibuya,Place,mention,4,0,0,0
 01,shibuya-kei-edge,tokyo,Place,mention,3,0,0,0
 01,deezer-ai-label,deezer,Organization,about,35,1,1,0

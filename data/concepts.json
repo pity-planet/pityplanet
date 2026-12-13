@@ -2888,7 +2888,7 @@
   "ja": "公演",
   "fr": "spectacle vivant",
   "wikidata": "Q184485",
-  "articles": 13,
+  "articles": 14,
   "page": "https://pity-planet.github.io/pityplanet/concepts/performing-arts/"
  },
  {
@@ -3140,7 +3140,7 @@
   "ja": "韓国インディー",
   "fr": "indie coréen",
   "wikidata": "Q60743281",
-  "articles": 3,
+  "articles": 4,
   "page": "https://pity-planet.github.io/pityplanet/concepts/korean-indie/"
  },
  {
@@ -3970,5 +3970,89 @@
   "wikidata": null,
   "articles": 1,
   "page": "https://pity-planet.github.io/pityplanet/concepts/meaning/"
+ },
+ {
+  "id": "woo-huijun",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/woo-huijun/#thing",
+  "type": "Concept",
+  "ko": "우희준",
+  "en": "Woo Huijun",
+  "ja": "ウ・ヒジュン",
+  "fr": "Woo Huijun",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/woo-huijun/"
+ },
+ {
+  "id": "rookie-of-the-year",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/rookie-of-the-year/#thing",
+  "type": "Concept",
+  "ko": "올해의 신인",
+  "en": "Rookie of the Year",
+  "ja": "新人賞",
+  "fr": "Révélation de l'année",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/rookie-of-the-year/"
+ },
+ {
+  "id": "korean-music-awards",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/#thing",
+  "type": "Concept",
+  "ko": "한국대중음악상",
+  "en": "Korean Music Awards",
+  "ja": "韓国大衆音楽賞",
+  "fr": "Korean Music Awards",
+  "wikidata": null,
+  "articles": 2,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/korean-music-awards/"
+ },
+ {
+  "id": "alternative-rock",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/alternative-rock/#thing",
+  "type": "Concept",
+  "ko": "얼터너티브 록",
+  "en": "alternative rock",
+  "ja": "オルタナティブ・ロック",
+  "fr": "rock alternatif",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/alternative-rock/"
+ },
+ {
+  "id": "singer-songwriter",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/singer-songwriter/#thing",
+  "type": "Concept",
+  "ko": "싱어송라이터",
+  "en": "singer-songwriter",
+  "ja": "シンガーソングライター",
+  "fr": "auteur-compositeur-interprète",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/singer-songwriter/"
+ },
+ {
+  "id": "bass-guitar",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing",
+  "type": "Concept",
+  "ko": "베이스",
+  "en": "bass guitar",
+  "ja": "ベース",
+  "fr": "basse",
+  "wikidata": null,
+  "articles": 5,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/bass-guitar/"
+ },
+ {
+  "id": "sunmo",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/sunmo/#thing",
+  "type": "Concept",
+  "ko": "선모",
+  "en": "Sunmo",
+  "ja": "ソンモ",
+  "fr": "Sunmo",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/sunmo/"
  }
 ]
