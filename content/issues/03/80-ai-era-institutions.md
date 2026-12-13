@@ -13,7 +13,7 @@ topic: 지역
 category_ko: 지역
 category_en: Region
 category: local
-order: 16
+order: 20
 author: @yhk
 summary_ko: 복제하고 생성하고 추천하는 도구가 흔해진 시대에 전남광주의 문화예술 기관이 맡을 일은 기억과 판단과 만남으로 좁혀야 하며, 새 행정 체계가 문화 조직과 AI 기준을 정하는 지금이 그 바탕을 놓을 때라는 것이 이 글의 제안이다. 광주 동구 예술인의 창작 소득은 월 67만 2천 원이었다.\n보존, 생산, 매개, 교육, 보호의 다섯 기능마다 AI의 영향을 살피고, 2027년부터 2030년까지 열 개 사업, 200억 원 안팎의 4년 계획을 내놓는다. 예산과 목표치는 필자의 추정이며 근거를 함께 밝혔다.
 summary_en: On 1 July 2026 Jeollanam-do and Gwangju Metropolitan City were abolished and a special city of 3.2 million took their place. The AI Basic Act took effect in January, and a 2024 study commissioned by the International Confederation of Societies of Authors and Composers (CISAC) projected that music creators could lose 24% of their income by 2028, a figure UNESCO repeated in its February 2026 report. A 2026 survey in Gwangju's Dong District put local artists' creative income at 672,000 won a month. The new administration is still setting its cultural bureaus and its symbols, and institutions have no shared rule for AI, so what is decided now becomes the base for later projects. The article divides what cultural institutions do into five functions, preservation, production, mediation, education and protection, and asks how AI touches each. It narrows the mission of culture to memory, judgment and encounter, then reviews the region's cultural base and branding. The sources show that three things are needed first: published institutional rules, a record of creators' income, and stated terms for public materials. The article therefore proposes ten projects over 2027 to 2030, roughly 20 billion won in total. Budget and targets are the author's estimates, with their basis and arithmetic stated.

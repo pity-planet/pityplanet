@@ -13,7 +13,7 @@ topic: 문화정책
 category_ko: 문화정책
 category_en: Cultural Policy
 category: policy
-order: 14
+order: 18
 author: @yhk
 summary_ko: 법이 정한 문화 계획은 집행률만 높을 뿐 제때 나오고 이행이 공개되는 경우가 드물어, 2026~2028년에 한꺼번에 끝나는 30개 계획을 다음 순서로 어떻게 이을지가 과제라는 것이 이 글의 결론이다. 결산 집행률은 94~96%로 높지만 과제 단위 이행 평가를 공개하는 계획은 도서관발전종합계획뿐이다.\n광주와 전남의 지역문화진흥 시행계획은 2024년에 끝난 뒤 2년 가까이 새 계획이 없다. 행정통합과 예산 비중 회복이 다음 계획을 좌우할 변수라고 본다. 문화 계획이 실제로 지켜지는지 궁금한 독자에게 권한다.
 summary_en: Thirty statutory culture plans with known periods end in 2026-2028. This article reads how far past plans were carried out in money and tasks: execution, implementation, current state and outlook. MCST settlement execution rates were 94-96% in 2023-2025 and industry programmes ran at 99%, yet the share of K-Content Fund sub-funds investing in their first year fell from 22.8% in 2020 to 6.3% in 2025. Only the library plan publishes task-level evaluation, and the first basic plans came over 10 years after the law for artists' welfare and 11.5 for arts education. With successor studies already under way, administrative integration, devolution and the budget share set the frame for the next thirty plans. In Gwangju and Jeonnam only the Asian Culture City plan and Jeonnam's heritage plan show project counts and amounts in documents, and the regional culture plans of both ended in 2024 with no new plan for nearly two years. The enumerated tables are in the appendix.

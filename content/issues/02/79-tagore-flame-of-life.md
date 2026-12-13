@@ -14,7 +14,7 @@ category_ko: 소개
 category_en: Reviews
 category: play
 author: @yhk
-order: 10
+order: 9
 summary_ko: 『삶의 불꽃을 위하여』는 수상록이라는 부제를 달고 있으나 실제로는 강가 마을에서 쓴 편지와 학교·예술 강연을 엮은 책이며, 제목이 약속한 인생론과 실제 내용의 어긋남, 장소와 날짜와 수신자가 지워진 편집, 해설의 부재가 책의 값을 바꾸었다는 것이 이 글의 판단이다. 영역 편지집과 강연집에 맞춰 읽으면 책의 짜임이 드러난다.\n한국에서 타고르가 「동방의 등불」 하나로 읽혀 온 수용의 역사 속에서 이 책이 서가의 어디에 놓였는지도 본다. 제목만 알던 책을 실제 내용으로 다시 읽고 싶은 독자에게 권한다.
 summary_en: The 1982 Cheongha book 『삶의 불꽃을 위하여』 is subtitled as Rabindranath Tagore's essays, but its contents are 75 letter pieces written in river villages, plus lectures on school and art. This review checks the bibliography, including translator and editions, and sets out the book's structure.\nMatching the National Library contents to the English letters Glimpses of Bengal and the lectures Personality shows that Chapter 1 follows the English order, with three letters either merged into one piece or missing, and that Chapters 3 and 4 correspond to "My School" and "What Is Art?". On that basis the review analyses how the poet turned landlord looked at tenants, gypsies and children, and how his factory image for schools and his argument from the surplus of life are built.\nIt also places the book within the changing shelf of Tagore translations and a reception history centred on "The Lamp of the East," and weighs how the gap between the title's promise of life wisdom and the actual contents, the editing that removed places, dates and recipients, and the lack of commentary change the book's value.
 tags: 타고르 / Tagore / タゴール / Tagore / 수상록 / essays / 随想録 / essais / 편지 / letters / 書簡 / lettres / 번역 수용 / translation reception / 翻訳受容 / réception / 산티니케탄 / Santiniketan / シャンティニケタン / Santiniketan / 라사 / rasa / ラサ / rasa

@@ -13,7 +13,7 @@ topic: 문화정책
 category_ko: 문화정책
 category_en: Cultural Policy
 category: policy
-order: 12
+order: 16
 author: @yhk
 summary_ko: 문화체육관광부 예산이 22.6% 늘었다는 소식은 정부 지출 대비 비중이 문재인 정부 평균에 못 미치고 증가분의 36.6%가 청년문화예술패스 한 사업에 간다는 점과 함께 읽어야 한다는 것이 이 글의 판단이다. 이 사업의 집행률은 2024년 24.9%, 2026년 8월 27.2%에 그쳤다.\n앞선 정부들의 비용과 법정 계획이 비어 있던 해를 정부별 숫자로 견주어, 이번 증액이 어떤 예산 구조에서 나온 것인지 읽는다. 문화예산이 늘었다는 말이 내 주변에 무엇을 뜻하는지 알고 싶은 독자에게 권한다.
 summary_en: The budget of the Ministry of Culture, Sports and Tourism (MCST) for 2027 was settled at 9.6307 trillion won, up 22.6%, the first rise in the twenties since culture spending passed 1% in 2000. Yet the ministry's share of government spending fell from 1.22% in 2022 to 1.05% in 2025 and returns only to 1.17% in 2027, below the Moon-government average of 1.24% and the Park government's 1.42% at its end. Of the 1.7752 trillion won increase, 36.6% is one programme, the Youth Culture Pass, whose execution rate was 24.9% in 2024, 39.0% in 2025 and 27.2% by August 2026. The cost of the earlier conservative governments shows in the blacklist (9,273 cases), an allocation tilted toward content (content up 11.2% and arts down 4.6% from 2022 to 2025) and a 77.3% cut in national funding for school arts instructors. Statutory plans for culture promotion, content, crafts and regional culture each lapsed for one to seven years, and plans diverged from budgets in cases such as the arts education plan and the image industry strategy. The study compares governments in figures on four layers, scale, allocation, delivery and autonomy, together with the continuity of plans, and reads what structure carries the present increase.

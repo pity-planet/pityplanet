@@ -13,7 +13,7 @@ topic: 문화정책
 category_ko: 기획기사
 category_en: Special Report
 category: report
-order: 11
+order: 15
 author: @yhk
 summary_ko: 2025년 1월부터 2026년 12월 사이 예산과 법, 지역 행정, 인공지능 규칙, 플랫폼 정책이 한꺼번에 바뀌었다는 것을 확인하게 해 주는 연표이다. 문화체육관광부 예산이 7조 8,555억 원에서 9조 6,307억 원이 되었고, 인공지능 기본법이 시행되었으며, 전남광주통합특별시가 출범했다.\n35개 항목은 법령과 정부 보도자료, 기업과 기관의 공식 발표로 확인한 사실만 날짜순으로 적었고 사건 사이의 인과는 따지지 않았다. 3호의 글들을 읽을 때 날짜와 출처를 찾아보는 참고 자료로 쓸 수 있다.
 summary_en: Between January 2025 and December 2026 the ground under arts and culture moved in several places at once. This timeline puts budgets, laws, regional administration, AI rules and platform policy on one line, and lists 35 items in date order, each checked against a statute, a government press release or an official announcement by a company or institution. The culture ministry's budget was fixed at 9.6307 trillion won for 2027, up from 7.8555 trillion won for 2026, and the youth culture pass went from 36.1 billion to 685.5 billion won. In the same period Korea put its AI Framework Act into force, the European Union reset the dates of its AI Act, and on Deezer AI tracks passed half of daily uploads in at least one month. The Jeonnam-Gwangju Special City opened, and the amended Performance Act's rules against ticket scalping took effect. The timeline does not argue about cause between events. It gives dates, facts and sources.
