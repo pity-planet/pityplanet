@@ -140,7 +140,7 @@ def cover(iss):
     bg, fg, acc = (ink, BLACK, PAPER) if flood else (PAPER, BLACK, ink)
     n = len(pick)
     ncol, fs = (2, 3.0) if n <= 8 else (3, 2.5) if n <= 14 else (3, 2.2)
-    cl = ''.join(f'<li><b>{esc(str(n))}</b>{esc(c)}</li>' for n, c, _ in pick)
+    cl = ''.join(f'<li><b>{i:02d}</b>{esc(c)}</li>' for i, (_n, c, _) in enumerate(pick, 1))  # running numbers in list order, not the internal article codes
     return f'''<!doctype html><meta charset="utf-8"><style>
 @font-face{{font-family:Px;src:url({FS}/Galmuri11.ttf)}}@font-face{{font-family:Px;font-weight:700;src:url({FS}/Galmuri11-Bold.ttf)}}
 @font-face{{font-family:PxM;src:url({FS}/GalmuriMono11.ttf)}}
