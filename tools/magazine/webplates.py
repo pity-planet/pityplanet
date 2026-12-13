@@ -209,3 +209,9 @@ a.ser:hover{filter:brightness(1.1)}
 .sx.off{opacity:.45}
 @media(max-width:640px){.sx a,.sx.off{grid-template-columns:2.6rem 1fr}.sr-i{display:none}.sr-t,.sr-d{grid-column:2}}
 """
+
+CSS += """
+/* emphasis: the Chosun Myeongjo has one weight only; a uniform stroke replaces faux bold (no smear) */
+html[lang=ko] .art-text strong,html[lang=ko] .summary strong,html[lang=ko] .prose strong{font-weight:400;-webkit-text-stroke:.045em currentColor;paint-order:stroke fill}
+html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
+"""

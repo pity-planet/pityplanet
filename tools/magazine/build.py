@@ -797,8 +797,8 @@ def home_issues(issues, B):
 <span class="fc-b"><span class="fc-cat">{cat_label(c) if c else ''}</span>{series_chip(a)}<strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></span></a></li>''')
     finder = f'''<section class="sec finder" aria-labelledby="fd-h"><div class="in"><div class="kick" id="fd-h">{bi('Find a piece', '글 찾기')}</div>
 <div class="fts" role="group" aria-label="Issue / 호">{itabs}</div><div class="fts" role="group" aria-label="Category / 분류">{ctabs}</div>
-<div class="fd-bar"><p class="fd-n" aria-live="polite"></p><div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb on" data-view="list" aria-pressed="true">{bi("List", "목록 보기")}</button><button type="button" class="fb vb" data-view="cards" aria-pressed="false">{bi("Cards", "카드 보기")}</button></div></div>
-<div class="ix fl">{''.join(lrows)}</div><ul class="fcs" hidden>{''.join(cards)}</ul></div></section>'''
+<div class="fd-bar"><p class="fd-n" aria-live="polite"></p><div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb" data-view="list" aria-pressed="false">{bi("List", "목록 보기")}</button><button type="button" class="fb vb on" data-view="cards" aria-pressed="true">{bi("Cards", "카드 보기")}</button></div></div>
+<div class="ix fl" hidden>{''.join(lrows)}</div><ul class="fcs">{''.join(cards)}</ul></div></section>'''
     return banner + finder
 
 HOMEJS = """(function(){
@@ -821,9 +821,9 @@ var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc,.fr')),not
 function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok&&c.classList.contains('fr'))v++});
 if(note)note.textContent=v+' / '+(cards.length/2)}
 document.querySelectorAll('.fb[data-k]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
-function view(v){var fl=document.querySelector('.fl'),fc=document.querySelector('.fcs');if(!fl||!fc)return;fl.hidden=v==='cards';fc.hidden=v!=='cards';document.querySelectorAll('.vb').forEach(function(x){var on=x.dataset.view===v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});try{localStorage.setItem('ww_view',v)}catch(e){}}
+function view(v){var fl=document.querySelector('.fl'),fc=document.querySelector('.fcs');if(!fl||!fc)return;fl.hidden=v==='cards';fc.hidden=v!=='cards';document.querySelectorAll('.vb').forEach(function(x){var on=x.dataset.view===v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});try{localStorage.setItem('ww_view2',v)}catch(e){}}
 document.querySelectorAll('.vb').forEach(function(b){b.addEventListener('click',function(){view(b.dataset.view)})});
-var sv='list';try{sv=localStorage.getItem('ww_view')||'list'}catch(e){}view(sv);
+var sv='cards';try{sv=localStorage.getItem('ww_view2')||'cards'}catch(e){}view(sv);
 apply()})();"""
 
 

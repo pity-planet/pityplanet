@@ -389,6 +389,7 @@ i{font-style:normal}
 /* ---- body */
 .abody{break-before:page;columns:2;column-gap:9mm;orphans:3;widows:3;word-break:normal;line-break:strict;overflow-wrap:break-word}
 .abody p{margin:0 0 .55em;text-align:left;hyphens:manual;text-wrap:pretty;orphans:3;widows:3}
+.abody strong,.osum strong{font-weight:400;-webkit-text-stroke:.045em currentColor;paint-order:stroke fill}
 .abody li{orphans:3;widows:3;text-wrap:pretty}
 .abody h3,.abody h4,.tcap,figure.chart figcaption{break-after:avoid;break-inside:avoid;text-wrap:balance}
 .abody h3+p,.abody h4+p,.abody h3+ul,.abody h3+ol{break-before:avoid}
