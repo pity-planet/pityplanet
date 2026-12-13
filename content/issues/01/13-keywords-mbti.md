@@ -513,49 +513,49 @@ MBTI는 융의 심리학적 유형론에서 출발해 마이어스와 브릭스�
 ## 참고문헌
 
 1. 최지혜. 「[최지혜의 트렌드 2026] 손바닥 위에서 펼쳐지는 ‘운(運)의 시장’」. 아시아경제. 2026.5.14. https://view.asiae.co.kr/en/article/2026051116060499682 (영문판)
-2. 허태윤. 「“당신의 MBTI는 무엇입니까”...MBTI 마케팅의 양면」[허태윤 브랜드 스토리]. 이코노미스트. 2022.7.16. https://economist.co.kr/article/view/ecn202207160028
-3. Lee Hae-rin. “Personality tests become hugely popular among young Koreans.” The Korea Times. 2022.9.6. https://www.koreatimes.co.kr/www/nation/2022/09/744_335673.html
+2. 허태윤. 「'당신의 MBTI는 무엇입니까'...MBTI 마케팅의 양면」[허태윤 브랜드 스토리]. 이코노미스트. 2022.7.16. https://economist.co.kr/article/view/ecn202207160028
+3. Lee Hae-rin. 「Personality tests become hugely popular among young Koreans」. The Korea Times. 2022.9.6. https://www.koreatimes.co.kr/www/nation/2022/09/744_335673.html
 4. 한국리서치. 「[별난리서치] MBTI, 얼마나 알고 있을까?」(2021.12.10~13, 전국 만 18세 이상 1,000명). https://hrcopinion.co.kr/archives/20518
-5. Erford, B. T. 외. “A 25-Year Review and Psychometric Synthesis of the Myers-Briggs Type Indicator Form M.” 『Journal of Counseling & Development』 103(4). 2025. pp. 403–407. 요약: JPT Research Digest(Myers & Briggs Foundation). https://www.myersbriggs.org/research-and-library/journal-psychological-type/a-25-year-review-and-psychometric-synthesis-of-the-myers-briggs-type-indicator-form-m/
+5. Erford, B. T. 외. 「A 25-Year Review and Psychometric Synthesis of the Myers-Briggs Type Indicator Form M」. 『Journal of Counseling & Development』 103(4). 2025. pp. 403–407. 요약: JPT Research Digest(Myers & Briggs Foundation). https://www.myersbriggs.org/research-and-library/journal-psychological-type/a-25-year-review-and-psychometric-synthesis-of-the-myers-briggs-type-indicator-form-m/
 6. (주)한국MBTI연구소. 「MBTI 전문자격 교육 통합운영 안내」(공지). 2025.5. https://www.mbti.co.kr/mail/schedule/2025/250512.html
 7. Jung, C. G. 『Psychologische Typen』. Zürich: Rascher. 1921. (영역 『Psychological Types』. 1923)
 8. 권준수. 「[열린세상] 한국을 강타한 성격유형론 MBTI」. 서울신문. 2022.8.9. https://www.seoul.co.kr/news/newsView.php?id=20220809025010
 9. Emre, Merve. 『The Personality Brokers: The Strange History of Myers-Briggs and the Birth of Personality Testing』. New York: Doubleday. 2018.
-10. Jiang, Wanting. “Evaluation of the MBTI Popularity in South Korea: An Analysis Based on Media Coverage.” 『International Journal of Advanced Culture Technology』 12(1). 2024. pp. 26–33. https://doi.org/10.17703/IJACT.2024.12.1.26
+10. Jiang, Wanting. 「Evaluation of the MBTI Popularity in South Korea: An Analysis Based on Media Coverage」. 『International Journal of Advanced Culture Technology』 12(1). 2024. pp. 26–33. https://doi.org/10.17703/IJACT.2024.12.1.26
 11. 윤상호. 「[일단해봄] 우리가 알던 ‘MBTI’는 무료간이검사?…진짜 ‘MBTI’ 검사를 받았다」. 이투데이. 2020.11.11. https://www.etoday.co.kr/news/view/1961155
 12. 김정택·심혜숙. 「성격유형검사(MBTI)의 한국표준화에 관한 일연구」. 『한국심리학회지: 상담과 치료』 3(1). 1990. pp. 44–72. 같은 저자. 『MBTI 개발과 활용』. 한국심리검사연구소. 1990.
 13. 임승환. 「한국형 성격검사 개발을 위한 요인 분석적 연구: MBTI Workshop의 경험적 자료에 기반한 성격특성문장의 수집과 분석」. 『한국심리학회지: 상담 및 심리치료』 15(1). 2003. pp. 125–146.
-14. 강중모. 「2030 미혼남녀 75% “이성 교제시 MBTI 고려하지 않아”」. 파이낸셜뉴스. 2021.7.30. https://www.fnnews.com/news/202107300925113049
-15. 강지은. 「[직장인 완생] “입사지원서에 ‘MBTI’가”…채용절차법 위반일까」. 뉴시스(파이낸셜뉴스 재게재). 2022.4.2. https://www.fnnews.com/news/202204021400424785
-16. 조해람. 「“취업에 MBTI 실화임?” 실제 기업들에 물어보니···채용시 중요 요인은」. 경향신문. 2022.7.19. https://www.khan.co.kr/article/202207191406001
+14. 강중모. 「2030 미혼남녀 75% '이성 교제시 MBTI 고려하지 않아'」. 파이낸셜뉴스. 2021.7.30. https://www.fnnews.com/news/202107300925113049
+15. 강지은. 「[직장인 완생] '입사지원서에 ‘MBTI’가'…채용절차법 위반일까」. 뉴시스(파이낸셜뉴스 재게재). 2022.4.2. https://www.fnnews.com/news/202204021400424785
+16. 조해람. 「'취업에 MBTI 실화임?' 실제 기업들에 물어보니···채용시 중요 요인은」. 경향신문. 2022.7.19. https://www.khan.co.kr/article/202207191406001
 17. 엠브레인 트렌드모니터. 「자아정체성 및 MBTI 인식 조사」(만 19~59세 성인 1,000명). 2023. 보도 인용: 아시아경제 영문판. 2023.5.8. https://cm.asiae.co.kr/en/article/2023050816001086349
 18. 고슴이의비트. 「MBTI 가고, 사주가 뜬다고?」. 뉴닉. 2024.7.5. https://newneek.co/@gosum_beat/article/10041
-19. McCrae, R. R., and P. T. Costa Jr. “Reinterpreting the Myers-Briggs Type Indicator from the Perspective of the Five-Factor Model of Personality.” 『Journal of Personality』 57(1). 1989. pp. 17–40. https://pubmed.ncbi.nlm.nih.gov/2709300/
+19. McCrae, R. R., and P. T. Costa Jr. 「Reinterpreting the Myers-Briggs Type Indicator from the Perspective of the Five-Factor Model of Personality」. 『Journal of Personality』 57(1). 1989. pp. 17–40. https://pubmed.ncbi.nlm.nih.gov/2709300/
 20. Lord, Frederic M. 「Multimodal Score Distributions on the Myers-Briggs Type Indicator – I」. 『ETS Research Bulletin』. Educational Testing Service. 1958. https://www.ets.org/research/policy_research_reports/publications/report/1958/ibrb.html
-21. Pittenger, D. J. “The Utility of the Myers-Briggs Type Indicator.” 『Review of Educational Research』 63(4). 1993. pp. 467–488.
-22. Pittenger, D. J. “Cautionary Comments Regarding the Myers-Briggs Type Indicator.” 『Consulting Psychology Journal: Practice and Research』 57(3). 2005. pp. 210–221.
-23. Randall, Ken, Mary Isaacson, and Carrie Ciro. “Validity and Reliability of the Myers-Briggs Personality Type Indicator: A Systematic Review and Meta-analysis.” 『Journal of Best Practices in Health Professions Diversity』 10(1). 2017. pp. 1–27.
+21. Pittenger, D. J. 「The Utility of the Myers-Briggs Type Indicator」. 『Review of Educational Research』 63(4). 1993. pp. 467–488.
+22. Pittenger, D. J. 「Cautionary Comments Regarding the Myers-Briggs Type Indicator」. 『Consulting Psychology Journal: Practice and Research』 57(3). 2005. pp. 210–221.
+23. Randall, Ken, Mary Isaacson, and Carrie Ciro. 「Validity and Reliability of the Myers-Briggs Personality Type Indicator: A Systematic Review and Meta-analysis」. 『Journal of Best Practices in Health Professions Diversity』 10(1). 2017. pp. 1–27.
 24. The Myers-Briggs Company. 「MBTI® Facts」. https://www.themyersbriggs.com/en-us/support/mbti-facts
-25. Stein, R., and A. B. Swan. “Evaluating the Validity of Myers-Briggs Type Indicator Theory: A Teaching Tool and Window into Intuitive Psychology.” 『Social and Personality Psychology Compass』 13(2). 2019. e12434. https://doi.org/10.1111/spc3.12434
-26. Grant, Adam. “Goodbye to MBTI, the Fad That Won’t Die.” 『Psychology Today』. 2013.9.18.
-27. Forer, B. R. “The Fallacy of Personal Validation: A Classroom Demonstration of Gullibility.” 『Journal of Abnormal and Social Psychology』 44(1). 1949. pp. 118–123.
-28. Meehl, P. E. “Wanted: A Good Cookbook.” 『American Psychologist』 11(6). 1956. pp. 263–272.
-29. 강주희. 「“MBTI가 자격증인가…” 부담 늘어난 취준생들」. 아시아경제. 2021.10.19. https://view.asiae.co.kr/article/2021101815032312189
-30. Tajfel, H., M. G. Billig, R. P. Bundy, and C. Flament. “Social Categorization and Intergroup Behaviour.” 『European Journal of Social Psychology』 1(2). 1971. pp. 149–178.
-31. Tajfel, H., and J. C. Turner. “An Integrative Theory of Intergroup Conflict.” W. G. Austin and S. Worchel 편. 『The Social Psychology of Intergroup Relations』. Monterey: Brooks/Cole. 1979. pp. 33–47.
-32. Ross, L. “The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process.” L. Berkowitz 편. 『Advances in Experimental Social Psychology』 10. New York: Academic Press. 1977. pp. 173–220.
-33. Hacking, I. “The Looping Effects of Human Kinds.” D. Sperber, D. Premack, A. J. Premack 편. 『Causal Cognition: A Multidisciplinary Debate』. Oxford: Clarendon Press. 1995. pp. 351–394.
-34. Hazan, C., and P. Shaver. “Romantic Love Conceptualized as an Attachment Process.” 『Journal of Personality and Social Psychology』 52(3). 1987. pp. 511–524.
-35. Brennan, K. A., C. L. Clark, and P. R. Shaver. “Self-Report Measurement of Adult Attachment: An Integrative Overview.” J. A. Simpson and W. S. Rholes 편. 『Attachment Theory and Close Relationships』. New York: Guilford Press. 1998. pp. 46–76.
-36. Fraley, R. C., and P. R. Shaver. “Adult Romantic Attachment: Theoretical Developments, Emerging Controversies, and Unanswered Questions.” 『Review of General Psychology』 4(2). 2000. pp. 132–154.
+25. Stein, R., and A. B. Swan. 「Evaluating the Validity of Myers-Briggs Type Indicator Theory: A Teaching Tool and Window into Intuitive Psychology」. 『Social and Personality Psychology Compass』 13(2). 2019. e12434. https://doi.org/10.1111/spc3.12434
+26. Grant, Adam. 「Goodbye to MBTI, the Fad That Won’t Die」. 『Psychology Today』. 2013.9.18.
+27. Forer, B. R. 「The Fallacy of Personal Validation: A Classroom Demonstration of Gullibility」. 『Journal of Abnormal and Social Psychology』 44(1). 1949. pp. 118–123.
+28. Meehl, P. E. 「Wanted: A Good Cookbook」. 『American Psychologist』 11(6). 1956. pp. 263–272.
+29. 강주희. 「'MBTI가 자격증인가…' 부담 늘어난 취준생들」. 아시아경제. 2021.10.19. https://view.asiae.co.kr/article/2021101815032312189
+30. Tajfel, H., M. G. Billig, R. P. Bundy, and C. Flament. 「Social Categorization and Intergroup Behaviour」. 『European Journal of Social Psychology』 1(2). 1971. pp. 149–178.
+31. Tajfel, H., and J. C. Turner. 「An Integrative Theory of Intergroup Conflict」. W. G. Austin and S. Worchel 편. 『The Social Psychology of Intergroup Relations』. Monterey: Brooks/Cole. 1979. pp. 33–47.
+32. Ross, L. 「The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process」. L. Berkowitz 편. 『Advances in Experimental Social Psychology』 10. New York: Academic Press. 1977. pp. 173–220.
+33. Hacking, I. 「The Looping Effects of Human Kinds」. D. Sperber, D. Premack, A. J. Premack 편. 『Causal Cognition: A Multidisciplinary Debate』. Oxford: Clarendon Press. 1995. pp. 351–394.
+34. Hazan, C., and P. Shaver. 「Romantic Love Conceptualized as an Attachment Process」. 『Journal of Personality and Social Psychology』 52(3). 1987. pp. 511–524.
+35. Brennan, K. A., C. L. Clark, and P. R. Shaver. 「Self-Report Measurement of Adult Attachment: An Integrative Overview」. J. A. Simpson and W. S. Rholes 편. 『Attachment Theory and Close Relationships』. New York: Guilford Press. 1998. pp. 46–76.
+36. Fraley, R. C., and P. R. Shaver. 「Adult Romantic Attachment: Theoretical Developments, Emerging Controversies, and Unanswered Questions」. 『Review of General Psychology』 4(2). 2000. pp. 132–154.
 37. American Psychiatric Association. 『Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)』. Washington, DC: APA. 2022.
 38. Illouz, E. 『Saving the Modern Soul: Therapy, Emotions, and the Culture of Self-Help』. Berkeley: University of California Press. 2008.
 39. Rose, N. 『Governing the Soul: The Shaping of the Private Self』. London: Routledge. 1989.
 40. 지현영. 「MBTI로 차별하는 사회」. 주간경향. 2022.4.1. https://weekly.khan.co.kr/article/202204011418571
 41. 최정훈. 「‘INFP는 채용 지원 불가?’…MBTI 채용에 활용하는 중견기업 23곳」. 이데일리. 2022.7.19. https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02591206632396160
 42. 권상집. 「[대방로] MBTI, 활용해서도 믿어서도 안 되는 이유」. 이투데이. 2022.4.13. https://www.etoday.co.kr/news/view/2123250
-43. Kim Seungwook. “‘MBTI: Don’t Hire These Types of People’…Late Stir in Japan.” Asia Business Daily. 2024.9.3. https://view.asiae.co.kr/en/article/2024090308431224915 (아사히신문 2024.9.2 보도 인용)
-44. Williams and Wu. “The MBTI as a Cultural Meme, Its Diffusion on Chinese Social Media, and Its Significance for Millennials’ and Gen-Zs’ Selves and Identities.” 『Symbolic Interaction』. 2026. https://doi.org/10.1002/symb.70012
+43. Kim Seungwook. 「‘MBTI: Don’t Hire These Types of People’…Late Stir in Japan」. Asia Business Daily. 2024.9.3. https://view.asiae.co.kr/en/article/2024090308431224915 (아사히신문 2024.9.2 보도 인용)
+44. Williams and Wu. 「The MBTI as a Cultural Meme, Its Diffusion on Chinese Social Media, and Its Significance for Millennials’ and Gen-Zs’ Selves and Identities」. 『Symbolic Interaction』. 2026. https://doi.org/10.1002/symb.70012
 45. 「I는 지원불가? 취업시장 ‘MBTI차별’ 논란」. 매일경제(네이트뉴스 게재). 2024.1.23. https://news.nate.com/view/20240123n33450
 
 === en
