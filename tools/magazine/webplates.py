@@ -344,3 +344,15 @@ CSS += """
 .ab-hero .ab-tag{margin:0}
 .ab-hero{padding-bottom:2rem}
 """
+
+CSS += """
+/* menu button + panel (고문 12/13) */
+#mbtn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;margin:0 -14px 0 -6px;padding:0;background:none;border:0;color:inherit;cursor:pointer}
+header.top{z-index:90!important}@media(max-height:500px) and (orientation:landscape){header.top{position:relative!important}}
+#mpanel[hidden]{display:none}
+#mpanel{position:absolute;left:0;right:0;top:100%;background:#F7F6F3;border-bottom:1px solid var(--l,#d8d6d0);border-top:1px solid var(--l,#d8d6d0);z-index:60}
+#mpanel .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;height:auto!important;min-height:0!important;padding-top:10px;padding-bottom:14px}
+#mpanel a{display:block;padding:12px 0;border-bottom:1px solid var(--l,#d8d6d0);text-decoration:none;color:inherit;font:700 14px/1.2 MagPx,sans-serif}
+#mpanel a:hover{color:var(--a)}
+@media(max-width:600px){#mpanel .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+"""

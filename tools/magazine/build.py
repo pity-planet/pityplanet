@@ -16,7 +16,7 @@ CONTENT = os.path.join(ROOT, 'content', 'issues')
 PL = os.path.join(ROOT, 'planet')
 SITE = 'https://pity-planet.github.io/pityplanet/'
 IG = 'https://www.instagram.com/pityplanet/'
-KO_HD = set('.webwobble')
+KO_HD = set('.webwobble메뉴분류연재개념색인호목록소개랜덤검색닫기전체글데이터')
 
 
 WM = '<svg class="wmk" viewBox="70 51 7428 1042" role="img" aria-label=".webwobble"><use href="#wm"/></svg>'
@@ -620,9 +620,12 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 
 def nav(B):
     return f'''<header class="top"><div class="in">
+<button id="mbtn" type="button" aria-label="Menu / 메뉴" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 <a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
 <nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a><a id="sbtn" href="{B}search/" aria-label="Search / 검색" title="Search / 검색"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><circle cx="10" cy="10" r="6.2"/><path d="M15 15l6 6"/></svg></a></nav><script src="{B}mag/random.js" defer></script>
-<button id="lg" type="button" aria-label="language"></button></div></header>'''
+<button id="lg" type="button" aria-label="language"></button></div>
+<div id="mpanel" hidden><div class="in"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}issues/all/">{bi('All articles', '전체 글')}</a><a href="{B}issues/category/">{bi('Categories', '분류')}</a><a href="{B}series/">{bi('Series', '연재')}</a><a href="{B}concepts/">{bi('Concept index', '개념 색인')}</a><a href="{B}search/">{bi('Search', '검색')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}data/">{bi('Data', '데이터')}</a></div></div></header>
+<script>(function(){{var b=document.getElementById('mbtn'),p=document.getElementById('mpanel');if(!b||!p)return;function c(){{p.hidden=true;b.setAttribute('aria-expanded','false')}}b.addEventListener('click',function(e){{e.stopPropagation();var o=p.hidden;p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false')}});document.addEventListener('click',function(e){{if(!p.contains(e.target))c()}});document.addEventListener('keydown',function(e){{if(e.key==='Escape')c()}})}})()</script>'''
 
 
 TICK = ''
