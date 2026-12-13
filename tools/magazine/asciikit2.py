@@ -715,5 +715,5 @@ def for_article(slug, a):
         pre, n = monthgrid(a.get('ko', ''))
         return (pre,) + _mog_caption(n)
     f = FUNCS.get(slug)
-    if not f: return None
+    if not f or slug not in CAP: return None
     return (f(),) + CAP[slug]
