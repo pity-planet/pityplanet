@@ -740,6 +740,29 @@ def past_issues(old, B):
     return f'<section class="sec"><div class="in"><div class="kick">{bi("Back issues", "지난 호")}</div><div class="ix">{lines}</div></div></section>'
 
 
+def card_media(it, a):
+    """대표 이미지: front matter image, 본문 첫 사진, 글의 아스키 그림, 없으면 호 색 면"""
+    fm = a['fm']; num = it['num']
+    img = fm.get('image', '')
+    if not img:
+        m = re.search(r'img/[A-Za-z0-9_./-]+\.(?:jpg|jpeg|png|webp)', (a.get('ko') or '') + (a.get('en') or ''))
+        img = m.group(0) if m and os.path.exists(os.path.join(it['dir'], m.group(0))) else ''
+    if img and os.path.exists(os.path.join(it['dir'], img)):
+        return f'<img class="fc-i" loading="lazy" src="@@B@@issues/{num}/files/{img}" alt="">'
+    try:
+        k = asciikit2.for_article(a['slug'], a) or asciikit.for_article(a['slug'], a)
+    except Exception:
+        k = None
+    if k:
+        m2 = re.match(r'\s*<pre[^>]*>(.*)</pre>\s*$', k[0], re.S)
+        inner = m2.group(1) if m2 else esc(k[0])
+        cols = max([len(re.sub(r'<[^>]+>', '', ln)) for ln in inner.split('\n')] or [60]) or 60
+        fs = max(1.2, min(3.2, 92 / (cols * 0.6)))
+        return f'<pre class="fc-ar" aria-hidden="true" style="font-size:{fs:.2f}cqw">{inner}</pre>'
+    c_ = cat_of(fm)
+    return f'<span class="fc-blk" aria-hidden="true"><b>.{c_["slug"] if c_ else "web"}</b></span>'
+
+
 def home_issues(issues, B):
     its = sorted(issues, key=lambda i: int(i['num']))
     slides = []
@@ -766,8 +789,10 @@ def home_issues(issues, B):
             one_en = g(fm, 'dek', 'en') or (sum_paras(fm.get('summary_en', '')) or [''])[0]
             au = fm.get('author', '').strip() or '에디터 @yhk'
             lrows.append(flat_row(B, it, a, f' data-i="{it["num"]}" data-c="{c["slug"] if c else ""}"'))
-            cards.append(f'''<li class="fc" data-i="{it['num']}" data-c="{c['slug'] if c else ''}"><a href="{B}issues/{it['num']}/{a['slug']}/"><span class="fc-top"><span class="fc-no">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span>{('<span class="fc-cat">' + cat_label(c) + '</span>') if c else ''}</span>
-<strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></a></li>''')
+            col = esc(str(fm.get('ink') or it['fm'].get('ink') or it['fm'].get('color') or '#FF3D00'))
+            media = card_media(it, a)
+            cards.append(f'''<li class="fc" data-i="{it['num']}" data-c="{c['slug'] if c else ''}" style="--ic:{col}"><a href="{B}issues/{it['num']}/{a['slug']}/"><span class="fc-m">{media}<span class="fc-no">{bi('No.' + str(int(it['num'])), str(int(it['num'])) + '호')}</span></span>
+<span class="fc-b"><span class="fc-cat">{cat_label(c) if c else ''}</span>{series_chip(a)}<strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></span></a></li>''')
     finder = f'''<section class="sec finder" aria-labelledby="fd-h"><div class="in"><div class="kick" id="fd-h">{bi('Find a piece', '글 찾기')}</div>
 <div class="fts" role="group" aria-label="Issue / 호">{itabs}</div><div class="fts" role="group" aria-label="Category / 분류">{ctabs}</div>
 <div class="fd-bar"><p class="fd-n" aria-live="polite"></p><div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb on" data-view="list" aria-pressed="true">{bi("List", "목록 보기")}</button><button type="button" class="fb vb" data-view="cards" aria-pressed="false">{bi("Cards", "카드 보기")}</button></div></div>

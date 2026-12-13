@@ -126,3 +126,29 @@ CSS += """
 .fl[hidden]{display:none}
 .row.fr[hidden]{display:none}
 """
+
+CSS += """
+.fcs[hidden]{display:none}
+.fcs{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1.25rem}
+.fc a{padding:0;border:1px solid #101010;overflow:hidden;background:#F7F3EA}
+.fc a:hover{background:#fff}
+.fc-m{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:#EDE8DC;border-bottom:1px solid #101010}
+.fc-i{width:100%;height:100%;object-fit:cover;display:block}
+.fc-ar{margin:0;padding:8px;font:4.5px/1 'MagPxM',monospace;color:#101010;background:#F7F3EA;height:100%;overflow:hidden;white-space:pre}
+.fc-blk{position:absolute;inset:0;background:var(--ic,#FF3D00)}
+.fc-no{position:absolute;left:0;top:0;padding:.3em .7em;background:var(--ic,#FF3D00);color:#fff;font-size:.9rem;line-height:1.3}
+.fc-b{display:flex;flex-direction:column;gap:.5rem;padding:1rem;flex:1}
+.fc-cat{font-size:.95rem}
+.fc-t{font-size:1.25rem;line-height:1.3}
+.fc-a{margin-top:auto;padding-top:.3rem;font-size:.95rem}
+@media(min-width:1100px){.fcs{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:640px) and (max-width:1099px){.fcs{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:639px){.fcs{grid-template-columns:1fr}}
+"""
+
+CSS += """
+.fc-m{container-type:inline-size}
+.fc-ar{line-height:1.05!important;padding:6px 8px;display:flex;flex-direction:column;justify-content:center;white-space:pre}
+.fc-blk{display:flex;align-items:center;justify-content:center}
+.fc-blk b{font-family:'MagPx','MagKR',sans-serif;font-size:14cqw;color:#fff;letter-spacing:-.02em}
+"""
