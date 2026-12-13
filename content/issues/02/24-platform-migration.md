@@ -270,6 +270,8 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 줄어든 앱은 밴드, 페이스북, 카카오스토리로 모두 오래된 서비스다. 같은 보도에서 업계 전문가들은 텍스트 중심의 플랫폼이 이용자를 잃은 것으로 보인다고 말했다.[^4] 그러나 표를 보면 텍스트 중심인 엑스와 스레드는 늘었다. 한국에서 줄어드는 것은 텍스트 자체보다 오래된 서비스일 수 있다. 이 글은 이를 주장하지 않고 가설로만 둔다.
 
+증감을 이용자 수로 바꾸면 줄어든 폭이 눈에 들어온다. 밴드가 88만 명, 카카오스토리가 70만 명, 페이스북이 52만 명 줄어 세 곳을 합치면 210만 명이고, 같은 기간 스레드가 107만 명, 엑스가 52만 명 늘어 159만 명이다. 두 묶음의 규모가 비슷하다는 사실은 오래된 서비스를 떠난 사람이 새 텍스트 서비스로 옮겼다는 가설을 세우게 하지만, 월간 이용자는 한 사람이 여러 앱에 겹쳐 잡히므로 같은 사람의 이동이라고 말할 수는 없다. 이동을 확인하려면 앱 사이에서 같은 사람을 따라간 자료가 있어야 한다.[^4]
+
 같은 조사에서 영상 서비스를 쓴 인터넷 이용자는 96.3%였고 일주일에 평균 7.9시간을 썼다.[^39] 2026년 1월 인스타그램의 월간 이용자는 2,797만 명으로 서비스 출시 이래 최고였고, 틱톡은 943만 명으로 1년 전보다 24% 늘었다.[^45] 스레드는 2025년 6월 월간 이용자 532만 명으로 1년 전 264만 명의 두 배를 넘었다. 같은 기사는 20대와 30대가 스레드 안에서 '쓰친'이라 부르는 이웃 관계와 반말 문화를 만들었고, 크림(KREAM), 네이버웹툰, 농심, GS25 같은 기업이 이 말투로 마케팅한다고 전했다.[^40]
 
 ### 3. 갈라지고, 병행하는 커뮤니티
@@ -322,6 +324,8 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 </figure>
 
 2023년 3분기의 1,060만 명이 이후 2024년 3분기 970만 명으로 내려갔다가, 2025년 2분기에 1,090만 명으로 돌아왔고 이 분기 6월에는 1,200만 명으로 사상 최고를 찍었다. 뉴시스는 이 6월의 수치를 방탄소년단의 군 공백기 이후 복귀와 연결해 보도했다.[^48] 2026년 1분기에 1,340만 명으로 전 분기보다 220만 명 늘어난 일을 두고 하나증권은 방탄소년단의 컴백을 가장 큰 원인으로 짚었다.[^8]
+
+같은 숫자를 비율로 바꾸면 위버스의 변동이 더 분명해진다. 2023년 3분기에서 2024년 3분기까지 월간 이용자는 약 8.5% 줄었고, 2024년 3분기에서 2026년 1분기까지는 약 38% 늘었다. 한 팀의 복귀가 겹친 2026년 1분기를 빼면 위버스의 이용자는 970만 명에서 1,160만 명 사이에서 움직였다. 가입자가 한 번 모이면 머무는 구조라면 하락 구간이 없었어야 하는데, 활동이 쉬는 동안 이용자가 빠졌다는 점은 팬 플랫폼의 이용이 아티스트의 일정에 매여 있음을 보여 준다.[^36][^8]
 
 ### 2. 이동을 누가 정하는가
 
@@ -793,6 +797,8 @@ Source: IGAWorks Mobile Index, as reported on December 28, 2025.[^4]
 
 The apps that shrank were Band, Facebook and KakaoStory, all older services. In the same report, industry experts said text-centered platforms appeared to be losing users.[^4] The table, however, shows X and Threads, both text-centered, growing. What is shrinking in Korea may be older services rather than text itself. This study does not assert this and treats it only as a hypothesis.
 
+Converted to numbers of users, the size of the decline stands out. Band lost 880,000 users, KakaoStory 700,000 and Facebook 520,000, which makes 2.1 million across the three, while over the same period Threads gained 1.07 million and X 520,000, which makes 1.59 million. That the two groups are of similar size invites the hypothesis that people who left older services moved to the newer text services, but monthly users are counted across apps, so one person can appear in several and the figures cannot be called the same people's move. Confirming a move would take data that follows the same person between apps.[^4]
+
 In the same survey, 96.3% of internet users used video services, spending 7.9 hours a week on average.[^39] In January 2026 Instagram's monthly users stood at 27.97 million, its highest since launch, and TikTok's at 9.43 million, up 24% from a year earlier.[^45] Threads had 5.32 million monthly users in June 2025, more than double the 2.64 million a year earlier. The same article reported that people in their twenties and thirties had created, within Threads, a neighbor relationship they call "sseuchin" and a casual-speech culture, and that firms such as KREAM, Naver Webtoon, Nongshim and GS25 market in that tone.[^40]
 
 ### 3. Communities That Split and Run in Parallel
@@ -845,6 +851,8 @@ Weverse's monthly users (Figure 2) move in step with the activity cycle of one a
 </figure>
 
 From 10.6 million in the third quarter of 2023, the figure fell to 9.7 million in the third quarter of 2024, came back to 10.9 million in the second quarter of 2025, and hit a record 12 million in June of that quarter. Newsis tied that June figure to BTS's return after the military hiatus.[^48] When monthly users rose to 13.4 million in the first quarter of 2026, up 2.2 million from the previous quarter, Hana Securities named the BTS comeback as the largest cause.[^8]
+
+Turned into rates, the swings of Weverse become clearer. From the third quarter of 2023 to the third quarter of 2024 monthly users fell about 8.5%, and from the third quarter of 2024 to the first quarter of 2026 they rose about 38%. Setting aside the first quarter of 2026, when one act's return fell, Weverse's users moved between 9.7 million and 11.6 million. If subscribers who gathered once simply stayed, there would have been no stretch of decline, and that users dropped while activity was quiet shows that use of a fan platform is tied to the artists' schedule.[^36][^8]
 
 ### 2. Who Decides the Move
 
