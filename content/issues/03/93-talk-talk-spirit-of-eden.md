@@ -1,0 +1,461 @@
+---
+title_en: "Talk Talk, Spirit of Eden (1988): How an Unsold Album Became a Masterpiece"
+title_ko: "Talk Talk(토크 토크) 〈Spirit of Eden〉, 안 팔린 음반은 어떻게 명반이 되었을까?"
+dek_en: "Spirit of Eden reached No. 19 in the UK in 1988 under a five-period option contract. This article follows the contract, the 1989 court ruling, the 1988 reviews and the market that later turned the album into a catalogue asset."
+dek_ko: 1988년 영국 차트 19위에 그친 〈Spirit of Eden〉이 명반으로 불리기까지를 옵션 계약, 1989년 항소법원 판결, 당대 평, 오늘의 카탈로그 시장에서 따라간다.
+cover_en: "UK No. 19 to a perfect ten"
+cover_ko: "차트 19위에서 10점 만점까지"
+tag_en: Review
+tag_ko: 소개
+section: 소개
+kind: review
+topic: 소개
+category_ko: 소개
+category_en: Reviews
+category: play
+order: 10
+author: @yhk
+summary_ko: "〈Spirit of Eden〉이 발매 당시 외면받다가 뒤늦게 발견된 앨범이라는 통념은 증거와 맞지 않는다는 것이 이 글의 출발점이다. 1988년 영국 매체의 평은 대체로 호의적이었고, 평자들은 이 앨범을 미래가 아니라 1970년대 초 록의 전통에 이어 읽었으며, 시장에서 청취자에게 닿지 못한 까닭은 싱글과 공연 없이 성인 청취자에게 가는 길이 좁았던 데서 찾는 편이 근거에 맞는다.\n앨범이 누린 자율성은 앞선 앨범들의 판매와 음반사 안의 교차 보조, 프로듀서 팀 프리즈그린과 연주자 열일곱 명의 노동 위에서 가능했다. 1981년의 다섯 기간짜리 옵션 계약과 '만족스러운 완성'이라는 문구는 밴드와 음반사의 관계를 정했고, 1989년 항소법원은 앨범의 가치를 가리지 않은 채 날짜만 계산해 밴드를 옵션에서 풀어 주었다.\n명반이라는 평판은 모음집과 순위 목록, 포스트록이라는 장르 이름, 재발매와 기록 영화, 작가의 퇴장이 겹치며 쌓였고, 오래된 음반이 수익의 중심이 된 오늘의 카탈로그 시장과 맞물린다. 부르디외의 문화생산의 장, 베커의 예술 세계, 피터슨의 제작 문화 관점으로 이 과정을 읽는다."
+summary_en: "The popular story that Spirit of Eden was ignored on release and rediscovered later does not fit the evidence: most 1988 British reviews were favourable. Its autonomy rested on earlier hit albums, cross-subsidy inside EMI, and the labour of the producer and seventeen musicians. The 1981 option contract and the 1989 Court of Appeal's counting of dates shaped the band's legal position. The album's later standing was built by compilations, lists, the genre name post-rock, reissues and the author's withdrawal, and it fits today's catalogue-driven market. The reading uses Bourdieu, Becker and the production-of-culture perspective."
+tags: 토크 토크 / Talk Talk / トーク・トーク / Talk Talk / 스피릿 오브 에덴 / Spirit of Eden / スピリット・オブ・エデン / Spirit of Eden / 마크 홀리스 / Mark Hollis / マーク・ホリス / Mark Hollis / 포스트록 / post-rock / ポストロック / post-rock / 문화생산의 장 / field of cultural production / 文化生産の場 / champ de production culturelle / 옵션 조항 / option clause / オプション条項 / clause d'option
+video_urls: https://www.youtube.com/watch?v=AFQETve1wS0, https://www.youtube.com/watch?v=AD8M_HVauls, https://www.youtube.com/watch?v=1EbnS4KqeAo, https://www.youtube.com/watch?v=8hJwVIQsAWU
+draft: true
+date: 2026-12-12
+---
+=== ko
+<p class="kw"><span>주제어</span> 토크 토크, 〈Spirit of Eden〉, 마크 홀리스, 문화생산의 장, 예술 세계, 옵션 조항, 소급적 성별, 포스트록</p>
+
+## 안 팔린 음반은 어떻게 명반이 되었을까?
+
+> [질문] 시장에서 크게 팔리지 않은 음반이 삼십 년 넘게 지나 명반으로 불리게 된 데에는 어떤 조건이 있었을까?
+
+〈Spirit of Eden〉은 영국 밴드 토크 토크(Talk Talk)가 1988년 9월 12일 EMI 산하 팔로폰(Parlophone)에서 낸 네 번째 앨범이다.[^1] 여섯 곡이 이어지고, 첫 면의 세 곡은 끊김 없이 하나의 흐름으로 짜여 있다. 밴드는 이 앨범으로 공연을 하지 않았고 이후로도 공연하지 않았다. 앨범은 영국 차트 19위에 올라 다섯 주를 머물렀으며 영국 음반산업협회(BPI)의 실버 인증을 받았다.[^1][^2] 같은 밴드의 앞선 앨범 〈The Colour of Spring〉(1986)이 8위에 오른 것과 견주면 판매에서는 뒷걸음질이었다.
+
+그러나 이 앨범은 2013년 영국 음악 주간지 『NME』의 '역대 앨범 500'에서 95위에 올랐고, 2019년에는 피치포크에서 10점 만점을 받았다.[^1] 2025년 11월에는 하프 스피드 마스터링\* 바이닐 재발매가 예고되었다.[^3] **같은 음반을 두고 한 평가가 발매 때와 지금 이렇게 다르다면, 그 차이는 음반을 둘러싼 제도와 해석이 달라져서 생겼다고 보는 편이 사회학적으로 자연스럽다.** 이 글은 소리를 직접 해설하는 대신, 당대의 평과 연주자·제작자의 발언, 법원 판결문, 학술 문헌을 근거로 이 앨범이 만들어지고 팔리고 평가된 과정을 따라간다.
+
+[\*] 하프 스피드 마스터링: 음반을 새겨 넣는 원반을 절반 속도로 깎아 고음역과 세부를 더 정밀하게 담으려는 재발매 제작 방식이다.[^3]
+
+분석 틀은 세 가지이다. 첫째는 피에르 부르디외(Pierre Bourdieu)의 문화생산의 장\* 이론으로, 예술가가 시장의 이익을 멀리하는 태도 자체가 장 안에서 상징자본\*이 된다고 설명한다.[^4][^5] 둘째는 하워드 베커(Howard Becker)의 예술 세계\* 개념으로, 작품이 협력하는 사람들의 관습 위에서 만들어지고, 관습을 벗어나면 비용이 든다고 본다.[^6] 셋째는 리처드 피터슨(Richard Peterson)과 아난드(N. Anand)가 정리한 제작 문화 관점\*으로, 기술, 법, 산업 구조, 조직, 직업 경력, 시장의 여섯 면에서 문화가 만들어지는 조건을 살핀다.[^7] 세 틀은 서로 다른 것을 보여 주므로 장마다 하나씩을 앞세운다.
+
+[\*] 문화생산의 장: 예술가, 비평가, 출판·음반 회사 같은 행위자들이 서로 경쟁하며 작품의 가치를 정하는 사회적 공간이다. 부르디외는 시장 성공을 따르는 쪽(대규모 생산)과 동료와 비평의 인정을 따르는 쪽(제한 생산)이 맞서는 구조로 이 공간을 설명했다.[^4]
+
+[\*] 상징자본: 돈으로 바로 환산되지는 않지만 명성, 권위, 인정으로 쌓여 장 안에서 힘을 가지는 자본이다.[^5]
+
+[\*] 예술 세계: 작품을 만들고 유통하고 평가하는 데 협력하는 사람들의 연결망이다. 베커는 이 연결망이 공유하는 관습에 따라 작품의 형식과 비용이 정해진다고 보았다.[^6]
+
+[\*] 제작 문화 관점: 작품의 내용을 만든 사람의 천재성에서 찾지 않고, 기술·법·산업·조직·직업·시장이라는 생산 조건에서 설명하는 사회학의 접근이다.[^7]
+
+첫 번째 조건은 돈이다. 여섯 곡짜리 앨범을 열 달 넘게 스튜디오에서 만들 수 있었던 것은 직전 앨범이 팔렸기 때문이었다.
+
+## 히트곡으로 번 자유
+
+> [질문] 팔리지 않을 음반을 만들 시간과 돈은 어디에서 나왔을까?
+
+토크 토크는 1982년 데뷔 앨범 〈The Party's Over〉로 신스팝 밴드로 분류되었다. 밴드는 이 분류를 달가워하지 않았다. 네덜란드 잡지 『오르(Oor)』의 1988년 인터뷰에 따르면 마크 홀리스(Mark Hollis)는 첫 앨범이 유행하는 신시사이저 팝 범주로 묶인 것을 "진지하게 받아들일 수 없는 것"으로 여겼다고 전해진다.[^8] 『Q』에 실린 인터뷰에서 홀리스는 EMI와 계약한 직후 밴드에 입혀진 '스타일링'을 두고 "추악한 일이었고 터무니없었다"고 말했다. 그러면서 그 일이 밴드를 다시는 그렇게 휘둘리지 않겠다는 쪽으로 단단하게 만들었다고 덧붙였다.[^9]
+
+변화는 두 번째 앨범 〈It's My Life〉(1984)에서 시작되었다. 이 앨범부터 제작과 공동 작곡을 맡은 팀 프리즈그린(Tim Friese-Greene)은 합류 이후의 작업을 두고 "내가 보기에 모든 것은 1984년의 〈It's My Life〉에서 시작되었다"고 말했다.[^9] 『오르』의 기자는 이 앨범이 싱글 세 곡을 낳았고 밴드가 긴 순회공연으로 대중에게 알려졌다고 적었다.[^8] 세 번째 앨범 〈The Colour of Spring〉(1986)은 영국 차트 8위에 올라 골드 인증을 받았고, 싱글 「Life's What You Make It」은 16위였다(그림 1).[^2] 『Q』는 이 시점까지 첫 앨범이 25만 장 넘게 팔렸고 두 번째 앨범은 영국을 뺀 유럽 각국에서 골드였다고 정리했다.[^9]
+
+<figure class="chart" id="fig1">
+<figcaption><b>그림 1</b> 토크 토크 앨범의 영국 차트 최고 순위, 1982~1991</figcaption>
+<svg viewBox="0 0 640 300" role="img" aria-label="탈크 토크의 영국 앨범 차트 최고 순위, 1982~1991" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<line x1="70" y1="28.0" x2="600" y2="28.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="32.0" font-size="11" text-anchor="end" fill="#000">1위</text>
+<line x1="70" y1="82.0" x2="600" y2="82.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="86.0" font-size="11" text-anchor="end" fill="#000">10위</text>
+<line x1="70" y1="142.0" x2="600" y2="142.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="146.0" font-size="11" text-anchor="end" fill="#000">20위</text>
+<line x1="70" y1="202.0" x2="600" y2="202.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="206.0" font-size="11" text-anchor="end" fill="#000">30위</text>
+<line x1="70" y1="262.0" x2="600" y2="262.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="266.0" font-size="11" text-anchor="end" fill="#000">40위</text>
+<polyline fill="none" stroke="#000" stroke-width="1.2" points="96.5,148.0 202.5,232.0 308.5,70.0 414.5,136.0 573.5,178.0"/>
+<circle cx="96.5" cy="148.0" r="6" fill="#000"/>
+<text x="96.5" y="136.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">The Party&#x27;s Over</text>
+<text x="96.5" y="168.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">1982 · 21위</text>
+<circle cx="202.5" cy="232.0" r="6" fill="#000"/>
+<text x="202.5" y="220.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">It&#x27;s My Life</text>
+<text x="202.5" y="252.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">1984 · 35위</text>
+<circle cx="308.5" cy="70.0" r="6" fill="#000"/>
+<text x="308.5" y="58.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">The Colour of Spring</text>
+<text x="308.5" y="90.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">1986 · 8위</text>
+<circle cx="414.5" cy="136.0" r="9" fill="#FF3D00"/>
+<text x="414.5" y="120.0" font-size="12" text-anchor="middle" fill="#000" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">Spirit of Eden</text>
+<text x="414.5" y="160.0" font-size="11" text-anchor="middle" fill="#000" font-weight="700" stroke="#fff" stroke-width="3" paint-order="stroke">1988 · 19위</text>
+<circle cx="520.5" cy="40.0" r="6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="520.5" y="62.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">Natural History (모음집)</text>
+<text x="520.5" y="75.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">1990 · 3위</text>
+<circle cx="573.5" cy="178.0" r="6" fill="#000"/>
+<text x="573.5" y="166.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">Laughing Stock</text>
+<text x="573.5" y="198.0" font-size="11" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">1991 · 26위</text>
+</svg>
+<p class="src">자료: 위키백과 Talk Talk discography(영국 오피셜 차트 기준 표기). 흰 원은 EMI가 1990년에 낸 모음집이다.</p>
+</figure>
+
+이 수치가 의미하는 바는 홀리스가 직접 밝혔다. 『인터내셔널 뮤지션 앤드 레코딩 월드』와의 인터뷰에서 그는 판매량에 관심이 있는 이유가 하나뿐이라고 했다. 지난 음반이 팔리지 않았다면 이 앨범을 만들 수 없었을 것이고, 판매는 밴드에게 자율성을 보장해 주는 수단이라는 것이다. 팔리지 않으면 다음 앨범은 더 작은 예산으로 만들겠다고도 했다.[^10] 『Q』에는 같은 취지의 말이 더 직설적으로 나온다. 돈은 걱정하지 않으며 필요한 만큼은 이미 벌었다는 것이다.[^9]
+
+**부르디외가 '뒤집힌 경제 세계'라고 부른 구조가 여기에서 그대로 드러난다.** 제한 생산의 극에서는 시장의 이익을 외면하는 것이 곧 가치의 표지이지만, 그 외면을 감당하려면 먼저 시장에서 벌어 둔 자본이 있어야 한다.[^4] 토크 토크는 팝 차트에서 얻은 경제자본을 시간과 스튜디오와 연주자 비용으로 바꾸었고, 그 바꿈을 허락한 쪽은 음반사였다. 위키백과는 EMI가 경영진과 매니저의 스튜디오 출입도 막으며 밴드에게 맡겼다고 전하고,[^1] 『파 아웃』은 EMI가 상한 없는 예산을 주었다고 적는다.[^11] 판결문에도 같은 사정이 간접적으로 나온다. 음반사에는 녹음 장소와 시간을 요구하고 녹음 내용을 함께 승인할 계약상의 권리가 있었으나, 이번에는 음반사가 밴드에게 모든 것을 맡기는 쪽을 택했다고 재판부가 적었다.[^12]
+
+음반사가 이렇게 한 이유는 당시 팔로폰과 캐피톨의 총괄 매니저였던 토니 와즈워스(Tony Wadsworth)의 말에서 읽을 수 있다. 그는 소속 가수 목록에 핑크 플로이드가 있으면 이미지가 없다는 것이 문제가 되지 않는다고 했고, 다이어 스트레이츠를 가장 옷차림에 무심한 밴드이면서 세계에서 가장 큰 밴드의 하나로 꼽았다.[^9] 한 음반사가 성격이 다른 가수를 함께 두고 한쪽의 이익으로 다른 쪽의 모험을 떠받치는 방식은 제작 문화 관점에서 말하는 조직 구조의 한 모습이다. 이 구조는 이득이 늦게 오거나 오지 않을 가능성을 감수한다. 그 가능성이 어디까지 용인되는지를 가른 것은 계약서의 문구였다.
+
+## 계약서가 정의한 '앨범'
+
+> [질문] 계약서에서 '앨범'은 어떻게 정의되어 있었고, 그 정의는 만드는 방식에 어떤 한계를 두었을까?
+
+1989년 5월 23일 영국 항소법원(Court of Appeal)은 'EMI 레코즈 대 홀리스 외'(EMI Records Ltd v Hollis & Others) 사건을 판결했다. 판결문의 원문이 팬 사이트에 전재되어 있어, 밴드와 음반사의 1981년 계약 구조를 구체적으로 알 수 있다.[^12] 계약은 1981년 11월 26일에 맺어졌고, 첫 1년의 기간과 음반사가 선택해 연장할 수 있는 1년짜리 옵션 네 번으로 이루어졌다. 각 기간마다 밴드는 의무 앨범을 한 장씩 녹음해야 했고, 음반사는 옵션 기간 중 세 차례에 걸쳐 오버콜 앨범\*을 추가로 요구할 수 있었다.[^12]
+
+[\*] 옵션 조항과 오버콜 앨범: 음반사만 행사 여부를 정하는 계약 연장 권리를 옵션 조항이라 하며, 오버콜 앨범은 기본 의무 앨범 수를 넘어 음반사가 추가로 요구하는 앨범이다.[^12]
+
+이 구조는 당시 음반 계약의 관행으로 보인다. 영국 지식재산청이 2023년에 낸 보고서는 주요 음반사가 예전에는 옵션 기간을 다섯 번 이상 두었고 지금은 세 번쯤 둔다고 적고 있다.[^13] 토크 토크의 계약은 첫 기간과 옵션 네 번을 합쳐 모두 다섯 기간이었으며, 오버콜까지 더하면 음반사는 이론상 많은 앨범을 요구할 수 있었다. 계약을 맺을 때 밴드는 아직 데뷔하지 않은 신인이었다. 〈Spirit of Eden〉은 자유로운 창작의 산물인 동시에, 신인 시절 맺은 이 계약이 정한 의무 앨범 가운데 한 장이기도 했다. 판결문은 이 앨범이 첫 번째 오버콜 앨범으로 요구된 작품이었다고 밝힌다. 음반사는 1985년 5월 15일, 두 번째 옵션 기간이 끝나기 사흘 전에 이 요구를 했다.[^12]
+
+계약서의 '앨범' 정의는 두 가지 조건을 한꺼번에 담고 있다. 하나는 "양면의 12인치 음반으로 분당 33⅓회전으로 재생되도록 만든 것"이라는 물리적 형식이고, 다른 하나는 "대중에게 발매하기에 상업적으로 적합할 것"이라는 상업적 기준이다.[^12] 베커의 말로 하면 이는 예술 세계의 관습이 계약서에 글자로 들어간 경우이다.[^6] 형식의 관습은 만드는 방식을 직접 정한다. 앨범이 양면이라면 한 면은 20분 안팎의 긴 호흡을 가질 수 있고, 〈Spirit of Eden〉은 실제로 그렇게 만들어졌다. 『레코드 미러』의 평자는 첫 면이 고전음악식으로 세 악장이 하나로 이어지는 구성이고 침묵이 음만큼 중요한 음악이라고 적었다.[^14] 상업적 적합성의 기준은 반대로 그 긴 호흡이 용인되는 범위를 음반사가 판단하도록 만든다. 계약 4조 (가)항은 음반사가 "상업적으로 발매하기에 적합한 만족스러운 음반을 만들기 위해" 밴드에게 연주를 다시 하도록 합리적으로 요청할 수 있다고 정했다.[^12]
+
+여기서 법률 용어 하나가 쟁점이 되었다. 계약서와 이후의 편지 합의에는 녹음이 '만족스럽게 완료된' 때로부터 석 달이 지나면 연장 기간이 끝난다는 규정이 있었고, '만족스럽게'가 누구의 만족인지 정해져 있지 않았다. 1988년 2월과 3월 사이의 몇 주가 소송의 중심이 된 까닭이다.
+
+## 석 달의 계산
+
+> [질문] 음반이 '완성된' 날이 언제인지를 두고 법원은 무엇을 판단했을까?
+
+판결문이 정리한 사실관계는 다음과 같다. 1985년 12월 13일의 편지 합의로 두 번째 옵션 기간은 1987년 12월 31일 또는 첫 번째 오버콜 앨범의 녹음이 "우리(EMI)의 합리적인 만족에 이르도록 완료된" 때로부터 석 달 뒤 가운데 늦은 날까지 늘어났다.[^12] 밴드는 1988년 2월 24일 이후, 3월 1일 이전에 앨범의 카세트를 EMI에 전달했다. EMI의 담당자 개트필드(Gatfield)는 3월 1일에서 4일 사이에 이를 듣고 상업성에 의문을 가졌다. 3월 15일에는 개트필드와 와즈워스가 홀리스, 매니저와 만나 한 곡을 다시 녹음할 의향이 있는지 물었고 홀리스는 그럴 뜻이 없다고 답했다. 일부 곡을 다른 자료로 바꾸자는 제안도 받아들여지지 않았다. 3월 25일 마스터 테이프가 전달되었고 개트필드는 받아들이는 수밖에 없다고 판단했다. 그 뒤 6월 14일에 EMI는 세 번째 옵션을 행사한다는 서면 통지를 보냈다(그림 2).[^12]
+
+<figure class="chart" id="fig2">
+<figcaption><b>그림 2</b> 1988년 2~6월의 앨범 인도와 옵션 통지, 석 달 기한을 계산하는 두 가지 방법</figcaption>
+<svg viewBox="0 0 640 348" role="img" aria-label="1988년 2월부터 6월까지 EMI의 옵션 통지와 석 달 기한 계산" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="soeh" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#fff"/><rect width="2" height="5" fill="#000"/></pattern></defs>
+<line x1="168.0" y1="34" x2="168.0" y2="296" stroke="#000" stroke-opacity=".18"/>
+<text x="171.0" y="28.0" font-size="11" text-anchor="start" fill="#000">2월</text>
+<line x1="254.8" y1="34" x2="254.8" y2="296" stroke="#000" stroke-opacity=".18"/>
+<text x="257.8" y="28.0" font-size="11" text-anchor="start" fill="#000">3월</text>
+<line x1="347.6" y1="34" x2="347.6" y2="296" stroke="#000" stroke-opacity=".18"/>
+<text x="350.6" y="28.0" font-size="11" text-anchor="start" fill="#000">4월</text>
+<line x1="437.4" y1="34" x2="437.4" y2="296" stroke="#000" stroke-opacity=".18"/>
+<text x="440.4" y="28.0" font-size="11" text-anchor="start" fill="#000">5월</text>
+<line x1="530.2" y1="34" x2="530.2" y2="296" stroke="#000" stroke-opacity=".18"/>
+<text x="533.2" y="28.0" font-size="11" text-anchor="start" fill="#000">6월</text>
+<line x1="620.0" y1="34" x2="620.0" y2="296" stroke="#000" stroke-opacity=".18"/>
+<text x="10.0" y="66.0" font-size="12" text-anchor="start" fill="#000">카세트 전달</text>
+<rect x="236.8" y="50.0" width="18.0" height="12" fill="#000" stroke="#000" stroke-width=".8"/>
+<text x="168.0" y="74.0" font-size="10" text-anchor="start" fill="#000" fill-opacity=".8">2월 24일 이후, 3월 1일 이전</text>
+<text x="10.0" y="102.0" font-size="12" text-anchor="start" fill="#000">EMI 담당자 청취</text>
+<rect x="254.8" y="86.0" width="9.0" height="12" fill="#000" stroke="#000" stroke-width=".8"/>
+<text x="168.0" y="110.0" font-size="10" text-anchor="start" fill="#000" fill-opacity=".8">3월 1~4일, 상업성에 의문</text>
+<text x="10.0" y="138.0" font-size="12" text-anchor="start" fill="#000">협의 자리</text>
+<rect x="292.2" y="122.5" width="9" height="9" transform="rotate(45 296.7 127.0)" fill="#000"/>
+<text x="310.7" y="146.0" font-size="10" text-anchor="start" fill="#000" fill-opacity=".8">3월 15일, 한 곡 다시 녹음 요청</text>
+<text x="10.0" y="174.0" font-size="12" text-anchor="start" fill="#000">마스터 전달</text>
+<rect x="322.1" y="158.5" width="9" height="9" transform="rotate(45 326.6 163.0)" fill="#000"/>
+<text x="340.6" y="182.0" font-size="10" text-anchor="start" fill="#000" fill-opacity=".8">3월 25일, EMI 수용</text>
+<text x="10.0" y="210.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">석 달 기한: 법원 계산</text>
+<rect x="248.8" y="194.0" width="269.4" height="12" fill="#FF3D00" stroke="#000" stroke-width=".8"/>
+<text x="168.0" y="218.0" font-size="10" text-anchor="start" fill="#000" fill-opacity=".8">완료 2월 28일, 기한 5월 28일</text>
+<text x="10.0" y="246.0" font-size="12" text-anchor="start" fill="#000">석 달 기한: EMI 주장</text>
+<rect x="326.6" y="230.0" width="275.4" height="12" fill="url(#soeh)" stroke="#000" stroke-width=".8"/>
+<text x="326.6" y="254.0" font-size="10" text-anchor="start" fill="#000" fill-opacity=".8">EMI가 만족한 3월 25일부터 6월 25일</text>
+<text x="10.0" y="282.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">옵션 행사 통지</text>
+<rect x="564.6" y="266.5" width="9" height="9" transform="rotate(45 569.1 271.0)" fill="#FF3D00"/>
+<text x="555.1" y="290.0" font-size="10" text-anchor="end" fill="#000" fill-opacity=".8">6월 14일</text>
+<line x1="569.1" y1="34" x2="569.1" y2="296" stroke="#FF3D00" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="10.0" y="334.0" font-size="11" text-anchor="start" fill="#000">법원은 석 달이 5월 말에 끝났다고 보았고, 6월 14일의 통지는 그 뒤에 도착한 것이 된다.</text>
+</svg>
+<p class="src">자료: EMI Records Ltd v Hollis & Others, 항소법원 판결(1989.5.23)에 적힌 날짜. 두 막대는 판결문이 다룬 두 가지 해석을 기한으로 옮겨 그린 것이다.</p>
+</figure>
+
+통지가 3월 25일 기준으로는 석 달 안이고 3월 1일 기준으로는 석 달이 지난 뒤였으므로, 쟁점은 석 달이 언제부터 흐르느냐였다. 1988년 11월 3일 고등법원의 모리트(Morritt) 판사는 석 달이 EMI가 만족한 날부터 시작된다고 보고 옵션 행사가 유효하다고 선언했다.[^12] 항소법원의 누어스(Nourse) 판사는 이 판단을 뒤집었다. 그는 '만족스러운'이라는 말이 음반사 한쪽의 만족을 가리킨다고 볼 근거가 계약서에 없다고 했고, 계약 4조와 앨범 정의가 '만족스러운 음반'을 상업적으로 발매하기에 적합한 음반과 같은 뜻으로 쓰고 있다고 해석했다. 재판부는 그 기준이 "특정 당사자의 견해를 따지지 않는 객관적인 것"이라고 보았고, 따라서 녹음은 늦어도 1988년 2월 28일에 만족스럽게 완료되었으며 석 달은 그날 시작되었다고 판단했다.[^12]
+
+이 판결이 한 일과 하지 않은 일을 가려 둘 필요가 있다. 항소법원은 〈Spirit of Eden〉이 상업적으로 성공할 앨범이었는지, 예술적으로 가치가 있는지를 판단하지 않았다. 재판부가 판단한 것은 앨범이 '발매하기에 적합하게' 완성된 날짜가 언제인가였고, 그 날짜를 정하는 권한이 음반사의 주관적 만족에 있지 않다는 점이었다. 판결문은 음반사가 만족하는 시점을 기준으로 삼으면 음반사가 만족하는 때를 사실상 무한정 늦출 수 있다는 밴드 쪽의 주장도 옮겨 적었다.[^12] 이 사건의 원고는 EMI였고 청구는 옵션이 유효하다는 확인이었다. 앨범의 상업성이 모자라다는 이유로 EMI가 소송을 냈다고 전하는 글도 있으나, 판결문에 적힌 사건은 옵션 통지가 기한 안에 이루어졌는지를 다투었다.[^12]
+
+**창작의 자율성이 법정에서는 날짜 계산의 문제로 바뀐 것이다.** 피터슨과 아난드가 제작 문화의 여섯 면 가운데 하나로 든 '법과 규제'가 작동한 방식이 이러하다. 법은 작품의 가치를 판정하지 않고 계약서가 정한 절차와 기한을 따졌고, 그 결과로 밴드는 옵션을 벗어났다.[^7] 매니저 키스 애스프던(Keith Aspden)은 훗날 이 소송의 동기가 "돈과 더 좋은 조건을 얻을 기회"에 있었다고 말했고, 음반사가 옵션 조항의 해석을 잘못했다고 했다.[^15] 그는 홀리스가 음반사와 맞서 싸웠다는 이야기를 "순전한 지어낸 이야기이자 희망 사항"이라고 불렀다.[^15] 판결문의 건조한 서술은 이 말과 어긋나지 않는다. 판결문에서 밴드와 음반사는 계약 조항을 두고 다투는 두 당사자로만 나타난다.
+
+그 뒤의 경과도 짚어 둘 만하다. EMI는 항소심 패소 뒤에도 밴드의 과거 음원을 계속 활용했다. 1990년에 낸 모음집 〈Natural History〉는 영국 3위에 올라 골드 인증을 받았고, 1991년에 낸 리믹스 모음집 〈History Revisited〉에는 밴드가 허락 없이 음원을 썼다며 소송을 제기해 이겼다고 전해진다.[^2][^15] 밴드는 폴리도어의 재즈 계열 레이블 버브(Verve)로 옮겨 1991년에 〈Laughing Stock〉을 냈다. 〈Spirit of Eden〉은 이 시점에 이미 계약의 대상에서 음반사가 활용할 수 있는 자산으로 바뀌어 있었다. 그런데 음반을 만든 쪽은 그 앨범을 어떤 방식으로 완성했을까?
+
+## 암실과 편집
+
+> [질문] 즉흥 연주와 긴 편집이 함께 들어 있는 이 음반은 어떤 분업과 기술 위에서 만들어졌을까?
+
+홀리스는 이 앨범의 작업 방식을 『인터내셔널 뮤지션 앤드 레코딩 월드』에서 비교적 자세히 밝혔다. 먼저 서너 명, 곧 타악기와 드럼, 기타, 건반이 한자리에서 곡의 뼈대를 연주해 녹음했고, 그 위에 다른 연주자 열일곱 명이 완전한 자유를 얻어 연주했다. 홀리스는 이들이 연주한 것의 "여든에서 아흔 퍼센트가 즉흥"이었다고 했다.[^10] 『오르』에 실린 설명도 같다. 연주자들은 하고 싶은 대로 연주했고, 밴드는 그 가운데 몇 초밖에 안 되는 부분을 골라 곡에 끼워 넣었다.[^8] 홀리스는 『하흐서 쿠란트(Haagsche Courant)』에도 이 앨범이 완전한 즉흥과 극도로 세심한 구성의 결합이라고 말했다.[^16] 같은 해 『NME』는 열여섯 명의 연주자와 성당 합창단이 참여했다고 놀림조로 적었고, 『더 타임스』는 재즈 베이시스트 대니 톰프슨(Danny Thompson), 트럼펫 연주자 헨리 라우더(Henry Lowther), 바이올린 연주자 나이절 케네디(Nigel Kennedy), 첼름스퍼드 대성당 합창단이 참여한 "수십 명의 출연진"을 소개했다.[^17][^18]
+
+<figure class="video" id="vid1"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/AFQETve1wS0" title="Talk Talk - The Rainbow (1997 Remaster)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>영상 1</b> 토크 토크, 〈The Rainbow〉(1997년 리마스터), 앨범의 첫 곡. 'Talk Talk - Topic' 채널의 공식 음원. <span class="vurl">https://www.youtube.com/watch?v=AFQETve1wS0</span></figcaption></figure>
+
+첫 곡 〈The Rainbow〉의 당대 평은 소리의 구성을 짐작하게 한다. 『레코드 미러』는 도입부가 이노(Eno)를 떠올리게 하는 환경 음향으로, 헤드폰으로만 들리는 소리가 섞여 있다고 적었다.[^14] 『더 타임스』는 마크 펠덤(Mark Feltham)의 과하게 증폭된 하모니카가 긴장된 정적을 깨뜨린다고 썼다.[^18] 이 서술은 평자의 귀를 거친 것이어서 곡을 직접 설명하는 증거는 아니지만, 정적과 폭발이 한 곡 안에서 교대한다는 점은 여러 평이 같았다.
+
+여기서 눈에 띄는 것은 즉흥의 '날것' 같은 느낌이 편집 기술로 만들어졌다는 점이다. 홀리스는 디지털 설비를 쓰면 한 곳의 소리를 떼어 다른 곳에 놓아도 복제 세대의 열화 없이 틀을 짤 수 있고, 모든 부분이 즉흥으로 느슨한데도 세심하게 짜인 다층 구조가 나온다고 말했다. 디지털 기술이 없었다면 불가능한 일이라고도 했다.[^10] 인터뷰어는 녹음에 미쓰비시 X-850 디지털 레코더와 솔리드 스테이트 로직(SSL)의 48채널 콘솔이 쓰였다고 적었으나 홀리스 본인은 장비 이름을 말하지 않았다.[^10] 한편 홀리스는 같은 인터뷰에서 신시사이저와 샘플러를 스튜디오에 들이지 않았고 모든 소리를 사람이 연주했으며 디지털은 소리를 옮기는 데만 썼다고 강조했다.[^10] 기계가 연주를 대신하는 세태에 반대하면서, 기계로 편집해서 연주의 순간을 보존한 것이다.
+
+송화숙(2009)은 대중음악의 진정성을 지배적인 매체화 방식이 다른 방식으로 옮겨 갈 때 생겨나는 상징적 가치로 보았다.[^19] 이 논지를 따르면 홀리스의 '사람이 연주했다'는 발언은 1980년대 후반 신시사이저와 샘플러가 일으킨 매체화의 변화에 맞서 연주의 순간을 진정성의 근거로 세우는 말이다. 그런데 그 근거는 디지털 비선형 편집이라는 또 다른 매체화 방식 위에서 만들어졌다. 진정성은 기술의 도움을 받아 구성되었다고 해석하는 편이 정확하다. 이 구성의 비용은 시간이었다. 제작 기간은 자료마다 다르다. 위키백과는 1987년 5월 11일부터 1988년 3월 11일까지 열 달이라고 하고,[^1] 『오르』의 기자는 14개월이라고 적었으며,[^8] 홀리스는 『하흐서 쿠란트』에 2년 가까이 걸렸다고 말했다.[^16] 엔지니어 필 브라운(Phill Brown)은 1999년 『테이프 오프(Tape Op)』에서 두 앨범이 각각 일 년씩 걸렸다고 기억했다.[^20]
+
+작업 환경도 알려져 있다. 위키백과는 브라운의 증언을 인용해 스튜디오를 어둡게 하고 오일 프로젝터와 스트로브 조명만 켠 채 연주자들을 어둠 속으로 이끌어 헤드폰으로 트랙을 들려주며 몇 시간씩 즉흥을 시도했다고 정리한다.[^1] 『더 퀴이터스(The Quietus)』는 이 밴드의 두 앨범 작업이 창문을 가리고 시계를 치운 방에서 이루어졌다고 적었는데, 이 글은 〈Laughing Stock〉을 중심에 두므로 〈Spirit of Eden〉에만 해당하는 서술로 읽을 수는 없다.[^15] 암실 같은 작업은 베커의 용어로 보면 연주자들이 일상의 규칙에서 떨어져 하나의 관습에 합의하도록 만드는 장치이다. 연주자들에게는 조명도 시계도 없는 곳에서 연주가 쌓인다는 사실 외에는 판단 근거가 없다.[^6]
+
+이 앨범을 홀리스 한 사람의 작품으로 읽는 관행도 짚어야 한다. 모든 곡의 공동 작곡자이자 제작자는 프리즈그린이다.[^1] 브라운은 프리즈그린이 공동 작곡자이자 제작자이며 건반 연주자의 한 사람으로서 "아주 중요한 부분"이었다고 말했고, 자신의 크레디트는 엔지니어링에 국한된다고 했다.[^20] 『오르』의 기자도 프리즈그린이 공식 밴드 멤버로 소개된 적은 없지만 그의 흔적이 없는 토크 토크 작품은 아직 없었다고 썼다.[^8] 베커가 말하는 지원 인력의 협력은 이 경우 작품의 소리 자체를 구성하는 일이었다. 홀리스 단독 작가의 이미지는 협업의 결과를 한 이름 아래 모으는 평단과 음반사의 관행이 만든 것이다.[^6]
+
+홀리스가 가사를 대하는 태도도 같은 맥락에서 볼 수 있다. 그는 가사를 쓰는 데 석 달이 걸렸는데 열 마디로 말하는 일이 천 마디를 쓸 수 있을 때보다 어렵기 때문이라고 『오르』에 말했다.[^8] 『하흐서 쿠란트』에서는 가사의 뜻을 묻는 질문에, 설명하면 다른 사람이 거기서 무엇을 발견할 수 있겠느냐고 되물었다.[^16] 작가가 해석을 닫아 두면 해석의 권한은 평자와 청자에게 넘어간다. 앨범이 나온 뒤 평판을 만든 것은 이 열린 해석의 공간이었고, 그 과정은 뒤에서 다시 다룬다. 우선 이 앨범이 시장에 나가는 과정을 보아야 한다.
+
+## 팔 수 없는 음반을 파는 법
+
+> [질문] 싱글도 공연도 없는 음반을 음반사는 어떻게 팔려고 했을까?
+
+팔로폰의 총괄 매니저 와즈워스는 『Q』에서 토크 토크가 "평범한 팀이 아니어서 공감하는 마케팅이 필요하다"고 했고, 이들이 어렵다기보다 뻔하지 않은 팀이라고 설명했다. 그는 표준적인 방식이 싱글을 내어 차트에 올리고 그 힘으로 앨범을 파는 것이라고 짚은 뒤, 성인 취향의 음악을 알릴 수 있는 미디어 공간이 매우 좁다고 말했다. 그래서 '1988년을 위한 앨범'이라는 문구로 대대적인 캠페인을 벌이겠다고 했다.[^9] 같은 기사에서 와즈워스는 이 앨범이 20년 전에 만들어졌어도 이상하지 않다고 했고, 클래식과 재즈를 현대의 관점에서 섞은 것처럼 들린다고 했다. 애시드 하우스와는 직접 관계가 없지만 둘 다 반복되는 리듬 위에서 자유롭게 흐른다는 점에서 뿌리가 비슷하다는 말도 덧붙였다.[^9]
+
+밴드의 원래 계획은 싱글도 영상도 순회공연도 내지 않는 것이었다. 홀리스는 음반사의 압력으로 계획을 바꾸었다고 『Q』에 말했다. 〈I Believe in You〉를 방송용 길이로 줄인 싱글은 "순전히 음반사가 앨범을 홍보하는 것을 돕기 위해서"였다고 했다.[^9] 위키백과에 따르면 앨범 수록본 6분대의 곡은 3분 40초로 줄었고, 싱글은 1988년 9월 19일 발매되어 영국 싱글 차트 85위에 그쳤다.[^21] 홀리스는 곡이 맥락에서 떨어져 나왔다는 점이 마음에 걸린다며, 처음과 끝을 잘라 냈다고 『인터내셔널 뮤지션 앤드 레코딩 월드』에서 말했다.[^10] 그와 팀 포프(Tim Pope) 감독이 찍은 뮤직비디오는 "큰 실수"였고 "그런 일은 하지 않았으면 좋았을 것"이라고 홀리스는 말했다.[^9]
+
+<figure class="video" id="vid2"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/AD8M_HVauls" title="Talk Talk - I Believe in You (Official Video) [HD Upgrade]" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>영상 2</b> 토크 토크, 〈I Believe in You〉 공식 뮤직비디오(HD 업그레이드판). 1988년 싱글용으로 팀 포프가 연출했다. 'Talk Talk band' 채널. <span class="vurl">https://www.youtube.com/watch?v=AD8M_HVauls</span></figcaption></figure>
+
+이 장면은 허쉬(Paul Hirsch)가 문화 산업의 구조로 설명한 것과 같은 모양이다. 허쉬는 문화 상품이 팔릴지 예측하기 어려운 산업에서 음반사가 많은 작품을 내놓고, 라디오와 텔레비전처럼 대중과 맞닿은 매체의 관문 담당자에게 작품을 전달하는 직무를 두어 불확실성을 줄인다고 보았다.[^22] 싱글은 그 관문을 통과하기 위한 형식이었다. 앨범 전체가 하나의 구성으로 짜인 음반에서 그 형식을 억지로 뽑아낸 것이 〈I Believe in You〉의 편집본이다. 헤니옹(Antoine Hennion)이 일찍이 주장했듯 대중가요의 성공은 음반사, 제작자, 방송 같은 매개자들이 짜 맞추는 과정의 결과이다.[^23] 이 경우에는 매개자들이 쓰는 표준 경로와 작품의 구조가 맞지 않았다.
+
+주목할 점은 음반사의 태도다. 와즈워스는 홀리스가 비협조적이라고 알려진 것이 걱정되지 않는다고 하면서, 오히려 진지한 예술가를 토요일 아침 어린이 프로그램에 내보내 오물을 뒤집어쓰게 하고 거대한 바나나 풍선을 안기는 상황에 처하게 할까 봐 걱정이라고 했다.[^9] 음반사는 아티스트의 상징자본을 훼손하지 않는 범위에서 홍보하고 있다는 말이다. 이 판단은 합리적이었다. 홀리스가 그렇게 보였기 때문에 토크 토크는 '진지한 밴드'로서 가치를 가졌고, 그 가치는 팔로폰이 소속 가수 목록의 질을 증명하는 데 쓰였다. 앞서 본 핑크 플로이드와 다이어 스트레이츠의 사례와 같은 논리이다.
+
+기술도 시장도 바뀌고 있었다. 영국 음반산업협회의 1989년 출하 통계를 전한 『뮤직 앤드 미디어』에 따르면 CD는 43% 늘어 4170만 장, LP는 25% 줄어 3790만 장, 카세트는 3% 늘어 8300만 장이었다. 금액으로는 CD가 2억 3070만 파운드로 카세트의 2억 5190만 파운드를 바짝 쫓고 있었다.[^24] 이 증감률을 거꾸로 계산하면 1988년의 출하량은 CD 약 2920만 장, LP 약 5050만 장, 카세트 약 8060만 장이 된다(그림 3).[^24] 발매 시점의 시장은 여전히 LP가 CD보다 많았고 이듬해에 뒤집혔다. 『올랜도 센티널』은 앨범의 소리가 작아지는 대목이 LP에서는 바늘 소음 밑으로 가라앉는 일이 많고 CD로는 훨씬 낫게 들릴 것이라고 적었다.[^25] 큰 소리와 작은 소리의 차이가 큰 앨범이 새 포맷에 더 잘 맞았다는 말이다. 이 음반이 발매 몇 해 뒤 CD로 다시 소비되었을 때의 청취 환경은 발매 당시와 달랐을 것이다.
+
+<figure class="chart" id="fig3">
+<figcaption><b>그림 3</b> 영국의 음반 출하량, 1988년(역산)과 1989년, 포맷별 백만 장</figcaption>
+<svg viewBox="0 0 640 250" role="img" aria-label="영국 음반 출하량, 1988년(역산)과 1989년, 포맷별 백만 장" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="soeh2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#fff"/><rect width="2" height="5" fill="#000"/></pattern></defs>
+<text x="100.0" y="44.0" font-size="12" text-anchor="end" fill="#000" font-weight="700">CD</text>
+<rect x="110" y="30" width="146.0" height="16" fill="url(#soeh2)" stroke="#000" stroke-width=".8"/>
+<text x="262.0" y="42.0" font-size="11" text-anchor="start" fill="#000">29.2</text>
+<rect x="110" y="50" width="208.5" height="16" fill="#FF3D00"/>
+<text x="324.5" y="62.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">41.7 (+43%)</text>
+<text x="100.0" y="102.0" font-size="12" text-anchor="end" fill="#000" font-weight="700">LP(바이닐)</text>
+<rect x="110" y="88" width="252.5" height="16" fill="url(#soeh2)" stroke="#000" stroke-width=".8"/>
+<text x="368.5" y="100.0" font-size="11" text-anchor="start" fill="#000">50.5</text>
+<rect x="110" y="108" width="189.5" height="16" fill="#000"/>
+<text x="305.5" y="120.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">37.9 (−25%)</text>
+<text x="100.0" y="160.0" font-size="12" text-anchor="end" fill="#000" font-weight="700">카세트</text>
+<rect x="110" y="146" width="403.0" height="16" fill="url(#soeh2)" stroke="#000" stroke-width=".8"/>
+<text x="519.0" y="158.0" font-size="11" text-anchor="start" fill="#000">80.6</text>
+<rect x="110" y="166" width="415.0" height="16" fill="#000"/>
+<text x="531.0" y="178.0" font-size="11" text-anchor="start" fill="#000" font-weight="700">83.0 (+3%)</text>
+<rect x="110" y="216" width="14" height="10" fill="url(#soeh2)" stroke="#000" stroke-width=".8"/>
+<text x="130.0" y="225.0" font-size="10" text-anchor="start" fill="#000">1988년(증감률에서 역산)</text>
+<rect x="290" y="216" width="14" height="10" fill="#000"/>
+<text x="310.0" y="225.0" font-size="10" text-anchor="start" fill="#000">1989년 출하량</text>
+</svg>
+<p class="src">자료: Hugh Fielder, 『Music & Media』 1990.3.3. 1989년 출하량과 전년 대비 증감률(CD +43%, LP −25%, 카세트 +3%)에서 1988년 수치는 증감률에서 거꾸로 계산한 값이다.</p>
+</figure>
+
+판매 결과는 앞서 본 대로다. 앨범은 영국 19위에 다섯 주 머물렀고 실버 인증을 받았다. 음반사가 판매에서 만족했는지는 알 수 없고, 영국 음악 매체 『파 아웃』은 이 앨범이 겨우 손익을 맞춘 정도라고 적었으나 근거를 밝히지 않았다.[^11] 그러나 음반이 시장에서 얻은 것과 평단에서 얻은 것은 다른 이야기이다. 평단은 이 앨범을 어떻게 읽었을까?
+
+## 1988년의 평은 어땠을까?
+
+> [질문] 앨범이 나온 직후의 평은 앨범을 어떻게 받아들였고, 발견되었다는 이야기와 얼마나 맞을까?
+
+'발매 때는 외면받았다가 뒤늦게 재평가되었다'는 이야기는 흔히 반복되지만, 당대 평을 확인하면 이 이야기를 그대로 받아들이기 어렵다. 〈Spirit of Eden〉이 나온 1988년 9월과 10월에 영국 매체는 대체로 호의적이었다(그림 4). 『레코드 미러』는 이 앨범이 "무엇을 팔아야 하는가라는 좁은 생각에 얽매이지 않는" 작품이라고 적고, 모차르트 음반을 평할 수 없듯 이 음반도 직접 들어 보고 판단하라고 권했다.[^14] 『사운즈』는 별 다섯 개 가운데 네 개 반을 주며 "예사롭지 않게 아름답다"고 평했다.[^26] 『Q』의 마크 쿠퍼(Mark Cooper)는 별 네 개를 주고 "히트 싱글은 없지만 용감한 음반"이라고 썼다.[^27] 『올랜도 센티널』도 별 네 개를 주었으나 가사가 모호하고 음악이 너무 조용해 주의하지 않으면 영향을 놓칠 수 있다고 했다.[^25]
+
+<figure class="chart" id="fig4">
+<figcaption><b>그림 4</b> 〈Spirit of Eden〉의 평점, 만점을 100으로 환산, 1988~2019</figcaption>
+<svg viewBox="0 0 640 340" role="img" aria-label="〈Spirit of Eden〉 평점 변화, 만점을 100으로 환산, 1988~2019" style="width:100%;height:auto;display:block;font-family:inherit" xmlns="http://www.w3.org/2000/svg">
+<line x1="70" y1="262.0" x2="620" y2="262.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="266.0" font-size="11" text-anchor="end" fill="#000">0</text>
+<line x1="70" y1="206.5" x2="620" y2="206.5" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="210.5" font-size="11" text-anchor="end" fill="#000">25</text>
+<line x1="70" y1="151.0" x2="620" y2="151.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="155.0" font-size="11" text-anchor="end" fill="#000">50</text>
+<line x1="70" y1="95.5" x2="620" y2="95.5" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="99.5" font-size="11" text-anchor="end" fill="#000">75</text>
+<line x1="70" y1="40.0" x2="620" y2="40.0" stroke="#000" stroke-opacity=".15"/>
+<text x="62.0" y="44.0" font-size="11" text-anchor="end" fill="#000">100</text>
+<text x="70.0" y="22.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">발매 직후, 1988년 9~10월</text>
+<text x="380.0" y="22.0" font-size="12" text-anchor="start" fill="#000" font-weight="700">이후 재평가</text>
+<line x1="355" y1="30" x2="355" y2="300" stroke="#000" stroke-opacity=".4"/>
+<line x1="108.0" y1="84.4" x2="108.0" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="108.0" cy="84.4" r="7" fill="#FF3D00"/>
+<text x="108.0" y="72.4" font-size="10" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">4/5</text>
+<text x="108.0" y="277.0" font-size="11" text-anchor="middle" fill="#000">레코드 미러</text>
+<text x="108.0" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">9.17</text>
+<line x1="170.0" y1="106.6" x2="170.0" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="170.0" cy="106.6" r="7" fill="#FF3D00"/>
+<text x="170.0" y="94.6" font-size="10" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">7/10</text>
+<text x="170.0" y="277.0" font-size="11" text-anchor="middle" fill="#000">NME</text>
+<text x="170.0" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">9.24</text>
+<line x1="232.0" y1="62.2" x2="232.0" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="232.0" cy="62.2" r="7" fill="#FF3D00"/>
+<text x="232.0" y="50.2" font-size="10" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">4.5/5</text>
+<text x="232.0" y="277.0" font-size="11" text-anchor="middle" fill="#000">사운즈</text>
+<text x="232.0" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">9.24</text>
+<line x1="294.0" y1="84.4" x2="294.0" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="294.0" cy="84.4" r="7" fill="#FF3D00"/>
+<text x="294.0" y="72.4" font-size="10" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">4/5</text>
+<text x="294.0" y="277.0" font-size="11" text-anchor="middle" fill="#000">Q</text>
+<text x="294.0" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">10월</text>
+<line x1="408.1" y1="217.6" x2="408.1" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="408.1" cy="217.6" r="7" fill="#000"/>
+<line x1="552.1" y1="40.0" x2="552.1" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="552.1" cy="40.0" r="7" fill="#FF3D00"/>
+<line x1="552.7" y1="40.0" x2="552.7" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="552.7" cy="40.0" r="7" fill="#FF3D00"/>
+<line x1="599.2" y1="40.0" x2="599.2" y2="262.0" stroke="#000" stroke-opacity=".3"/>
+<circle cx="599.2" cy="40.0" r="7" fill="#FF3D00"/>
+<text x="408.1" y="205.6" font-size="10" text-anchor="middle" fill="#000" stroke="#fff" stroke-width="3" paint-order="stroke">1/5</text>
+<text x="408.1" y="277.0" font-size="11" text-anchor="middle" fill="#000">롤링스톤</text>
+<text x="408.1" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">앨범 가이드</text>
+<text x="408.1" y="302.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">1992</text>
+<text x="552.3" y="277.0" font-size="11" text-anchor="middle" fill="#000">모조·언컷</text>
+<text x="552.3" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">5/5 · 10/10</text>
+<text x="552.3" y="302.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">2012</text>
+<text x="603.2" y="277.0" font-size="11" text-anchor="middle" fill="#000">피치포크</text>
+<text x="603.2" y="290.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">10/10</text>
+<text x="603.2" y="302.0" font-size="10" text-anchor="middle" fill="#000" fill-opacity=".75">2019</text>
+<text x="10.0" y="328.0" font-size="11" text-anchor="start" fill="#000">낮은 점수는 1992년의 한 곳이고, 발매 직후의 점수는 70에서 90 사이였다.</text>
+</svg>
+<p class="src">자료: 1988년 평은 스노 인 베를린(snowinberlin.com)에 전재된 원문, 1992년 이후는 위키백과 〈Spirit of Eden〉 평점 표. 『사운즈』는 전재문에 별 네 개 반으로 적혀 있고 위키백과는 4/5로 적는다. 전재문을 따랐다.</p>
+</figure>
+
+가장 눈에 띄는 평은 『NME』의 것이다. 시몬 윌리엄스(Simon Williams)는 서두에서 "맙소사, 예술이다. 여섯 곡의 정처 없는 곡"이라고 쓰고 이 음반이 개념주의가 낳은 "비참한 배설물"일 수밖에 없다는 뜻의 점수 "5점 만점에 0점"을 매겼다가, 곧바로 이것이 너무 쉬운 조롱이라고 인정하며 10점 만점 7점으로 끝맺었다. 마지막 문장은 이 음반이 "상위 40위에 집착하는 A&R 담당자의 가장 큰 적"이며 "그것으로 충분하다"는 것이었다.[^17] 이 평은 앨범을 좋다고도 나쁘다고도 말하기 전에 이것이 '예술'이라는 점을 문제 삼는다. 인디 주간지가 록의 정통성을 거리의 직접성에서 찾던 입장과, 록을 예술로 보는 입장이 한 평 안에서 충돌하고 있다.
+
+이 충돌은 키틀리(Keir Keightley)가 록의 진정성 이데올로기를 두 갈래로 나눈 설명과 닿아 있다. 키틀리는 록이 진정성을 주장할 때 개인의 정직한 표현을 앞세우는 낭만주의의 흐름과 음악을 실험과 진보로 보는 모더니즘의 흐름이 함께 작용한다고 보았다.[^28] 홀리스는 『오르』에서 이 앨범이 펑크와 같은 태도에서 나왔다고 말했다. 펑크는 기술보다 열정이 먼저라는 태도라는 것이다.[^8] 『Q』에서는 이 음악이 모던한 맥락에서만 급진적이고 20년 전이었다면 음반사가 눈 하나 깜짝하지 않았을 것이라고 말했다.[^9] 이 발언은 낭만주의의 진정성, 곧 과거의 음악이 지닌 자유로움에서 근거를 찾는다.
+
+당대 평자들이 기댄 참조점도 과거에 있었다. 『Q』는 밴 모리슨(Van Morrison)의 〈Astral Weeks〉와 닐 영(Neil Young)의 〈On the Beach〉를 떠올렸고, 『사운즈』는 이노와 사티에서 메리 체인과 AR 케인까지, 『더 타임스』는 핑크 플로이드가 되지 못한 "머리로 듣는(head)" 음반이라 했다.[^27][^26][^18] 『NME』의 평자는 마이크 올드필드를 불러냈다.[^17] 평은 이 앨범을 1970년대 초 록의 전통에 이어지는 음반으로 읽었다. 와즈워스도 이 음반을 1972년의 앨범이라고 해도 이상하지 않다는 『Q』의 평에 반대하지 않았다.[^9] **'시대를 앞서 간 음반'이라는 이름은 이후에 붙은 것이며 발매 당시의 평에서는 보이지 않는다.** 시장에서 팔리지 않은 이유는 싱글과 공연 없이 성인 청취자에게 도달할 경로가 좁았던 데서 찾는 편이 증거에 더 맞는다.
+
+<figure class="video" id="vid3"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/1EbnS4KqeAo" title="Talk Talk - Eden (Official Lyric Video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>영상 3</b> 토크 토크, 〈Eden〉 공식 가사 영상. 앨범의 두 번째 곡으로 첫 면에서 〈The Rainbow〉에 이어진다. 'Talk Talk band' 채널. <span class="vurl">https://www.youtube.com/watch?v=1EbnS4KqeAo</span></figcaption></figure>
+
+낮은 점수도 있었다. 1992년 『롤링스톤 앨범 가이드』는 J. D. 콘시딘(J. D. Considine)의 이름으로 별 하나를 주었다고 위키백과가 정리한다.[^1] 이 평은 평판의 방향이 한 방향으로만 움직인 것이 아님을 알려 준다. 1988년의 호평과 1992년의 혹평이 공존했고, 그 뒤 평판이 한쪽으로 모인 데에는 평 외의 요인이 작용했다.
+
+## 명반이 되는 과정
+
+> [질문] 평은 갈렸는데 어떻게 하나의 정설이 만들어졌을까?
+
+1990년대 이후 이 앨범을 둘러싼 평판의 계기를 순서대로 놓으면 비평의 글만으로는 설명되지 않는 요소가 보인다(표 1).
+
+<p class="tcap" id="tab1"><b>표 1</b> 〈Spirit of Eden〉 평판의 계기, 1990~2026</p>
+
+| 연도 | 계기 | 출처 |
+|---|---|---|
+| 1990 | EMI의 모음집 〈Natural History〉, 영국 3위·골드 | 위키백과 디스코그래피 |
+| 1991 | 〈History Revisited〉 리믹스 모음집, 밴드가 소송해 승소 | 『더 퀴이터스』 |
+| 1994 | 시몬 레이놀즈가 바크 사이코시스 〈Hex〉 평과 『더 와이어』 글에서 '포스트록'을 사용 | 위키백과 Simon Reynolds, Fellone 2020 |
+| 1997 | 필 브라운과 데니스 블랙햄의 디지털 리마스터 | 위키백과 |
+| 2000 | 콜린 라킨 『역대 앨범 1000』 419위 | 위키백과 |
+| 2006 | 『Q』 '80년대 앨범 40' 31위 | 위키백과 |
+| 2012 | 재발매, 『모조』 별 5개·『언컷』 10점 | 위키백과 |
+| 2013 | NME '역대 앨범 500' 95위 | 위키백과 |
+| 2019 | 피치포크 10점(1월), 마크 홀리스 부고(2월) | 위키백과, 『스테레오검』 |
+| 2021 | 제작 과정을 다룬 다큐멘터리 영국 상영 | 유디스커버 |
+| 2026 | 하프 스피드 마스터링 바이닐 재발매(1월 23일 예고) | 컨시퀀스 |
+
+이 표에서 먼저 보이는 것은 EMI가 〈Natural History〉로 밴드의 히트곡을 다시 팔았다는 점이다. 밴드가 EMI를 떠난 뒤에도 음반사는 이 앨범과 앞선 앨범을 포함한 카탈로그\*에서 수익을 냈다. 이는 부르디외가 제한 생산의 이익이 시간이 지난 뒤에 돌아온다고 한 설명과 부합한다.[^4] 장기적으로 보면 〈Spirit of Eden〉에 들어간 돈은 밴드의 이름값이 쌓이는 데 쓰였고, 그 이름값은 음반사가 모음집과 재발매로 거두어들일 수 있었다.
+
+[\*] 카탈로그: 음반사가 보유한 과거 발매 음원 전체를 가리키는 말이다. 신곡과 구분해 발매 후 일정 기간(미국 시장 통계에서는 18개월)이 지난 음악을 가리키기도 한다.[^29]
+
+둘째는 장르 이름의 등장이다. 시몬 레이놀즈(Simon Reynolds)는 1994년 『모조』의 바크 사이코시스(Bark Psychosis) 〈Hex〉 평에서 '포스트록'이라는 말을 쓰고, 그해 5월 『더 와이어』 123호의 「록 마약을 흔들며(Shaking the Rock Narcotic)」에서 이를 록 악기를 록과 다른 목적으로 쓰고 녹음 스튜디오를 악기처럼 쓰는 음악으로 정의했다.[^30][^31] 젠 레나(Jennifer Lena)와 피터슨은 미국 음악 장르 60개를 분석해 장르가 전위적 장르, 장면 기반 장르, 산업 기반 장르, 전통주의 장르로 나뉘고, 약 3분의 2가 전위적 장르에서 출발한다고 보았다.[^32] 포스트록은 비평가가 이름을 붙이고 장면이 따라온 경우로, 이름이 생기고 나서야 앞선 음악이 선조로 불려 나올 수 있었다. 소비자와 매체는 홀리스의 이 앨범을 그 선조로 꼽았다. 위키백과는 이 앨범이 포스트록에 영향을 주었다는 서술을 여러 필자의 글로 뒷받침하고, 컨시퀀스는 시규어 로스, 모과이, 로, 다브스, 후기 라디오헤드가 영향을 받았다고 적는다. 이는 매체의 서술이며 영향 관계가 체계적으로 검증된 것은 아니다.[^1][^3] 본지 2호의 한국 포스트록 글이 살핀 연재에서도 푸른새벽이 비교의 대상 가운데 하나로 이 밴드와 나란히 놓였다.
+
+<figure class="video" id="vid4"><div class="vbox"><iframe src="https://www.youtube-nocookie.com/embed/8hJwVIQsAWU" title="Talk Talk - Wealth (Official Lyric Video)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption><b>영상 4</b> 토크 토크, 〈Wealth〉 공식 가사 영상. 앨범의 마지막 곡이다. 'Talk Talk band' 채널. <span class="vurl">https://www.youtube.com/watch?v=8hJwVIQsAWU</span></figcaption></figure>
+
+셋째는 소급적 성별(聖別)\*이다. 보 슈무츠(Vaughn Schmutz)는 『롤링스톤』이 뽑은 앨범 목록을 대상으로 대중적, 전문적, 비평적 수용이 앨범이 나중에 성별되는 데 어떻게 작용하는지 살폈다.[^33] 평의 점수가 발매 직후에 이후의 목록, 재발매, 부고, 다큐멘터리가 쌓일 때마다 다시 정해진다. 표 1에서 2000년 이후 항목은 대부분 목록과 재발매와 매체 기사이다. 평판이 해마다 한 겹씩 쌓였고 그 겹을 만든 것은 이전 평판을 인용하는 일이었다.
+
+[\*] 성별(聖別): 어떤 작품이나 인물을 평범한 것에서 떼어 신성한 것으로 만드는 일을 가리키는 사회학 용어이다. 소급적 성별은 작품이 나온 한참 뒤에 이루어지는 경우이다.[^33]
+
+마지막은 작가의 부재이다. 홀리스는 이 앨범 이후 밴드를 해체하고 1998년 솔로 앨범을 냈으며 이후 거의 음악계를 떠났다. 그는 투어를 다니면서 좋은 아버지가 될 수는 없다고 했다고 전해진다.[^34] 2019년 2월 부고가 전해졌고,[^35] 언론은 그를 '마지못해 팝 스타가 되어 록을 다시 정의한 사람'으로 소개했다. 『가디언』의 부고 제목이 그랬다고 위키백과의 출처 목록은 적는다.[^36] 인터뷰를 하지 않는 작가는 해석에 반론하지 않으므로, 앨범과 그의 침묵은 평자들이 이야기를 짜는 재료가 된다. 부르디외는 작품의 가치가 생산자 한 사람에게서 나오지 않고 비평가, 편집자, 기관 같은 장 전체가 만드는 믿음에서 나온다고 보았다.[^5] 홀리스의 퇴장은 이 믿음에 개입할 수 있는 창작자 쪽의 목소리를 없애는 결과를 낳았다.
+
+## 자율성의 값은 누가 치렀을까?
+
+> [질문] 〈Spirit of Eden〉이 누린 자율성은 누구의 돈과 노동 위에서 만들어졌을까?
+
+앞의 장들에서 확인한 사실을 부르디외의 틀에 놓으면 이 앨범의 자율성에는 세 갈래의 비용이 얽혀 있다. 하나는 밴드가 앞선 앨범으로 벌어 둔 경제자본이고, 다음은 EMI가 대중적인 가수의 수익으로 위험한 앨범을 떠받친 조직 구조이며, 마지막은 프리즈그린과 브라운, 그리고 열일곱 명의 연주자가 들인 시간과 기술이다. 평단의 말에서 이 셋은 따로 불리지 않고 '홀리스의 타협 없는 태도'라는 하나의 이야기로 묶여 전해졌다.
+
+이 묶음은 부르디외의 이론이 가진 약점과도 맞닿아 있다. 데이비드 헤스몬달프(David Hesmondhalgh)는 2006년 논문에서 부르디외의 장 이론이 대규모 상업 매체를 분석하는 데 한계가 있다고 보았다. 부르디외가 대규모 상업 생산에는 단편적으로만 관심을 두었고, 생산이 소비와 이어지는 방식은 거의 다루지 않았다는 것이다.[^37] 토크 토크의 경우 이 한계가 선명하게 드러난다. 부르디외의 도식에서 대규모 생산과 제한 생산은 장의 양쪽 끝에 놓인 별개의 극이지만, 〈Spirit of Eden〉에서는 두 극이 한 회사 안에 있었다. 팝 차트에 싱글을 올리는 일과 팔리지 않을 앨범을 지키는 일을 같은 음반사가 맡았고, 앞의 수익이 뒤의 위험을 받쳤다. 헤스몬달프가 1999년에 영국 인디 음악을 두고 제도의 정치와 미학을 함께 다룬 것도 같은 문제의식에서 읽을 수 있다.[^38] 미학의 선택은 대개 제도의 관계 위에서 이루어지기 때문이다.
+
+베커의 개념으로는 비용이 누구에게 돌아갔는지를 더 구체적으로 물을 수 있다. 베커는 관습에서 벗어나는 예술가가 지원 인력의 협력을 얻기 어려워지고 청중도 잃을 수 있다고 보았다.[^6] 토크 토크가 치른 몫은 판매에서 드러난다. 영국 차트에서 〈The Colour of Spring〉은 8위, 〈Spirit of Eden〉은 19위였고, 이 밴드의 이름을 알린 싱글 중심의 청중 일부는 이 앨범에 닿지 못했을 가능성이 크다(그림 1). 반면 프리즈그린과 브라운 같은 지원 인력이 어떤 대가를 받았는지는 공개된 자료에 없다. 이들의 노동은 앨범의 소리를 이루었으나 앨범의 이야기에서는 홀리스의 이름 뒤로 물러나 있다.
+
+고윤화(2025)는 부르디외의 장 이론과 베커의 예술 세계 개념을 함께 써서 한국의 K-pop과 인디 음악 장면의 관계를 분석했다. 이 연구는 K-pop의 이면에서 창작 노동과 실험, 대안적 가치를 유지하는 인디 장면을 '보이지 않는 기반'으로 보고, 두 영역을 서로 맞서지 않고 함께 변해 온 관계로 해석한다.[^39] 〈Spirit of Eden〉에 이 틀을 옮기면 한 가지 대응이 나타난다. 음반사의 대중적인 수익이 실험 앨범을 받쳤다면, 이 앨범이 쌓은 상징자본은 이후 음반사의 이름값과 모음집, 재발매의 밑천이 되었다. 두 영역이 서로를 먹여 살리는 구조는 한국의 사례나 1980년대 영국의 사례나 닮았다. 다만 영국의 사례에서 그 순환을 짠 것은 한 장의 계약서였고, 순환을 끊은 것도 그 계약서의 날짜 계산이었다.
+
+홀리스의 홍보 거부는 이 구조 속에서 읽어야 한다. 텔레비전에 나가지 않고 공연도 하지 않으며 인터뷰의 말을 아끼는 태도는 진정성의 표지로 작동했다. 키틀리가 정리한 두 갈래, 곧 개인의 정직한 표현을 앞세우는 낭만주의와 실험과 진보를 앞세우는 모더니즘 가운데 어느 쪽에서도 이 태도는 가치로 읽힌다.[^28] 그러나 이 태도를 가능하게 한 것은 홀리스 개인의 결단만이 아니었다. 와즈워스는 어린이 프로그램에서 오물을 뒤집어쓰는 일을 걱정했고, 그 걱정은 음반사가 홍보 일정을 짤 때 아티스트의 이미지를 보호하는 쪽으로 판단했음을 보여 준다.[^9] 거부는 홀리스가 했지만, 그 거부가 상징자본으로 쌓이도록 도운 것은 음반사의 홍보 판단이었다. 송화숙이 말한 대로 진정성이 매체화 방식의 변화 속에서 만들어지는 상징적 가치라면,[^19] 이 경우 그 가치는 작가와 음반사, 평자가 각자 다른 역할을 맡아 만들어 낸 합작품이다.
+
+이런 구조가 1988년에만 있던 일인지는 오늘의 시장을 보아야 알 수 있다.
+
+## 카탈로그가 된 앨범
+
+> [질문] 지금의 음악 시장에서 발매 38년이 지난 앨범은 어디에서 값을 얻을까?
+
+2026년 2월 『뮤직 비즈니스 월드와이드』는 시장조사회사 루미네이트(Luminate)의 자료를 분석해, 2025년 미국 온디맨드 오디오 스트리밍의 75% 넘게가 카탈로그, 곧 발매 18개월이 지난 음악이었다고 전했다. 이 비중이 75%를 넘은 것은 처음이라고 한다.[^29] 이어서 2026년 3월에는 국제음반산업협회(IFPI)의 2026년 세계 음악 보고서가 보도되었다. 이에 따르면 2025년 세계 음반 산업의 수익은 317억 달러로 6.4% 늘었고, 스트리밍이 69.6%를 차지했으며, 유료 구독 서비스 이용자는 8억 3700만 명이었다. 실물 음반은 8.0% 늘어 53억 달러였고 바이닐은 13.7% 늘어 19년 연속 성장했다(표 2).[^40]
+
+<p class="tcap" id="tab2"><b>표 2</b> 2025년 음악 시장 지표와 〈Spirit of Eden〉의 재발매·기록 계기</p>
+
+| 구분 | 내용 | 출처 |
+|---|---|---|
+| 카탈로그 비중 | 미국 온디맨드 오디오 스트림의 75% 넘게(발매 18개월 경과 음악) | 뮤직 비즈니스 월드와이드, 2026.2.9 |
+| 세계 음반 산업 수익 | 317억 달러, 전년 대비 6.4% 증가 | 뮤직 비즈니스 월드와이드, 2026.3.18 |
+| 스트리밍 비중 | 69.6%, 유료 구독 이용자 8억 3700만 명 | 뮤직 비즈니스 월드와이드, 2026.3.18 |
+| 실물 음반 | 8.0% 증가한 53억 달러, 바이닐 13.7% 증가(19년 연속) | 뮤직 비즈니스 월드와이드, 2026.3.18 |
+| 〈Spirit of Eden〉 재발매 | 하프 스피드 마스터링 바이닐, 2026년 초 발매(1월 23일 예고) | 컨시퀀스, 2025.11.13 |
+| 기록 영화 | 〈In a Silent Way〉, 2021년 10월 31일 런던 상영 | 유디스커버, 2021.10.27 |
+
+앞에서 본 〈Natural History〉가 EMI에게 카탈로그의 수익을 보여 준 첫 사례였다면, 이 지표는 그 구조가 시장 전체로 퍼진 모습이다. 신곡보다 오래된 곡이 더 많이 들리는 시장에서 음반사가 가진 자산의 값은 어느 해에 몇 장을 팔았는지보다 얼마나 오래 다시 불려 나오는지에 달려 있다. 발매 당시 영국 19위에 그친 앨범은 2026년의 기준에서 '오래 쓸 수 있는 카탈로그'로 다시 계산되고, 신보로서의 판매 부진은 계산에서 비중을 잃는다. 슈무츠가 소급적 성별이라 부른 과정은 평판의 문제인 동시에 이런 회계의 문제이기도 하다.[^33]
+
+같은 틀에서 재발매와 기록 영화도 읽을 수 있다. 컨시퀀스는 2026년 1월 23일로 예고한 하프 스피드 마스터링 바이닐이 맷 콜턴(Matt Colton)의 커팅으로 만들어지고 리 해리스(Lee Harris)와 찰리 홀리스(Charlie Hollis)가 감수한다고 전했다.[^3] 유디스커버는 2021년 10월 31일 런던에서 상영된 기록 영화 〈In a Silent Way〉를 소개했다.[^41] 감독은 그웨나엘 브레스(Gwenaël Breës)이다. 이런 계기는 앨범의 이야기를 새 매체에 옮겨 담는 일이다. 바이닐의 증가세와 이 재발매가 같은 해에 놓인 것은 우연으로 보기 어려우나, 한 재발매가 바이닐 시장의 흐름에서 얼마나 큰 몫을 차지하는지는 알려진 수치가 없다.
+
+수익이 어느 쪽으로 흐르는지도 따져 보아야 한다. 영국 지식재산청이 2023년에 낸 보고서는 음반의 저작권 보호 기간이 70년이라는 점과, 아티스트가 권리를 되찾거나 계약을 조정하는 제도를 둘러싼 논의를 정리했다.[^13] 보호 기간이 길수록 카탈로그의 값이 오르는 동안 권리를 쥔 쪽이 가져가는 몫도 커진다. 〈Spirit of Eden〉이 명반이 될수록 1981년의 계약이 만든 구조는 더 오래 값을 낳는다. 그렇다면 그 구조는 오늘 어떻게 바뀌었을까?
+
+## 옵션 조항과 홍보 노동은 달라졌을까?
+
+> [질문] 1981년의 계약 구조와 1988년의 홍보 압박은 지금 어떤 모습으로 이어지고 있을까?
+
+2023년 영국 지식재산청의 보고서에 따르면 주요 음반사는 한때 옵션을 다섯 번 이상 두었으나 지금은 세 번쯤 두는 것이 흔하다.[^13] 토크 토크의 계약이 기간 다섯 개짜리였으니 이 변화는 계약서 쪽의 부담이 줄었음을 알려 준다. 그러나 옵션이 줄어든 것과 옵션 조항이 사라진 것은 다르다. 음반사만 연장 여부를 정하는 구조는 여전히 계약에 들어 있다.
+
+그 제도적 논의는 진척이 더디다. 알리네 이라미나(Aline Iramina)는 2024년 클루버 저작권 블로그에서, 영국 하원 문화·미디어·스포츠 위원회가 2022년 보고서에서 낸 권고에도 정부가 법 개정보다 업계 자율의 조치를 선호했고, 케빈 브레넌(Kevin Brennan) 의원의 법안은 의회에서 진전하지 못했으며, Beggars Group과 소니 같은 곳이 자발적인 조치를 내놓았다고 정리했다.[^42] 1989년 항소법원이 계약의 한 문구를 객관적 기준으로 읽어 밴드의 손을 들어 주었다면, 지금의 논의는 계약을 조정하는 권리를 법으로 둘지를 두고 입법에 이르지 못했다. 법이 작동하는 층위가 판결에서 입법으로 옮겨 갔으나, 아티스트가 협상에서 기댈 수 있는 것은 여전히 개별 계약과 개별 음반사의 선의이다.
+
+홍보 노동의 모습은 더 크게 달라졌다. 1988년 토크 토크가 받은 요구는 방송용 싱글과 뮤직비디오였다. 홀리스는 이를 마지못해 받아들이고 나중에 후회한다고 말했다.[^9] 2022년 5월 『더 페이더』는 미국 가수 홀지(Halsey)가 소속 음반사 캐피톨(Capitol)에서 신곡을 내려면 틱톡에서 화제가 된 순간을 '꾸며 내야' 한다는 요구를 받았다고 밝힌 일을 전했다.[^43] 두 요구는 형식이 다르다. 1988년의 홍보는 음반을 방송에 맞는 길이로 줄이는 일이었고, 2022년의 홍보는 아티스트가 직접 콘텐츠가 되는 일이다. 앞의 것은 음반사의 매개자가 관문 담당자를 설득하는 방식이었고, 뒤의 것은 아티스트가 관문 담당자 역할을 하는 알고리즘을 직접 설득하는 방식이다. 허쉬의 설명에서 불확실성을 줄이던 매개자의 직무가 아티스트에게 넘어간 것이다.[^22]
+
+이 차이는 홀리스가 누린 거부의 조건을 다시 보게 한다. 그는 거부할 수 있었고, 거부해도 음반사가 이미지를 지켜 주었으며, 거부의 대가를 이전 앨범들의 성공으로 치를 수 있었다. 오늘의 신인에게는 이 세 조건이 모두 없다. 거부의 대가를 치를 경제자본이 없고, 음반사가 이미지를 지켜 줄 이유도 줄었으며, 노출이 곧 데이터가 되는 시장에서는 거부가 곧 비가시성이 된다. **〈Spirit of Eden〉 같은 앨범이 다시 나오기 어렵다면, 그 앨범을 가능하게 한 비용 구조가 사라졌다는 점이 하나의 이유가 된다.** 이는 앞의 자료에서 끌어낸 해석이고 인과가 증명된 것은 아니므로, 해석이 닿는 범위는 다음 장에서 밝힌다.
+
+## 연구 설계의 한계
+
+> [질문] 이 글의 해석은 어디까지 믿을 수 있을까?
+
+이 글은 한 장의 앨범을 다룬 사례 연구이다. 1980년대 영국 음반사와 밴드의 관계를 일반화하려면 같은 시기 다른 밴드의 계약과 제작 환경을 함께 비교해야 하나, 여기서는 그 비교를 하지 않았다. 부르디외와 베커, 피터슨의 이론은 프랑스 문학과 미국의 음악 산업을 바탕으로 만들어졌으므로 영국 음반사의 사례에 그대로 들어맞는지는 따져 볼 문제이다.
+
+판매 근거는 영국 차트 순위와 영국 음반산업협회의 인증이 전부이다. 음반사가 몇 장을 팔았고 이 앨범이 손익을 맞추었는지, 1981년 계약의 인세율과 재발매 수익의 배분이 어떠한지는 공개된 수치가 없다. 제작 기간은 열 달, 열네 달, 2년 가까이, 한 해로 자료마다 다르며, 어느 쪽이 정확한지 가릴 근거가 없어 병기했다. 판결문의 인용은 팬이 운영하는 사이트에 전재된 본문에 근거하며 공식 판례집과의 대조를 거치지 않았다. 판결문은 음반의 이름을 적지 않았으나 날짜가 〈Spirit of Eden〉의 인도 시기와 일치하므로 이 앨범에 관한 판결로 읽었다.
+
+평점은 매체마다 척도가 달라 만점을 100으로 환산했으므로 정밀한 비교가 아니다. 『사운즈』의 점수처럼 전재문과 위키백과의 표기가 다른 경우에는 전재문을 따랐다. 소리에 관한 서술은 당대 평자와 연주자, 제작자의 말을 옮긴 것이며 음향 분석에 근거하지 않는다. 홀리스의 발언은 모두 홍보 시기의 인터뷰에서 나온 것이어서, 인터뷰라는 형식이 발언을 얼마나 걸러 냈는지 알 수 없다. 영향 관계는 매체의 서술을 따랐으며 체계적으로 검증되지 않았다. 마지막으로 이론 틀의 선택은 필자의 판단이며, 다른 틀, 예컨대 기술사나 음향 연구의 틀로 보면 다른 사실이 앞에 놓일 수 있다.
+
+## 결론
+
+> [질문] 안 팔린 음반이 명반이 된 이야기에서 무엇을 다시 읽어야 할까?
+
+〈Spirit of Eden〉은 발매 당시 외면받다가 뒤늦게 발견되었다는 이야기와 다르게 움직였다. 영국 차트 19위의 판매는 앞선 앨범보다 낮았으나 당대 영국 매체의 평은 대체로 호의적이었고, 평자들은 이 앨범을 1970년대 초 록의 전통에 이어 읽었다. 시장에서 청취자에게 닿지 못한 까닭은 싱글과 공연 없이 성인 청취자에게 가는 길이 좁았던 데서 찾는 편이 근거에 맞는다.
+
+이 앨범이 만들어진 조건은 세 겹이었다. 첫째로 팝 앨범들이 벌어 둔 자본과 음반사 안의 교차 보조가 있었고, 둘째로 다섯 기간짜리 옵션 계약과 '만족스러운 완성'이라는 문구가 있었으며, 셋째로 프리즈그린과 브라운, 열일곱 명의 연주자가 디지털 편집과 긴 시간으로 즉흥의 순간을 짜 넣었다. 법원은 앨범의 가치를 가리지 않고 날짜만 계산했고, 그 계산이 밴드를 옵션에서 풀어 주었다.
+
+평판은 그 뒤에 쌓였다. 모음집과 목록, 포스트록이라는 이름, 재발매와 기록 영화, 그리고 작가의 퇴장이 겹치면서 하나의 정설이 되었다. 이 과정은 음반의 소리를 새로 판정한 결과만으로 설명되지 않으며, 음반사가 오래된 카탈로그에서 값을 얻는 시장 구조와 맞물려 있다. 오늘의 옵션 조항은 다섯 번에서 세 번쯤으로 줄었고 계약 조정 논의는 입법에 이르지 못했으며, 홍보 노동은 아티스트가 직접 맡는 쪽으로 옮겨 갔다. 어떤 앨범이 명반이라 불릴 때 그 앨범이 누구의 돈으로 만들어졌고 누가 값을 거두었는지, 어떤 평이 그 이름을 만들었는지를 함께 묻는 것이 이 글이 제안하는 읽기이다.
+
+## 참고문헌
+
+1. 「Spirit of Eden」(영어). Wikipedia. https://en.wikipedia.org/wiki/Spirit_of_Eden
+2. 「Talk Talk discography」(영어). Wikipedia. https://en.wikipedia.org/wiki/Talk_Talk_discography
+3. Scott Sterling. 「Talk Talk's Spirit of Eden Receives New Vinyl Reissue」(영어). Consequence. 2025.11.13. https://concerts.consequence.net/articles/talk-talk-spirit-of-eden-half-speed-remaster
+4. Bourdieu, P. 1983. 「The field of cultural production, or: The economic world reversed」(영어). Poetics 12(4–5): 311–356. doi:10.1016/0304-422X(83)90012-8
+5. Bourdieu, P. 1993. The Field of Cultural Production: Essays on Art and Literature, ed. Randal Johnson(영어). Columbia University Press.
+6. Becker, H. S. 1982. Art Worlds(영어). University of California Press.
+7. Peterson, R. A., Anand, N. 2004. 「The production of culture perspective」(영어). Annual Review of Sociology 30: 311–334. doi:10.1146/annurev.soc.30.012703.110557
+8. 『Oor』 1988.9.24, 토크 토크 기사와 인터뷰(네덜란드어). 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+9. Adrian Devoy. 「Come on, market me」. 『Q』 1988년 10월(토크 토크 인터뷰). 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+10. Andrew Smith. 「Talk Talk talk」. 『International Musician & Recording World』 1988년 11월. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+11. Jordan Potter. 「Why 'Spirit of Eden' by Talk Talk wouldn't happen in the modern day」(영어). Far Out. 2023.10.17. https://faroutmagazine.co.uk/talk-talk-masterpiece-bankruptcy-modern-industry/
+12. EMI Records Ltd v Hollis & Others. 영국 항소법원(Nourse, Mustill, O'Connor 판사) 판결. 1989.5.23. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+13. Osborne, Sun. 「Economics of streaming: contract adjustment and rights reversion」(영어). 영국 지식재산청. 2023.2.6. https://www.gov.uk/government/publications/economics-of-streaming-contract-adjustment-and-rights-reversion
+14. Betty Page. 『Record Mirror』 1988.9.17, 〈Spirit of Eden〉 평. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+15. Wyndham Wallace. 「After The Flood: Talk Talk's Laughing Stock 30 Years On」(영어). The Quietus. 2019.2.26(2011.9.12 최초 게재). https://thequietus.com/?p=6963
+16. 『Haagsche Courant』 1988년 9월, 마크 홀리스 인터뷰(네덜란드어). 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+17. Simon Williams. 『NME』 1988.9.24, 〈Spirit of Eden〉 평. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+18. 『The Times』 1988.9.24, 〈Spirit of Eden〉 평. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+19. 송화숙. 2009. 「대중음악에서의 진정성(Authenticity)개념」. 대중서사연구 21: 345–370. doi:10.18856/jpn.2009..21.010
+20. Chris Eckman, Larry Crane. 「Phill Brown」 인터뷰(영어). 『Tape Op』 12호. 1999년 3·4월. https://tapeop.com/interviews/12/phill-brown
+21. 「I Believe in You (Talk Talk song)」(영어). Wikipedia. https://en.wikipedia.org/wiki/I_Believe_in_You_(Talk_Talk_song)
+22. Hirsch, P. M. 1972. 「Processing fads and fashions: An organization-set analysis of cultural industry systems」(영어). American Journal of Sociology 77(4): 639–659. doi:10.1086/225192
+23. Hennion, A. 1983. 「The production of success: An anti-musicology of the pop song」(영어). Popular Music 3: 159–193. doi:10.1017/S0261143000001616
+24. Hugh Fielder. 영국 1989년 음반 출하 통계 기사(영어). 『Music & Media』 7권 9호. 1990.3.3, 1면. worldradiohistory.com 소장본.
+25. Bill Henderson. 『Orlando Sentinel』 1988.11.20, 〈Spirit of Eden〉 평. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+26. 『Sounds』 1988.9.24, 〈Spirit of Eden〉 평. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+27. Mark Cooper. 『Q』 1988년 10월, 〈Spirit of Eden〉 평. 전재문, 스노 인 베를린. http://www.snowinberlin.com/spiritofeden.html
+28. Keightley, K. 2001. 「Reconsidering rock」(영어). Frith, S., Straw, W., Street, J. (eds.), The Cambridge Companion to Pop and Rock. Cambridge University Press. 109–142쪽.
+29. Tim Ingham. 「Scared Hitless?」(영어). Music Business Worldwide. 2026.2.9. https://www.musicbusinessworldwide.com/scared-hitless/
+30. Fellone, U. 2020. 「El estudio de grabación como elemento clave en la concepción del post-rock de Simon Reynolds」(스페인어). Cuadernos de Etnomusicología 15(2): 247–269. 시몬 레이놀즈, 「Shaking the Rock Narcotic」, The Wire 123호(1994.5), 28–35쪽 인용.
+31. 「Simon Reynolds」(영어). Wikipedia. https://en.wikipedia.org/wiki/Simon_Reynolds
+32. Lena, J. C., Peterson, R. A. 2008. 「Classification as culture: Types and trajectories of music genres」(영어). American Sociological Review 73(5): 697–718. doi:10.1177/000312240807300501
+33. Schmutz, V. 2005. 「Retrospective cultural consecration in popular music: Rolling Stone's greatest albums of all time」(영어). American Behavioral Scientist 48(11): 1510–1523. doi:10.1177/0002764205276617
+34. 「Mark Hollis」(영어). Wikipedia. https://en.wikipedia.org/wiki/Mark_Hollis
+35. Ryan Leas. 「Talk Talk's Mark Hollis Dead At 64」(영어). Stereogum. 2019.2.26. https://www.stereogum.com/2033468/mark-hollis-talk-talk-dead-at-64/obit/
+36. Alexis Petridis. 「Mark Hollis: reluctant pop star who redefined rock」(영어). The Guardian. 2019.2.26. 위키백과 「Mark Hollis」 출처 목록에서 재인용.
+37. Hesmondhalgh, D. 2006. 「Bourdieu, the media and cultural production」(영어). Media, Culture & Society 28(2): 211–231. doi:10.1177/0163443706061682
+38. Hesmondhalgh, D. 1999. 「Indie: The institutional politics and aesthetics of a popular music genre」(영어). Cultural Studies 13(1): 34–61. doi:10.1080/095023899335365
+39. 고윤화. 2025. 「보이지 않는 장(Field): K-pop과 인디 신(Indie Scene)의 문화적 공진화」. 글로벌문화콘텐츠 64: 1–19. doi:10.32611/jgcc.2025.8.64.1
+40. Murray Stassen. 「IFPI: Global recorded music revenues hit $31.7B in 2025, up 6.4% YoY; users of paid music subscriptions reach 837M」(영어). Music Business Worldwide. 2026.3.18. https://www.musicbusinessworldwide.com/global-recorded-music-revenues-hit-31-7bn-in-2025-up-6-4-yoy-users-of-paid-music-subscriptions-reach-837m/ 및 「IFPI's Global Music Report 2026: 10 quick (and crucial) takeaways」. https://www.musicbusinessworldwide.com/10-quick-and-crucial-takeaways-from-ifpis-global-music-report-2026/
+41. Will Schube. 「Two New Clips From 'Talk Talk: In A Silent Way' Documentary Have Been Released」(영어). uDiscover Music. 2021.10.27. https://www.udiscovermusic.com/news/talk-talk-in-a-silent-way-documentary/
+42. Aline Iramina. 「Given the lack of evidence on the impact of reversion and contract adjustment rights, will the UK prioritise the adoption of voluntary measures?」(영어). Kluwer Copyright Blog. 2024.2.14. https://legalblogs.wolterskluwer.com/copyright-blog/given-the-lack-of-evidence-on-the-impact-of-reversion-and-contract-adjustment-rights-will-the-uk-prioritise-the-adoption-of-voluntary-measures/
+43. Tatiana Tenreyro. 「Halsey says their label won't let them release a new song unless they make a viral TikTok」(영어). The FADER. 2022.5.24. https://www.thefader.com/2022/05/24/halsey-viral-tiktok

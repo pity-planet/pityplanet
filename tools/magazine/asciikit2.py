@@ -758,6 +758,27 @@ def addressbar():
     cv.put(2, 14, '약칭은 광주특별시, 주소에는 두 이름이 모두 있다')
     return cv.pre('adr')
 
+# ------------------------------------------------------------------ 93 Talk Talk, Spirit of Eden: the cassette handed to EMI
+def cassette():
+    cv = Cv(60, 17)
+    cv.box(0, 0, 60, 17, '', 'sharp')
+    cv.put(3, 1, '1988.2.24~3.1  EMI에 건넨 카세트')
+    cv.box(3, 3, 54, 6, '', 'sharp')
+    cv.put(5, 4, 'A면  The Rainbow 9:05  Eden 6:37  Desire 6:57')
+    cv.put(5, 5, 'B면  Inheritance 5:16  I Believe in You 6:11')
+    cv.put(10, 6, 'Wealth 6:35')
+    cv.put(5, 7, '40:41', HI)
+    # the reels: the left one still wound full, the right one nearly bare
+    cv.box(14, 10, 32, 5, '', 'sharp')
+    cv.put(18, 11, '◉◉◉'); cv.put(16, 12, '◉◉◉◉◉'); cv.put(18, 13, '◉◉◉')
+    cv.put(26, 12, '════')
+    cv.put(37, 11, '○'); cv.put(35, 12, '○○'); cv.put(37, 13, '○')
+    cv.put(3, 11, '석 달 기한')
+    cv.put(47, 10, '법원 계산', HI); cv.put(47, 11, '2.28→5.28', HI)
+    cv.put(47, 13, 'EMI 주장'); cv.put(47, 14, '3.25→6.25')
+    cv.put(3, 15, '통지는 6월 14일')
+    return cv.pre('cst')
+
 
 # ------------------------------------------------------------------ 92 Woo Huijun
 def bassneck():
@@ -800,6 +821,7 @@ FUNCS = {
     'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
     'internet-culture-jeonnam-gwangju': addressbar,
     'woo-huijun-rookie': bassneck,
+    'talk-talk-spirit-of-eden': cassette,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
 
@@ -869,6 +891,8 @@ CAP = {
                                 '그림: 계획 넷의 기간을 2011~2030년 한 축에 놓았다. 주황 빗금은 계획이 없던 해로, 문화진흥 2020~2022년, 지역문화 2025년, 콘텐츠산업 2017~2023년, 공예문화 2023~2025년이다.'),
     'woo-huijun-rookie': ('Drawing: four strings for four releases, one O for each track: 9, 6, 5 and 15 tracks, 133 minutes 25 seconds in all. The second album is split in two discs of 7 and 8. The @ is Spacious House, the song that won Best Alternative Rock Song.',
                           '그림: 앨범 네 장을 현 네 줄로 놓고 곡마다 O 하나를 찍었다. 9곡, 6곡, 5곡, 15곡이고 모두 133분 25초다. 〈선모〉는 7곡과 8곡의 두 장으로 나뉜다. @는 최우수 얼터너티브 록 노래를 받은 〈넓은 집〉이다.'),
+    'talk-talk-spirit-of-eden': ('Drawing: the cassette Talk Talk handed to EMI between 24 February and 1 March 1988, with the six tracks and their lengths (40:41 in all). Beside the reels, the two ways of counting three months: the court counted from 28 February, EMI from 25 March, and the notice came on 14 June.',
+                                 '그림: 토크 토크가 1988년 2월 24일부터 3월 1일 사이에 EMI에 건넨 카세트와 여섯 곡의 길이(모두 40분 41초). 릴 옆에는 석 달을 세는 두 방법을 적었다. 법원은 2월 28일부터, EMI는 3월 25일부터 셌고, 통지는 6월 14일에 왔다.'),
     'nonsense-1': ('Drawing: a name tag, filled in.', '그림: 이름표. 칸을 채웠다.'),
     'nonsense-2': ('Drawing: a hammock between two trees.', '그림: 나무 두 그루 사이에 건 해먹.'),
     'nonsense-3': ('Drawing: a spirit level. The bubble is off the centre marks and inside the outer ones.', '그림: 수평계. 기포는 가운데 눈금에서 벗어났지만 바깥 눈금 안에 있다.'),
