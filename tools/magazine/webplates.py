@@ -331,7 +331,7 @@ CSS += """
 """
 
 CSS += """
-.shaft .sh-t .w,.shaft.flip .sh-t .w:nth-child(2n){margin-right:.28em!important}
+.shaft .sh-t .w,.shaft.flip .sh-t .w:nth-child(2n){margin-right:.06em!important}
 """
 
 

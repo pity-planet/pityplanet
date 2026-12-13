@@ -109,11 +109,19 @@ ASCII_ONCE = {'archetypes-zeitgeist-ai'}  # ascii drawing: one article per issue
 FLOW_FILL = ''
 
 
+DEP_NOUNS = ('것', '수', '바', '데', '뿐', '줄', '때문', '듯', '만큼', '지도', '적이', '적인', '와중')
+
+
 def shaft_phrase(heading):
-    """Pick a phrase that already exists in the heading: text after a colon, else the tail words."""
+    """Pick a phrase that already exists in the heading: text after a colon, else the tail words.
+    A phrase never starts on a dependent noun ("것과 사람이 느끼는 것"): the word before it comes along."""
     t = re.split(r'[:：]', heading)[-1].strip()
     w = t.split()
     while len(w) > 1 and len(' '.join(w)) > 14: w = w[1:]
+    full = t.split()
+    k = len(full) - len(w)
+    while w and k > 0 and w[0].startswith(DEP_NOUNS):
+        k -= 1; w = [full[k]] + w
     return ' '.join(w) if w else heading.strip()
 
 
@@ -127,7 +135,7 @@ def shaft_card(num, n, total, heading, var=''):
         ph = shaft_phrase(heading)
     elif ph not in heading:
         ph = shaft_phrase(heading)
-    words = ''.join(f'<span class="w" style="--i:{i}">{esc(w)}</span>' for i, w in enumerate(ph.split()))
+    words = ' '.join(f'<span class="w" style="--i:{i}">{esc(w)}</span>' for i, w in enumerate(ph.split()))
     items = [t.strip() for t in CUR_TAGS.split('/') if t.strip()]
     grp = [items[i:i + 4] for i in range(0, len(items), 4)]
     pick = []
@@ -641,7 +649,7 @@ MENU_GROUPS = [
         ('search/', 'Search', '검색', '검색 / 検索 / recherche', 'search / 検索 / recherche')]),
     ('about', 'About', '매거진', [
         ('about/', 'About', '소개', '소개 / 紹介 / à propos', 'about / 紹介 / à propos'),
-        ('data/', 'Data', '데이터', '데이터 / データ / données', 'data / データ / données')]),
+        ('concepts/graph/', 'Link graph', '연결 그래프', '연결 그래프 / リンクグラフ / graphe des liens', 'link graph / リンクグラフ / graphe des liens')]),
 ]
 
 

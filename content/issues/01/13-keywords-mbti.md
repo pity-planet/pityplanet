@@ -107,7 +107,7 @@ MBTI의 **이론적 뿌리는 카를 융(Carl Gustav Jung)이 1921년에 낸 『
 
 표를 보면 검사가 한국에 들어온 때와 유행한 때 사이에 삼십 년 가까운 간격이 있다. 검사가 있었다는 사실만으로는 2020년의 폭발을 설명할 수 없다. 그 전에 이 검사가 심리학의 측정 도구로 얼마나 버티는지를 따져야 한다.
 
-## Ⅲ. 심리적 메커니즘: 검사가 재는 것과 사람이 느끼는 것
+## Ⅲ. MBTI 검사는 무엇을 재고, 사람들은 왜 맞는다고 느낄까?
 
 > [질문] 심리학 연구는 MBTI의 '유형'이 실제로 있다는 주장을 얼마나 뒷받침하고, 그런데도 결과가 잘 맞는다고 느끼는 까닭은 무엇일까?
 
@@ -652,7 +652,7 @@ Table 1 sets out how MBTI spread in Korea as a timeline.
 
 The table shows a gap of nearly thirty years between the arrival of the test and the fashion. That the test existed cannot by itself explain the explosion of 2020. What changed is read in Chapter III on psychological mechanisms and Chapter IV on social conditions. First we must see how well the test holds up as a psychological measure.
 
-## III. Psychological Mechanisms: What the Test Measures and What People Feel
+## III. What does the MBTI measure, and why does it feel accurate?
 
 > [Question] How well does psychological research support the claim that MBTI "types" exist, and why do results feel accurate all the same?
 
