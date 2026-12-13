@@ -14,7 +14,7 @@ category_ko: 여는 글
 category_en: Opening
 order: 0
 author: @yhk
-summary_ko: 하루 5만 곡의 인공지능 곡이 추천 목록을 거쳐 귀에 닿는 사이, 내가 좋아하는 것과 자주 보여 준 것은 구별하기 어려워졌다.\n1호 이름을 '시대의 변덕'으로 정한 까닭과, 이 호의 글들이 어떤 흐름에서 나왔는지를 설명합니다.
+summary_ko: 추천 목록에 인공지능 곡이 하루 5만 곡씩 섞여 드는 시대에는 내가 좋아하는 것과 자주 보게 된 것을 가르기 어렵다. 1호는 이 어려움에서 출발해 취향이 알고리즘이 건네는 것인지 내가 고르는 것인지를 묻습니다.\n1호 이름을 '시대의 변덕'으로 정한 까닭과, 이 호의 글들이 그 물음 아래 어떻게 이어지는지를 안내합니다.
 summary_en: An opening letter on why Issue 1 carries the word whim in its name, and how the issue moved from machine-made tracks to the question of whose taste a recommendation loop is.
 tags: 변덕 / whim / 気まぐれ / caprice / 추천 / recommendation / 推薦 / recommandation / 취향 / taste / 好み / goût
 date: 2026-10-01

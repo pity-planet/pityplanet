@@ -17,7 +17,7 @@ category_en: Reviews
 category: play
 order: 8
 author: @yhk
-summary_ko: 영국 뉴캐슬의 재즈 팀 냇츠가 2026년 5월 1일에 낸 두 번째 앨범 〈A Great Day in Newcastle〉을 읽는다. 앨범은 아홉 곡이고 게오르디 그립이 프로듀서를 맡았으며, 시인 쿠퍼 롭슨의 낭독이 앨범 곳곳에 들어간다.\n팀이 만들어진 경위와 선배 음악과의 계보에서 출발해, 낭독 시가 들어와 곡의 짜임이 바뀐 과정을 따진다. 이어 아홉 곡을 앞, 가운데, 뒤로 나누어 구성과 쓰인 악기를 읽고, 메시앙의 선법을 쓴 〈Wor Jackie〉와 평단의 엇갈린 반응을 다룬다.\n음악 구조에 관한 서술은 공개된 크레디트와 곡 길이, 연주자와 평자의 발언에서 확인되는 범위로 한정했다.
+summary_ko: 냇츠의 〈A Great Day in Newcastle〉은 낭독 시와 메시앙의 선법, 스무 명 남짓한 연주자를 한 도시의 이야기에 묶어 아홉 곡으로 뉴캐슬을 적은 앨범이라는 것이 이 글의 읽기이다. 2026년 머큐리 프라이즈 최종 후보에 올랐다.\n팀의 경위와 선배 음악과의 계보에서 출발해 낭독 시가 곡의 짜임을 바꾼 과정, 아홉 곡의 구성과 악기, 평단의 엇갈린 반응을 다룬다. 서술은 공개된 크레디트와 곡 길이, 발언에서 확인되는 범위로 한정했다. 도시를 앨범으로 적는 방법이 궁금한 독자에게 권한다.
 summary_en: This piece reads Knats' second album, A Great Day in Newcastle, released on 1 May 2026 by the Newcastle jazz group. The album has nine tracks, Geordie Greep produced it, and the poet Cooper Robson's spoken verse runs through the record. The article follows how the group formed, how the poetry changed the shape of the songs, the layout and instrumentation of the nine tracks, the Messiaen-based Wor Jackie, and the divided critical response. Statements about musical structure are limited to what the published credits, track lengths and remarks by players and critics support.
 tags: 냇츠 / Knats / ナッツ / Knats / 게오르디 재즈 / Geordie jazz / ジョーディ・ジャズ / jazz geordie / 낭독 시 / spoken word / 詩の朗読 / poésie parlée / 메시앙 선법 / Messiaen's modes / メシアンの旋法 / modes de Messiaen / 머큐리 프라이즈 / Mercury Prize / マーキュリー賞 / Mercury Prize / 뉴캐슬 / Newcastle / ニューカッスル / Newcastle / 탄광 / coal mining / 炭鉱 / mine de charbon
 video_urls: https://www.youtube.com/watch?v=HZfD2EjD04k, https://www.youtube.com/watch?v=49ksAtJFVdg

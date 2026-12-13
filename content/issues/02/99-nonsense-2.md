@@ -19,7 +19,7 @@ category_en: Nonsense
 category: nonsense
 order: 16
 author: @yhk
-summary_ko: 쉬는 날에도 쉰 것 같지 않은 데는 까닭이 있다. 혼자 방에 앉아 있게 했더니 일부 참가자가 전기 충격을 스스로 택했다는 실험이 한쪽에 있고, 혼자 생각하는 시간이 그리 나쁘지 않았다는 반론이 다른 쪽에 있다.\n2014년 서울광장의 멍때리기 대회에서는 아무것도 안 하는 일에도 심사 기준이 붙자 잘하는 사람과 못하는 사람이 생겼고, 쉬는 뇌도 쉬지 않는다는 뇌과학 연구가 이 장면의 배경으로 놓인다.\n시간을 돈으로 셈하는 오래된 말버릇이 있고, 쉼마저 재고 배우고 전시하게 되는 흐름이 있으며, 취미도 장비를 사서 기록하고 공유하는 순서를 밟는다. 글은 이런 사정이 쉬는 시간의 죄책감을 키운다고 짚는다. 글은 제목이 틀렸다고 인정하고 끝난다.
+summary_ko: 쉬어도 쉰 것 같지 않은 것은 시간을 돈으로 셈하고 쉼마저 재고 배우고 전시하게 만드는 흐름이 쉬는 시간에도 죄책감을 붙이기 때문이라는 것이 이 글의 농담 섞인 진단이다. 혼자 있게 했더니 전기 충격을 택했다는 실험과 반론, 심사 기준이 붙은 멍때리기 대회를 예로 든다.\n취미도 장비를 사서 기록하고 공유하는 순서를 밟는다. 글은 제목이 틀렸다고 인정하며 끝난다. 쉬는 날에도 뭔가 해야 할 것 같은 독자가 가볍게 읽을 글이다.
 summary_en: This column looks lightly at why a day off does not feel like rest, along three lines. In one experiment some participants chose to give themselves electric shocks rather than sit alone in a room, and the reading that people prefer doing something to doing nothing is met by the reply that sitting and thinking was not that bad. The 2014 Space Out Competition at Seoul Plaza shows that once judging rules are attached to doing nothing, there are people who do it well and people who do it badly, and neuroscience that finds the resting brain is not resting stands behind the scene. An old habit of counting time as money, and the sequence of gear, records and sharing that follows a hobby, feed the guilt over idle hours. The column ends by admitting that its title is wrong.
 tags: 휴식 / rest / 休息 / repos / 멍때리기 / space out / ぼんやり / rêverie / 죄책감 / guilt / 罪悪感 / culpabilité / 헛소리 / nonsense / 戯言 / sornettes
 date: 2026-12-30
