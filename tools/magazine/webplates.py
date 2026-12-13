@@ -245,3 +245,15 @@ CSS += """
 .sh-0{padding:1rem .4rem}
 @media(max-width:640px){.sh a{grid-template-columns:3.4rem 1fr}.sh-c{display:none}.sh-t,.sh-x{grid-column:2}}
 """
+
+CSS += """
+.catchip a,.byline a.au{color:inherit;text-decoration:none}.catchip a:hover,.byline a.au:hover{text-decoration:underline}
+.art-text h2 .hl{font-family:'MagPx','MagKR',sans-serif;font-size:.5em;margin-left:.5em;border:0;background:none;color:var(--ic,#FF3D00);cursor:pointer;opacity:0;vertical-align:middle;padding:0 .3em}
+.art-text h2:hover .hl,.art-text h2 .hl:focus{opacity:1}
+@media(hover:none){.art-text h2 .hl{opacity:.6}}
+.shr{display:flex;gap:.5rem;margin:.6rem 0 0}
+.shb{font-family:'MagPx','MagKR',sans-serif;font-size:.78rem;border:1px solid currentColor;background:none;color:inherit;padding:.25rem .6rem;cursor:pointer}
+.shb:hover{background:#101010;color:#f7f3ea}
+.rel{padding:2.5rem 0 1rem}.rel .kick{margin-bottom:.8rem}
+@media print{.shr,.hl,.rel,.serblk,.next{display:none!important}}
+"""

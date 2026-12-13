@@ -5,6 +5,7 @@ Content lives in content/issues/NN/ (see content/README.md). Run:
     python3 tools/magazine/build.py        (needs: pip install markdown fonttools brotli)
 Output: index.html, issues/, projects/, about/, 404.html, mag/. The pityplanet site stays in planet/.
 """
+import urllib.parse
 import html, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import markdown
@@ -601,7 +602,7 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <script>document.documentElement.className='js';try{{var _f=localStorage.getItem('ww_fs');if(_f==='s')_f='1';if(_f==='l')_f='3';if(_f==='1'||_f==='3'||_f==='4')document.documentElement.setAttribute('data-fs',_f)}}catch(e){{}};(function(){{var l=null;try{{l=localStorage.getItem('pp_lang')}}catch(e){{}}if(l!=='ko'&&l!=='en')l=(navigator.language||'').slice(0,2)==='ko'?'ko':'en';document.documentElement.lang=l;window.__T={json.dumps([t, tk], ensure_ascii=False)};document.title=__T[l==='ko'?1:0]}})()</script>
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
-<link rel="icon" type="image/svg+xml" href="{B}mag/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="{B}mag/img/favicon_32.png"><link rel="apple-touch-icon" href="{B}mag/img/favicon_192.png">
+<link rel="alternate" type="application/rss+xml" title=".webwobble" href="{B}feed.xml"><link rel="icon" type="image/svg+xml" href="{B}mag/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="{B}mag/img/favicon_32.png"><link rel="apple-touch-icon" href="{B}mag/img/favicon_192.png">
 <link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"><link rel="stylesheet" href="{B}mag/grid.css"><link rel="stylesheet" href="{B}mag/responsive.css"><link rel="stylesheet" href="{B}mag/cards.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
 
 
@@ -837,6 +838,7 @@ if(note)note.textContent=v+' / '+(cards.length/2)}
 document.querySelectorAll('.fb[data-k]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
 function view(v){var fl=document.querySelector('.fl'),fc=document.querySelector('.fcs');if(!fl||!fc)return;fl.hidden=v==='cards';fc.hidden=v!=='cards';document.querySelectorAll('.vb').forEach(function(x){var on=x.dataset.view===v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});try{localStorage.setItem('ww_view2',v)}catch(e){}}
 document.querySelectorAll('.vb').forEach(function(b){b.addEventListener('click',function(){view(b.dataset.view)})});
+var hm=location.hash.match(/^#([ic])=([\w-]+)/);if(hm){var hb=document.querySelector('.fb[data-k="'+hm[1]+'"][data-v="'+hm[2]+'"]');if(hb){hb.click();var fd=document.getElementById('finder')||hb.closest('section');if(fd)fd.scrollIntoView()}}
 var sv='cards';try{sv=localStorage.getItem('ww_view2')||'cards'}catch(e){}view(sv);
 apply()})();"""
 
@@ -1020,6 +1022,79 @@ var m=location.search.match(/[?&]q=([^&]*)/);if(m){q.value=decodeURIComponent(m[
 })();"""
 
 
+
+ISSUES_ALL = []
+
+
+def _tagset(fm):
+    return {x.strip().lower() for x in re.split(r'[,/·]', str(fm.get('tags', '')) + ',' + str(fm.get('tag_ko', ''))) if x.strip()}
+
+
+def related_html(issue, a, B):
+    fm = a['fm']; c0 = (cat_of(fm) or {}).get('slug'); t0 = _tagset(fm); sl0 = series_slug(fm) if fm.get('series_ko') else None
+    cand = []
+    for iss in ISSUES_ALL:
+        for b in iss['arts']:
+            if b is a: continue
+            f = b['fm']; sc = 0
+            if c0 and (cat_of(f) or {}).get('slug') == c0: sc += 3
+            sc += min(4, len(t0 & _tagset(f)))
+            if sl0 and f.get('series_ko') and series_slug(f) == sl0: sc -= 2  # same series is already listed above
+            if sc > 0: cand.append((sc, str(f.get('date', '')), iss, b))
+    cand.sort(key=lambda t: (-t[0], t[1]), reverse=False)
+    top = cand[:3]
+    if not top: return ''
+    rows = ''.join(flat_row(B, i, b) for _, _, i, b in top)
+    return f'<section class="rel"><div class="in"><div class="kick">{bi("Related", "관련 글")}</div><div class="ix">{rows}</div></div></section>'
+
+
+def build_feeds(issues):
+    from email.utils import format_datetime
+    import datetime as dt
+    def ts(a):
+        try: d = dt.datetime.strptime(str(a['fm'].get('date', ''))[:10], '%Y-%m-%d')
+        except Exception: d = dt.datetime(2026, 12, 1)
+        return d.replace(tzinfo=dt.timezone.utc)
+    def item(iss, a):
+        u = f"{SITE}issues/{iss['num']}/{a['slug']}/"
+        return (f"<item><title>{esc(art_title(a, 'ko'))}</title><link>{u}</link><guid>{u}</guid><pubDate>{format_datetime(ts(a))}</pubDate>"
+                f"<category>{esc((cat_of(a['fm']) or {}).get('ko', ''))}</category><description>{esc(' '.join(sum_paras(a['fm'].get('summary_ko', ''))).replace(chr(0x2060), '').replace(chr(0xa0), ' ') or g(a['fm'], 'dek', 'ko'))}</description></item>")
+    def feed(title, path, its):
+        its = sorted(its, key=lambda t: ts(t[1]), reverse=True)
+        write(path, f'<?xml version="1.0" encoding="utf-8"?><rss version="2.0"><channel><title>{esc(title)}</title><link>{SITE}</link><description>{esc(DESC_KO)}</description><language>ko</language>' + ''.join(item(i, a) for i, a in its) + '</channel></rss>')
+    feed('.webwobble', 'feed.xml', all_arts(issues))
+    for iss in issues: feed(f".webwobble {int(iss['num'])}호", f"issues/{iss['num']}/feed.xml", [(iss, a) for a in iss['arts']])
+    urls = [SITE, SITE + 'issues/', SITE + 'issues/category/', SITE + 'issues/all/', SITE + 'about/', SITE + 'series/', SITE + 'search/']
+    urls += [f"{SITE}issues/{i['num']}/" for i in issues] + [f'{SITE}series/{sl}/' for sl in SERIES]
+    lm = {}
+    body = ''.join(f'<url><loc>{u}</loc></url>' for u in urls)
+    for iss in issues:
+        for a in iss['arts']:
+            body += f"<url><loc>{SITE}issues/{iss['num']}/{a['slug']}/</loc><lastmod>{str(a['fm'].get('date', ''))[:10]}</lastmod></url>"
+    write('sitemap.xml', f'<?xml version="1.0" encoding="utf-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>')
+    write('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n')
+    try:
+        from PIL import Image
+        im = Image.open(os.path.join(HERE, 'logo', 'favicon_192.png')).convert('RGBA')
+        im.save(os.path.join(ROOT, 'favicon.ico'), sizes=[(16, 16), (32, 32), (48, 48)])
+    except Exception as e: print('favicon.ico skipped', e)
+
+
+EXTRASJS = r"""(function(){
+var ko=function(){return document.documentElement.lang==='ko'};
+function copy(t,b){var done=function(){var o=b.textContent;b.textContent=ko()?'복사했다':'Copied';setTimeout(function(){b.textContent=o},1400)};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done)}else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();done()}}
+document.querySelectorAll('.art-text h2[id]').forEach(function(h){var a=document.createElement('button');a.type='button';a.className='hl';a.setAttribute('aria-label','link');a.textContent='#';
+ a.addEventListener('click',function(){var u=location.href.split('#')[0]+'#'+h.id;history.replaceState(null,'',u);copy(u,a)});h.appendChild(a)});
+var by=document.querySelector('.byline');
+if(by){var w=document.createElement('span');w.className='shr';
+ var c=document.createElement('button');c.type='button';c.className='shb';c.textContent=ko()?'링크 복사':'Copy link';c.addEventListener('click',function(){copy(location.href.split('#')[0],c)});w.appendChild(c);
+ if(navigator.share){var s=document.createElement('button');s.type='button';s.className='shb';s.textContent=ko()?'공유':'Share';s.addEventListener('click',function(){navigator.share({title:document.title,url:location.href.split('#')[0]}).catch(function(){})});w.appendChild(s)}
+ by.insertAdjacentElement('afterend',w);
+ new MutationObserver(function(){c.textContent=ko()?'링크 복사':'Copy link'}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})}
+})();"""
+
+
 def page_search(B='../'):
     h = head(B, 'Search', '검색', 'Search every article.', '모든 글에서 찾는다.')
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Search', '검색')}</div><h1 class="hdf">{hd('Search', '글 검색')}</h1></div></section>
@@ -1164,15 +1239,17 @@ def page_article(issue, i, B='../../../'):
     bl = [dt] if dt else []
     bl.append(bi(esc(issue_name(issue['fm'], 'en')), esc(issue_name(issue['fm'], 'ko'))))
     bl.append(bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko'))))
-    if fm.get('author'): bl.append(bi('By ' + esc(fm['author']), esc(fm['author']) + ' 글'))
-    else: bl.append(bi('Editor @yhk', '에디터 @yhk'))
+    _au = (fm.get('author') or '에디터 @yhk').strip()
+    _al = f'<a class="au" href="{B}search/?q={urllib.parse.quote(_au)}">'
+    if fm.get('author'): bl.append(bi(_al + 'By ' + esc(_au) + '</a>', _al + esc(_au) + '</a> 글'))
+    else: bl.append(bi(_al + 'Editor @yhk</a>', _al + '에디터 @yhk</a>'))
     def _mins(t, lang):
         plain = re.sub(r'<[^>]+>', ' ', markdown.markdown(t))
         return max(1, round((len(re.findall(r'\S', plain)) / 500) if lang == 'ko' else (len(plain.split()) / 220)))
     me, mk = _mins(a['en'], 'ko' if a['en'] == a['ko'] else 'en'), _mins(a['ko'], 'ko')
     bl.append(bi(f'{me} min read', f'읽는 시간 약 {mk}분'))
     _c = cat_of(fm)
-    catchip = f'<p class="catchip">{cat_label(_c)}</p>' if _c else ''
+    catchip = f'<p class="catchip"><a href="{B}#c={_c["slug"]}" title="분류별로 보기">{cat_label(_c)}</a></p>' if _c else ''
     byline = catchip + '<p class="byline">' + ' <i>·</i> '.join(f'<span>{x}</span>' for x in bl if x) + '</p>'
     sk, se = fm.get('summary_ko', ''), fm.get('summary_en', '') or fm.get('summary_ko', '')
     if not sk: print('WARNING: no summary in', issue['num'], a['slug'])
@@ -1203,7 +1280,7 @@ def page_article(issue, i, B='../../../'):
                 if not t: return '<span class="pn-e"></span>'
                 return f'<a class="pn-a" href="{B}issues/{t[1]["num"]}/{t[2]["slug"]}/"><div class="kick">{bi(lab_en, lab_ko)}</div><div class="nt hdf">{hd(art_title(t[2], "en"), art_title(t[2], "ko"))}</div></a>'
             ser_ = f'<section class="serblk in"><div class="kick"><a href="{B}series/{sl_}/">{bi("Series", "연재")} · {hd(d_["en"], d_["ko"])}</a></div>{series_rows(B, sl_, a)}<div class="pn pn-s">{_sa(lst[k_ - 1] if k_ > 0 else None, "Previous part", "이전 회")}{_sa(lst[k_ + 1] if 0 <= k_ + 1 < len(lst) else None, "Next part", "다음 회")}</div></section>'
-    nxt = f'{ser_}<section class="next"><div class="pn in">{_pn(pv_, "Previous", "이전 글", True)}{_pn(nx_, "Next", "다음 글", False)}</div>{back}</section>'
+    nxt = f'{ser_}{related_html(issue, a, B)}<section class="next"><div class="pn in">{_pn(pv_, "Previous", "이전 글", True)}{_pn(nx_, "Next", "다음 글", False)}</div>{back}</section>'
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': en, 'name': ko, 'datePublished': fm.get('date', ''), 'inLanguage': 'ko', 'publisher': {'@type': 'Organization', 'name': '.webwobble'}, 'mainEntityOfPage': '@@CANON@@'}
     if fm.get('author'): ld['author'] = {'@type': 'Person', 'name': fm['author']}
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
@@ -1211,7 +1288,7 @@ def page_article(issue, i, B='../../../'):
 <header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div>{series_chip(issue['arts'][i], True, B)}<h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
-{nxt}</article></main>{foot(B)}'''
+{nxt}</article></main>{foot(B)}<script src="{B}mag/extras.js" defer></script>'''
     return inked(fix(h + body, B), issue)
 
 
@@ -1311,7 +1388,8 @@ def main():
              'about/index.html': page_about()}
     pages['series/index.html'] = page_series_index()
     pages['search/index.html'] = page_search()
-    build_search(issues); write('mag/search.js', SEARCHJS)
+    ISSUES_ALL[:] = issues
+    build_search(issues); write('mag/search.js', SEARCHJS); write('mag/extras.js', EXTRASJS); build_feeds(issues)
     for sl in SERIES: pages[f'series/{sl}/index.html'] = page_series(sl)
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)
