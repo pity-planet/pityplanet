@@ -1509,7 +1509,7 @@ def main():
     if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
-    for old in ('issues', 'about', 'projects', 'series', 'search', 'saved', 'concepts', 'data'):
+    for old in ('issues', 'about', 'projects', 'series', 'search', 'saved', 'concepts'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     SERIES.clear(); SERIES.update(build_series(issues))
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues), 'issues/category/index.html': page_category(issues), 'issues/all/index.html': page_all(issues),
