@@ -18,7 +18,7 @@ category_ko: 문화
 category_en: Culture
 category: culture
 order: 3
-author: 에디터 @yhk
+author: @yhk
 summary_ko: 3회가 생산관계와 작가의 위치를 따진 데 이어, 4회는 정당성의 조건과 대중의 미적 판단, AI 예술이 독립된 장르가 될 수 있는지를 묻는다.\n6장은 스피노자를 읽은 들뢰즈의 구분에 따라 도덕은 초월적 규칙으로 금지하고 윤리는 만남이 존재들의 능력을 키우는지 줄이는지로 판단한다고 본다. 피해가 출력이 아니라 집단 단위로 발생하므로 정당성의 최소 조건은 동의 기반 데이터와 집단적 보상, 사용 고지이다. 7장은 대중이 AI 결과물을 소비하면서도 깎아 보는 모순을, 소비는 신뢰에서 나오고 감점은 권위의 부재에서 나온다는 두 판단으로 나누어 푼다.\n8장은 독립 예술의 필요조건을 고유한 문법과 실천가, 제도의 인정으로 두고 AI의 작동 방식을 형해화된 양식, 기존 예술의 도구, 새 장르의 맹아로 나눈다. 현재는 대부분 양식과 도구이며 열한 번째 예술은 모델과 데이터의 배치를 작품으로 삼는 실천에서 나올 수 있다. 예술 체계 바깥, 문화 안에서 AI 예술이 어떤 위치인지는 5회가 묻는다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
 date: 2026-12-20

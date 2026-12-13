@@ -144,7 +144,7 @@ def build_html(iss, pages):
         f = a['fm']
         title = B.g(f, 'title', 'ko'); dek = B.g(f, 'dek', 'ko'); tag = B.g(f, 'tag', 'ko')
         ser = (f'<span class="ser">{esc(f["series_ko"])} · ' + (f'{f.get("series_no", "")}/{f["series_of"]}' if f.get('series_of') else f'{f.get("series_no", "")}회') + '</span>') if f.get('series_ko') else ''
-        author = f.get('author', '').strip() or '에디터 @yhk'
+        author = f.get('author', '').strip() or '@yhk'
         summ = f.get('summary_ko', '')
         chs = article_chapters(a)
         short = esc(title).replace('"', '')
@@ -224,7 +224,7 @@ def build_html(iss, pages):
   <div class="tp-theme">{esc(theme)}<span>{esc(theme_en).upper()}</span></div><div class="tp-date">{esc(fm.get("date_full_ko", date))}</div></section>
 <section class="full"><div class="imp"><h2>판권</h2><dl>
   <dt>제호</dt><dd>.webwobble (닷웹워블)</dd><dt>호수</dt><dd>{num}호 「{esc(theme)}」</dd><dt>발행일</dt><dd>{esc(fm.get("date_full_ko", date))}</dd>
-  <dt>발행·편집</dt><dd>에디터 @yhk</dd><dt>판형</dt><dd>210 × 275 mm</dd><dt>누리집</dt><dd>pity-planet.github.io/pityplanet</dd>
+  <dt>발행·편집</dt><dd>@yhk</dd><dt>판형</dt><dd>210 × 275 mm</dd><dt>누리집</dt><dd>pity-planet.github.io/pityplanet</dd>
   <dt>저작권</dt><dd>각 글의 저작권은 필자에게 있다. 이 인쇄판은 같은 호의 누리집 판과 같은 원고로 만든다.</dd>
   <dt>도판</dt><dd>도판의 출처와 라이선스는 권말 「도판·자료 출처」에 적었다.</dd></dl></div></section>
 <section class="toc R"><div class="tochd"><span>CONTENTS</span><b>차례</b></div><p class="tocth">{num}호 · {esc(theme)}</p>

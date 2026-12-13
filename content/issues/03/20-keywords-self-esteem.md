@@ -20,7 +20,7 @@ category_ko: 문화
 category_en: Culture
 category: culture
 order: 6
-author: 에디터 @yhk
+author: @yhk
 summary_ko: 자존감은 제임스가 성공을 포부로 나눈 값으로 설명한 개념에서 출발해, 로젠버그의 열 문항 척도와 1980년대 캘리포니아의 자존감 운동을 거쳐 서점과 일상의 말이 되었다. 자기 평가를 가리키던 말이 자기를 설명하고 고치는 말로 바뀌었고, 그 말이 어느 지점부터 사람을 돕는 도구에서 설명을 흐리는 함정으로 바뀌는지 따져 본다.\n심리의 층에서는 리어리의 사회계측기 가설, 크로커의 조건부 자존감, 사회 비교, 커니스의 취약한 높은 자존감, 조비슬로와 오스의 종단 메타분석, 네프의 자기연민을 차례로 읽는다. 사회의 층에서는 평가가 학업과 진로에 모이는 한국의 환경, 출판과 상담 시장, 사회관계망, 능력주의와 개인화의 논리가 이 말을 어떻게 키우고 덕목처럼 만들었는지 짚는다.\n현황으로는 2025년 청소년 마음기록에서 스트레스 원인이 학업 39.9%와 진로 24.9%였고, 2020~2024년 청소년건강행태조사에서 스트레스와 우울감과 외로움이 함께 올랐으며, 청년의 32.2%가 번아웃을 경험했다는 조사를 읽는다. 이 조사들은 자존감을 직접 재지 않았으므로 인접 지표로만 해석한다.\n끝으로 자존감이 정신건강의 신호로 쓸모가 있다는 반례와 자료의 한계를 짚고, 자존감이라는 말을 설명의 끝이 아니라 시작에 놓자는 제안으로 맺는다.
 summary_en: Self-esteem began as William James's ratio of success to pretensions, passed through Rosenberg's ten-item scale and California's 1980s self-esteem movement, and became an everyday word. This study traces how a word for self-evaluation turned into a word for explaining and fixing oneself, and where it shifts from a helpful tool to a trap. Korean youth named study (39.9%) and career (24.9%) as their biggest stress in 2025, and stress, depression and loneliness rose together between 2020 and 2024.
 tags: 자존감 / self-esteem / 自尊心 / estime de soi / 자기 평가 / self-evaluation / 自己評価 / auto-évaluation / 조건부 자존감 / contingent self-worth / 条件付きの自己価値 / estime de soi conditionnelle

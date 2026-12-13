@@ -18,7 +18,7 @@ category_ko: 헛소리
 category_en: Nonsense
 category: nonsense
 order: 16
-author: 에디터 @yhk
+author: @yhk
 summary_ko: 좋아하는 것이 많다는 사정을 서점과 점심 메뉴 같은 일상의 장면에서 출발해 따져 본다. 선택지가 많으면 구매가 줄어든다는 잼 실험은 후속 연구를 모아 다시 계산하면 평균 효과가 0에 가까웠고, 힘들어하는 사람과 신나하는 사람이 섞여 있다고 읽는 편이 맞다고 본다.\n좋아하는 것이 어디에서 오고 어떻게 끝나는지도 살핀다. 자주 보면 좋아진다는 단순 노출 효과 연구와 여러 관심사를 오가는 사람을 가리키는 다능인이라는 말이, 넓게 좋아하는 사람과 깊게 좋아하는 사람이 서로를 부러워하는 사정으로 이어진다.\n뒤쪽 절반은 취향을 말로 옮기는 일을 다룬다. 선호는 제안이 눈앞에 놓인 순간에 만들어지기도 한다는 연구에 따르면 취향이 없다는 말은 아직 제안이 도착하지 않았다는 말에 가깝고, 이유를 적게 하면 선택과 만족이 달라졌다는 실험도 있다. 글은 결론을 내리지 않고 점심 메뉴로 끝난다.
 summary_en: This column weighs, lightly, whether people who like many things carry the burden that many options bring, whether people who say they have no taste really have none, and whether putting reasons into words changes what we feel. The jam experiment, in which more options meant fewer purchases, averaged close to zero when later studies were pooled, so it is better read as a mix of people who tire and people who enjoy. Research that treats preference as something built when an offer appears suggests that "no taste" means no offer has arrived yet, and experiments show that being asked for reasons changed both choices and satisfaction. The column reaches no conclusion and ends on a lunch menu.
 tags: 취향 / taste / 好み / goût / 선택 과부하 / choice overload / 選択のオーバーロード / surcharge de choix / 선호 / preference / 選好 / préférence / 헛소리 / nonsense / 戯言 / sornettes

@@ -815,7 +815,7 @@ def home_issues(issues, B):
             fm = a['fm']; c = cat_of(fm)
             one_ko = g(fm, 'dek', 'ko') or (sum_paras(fm.get('summary_ko', '')) or [''])[0]
             one_en = g(fm, 'dek', 'en') or (sum_paras(fm.get('summary_en', '')) or [''])[0]
-            au = fm.get('author', '').strip() or '에디터 @yhk'
+            au = fm.get('author', '').strip() or '@yhk'
             lrows.append(flat_row(B, it, a, f' data-i="{it["num"]}" data-c="{c["slug"] if c else ""}"'))
             col = esc(str(fm.get('ink') or it['fm'].get('ink') or it['fm'].get('color') or '#FF3D00'))
             media = card_media(it, a)
@@ -997,7 +997,7 @@ def build_search(issues):
                          'dk': clean(g(fm, 'dek', 'ko')), 'de': clean(g(fm, 'dek', 'en')),
                          'sk': summ_ko, 'se': summ_en,
                          'g': clean(fm.get('tags', '')) + ' ' + clean(fm.get('tag_ko', '')) + ' ' + clean(fm.get('tag_en', '')),
-                         'a': clean(fm.get('author', '')) or '에디터 @yhk',
+                         'a': clean(fm.get('author', '')) or '@yhk',
                          'c': c.get('slug', ''), 'ck': c.get('ko', ''), 'ce': c.get('en', ''), 'sr': ser.strip()})
             body.append(md_plain(a['ko']))
     write('mag/search.json', json.dumps(meta, ensure_ascii=False, separators=(',', ':')))
@@ -1274,10 +1274,10 @@ def page_article(issue, i, B='../../../'):
     bl = [dt] if dt else []
     bl.append(bi(esc(issue_name(issue['fm'], 'en')), esc(issue_name(issue['fm'], 'ko'))))
     bl.append(bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko'))))
-    _au = (fm.get('author') or '에디터 @yhk').strip()
+    _au = (fm.get('author') or '@yhk').strip()
     _al = f'<a class="au" href="{B}search/?q={urllib.parse.quote(_au)}">'
     if fm.get('author'): bl.append(bi(_al + 'By ' + esc(_au) + '</a>', _al + esc(_au) + '</a> 글'))
-    else: bl.append(bi(_al + 'Editor @yhk</a>', _al + '에디터 @yhk</a>'))
+    else: bl.append(bi(_al + '@yhk</a>', _al + '@yhk</a>'))
     def _mins(t, lang):
         plain = re.sub(r'<[^>]+>', ' ', markdown.markdown(t))
         return max(1, round((len(re.findall(r'\S', plain)) / 500) if lang == 'ko' else (len(plain.split()) / 220)))
@@ -1327,19 +1327,43 @@ def page_article(issue, i, B='../../../'):
     return inked(fix(h + body, B), issue)
 
 
+ABOUT_INTRO = [
+    '.webwobble은 웹을 둘러싼 변화와 그 이면의 의미를 탐구하는 독립 문화 매거진입니다.',
+    '알고리즘이 취향을 대신 고르고, 플랫폼의 변화가 창작과 유통의 방식을 바꾸며, 디지털 환경에서 축적된 기록이 사라지기도 하는 시대입니다. 기술과 미디어의 변화는 우리의 일상과 문화적 경험에 영향을 미치고 있으며, 사회와 제도의 변화 역시 우리가 세계를 이해하는 방식에 새로운 질문을 던지고 있습니다.',
+    '.webwobble은 이러한 현상을 단순한 뉴스나 유행으로 소비하는 데 그치지 않고, 그 배경과 맥락을 살펴보는 매체입니다. 철학과 문화, 예술과 미디어, 기술과 사회, 지역과 정책 등 다양한 분야를 넘나들며 동시대의 현상을 비판적으로 분석합니다. 논문과 통계, 공공 문서와 1차 자료 등을 바탕으로 사실관계를 검토하고, 서로 다른 분야의 관점을 연결해 하나의 현상을 다층적으로 이해하고자 합니다.',
+    '빠르게 생산되고 소비되는 정보의 흐름 속에서 쉽게 지나치는 변화와 충분히 논의되지 않은 문제를 기록하고 질문하는 것, .webwobble이 지향하는 읽기와 쓰기의 출발점입니다.',
+]
+ABOUT_VISION = ('웹의 변화를 읽고, 시대를 이해하는 독립적인 문화 아카이브',
+                '기술과 미디어, 문화와 사회의 변화를 기록하고 해석하는 독립적인 지식 아카이브를 지향합니다. 개별 현상을 시대적 맥락 속에서 바라보고, 빠르게 소비되는 정보 너머에 있는 의미와 쟁점을 탐구함으로써 동시대를 이해하는 새로운 관점과 지식을 축적하고자 합니다.')
+ABOUT_MISSION = [
+    ('변화의 맥락을 읽습니다.', '기술과 플랫폼, 취향과 창작, 사회와 제도에서 일어나는 변화를 개별 사건에 한정하지 않고 역사적·사회적·문화적 맥락에서 탐구합니다.'),
+    ('근거를 바탕으로 비판적으로 분석합니다.', '논문과 통계, 공공 문서와 1차 자료 등을 활용해 현상을 검증하고, 익숙한 통념과 단편적인 해석을 비판적으로 살펴봅니다.'),
+    ('분야와 관점을 연결합니다.', '철학과 예술, 문화와 정책, 기술과 사회 등 서로 다른 분야의 지식과 관점을 연결해 새로운 해석의 가능성을 모색합니다.'),
+    ('사라지는 것을 기록합니다.', '디지털 환경과 플랫폼의 변화 속에서 소실되거나 잊히는 기록, 장소와 이름, 취향과 문화적 흔적을 수집하고 보존합니다.'),
+    ('질문과 생각을 공유합니다.', '복잡한 현상과 전문적인 지식을 명료한 언어로 전달하고, 독자가 스스로 질문하고 판단할 수 있는 지적 기반을 마련합니다.'),
+]
+
+
+def about_html():
+    """소개 원고는 고문이 쓴 그대로. 영어 원고가 없으므로 영어 화면에도 같은 한국어 문장을 쓴다(영어 태그라인만 영어)."""
+    ko = lambda t: bi(esc(t), esc(t))
+    intro = ''.join(f'<p class="ab-p">{ko(t)}</p>' for t in ABOUT_INTRO)
+    mis = ''.join(f'<li><span class="ab-n">{i:02d}</span><div><b class="ab-t">{ko(t)}</b><p>{ko(d)}</p></div></li>' for i, (t, d) in enumerate(ABOUT_MISSION, 1))
+    return f'''<div class="ab-tag"><p class="ab-te hdf">Things that wobble on the web.</p><p class="ab-tk">웹에서 흔들리는 것들.</p></div>
+<div class="ab-intro"><p class="ab-lead">{ko(ABOUT_INTRO[0])}</p>{''.join(f'<p class="ab-p">{ko(t)}</p>' for t in ABOUT_INTRO[1:])}</div>
+<section class="ab-sec"><h2 class="ab-h"><span class="ab-hn">1.</span> <span class="hdf">비전</span> <span class="ab-he">Vision</span></h2>
+<p class="ab-st hdf">{ko(ABOUT_VISION[0])}</p><p class="ab-p">{ko(ABOUT_VISION[1])}</p></section>
+<section class="ab-sec"><h2 class="ab-h"><span class="ab-hn">2.</span> <span class="hdf">미션</span> <span class="ab-he">Mission</span></h2>
+<ol class="ab-ms">{mis}</ol></section>'''
+
+
+
 def page_about(B='../'):
     h = head(B, 'About', '소개', DESC_EN, DESC_KO)
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About .webwobble', '.webwobble 소개')}</h1></div></section>
 <section class="sec"><div class="in prose">
 <div class="abt-wm wm">{WM}</div>
-<p class="first">{bi(TAG_EN, TAG_KO)}</p>
-<h2 class="hdf">{hd('Mission', '미션')}</h2>
-<p>{bi('To read at length, in plain language and on the strength of papers and primary sources, what the web does to taste, records and institutions.', '웹이 취향과 기록, 제도에 일으키는 변화를 논문과 1차 자료로 뒷받침하며 길게, 쉬운 말로 읽는다.')}</p>
-<h2 class="hdf">{hd('Vision', '비전')}</h2>
-<p>{bi('An independent culture magazine that stays on a shifting subject until it is understood, on the web and in print.', '움직이는 주제를 이해가 될 때까지 따라가는 독립 문화 매거진이 된다. 웹과 인쇄본으로 함께 낸다.')}</p>
-<h2 class="hdf">{hd('Subjects', '주제')}</h2>
-<p>{bi('Taste and recommendation, platforms and internet culture, archives that disappear, cultural policy and regional institutions. The name takes .web and adds wobble, the shake of a spinning top before it falls.', '취향과 추천, 플랫폼과 인터넷 문화, 사라지는 기록, 문화정책과 지역 제도를 다룬다. 이름은 .web에 wobble을 붙인 것으로, wobble은 팽이가 쓰러지기 직전에 떠는 모양이다.')}</p>
-<p>{bi('Editor: @yhk. Every page has an English and a Korean version.', '에디터는 @yhk다. 모든 페이지에 영어판과 한국어판이 있다.')}</p>
+{about_html()}
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <section class="wb" id="wobble"><h2 class="hdf">{hd('Make your own', '흔들어 보기')}</h2>
 <p>{bi('Type a short line and it is set the .webwobble way: wavy letters, the spot colour and a pixel face. Save it as an image or share it.', '짧은 문구를 넣으면 .webwobble 방식으로 흔들린다. 물결 글자, 별색, 픽셀 글꼴이 적용되고 이미지로 저장하거나 공유할 수 있다.')}</p>
