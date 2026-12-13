@@ -15,7 +15,7 @@ category_en: Culture
 category: culture
 order: 20
 author: 에디터 @yhk
-summary_ko: 자존감은 제임스가 성공을 포부로 나눈 값으로 설명한 개념에서 출발해, 로젠버그의 척도와 1980년대 캘리포니아의 자존감 운동을 거쳐 서점과 일상의 말이 되었다. 이 글은 자기 평가를 가리키던 말이 자기를 설명하고 고치는 말로 바뀌는 과정을 밝히고자 한다.\n현재 원고는 서론과 계보까지이며, 바우마이스터 등의 2003년 검토와 오스·로빈스의 반론을 나란히 놓고 자존감의 효과를 둘러싼 논쟁을 정리한다. 이후 장은 집필 중이다.
+summary_ko: 자존감은 제임스가 성공을 포부로 나눈 값으로 설명한 개념에서 출발해, 로젠버그의 척도와 1980년대 캘리포니아의 자존감 운동을 거쳐 서점과 일상의 말이 되었다. 자기 평가를 가리키던 말이 자기를 설명하고 고치는 말로 바뀌는 과정을 따라간다.\n현재 원고는 서론과 계보까지이며, 바우마이스터 등의 2003년 검토와 오스·로빈스의 반론을 나란히 놓고 자존감의 효과를 둘러싼 논쟁을 정리한다. 이후 장은 집필 중이다.
 summary_en: Self-esteem began as William James's ratio of success to pretensions, passed through Rosenberg's scale and California's 1980s self-esteem movement, and became an everyday word. This partial draft covers the introduction and genealogy; later chapters are in progress.
 tags: 자존감 / self-esteem / 自尊心 / estime de soi / 자기 평가 / self-evaluation / 自己評価 / auto-évaluation / 조건부 자존감 / contingent self-worth / 条件付きの自己価値 / estime de soi conditionnelle
 date: 2026-12-12
