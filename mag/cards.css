@@ -152,3 +152,15 @@
  .art-text h2.ch.sv-split .shaft.flip .sh-g,.art-text h2.ch.sv-split .shaft.flip .sh-t,.art-text h2.ch.sv-split .shaft.flip .sh-f{grid-column:1}
  .art-text h2.ch.sv-wide .shaft{min-height:0}
 }
+
+/* ---- confirmed issue covers as images (adviser 12/13) ---- */
+.icover.icover-img{aspect-ratio:1586/2078;background:none!important;padding:0}
+.icover.icover-img img{display:block;width:100%;height:100%;object-fit:cover;image-rendering:auto}
+.iss .cvr[hidden]{display:none!important}
+.iss .cvr.cvr-img{background:none!important;aspect-ratio:1586/2078;min-height:0;border:0;display:block;box-shadow:0 30px 60px -30px rgba(11,11,11,.45)}
+.iss .cvr.cvr-img img{display:block;width:100%;height:100%;mix-blend-mode:normal;image-rendering:auto}
+.pagehd.has-cv>.in{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,360px);column-gap:56px;align-items:start}
+.pagehd.has-cv>.in>*{grid-column:1}
+.pagehd.has-cv .ihd-cv{grid-column:2;grid-row:1/span 8;margin:0}
+.pagehd.has-cv .ihd-cv img{display:block;width:100%;height:auto;image-rendering:auto;outline:1px solid rgba(11,11,11,.35);box-shadow:0 30px 60px -30px rgba(11,11,11,.55)}
+@media(max-width:980px){.pagehd.has-cv>.in{display:block}.pagehd.has-cv .ihd-cv{max-width:420px;margin:0 0 28px}}
