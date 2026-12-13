@@ -25,6 +25,8 @@ date: 2026-11-20
 
 ## 이 영화를 이렇게 볼 수도 있다
 
+> [질문] 이 영화는 청춘영화로만 읽으면 무엇이 보이지 않는가?
+
 「릴리 슈슈의 모든 것」은 흔히 청춘영화나 학원 잔혹극으로 분류된다. 교실과 동아리, 여름 여행과 합창 대회, 짝사랑이 나오고, 그 사이로 따돌림과 갈취와 폭력이 들어온다. 이 글은 청춘영화의 익숙한 장면들이 하나씩 제 구실을 잃어 가는 과정으로 이 영화를 읽어 보려 한다. 빼앗은 돈으로 떠난 오키나와에서 슈스케는 다른 아이가 되어 돌아온다. 합창 대회 날 요코는 자기가 편곡한 악보로 반 아이들이 부르는 노래 곁에 혼자 서 있다. 장르의 관습이 약속하던 보상이 하나씩 거두어지고, 그 빈자리에 화면 속 게시판 글이 들어선다.
 
 이 관점을 받쳐 주는 화두는 셋이다. 인터넷 게시판에서 모인 공동체가 무엇을 주고 무엇을 감추는가, 음악으로 구원받는다는 믿음이 어디까지 갈 수 있는가, 그리고 2000년 전후 일본의 디지털 문화가 이 이야기를 어떻게 낳았는가. 이야기를 따라가면서 세 가지를 차례로 짚는다.
@@ -40,7 +42,7 @@ date: 2026-11-20
 
 > [질문] 이 영화는 왜 게시판에서 먼저 시작되었는가?
 
-이 영화는 극장에 걸리기 전에 웹에서 먼저 시작되었다. 이와이 슌지*는 2000년 4월 인터넷 소설로 이 이야기를 열었다. 시네마투데이의 작품 소개에 따르면 이와이는 일반 독자 사이에 섞여 여러 개의 닉네임으로 게시판(BBS)*에 글을 올리며 이야기를 만들었고, 그 주고받음 속에서 카리스마 있는 가수 릴리가 태어났다.[^2] 영화는 이 소설을 바탕으로 한다. 〈살롱〉의 앤드루 오헤어(Andrew O'Hehir)도 이 영화를 이와이가 일본에서 시작한 일종의 온라인 연속극의 연장이라고 소개했다.[^3]
+이 영화는 극장에 걸리기 전에 웹에서 먼저 시작되었다. 이와이 슌지*는 2000년 4월 인터넷 소설로 이 이야기를 열었다. 시네마투데이의 작품 소개에 따르면 이와이는 일반 독자 사이에 섞여 여러 개의 닉네임으로 게시판(BBS)에 글을 올리며 이야기를 만들었고, 그 주고받음 속에서 카리스마 있는 가수 릴리가 태어났다.[^2] 영화는 이 소설을 바탕으로 한다. 〈살롱〉의 앤드루 오헤어(Andrew O'Hehir)도 이 영화를 이와이가 일본에서 시작한 일종의 온라인 연속극의 연장이라고 소개했다.[^3]
 
 [*] 이와이 슌지(岩井俊二)는 일본의 영화감독이다. 「러브레터」(1995), 「스왈로우테일」(1996), 「4월 이야기」(1998) 등을 만들었다. 게시판(BBS, bulletin board system)은 이용자가 글을 올리고 서로 답하는 웹 공간으로, 팬 모임과 익명 대화가 모이던 대표적인 형식이었다.
 
@@ -52,7 +54,7 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 영화는 시골 도시의 중학교를 배경으로 하스미 유이치와 호시노 슈스케, 두 소년의 입학부터 2학년까지를 따라간다. 시간 순서대로 가지 않는다. 이야기는 열네 살 유이치의 2학기 초에서 열리고, 중학교에 갓 들어간 1학년 봄과 그해 여름방학으로 돌아갔다가 다시 현재로 와서 남은 학기를 채운다.[^1] 이 구성은 청춘영화가 흔히 쓰는 성장의 직선을 처음부터 끊어 놓는다.
 
-서사의 순서를 이야기 속 시간 위에 그려 보면(그림 1), 영화가 어디서 열리고 어디로 건너뛰는지 한눈에 들어온다. 관객은 먼저 2학기 초입의 두 소년을 만나고, 그 뒤에 1학기로 돌아가 두 사람이 어떻게 여기까지 왔는지를 본 다음, 여름방학으로 건너뛰고, 현재로 돌아와 남은 학기를 본다. 순서가 바뀐 만큼 원인이 결과 뒤에 온다. 우정의 장면을 보는 관객은 이미 두 사람이 어떤 사이가 되어 있는지 아는 채로 그 우정을 본다. 청춘영화가 우정 장면에 담는 따뜻함이 이 영화에서는 늘 나중의 모습과 함께 읽힌다. 여름방학이 서사의 한가운데 놓이는 점도 눈에 띈다. 오키나와에서 슈스케가 달라지는 일이 중심에 있어서 그 앞과 뒤가 같은 사람의 전후로 읽힌다. 오헤어가 장면이 시간 순서대로 이어지지 않고 중요한 사건이 관객의 추론에 맡겨진다고 한 것은 이 구성을 가리킨다.[^3]
+서사의 순서를 이야기 속 시간 위에 그려 보면(그림 1), 영화가 어디서 열리고 어디로 건너뛰는지 한눈에 들어온다. 관객은 먼저 2학기 초입의 두 소년을 만나고, 그 뒤에 1학기로 돌아가 두 사람이 어떻게 여기까지 왔는지를 본 다음, 여름방학으로 건너뛰고, 현재로 돌아와 남은 학기를 본다. 순서가 바뀐 만큼 원인이 결과 뒤에 온다. 우정의 장면을 보는 관객은 이미 두 사람이 어떤 사이가 되어 있는지 아는 채로 그 우정을 본다. 청춘영화가 우정 장면에 담는 따뜻함이 이 영화에서는 늘 나중의 모습과 함께 읽힌다. 여름방학이 서사의 한가운데 놓이는 점도 눈에 띈다. 오키나와에서 슈스케가 달라지는 일이 중심에 있어서 그 앞과 뒤가 같은 사람의 전후로 읽힌다.
 
 <figure class="chart" id="fig1">
 <figcaption><b>그림 1</b> 서사의 순서, 이야기 속 시간 위에서</figcaption>
@@ -218,9 +220,11 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 영화 바깥에서 노래가 오래 살아남았다는 점도 다시 볼 만한 이유가 된다. 파월은 미츠키(Mitski)가 영화 「애프터 양」을 위해 릴리의 곡 「글라이드」를 다시 불렀다고 적었다.[^8] 영화가 만든 가공의 가수의 노래가 이십 년 뒤 다른 영화의 자리에서 다시 불린 것이다. 팬 사이트라는 형식이 사라졌어도 릴리라는 비어 있는 중심에 각자의 것을 채우던 방식은 노래로 이어졌다. 영화를 다시 보면 노래가 장면에 묶여 있던 때의 모습과 장면에서 풀려난 뒤의 모습이 함께 들린다.
 
-마지막으로 146분이라는 길이가 있다.[^2] 장면이 시간 순서대로 이어지지 않고 중요한 사건이 관객의 추론에 맡겨지는 영화이므로, 한 번에 집중해서 보지 않으면 빈틈이 크게 벌어진다. 콜은 이 영화를 보기 힘들지만 가슴 저리고 영상이 아름다운 작품이라고 평했다.[^9] 보기 힘든 이유와 아름다운 이유가 같은 구성에서 나온다는 점을 확인하려면 두 번째 관람이 필요하다.
+마지막으로 146분이라는 길이가 있다.[^2] 순서가 뒤섞이고 중요한 사건을 관객이 추론으로 메워야 하는 영화이므로, 한 번에 집중해서 보지 않으면 빈틈이 크게 벌어진다. 콜은 이 영화를 보기 힘들지만 가슴 저리고 영상이 아름다운 작품이라고 평했다.[^9] 보기 힘든 이유와 아름다운 이유가 같은 구성에서 나온다는 점을 확인하려면 두 번째 관람이 필요하다.
 
 ## 만든 이들과 영화의 위치
+
+> [질문] 누가 이 영화를 만들었고 어떤 자리에 놓이는가?
 
 시네마투데이의 작품 정보에 따르면 영화는 2001년 10월 6일 일본에서 개봉했고 상영 시간은 146분이다. 감독과 각본은 이와이 슌지, 음악은 고바야시 다케시, 촬영은 시노다 노보루, 배급은 록웰 아이즈다.[^2] 주연은 이치하라 하야토(유이치), 오시나리 슈고(슈스케), 이토 아유미(요코), 아오이 유(시오리)다. 릴리 슈슈의 노래는 가수 살류가 불렀다.[^2][^6]
 
@@ -247,6 +251,8 @@ DVD에는 이 인터넷 소설을 다룬 제작 과정 영상이 들어 있었�
 
 ## One way to see this film
 
+> [Question] What goes unseen if the film is read only as a youth film?
+
 All About Lily Chou-Chou is usually filed as a youth film or a school-cruelty film. It has classrooms and clubs, a summer trip and a choir contest, an unspoken crush, and between them bullying, extortion and violence. This piece proposes one reading: that the film is a process in which the set pieces of the youth film lose their function one by one. The summer trip does not deepen a friendship but becomes the place where a boy changes. The choir contest does not crown a class's harmony but shows how a girl is left out. Music comforts and does not save anyone. The rewards that genre convention promised are withdrawn, and posts from a bulletin board move into the empty places on screen.
 
 Three themes support this reading: what a community gathered on an internet bulletin board gives and hides; how far the belief in being saved by music can go; and how Japan's digital culture around 2000 produced this story. The piece takes up the three in turn as it follows the story.
@@ -262,7 +268,7 @@ Three themes support this reading: what a community gathered on an internet bull
 
 > [Question] Why did this film begin on a bulletin board first?
 
-The film started on the web before it reached a cinema. Shunji Iwai* opened the story as an internet novel in April 2000. According to Cinema Today's description, Iwai mixed in among ordinary readers, wrote on the bulletin board (BBS)* under several handles and built the story from the exchange, and in that exchange the charismatic singer Lily was born.[^2] The film is based on that novel. Andrew O'Hehir likewise described the film in Salon as continuing a sort of online soap opera Iwai launched in Japan.[^3]
+The film started on the web before it reached a cinema. Shunji Iwai* opened the story as an internet novel in April 2000. According to Cinema Today's description, Iwai mixed in among ordinary readers, wrote on the bulletin board (BBS) under several handles and built the story from the exchange, and in that exchange the charismatic singer Lily was born.[^2] The film is based on that novel. Andrew O'Hehir likewise described the film in Salon as continuing a sort of online soap opera Iwai launched in Japan.[^3]
 
 [*] Shunji Iwai is a Japanese film director who made Love Letter (1995), Swallowtail (1996) and April Story (1998), among others. A bulletin board (BBS, bulletin board system) is a web space where users post and answer one another; around 2000 it was a main form for fan communities and anonymous talk.
 
@@ -441,6 +447,8 @@ That the songs have lived on outside the film is another reason to see it again.
 Finally there is the length, 146 minutes.[^2] Since scenes do not run in order and key events are left to the viewer's inference, the gaps open wide unless one watches in one sitting. Coll called the film a difficult watch yet a poignant and beautiful one.[^9] To confirm that the reasons for the difficulty and for the beauty come from the same construction, a second viewing is needed.
 
 ## The makers and the film's place
+
+> [Question] Who made the film and where does it sit?
 
 According to Cinema Today's film data, the film opened in Japan on 6 October 2001 and runs 146 minutes. Shunji Iwai wrote and directed, Takeshi Kobayashi composed the music, Noboru Shinoda was the cinematographer and Rockwell Eyes distributed.[^2] The leads are Hayato Ichihara (Yuichi), Shugo Oshinari (Shusuke), Ayumi Ito (Yoko) and Yu Aoi (Shiori). Lily Chou-Chou's songs were sung by the singer Salyu.[^2][^6]
 

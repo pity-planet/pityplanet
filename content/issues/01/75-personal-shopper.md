@@ -42,6 +42,8 @@ date: 2026-11-18
 
 ## 이 영화를 이렇게 볼 수도 있다
 
+> [질문] 세 장르를 하나로 묶는 질문은 무엇인가?
+
 「퍼스널 쇼퍼」는 유령 이야기이자 심리 스릴러이고, 패션 세계를 배경으로 한 영화다. 세 장르를 한 질문으로 묶어 읽으면 이 영화는 대신 서는 사람의 영화다. 퍼스널 쇼퍼는 남을 대신해 사고 고르고, 영매는 죽은 사람을 대신해 말한다고 자처한다. 모린은 키라의 옷을 입는 순간 키라의 자리에 선다. 그리고 문자의 발신자는 누군가를 대신해 말을 거는 듯하면서 끝까지 누구인지 밝히지 않는다. 장르마다 이 대리의 구조를 다르게 변주한다.
 
 아사야스 자신이 이 영화를 콜라주라고 불렀고, 장르의 몸에 닿는 효과를 높이 사면서도 자신은 장르 감독의 반대편에 있다고 말했다.[^8] 대니얼 카스먼도 이 영화를 예술영화와 장르영화의 불순한 혼합으로 보았다.[^9] 불순하다는 말이 이 영화에는 칭찬으로도 들어맞는다. 각 장르가 관객에게 약속하는 보상을 영화가 조금씩 어긋나게 건네기 때문이다. 유령 이야기는 기다리던 유령을 주지 않고 다른 영혼을 보낸다. 스릴러는 범인을 붙잡지만 그 대목을 환호 없이 지나간다. 패션의 세계는 크리스 비스니예프스키(Chris Wisniewski)의 표현으로 초자본주의의 패션쇼에 가깝지만,[^5] 이 화려함의 주인인 키라는 쪽지와 현금으로만 모습을 비치다가 시신이 되어 나타난다.
@@ -214,6 +216,8 @@ date: 2026-11-18
 
 ## 만든 이들과 영화의 위치
 
+> [질문] 누가 이 영화를 만들었고 어떤 자리에 놓이는가?
+
 칸 영화제 공식 페이지에 따르면 「퍼스널 쇼퍼」의 상영 시간은 105분이고, 촬영은 요릭 르 소(Yorick Le Saux), 편집은 마리옹 모니에(Marion Monnier), 미술은 프랑수아르노 라바르트가 맡았다. 제작은 CG 시네마가 주도했고 뵈르텍스 수트라(프랑스), 시레나 필름(체코), 디테일필름(독일), 아르테 프랑스, 아르테 도이칠란트/WDR이 함께했다. 출연은 크리스틴 스튜어트(모린), 라스 아이딩어(잉고), 지그리 부아지(라라), 노라 폰 발트슈테텐(키라), 안데르스 다니엘센 리에(에르빈) 등이다.[^2]
 
 <figure class="plate" id="ph1">
@@ -263,6 +267,8 @@ Boos and a prize landing on the same film makes sense once you see what is insid
 </figure>
 
 ## One way to see this film
+
+> [Question] What single question ties the three genres?
 
 Personal Shopper is a ghost story, a psychological thriller and a film set in the world of fashion. This piece suggests tying the three genres into one question instead of taking them apart: a film about those who stand in for someone else. A personal shopper buys and chooses on behalf of another. A medium claims to speak for the dead. Maureen takes Kyra's place the moment she puts on Kyra's clothes. And the sender of the texts seems to address her on someone's behalf while never saying who. The genres vary this structure of proxy in different ways.
 
@@ -435,6 +441,8 @@ After a first viewing it is worth watching the repetitions. A glass rises and br
 The expectation that first produced the boos, an expectation of a conventional ending, feels different on a second viewing. The first time, one wants the identity of the sender and the culprit of the murder and waits for the satisfaction of the answer. The second time one sees where the answer is placed. It becomes clear that after asking who, the film turns the direction of the question toward Maureen. Read as a film of mourning, what stays unresolved is used as material.
 
 ## The makers and the film's place
+
+> [Question] Who made the film and where does it sit?
 
 According to the Cannes festival's official page, Personal Shopper runs 105 minutes, with Yorick Le Saux as cinematographer, Marion Monnier as editor and François-Renaud Labarthe as production designer. CG Cinéma was the main producer, with Vortex Sutra (France), Sirena Film (Czech Republic), Detailfilm (Germany), Arte France and Arte Deutschland/WDR. The cast includes Kristen Stewart (Maureen), Lars Eidinger (Ingo), Sigrid Bouaziz (Lara), Nora von Waldstätten (Kyra) and Anders Danielsen Lie (Erwin).[^2]
 
