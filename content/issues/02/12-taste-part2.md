@@ -394,7 +394,6 @@ date: 2026-12-18
 25. 뉴시스. 「SNS 세대차이…Z세대는 '인스타그램', 50·60대는 '밴드'」(정보통신정책연구원 「세대별 SNS 이용 현황」, 한국미디어패널조사 기반). 2024.5.21. https://www.newsis.com/view/NISX20240521_0002741833
 26. Kijima, Yoshimasa. "Cultural Omnivorousness of Young People in Japan, South Korea, and the United States: Using Latent Class Analysis." Japanese Journal of Sociology 34(1) (2025): 6–23. https://doi.org/10.1111/ijjs.12175
 27. Hennion, Antoine. "Those Things That Hold Us Together: Taste and Sociology." Cultural Sociology 1(1) (2007): 97–114. https://doi.org/10.1177/1749975507073923
-28. 연합뉴스 분석 보도: 아시아경제. 「크로플·탕후루·두쫀쿠로 본 소비 변화」. 김은하. 2026.2.8. https://view.asiae.co.kr/article/2026020810004309195
 
 === en
 <p class="kw"><span>Keywords</span> taste, display, consumption, sign value, cultural capital, curation, popup store, social media, experience economy</p>
