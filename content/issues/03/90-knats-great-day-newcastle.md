@@ -258,34 +258,34 @@ date: 2026-12-09
 
 ## 참고문헌
 
-1. Nick Loss-Eaton Media. 「Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…」(영어). 2026년 5월 1일. 곡 목록, 크레디트, 평 발췌. https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/
-2. The Line of Best Fit. 「Knats announce Geordie Greep-produced album, A Great Day In Newcastle」(영어). 2026년 1월 9일. https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle
+1. Nick Loss-Eaton Media. 「Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…」(영어). 2026.5.1. 곡 목록, 크레디트, 평 발췌. https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/
+2. The Line of Best Fit. 「Knats announce Geordie Greep-produced album, A Great Day In Newcastle」(영어). 2026.1.9. https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle
 3. The Line of Best Fit. 「Knats sign to Fontana, reveal new release date for Geordie Greep-produced album」(영어). https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana
-4. Radio X. 2026년 7월 30일. 「Mercury Prize 2026 shortlist revealed: See the 12 nominated albums」(영어). https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/
-5. Official Charts. 2026년 10월 22일. 「RAYE announced as winner of 2026 Mercury Prize」(영어). https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/
-6. Nick Roseblade. 「Knats – A Great Day In Newcastle」(영어). Clash. 2026년 5월 1일. https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/
-7. Maddi Fearn. 「Knats – A Great Day in Newcastle」(영어). Far Out. 2026년 5월 7일. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/
-8. Joel Newman. 「A Great Day in Newcastle」(영어). Amplify: Journeys in Jazz. 2026년 5월 27일. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle
+4. Radio X. 2026.7.30. 「Mercury Prize 2026 shortlist revealed: See the 12 nominated albums」(영어). https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/
+5. Official Charts. 2026.10.22. 「RAYE announced as winner of 2026 Mercury Prize」(영어). https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/
+6. Nick Roseblade. 「Knats – A Great Day In Newcastle」(영어). Clash. 2026.5.1. https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/
+7. Maddi Fearn. 「Knats – A Great Day in Newcastle」(영어). Far Out. 2026.5.7. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/
+8. Joel Newman. 「A Great Day in Newcastle」(영어). Amplify: Journeys in Jazz. 2026.5.27. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle
 9. 「Mercury Prize」(영어). Wikipedia. https://en.wikipedia.org/wiki/Mercury_Prize
 10. 「New Forms: Roni Size, Reprazent and the 1997 Mercury Prize」(영어). d-n-b.co.uk. https://d-n-b.co.uk/read/history/new-forms-roni-size-reprazent-and-the-1997-mercury-prize
 11. 「Ezra Collective win the 2023 Mercury Prize for 'Where I'm Meant To Be'」(영어). NME. https://www.nme.com/news/music/ezra-collective-win-the-2023-mercury-prize-for-where-im-meant-to-be-3494841
 12. Newcastle United. 「Stan Woodward and Cooper Robson of Knats: Mercury Prize interview」(영어). https://www.newcastleunited.com/en/news/stan-woodward-cooper-robson-knats-mercury-prize-interview
 13. Marshall Gu. 「Knats」(영어). Free City Rhymes. https://freecityrhymes.substack.com/p/knats
 14. Clash. 「Knats Present Their Guide To Newcastle」(영어). https://www.clashmusic.com/features/knats-present-their-guide-to-newcastle/
-15. Jay Cohen. 「Long Read // Newcastle jazz wizards Knats on their upcoming album」(영어). When The Horn Blows. 2026년 5월 6일. https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle
+15. Jay Cohen. 「Long Read // Newcastle jazz wizards Knats on their upcoming album」(영어). When The Horn Blows. 2026.5.6. https://whenthehornblows.com/content/2026/5/6/long-read-newcastle-jazz-wizards-knats-on-their-upcoming-album-a-great-day-in-newcastle
 16. 「Knats」(영어). Wikipedia. https://en.wikipedia.org/wiki/Knats
 17. 「Knats: From Newcastle with Lotsa Love」(영어). DownBeat. https://downbeat.com/news/detail/knats-from-newcastle-with-lotsa-love
 18. Prescription Music PR. 「Knats announce new album ‘A Great Day In Newcastle’ produced by and featuring Geordie Greep」(영어). https://www.prescriptionmusicpruk.com/press-releases/knats-announce-new-album-a-great-day-in-newcastle-produced-by-and-featuring-geordie-greep
 19. Loick Tyson. 「Knats Are the Best Band in Britain」(영어). Noisemelt. https://noisemelt.substack.com/p/knats-are-the-best-band-in-britain
-20. Ewan Gleadow. 「Knats – A Great Day in Newcastle Review」(영어). Cult Following. 2026년 5월 1일. https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/
-21. Frank Wilkins. 「Stories from the North: Knats’ A Great Day In Newcastle (2026)」(영어). Reel Reviews. 2026년 7월 6일. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album
+20. Ewan Gleadow. 「Knats – A Great Day in Newcastle Review」(영어). Cult Following. 2026.5.1. https://cultfollowing.co.uk/2026/05/01/knats-a-great-day-in-newcastle-review/
+21. Frank Wilkins. 「Stories from the North: Knats’ A Great Day In Newcastle (2026)」(영어). Reel Reviews. 2026.7.6. https://www.reelreviews.com/original-synths-1/deadwax-noir/knats-great-day-newcastle-album
 22. Apple Music. 「A Great Day In Newcastle」 곡 목록과 곡 길이(영어). https://music.apple.com/us/album/a-great-day-in-newcastle/1893347579
-23. 「ORGAN THING: Well Knats and their Jazz is always worth checking out…」(영어). Organ Thing. 2026년 1월 9일. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/
+23. 「ORGAN THING: Well Knats and their Jazz is always worth checking out…」(영어). Organ Thing. 2026.1.9. https://organthing.com/2026/01/09/organ-thing-well-knats-and-their-jazz-are-always-worth-checking-out-and-this-time-they-have-geordie-greep-on-board/
 24. Directors' Library. 「'Wor Jackie' Knats」(영어). 2026년 2월. https://directorslibrary.com/2026/latest/music-videos/wor-jackie-knats/
 25. Prescription Music PR. 「Newcastle trailblazers Knats share new video for ‘Never Gonna Be A Boxer’」(영어). https://www.prescriptionmusicpruk.com/press-releases/newcastle-trailblazers-knats-share-new-video-for-never-gonna-be-a-boxer
 26. The Line of Best Fit. 「The Best Albums of 2026 Ranked」(영어). https://www.thelineofbestfit.com/features/articles/2026-best-albums-ranked
 27. 「Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'」(영어). NME. https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258
-28. All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026년 11월 20일. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
+28. All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026.11.20. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
 29. BBC Music. 「Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026」(영어). YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY
 
 === en
