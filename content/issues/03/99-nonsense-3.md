@@ -296,11 +296,11 @@ date: 2026-12-28
 1. 村上春樹. 『ランゲルハンス島の午後』. 1986.
 2. 김난도 외. 『트렌드 코리아 2018』. 미래의창, 2017.
 3. Huizinga, Johan. *Homo Ludens: Proeve eener bepaling van het spel-element der cultuur*. Haarlem: H. D. Tjeenk Willink, 1938.
-4. Simon, Herbert A. "Rational Choice and the Structure of the Environment." *Psychological Review* 63(2), 1956, pp. 129–138.
-5. Schwartz, Barry, Andrew Ward, John Monterosso, Sonja Lyubomirsky, Katherine White, and Darrin R. Lehman. "Maximizing versus Satisficing: Happiness Is a Matter of Choice." *Journal of Personality and Social Psychology* 83(5), 2002, pp. 1178–1197.
-6. Iyengar, Sheena S., Rachael E. Wells, and Barry Schwartz. "Doing Better but Feeling Worse: Looking for the 'Best' Job Undermines Satisfaction." *Psychological Science* 17(2), 2006, pp. 143–150.
-7. Winnicott, D. W. "Transitional Objects and Transitional Phenomena: A Study of the First Not-Me Possession." *International Journal of Psycho-Analysis* 34, 1953, pp. 89–97.
-8. Granovetter, Mark S. "The Strength of Weak Ties." *American Journal of Sociology* 78(6), 1973, pp. 1360–1380.
+4. Simon, Herbert A. 「Rational Choice and the Structure of the Environment」. *Psychological Review* 63(2), 1956, pp. 129–138.
+5. Schwartz, Barry, Andrew Ward, John Monterosso, Sonja Lyubomirsky, Katherine White, and Darrin R. Lehman. 「Maximizing versus Satisficing: Happiness Is a Matter of Choice」. *Journal of Personality and Social Psychology* 83(5), 2002, pp. 1178–1197.
+6. Iyengar, Sheena S., Rachael E. Wells, and Barry Schwartz. 「Doing Better but Feeling Worse: Looking for the 'Best' Job Undermines Satisfaction」. *Psychological Science* 17(2), 2006, pp. 143–150.
+7. Winnicott, D. W. 「Transitional Objects and Transitional Phenomena: A Study of the First Not-Me Possession」. *International Journal of Psycho-Analysis* 34, 1953, pp. 89–97.
+8. Granovetter, Mark S. 「The Strength of Weak Ties」. *American Journal of Sociology* 78(6), 1973, pp. 1360–1380.
 
 === en
 Someone is standing over a can of beer bought on the way home from work, lining it up on the dining table. Today's small happiness is being recorded. Recording it small takes, oddly, a lot of hands. The beer has to be poured into a glass, the glass has to be a rather nice one, and the light has to come down a notch for the picture to work. By the third angle, the foam has settled. At this point it is hard to say whether a small happiness has been enjoyed or produced.
