@@ -1235,7 +1235,8 @@ def page_article(issue, i, B='../../../'):
             _pl, _pc = webplates.plate(a)
             if _pl: cover = f'<figure class="art-plate">{_pl}' + (f'<figcaption>{_pc}</figcaption>' if _pc else '') + '</figure>'
         except Exception as e: print('plate skipped', a['slug'], e)
-    dt = esc(fm.get('date', '').replace('-', '.'))
+    _d = str(fm.get('date', ''))
+    dt = f'<time datetime="{esc(_d[:10])}">{esc(_d.replace("-", "."))}</time>' if _d else ''
     bl = [dt] if dt else []
     bl.append(bi(esc(issue_name(issue['fm'], 'en')), esc(issue_name(issue['fm'], 'ko'))))
     bl.append(bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko'))))
