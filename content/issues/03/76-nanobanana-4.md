@@ -21,7 +21,7 @@ order: 3
 author: @yhk
 summary_ko: AI 예술이 정당하려면 동의를 받은 데이터와 집단적 보상, 사용 고지가 최소한 필요하며, 지금의 AI 예술은 대부분 양식과 도구에 머물지만 모델과 데이터의 배치를 작품으로 삼는 실천에서 열한 번째 예술이 나올 수 있다는 것이 이 글의 주장이다. 피해가 출력이 아니라 집단 단위로 발생하기 때문이다.\n사람들이 AI 결과물을 소비하면서도 낮게 평가하는 모순은 소비는 신뢰에서, 감점은 권위의 부재에서 나온다는 두 판단으로 푼다. AI 예술이 독립된 예술이 될 수 있는지 궁금한 독자에게 권한다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
-date: 2026-12-20
+date: 2026-12-08
 ---
 === ko
 ## 6. AI 예술과 윤리

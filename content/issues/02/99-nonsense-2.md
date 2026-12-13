@@ -22,7 +22,7 @@ author: @yhk
 summary_ko: 쉬어도 쉰 것 같지 않은 것은 시간을 돈으로 셈하고 쉼마저 재고 배우고 전시하게 만드는 흐름이 쉬는 시간에도 죄책감을 붙이기 때문이라는 것이 이 글의 농담 섞인 진단이다. 혼자 있게 했더니 전기 충격을 택했다는 실험과 반론, 심사 기준이 붙은 멍때리기 대회를 예로 든다.\n취미도 장비를 사서 기록하고 공유하는 순서를 밟는다. 글은 제목이 틀렸다고 인정하며 끝난다. 쉬는 날에도 뭔가 해야 할 것 같은 독자가 가볍게 읽을 글이다.
 summary_en: This column looks lightly at why a day off does not feel like rest, along three lines. In one experiment some participants chose to give themselves electric shocks rather than sit alone in a room, and the reading that people prefer doing something to doing nothing is met by the reply that sitting and thinking was not that bad. The 2014 Space Out Competition at Seoul Plaza shows that once judging rules are attached to doing nothing, there are people who do it well and people who do it badly, and neuroscience that finds the resting brain is not resting stands behind the scene. An old habit of counting time as money, and the sequence of gear, records and sharing that follows a hobby, feed the guilt over idle hours. The column ends by admitting that its title is wrong.
 tags: 휴식 / rest / 休息 / repos / 멍때리기 / space out / ぼんやり / rêverie / 죄책감 / guilt / 罪悪感 / culpabilité / 헛소리 / nonsense / 戯言 / sornettes
-date: 2026-12-30
+date: 2026-11-30
 ---
 === ko
 쉬는 날의 일정표를 짜는 사람이 있다. 오전에는 쉬고 오후에는 더 쉰다고 적어 놓고 나면 쉬는 일이 일정이 된다. 일정이 되면 소화하지 못한 일정이 생기고, 소화하지 못한 일정이 생기면 그날은 쉬었는데도 밀린 기분이 든다. 이 일정표에는 보통 낮잠 한 시간이 들어 있다. 낮잠을 한 시간 자겠다고 알람을 맞춰 두는 사람은 알람이 울리기 전에 이미 한 번 깬다. 한 시간을 제대로 자는지 감시하려는 마음이 잠 속까지 따라 들어오기 때문이다.

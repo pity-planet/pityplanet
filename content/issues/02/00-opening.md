@@ -17,7 +17,7 @@ author: @yhk
 summary_ko: 서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아옵니다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않습니다.\n그래서 편집부는 기록을 누가 어디에 어떻게 보관해야 하는지를 2호의 물음으로 삼았습니다. 온스테이지 같은 서비스가 닫힌 뒤의 인디 공연 유통, 공연장과 시장의 기록, 사라지는 웹 페이지를 이 물음으로 이어 읽자고 제안합니다.
 summary_en: An opening letter on why Issue 2 is named for moving boxes: the export file is all a closing service leaves behind, and neighbors do not move with the belongings.
 tags: 이삿짐 / moving boxes / 引越し / déménagement / 아카이브 / archive / アーカイブ / archives / 사라지는 웹 / vanishing web / 消えるウェブ / web disparu
-date: 2026-12-01
+date: 2026-11-01
 ---
 === ko
 인디 음악 창구 온스테이지는 2010년부터 13년 동안 매주 음악가 한 팀을 찍어 소개했습니다. 그 창구가 닫힌 뒤로 거기 쌓인 영상과 소개 글은 어디서 다시 보아야 할지 찾기 어려워졌습니다. 1호에서 무엇이 내 취향을 골라 주는지 따라갔다면, 2호를 준비하며 편집부가 붙든 질문은 그렇게 고르고 모은 것들이 놓여 있던 곳이 사라지면 무슨 일이 생기는가였습니다. 처음 붙인 가제도 '창구가 닫힌 뒤'였습니다.

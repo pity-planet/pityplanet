@@ -21,7 +21,7 @@ author: @yhk
 summary_ko: 한국 사람들은 현실에서 노력만으로 성공하기 어렵다고 보면서도 능력에 따른 보상이라는 원칙은 놓지 않으며, 이 이중성이 공정을 둘러싼 갈등을 더 거세게 만든다는 것이 이 글의 해석이다. 부모의 지원 없이 노력만으로 성공할 수 있다는 데 21.3%만 동의했지만, 능력으로 보상받아야 한다는 데는 77.5%가 동의했다.\n능력주의는 제도, 신념, 규범의 세 층을 한 단어가 한꺼번에 가리켜 논쟁이 어긋난다. 그렇다고 능력 자체를 부정할 수는 없다는 점도 함께 말한다. 공정 논쟁이 왜 자주 엇갈리는지 알고 싶은 독자에게 권한다.
 summary_en: Meritocracy began in 1958 as Michael Young's satire and now works in Korean everyday speech as a near synonym of fairness. This study reads it as three layers, institution, belief and norm, and argues that debates misfire because one word names all three. Only 21.3% agreed in 2022 that effort brings success, yet 77.5% in 2025 agreed that rewards should follow ability regardless of origin.
 tags: 능력주의 / meritocracy / 能力主義 / méritocratie / 공정 / fairness / 公正 / équité / 귀인 / attribution / 帰属 / attribution / 공정세계 믿음 / belief in a just world / 公正世界信念 / croyance en un monde juste / 자기 낙인 / self-stigma / 自己スティグマ / auto-stigmatisation
-date: 2026-12-12
+date: 2026-11-03
 ---
 === ko
 <p class="kw"><span>주제어</span> 능력주의, 공정, 귀인, 공정세계 믿음, 능력주의의 역설, 교육 신분, 인천국제공항 보안검색, 불평등 인식</p>

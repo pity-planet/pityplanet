@@ -21,7 +21,7 @@ order: 5
 author: @yhk
 summary_ko: AI 예술은 미적 문제이기 전에 생산관계의 문제이며, 작가는 결정하고 책임지며 물음을 받는 몸이라는 것이 이 글의 주장이다. 모델은 집단의 표현과 노동, 전력과 광물로 구성되고 소수 기업이 소유하므로, 음반사의 소송이 말하는 시장 대체와 크로퍼드가 말하는 추출이 논의의 중심에 놓인다.\n프롬프트 사용자와 기업, 원작자 어느 이름도 결과물을 묶지 못하며, 작가와 원작자가 일치한 헌던이 대비 사례가 된다. AI 예술의 소유와 책임이 누구에게 있는지 궁금한 독자에게 권한다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
-date: 2026-12-20
+date: 2026-11-15
 ---
 === ko
 ## 4. AI 예술과 물질

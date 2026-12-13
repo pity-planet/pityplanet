@@ -24,7 +24,7 @@ author: @yhk
 summary_ko: 자존감은 자기 평가를 재던 개념이 자기를 설명하고 고치는 말로 바뀌면서, 학업과 진로에 평가가 몰린 한국에서 개인이 갖추어야 할 덕목처럼 퍼졌다는 것이 이 글의 설명이다. 2025년 청소년의 가장 큰 스트레스는 학업 39.9%와 진로 24.9%였다.\n자존감은 정신건강의 신호로 쓸모가 있지만 이 조사들은 자존감을 직접 재지 않았으므로 인접 지표로만 읽어야 한다. 자존감이라는 말 뒤에 무엇이 있는지 먼저 묻자고 제안하는 글이며, 자존감을 높이라는 말에 지친 독자에게 권한다.
 summary_en: Self-esteem began as William James's ratio of success to pretensions, passed through Rosenberg's ten-item scale and California's 1980s self-esteem movement, and became an everyday word. This study traces how a word for self-evaluation turned into a word for explaining and fixing oneself, and where it shifts from a helpful tool to a trap. Korean youth named study (39.9%) and career (24.9%) as their biggest stress in 2025, and stress, depression and loneliness rose together between 2020 and 2024.
 tags: 자존감 / self-esteem / 自尊心 / estime de soi / 자기 평가 / self-evaluation / 自己評価 / auto-évaluation / 조건부 자존감 / contingent self-worth / 条件付きの自己価値 / estime de soi conditionnelle
-date: 2026-12-12
+date: 2026-12-05
 ---
 === ko
 <p class="kw"><span>주제어</span> 자존감, 자아존중감, 자기 평가, 조건부 자존감, 사회적 비교, 자기연민, 자기계발</p>

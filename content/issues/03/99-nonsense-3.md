@@ -22,7 +22,7 @@ author: @yhk
 summary_ko: 소소한 행복이 피곤해진 것은 이름이 붙은 순간부터 챙겨야 할 목록이 되었기 때문이며, 모든 일에 의미를 붙이지 않고 적당히 좋아하고 적당히 싫어할 자유가 필요하다는 것이 이 글의 농담 섞인 주장이다. 소확행은 1986년 수필집에서 나온 말로 2017년 한국에 소개되었다.\n최선을 찾는 사람은 결과가 더 좋아도 만족이 낮을 수 있다는 연구와, 괜찮다는 말이 거절과 승낙과 평가를 겸하는 한국어의 사정을 근거로 든다. 글은 연재 제목에 든 소고라는 말로 끝난다. 사는 일에 의미를 너무 많이 붙이느라 지친 독자가 가볍게 읽을 글이다.
 summary_en: Starting from the fact that recording a small happiness now takes effort that is not small, this column looks lightly at the habit of attaching meaning to everything and at the value of "good enough." The Korean term for small but certain happiness comes from a 1986 essay collection by Haruki Murakami and was introduced to Korea by a 2017 trend book, after which it became a list to be kept up. Herbert Simon's 1956 term satisficing and later studies show that people who look for the best can get better results yet feel less satisfied. Using the fact that the Korean word for "fine" serves as refusal, consent and verdict at once, the column notes how a middling opinion fails to count as an opinion in conversation. It ends on the word in the series title, which also names a small drum.
 tags: 소확행 / small but certain happiness / 小確幸 / petit bonheur / 만족화 / satisficing / 満足化 / satisficing / 의미 / meaning / 意味 / sens / 헛소리 / nonsense / 戯言 / sornettes
-date: 2026-12-28
+date: 2026-12-13
 ---
 === ko
 퇴근길에 산 캔맥주를 식탁에 올려 놓고 각도를 잡는 사람이 있다. 오늘의 소소한 행복을 찍어 두려는 참이다. 소소하게 기록하려면 의외로 손이 많이 간다. 맥주는 컵에 따라야 하고, 컵은 조금 괜찮은 것이어야 하고, 불은 한 단계 낮춰야 사진이 그럴듯하다. 세 번째 각도에서 거품이 가라앉는다. 이쯤 되면 누린 것보다 제작한 쪽에 가깝다.

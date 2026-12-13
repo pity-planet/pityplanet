@@ -22,7 +22,7 @@ author: @yhk
 summary_ko: 「취향에 관한 소고」 마지막 편의 결론은 취향이 처음부터 발견과 연출이 섞인 일이고, 지금의 위기는 그 순환이 빨라지고 보상이 정해지는 구조에 있으며, 취향의 자율은 환경을 어떻게 짜느냐에도 달려 있다는 것이다. 유행의 반감기가 크로플 163일에서 두바이 쫀득쿠키 17일로 줄었다는 보도가 출발점이다.\n알고리즘을 원인으로 단정하지 않고, 판단에 필요한 이유와 시간이 쌓일 여지가 줄고 있는지를 진단한다. 내 취향이 누구의 판단인지 되묻게 되는 독자에게 권한다.
 summary_en: This is the last of three essays on taste and contemporary life. It asks under what conditions taste can stand on one's own judgment in an environment where recommendation, reaction and trend overlap. The starting points are a report that the half-life of dessert crazes fell from 163 days for the croffle to 17 days for the Dubai chewy cookie, and an August 2026 Embrain survey in which 60.7% put their own mood before others' evaluation while 50.3% said they consider social gaze when deciding. Studies of recommender diversity differ by individual, group and indicator, choice overload shows no stable effect in meta-analyses, and the resource-depletion account of decision fatigue was not supported in a large replication. The essay does not name algorithms as the cause. Using self-determination theory, Kant's judgment of taste and Hennion's practice of taste, it diagnoses a shrinking room for the reasons and time that taste needs to stand on its own judgment. It concludes that taste has always mixed discovery and staging, and that the crisis lies in the speed of the loop and its structure of rewards.
 tags: 취향 / taste / 趣味 / goût / 알고리즘 / algorithm / アルゴリズム / algorithme / 선택 과부하 / choice overload / 選択過多 / surcharge de choix / 유행 / trend / 流行 / tendance / 자율성 / autonomy / 自律 / autonomie / 칸트 / Kant / カント / Kant
-date: 2026-12-20
+date: 2026-12-09
 ---
 === ko
 <p class="kw"><span>주제어</span> 취향, 알고리즘 추천, 선택 과부하, 유행의 반감기, 자기결정이론, 내재적 동기, 칸트, 취미판단, 공통감</p>

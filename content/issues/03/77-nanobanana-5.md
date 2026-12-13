@@ -21,7 +21,7 @@ order: 4
 author: @yhk
 summary_ko: AI 예술을 하위문화로 묶는 것은 범주 오류이며, 표준을 비트는 실천만 소수적이 될 수 있고 나머지는 구조상 주류라는 것이 이 연재 마지막 글의 주장이다. AI 예술은 위에서 내려온 스타일이고 처음부터 상품 형태이며 하위문화 자본이 모델 갱신마다 사라진다.\n행정은 문화예술진흥법과 문화산업진흥 기본법의 칸막이를 넘어 동의와 데이터, 보상, 기록 같은 학습 단계의 조건을 정비하고 공동 공모와 공동 심사로 대응해야 한다고 제안한다. 셰어와 헌던을 두 조건이 함께 충족된 선례로 들어 연재를 맺는다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
-date: 2026-12-20
+date: 2026-12-09
 ---
 === ko
 ## 9. AI 예술과 하위문화
