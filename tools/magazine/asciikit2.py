@@ -839,12 +839,9 @@ FUNCS = {
     'grammar-ai-creation': tiles, 'grammar-ai-creation-2': filmstrip, 'grammar-ai-creation-3': drift, 'keywords-meritocracy': balance,
     'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
     'internet-culture-jeonnam-gwangju': addressbar,
-<<<<<<< Updated upstream
     'woo-huijun-rookie': bassneck,
     'talk-talk-spirit-of-eden': cassette,
-=======
     'talk-talk-laughing-stock': wessex,
->>>>>>> Stashed changes
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
 
@@ -912,15 +909,12 @@ CAP = {
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
                                 '그림: 계획 넷의 기간을 2011~2030년 한 축에 놓았다. 주황 빗금은 계획이 없던 해로, 문화진흥 2020~2022년, 지역문화 2025년, 콘텐츠산업 2017~2023년, 공예문화 2023~2025년이다.'),
-<<<<<<< Updated upstream
     'woo-huijun-rookie': ('Drawing: four strings for four releases, one O for each track: 9, 6, 5 and 15 tracks, 133 minutes 25 seconds in all. The second album is split in two discs of 7 and 8. The @ is Spacious House, the song that won Best Alternative Rock Song.',
                           '그림: 앨범 네 장을 현 네 줄로 놓고 곡마다 O 하나를 찍었다. 9곡, 6곡, 5곡, 15곡이고 모두 133분 25초다. 〈선모〉는 7곡과 8곡의 두 장으로 나뉜다. @는 최우수 얼터너티브 록 노래를 받은 〈넓은 집〉이다.'),
     'talk-talk-spirit-of-eden': ('Drawing: the cassette Talk Talk handed to EMI between 24 February and 1 March 1988, with the six tracks and their lengths (40:41 in all). Beside the reels, the two ways of counting three months: the court counted from 28 February, EMI from 25 March, and the notice came on 14 June.',
                                  '그림: 토크 토크가 1988년 2월 24일부터 3월 1일 사이에 EMI에 건넨 카세트와 여섯 곡의 길이(모두 40분 41초). 릴 옆에는 석 달을 세는 두 방법을 적었다. 법원은 2월 28일부터, EMI는 3월 25일부터 셌고, 통지는 6월 14일에 왔다.'),
-=======
     'talk-talk-laughing-stock': ('Drawing: the live room of Wessex Studio One seen from above, to scale (15 m by 10 m). The drum microphone stood about 30 feet (9.1 m) from the kit, near the control-room window, so the sound reached it some 26.7 milliseconds late.',
                                  '그림: 웨섹스 스튜디오 1번 방을 위에서 본 도면(15m×10m, 축척대로). 드럼 마이크는 드럼에서 30피트(약 9.1m) 떨어진 조정실 창 가까이에 있었고, 소리는 26.7밀리초 늦게 닿았다.'),
->>>>>>> Stashed changes
     'nonsense-1': ('Drawing: a name tag, filled in.', '그림: 이름표. 칸을 채웠다.'),
     'nonsense-2': ('Drawing: a hammock between two trees.', '그림: 나무 두 그루 사이에 건 해먹.'),
     'nonsense-3': ('Drawing: a spirit level. The bubble is off the centre marks and inside the outer ones.', '그림: 수평계. 기포는 가운데 눈금에서 벗어났지만 바깥 눈금 안에 있다.'),
