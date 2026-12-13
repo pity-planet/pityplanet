@@ -590,26 +590,26 @@ date: 2026-12-28
 8. 뉴스저널리즘. 「30주년 맞은 한국 인디 음악…'라이브 공연'은 어디에」. 2025.2.27. https://www.ngetnews.com/news/articleView.html?idxno=520862
 9. 아시아투데이. 「공연시장 다시 뛰었다…지난해 티켓 판매 1조 7000억 '역대 최대'」. 2026.3.11. https://m.news.nate.com/view/20260311n23602
 10. 아시아경제. 「3분기 공연시장 역대 최대…'대형 공연' 쏠림 뚜렷」. 2025.10.29. https://www.asiae.co.kr/article/2025102917165138885
-11. Behr, Adam, Matt Brennan, Martin Cloonan, Simon Frith, and Emma Webster. "Live Concert Performance: An Ecological Approach." *Rock Music Studies* 3(1), 2016, pp. 5–23.
+11. Behr, Adam, Matt Brennan, Martin Cloonan, Simon Frith, and Emma Webster. 「Live Concert Performance: An Ecological Approach」. *Rock Music Studies* 3(1), 2016, pp. 5–23.
 12. Webster, Emma, Matt Brennan, Adam Behr, Martin Cloonan, and Jake Ansell. *Valuing Live Music: The UK Live Music Census 2017 Report*. 2018.
-13. Webster, Emma, Matt Brennan, Adam Behr, Martin Cloonan, and Jake Ansell. "Making Live Music Count: The UK Live Music Census." *Popular Music and Society* 43(5), 2020, pp. 501–522. doi:10.1080/03007766.2019.1627658
-14. Nieborg, David B., and Thomas Poell. "The Platformization of Cultural Production: Theorizing the Contingent Cultural Commodity." *New Media & Society* 20(11), 2018, pp. 4275–4292. doi:10.1177/1461444818769694
-15. Morris, Jeremy Wade. "Curation by Code: Infomediaries and the Data Mining of Taste." *European Journal of Cultural Studies* 18(4–5), 2015, pp. 446–463. doi:10.1177/1367549415577387
+13. Webster, Emma, Matt Brennan, Adam Behr, Martin Cloonan, and Jake Ansell. 「Making Live Music Count: The UK Live Music Census」. *Popular Music and Society* 43(5), 2020, pp. 501–522. doi:10.1080/03007766.2019.1627658
+14. Nieborg, David B., and Thomas Poell. 「The Platformization of Cultural Production: Theorizing the Contingent Cultural Commodity」. *New Media & Society* 20(11), 2018, pp. 4275–4292. doi:10.1177/1461444818769694
+15. Morris, Jeremy Wade. 「Curation by Code: Infomediaries and the Data Mining of Taste」. *European Journal of Cultural Studies* 18(4–5), 2015, pp. 446–463. doi:10.1177/1367549415577387
 16. 이기형. 「홍대앞 '인디음악문화'에 대한 문화연구적인 분석: '홍대씬'과 클럽문화를 자기기술기와 참여관찰로 접근하기」. 『언론과 사회』 15(1), 2007.
 17. 양인화. 「대중음악 창조계층의 활동지역 선택원인 연구: 홍대 인디음악 신을 중심으로」. 『철학·사상·문화』 21, 2016.
 18. 김효민. 「코로나19 이후, 홍대 인디음악 씬에 나타난 라이브 공연 문화의 하이브리드적 속성 연구: 소셜 네트워크 분석을 중심으로」. 『문화와융합』 44(3), 2022, pp. 611–642.
-19. Holt, Fabian. "The Economy of Live Music in the Digital Age." *European Journal of Cultural Studies* 13(2), 2010, pp. 243–261.
-20. Bonini, Tiziano, and Alessandro Gandini. "'First Week Is Editorial, Second Week Is Algorithmic': Platform Gatekeepers and the Platformization of Music Curation." *Social Media + Society* 5(4), 2019. doi:10.1177/2056305119880006
-21. Prey, Robert. "Nothing Personal: Algorithmic Individuation on Music Streaming Platforms." *Media, Culture & Society* 40(7), 2018, pp. 1086–1100. doi:10.1177/0163443717745147
+19. Holt, Fabian. 「The Economy of Live Music in the Digital Age」. *European Journal of Cultural Studies* 13(2), 2010, pp. 243–261.
+20. Bonini, Tiziano, and Alessandro Gandini. 「'First Week Is Editorial, Second Week Is Algorithmic': Platform Gatekeepers and the Platformization of Music Curation」. *Social Media + Society* 5(4), 2019. doi:10.1177/2056305119880006
+21. Prey, Robert. 「Nothing Personal: Algorithmic Individuation on Music Streaming Platforms」. *Media, Culture & Society* 40(7), 2018, pp. 1086–1100. doi:10.1177/0163443717745147
 22. 「네이버 뮤지션 리그의 인디 뮤지션 지원방식」. 『경영과 사례연구』 44(2), 2022, pp. 25–39. doi:10.55685/bcr.2022.44.2.25
 23. 유재선. 「'명함라이브' 사용자 평가를 통한 유튜브 음악 콘텐츠 홍보 및 개선방안 연구」. 『한국엔터테인먼트산업학회논문지』 14(4), 2020, pp. 105–120. doi:10.21184/jkeia.2020.6.14.4.105
 24. 뉴시스. 「13년간 인디뮤지션 650여팀·영상 2700여 편 소개」. 2023.10.17. https://www.newsis.com/view/NISX20231013_0002482467
 25. 국민이 말하는 정책(정책기자단). 「보고 싶은 공연도, 타야 할 열차도…암표 때문에 놓치지 않으려면」. 2026.10.29. https://www.korea.kr/news/reporterView.do?newsId=148974501
-26. 서울경제. 「부산 인디공연장 방문 최휘영 "비틀스도 라이브클럽서 시작…현행 제도 개선"」. 2026.11. https://www.sedaily.com/article/20116816
+26. 서울경제. 「부산 인디공연장 방문 최휘영 '비틀스도 라이브클럽서 시작…현행 제도 개선'」. 2026.11. https://www.sedaily.com/article/20116816
 27. 이재복. 「라이브클럽의 제도주의·규제정책적 해석」. 서울대학교 학위논문, 2026. https://hdl.handle.net/10371/233737
-28. Matrix News. "Hongdae live venues face inspections as Korea's dance ban debate returns". 2026.11.27. https://web.matrixnews.in/news/ily6vs33dixak/hongdae-live-venues-face-inspections-as-koreas-dance-ban-debate-returns
-29. Korea JoongAng Daily. "Small concert venues implore the government for help as they reach the end of the line". 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
-30. Korea Herald. "Hongdae live music venue Club On-Air to enter hiatus from July". 2026.6.12. https://www.koreaherald.com/article/10770804
+28. Matrix News. 「Hongdae live venues face inspections as Korea's dance ban debate returns」. 2026.11.27. https://web.matrixnews.in/news/ily6vs33dixak/hongdae-live-venues-face-inspections-as-koreas-dance-ban-debate-returns
+29. Korea JoongAng Daily. 「Small concert venues implore the government for help as they reach the end of the line」. 2021.1.26. https://www.koreajoongangdaily.com/lifestyle/small-concert-venues-implore-the-government-for-help-as-they-reach-the-end-of-the-line/10664597
+30. Korea Herald. 「Hongdae live music venue Club On-Air to enter hiatus from July」. 2026.6.12. https://www.koreaherald.com/article/10770804
 31. 뉴시스. 「예술인 76%, 月 100만원도 못 번다…'소득 없음'도 31%」. 2025.3.6. https://www.newsis.com/view/NISX20250306_0003088068
 32. 한국예술인복지재단. 『2024 예술인 실태조사』. 2025.3.
 33. Hesmondhalgh, David, Richard Osborne, Hyojung Sun, and Kenny Barr. *Music Creators' Earnings in the Digital Era*. UK Intellectual Property Office, 2021.
@@ -622,22 +622,22 @@ date: 2026-12-28
 40. 다음뉴스. 「'멜론 트랙제로' 3주년…1000여 아티스트의 특별한 음악 소개」. 2025.4.23. https://v.daum.net/v/20250423165238903
 41. 마포문화재단 인디 뮤지션 지원 프로그램 보도. 2026.3.6. https://news.nate.com/view/20260306n28868
 42. 이정희·김규원·임재선. 『장르 전용 공연장 현황 및 조성 방안 연구』. 한국문화관광연구원 정책연구 2023-02, 2023, 연구 개요 v쪽 각주 1과 vi쪽 표 2. https://doi.org/10.16937/kcti.rep.2023.e4
-43. Asia Economy (English edition). "Park Moonchi Also Rose Here, 10 Years of Naver Onstage". 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
+43. Asia Economy (English edition). 「Park Moonchi Also Rose Here, 10 Years of Naver Onstage」. 2020.9.29. https://www.asiae.co.kr/en/article/2020092910302182933
 44. 온스테이지ONSTAGE 공식 유튜브 채널 소개 페이지(@official.onstage). 소개 페이지 기준 영상 2,702개, 구독자 68.8만 명, 조회 416,634,817회, 개설일 2011.1.2. 영상 탭 2,690개의 제목 확인. 2026.12.12. https://www.youtube.com/@official.onstage/about
 45. 위키백과, 「온스테이지 출연 음악가 목록」. 공식 유튜브 채널 영상 2,686편의 제목을 바탕으로 한 사용자 편집 문서. 2026.12.12 확인. https://ko.wikipedia.org/wiki/온스테이지_출연_음악가_목록
 46. 데일리안. 「인디 뮤지션 지원한 '네이버 온스테이지' 13년 만에 사업 종료」. 2023. https://www.dailian.co.kr/news/view/1284020
-47. NPR. "Tiny Desk Radio". 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
+47. NPR. 「Tiny Desk Radio」. 2025.4.17. https://www.npr.org/2025/04/17/nx-s1-5367743/tiny-desk-radio
 48. KEXP. 2019 Annual Report. https://www.kexp.org/media/filer_public/dd/dd/dddd899a-9b60-4f5a-8724-cd6531f164b3/kexp_2019_annual_report.pdf
-49. Raymer, Miles. "Audiotree Does the Record Business a la Carte". Chicago Reader. 2011.3.10. https://chicagoreader.com/music/audiotree-does-the-record-business-a-la-carte/
-50. Time. "COLORS Studios is a Rising Powerhouse For Music Discovery". 2019.11. https://time.com/5737445/colors-studios-youtube/
-51. Powell, Aubrie. "NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety." University of New Mexico 학위논문, 2019.
-52. Park, Yaewool. "Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'." *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
-53. Chartmetric. "How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth". https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
-54. 아시아경제. 「스포티파이 "올해 K록·인디 글로벌 청취 증가"」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
+49. Raymer, Miles. 「Audiotree Does the Record Business a la Carte」. Chicago Reader. 2011.3.10. https://chicagoreader.com/music/audiotree-does-the-record-business-a-la-carte/
+50. Time. 「COLORS Studios is a Rising Powerhouse For Music Discovery」. 2019.11. https://time.com/5737445/colors-studios-youtube/
+51. Powell, Aubrie. 「NPR's Tiny Desk Concert Series: Vocalities of Outrage and Acts of Gaiety」. University of New Mexico 학위논문, 2019.
+52. Park, Yaewool. 「Globalization of World Music Through 'Genre Fusion': Focusing on NPR's 'Tiny Desk Concert'」. *The Journal of Humanities and Social Sciences 21* 12(2), 2021, pp. 1999–2014. doi:10.22143/hss21.12.2.141
+53. Chartmetric. 「How COLORS, DSCVR, and NPR Tiny Desk Concerts Affect Artist Growth」. https://hmc.chartmetric.com/colors-dscvr-npr-youtube-sessions-artist-careers/
+54. 아시아경제. 「스포티파이 '올해 K록·인디 글로벌 청취 증가'」. 2025.12.10. https://www.asiae.co.kr/article/2025121017354747175
 55. 허밋 라이브세션. 유튜브 채널 소개. https://www.youtube.com/@HERMITLIVESESSION
 56. 팸타임스. 「밴드 심아일랜드, EP 3부작 피날레 〈Badoogi〉 발매와 라이브 세션 공개」. 2026.11. https://www.famtimes.co.kr/news/articleView.html?idxno=705224
-57. Hesmondhalgh, David. "Is Music Streaming Bad for Musicians? Problems of Evidence and Argument." *New Media & Society* 23(12), 2021, pp. 3593–3615. doi:10.1177/1461444820953541
-58. Lei, Xiaochang. "Pro-rata vs User-centric in the Music Streaming Industry." *Economics Letters* 226, 2023, 111111. doi:10.1016/j.econlet.2023.111111
+57. Hesmondhalgh, David. 「Is Music Streaming Bad for Musicians? Problems of Evidence and Argument」. *New Media & Society* 23(12), 2021, pp. 3593–3615. doi:10.1177/1461444820953541
+58. Lei, Xiaochang. 「Pro-rata vs User-centric in the Music Streaming Industry」. *Economics Letters* 226, 2023, 111111. doi:10.1016/j.econlet.2023.111111
 59. MTN. 「하이브 팬 플랫폼 사업, 첫 흑자 전환 일등 공신은?」. 2026.4.6. https://news.mtn.co.kr/news-detail/2026040610472848289
 60. 뉴시스. 「EBS, '헬로루키' 4년 만에 부활…4월부터 무료 라이브 공연도 재개」. 2026.1.28. https://mobile.newsis.com/view/NISX20260128_0003493548
 61. 노컷뉴스. 「[파고들기]관객 응답으로 정산하는 '카운팅 공연'이 촉발한 것」. 2023.2.4. https://nocutnews.co.kr/news/5889655
