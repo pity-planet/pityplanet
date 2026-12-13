@@ -509,20 +509,20 @@ date: 2026-10-16
 2. 이영민. 가스라이팅 관련 보도. 머니투데이. 2022.11.29.
 3. Hamilton, Patrick. 『Gas Light: A Victorian Thriller in Three Acts』. London: Constable. 1938.
 4. Cukor, George (감독). 「Gaslight」. Metro-Goldwyn-Mayer. 1944.
-5. Barton, Russell, and T. A. Whitehead. “The Gas-light Phenomenon.” 『The Lancet』 i. 1969. pp. 1258–1260.
-6. Calef, Victor, and Edward M. Weinshel. “Some Clinical Consequences of Introjection: Gaslighting.” 『Psychoanalytic Quarterly』 50. 1981. pp. 44–66.
+5. Barton, Russell, and T. A. Whitehead. 「The Gas-light Phenomenon」. 『The Lancet』 i. 1969. pp. 1258–1260.
+6. Calef, Victor, and Edward M. Weinshel. 「Some Clinical Consequences of Introjection: Gaslighting」. 『Psychoanalytic Quarterly』 50. 1981. pp. 44–66.
 7. Stern, Robin. 『The Gaslight Effect: How to Spot and Survive the Hidden Manipulation Others Use to Control Your Life』. New York: Morgan Road Books. 2007.
-8. Abramson, Kate. “Turning Up the Lights on Gaslighting.” 『Philosophical Perspectives』 28(1). 2014. pp. 1–30.
-9. Sweet, Paige L. “The Sociology of Gaslighting.” 『American Sociological Review』 84(5). 2019. pp. 851–875.
+8. Abramson, Kate. 「Turning Up the Lights on Gaslighting」. 『Philosophical Perspectives』 28(1). 2014. pp. 1–30.
+9. Sweet, Paige L. 「The Sociology of Gaslighting」. 『American Sociological Review』 84(5). 2019. pp. 851–875.
 10. Festinger, Leon. 『A Theory of Cognitive Dissonance』. Stanford University Press. 1957.
-11. Loftus, Elizabeth F., and John C. Palmer. “Reconstruction of Automobile Destruction.” 『Journal of Verbal Learning and Verbal Behavior』 13(5). 1974. pp. 585–589.
+11. Loftus, Elizabeth F., and John C. Palmer. 「Reconstruction of Automobile Destruction」. 『Journal of Verbal Learning and Verbal Behavior』 13(5). 1974. pp. 585–589.
 12. Stark, Evan. 『Coercive Control: How Men Entrap Women in Personal Life』. Oxford University Press. 2007.
 13. 영국 「Serious Crime Act 2015」 제76조(친밀하거나 가족인 관계에서의 지속적·강압적 통제 행위). https://www.legislation.gov.uk/ukpga/2015/9/section/76
 14. Fricker, Miranda. 『Epistemic Injustice: Power and the Ethics of Knowing』. Oxford University Press. 2007.
 15. Cloud, Henry, and John Townsend. 『Boundaries』. Grand Rapids: Zondervan. 1992.
-16. Hazan, Cindy, and Phillip Shaver. “Romantic Love Conceptualized as an Attachment Process.” 『Journal of Personality and Social Psychology』 52(3). 1987. pp. 511–524.
-17. Brennan, Kelly A., Catherine L. Clark, and Phillip R. Shaver. “Self-Report Measurement of Adult Attachment: An Integrative Overview.” Jeffry A. Simpson and W. Steven Rholes 편. 『Attachment Theory and Close Relationships』. New York: Guilford Press. 1998. pp. 46–76.
-18. Festinger, Leon. “A Theory of Social Comparison Processes.” 『Human Relations』 7(2). 1954. pp. 117–140.
+16. Hazan, Cindy, and Phillip Shaver. 「Romantic Love Conceptualized as an Attachment Process」. 『Journal of Personality and Social Psychology』 52(3). 1987. pp. 511–524.
+17. Brennan, Kelly A., Catherine L. Clark, and Phillip R. Shaver. 「Self-Report Measurement of Adult Attachment: An Integrative Overview」. Jeffry A. Simpson and W. Steven Rholes 편. 『Attachment Theory and Close Relationships』. New York: Guilford Press. 1998. pp. 46–76.
+18. Festinger, Leon. 「A Theory of Social Comparison Processes」. 『Human Relations』 7(2). 1954. pp. 117–140.
 19. 전명희·박정아·이주대. 「가스라이팅 관련 범죄기사 분석: 텍스트마이닝과 내용분석을 중심으로」. 『복지상담교육연구』 13(1). 2024. pp. 217–239.
 20. 「가스라이팅 범죄기사 분석 연구」 보도. 법률이슈. 2025.4.21.
 21. 경향신문. 「‘계곡 살인’ 이은해·조현수 무기징역·징역 30년 확정」 보도(기사 번호 202309211038001). 2023.9.21.
@@ -532,7 +532,7 @@ date: 2026-10-16
 25. 「중학교 동창 가스라이팅해 2000회 성매매 강요…20대 여성 징역 13년」. 머니투데이. 2026.7.26. https://www.mt.co.kr/society/2026/07/26/2026072610524589736
 26. 「[서울남부지법 판결] 무속인처럼 ‘가스라이팅’하고 87억 가로챈 부부, 각각 징역 20년·17년 선고」. 법률이슈. 2026.7.14. https://www.lawissue.co.kr/view.php?ud=202607141632089414b50722e900_12
 27. 성평등가족부. 「2025년 가정폭력 실태조사」 결과 발표. 2026.7.30. (머니투데이 등 보도)
-28. Haslam, Nick. “Concept Creep: Psychology’s Expanding Concepts of Harm and Pathology.” 『Psychological Inquiry』 27(1). 2016. pp. 1–17.
+28. Haslam, Nick. 「Concept Creep: Psychology’s Expanding Concepts of Harm and Pathology」. 『Psychological Inquiry』 27(1). 2016. pp. 1–17.
 29. Women’s Aid. 「Coercive control」(영국 통계청 집계 인용, 기소 1,299건·유죄 853명, 경찰 기록 49,557건). https://womensaid.org.uk/information-support/what-is-domestic-abuse/coercive-control/
 30. NSW Bureau of Crime Statistics and Research. 『Coercive Control Monitoring Report, Quarterly Report: March 2025』. 2025.6. https://bocsar.nsw.gov.au/documents/topic-areas/domestic-violence/Coercive_Control_Monitoring_Report_March_2025.pdf
 
