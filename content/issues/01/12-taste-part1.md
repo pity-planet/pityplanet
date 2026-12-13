@@ -83,6 +83,12 @@ date: 2026-10-12
 
 > [질문] 좋아함은 사람 안에 먼저 있고 바깥에서 발견되는 걸까, 아니면 바깥에서 만나는 과정에서 만들어지는 걸까?
 
+<figure class="plate" id="ph1">
+<img src="img/12-bookstore.jpg" data-pt="50,45,30,40" data-print="photo/issue01/print/12-bookstore_print_gray.jpg" alt="둥근 틀이 이어진 터널 모양 통로 양옆에 책장이 늘어선 서점" loading="lazy">
+<figcaption><b>사진 1</b> 책장이 양옆으로 늘어선 서점의 통로.</figcaption>
+<p class="src">사진: 오모군. 출처: Wikimedia Commons, ‘Corridor of Seoulbookbogo.jpg’. CC BY 3.0.</p>
+</figure>
+
 ### 1. 낯익은 것을 좋아하게 된다
 
 취향이 개인의 타고난 성향이라는 생각에 가장 먼저 부딪치는 증거는 자주 보는 것을 좋아하게 된다는 오래된 실험 결과다. 자이언스(Robert Zajonc)는 1968년 논문에서 뜻을 모르는 단어나 낯선 도형, 사람 얼굴을 참가자에게 여러 번 보여 준 뒤 호감을 물었고, 노출 횟수가 많을수록 호감도 높아지는 경향을 보고했다. 그는 이를 단순 노출 효과\*(mere exposure effect)라고 불렀다.[^8] 실험 재료에는 아무 의미가 없었는데도 호감이 달라졌다. 좋아함은 대상의 장점을 평가한 결과로만 생기지 않고, 자주 마주쳤다는 사실만으로도 생길 수 있다.
@@ -474,6 +480,12 @@ The class-based distinction of taste, the theme of Part 2, was systematized by P
 ## II. How Taste Is Made
 
 > [Question] Does liking exist inside a person first and get discovered outside, or is it made in the course of meeting things outside?
+
+<figure class="plate" id="ph1">
+<img src="img/12-bookstore.jpg" data-pt="50,45,30,40" data-print="photo/issue01/print/12-bookstore_print_gray.jpg" alt="A bookstore aisle shaped like a tunnel of round frames, lined with bookshelves on both sides" loading="lazy">
+<figcaption><b>Photo 1</b> An aisle in a bookstore lined with shelves on both sides.</figcaption>
+<p class="src">Photo: 오모군 (Omogun). Source: Wikimedia Commons, “Corridor of Seoulbookbogo.jpg”. CC BY 3.0.</p>
+</figure>
 
 ### 1. We Come to Like the Familiar
 

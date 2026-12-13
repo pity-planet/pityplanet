@@ -49,7 +49,7 @@ date: 2026-10-16
 > [질문] 한 편의 희곡에서 시작한 말이 어떤 경로로 임상 용어, 사회학 개념, 일상어가 되었으며, 각 단계에서 정의는 어떻게 달라졌을까?
 
 <figure class="plate" id="ph1">
-<img src="img/14-gaslamp.jpg" data-print="photo/issue01/print/14-gaslamp_print_gray.jpg" alt="푸른 기둥 위에 유리 등이 달린 거리의 가스등" loading="lazy">
+<img src="img/14-gaslamp.jpg" data-pt="55,30,18,42" data-print="photo/issue01/print/14-gaslamp_print_gray.jpg" alt="푸른 기둥 위에 유리 등이 달린 거리의 가스등" loading="lazy">
 <figcaption><b>사진 1</b> 거리의 가스등. 2013년 3월.</figcaption>
 <p class="src">사진: Mick Knapton, 2013년 3월 29일. 출처: Wikimedia Commons, ‘Sewer Gas Lamp, Oakland Rd.jpg’. CC BY-SA 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
 </figure>
@@ -592,7 +592,7 @@ The scope is limited to academic literature, reports of court decisions, and gov
 > [Question] By what route did a word from a play become a clinical term, a sociological concept, and an everyday word, and how did the definition change at each stage?
 
 <figure class="plate" id="ph1">
-<img src="img/14-gaslamp.jpg" data-print="photo/issue01/print/14-gaslamp_print_gray.jpg" alt="A gas street lamp with a glass lantern on a blue post" loading="lazy">
+<img src="img/14-gaslamp.jpg" data-pt="55,30,18,42" data-print="photo/issue01/print/14-gaslamp_print_gray.jpg" alt="A gas street lamp with a glass lantern on a blue post" loading="lazy">
 <figcaption><b>Photo 1</b> A gas street lamp, March 2013.</figcaption>
 <p class="src">Photo: Mick Knapton, 29 March 2013. Source: Wikimedia Commons, “Sewer Gas Lamp, Oakland Rd.jpg”. CC BY-SA 3.0. The black-and-white version is shared under the same licence (CC BY-SA 3.0).</p>
 </figure>

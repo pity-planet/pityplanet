@@ -94,7 +94,7 @@ date: 2026-12-24
 > [질문] 호남을 비하하는 말과 5·18을 부정하는 주장은 언제부터 인터넷에서 함께 다니기 시작했고, 2025년의 규모는 어느 정도일까?
 
 <figure class="plate" id="ph1">
-<img src="img/48-hongeo.jpg" data-print="photo/issue01/print/48-hongeo_print_gray.jpg" alt="하얀 접시에 담긴 붉은 양념의 홍어무침" loading="lazy">
+<img src="img/48-hongeo.jpg" data-pt="45,50,36,40" data-print="photo/issue01/print/48-hongeo_print_gray.jpg" alt="하얀 접시에 담긴 붉은 양념의 홍어무침" loading="lazy">
 <figcaption><b>사진 1</b> 홍어무침.</figcaption>
 <p class="src">사진: New2lines, 2025년 12월 9일. 출처: Wikimedia Commons, ‘Hongeo muchim.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
 </figure>
@@ -303,7 +303,7 @@ AI는 낙인을 새로 만들어 내지 않았다. 달라진 것은 비용과 �
 > [질문] 지역이 스스로 붙이는 이름은 밖에서 붙은 이름과 어떻게 다르고, 어디서 서로 만날까?
 
 <figure class="plate" id="ph2">
-<img src="img/48-chungjang.jpg" data-print="photo/issue01/print/48-chungjang_print_gray.jpg" alt="간판이 이어진 상가 거리를 걷는 사람들" loading="lazy">
+<img src="img/48-chungjang.jpg" data-pt="55,40,30,30" data-print="photo/issue01/print/48-chungjang_print_gray.jpg" alt="간판이 이어진 상가 거리를 걷는 사람들" loading="lazy">
 <figcaption><b>사진 2</b> 광주 충장로. 2015년 3월.</figcaption>
 <p class="src">사진: Minseong Kim, 2015년 3월 15일. 출처: Wikimedia Commons, ‘Chungjang-ro.jpg’. CC BY-SA 4.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 4.0)으로 공개한다.</p>
 </figure>
