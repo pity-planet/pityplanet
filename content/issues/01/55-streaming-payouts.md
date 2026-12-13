@@ -164,25 +164,25 @@ date: 2026-10-06
 
 ## 참고문헌
 
-1. Spotify for Artists. "Modernizing Our Royalty System to Drive an Additional $1 Billion toward Emerging and Professional Artists." 2023.11.21 (2024.4.1 시행 갱신). https://artists.spotify.com/en/blog/modernizing-our-royalty-system
-2. Spotify. "Track monetization eligibility." 2024.4.1 시행 정책 안내, 2026.12.12 열람. https://support.spotify.com/us/artists/article/track-monetization-eligibility/
-3. Music Business Worldwide. "Universal & Deezer's 'artist-centric' model isn't shocking." 2023.9.14. https://musicbusinessworldwide.com/universal-deezers-artist-centric-model-isnt-shocking
+1. Spotify for Artists. 「Modernizing Our Royalty System to Drive an Additional $1 Billion toward Emerging and Professional Artists」. 2023.11.21 (2024.4.1 시행 갱신). https://artists.spotify.com/en/blog/modernizing-our-royalty-system
+2. Spotify. 「Track monetization eligibility」. 2024.4.1 시행 정책 안내, 2026.12.12 열람. https://support.spotify.com/us/artists/article/track-monetization-eligibility/
+3. Music Business Worldwide. 「Universal & Deezer's 'artist-centric' model isn't shocking」. 2023.9.14. https://musicbusinessworldwide.com/universal-deezers-artist-centric-model-isnt-shocking
 4. 전자신문. 「음원료 '인별정산' 대세되나…문체부, 최종 승인」. 2023.9.16. https://www.etnews.com/20230916000236
 5. 지디넷코리아. 「스밍총공·사재기 막는 '이용자별 정산' 놓고 음악계 의견 분분」. 2021.11.12. https://zdnet.co.kr/view/?no=20211112160149
 6. 아시아경제. 「[K팝 新 수익원] 스트리밍 타고 세계 휩쓸어도 '1곡에 7원'」. 2025.12.15. https://news.nate.com/view/20251215n05127
-7. Bergantiños, Gustavo, and Juan D. Moreno-Ternero. "Revenue sharing at music streaming platforms." arXiv:2310.11861, 2023.10.18. https://arxiv.org/abs/2310.11861 (게재본: "Revenue Sharing at Music Streaming Platforms." *Management Science* 71(10), 2025, pp. 8319–8335. https://doi.org/10.1287/mnsc.2023.03830)
+7. Bergantiños, Gustavo, and Juan D. Moreno-Ternero. 「Revenue sharing at music streaming platforms」. arXiv:2310.11861, 2023.10.18. https://arxiv.org/abs/2310.11861 (게재본: 「Revenue Sharing at Music Streaming Platforms」. *Management Science* 71(10), 2025, pp. 8319–8335. https://doi.org/10.1287/mnsc.2023.03830)
 8. Centre national de la musique. *Music streaming: impact of UCPS settlement model, Detailed report.* 2021.1. https://cnm.fr/wp-content/uploads/2021/03/1_CNM_UCPS_Detailed_report_January2021.pdf
 9. 서영덕. 「월정액 스트리밍 상품 음악저작물 사용료 징수규정 분석」. 『문화산업연구』 18(2), 2018, pp. 29–35.
 10. Pedersen, Rasmus Rex. *A meta study of user centric distribution for music streaming.* 2020. https://forskning.ruc.dk/da/publications/a-meta-study-of-user-centric-distribution-for-music-streaming/
-11. Alaei, Saeed, Ali Makhdoumi, Azarakhsh Malekian, and Saša Pekeč. "Revenue-Sharing Allocation Strategies for Two-Sided Media Platforms: Pro-Rata vs. User-Centric." *Management Science* 68(12), 2022, pp. 8699–8721. https://doi.org/10.1287/mnsc.2022.4307
-12. 핀란드 음악가조합(Muusikkojen liitto). "More for few or fewer for more – The Results of a Comparative Study on Pro Rata and User Centric Distribution Models." 2018.2.21. https://www.muusikkojenliitto.fi/2018/02/21/usercentric/
+11. Alaei, Saeed, Ali Makhdoumi, Azarakhsh Malekian, and Saša Pekeč. 「Revenue-Sharing Allocation Strategies for Two-Sided Media Platforms: Pro-Rata vs. User-Centric」. *Management Science* 68(12), 2022, pp. 8699–8721. https://doi.org/10.1287/mnsc.2022.4307
+12. 핀란드 음악가조합(Muusikkojen liitto). 「More for few or fewer for more – The Results of a Comparative Study on Pro Rata and User Centric Distribution Models」. 2018.2.21. https://www.muusikkojenliitto.fi/2018/02/21/usercentric/
 13. 이가연. 「음원 '이용자 중심 정산 제도'에 관한 연구: 네이버 바이브를 중심으로」. 중앙대학교 대학원 석사학위논문, 2021. https://www.dbpia.co.kr/journal/detail?nodeId=T15782408
-14. Deezer. "Deezer achieves profitability in FY25 as strategy delivers tangible results." 보도자료, 2026.3.18. https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/03/18/cpr03_lesechos_16165_1395601_Deezer_PR_FY25_vENG_vFINAL.pdf
+14. Deezer. 「Deezer achieves profitability in FY25 as strategy delivers tangible results」. 보도자료, 2026.3.18. https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/03/18/cpr03_lesechos_16165_1395601_Deezer_PR_FY25_vENG_vFINAL.pdf
 15. 전자신문. 「네이버 바이브, '인별정산' 도입 1년···정산액 77% 오른 아티스트도 나와」. 2021.3.11. https://www.etnews.com/20210311000115
 16. 전자신문. 「음악사용료 징수규정에 '인별정산' 추가되나···음원 업계 촉각」. 2021.7.4. https://m.etnews.com/20210702000133
 17. 전자신문. 「음악사용료 '인별정산', 음실련 이사회 통과···징수규정 개정 첫걸음」. 2021.8.4. https://m.etnews.com/20210804000181
 18. 아주경제. 「네이버 바이브가 미는 음원료 '인별정산', 대세 될까」. 2023.2.7. https://www.ajunews.com/view/20230202144438679
-19. 지디넷코리아. 「보석 같은 아티스트 사라진다...“음원 ‘내돈내듣’으로 지켜야”」. 2023.11.28. https://zdnet.co.kr/view/?no=20231128063658
+19. 지디넷코리아. 「보석 같은 아티스트 사라진다...'음원 ‘내돈내듣’으로 지켜야'」. 2023.11.28. https://zdnet.co.kr/view/?no=20231128063658
 
 === en
 <p class="kw"><span>Keywords</span> streaming payouts, pro-rata, user-centric payment, per-person settlement, artist-centric model, Deezer, Spotify, Naver VIBE</p>
