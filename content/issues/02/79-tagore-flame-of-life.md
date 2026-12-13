@@ -393,10 +393,10 @@ date: 2026-12-21
 6. 홍은택. 「타고르 시의 한국어 번역의 문제: 「동방의 등불」, 「쫓긴 이의 노래」, 「기탄잘리 35」를 중심으로」. 『국제어문』, 2014, 265~293쪽. https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001914468
 7. 「Rabindranath Tagore」(영어). Wikipedia. https://en.wikipedia.org/wiki/Rabindranath_Tagore
 8. 「Indira Devi Chaudhurani」(영어). Wikipedia. https://en.wikipedia.org/wiki/Indira_Devi_Chaudhurani
-9. 국립중앙도서관. 소장자료 검색, 저자·제목 '타고르', 도서 277건(2026년 12월 12일 조회). https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=100&srchTarget=total&kwd=타고르&category=도서
+9. 국립중앙도서관. 소장자료 검색, 저자·제목 '타고르', 도서 277건(2026.12.12 조회). https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=100&srchTarget=total&kwd=타고르&category=도서
 10. Nobel Foundation. 「Rabindranath Tagore: Facts」. NobelPrize.org. https://www.nobelprize.org/prizes/literature/1913/tagore/facts/
 11. Nobel Foundation. 「Rabindranath Tagore: Biographical」. NobelPrize.org. https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/
-12. 비스바바라티 대학(Visva-Bharati). 「History」 (1901년 12월 22일 학교 개교 서술). https://www.visvabharati.ac.in/History.html
+12. 비스바바라티 대학(Visva-Bharati). 「History」 (1901.12.22 학교 개교 서술). https://www.visvabharati.ac.in/History.html
 13. Rabindranath Tagore. 『My Reminiscences』. London: Macmillan, 1917. 프로젝트 구텐베르크 전자책. https://www.gutenberg.org/ebooks/22217
 
 === en
