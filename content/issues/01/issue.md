@@ -1,8 +1,8 @@
 ---
 title_en: Issue 01
 title_ko: 1호
-name_ko: 시대의 변덕; 알고리즘은 취향이 될 수 있을까
-name_en: Whims of the Age; Can an Algorithm Become Taste?
+name_ko: 데이터교의 시대; 신(神)이 내린 알고리즘은 우리의 취향이 될 수 있을까
+name_en: The Age of Dataism; Can an Algorithm Sent Down by the Gods Become Our Taste?
 theme_en: Once the Way of Making Changed
 theme_ko: 만드는 방식이 바뀐 뒤
 date: 2026.11
@@ -13,8 +13,8 @@ ink: #FF3D00
 cover_text: light
 lede_en: Now that summarizing, recommending and generating have become the algorithm's defaults, this issue reads what changed in affect, creative grammar, taste and personality types, music labels and personal sites, through philosophy, culture, reviews and internet culture.
 lede_ko: 알고리즘이 요약하고 추천하고 만들어 주는 일이 당연해진 뒤로 감정과 창작 문법, 취향과 성격 유형, 곡의 표시와 개인 사이트가 어떻게 달라졌는지 철학과 문화, 평론, 인터넷 문화로 나누어 읽는다.
-desc_en: Issue 01, Whims of the Age. Philosophy, creative grammar, taste, reviews, internet culture.
-desc_ko: 1호 「시대의 변덕」. 철학, 창작 문법, 취향, 평론, 인터넷 문화.
+desc_en: Issue 01, The Age of Dataism. Philosophy, creative grammar, taste, reviews, internet culture.
+desc_ko: 1호 「데이터교의 시대」. 철학, 창작 문법, 취향, 평론, 인터넷 문화.
 line_철학: 감정과 원형 같은 오래된 개념을 오늘의 자료로 다시 읽는다.
 line_문화: 공연과 음악, 창작이 어떻게 만들어지고 퍼지는지.
 line_인터넷문화: 웹에서 퍼졌다가 사라지는 것들.

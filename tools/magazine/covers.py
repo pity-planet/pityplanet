@@ -105,7 +105,7 @@ def cover(iss):
     t, _, sub = name.partition(';')
     lines = []
     for a in iss['arts']:
-        c = a['fm'].get('cover_ko', '').strip()
+        c = B.art_title(a, 'ko').strip()  # cover lines are the real article titles
         if c and not B.is_draft(a['fm']): lines.append((a.get('num', ''), c, a['fm'].get('category_ko', '')))
     pick = lines[:6]
     tags = []

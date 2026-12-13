@@ -34,7 +34,7 @@ def _xy():
     return x, y * ASPECT
 
 
-# ---------------------------------------------------------------- issue 01: 시대의 변덕; 알고리즘은 취향이 될 수 있을까
+# ---------------------------------------------------------------- issue 01: 데이터교의 시대; 신(神)이 내린 알고리즘은 우리의 취향이 될 수 있을까
 def c01_print():
     """A thumbprint (taste as something personal) whose lower right wedge is rewritten as straight, even lines in the spot colour."""
     g, hot = _blank()
