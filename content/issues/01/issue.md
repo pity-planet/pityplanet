@@ -12,7 +12,7 @@ color: #EB4A2D
 ink: #FF3D00
 cover_text: light
 lede_en: Now that summarizing, recommending and generating have become the algorithm's defaults, this issue reads what changed in affect, creative grammar, taste and personality types, music labels and personal sites, through philosophy, culture, reviews and internet culture.
-lede_ko: 요약하고 추천하고 생성하는 일이 알고리즘의 기본값이 된 때에, 감정과 창작 문법, 취향과 성격 유형, 곡의 표시와 개인 사이트가 어떻게 달라졌는지를 철학, 문화, 평론, 인터넷 문화로 읽는다.
+lede_ko: 알고리즘이 요약하고 추천하고 만들어 주는 일이 당연해진 뒤로 감정과 창작 문법, 취향과 성격 유형, 곡의 표시와 개인 사이트가 어떻게 달라졌는지 철학과 문화, 평론, 인터넷 문화의 자리에서 읽는다.
 desc_en: Issue 01, Whims of the Age. Philosophy, creative grammar, taste, reviews, internet culture.
 desc_ko: 1호 「시대의 변덕」. 철학, 창작 문법, 취향, 평론, 인터넷 문화.
 line_철학: 감정, 원형 같은 오래된 개념을 오늘의 자료로 읽은 글.
