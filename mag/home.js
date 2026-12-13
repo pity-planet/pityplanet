@@ -14,8 +14,11 @@ var bn=document.querySelector('.banner');['mouseenter','focusin','touchstart','p
 ['mouseleave','focusout'].forEach(function(e){bn.addEventListener(e,rel)});
 tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(cur+1,true)}if(e.key==='ArrowLeft'){go(cur-1,true)}});
 mark();play()}
-var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc')),note=document.querySelector('.fd-n');
-function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok)v++});
-if(note)note.textContent=v+' / '+cards.length}
-document.querySelectorAll('.fb').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
+var st={i:'',c:''},cards=[].slice.call(document.querySelectorAll('.fc,.fr')),note=document.querySelector('.fd-n');
+function apply(){var v=0;cards.forEach(function(c){var ok=(!st.i||c.dataset.i===st.i)&&(!st.c||c.dataset.c===st.c);c.hidden=!ok;if(ok&&c.classList.contains('fr'))v++});
+if(note)note.textContent=v+' / '+(cards.length/2)}
+document.querySelectorAll('.fb[data-k]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.k;st[k]=b.dataset.v;document.querySelectorAll('.fb[data-k="'+k+'"]').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});apply()})});
+function view(v){var fl=document.querySelector('.fl'),fc=document.querySelector('.fcs');if(!fl||!fc)return;fl.hidden=v==='cards';fc.hidden=v!=='cards';document.querySelectorAll('.vb').forEach(function(x){var on=x.dataset.view===v;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});try{localStorage.setItem('ww_view',v)}catch(e){}}
+document.querySelectorAll('.vb').forEach(function(b){b.addEventListener('click',function(){view(b.dataset.view)})});
+var sv='list';try{sv=localStorage.getItem('ww_view')||'list'}catch(e){}view(sv);
 apply()})();
