@@ -271,20 +271,20 @@ date: 2026-10-18
 ## 참고문헌
 
 1. 작품 본편. 올리비에 아사야스, 「퍼스널 쇼퍼」(2016). 줄거리와 장면 서술은 본편에 따랐고, 같은 줄거리를 다룬 아래 비평 6, 9, 11, 13번과 대조했다.
-2. 칸 영화제 공식 페이지 「Personal Shopper」(경쟁 부문, 감독상 공동 수상, 2016년 5월 22일자 소식). https://www.festival-cannes.com/en/f/personal-shopper/
-3. Romney, Jonathan. "Interview: Olivier Assayas on Personal Shopper." *Film Comment*, 2017년 3~4월호. https://www.filmcomment.com/article/olivier-assayas-personal-shopper-kristen-stewart/
-4. Newman, Nick. "Olivier Assayas on Recovering from Trauma and Capturing the Spiritual World with 'Personal Shopper'." *The Film Stage*, 2017년 3월 14일. https://thefilmstage.com/olivier-assayas-on-recovering-from-trauma-and-capturing-the-spiritual-world-with-personal-shopper/
-5. Wisniewski, Chris. 「Personal Shopper」 영화평. *Reverse Shot*, 2017년 3월 8일. https://www.reverseshot.org/reviews/entry/2252/personal_shopper
-6. Bleasdale, John. "Cannes 2016: Personal Shopper review." *CineVue*, 2016년 5월 17일. https://cine-vue.com/2016/05/cannes-2016-personal-shopper-review.html
-7. Kim, Kristen Yoonsoo. "'Personal Shopper' Director Olivier Assayas Talks About Texting with Ghosts." *VICE*, 2017년 3월 14일. https://www.vice.com/en_us/article/pgwz57/personal-shopper-director-olivier-assayas-talks-about-texting-with-ghosts
-8. Kasman, Daniel. "The Process of Dreaming: Oliver Assayas Discusses 'Personal Shopper' on Notebook." *MUBI Notebook*, 2016년 10월 6일. https://mubi.com/en/notebook/posts/the-process-of-dreaming-oliver-assayas-discusses-personal-shopper
-9. Kasman, Daniel. "Cannes 2016. Olivier Assayas' 'Personal Shopper'." *MUBI Notebook*, 2016년 5월 19일. https://mubi.com/notebook/posts/cannes-2016-olivier-assayas-personal-shopper
-10. Zacharek, Stephanie. 「Personal Shopper」 영화평. *TIME*, 2017년 3월 9일. https://time.com/4696431/kristen-stewart-personal-shopper-review
-11. Williams, Fiona. 「Personal Shopper」 영화평. *SBS*, 2016년 5월 18일(2019년 11월 6일 갱신). https://www.sbs.com.au/whats-on/article/personal-shopper-review-kristen-stewart-is-a-rare-medium-in-unfairly-panned-ghost-drama-cannes/sh70y32p6
-12. Gilbey, Ryan. "In Personal Shopper, Kristen Stewart proves herself at home in European art-house cinema." *New Statesman*, 2017년 3월 16일. https://www.newstatesman.com/culture/2017/03/personal-shopper-kristen-stewart-proves-herself-home-european-art-house-cinema
-13. Swen, Ryan. 「Personal Shopper (Olivier Assayas, 2016)」. *Seattle Screen Scene*, 2017년 3월 16일. https://seattlescreenscene.com/2017/03/16/personal-shopper-olivier-assayas-2016/
-14. Fetters, Sara Michelle. 「Personal Shopper」 올리비에 아사야스 인터뷰. *MovieFreak*, 2017년 3월 22일. http://moviefreak.com/personal-shopper-2016-interview-olivier-assayas/
-15. Pretot, Julien. "Stewart and director brush off 'Personal Shopper' boos in Cannes." 로이터(Reuters), 2016년 5월 17일. AOL 게재본. https://www.aol.com/article/2016/05/17/stewart-and-director-brush-off-personal-shopper-boos-in-cannes/21378968/
+2. 칸 영화제 공식 페이지 「Personal Shopper」(경쟁 부문, 감독상 공동 수상, 2016.5.22자 소식). https://www.festival-cannes.com/en/f/personal-shopper/
+3. Romney, Jonathan. 「Interview: Olivier Assayas on Personal Shopper」. *Film Comment*, 2017년 3~4월호. https://www.filmcomment.com/article/olivier-assayas-personal-shopper-kristen-stewart/
+4. Newman, Nick. 「Olivier Assayas on Recovering from Trauma and Capturing the Spiritual World with 'Personal Shopper'」. *The Film Stage*, 2017.3.14. https://thefilmstage.com/olivier-assayas-on-recovering-from-trauma-and-capturing-the-spiritual-world-with-personal-shopper/
+5. Wisniewski, Chris. 「Personal Shopper」 영화평. *Reverse Shot*, 2017.3.8. https://www.reverseshot.org/reviews/entry/2252/personal_shopper
+6. Bleasdale, John. 「Cannes 2016: Personal Shopper review」. *CineVue*, 2016.5.17. https://cine-vue.com/2016/05/cannes-2016-personal-shopper-review.html
+7. Kim, Kristen Yoonsoo. 「'Personal Shopper' Director Olivier Assayas Talks About Texting with Ghosts」. *VICE*, 2017.3.14. https://www.vice.com/en_us/article/pgwz57/personal-shopper-director-olivier-assayas-talks-about-texting-with-ghosts
+8. Kasman, Daniel. 「The Process of Dreaming: Oliver Assayas Discusses 'Personal Shopper' on Notebook」. *MUBI Notebook*, 2016.10.6. https://mubi.com/en/notebook/posts/the-process-of-dreaming-oliver-assayas-discusses-personal-shopper
+9. Kasman, Daniel. 「Cannes 2016. Olivier Assayas' 'Personal Shopper'」. *MUBI Notebook*, 2016.5.19. https://mubi.com/notebook/posts/cannes-2016-olivier-assayas-personal-shopper
+10. Zacharek, Stephanie. 「Personal Shopper」 영화평. *TIME*, 2017.3.9. https://time.com/4696431/kristen-stewart-personal-shopper-review
+11. Williams, Fiona. 「Personal Shopper」 영화평. *SBS*, 2016.5.18(2019.11.6 갱신). https://www.sbs.com.au/whats-on/article/personal-shopper-review-kristen-stewart-is-a-rare-medium-in-unfairly-panned-ghost-drama-cannes/sh70y32p6
+12. Gilbey, Ryan. 「In Personal Shopper, Kristen Stewart proves herself at home in European art-house cinema」. *New Statesman*, 2017.3.16. https://www.newstatesman.com/culture/2017/03/personal-shopper-kristen-stewart-proves-herself-home-european-art-house-cinema
+13. Swen, Ryan. 「Personal Shopper (Olivier Assayas, 2016)」. *Seattle Screen Scene*, 2017.3.16. https://seattlescreenscene.com/2017/03/16/personal-shopper-olivier-assayas-2016/
+14. Fetters, Sara Michelle. 「Personal Shopper」 올리비에 아사야스 인터뷰. *MovieFreak*, 2017.3.22. http://moviefreak.com/personal-shopper-2016-interview-olivier-assayas/
+15. Pretot, Julien. 「Stewart and director brush off 'Personal Shopper' boos in Cannes」. 로이터(Reuters), 2016.5.17. AOL 게재본. https://www.aol.com/article/2016/05/17/stewart-and-director-brush-off-personal-shopper-boos-in-cannes/21378968/
 
 === en
 <p class="kw"><span>Keywords</span> Olivier Assayas, Personal Shopper, spiritism, text messages, mourning, Cannes, Kristen Stewart</p>
