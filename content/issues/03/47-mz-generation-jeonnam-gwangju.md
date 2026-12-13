@@ -631,7 +631,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 20. 남도일보. 「떠나가는 청년·비어가는 광주·전남」. 2026.1.29(국가데이터처 2025년 국내인구이동통계 인용). https://v.daum.net/v/20260129181721031
 21. 광주일보. 「20년간 광주·전남 청년 22만명 수도권으로 떠났다」. 2025.9.18(통계청 「최근 20년간 수도권 인구이동」, 2025.9.17 발표 인용). https://v.daum.net/v/20250918111801393
 22. 「호남지역 20대 청년 위주로 인구 순유출 지속」. 2025.11.17(호남지방통계청 2025년 3분기 호남권 지역경제동향 인용). https://v.daum.net/v/20251117173716433
-23. 이찬영. 「연령대별 인구유출입 결정요인 분석」. 『산업경제연구』 31(2). 2018. pp. 707–729. https://doi.org/10.22558/jieb.2018.04.30.2.707
+23. 이찬영. 「연령대별 인구유출입 결정요인 분석」. 『산업경제연구』 31(2). 2018. pp. 707–729. https://doi.org/10.22558/jieb.2018.04.31.2.707
 24. 송유진. 「지역을 떠난 청년들과 남은 청년들의 경험: 수도권 이동 여부의 원인과 결과를 중심으로」. 『한국인구학』 48(2). 2025. pp. 163–190. https://doi.org/10.31693/KJPS.2025.03.48.2.7
 25. 정의솔·황경란. 「청년 여성이 지역을 떠난 이유, 남은 이유, 돌아온 이유」. 『페미니즘연구』 25(1). 2025. pp. 39–77. https://doi.org/10.21287/iif.2025.4.25.1.39
 26. 김화연·이대웅. 「지역균형발전을 위한 청년세대의 지방 정주의사 영향요인 연구: 청년정책과 생활 인프라를 중심으로」. 『한국지방자치학회보』 34(2). 2022. pp. 261–288. https://doi.org/10.21026/jlgs.2022.34.2.261
@@ -1275,7 +1275,7 @@ In the special act, the Special City wrote cultural facilities alongside jobs, h
 20. Namdo Ilbo. “Young people leaving, Gwangju and Jeonnam emptying” (in Korean). 29 January 2026 (citing the 2025 Internal Migration Statistics). https://v.daum.net/v/20260129181721031
 21. Kwangju Ilbo. “220,000 young people left Gwangju and Jeonnam for the capital area in 20 years” (in Korean). 18 September 2025 (citing Statistics Korea, “Population movement to the capital area over the past 20 years”, released 17 September 2025). https://v.daum.net/v/20250918111801393
 22. “Net outflow continues in Honam, led by people in their twenties” (in Korean). 17 November 2025 (citing the Honam Regional Statistics Office, Q3 2025 regional economic trends). https://v.daum.net/v/20251117173716433
-23. Lee, Chanyoung. “An analysis on the determinants of population migration by age” (in Korean). *Journal of Industrial Economics and Business* 31(2). 2018. pp. 707–729. https://doi.org/10.22558/jieb.2018.04.30.2.707
+23. Lee, Chanyoung. “An analysis on the determinants of population migration by age” (in Korean). *Journal of Industrial Economics and Business* 31(2). 2018. pp. 707–729. https://doi.org/10.22558/jieb.2018.04.31.2.707
 24. Song, Yu-jin. “Experiences of young people who left the region and those who stayed: causes and consequences of moving to the capital area” (in Korean). *Korea Journal of Population Studies* 48(2). 2025. pp. 163–190. https://doi.org/10.31693/KJPS.2025.03.48.2.7
 25. Jeong, Euisol, and Kyoung Lan Hwang. “Why young women leave, stay, or return” (in Korean). *Issues in Feminism* 25(1). 2025. pp. 39–77. https://doi.org/10.21287/iif.2025.4.25.1.39
 26. Kim Hwa-yeon and Lee Dae-woong. “An Empirical Study of the Predictors of Settlement Intention in Youth Generation: Focusing on Youth Policy and Living Infrastructure.” *Journal of Local Government Studies* 34(2). 2022. pp. 261–288. https://doi.org/10.21026/jlgs.2022.34.2.261
