@@ -126,7 +126,7 @@
         schema:issueNumber 2 ;
         schema:name "2호 〈디지털 아카이브 이삿짐〉"@ko, "Issue 02 “Digital Archive Moving Day”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/02/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/02/living-without-story/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-arts-market/#article>, <https://pity-planet.github.io/pityplanet/issues/02/venue-year/#article>, <https://pity-planet.github.io/pityplanet/issues/02/grammar-ai-creation-2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nanobanana-3/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-meritocracy/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-individualization/#article>, <https://pity-planet.github.io/pityplanet/issues/02/taste-part2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/#article>, <https://pity-planet.github.io/pityplanet/issues/02/tagore-flame-of-life/#article>, <https://pity-planet.github.io/pityplanet/issues/02/knats-great-day-newcastle/#article>, <https://pity-planet.github.io/pityplanet/issues/02/hyukoh-33/#article>, <https://pity-planet.github.io/pityplanet/issues/02/short-form-meme-circulation/#article>, <https://pity-planet.github.io/pityplanet/issues/02/platform-migration/#article>, <https://pity-planet.github.io/pityplanet/issues/02/disappearing-web/#article>, <https://pity-planet.github.io/pityplanet/issues/02/indie-distribution/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nonsense-2/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/02/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/02/living-without-story/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-arts-market/#article>, <https://pity-planet.github.io/pityplanet/issues/02/venue-year/#article>, <https://pity-planet.github.io/pityplanet/issues/02/grammar-ai-creation-2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nanobanana-3/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-meritocracy/#article>, <https://pity-planet.github.io/pityplanet/issues/02/keywords-individualization/#article>, <https://pity-planet.github.io/pityplanet/issues/02/taste-part2/#article>, <https://pity-planet.github.io/pityplanet/issues/02/tagore-flame-of-life/#article>, <https://pity-planet.github.io/pityplanet/issues/02/knats-great-day-newcastle/#article>, <https://pity-planet.github.io/pityplanet/issues/02/hyukoh-33/#article>, <https://pity-planet.github.io/pityplanet/issues/02/short-form-meme-circulation/#article>, <https://pity-planet.github.io/pityplanet/issues/02/platform-migration/#article>, <https://pity-planet.github.io/pityplanet/issues/02/disappearing-web/#article>, <https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/#article>, <https://pity-planet.github.io/pityplanet/issues/02/indie-distribution/#article>, <https://pity-planet.github.io/pityplanet/issues/02/nonsense-2/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2026-12" ;
         schema:description "서비스가 문을 닫으면 올려 둔 기록은 압축 파일로 받아 갈 수 있어도 함께하던 사람들은 따라오지 않는다. 2호는 이 문제를 인디 공연의 유통과 공연 시장, 공연장, 사라지는 웹 페이지의 보관에서 따져, 기록과 관계를 지키려면 누가 무엇을 맡아야 하는지 짚는다. 팝업스토어에서 취향이 팔리는 방식과 줄거리 없는 하루의 철학도 함께 읽는다."@ko, "When a service closes, users can download their records as an archive but the people they shared them with do not come along. Issue 02 follows this problem through indie-gig distribution, the performance market, venues and web archiving, and asks who has to take on what to keep records and relationships. It also reads how taste is sold in pop-up stores and a philosophy of days without a plot."@en ;
@@ -745,29 +745,6 @@
         schema:timeRequired "PT47M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-02-taste-part2.png" .
 
-<https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/#article>
-    a schema:ScholarlyArticle ;
-        schema:url "https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/" ;
-        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/" ;
-        schema:headline "한국 포스트록, 옐로우키친에서 잠비나이까지"@ko, "Korean Post-Rock, from Yellow Kitchen to Jambinai"@en ;
-        schema:name "한국 포스트록, 옐로우키친에서 잠비나이까지"@ko, "Korean Post-Rock, from Yellow Kitchen to Jambinai"@en ;
-        schema:alternativeHeadline "1996년 스플릿 음반부터 2026년 홍대 라이브클럽까지, 음반과 공연장, 시상 기록을 맞춰 보고 각 팀이 해외의 어떤 음악과 나란히 불렸는지 살핀다."@ko, "From Yellow Kitchen to Jambinai. From a 1996 split record to the Hongdae live clubs of 2026, this piece lines up records, venues and awards, and checks the overseas music each act has been placed beside."@en ;
-        schema:abstract "한국 포스트록에는 공식 분류가 없으나 웹진 연재와 시상 기록, 공연장과 레이블의 이력을 맞추면 전자음, 기타, 혼합의 세 줄기로 계보를 그릴 수 있다는 것이 이 글의 제안이다. 1996년의 스플릿 음반에서 잠비나이의 해외 진출, 2020년대 슈게이징 쪽 신진까지를 따라간다. 이 계보를 받친 홍대 라이브클럽이 2026년 11월 법적 지위 문제에 놓여 있어, 마지막 장에서 무대가 줄어든 현실을 다룬다. 한국 포스트록이 어떻게 이어져 왔는지 한 번에 알고 싶은 독자에게 권한다."@ko, "Korean post-rock has no official category, so its lineage cannot be drawn in one stroke. Matching a webzine series, the Korean Music Awards and the histories of venues and labels, this piece follows it from Yellow Kitchen in 1996 to Jambinai and shoegaze-side newcomers in the 2020s, and tabulates the overseas music the series places beside Korean acts. The lineage split into electronic, guitar and mixed branches, and the Hongdae live clubs that supported it faced a legal-status dispute in November 2026."@en ;
-        schema:datePublished "2026-11-17" ;
-        schema:inLanguage "ko", "en" ;
-        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
-        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
-        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/02/#issue> ;
-        schema:articleSection "기획기사"@ko, "Special Report"@en ;
-        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-report> ;
-        schema:keywords "포스트록", "한국 인디", "잠비나이", "불싸조", "옐로우키친", "post-rock", "Korean indie", "Jambinai", "Bulssajo", "Yellow Kitchen" ;
-        schema:about <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bulssajo/#thing>, <https://pity-planet.github.io/pityplanet/concepts/venue/#thing>, <https://pity-planet.github.io/pityplanet/concepts/jambinai/#thing>, <https://pity-planet.github.io/pityplanet/concepts/yellow-kitchen/#thing>, <https://pity-planet.github.io/pityplanet/concepts/hongdae/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bandcamp/#thing> ;
-        schema:citation <https://www.weiv.co.kr/archives/22626>, <https://www.weiv.co.kr/archives/22655>, <https://www.weiv.co.kr/archives/22832>, <https://www.weiv.co.kr/archives/22714>, <https://www.weiv.co.kr/archives/22924>, <https://www.sisain.co.kr/news/articleView.html?idxno=25287>, <https://www.khan.co.kr/article/202311301552001>, <https://www.weiv.co.kr/archives/23077>, <https://www.weiv.co.kr/archives/23107>, <https://www.weiv.co.kr/archives/23210>, <https://www.weiv.co.kr/archives/23137>, <https://www.weiv.co.kr/archives/23314>, <https://www.weiv.co.kr/archives/23437>, <https://www.weiv.co.kr/archives/23285>, <https://www.weiv.co.kr/archives/23388>, <https://www.weiv.co.kr/archives/22768>, <https://www.weiv.co.kr/archives/23176>, <https://kuchu-camp.net/xe/board_free/60410>, <https://www.osen.co.kr/article/G1110793601>, <https://music.bugs.co.kr/musicpd/albumview/51993>, <https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051>, <https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock>, <https://weekly.khan.co.kr/article/201705221614181>, <https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/>, <https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence>, <https://www.cctoday.co.kr/news/articleView.html?idxno=2055012>, <https://music.bugs.co.kr/musicpd/albumview/57002>, <https://www.genie.co.kr/detail/songInfo?xgnm=98943117>, <https://www.newsis.com/view/NISX20250221_0003074395>, <https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745>, <https://www.weiv.co.kr/archives/24206>, <https://parannoul.bandcamp.com/>, <https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/>, <https://news.nate.com/view/20200908n40629>, <https://www.newsq.co.kr/news/articleView.html?idxno=501076>, <https://view.asiae.co.kr/article/2026120307284422438> ;
-        schema:wordCount 4040 ;
-        schema:timeRequired "PT28M" ;
-        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-02-korean-post-rock.png" .
-
 <https://pity-planet.github.io/pityplanet/issues/02/tagore-flame-of-life/#article>
     a schema:ScholarlyArticle ;
         schema:url "https://pity-planet.github.io/pityplanet/issues/02/tagore-flame-of-life/" ;
@@ -905,6 +882,29 @@
         schema:wordCount 1946 ;
         schema:timeRequired "PT13M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-02-disappearing-web.png" .
+
+<https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/02/korean-post-rock/" ;
+        schema:headline "한국 포스트록, 옐로우키친에서 잠비나이까지"@ko, "Korean Post-Rock, from Yellow Kitchen to Jambinai"@en ;
+        schema:name "한국 포스트록, 옐로우키친에서 잠비나이까지"@ko, "Korean Post-Rock, from Yellow Kitchen to Jambinai"@en ;
+        schema:alternativeHeadline "1996년 스플릿 음반부터 2026년 홍대 라이브클럽까지, 음반과 공연장, 시상 기록을 맞춰 보고 각 팀이 해외의 어떤 음악과 나란히 불렸는지 살핀다."@ko, "From Yellow Kitchen to Jambinai. From a 1996 split record to the Hongdae live clubs of 2026, this piece lines up records, venues and awards, and checks the overseas music each act has been placed beside."@en ;
+        schema:abstract "한국 포스트록에는 공식 분류가 없으나 웹진 연재와 시상 기록, 공연장과 레이블의 이력을 맞추면 전자음, 기타, 혼합의 세 줄기로 계보를 그릴 수 있다는 것이 이 글의 제안이다. 1996년의 스플릿 음반에서 잠비나이의 해외 진출, 2020년대 슈게이징 쪽 신진까지를 따라간다. 이 계보를 받친 홍대 라이브클럽이 2026년 11월 법적 지위 문제에 놓여 있어, 마지막 장에서 무대가 줄어든 현실을 다룬다. 한국 포스트록이 어떻게 이어져 왔는지 한 번에 알고 싶은 독자에게 권한다."@ko, "Korean post-rock has no official category, so its lineage cannot be drawn in one stroke. Matching a webzine series, the Korean Music Awards and the histories of venues and labels, this piece follows it from Yellow Kitchen in 1996 to Jambinai and shoegaze-side newcomers in the 2020s, and tabulates the overseas music the series places beside Korean acts. The lineage split into electronic, guitar and mixed branches, and the Hongdae live clubs that supported it faced a legal-status dispute in November 2026."@en ;
+        schema:datePublished "2026-11-17" ;
+        schema:inLanguage "ko", "en" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/02/#issue> ;
+        schema:articleSection "기획기사"@ko, "Special Report"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-report> ;
+        schema:keywords "포스트록", "한국 인디", "잠비나이", "불싸조", "옐로우키친", "post-rock", "Korean indie", "Jambinai", "Bulssajo", "Yellow Kitchen" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bulssajo/#thing>, <https://pity-planet.github.io/pityplanet/concepts/venue/#thing>, <https://pity-planet.github.io/pityplanet/concepts/jambinai/#thing>, <https://pity-planet.github.io/pityplanet/concepts/yellow-kitchen/#thing>, <https://pity-planet.github.io/pityplanet/concepts/hongdae/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bandcamp/#thing> ;
+        schema:citation <https://www.weiv.co.kr/archives/22626>, <https://www.weiv.co.kr/archives/22655>, <https://www.weiv.co.kr/archives/22832>, <https://www.weiv.co.kr/archives/22714>, <https://www.weiv.co.kr/archives/22924>, <https://www.sisain.co.kr/news/articleView.html?idxno=25287>, <https://www.khan.co.kr/article/202311301552001>, <https://www.weiv.co.kr/archives/23077>, <https://www.weiv.co.kr/archives/23107>, <https://www.weiv.co.kr/archives/23210>, <https://www.weiv.co.kr/archives/23137>, <https://www.weiv.co.kr/archives/23314>, <https://www.weiv.co.kr/archives/23437>, <https://www.weiv.co.kr/archives/23285>, <https://www.weiv.co.kr/archives/23388>, <https://www.weiv.co.kr/archives/22768>, <https://www.weiv.co.kr/archives/23176>, <https://kuchu-camp.net/xe/board_free/60410>, <https://www.osen.co.kr/article/G1110793601>, <https://music.bugs.co.kr/musicpd/albumview/51993>, <https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051>, <https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock>, <https://weekly.khan.co.kr/article/201705221614181>, <https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/>, <https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence>, <https://www.cctoday.co.kr/news/articleView.html?idxno=2055012>, <https://music.bugs.co.kr/musicpd/albumview/57002>, <https://www.genie.co.kr/detail/songInfo?xgnm=98943117>, <https://www.newsis.com/view/NISX20250221_0003074395>, <https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745>, <https://www.weiv.co.kr/archives/24206>, <https://parannoul.bandcamp.com/>, <https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/>, <https://news.nate.com/view/20200908n40629>, <https://www.newsq.co.kr/news/articleView.html?idxno=501076>, <https://view.asiae.co.kr/article/2026120307284422438> ;
+        schema:wordCount 4040 ;
+        schema:timeRequired "PT28M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-02-korean-post-rock.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/02/indie-distribution/#article>
     a schema:ScholarlyArticle ;
@@ -9547,258 +9547,6 @@
         schema:publisher [ a schema:Organization ; schema:name "Wiley" ] ;
         schema:description "Kijima, Yoshimasa. 「Cultural Omnivorousness of Young People in Japan, South Korea, and the United States: Using Latent Class Analysis」. Japanese Journal of Sociology 34(1) (2025): 6–23. https://doi.org/10.1111/ijjs.12175" .
 
-<https://www.weiv.co.kr/archives/22626>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친" ;
-        schema:url "https://www.weiv.co.kr/archives/22626" ;
-        schema:datePublished "2016" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친」. *[weiv]*, 2016.7.5. https://www.weiv.co.kr/archives/22626 ; 같은 연재는 모두 15회(2016년 7월~2017년 9월)." .
-
-<https://www.weiv.co.kr/archives/22655>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 02. 퓨어디지털사일런스, 피와꽃, 잠" ;
-        schema:url "https://www.weiv.co.kr/archives/22655" ;
-        schema:datePublished "2016" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 02. 퓨어디지털사일런스, 피와꽃, 잠」. *[weiv]*, 2016.7.12. https://www.weiv.co.kr/archives/22655" .
-
-<https://www.weiv.co.kr/archives/22832>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 05. 불싸조" ;
-        schema:url "https://www.weiv.co.kr/archives/22832" ;
-        schema:datePublished "2016" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 05. 불싸조」. *[weiv]*, 2016.9.26. https://www.weiv.co.kr/archives/22832" .
-
-<https://www.weiv.co.kr/archives/22714>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 03. 우리는 속옷도 생겼고 여자도 늘었다네" ;
-        schema:url "https://www.weiv.co.kr/archives/22714" ;
-        schema:datePublished "2016" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 03. 우리는 속옷도 생겼고 여자도 늘었다네」. *[weiv]*, 2016.8.3. https://www.weiv.co.kr/archives/22714" .
-
-<https://www.weiv.co.kr/archives/22924>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 06. 할로우 잰" ;
-        schema:url "https://www.weiv.co.kr/archives/22924" ;
-        schema:datePublished "2016" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 06. 할로우 잰」. *[weiv]*, 2016.11.17. https://www.weiv.co.kr/archives/22924" .
-
-<https://www.sisain.co.kr/news/articleView.html?idxno=25287>
-    a schema:CreativeWork ;
-        schema:name "그 음악은 모두 '빵'에서 태어났다" ;
-        schema:url "https://www.sisain.co.kr/news/articleView.html?idxno=25287" ;
-        schema:datePublished "2016" ;
-        schema:description "중림동 새우젓. 「그 음악은 모두 '빵'에서 태어났다」. 『시사IN』 436호, 2016.1.29. https://www.sisain.co.kr/news/articleView.html?idxno=25287" .
-
-<https://www.khan.co.kr/article/202311301552001>
-    a schema:CreativeWork ;
-        schema:name "인디뮤지션의 성지, '클럽빵'을 아시나요? [포토 다큐]" ;
-        schema:url "https://www.khan.co.kr/article/202311301552001" ;
-        schema:datePublished "2023" ;
-        schema:description "서성일. 「인디뮤지션의 성지, '클럽빵'을 아시나요? [포토 다큐]」. 『경향신문』, 2023.11.30. https://www.khan.co.kr/article/202311301552001" .
-
-<https://www.weiv.co.kr/archives/23077>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 07. 프렌지" ;
-        schema:url "https://www.weiv.co.kr/archives/23077" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 07. 프렌지」. *[weiv]*, 2017.1.18. https://www.weiv.co.kr/archives/23077" .
-
-<https://www.weiv.co.kr/archives/23107>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 08. 로로스" ;
-        schema:url "https://www.weiv.co.kr/archives/23107" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 08. 로로스」. *[weiv]*, 2017.2.2. https://www.weiv.co.kr/archives/23107" .
-
-<https://www.weiv.co.kr/archives/23210>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 11. 데이드림" ;
-        schema:url "https://www.weiv.co.kr/archives/23210" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 11. 데이드림」. *[weiv]*, 2017.3.24. https://www.weiv.co.kr/archives/23210" .
-
-<https://www.weiv.co.kr/archives/23137>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 09. 아폴로18" ;
-        schema:url "https://www.weiv.co.kr/archives/23137" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 09. 아폴로18」. *[weiv]*, 2017.2.13. https://www.weiv.co.kr/archives/23137" .
-
-<https://www.weiv.co.kr/archives/23314>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 13. 노 리스펙트 포 뷰티" ;
-        schema:url "https://www.weiv.co.kr/archives/23314" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 13. 노 리스펙트 포 뷰티」. *[weiv]*, 2017.6.10. https://www.weiv.co.kr/archives/23314" .
-
-<https://www.weiv.co.kr/archives/23437>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 15. 2010년대의 포스트록 (下)" ;
-        schema:url "https://www.weiv.co.kr/archives/23437" ;
-        schema:datePublished "2010" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 15. 2010년대의 포스트록 (下)」. *[weiv]*, 2017.9.25. https://www.weiv.co.kr/archives/23437" .
-
-<https://www.weiv.co.kr/archives/23285>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 12. 글리터링 블랙니스, 폴" ;
-        schema:url "https://www.weiv.co.kr/archives/23285" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 12. 글리터링 블랙니스, 폴」. *[weiv]*, 2017.5.23. https://www.weiv.co.kr/archives/23285" .
-
-<https://www.weiv.co.kr/archives/23388>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 14. 2010년대의 포스트록 (上)" ;
-        schema:url "https://www.weiv.co.kr/archives/23388" ;
-        schema:datePublished "2010" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 14. 2010년대의 포스트록 (上)」. *[weiv]*, 2017.9.3. https://www.weiv.co.kr/archives/23388" .
-
-<https://www.weiv.co.kr/archives/22768>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 04. 푸른새벽" ;
-        schema:url "https://www.weiv.co.kr/archives/22768" ;
-        schema:datePublished "2016" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 04. 푸른새벽」. *[weiv]*, 2016.8.24. https://www.weiv.co.kr/archives/22768" .
-
-<https://www.weiv.co.kr/archives/23176>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서] 10. 조월" ;
-        schema:url "https://www.weiv.co.kr/archives/23176" ;
-        schema:datePublished "2017" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서] 10. 조월」. *[weiv]*, 2017.2.18. https://www.weiv.co.kr/archives/23176" .
-
-<https://kuchu-camp.net/xe/board_free/60410>
-    a schema:CreativeWork ;
-        schema:name "[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일" ;
-        schema:url "https://kuchu-camp.net/xe/board_free/60410" ;
-        schema:datePublished "2016" ;
-        schema:description "공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016.1.15. https://kuchu-camp.net/xe/board_free/60410" .
-
-<https://www.osen.co.kr/article/G1110793601>
-    a schema:CreativeWork ;
-        schema:name "[3시의 인디살롱] 이상의 날개, 역시 최우수모던록 음반상 밴드다운" ;
-        schema:url "https://www.osen.co.kr/article/G1110793601" ;
-        schema:datePublished "2017" ;
-        schema:description "「[3시의 인디살롱] 이상의 날개, 역시 최우수모던록 음반상 밴드다운」. 『OSEN』, 2017.12.11. https://www.osen.co.kr/article/G1110793601" .
-
-<https://music.bugs.co.kr/musicpd/albumview/51993>
-    a schema:CreativeWork ;
-        schema:name "2022 한국대중음악상 수상작 모음" ;
-        schema:url "https://music.bugs.co.kr/musicpd/albumview/51993" ;
-        schema:datePublished "2022" ;
-        schema:description "「2022 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/51993" .
-
-<https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051>
-    a schema:CreativeWork ;
-        schema:name "공감리포트: 잠비나이" ;
-        schema:url "https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051" ;
-        schema:datePublished "2014" ;
-        schema:description "「공감리포트: 잠비나이」. 문화포털, 2014.5.20. https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051" .
-
-<https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock>
-    a schema:CreativeWork ;
-        schema:name "Korean Experimental Post-Rock Trio Jambinai Makes New Music with an Old Soul" ;
-        schema:url "https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock" ;
-        schema:datePublished "2016" ;
-        schema:description "「Korean Experimental Post-Rock Trio Jambinai Makes New Music with an Old Soul」. *Vice*, 2016.5.18. https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock" .
-
-<https://weekly.khan.co.kr/article/201705221614181>
-    a schema:CreativeWork ;
-        schema:name "눈에 띄는 국악 퓨전 밴드" ;
-        schema:url "https://weekly.khan.co.kr/article/201705221614181" ;
-        schema:datePublished "2017" ;
-        schema:description "한동윤. 「눈에 띄는 국악 퓨전 밴드」. 『주간경향』, 2017.5.22. https://weekly.khan.co.kr/article/201705221614181" .
-
-<https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/>
-    a schema:CreativeWork ;
-        schema:name "Meet the Korean Musicians who Rocked the PyeongChang Closing Ceremony" ;
-        schema:url "https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/" ;
-        schema:datePublished "2018" ;
-        schema:description "「Meet the Korean Musicians who Rocked the PyeongChang Closing Ceremony」. *The Peninsula* (Korea Economic Institute of America), 2018.2.26. https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/" .
-
-<https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence>
-    a schema:CreativeWork ;
-        schema:name "Jambinai announce Bella Union debut A Hermitage, unleash 'They Keep Silence'" ;
-        schema:url "https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence" ;
-        schema:datePublished "2016" ;
-        schema:description "「Jambinai announce Bella Union debut A Hermitage, unleash 'They Keep Silence'」. *The Line of Best Fit*, 2016년 3월. https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence" .
-
-<https://www.cctoday.co.kr/news/articleView.html?idxno=2055012>
-    a schema:CreativeWork ;
-        schema:name "백예린, 한국대중음악상 '올해의 음반' 등 3관왕…잔나비 2관왕" ;
-        schema:url "https://www.cctoday.co.kr/news/articleView.html?idxno=2055012" ;
-        schema:datePublished "2020" ;
-        schema:description "「백예린, 한국대중음악상 '올해의 음반' 등 3관왕…잔나비 2관왕」. 『충청투데이』, 2020년 2월. https://www.cctoday.co.kr/news/articleView.html?idxno=2055012" .
-
-<https://music.bugs.co.kr/musicpd/albumview/57002>
-    a schema:CreativeWork ;
-        schema:name "2023 한국대중음악상 수상작 모음" ;
-        schema:url "https://music.bugs.co.kr/musicpd/albumview/57002" ;
-        schema:datePublished "2023" ;
-        schema:description "「2023 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/57002" .
-
-<https://www.genie.co.kr/detail/songInfo?xgnm=98943117>
-    a schema:CreativeWork ;
-        schema:name "지워진 곳에서 (from the place been erased) (Feat. 선우정아)" ;
-        schema:url "https://www.genie.co.kr/detail/songInfo?xgnm=98943117" ;
-        schema:datePublished "2026" ;
-        schema:description "「지워진 곳에서 (from the place been erased) (Feat. 선우정아)」. 지니. https://www.genie.co.kr/detail/songInfo?xgnm=98943117 (2026.12.12 접속)" .
-
-<https://www.newsis.com/view/NISX20250221_0003074395>
-    a schema:CreativeWork ;
-        schema:name "국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트" ;
-        schema:url "https://www.newsis.com/view/NISX20250221_0003074395" ;
-        schema:datePublished "2025" ;
-        schema:description "「국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트」. 『뉴시스』, 2025년 2월. https://www.newsis.com/view/NISX20250221_0003074395" .
-
-<https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745>
-    a schema:CreativeWork ;
-        schema:name "잠비나이 , 2025년 창작산실 올해의신작 전통예술" ;
-        schema:url "https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745" ;
-        schema:datePublished "2025" ;
-        schema:description "문화체육관광부. 「잠비나이 , 2025년 창작산실 올해의신작 전통예술」. https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745" .
-
-<https://www.weiv.co.kr/archives/24206>
-    a schema:CreativeWork ;
-        schema:name "[우리의 포스트록을 찾아서+]" ;
-        schema:url "https://www.weiv.co.kr/archives/24206" ;
-        schema:datePublished "2019" ;
-        schema:description "나원영. 「[우리의 포스트록을 찾아서+]」 연재, *[weiv]*: 퓨어디지털사일런스(2019.8.21, https://www.weiv.co.kr/archives/24206), 잠(2019.12.9, https://www.weiv.co.kr/archives/24267), 조월(2020.1.23, https://www.weiv.co.kr/archives/24284)." .
-
-<https://parannoul.bandcamp.com/>
-    a schema:CreativeWork ;
-        schema:name "Parannoul" ;
-        schema:url "https://parannoul.bandcamp.com/" ;
-        schema:datePublished "2026" ;
-        schema:description "「Parannoul」. Bandcamp. https://parannoul.bandcamp.com/ (2026.12.12 접속)" .
-
-<https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/>
-    a schema:CreativeWork ;
-        schema:name "To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem" ;
-        schema:url "https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/" ;
-        schema:datePublished "2021" ;
-        schema:description "Sharples, Grant. 「To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem」. *Consequence*, 2021.3.30. https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/" .
-
-<https://news.nate.com/view/20200908n40629>
-    a schema:CreativeWork ;
-        schema:name "'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업" ;
-        schema:url "https://news.nate.com/view/20200908n40629" ;
-        schema:datePublished "2020" ;
-        schema:description "「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020.9.8. https://news.nate.com/view/20200908n40629" .
-
-<https://www.newsq.co.kr/news/articleView.html?idxno=501076>
-    a schema:CreativeWork ;
-        schema:name "홍대 라이브클럽 연합 '반복 민원, 운영 위기 수준... 마포구 면담요청'" ;
-        schema:url "https://www.newsq.co.kr/news/articleView.html?idxno=501076" ;
-        schema:datePublished "2026" ;
-        schema:description "「홍대 라이브클럽 연합 '반복 민원, 운영 위기 수준... 마포구 면담요청'」. 『뉴스Q』, 2026.11.26. https://www.newsq.co.kr/news/articleView.html?idxno=501076" .
-
-<https://view.asiae.co.kr/article/2026120307284422438>
-    a schema:CreativeWork ;
-        schema:name "홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의" ;
-        schema:url "https://view.asiae.co.kr/article/2026120307284422438" ;
-        schema:datePublished "2026" ;
-        schema:description "「홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의」. 『아시아경제』, 2026.12.3. https://view.asiae.co.kr/article/2026120307284422438" .
-
 <https://www.nl.go.kr/NL/contents/search.do?pageNum=1&pageSize=10&srchTarget=total&kwd=삶의+불꽃을+위하여>
     a schema:CreativeWork ;
         schema:name "삶의 불꽃을 위하여: 라빈드라나드 타고르 隨想錄" ;
@@ -11355,6 +11103,258 @@
         schema:url "https://ditoday.com/?p=87155" ;
         schema:datePublished "2023" ;
         schema:description "디지털인사이트(ditoday). 「말 많고 탈 많은 카카오, 결국 다음 영화 종료한다」. 다음 영화 종료 보도. https://ditoday.com/?p=87155 ; 아시아경제. 「다음 영화 24년 만에 종료」 영문판, 2023.12.20. https://view.asiae.co.kr/en/article/2023122019162411244" .
+
+<https://www.weiv.co.kr/archives/22626>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친" ;
+        schema:url "https://www.weiv.co.kr/archives/22626" ;
+        schema:datePublished "2016" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 01. 프롤로그 & 옐로우키친」. *[weiv]*, 2016.7.5. https://www.weiv.co.kr/archives/22626 ; 같은 연재는 모두 15회(2016년 7월~2017년 9월)." .
+
+<https://www.weiv.co.kr/archives/22655>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 02. 퓨어디지털사일런스, 피와꽃, 잠" ;
+        schema:url "https://www.weiv.co.kr/archives/22655" ;
+        schema:datePublished "2016" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 02. 퓨어디지털사일런스, 피와꽃, 잠」. *[weiv]*, 2016.7.12. https://www.weiv.co.kr/archives/22655" .
+
+<https://www.weiv.co.kr/archives/22832>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 05. 불싸조" ;
+        schema:url "https://www.weiv.co.kr/archives/22832" ;
+        schema:datePublished "2016" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 05. 불싸조」. *[weiv]*, 2016.9.26. https://www.weiv.co.kr/archives/22832" .
+
+<https://www.weiv.co.kr/archives/22714>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 03. 우리는 속옷도 생겼고 여자도 늘었다네" ;
+        schema:url "https://www.weiv.co.kr/archives/22714" ;
+        schema:datePublished "2016" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 03. 우리는 속옷도 생겼고 여자도 늘었다네」. *[weiv]*, 2016.8.3. https://www.weiv.co.kr/archives/22714" .
+
+<https://www.weiv.co.kr/archives/22924>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 06. 할로우 잰" ;
+        schema:url "https://www.weiv.co.kr/archives/22924" ;
+        schema:datePublished "2016" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 06. 할로우 잰」. *[weiv]*, 2016.11.17. https://www.weiv.co.kr/archives/22924" .
+
+<https://www.sisain.co.kr/news/articleView.html?idxno=25287>
+    a schema:CreativeWork ;
+        schema:name "그 음악은 모두 '빵'에서 태어났다" ;
+        schema:url "https://www.sisain.co.kr/news/articleView.html?idxno=25287" ;
+        schema:datePublished "2016" ;
+        schema:description "중림동 새우젓. 「그 음악은 모두 '빵'에서 태어났다」. 『시사IN』 436호, 2016.1.29. https://www.sisain.co.kr/news/articleView.html?idxno=25287" .
+
+<https://www.khan.co.kr/article/202311301552001>
+    a schema:CreativeWork ;
+        schema:name "인디뮤지션의 성지, '클럽빵'을 아시나요? [포토 다큐]" ;
+        schema:url "https://www.khan.co.kr/article/202311301552001" ;
+        schema:datePublished "2023" ;
+        schema:description "서성일. 「인디뮤지션의 성지, '클럽빵'을 아시나요? [포토 다큐]」. 『경향신문』, 2023.11.30. https://www.khan.co.kr/article/202311301552001" .
+
+<https://www.weiv.co.kr/archives/23077>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 07. 프렌지" ;
+        schema:url "https://www.weiv.co.kr/archives/23077" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 07. 프렌지」. *[weiv]*, 2017.1.18. https://www.weiv.co.kr/archives/23077" .
+
+<https://www.weiv.co.kr/archives/23107>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 08. 로로스" ;
+        schema:url "https://www.weiv.co.kr/archives/23107" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 08. 로로스」. *[weiv]*, 2017.2.2. https://www.weiv.co.kr/archives/23107" .
+
+<https://www.weiv.co.kr/archives/23210>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 11. 데이드림" ;
+        schema:url "https://www.weiv.co.kr/archives/23210" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 11. 데이드림」. *[weiv]*, 2017.3.24. https://www.weiv.co.kr/archives/23210" .
+
+<https://www.weiv.co.kr/archives/23137>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 09. 아폴로18" ;
+        schema:url "https://www.weiv.co.kr/archives/23137" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 09. 아폴로18」. *[weiv]*, 2017.2.13. https://www.weiv.co.kr/archives/23137" .
+
+<https://www.weiv.co.kr/archives/23314>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 13. 노 리스펙트 포 뷰티" ;
+        schema:url "https://www.weiv.co.kr/archives/23314" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 13. 노 리스펙트 포 뷰티」. *[weiv]*, 2017.6.10. https://www.weiv.co.kr/archives/23314" .
+
+<https://www.weiv.co.kr/archives/23437>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 15. 2010년대의 포스트록 (下)" ;
+        schema:url "https://www.weiv.co.kr/archives/23437" ;
+        schema:datePublished "2010" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 15. 2010년대의 포스트록 (下)」. *[weiv]*, 2017.9.25. https://www.weiv.co.kr/archives/23437" .
+
+<https://www.weiv.co.kr/archives/23285>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 12. 글리터링 블랙니스, 폴" ;
+        schema:url "https://www.weiv.co.kr/archives/23285" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 12. 글리터링 블랙니스, 폴」. *[weiv]*, 2017.5.23. https://www.weiv.co.kr/archives/23285" .
+
+<https://www.weiv.co.kr/archives/23388>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 14. 2010년대의 포스트록 (上)" ;
+        schema:url "https://www.weiv.co.kr/archives/23388" ;
+        schema:datePublished "2010" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 14. 2010년대의 포스트록 (上)」. *[weiv]*, 2017.9.3. https://www.weiv.co.kr/archives/23388" .
+
+<https://www.weiv.co.kr/archives/22768>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 04. 푸른새벽" ;
+        schema:url "https://www.weiv.co.kr/archives/22768" ;
+        schema:datePublished "2016" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 04. 푸른새벽」. *[weiv]*, 2016.8.24. https://www.weiv.co.kr/archives/22768" .
+
+<https://www.weiv.co.kr/archives/23176>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서] 10. 조월" ;
+        schema:url "https://www.weiv.co.kr/archives/23176" ;
+        schema:datePublished "2017" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서] 10. 조월」. *[weiv]*, 2017.2.18. https://www.weiv.co.kr/archives/23176" .
+
+<https://kuchu-camp.net/xe/board_free/60410>
+    a schema:CreativeWork ;
+        schema:name "[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일" ;
+        schema:url "https://kuchu-camp.net/xe/board_free/60410" ;
+        schema:datePublished "2016" ;
+        schema:description "공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016.1.15. https://kuchu-camp.net/xe/board_free/60410" .
+
+<https://www.osen.co.kr/article/G1110793601>
+    a schema:CreativeWork ;
+        schema:name "[3시의 인디살롱] 이상의 날개, 역시 최우수모던록 음반상 밴드다운" ;
+        schema:url "https://www.osen.co.kr/article/G1110793601" ;
+        schema:datePublished "2017" ;
+        schema:description "「[3시의 인디살롱] 이상의 날개, 역시 최우수모던록 음반상 밴드다운」. 『OSEN』, 2017.12.11. https://www.osen.co.kr/article/G1110793601" .
+
+<https://music.bugs.co.kr/musicpd/albumview/51993>
+    a schema:CreativeWork ;
+        schema:name "2022 한국대중음악상 수상작 모음" ;
+        schema:url "https://music.bugs.co.kr/musicpd/albumview/51993" ;
+        schema:datePublished "2022" ;
+        schema:description "「2022 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/51993" .
+
+<https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051>
+    a schema:CreativeWork ;
+        schema:name "공감리포트: 잠비나이" ;
+        schema:url "https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051" ;
+        schema:datePublished "2014" ;
+        schema:description "「공감리포트: 잠비나이」. 문화포털, 2014.5.20. https://www.culture.go.kr/portal/cltLife/epthRpt/viewPortal.do?empaSn=154&menuNo=200051" .
+
+<https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock>
+    a schema:CreativeWork ;
+        schema:name "Korean Experimental Post-Rock Trio Jambinai Makes New Music with an Old Soul" ;
+        schema:url "https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock" ;
+        schema:datePublished "2016" ;
+        schema:description "「Korean Experimental Post-Rock Trio Jambinai Makes New Music with an Old Soul」. *Vice*, 2016.5.18. https://www.vice.com/en_au/article/rmjypn/jambinai-korean-instruments-post-rock" .
+
+<https://weekly.khan.co.kr/article/201705221614181>
+    a schema:CreativeWork ;
+        schema:name "눈에 띄는 국악 퓨전 밴드" ;
+        schema:url "https://weekly.khan.co.kr/article/201705221614181" ;
+        schema:datePublished "2017" ;
+        schema:description "한동윤. 「눈에 띄는 국악 퓨전 밴드」. 『주간경향』, 2017.5.22. https://weekly.khan.co.kr/article/201705221614181" .
+
+<https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/>
+    a schema:CreativeWork ;
+        schema:name "Meet the Korean Musicians who Rocked the PyeongChang Closing Ceremony" ;
+        schema:url "https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/" ;
+        schema:datePublished "2018" ;
+        schema:description "「Meet the Korean Musicians who Rocked the PyeongChang Closing Ceremony」. *The Peninsula* (Korea Economic Institute of America), 2018.2.26. https://keia.org/the-peninsula/meet-the-korean-musicians-who-rocked-the-pyeongchang-closing-ceremony/" .
+
+<https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence>
+    a schema:CreativeWork ;
+        schema:name "Jambinai announce Bella Union debut A Hermitage, unleash 'They Keep Silence'" ;
+        schema:url "https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence" ;
+        schema:datePublished "2016" ;
+        schema:description "「Jambinai announce Bella Union debut A Hermitage, unleash 'They Keep Silence'」. *The Line of Best Fit*, 2016년 3월. https://www.thelineofbestfit.com/news/latest-news/jambinai-announce-bella-union-debut-a-hermitage-unleash-they-keep-silence" .
+
+<https://www.cctoday.co.kr/news/articleView.html?idxno=2055012>
+    a schema:CreativeWork ;
+        schema:name "백예린, 한국대중음악상 '올해의 음반' 등 3관왕…잔나비 2관왕" ;
+        schema:url "https://www.cctoday.co.kr/news/articleView.html?idxno=2055012" ;
+        schema:datePublished "2020" ;
+        schema:description "「백예린, 한국대중음악상 '올해의 음반' 등 3관왕…잔나비 2관왕」. 『충청투데이』, 2020년 2월. https://www.cctoday.co.kr/news/articleView.html?idxno=2055012" .
+
+<https://music.bugs.co.kr/musicpd/albumview/57002>
+    a schema:CreativeWork ;
+        schema:name "2023 한국대중음악상 수상작 모음" ;
+        schema:url "https://music.bugs.co.kr/musicpd/albumview/57002" ;
+        schema:datePublished "2023" ;
+        schema:description "「2023 한국대중음악상 수상작 모음」. 벅스PD. https://music.bugs.co.kr/musicpd/albumview/57002" .
+
+<https://www.genie.co.kr/detail/songInfo?xgnm=98943117>
+    a schema:CreativeWork ;
+        schema:name "지워진 곳에서 (from the place been erased) (Feat. 선우정아)" ;
+        schema:url "https://www.genie.co.kr/detail/songInfo?xgnm=98943117" ;
+        schema:datePublished "2026" ;
+        schema:description "「지워진 곳에서 (from the place been erased) (Feat. 선우정아)」. 지니. https://www.genie.co.kr/detail/songInfo?xgnm=98943117 (2026.12.12 접속)" .
+
+<https://www.newsis.com/view/NISX20250221_0003074395>
+    a schema:CreativeWork ;
+        schema:name "국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트" ;
+        schema:url "https://www.newsis.com/view/NISX20250221_0003074395" ;
+        schema:datePublished "2025" ;
+        schema:description "「국악기와 록·재즈의 만남…잠비나이, 3월15일 부산 콘서트」. 『뉴시스』, 2025년 2월. https://www.newsis.com/view/NISX20250221_0003074395" .
+
+<https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745>
+    a schema:CreativeWork ;
+        schema:name "잠비나이 , 2025년 창작산실 올해의신작 전통예술" ;
+        schema:url "https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745" ;
+        schema:datePublished "2025" ;
+        schema:description "문화체육관광부. 「잠비나이 , 2025년 창작산실 올해의신작 전통예술」. https://mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=63097&pRo=745" .
+
+<https://www.weiv.co.kr/archives/24206>
+    a schema:CreativeWork ;
+        schema:name "[우리의 포스트록을 찾아서+]" ;
+        schema:url "https://www.weiv.co.kr/archives/24206" ;
+        schema:datePublished "2019" ;
+        schema:description "나원영. 「[우리의 포스트록을 찾아서+]」 연재, *[weiv]*: 퓨어디지털사일런스(2019.8.21, https://www.weiv.co.kr/archives/24206), 잠(2019.12.9, https://www.weiv.co.kr/archives/24267), 조월(2020.1.23, https://www.weiv.co.kr/archives/24284)." .
+
+<https://parannoul.bandcamp.com/>
+    a schema:CreativeWork ;
+        schema:name "Parannoul" ;
+        schema:url "https://parannoul.bandcamp.com/" ;
+        schema:datePublished "2026" ;
+        schema:description "「Parannoul」. Bandcamp. https://parannoul.bandcamp.com/ (2026.12.12 접속)" .
+
+<https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/>
+    a schema:CreativeWork ;
+        schema:name "To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem" ;
+        schema:url "https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/" ;
+        schema:datePublished "2021" ;
+        schema:description "Sharples, Grant. 「To See the Next Part of the Dream by 파란노을 (Parannoul) Is a Masterful Bandcamp Gem」. *Consequence*, 2021.3.30. https://consequence.net/2021/03/album-review-parannoul-to-see-the-next-part-of-the-dream/" .
+
+<https://news.nate.com/view/20200908n40629>
+    a schema:CreativeWork ;
+        schema:name "'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업" ;
+        schema:url "https://news.nate.com/view/20200908n40629" ;
+        schema:datePublished "2020" ;
+        schema:description "「'X세대의 성지'도 코로나에…최장수 홍대 클럽 폐업」. 네이트 뉴스, 2020.9.8. https://news.nate.com/view/20200908n40629" .
+
+<https://www.newsq.co.kr/news/articleView.html?idxno=501076>
+    a schema:CreativeWork ;
+        schema:name "홍대 라이브클럽 연합 '반복 민원, 운영 위기 수준... 마포구 면담요청'" ;
+        schema:url "https://www.newsq.co.kr/news/articleView.html?idxno=501076" ;
+        schema:datePublished "2026" ;
+        schema:description "「홍대 라이브클럽 연합 '반복 민원, 운영 위기 수준... 마포구 면담요청'」. 『뉴스Q』, 2026.11.26. https://www.newsq.co.kr/news/articleView.html?idxno=501076" .
+
+<https://view.asiae.co.kr/article/2026120307284422438>
+    a schema:CreativeWork ;
+        schema:name "홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의" ;
+        schema:url "https://view.asiae.co.kr/article/2026120307284422438" ;
+        schema:datePublished "2026" ;
+        schema:description "「홍대 라이브클럽 '공연장 미등록' 혼선…마포구, 문체부에 기준 질의」. 『아시아경제』, 2026.12.3. https://view.asiae.co.kr/article/2026120307284422438" .
 
 <https://www.sideview.co.kr/news/articleView.html?idxno=20819>
     a schema:CreativeWork ;
