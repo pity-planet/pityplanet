@@ -158,12 +158,14 @@ date: 2026-10-06
 
 ## 8. 이 노트의 한계
 
+> [질문] 이 노트가 쓴 근거는 어디까지 믿을 수 있는가?
+
 프랑스 연구는 2019년 한 해의 프랑스 시장을 잰 것이어서 지금의 한국 시장에 그대로 옮길 수 없다. 베르간티뇨스와 모레노테르네로의 글은 2025년 학술지에 실렸지만 이 노트의 요약은 2023년 초고를 따랐고, 바이브의 수치는 네이버가 낸 것이다. 스포티파이와 디저의 모델이 작은 음악가의 수익을 실제로 얼마나 바꾸었는지는 서비스가 곡별 자료를 공개하지 않아 재기 어렵다.
 
 ## 참고문헌
 
 1. Spotify for Artists. "Modernizing Our Royalty System to Drive an Additional $1 Billion toward Emerging and Professional Artists." 2023.11.21 (2024.4.1 시행 갱신). https://artists.spotify.com/en/blog/modernizing-our-royalty-system
-2. Spotify. "Track monetization eligibility." https://support.spotify.com/us/artists/article/track-monetization-eligibility/
+2. Spotify. "Track monetization eligibility." 2024.4.1 시행 정책 안내, 2026.12.12 열람. https://support.spotify.com/us/artists/article/track-monetization-eligibility/
 3. Music Business Worldwide. "Universal & Deezer's 'artist-centric' model isn't shocking." 2023.9.14. https://musicbusinessworldwide.com/universal-deezers-artist-centric-model-isnt-shocking
 4. 전자신문. 「음원료 '인별정산' 대세되나…문체부, 최종 승인」. 2023.9.16. https://www.etnews.com/20230916000236
 5. 지디넷코리아. 「스밍총공·사재기 막는 '이용자별 정산' 놓고 음악계 의견 분분」. 2021.11.12. https://zdnet.co.kr/view/?no=20211112160149
