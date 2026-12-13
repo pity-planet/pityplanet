@@ -13,7 +13,7 @@ topic: 문화
 category_ko: 문화
 category_en: Culture
 category: culture
-order: 4
+order: 5
 author: 에디터 @yhk
 summary_ko: 2회는 작품의 자리가 클리셰를 거스르는 선택에 있고 생성 결과에는 몸과 세계의 만남이 빠져 있음을 정리했다. 3회는 그 빌림의 물질적 구성과 소유, 그리고 책임을 질 작가의 자리를 묻는다.\n4장은 마르크스와 벤야민, 아도르노와 호르크하이머, 베넷의 틀로 모델이 집단의 표현과 노동, 전력과 광물로 구성되고 소수 기업이 소유한다고 정리한다. 음반사가 수노와 유디오를 상대로 낸 소송은 시장 대체를 주장하고 크로퍼드는 이를 추출로 규정한다. 따라서 AI 예술은 미적 문제 이전에 생산관계의 문제이고 행위성은 배치에 분산된다.\n5장은 작가를 결정하고 책임지며 물음을 받는 자리로 두고, 프롬프트 사용자와 기업, 원작자 어느 이름도 결과물을 묶지 못한다고 본다. 벨라미와 아나돌, 구단 리에는 제도의 문턱을 일부 넘었으나 정당성의 문턱 앞에서 멈추고, 작가와 원작자가 일치한 헌던이 대비 사례가 된다. 출력 단위의 보증이 불가능하다면 정당성을 어디서 판단하는지는 4회가 묻는다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
