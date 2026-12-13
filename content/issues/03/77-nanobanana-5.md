@@ -13,7 +13,7 @@ topic: 문화
 category_ko: 문화
 category_en: Culture
 category: culture
-order: 5
+order: 4
 author: 에디터 @yhk
 summary_ko: 4회까지 AI 예술이 예술이 되는 조건을 따진 데 이어, 5회는 AI 예술이 하위문화에 해당하는지, 행정은 어떻게 대응해야 하는지, 두 조건이 함께 충족된 예가 있는지를 묻고 연재를 맺는다.\n9장은 AI 예술이 겉모습은 하위문화와 닮았으나 위에서 내려온 스타일이고 처음부터 상품 형태이며 하위문화 자본이 모델 갱신마다 사라지므로 구조는 주류라고 본다. 소수적이 되는 것은 표준을 비트는 실천뿐이어서 AI 창작 전체를 하위문화로 묶는 것은 범주 오류이다. 10장은 문화예술진흥법과 문화산업진흥 기본법의 칸막이가 이 구분을 못 하므로, 동의와 데이터, 보상, 기록 같은 상류 조건을 정비하고 공동 공모와 공동 심사로 대응해야 한다고 제안한다.\n닫는 글은 오토튠을 그대로 둔 셰어와 자기 목소리를 재료로 〈홀리+〉를 만든 헌던을 두 조건이 함께 충족된 선례로 든다. 이를 바탕으로 개념예술과 AI 예술이 서로를 거꾸로 비춘다고 답하고, 작가와 행정에게 각각 남는 과제를 적는다.
 tags: AI 예술 / AI art / AI芸術 / art IA / 개념예술 / conceptual art / コンセプチュアル・アート / art conceptuel / 권위 / authority / 権威 / autorité / 들뢰즈 / Deleuze / ドゥルーズ / Deleuze / 사유실험 / thought experiment / 思考実験 / expérience de pensée / 프롬프트 / prompt / プロンプト / prompt / 작품 / artwork / 作品 / œuvre / 하위문화 / subculture / サブカルチャー / sous-culture
