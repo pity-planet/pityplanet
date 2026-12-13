@@ -15,7 +15,7 @@ category_en: Philosophy
 category: think
 order: 2
 summary_en: This report examines how theories of archetypes and of the Zeitgeist work in the age of generative artificial intelligence (AI) and where they are heading. The old question is why people who never met come to think alike, and the study asks how it recurs inside AI. The study first surveys the state of generative AI in 2025 and 2026 and the recent disputes, which show why the question matters now. The method is a review of experiments, field data and the sociology of science. Archetype-like patterns do appear, and they divide conceptually into two layers. One layer comes from human tendencies that favor certain kinds of stories, and models repeat it. The other comes from the skew of training data and from design choices, and only looks universal. A feedback loop spreads both layers. People use the same tools, their output grows alike, and that output becomes the next round of data. The loop can already be measured in writing and speech. Without change it is likely to deepen the average and thin out the edges, first for languages and cultures with a small share of the data. Wider model choice, protected human-made material and regular measurement of diversity push the other way.
-summary_ko: 이 보고서는 원형과 시대정신 이론이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 먼저 2025~2026년 생성형 AI의 이용 현황과 최근 쟁점을 살펴 왜 지금 이 질문이 중요한지를 보인다. 실험과 현장 자료, 과학사회학 문헌을 검토한다.\n원형처럼 보이는 패턴은 실제로 나타나며, 개념상 두 겹으로 나뉜다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 고리는 글과 말에서 이미 측정된다.\n바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
+summary_ko: 이 보고서는 원형과 시대정신 이론이 생성형 AI 시대에 어떻게 작동하고 어디로 가는지를 문헌으로 검토한다. 질문은 서로 만난 적 없는 사람들이 왜 비슷하게 생각하게 되느냐는 오래된 물음이 AI 안에서 어떻게 되풀이되는가이다. 먼저 2025~2026년 생성형 AI의 이용 현황과 최근 쟁점을 살펴 왜 지금 이 질문이 중요한지를 보인다. 실험과 현장 자료, 과학사회학 문헌을 검토한다.\n원형처럼 보이는 패턴은 실제로 나타나며, 개념상 두 겹으로 나뉜다. 한 겹은 사람이 특정한 이야기에 끌리는 성향에서 오고 모델이 이를 되풀이한다. 다른 한 겹은 학습 자료의 치우침과 설계 선택에서 오는데 보편적인 것처럼 보일 뿐이다. 이 패턴을 퍼뜨리는 것은 되먹임 고리다. 사람들이 같은 도구를 쓰고, 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 글과 말에서 측정된 것은 모델이 사람의 말투를 바꾸는 앞 절반이다.\n바뀌는 것이 없으면 평균은 깊어지고 가장자리는 얇아질 가능성이 크며, 학습 자료에서 비중이 작은 언어와 문화가 먼저 영향을 받는다. 모델 선택지를 넓히고, 사람이 만든 자료를 지키고, 다양성을 정기적으로 재는 일은 반대 방향으로 힘을 준다.
 author: 에디터 @yhk
 tags: 원형 / archetype / 元型 / archétype / 집단무의식 / collective unconscious / 集合的無意識 / inconscient collectif / 시대정신 / Zeitgeist / 時代精神 / esprit du temps / 동시 발견 / multiple discovery / 同時発見 / découverte simultanée / 생성형 AI / generative AI / 生成AI / IA générative / 문화적 끌개 / cultural attractor / 文化的アトラクター / attracteur culturel / 동질화 / homogenization / 均質化 / homogénéisation / 되먹임 / feedback loop / フィードバック / boucle de rétroaction / 축의 시대 / Axial Age / 枢軸時代 / âge axial / 융 / Jung / ユング / Jung / 머튼 / Merton / マートン / Merton / 확산 모델 / diffusion model / 拡散モデル / modèle de diffusion
 image: img/02-two-statuettes.jpg
@@ -273,7 +273,7 @@ The effect has left the experiment room. Kobak and colleagues analyzed more than
 <p class="src">Source: Liang et al., Nature Human Behaviour (2025), up to 22% and up to 9%, 2020–2024. Kobak et al., Science Advances (2025), at least 13.5% of 2024 PubMed abstracts. Different methods and corpora; bars end at 25.[^48][^49]</p>
 </figure>
 
-Yakura and colleagues looked at speech to avoid the objection that scientists only use AI to copy-edit. In a corpus of about 360,000 academic YouTube talks and about 770,000 podcast episodes in the revised version, words that ChatGPT favors, such as delve ("dig into"),  comprehend, boast, swift and meticulous, rose abruptly after its release. People who read and talk with models appear to be absorbing their wording.[^50]
+Yakura and colleagues looked at speech to avoid the objection that scientists only use AI to copy-edit. In a corpus of about 360,000 academic YouTube talks and about 770,000 podcast episodes in the revised version, words that ChatGPT favors, such as delve ("dig into"), comprehend, boast, swift and meticulous, rose abruptly after its release. People who read and talk with models appear to be absorbing their wording.[^50]
 
 ### 3. When a model feeds a model
 
@@ -529,7 +529,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 | 주체 | 시기 | 내용 |
 |---|---|---|
 | 한국 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법[^9] | 2026.1.22 시행 | 결과물 표시 의무, 딥페이크는 사람이 알아볼 표시, 과태료 최대 3천만 원, 계도 기간 1년 이상 |
-| 유럽연합 인공지능법 제50조[^10] | 2026.8.2 적용 | 생성물 표시와 투명성 의무, 행동강령 초안 공개 |
+| 유럽연합 인공지능법 제50조[^10] | 2026.8.2 적용 | 생성물 표시와 투명성 의무, 행동강령 최종본 적합 확인(2026.7) |
 | Spotify[^11] | 2025.9.25 발표 | 스팸 트랙 7,500만 개 이상 제거, 스팸 필터, 음성 모방 제한, AI 공개 표준 지원 |
 
 ### 4. 15억 달러 합의
@@ -570,7 +570,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 인지종교학은 종교적 관념을 뇌의 평범한 작동으로 설명한다. 대표 학자인 인지인류학자 파스칼 보이어는 숨은 층을 가정하지 않는다. 말하는 나무처럼 직관을 조금만 어기는 생각은 기억하기도 전하기도 쉽다는 것이다.[^22] 배럿과 니호프의 실험에서 미국 대학생 48명은 낯선 민담 속 기대를 어기는 항목을 평범한 항목보다 잘 기억했다.[^23]
 
-원형 없이 설명하는 길이 둘 더 있다. 사람들이 같은 몸과 환경을 가졌으니 출생과 죽음이 누구에게나 같은 재료를 준다는 설명이 하나다. 아무도 몰랐던 접촉이 있었다는 전파론이 다른 하나다. 보편성을 다룬 경험 연구는 공통의 몸이라는 설명과 어긋나지 않지만, 인지종교학이나 약한 원형론과도 어긋나지 않아서 어느 쪽인지 가려 주지 못한다. 도널드 브라운은 알려진 모든 사회에서 발견되는 특징을 목록으로 모았다.[^24] Mehr 연구진은 조사한 모든 사회에서 음악을 찾았고, 음악의 차이가 사회 사이보다 사회 안에서 더 크다고 보고했다.[^25] Ćwiek 연구진은 9개 어족, 곧 같은 뿌리에서 갈라진 언어 묶음에 속한 25개 언어, 10개 문자 체계의 화자에게 부바/키키 효과, 곧 둥근 도형에 '부바'를, 뾰족한 도형에 '키키'를 붙이는 경향을 실험했다. 이 경향은 이들 사이에서 유지되었다.[^26]
+원형 없이 설명하는 길이 둘 더 있다. 사람들이 같은 몸과 환경을 가졌으니 출생과 죽음이 누구에게나 같은 재료를 준다는 설명이 하나다. 아무도 몰랐던 접촉이 있었다는 전파론이 다른 하나다. 보편성을 다룬 경험 연구는 공통의 몸이라는 설명과 어긋나지 않지만, 인지종교학이나 원형을 빈 틀로 본 융의 설명과도 어긋나지 않아서 어느 쪽인지 가려 주지 못한다. 도널드 브라운은 알려진 모든 사회에서 발견되는 특징을 목록으로 모았다.[^24] Mehr 연구진은 조사한 모든 사회에서 음악을 찾았고, 음악의 차이가 사회 사이보다 사회 안에서 더 크다고 보고했다.[^25] Ćwiek 연구진은 9개 어족, 곧 같은 뿌리에서 갈라진 언어 묶음에 속한 25개 언어, 10개 문자 체계의 화자에게 부바/키키 효과, 곧 둥근 도형에 '부바'를, 뾰족한 도형에 '키키'를 붙이는 경향을 실험했다. 이 경향은 이들 사이에서 유지되었다.[^26]
 
 <p class="tcap" id="tab2"><b>표 2</b> 교류 없는 유사성을 설명하는 이론</p>
 
@@ -589,7 +589,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 헤겔은 『법철학』(1820) 서문에서 철학이 자기 시대를 생각으로 붙잡은 것이라고 썼다. 헤겔에게 한 시대의 정신은 가족과 시민사회, 국가의 제도와 관습에 실현된 객관정신이다. 개인을 세계정신의 도구로 보는 대목은 『역사철학 강의』에 있고, 이 정신을 개인 밖의 행위자로 읽을지 공유된 규범의 실천으로 읽을지는 해석이 맞선다.[^2]
 
-로버트 머튼은 이 질문을 사회학의 문제로 바꿨다.[^29] Ogburn과 Thomas는 1922년에 서로 다른 사람들이 따로 같은 발명이나 발견을 한 사례 약 150건을 목록으로 만들었다.[^30] 머튼은 1961년에 과학에서는 여럿이 따로 해낸 발견이 흔하다고 주장했다. 필요한 지식이 쌓이면 여러 사람에게 동시에 발견의 길이 열린다는 설명이다.[^29]
+사회학자들은 1920년대에 이미 이 질문을 다뤘다. Ogburn과 Thomas는 1922년에 서로 다른 사람들이 따로 같은 발명이나 발견을 한 사례 약 150건을 목록으로 만들었다.[^30] 로버트 머튼은 1961년에 과학에서는 여럿이 따로 해낸 발견이 흔하다고 주장했다. 필요한 지식이 쌓이면 여러 사람에게 동시에 발견의 길이 열린다는 설명이다.[^29]
 
 ### 3. 문화적 끌개
 
@@ -597,7 +597,7 @@ This report has limits. It is a literature review and ran no experiment. Most ev
 
 Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사람이 만든 인공 언어를 배워 다음 사람에게 넘기는 실험이다. 아무도 설계하지 않았는데 세대를 거치며 언어에 구조가 생겼으니, 전하는 사람들의 습관이 전해지는 언어를 빚었다고 할 수 있다.[^32]
 
-이 보고서는 끌개를 원형의 작업용 대체물로 쓴다. 비슷한 모양이 되풀이된다는 관찰은 남기고, 내용이 든 상을 물려받는다는 주장은 뺀다. 스퍼버의 끌개도 진화한 인지 성향을 전제하므로 타고난 것이 통째로 빠지지는 않는다. 생성형 AI가 하는 일이 바로 대규모로 전달하고 다시 쓰는 일이기 때문이다.
+이 보고서는 끌개를 원형의 작업용 대체물로 쓴다. 생성형 AI가 하는 일이 바로 대규모로 전달하고 다시 쓰는 일이기 때문이다. 비슷한 모양이 되풀이된다는 관찰은 남기고, 내용이 든 상을 물려받는다는 주장은 뺀다. 스퍼버의 끌개도 진화한 인지 성향을 전제하므로 타고난 것이 통째로 빠지지는 않는다.
 
 ### 4. 형태 공명
 
@@ -613,7 +613,7 @@ Kirby, Cornish, Smith는 이를 실험실에서 보였다. 참가자가 앞사�
 
 Huh, Cheung, Wang, Isola는 신경망, 곧 AI가 정보를 처리하는 계산 구조의 내부 지도가 서로 닮아 간다는 연구들을 정리했다. 시각 모델과 언어 모델이 커질수록 두 데이터가 얼마나 가까운지를 더 비슷하게 잰다는 것이다. 이들은 모델이 현실을 담은 공유된 통계 그림에 다가간다고 제안하고 이를 플라톤적 표상이라 불렀다. 한계와 반례도 함께 논의한다.[^35]
 
-오래된 질문과 모양이 같아서 따로 만든 것들이 서로 닮지만, 원인은 숨은 틀보다 평범하다. 모델들은 같은 세계에서 나온 데이터를 본다. 상당수는 웹에서 모은 대체로 같은 자료로 학습하고 공개된 방법을 쓰니, Ⅲ-1의 분류로 옮기면, 같은 세계를 본다는 원인은 공통의 몸과 환경 쪽이고 같은 자료와 방법을 나눠 쓴다는 원인은 전파 쪽이다. 이 해석은 필자의 것이고 논문에 있는 말이 아니다.
+오래된 질문과 모양이 같아서 따로 만든 것들이 서로 닮지만, 원인은 숨은 틀보다 평범하다. 모델들은 같은 세계에서 나온 데이터를 본다. 상당수는 웹에서 모은 대체로 같은 자료로 학습하고 공개된 방법을 쓴다. Ⅲ-1의 분류로 옮기면 같은 세계를 본다는 원인은 공통의 몸과 환경 쪽이고 같은 자료와 방법을 나눠 쓴다는 원인은 전파 쪽이다. 이 해석은 필자의 것이고 논문에 있는 말이 아니다.
 
 ### 2. GPT-4가 쓴 이야기
 
@@ -707,7 +707,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 4. 시대정신으로 읽기
 
-시대정신을 한 시대가 공유하는 분위기로 좁혀 쓴다면 이 고리는 그 분위기를 만드는 경로 가운데 하나다. 이렇게 좁히면 헤겔의 개념에서 무엇이 빠지는지도 함께 밝혀 둔다. 헤겔의 판본은 개인 밖의 정신을 요구한다. 위 연구에서 확인되는 원인은 더 좁다. 도구의 기본값과 조정 방식, 치우친 자료, 추천 설계다.[^2] Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았다. 모델 한 쌍의 비교이므로 원인이 설계 선택 쪽에 있다고 짐작할 수 있을 뿐이다.[^44] 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
+시대정신을 한 시대가 공유하는 분위기로 좁혀 쓴다면 이 고리는 그 분위기를 만드는 경로 가운데 하나다. 이렇게 좁히면 헤겔의 개념에서 무엇이 빠지는지도 함께 밝혀 둔다. 헤겔의 정신을 개인 밖의 행위자로 읽는다면 빠지는 것은 그 행위자다. 위 연구에서 확인되는 원인은 더 좁다. 도구의 기본값과 조정 방식, 치우친 자료, 추천 설계다.[^2] Padmakumar와 He의 감소는 조정된 모델 하나에서 나타나고 조정 전 모델에서는 나타나지 않았다. 모델 한 쌍의 비교이므로 원인이 설계 선택 쪽에 있다고 짐작할 수 있을 뿐이다.[^44] 필자의 견해로는 AI 시대의 시대정신을 밖에 있는 정신 없이도 설명할 수 있다. 공유된 기본값이 쌓인 효과로 보면 된다.
 
 ## Ⅵ. 확산 모델 네 곳이 245일 안에 나온 과정
 
@@ -717,7 +717,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 ### 1. 확산 모델의 계보
 
-확산 모델은 그림에 잡음을 단계적으로 섞었다가 그 과정을 거꾸로 되돌리며 새 그림을 만드는 방식이다. Sohl-Dickstein 연구진은 2015년에 이 방식의 원형을 제안했다.[^55] Song과 Ermon은 2019년에 같은 목표에 다른 길로 가는 계열을 내놓았고,[^56] Ho, Jain, Abbeel은 2020년에 Sohl-Dickstein의 방식을 다듬어 실제로 쓸 만한 그림을 만들었고, 이 방식이 Song과 Ermon의 계열과 맞닿는다는 점도 짚었다.[^57] Song 연구진은 2021년에 두 계열이 하나의 수학 틀로 합쳐진다는 것을 보였다.[^58]
+확산 모델은 그림에 잡음을 단계적으로 섞었다가 그 과정을 거꾸로 되돌리며 새 그림을 만드는 방식이다. Sohl-Dickstein 연구진은 2015년에 이 방식의 원형을 제안했다.[^55] Song과 Ermon은 2019년에 같은 목표에 다른 길로 가는 계열을 내놓았다.[^56] Ho, Jain, Abbeel은 2020년에 Sohl-Dickstein의 방식을 다듬어 실제로 쓸 만한 그림을 만들었고, 이 방식이 Song과 Ermon의 계열과 맞닿는다는 점도 짚었다.[^57] Song 연구진은 2021년에 두 계열이 하나의 수학 틀로 합쳐진다는 것을 보였다.[^58]
 
 이어 텍스트-이미지 시스템이 잇따라 나왔다. Rombach 연구진의 잠재 확산 논문은 2021년 12월 20일 arXiv에 올라왔다.[^59] DALL·E 2의 사전 공개본이 2022년 4월 13일, Imagen의 사전 공개본이 2022년 5월 23일에 이어졌다. Stable Diffusion은 2022년 8월 22일 공개되었다(그림 5).[^60][^61]
 
@@ -799,7 +799,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 
 셋째, 되먹임 고리가 두 겹을 퍼뜨린다. 사람들이 같은 몇 개의 도구를 쓰면 결과물이 비슷해지고, 그 결과물이 다음 자료가 된다. 글과 말에서 측정된 것은 모델이 사람의 말투를 바꾸는 앞 절반이다. 그 결과물이 다음 모델을 좁히는 뒤 절반은 아직 실제 모델에서 재지 못했다.
 
-넷째, 생성형 AI의 등장은 동시 발견으로 읽을 수 있으나 발견자들이 논문과 자료와 사람을 공유했다. 이 틀은 사후에 설명하고 예측하지 못한다.
+넷째, 생성형 AI의 등장은 동시 발견처럼 보이지만 발견자들이 논문과 자료와 사람을 공유해서 그 범주에 넣기 어렵다. 머튼의 틀은 사후에 설명하고 예측하지 못한다.
 
 다섯째, 바뀌는 것이 없으면 평균 쪽으로 쏠림이 커지고 가장자리는 얇아질 가능성이 크며, 자료에서 비중이 작은 언어와 문화가 가장 먼저 영향을 받는다. 선택, 지켜진 사람의 자료, 설계가 반대로 밀 수 있다. 방향은 조건부이고 힘마다의 근거는 표 5에 정리했다.
 
@@ -808,7 +808,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 ## 참고문헌
 
 1. Jung, C. G. "The Archetypes and the Collective Unconscious." *Collected Works*, vol. 9, part 1. Princeton University Press, 1959.
-2. Hegel, G. W. F. *Grundlinien der Philosophie des Rechts*. Berlin, 1820.
+2. Hegel, G. W. F. *Grundlinien der Philosophie des Rechts*. Berlin, 1820; *Vorlesungen über die Philosophie der Geschichte*. Hg. Eduard Gans. Berlin, 1837.
 3. TechCrunch. OpenAI DevDay 보도, 2025. 10. 6. (ChatGPT 주간 이용자 8억 명, 회사 발표 수치).
 4. Pew Research Center. 미국 성인의 ChatGPT 및 AI 챗봇 이용 조사, 2025. 2.~3.과 2026. 2.
 5. 과학기술정보통신부. 「2025 인터넷이용실태조사」. 2026. 3. 31. 발표.
@@ -816,14 +816,14 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 7. Graphite. 새로 올라온 영어 웹 기사 중 AI 작성 비중 분석. Axios 보도, 2026. 5. 15.
 8. Merriam-Webster. 2025 올해의 단어 "slop". 2025. 12.
 9. 대한민국. 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(2026. 1. 22. 시행).
-10. European Union. Regulation (EU) 2024/1689 (AI Act) 제50조. 생성물 표시 실무규약 초안, 2026. 1.
+10. European Union. Regulation (EU) 2024/1689 (AI Act) 제50조. AI 생성물 투명성 행동강령, 첫 초안 2025. 12. 17., 최종본 2026. 6. 10., 집행위원회 적합 의견 2026. 7. 8.
 11. Spotify. 아티스트와 청취자를 위한 AI 보호 조치 발표, 2025. 9. 25.
 12. Bartz v. Anthropic PBC, No. 3:24-cv-05417 (N.D. Cal.), 공정 이용 판단(2025. 6.) 및 합의안 예비 승인 결정(2025. 9. 25.).
 13. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 잉글랜드·웨일스 고등법원, 2025. 11. 4.
 14. 법률신문. 「"AI학습에 왜 우리 기사 쓰나" 방송사들 네이버에 소송」. lawtimes.co.kr/news/articleViewAmp.html?idxno=204853
 15. 뉴스토마토. 「AI시대 저작권 두고 법적 공방…지상파 "뉴스는 저작물" VS. 네이버 "보호 대상 아냐"」. newstomato.com/ReadNews.aspx?no=1275381
 16. Shumailov, Ilia, et al. "AI models collapse when trained on recursively generated data." *Nature* 631, 2024, pp. 755–759.
-17. Gerstgrasser, Matthias, et al. "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data." arXiv:2404.01413, 2024.
+17. Gerstgrasser, Matthias, et al. "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data." arXiv:2404.01413 사전 공개본, 2024.
 18. Hintze, Arend, Frida Proschinger Åström, and Jory Schossau. "Autonomous language-image generation loops converge to generic visual motifs." *Patterns*, 2025. 12. 19. 게재. doi:10.1016/j.patter.2025.101451
 19. Bastian, Adolf. *Der Mensch in der Geschichte*. Leipzig: Otto Wigand, 1860.
 20. Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon Books, 1949.
@@ -844,7 +844,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 35. Huh, Minyoung, Brian Cheung, Tongzhou Wang, and Phillip Isola. "Position: The Platonic Representation Hypothesis." *Proceedings of the 41st International Conference on Machine Learning*, PMLR 235, 2024. arXiv:2405.07987
 36. Xu, Weijia, et al. "Echoes in AI: Quantifying lack of plot diversity in LLM outputs." *PNAS* 122(35), 2025, e2504966122.
 37. Acerbi, Alberto, and Joseph M. Stubbersfield. "Large language models show human-like content biases in transmission chain experiments." *PNAS* 120(44), 2023, e2313790120.
-38. Perez, Jérémy, et al. "When LLMs Play the Telephone Game: Cumulative Changes and Attractors in Iterated Cultural Transmissions." arXiv:2407.04503
+38. Perez, Jérémy, et al. "When LLMs Play the Telephone Game: Cultural Attractors as Conceptual Tools to Evaluate LLMs in Multi-turn Settings." *ICLR 2025*. arXiv:2407.04503
 39. Bianchi, Federico, et al. "Easily Accessible Text-to-Image Generation Amplifies Demographic Stereotypes at Large Scale." *FAccT '23*, 2023, pp. 1493–1504. doi:10.1145/3593013.3594095
 40. Atari, Mohammad, Mona J. Xue, Peter S. Park, Damián E. Blasi, and Joseph Henrich. "Which Humans?" PsyArXiv 사전 공개본, 2023.
 41. Henrich, Joseph, Steven J. Heine, and Ara Norenzayan. "The weirdest people in the world?" *Behavioral and Brain Sciences* 33(2–3), 2010, pp. 61–83.
@@ -856,7 +856,7 @@ Yakura 연구진은 과학자들이 AI로 문장만 다듬는 것이 아니냐�
 47. Jiang, Liwei, et al. "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)." *NeurIPS 2025*, Datasets and Benchmarks Track. arXiv:2510.22954
 48. Kobak, Dmitry, et al. "Delving into LLM-assisted writing in biomedical publications through excess vocabulary." *Science Advances*, 2025, eadt3813. doi:10.1126/sciadv.adt3813
 49. Liang, Weixin, et al. "Quantifying large language model usage in scientific papers." *Nature Human Behaviour*, 2025. doi:10.1038/s41562-025-02273-8
-50. Yakura, Hiromu, et al. "Empirical evidence of Large Language Model's influence on human spoken communication." arXiv:2409.01754
+50. Yakura, Hiromu, et al. "Empirical evidence of Large Language Model's influence on human spoken communication." arXiv:2409.01754 사전 공개본.
 51. Chaney, Allison J. B., Brandon M. Stewart, and Barbara E. Engelhardt. "How Algorithmic Confounding in Recommendation Systems Increases Homogeneity and Decreases Utility." *RecSys '18*, 2018. doi:10.1145/3240323.3240370
 52. Anderson, Ashton, Lucas Maystre, Ian Anderson, Rishabh Mehrotra, and Mounia Lalmas. "Algorithmic Effects on the Diversity of Consumption on Spotify." *WWW '20*, 2020, pp. 2155–2165. doi:10.1145/3366423.3380281
 53. Bommasani, Rishi, Kathleen A. Creel, Ananya Kumar, Dan Jurafsky, and Percy Liang. "Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?" *NeurIPS 2022*. arXiv:2211.13972

@@ -15,7 +15,7 @@ category_en: Reviews
 order: 9
 category: play
 author: 에디터 @yhk
-summary_ko: 올리비에 아사야스의 「퍼스널 쇼퍼」(2016)는 칸 영화제 경쟁 부문 첫 상영에서 박수와 야유를 함께 받았고, 크리스티안 문주의 「졸업」과 감독상을 공동 수상했다. 파리에서 슈퍼모델의 옷을 사다 주는 모린(크리스틴 스튜어트)은 먼저 죽은 쌍둥이 오빠의 신호를 기다리는 영매이기도 하다.\n이 글은 영화의 유령 이야기, 살인 사건 스릴러, 애도의 드라마가 어긋난 채 포개진 구조를 장면 순서대로 따라간다. 중심에는 모린이 유로스타에서 정체를 모르는 상대와 주고받는 문자 장면이 있다. 감독은 타자 속도와 입력 중 표시의 박자를 여러 번 다시 찍었고 읽음 표시를 유령과 연결했다.\n이 글은 장면별 장르의 층, 화면 비율과 카메라, 앞선 연출작과 「클라우즈 오브 실스 마리아」와의 관계, 지금 다시 볼 이유를 짚고, 문자를 교령회의 두드림과 같은 구조로 읽고, 평단의 엇갈린 반응을 〈시네뷰〉 별 셋을 포함해 정리하며, 영화를 지금의 웹 담론에 억지로 맞추지 않는 선에서 입력 중 표시가 만드는 현전의 감각을 짚는다.
+summary_ko: 올리비에 아사야스의 「퍼스널 쇼퍼」(2016)는 칸 영화제 경쟁 부문 언론 시사에서 야유를, 공식 상영에서 기립 박수를 받았고, 크리스티안 문주의 「졸업」과 감독상을 공동 수상했다. 파리에서 슈퍼모델의 옷을 사다 주는 모린(크리스틴 스튜어트)은 먼저 죽은 쌍둥이 오빠의 신호를 기다리는 영매이기도 하다.\n이 글은 영화의 유령 이야기, 살인 사건 스릴러, 애도의 드라마가 어긋난 채 포개진 구조를 장면 순서대로 따라간다. 중심에는 모린이 유로스타에서 정체를 모르는 상대와 주고받는 문자 장면이 있다. 감독은 타자 속도와 입력 중 표시의 박자를 여러 번 다시 찍었고, 답하고 답하지 않고 답을 미루는 미세한 차이까지 화면에 옮기려 했다.\n이 글은 장면별 장르의 층, 화면 비율과 카메라, 앞선 연출작과 「클라우즈 오브 실스 마리아」와의 관계, 지금 다시 볼 이유를 짚고, 문자를 교령회의 두드림과 같은 구조로 읽고, 평단의 엇갈린 반응을 〈시네뷰〉 별 셋을 포함해 정리하며, 영화를 지금의 웹 담론에 억지로 맞추지 않는 선에서 입력 중 표시가 만드는 현전의 감각을 짚는다.
 summary_en: Olivier Assayas's Personal Shopper (2016) drew applause and boos together at its first Cannes competition screening and shared the Best Director prize with Cristian Mungiu's Graduation. Maureen (Kristen Stewart), who buys clothes in Paris for a supermodel, is also a medium waiting for a sign from her twin brother, who died first. This piece follows, in the order of the scenes, how a ghost story, a murder thriller and a drama of mourning lie on top of each other without lining up. At the center is the sequence on the Eurostar in which Maureen trades texts with an unidentified party. The director reshot the typing speed and the beat of the typing indicator many times and linked the read receipt to the idea of a ghost. The piece also traces the layers of genre scene by scene, the screen ratio and camera, the relation to Assayas's earlier films and to Clouds of Sils Maria, and reasons to see the film again, and reads the texts as sharing a structure with the knocks of a séance, sets out the divided reception, including three stars in CineVue, and notes the sense of presence that a typing indicator creates without forcing the film onto today's web discourse.
 tags: 퍼스널 쇼퍼 / Personal Shopper / パーソナル・ショッパー / Personal Shopper / 올리비에 아사야스 / Olivier Assayas / オリヴィエ・アサイヤス / Olivier Assayas / 심령술 / spiritism / 心霊主義 / spiritisme / 문자 메시지 / text message / テキストメッセージ / message texte
 date: 2026-11-18
@@ -27,7 +27,7 @@ date: 2026-11-18
 
 > [질문] 같은 영화에 야유와 상이 함께 붙은 까닭은 무엇인가?
 
-「퍼스널 쇼퍼」는 2016년 5월 칸 영화제 경쟁 부문에 올랐다.[^2] 5월 17일 언론 시사에서 일부 관객이 야유를 보냈다. 〈SBS〉의 피오나 윌리엄스(Fiona Williams)는 관습적인 결말을 기대한 사람들이었을 거라고 짐작했다.[^11] 공식 상영에서는 4분 반 동안 기립 박수가 이어졌다. 올리비에 아사야스*의 영화는 그럼에도 감독상을 받았다. 칸 영화제 공식 페이지에는 공동 수상(ex aequo)으로 올라 있고, 수상 소식은 5월 22일자로 실려 있다.[^2] 공동 수상작은 크리스티안 문주의 「졸업」이다.
+「퍼스널 쇼퍼」는 2016년 5월 칸 영화제 경쟁 부문에 올랐다.[^2] 5월 17일 언론 시사에서 일부 관객이 야유를 보냈다. 〈SBS〉의 피오나 윌리엄스(Fiona Williams)는 관습적인 결말을 기대한 사람들이었을 거라고 짐작했다.[^11] 공식 상영에서는 4분 반 동안 기립 박수가 이어졌다. 올리비에 아사야스*의 영화는 감독상을 받았다. 칸 영화제 공식 페이지에는 공동 수상(ex aequo)으로 올라 있고, 수상 소식은 5월 22일자로 실려 있다.[^2] 공동 수상작은 크리스티안 문주의 「졸업」이다.
 
 [*] 올리비에 아사야스(Olivier Assayas)는 프랑스의 영화감독이다. 「클라우즈 오브 실스 마리아」(2014)로 크리스틴 스튜어트와 처음 작업했고, 이 영화의 각본도 직접 썼다. 크리스티안 문주(Cristian Mungiu)는 루마니아의 영화감독이다.
 
@@ -92,11 +92,11 @@ date: 2026-11-18
 
 이 구간의 연출은 단순하다. 카메라는 모린의 얼굴과 손에 붙어 있고, 상대는 글자로만 존재한다. 화면에는 말풍선과 입력 중 표시가 번갈아 뜬다. 점이 나타났다가 사라지고 아무것도 오지 않는 몇 초 동안 모린은 기다리고, 관객도 같이 기다린다. 이 박자가 곧 장면의 리듬이다. 〈리버스 샷〉의 비스니예프스키는 진동하는 휴대전화와 달리는 열차와 뛰어난 배우 한 사람으로 만든 서스펜스라고 불렀다.[^5] 블리즈데일은 처음에는 스토킹 같던 문자가 위험한 추측 게임으로 바뀐다고 썼고, 정신을 흩어 놓는 것들이 화난 영혼만큼 우리를 따라다닌다는 암시로 읽었다.[^6]
 
-이 장면을 쉽게 찍을 수 있을 줄 알았다고 아사야스는 말했다. 막상 찍어 보니 타자 속도와 간격, 점이 깜박이는 박자를 모두 손봐야 했고, 같은 문자를 여러 번 다시 찍었다. 스튜어트가 실제로 화면에 반응하는 모습이 필요해서 문자를 그 반응에 맞춰 고치기도 했다.[^4] (삭제) 다른 인터뷰에서는 어떻게 답하고, 답하지 않고, 답을 미루는지까지 문자의 미세한 결을 화면에 옮기려 했다고 말했다.[^7] 이 설명을 따르면 이 장면은 문자의 내용보다 문자가 오가는 시간의 모양을 찍은 것이다.
+이 장면을 쉽게 찍을 수 있을 줄 알았다고 아사야스는 말했다. 막상 찍어 보니 타자 속도와 간격, 점이 깜박이는 박자를 모두 손봐야 했고, 같은 문자를 여러 번 다시 찍었다. 스튜어트가 실제로 화면에 반응하는 모습이 필요해서 문자를 그 반응에 맞춰 고치기도 했다.[^4] 다른 인터뷰에서는 어떻게 답하고, 답하지 않고, 답을 미루는지까지 문자의 미세한 결을 화면에 옮기려 했다고 말했다.[^7] 이 설명을 따르면 이 장면은 문자의 내용보다 문자가 오가는 시간의 모양을 찍은 것이다.
 
 그 시간의 모양에서 정보는 한쪽으로 기운다. 모린은 상대가 누구인지 모르는데, 상대는 모린이 금지해 온 욕망을 짚어 낸다. 문자가 누군가가 되고 싶으냐고 묻고 모린이 그렇다고 답하는 대목이 이 흐름에 있다. 비스니예프스키는 결말을 볼 때 이 대답을 떠올리라고 권한다.[^5] 영화는 모린이 바라는 것이 오빠와의 재회인지 자기가 아닌 누군가가 되는 일인지 한 번도 직접 말하지 않는데, 문자가 모린이 말하지 않은 쪽으로 대화를 끌고 가면서 그 틈을 보여 준다.
 
-조너선 롬니(Jonathan Romney)는 〈필름 코멘트〉에서 이 영화가 디지털 통신을 준마법적인 위신처럼 다룬다고 짚었다. 과거 세대에게 초자연이 있던 자리에 지금은 디지털이 있다는 읽기다.[^3] 휴대전화 속 보이지 않는 상대는 교령회의 영혼과 몇 가지 조건을 나눠 갖는다. 다만 문자에는 발신 번호와 기록이 남고, 영화의 스릴러는 그 차이 위에서 굴러간다. 질문하면 답이 오고, 보낸 이를 확인할 길이 없으며, 믿을지 말지는 받는 사람에게 달려 있다.
+조너선 롬니(Jonathan Romney)는 〈필름 코멘트〉에서 이 영화가 디지털 통신을 준마법적인 위신처럼 다룬다고 짚었다. 과거 세대에게 초자연이 있던 자리에 지금은 디지털이 있다는 읽기다.[^3] 휴대전화 속 보이지 않는 상대는 교령회의 영혼과 몇 가지 조건을 나눠 갖는다. 질문하면 답이 오고, 보낸 이를 확인할 길이 없으며, 믿을지 말지는 받는 사람에게 달려 있다. 다만 문자에는 발신 번호와 기록이 남고, 영화의 스릴러는 그 차이 위에서 굴러간다.
 
 ## 호텔과 시신
 
@@ -118,7 +118,7 @@ date: 2026-11-18
 
 유리잔이 떠올랐다가 깨지는 장면이 두 번 나온다는 점에 주목할 만하다. 첫 번째는 라라의 집이다. 모린이 정원에 혼자 앉아 있는 사이 부엌에 유령 형상이 잔을 들고 나타났다 사라지고, 잔이 잠깐 떠올랐다가 바닥에 깨진다. 모린은 그것을 보지 못한다. 두 번째는 오만이고 모린이 직접 질문을 던진다. 같은 현상이 한 번은 모린 바깥에서, 한 번은 모린이 마주 선 자리에서 일어나므로, 같은 장면을 겹쳐 놓는 것만으로 모린의 위치가 바뀌었음을 알 수 있다. 영화는 이를 설명하지 않고 반복의 차이로만 보여 준다.[^1]
 
-화면은 서서히 하얗게 바랜다. 롬니는 이 마지막 화면이 흰빛으로 표백되듯 끝난다고 적었다.[^3] 소리를 낸 것이 모린 자신이라는 뜻일 수 있고, 모린이 처음으로 자기 질문의 답을 듣는다는 뜻일 수 있다. 영화가 어느 쪽인지 못 박지는 않는다. 아사야스는 결말에 일종의 해피엔딩을 원했다고 밝혔다. 모린이 신앙을 잃고 오빠의 모습도 놓치지만, 에필로그가 믿음을 다시 쌓고 자기 자신과 다시 이어질 길을 열어 준다는 설명이다.[^8] 야유를 두고 그가 사람들이 결말을 이해하지 못할 때가 있다고 한 말도 이 의도와 이어진다.
+화면은 서서히 하얗게 바랜다. 롬니는 이 마지막 화면이 흰빛으로 표백되듯 끝난다고 적었다.[^3] 소리를 낸 것이 모린 자신이라는 뜻일 수 있고, 모린이 처음으로 자기 질문의 답을 듣는다는 뜻일 수 있다. 영화가 어느 쪽인지 못 박지는 않는다. 아사야스는 결말에 일종의 해피엔딩을 원했다고 밝혔다. 모린이 신앙을 잃고 오빠의 모습도 놓치지만, 에필로그가 믿음을 다시 쌓고 자기 자신과 다시 이어질 길을 열어 준다는 설명이다.[^8] 야유를 두고 그가 사람들이 결말을 이해하지 못할 때가 있다고 한 말도 이 의도와 이어진다.[^15]
 
 질문이 한 단계 바뀐 점도 눈에 띈다. 모린이 처음에 알고 싶던 것은 오빠가 어디엔가 있느냐였다. 마지막에 모린이 던지는 질문은 지금 이 방에서 소리를 내는 것이 나 자신이냐는 쪽에 가깝다.
 
@@ -126,7 +126,7 @@ date: 2026-11-18
 
 > [질문] 영화는 화면의 틀과 카메라로 기다림을 어떻게 만드는가?
 
-라이언 스웬(Ryan Swen)은 〈시애틀 스크린 신〉에서 이 영화의 화면 운용을 몇 가지로 짚었다.[^13] 하나는 위고의 교령회를 다루는 대목이다. 아사야스가 만든 흑백 'TV 영화'가 4대3의 네모난 화면으로 들어오는데, 이 화면이 영화 본래의 2.35대1 와이드 화면과 부딪힌다. 스웬은 이 갑작스러운 이탈이 에필로그에서 값을 한다고 읽었다. 앞에서 본 기술과 영혼의 계보를 영화가 화면의 틀로까지 밀고 갔다. 19세기의 교령회는 옛 텔레비전의 네모난 틀에 담기고, 현재의 모린은 넓은 화면 안에 선다. (삭제하거나) 19세기의 교령회와 지금의 모린이 한 영화에서 서로 다른 틀을 쓴다.
+라이언 스웬(Ryan Swen)은 〈시애틀 스크린 신〉에서 이 영화의 화면 운용을 몇 가지로 짚었다.[^13] 하나는 위고의 교령회를 다루는 대목이다. 아사야스가 만든 흑백 'TV 영화'가 4대3의 네모난 화면으로 들어오는데, 이 화면이 영화 본래의 2.35대1 와이드 화면과 부딪힌다. 스웬은 이 갑작스러운 이탈이 에필로그에서 값을 한다고 읽었다. 앞에서 본 기술과 영혼의 계보를 영화가 화면의 틀로까지 밀고 갔다. 19세기의 교령회는 옛 텔레비전의 네모난 틀에 담기고, 현재의 모린은 넓은 화면 안에 선다. 19세기의 교령회와 지금의 모린이 한 영화에서 서로 다른 틀을 쓴다.
 
 둘째는 카메라의 움직임이다. 스웬에 따르면 긴 이동 촬영에서 카메라는 모린의 정면을 잡고, 얼굴이 그늘 안팎을 오가는 모습을 따른다. 짧은 숏은 다음 장면으로 사라지는데 대사 중간에 끊기기도 한다.[^13] 말이 끝나지 않았는데 장면이 넘어가면 관객은 대화가 완결되기를 기다리는 모린과 같은 처지가 된다. 문자 장면의 입력 중 표시가 만드는 박자와 같은 종류의 감각이다. 영화는 기다림을 인물의 상태로만 두지 않고 편집의 리듬으로도 만든다.
 
@@ -170,7 +170,7 @@ date: 2026-11-18
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 아사야스 연출작 연표, 1996~2018</figcaption>
-<div class="wwc"><svg viewBox="0 0 640 250" role="img" aria-label="아사야스 연출작 연표" font-family="inherit" font-size="12" xmlns="http://www.w3.org/2000/svg"><line x1="24" y1="100" x2="616" y2="100" stroke="#111" stroke-width="2"/><line x1="30.0" y1="100" x2="30.0" y2="68" stroke="#888" stroke-width="1"/><circle cx="30.0" cy="100" r="9" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="30.0" cy="100" r="4.5" fill="#111"/><text x="30.0" y="64" text-anchor="start" font-size="11.5" fill="#111" font-weight="normal">Irma Vep · 1996</text><line x1="188.2" y1="100" x2="188.2" y2="138" stroke="#888" stroke-width="1"/><circle cx="188.2" cy="100" r="7" fill="#111"/><text x="188.2" y="150" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">demonlover · 2002</text><line x1="320.0" y1="100" x2="320.0" y2="68" stroke="#888" stroke-width="1"/><circle cx="320.0" cy="100" r="7" fill="#111"/><text x="320.0" y="64" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Boarding Gate · 2007</text><line x1="346.4" y1="100" x2="346.4" y2="138" stroke="#888" stroke-width="1"/><circle cx="346.4" cy="100" r="7" fill="#fff" stroke="#111" stroke-width="2"/><text x="346.4" y="150" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Summer Hours · 2008</text><line x1="399.1" y1="100" x2="399.1" y2="38" stroke="#888" stroke-width="1"/><circle cx="399.1" cy="100" r="7" fill="#fff" stroke="#111" stroke-width="2"/><text x="399.1" y="34" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Carlos · 2010</text><line x1="451.8" y1="100" x2="451.8" y2="168" stroke="#888" stroke-width="1"/><circle cx="451.8" cy="100" r="7" fill="#fff" stroke="#111" stroke-width="2"/><text x="451.8" y="180" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Something in the Air · 2012</text><line x1="504.5" y1="100" x2="504.5" y2="68" stroke="#888" stroke-width="1"/><rect x="497.5" y="93" width="14" height="14" fill="#111" transform="rotate(45 504.5 100)"/><text x="504.5" y="64" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Clouds of Sils Maria · 2014</text><line x1="557.3" y1="100" x2="557.3" y2="138" stroke="#888" stroke-width="1"/><circle cx="557.3" cy="100" r="10" fill="#FF3D00" stroke="#111" stroke-width="1.5"/><text x="557.3" y="150" text-anchor="middle" font-size="11.5" fill="#111" font-weight="bold">Personal Shopper · 2016</text><line x1="610.0" y1="100" x2="610.0" y2="38" stroke="#888" stroke-width="1"/><circle cx="610.0" cy="100" r="4" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="610.0" y="34" text-anchor="end" font-size="11.5" fill="#111" font-weight="normal">Non-Fiction · 2018</text><circle cx="31" cy="210" r="7" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="31" cy="210" r="3.5" fill="#111"/><text x="44" y="214" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">카스먼이 연결 + 인터뷰의 '현실에 닿은 작품'</text><circle cx="31" cy="228" r="6" fill="#111"/><text x="44" y="232" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">카스먼이 이 영화와 연결한 작품</text><circle cx="337" cy="210" r="6" fill="#fff" stroke="#111" stroke-width="2"/><text x="350" y="214" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">아사야스가 '현실에 닿은 작품'으로 든 영화</text><rect x="332" y="223" width="10" height="10" fill="#111" transform="rotate(45 337 228)"/><text x="350" y="232" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">스튜어트와 첫 작업</text></svg></div>
+<div class="wwc"><svg viewBox="0 0 640 250" role="img" aria-label="아사야스 연출작 연표" font-family="inherit" font-size="12" xmlns="http://www.w3.org/2000/svg"><line x1="24" y1="100" x2="616" y2="100" stroke="#111" stroke-width="2"/><line x1="30.0" y1="100" x2="30.0" y2="68" stroke="#888" stroke-width="1"/><circle cx="30.0" cy="100" r="9" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="30.0" cy="100" r="4.5" fill="#111"/><text x="30.0" y="64" text-anchor="start" font-size="11.5" fill="#111" font-weight="normal">Irma Vep · 1996</text><line x1="188.2" y1="100" x2="188.2" y2="138" stroke="#888" stroke-width="1"/><circle cx="188.2" cy="100" r="7" fill="#111"/><text x="188.2" y="150" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">demonlover · 2002</text><line x1="320.0" y1="100" x2="320.0" y2="68" stroke="#888" stroke-width="1"/><circle cx="320.0" cy="100" r="7" fill="#111"/><text x="320.0" y="64" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Boarding Gate · 2007</text><line x1="346.4" y1="100" x2="346.4" y2="138" stroke="#888" stroke-width="1"/><circle cx="346.4" cy="100" r="7" fill="#fff" stroke="#111" stroke-width="2"/><text x="346.4" y="150" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Summer Hours · 2008</text><line x1="399.1" y1="100" x2="399.1" y2="38" stroke="#888" stroke-width="1"/><circle cx="399.1" cy="100" r="7" fill="#fff" stroke="#111" stroke-width="2"/><text x="399.1" y="34" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Carlos · 2010</text><line x1="451.8" y1="100" x2="451.8" y2="168" stroke="#888" stroke-width="1"/><circle cx="451.8" cy="100" r="7" fill="#fff" stroke="#111" stroke-width="2"/><text x="451.8" y="180" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Something in the Air · 2012</text><line x1="504.5" y1="100" x2="504.5" y2="68" stroke="#888" stroke-width="1"/><rect x="497.5" y="93" width="14" height="14" fill="#111" transform="rotate(45 504.5 100)"/><text x="504.5" y="64" text-anchor="middle" font-size="11.5" fill="#111" font-weight="normal">Clouds of Sils Maria · 2014</text><line x1="557.3" y1="100" x2="557.3" y2="138" stroke="#888" stroke-width="1"/><circle cx="557.3" cy="100" r="10" fill="#FF3D00" stroke="#111" stroke-width="1.5"/><text x="557.3" y="150" text-anchor="middle" font-size="11.5" fill="#111" font-weight="bold">Personal Shopper · 2016</text><line x1="610.0" y1="100" x2="610.0" y2="38" stroke="#888" stroke-width="1"/><circle cx="610.0" cy="100" r="4" fill="#fff" stroke="#555" stroke-width="1.5"/><text x="610.0" y="34" text-anchor="end" font-size="11.5" fill="#111" font-weight="normal">Non-Fiction · 2018</text><circle cx="31" cy="210" r="7" fill="#fff" stroke="#111" stroke-width="2"/><circle cx="31" cy="210" r="3.5" fill="#111"/><text x="44" y="214" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">카스먼이 연결 + 인터뷰의 '현실에 닿은 작품'</text><circle cx="31" cy="228" r="6" fill="#111"/><text x="44" y="232" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">카스먼이 이 영화와 연결한 작품</text><circle cx="337" cy="210" r="6" fill="#fff" stroke="#111" stroke-width="2"/><text x="350" y="214" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">페터스 기사가 '현실에 닿은 작품'으로 든 영화</text><rect x="332" y="223" width="10" height="10" fill="#111" transform="rotate(45 337 228)"/><text x="350" y="232" text-anchor="start" font-size="10.5" fill="#111" font-weight="normal">스튜어트와 첫 작업</text></svg></div>
 <p class="src">자료: 카스먼의 칸 영화평,[^9] 새라 미셸 페터스,[^14] 길비의 평.[^12] 연도는 각 작품의 일반적인 공개 연도이며, 연표에는 장편과 TV 미니시리즈 가운데 위 글들이 언급한 작품만 올렸다.</p>
 </figure>
 
@@ -178,13 +178,13 @@ date: 2026-11-18
 
 바로 앞선 영화 「클라우즈 오브 실스 마리아」(2014)와의 관계가 가장 직접적이다. 라이언 길비(Ryan Gilbey)는 〈뉴 스테이츠먼〉에서 「퍼스널 쇼퍼」를 이 영화의 짝으로 불렀다. 그는 앞 영화에서 스튜어트가 줄리엣 비노슈의 비서 역을 맡았다가 설명 없이 이야기에서 사라진다는 점을 짚었다.[^12] 스웬은 모린이 고용주의 옷을 입는 대목에서 앞 영화의 인격 교환이라는 발상이 희미하게 울린다고 보았다.[^13] 두 읽기를 이으면 하나의 가설이 선다. 앞 영화에서 이야기 밖으로 사라진 조수의 자리를 이 영화가 주인공의 자리로 채웠다는 것이다. 이는 두 평자의 관찰에서 필자가 끌어낸 읽기이고 감독이 밝힌 설계는 아니다. 감독이 밝힌 것은 앞 영화를 함께 만든 스튜어트를 염두에 두고 이 영화를 썼다는 정도다.[^14]
 
-장르의 계보로 보면 길비의 표현이 단서가 된다. 그는 이 영화를 안토니오니의 멀고 마취된 양식으로 찍은 오싹한 영화라고 부르며, 유령의 집보다 예술영화에 가깝다고 적었다.[^12] 아사야스가 영향으로 든 영화 가운데 안토니오니의 「Blow Up」(1966)이 있다.[^8] 「Blow Up」은 사진을 확대하다 사건의 흔적을 발견한 듯하지만 끝내 확정하지 못하는 영화다. 기계가 보이는 것과 보이지 않는 것의 경계를 흐리고, 스릴러의 줄거리가 끝에서 풀리지 않는다는 점에서 「퍼스널 쇼퍼」와 이웃한다. 이 영화가 19세기 심령사진을 본뜬 유령의 형상을 만들고 휴대전화 화면에서 상대의 존재를 읽게 하는 방식도 같은 계보에 놓을 수 있다.[^4] 유령 영화의 오랜 도구였던 어둠과 소리 대신 화면과 글자가 쓰이고, 장르의 약속은 어긋난 채 남는다.
+장르의 계보로 보면 길비의 표현이 단서가 된다. 그는 이 영화를 안토니오니의 멀고 마취된 양식으로 찍은 오싹한 영화라고 부르며, 유령의 집보다 예술영화에 가깝다고 적었다.[^12] 아사야스는 이 영화에 영감을 준 영화로 안토니오니의 「Blow Up」(1966) 한 편을 들었다.[^8] 「Blow Up」은 사진을 확대하다 사건의 흔적을 발견한 듯하지만 끝내 확정하지 못하는 영화다. 기계가 보이는 것과 보이지 않는 것의 경계를 흐리고, 스릴러의 줄거리가 끝에서 풀리지 않는다는 점에서 「퍼스널 쇼퍼」와 이웃한다. 이 영화가 19세기 심령사진을 본뜬 유령의 형상을 만들고 휴대전화 화면에서 상대의 존재를 읽게 하는 방식도 같은 계보에 놓을 수 있다.[^4] 유령 영화의 오랜 도구였던 어둠과 소리 대신 화면과 글자가 쓰이고, 장르의 약속은 어긋난 채 남는다.
 
 ## 평단의 읽기
 
 > [질문] 비평은 이 영화를 어떻게 읽었는가?
 
-호의적인 평이 많았고, 유보한 평도 있었다. 스테퍼니 재커렉(Stephanie Zacharek)은 〈타임〉에서 이 영화를 이상하고 아름답게 만든 작품이며 배우와 감독이 모두 두 가지 임무에 힘을 얻었다고 평했다.[^10] 존 블리즈데일은 〈시네뷰〉에서 별 다섯 중 셋을 주면서 예측 가능한 반전이 흥미를 깎는다고 아쉬워했다.[^6] 피오나 윌리엄스는 〈SBS〉에서 영화가 쉬운 답을 하나도 주지 않으며 야유는 관습적인 결말을 기대한 관객에게서 나왔다고 보았다.[^11] 
+호의적인 평이 많았고, 유보한 평도 있었다. 스테퍼니 재커렉(Stephanie Zacharek)은 〈타임〉에서 이 영화를 이상하고 아름답게 만든 작품이며 배우와 감독이 모두 두 가지 임무에 힘을 얻었다고 평했다.[^10] 존 블리즈데일은 〈시네뷰〉에서 별 다섯 중 셋을 주면서 예측 가능한 반전이 흥미를 깎는다고 아쉬워했다.[^6] 피오나 윌리엄스는 〈SBS〉에서 영화가 쉬운 답을 하나도 주지 않으며 야유는 관습적인 결말을 기대한 관객에게서 나왔다고 보았다.[^11]
 
 배우에 대한 평가는 거의 일치한다. 재커렉은 스튜어트가 느긋하면서도 타오른다고 썼고, 카스먼은 스튜어트의 연기가 영화를 하나로 묶는다고 했으며, 롬니는 극도로 절제된 연기라고 적었다.[^10][^9][^3] 스튜어트는 아사야스와 함께한 앞선 영화 「클라우즈 오브 실스 마리아」로 세자르상을 받았다.[^10] 카스먼은 영화가 무엇을 하려는지 아직 가늠하는 중이라고 쓰면서 글을 맺었다.[^9]
 
@@ -194,9 +194,9 @@ date: 2026-11-18
 
 > [질문] 문자는 어떤 조건에서 유령이 되는가?
 
-이제 웹 문화의 눈으로 문자 장면을 다시 본다. 이 장면에서 발신자의 정체는 영화 끝까지 화면으로 확정되지 않는다. 잉고가 범인이라는 정보는 모린의 전언으로만 주어지고, 모린이 호텔 객실에서 누구를 알아보았는지도 화면에 나오지 않는다. 정체를 모르는 상대와 오가는 대화는 익명 게시판과 메신저, 소셜 미디어의 낯선 계정에서 지금도 흔하다. 영화는 이 경험의 불안을 영혼 이야기와 겹쳐 놓았다.
+이제 웹 문화의 눈으로 문자 장면을 다시 본다. 이 장면에서 발신자의 정체는 영화 끝까지 화면으로 확정되지 않는다. 잉고가 붙잡히는 장면은 화면에 나오지만 그가 범인이라는 정보는 모린의 전언으로 주어지고, 모린이 호텔 객실에서 누구를 알아보았는지도 화면에 나오지 않는다. 정체를 모르는 상대와 오가는 대화는 익명 게시판과 메신저, 소셜 미디어의 낯선 계정에서 지금도 흔하다. 영화는 이 경험의 불안을 영혼 이야기와 겹쳐 놓았다.
 
-문자가 만드는 현전(現前)의 감각이 여기서 중요하다. 문자는 상대의 몸 없이도 상대가 지금 여기 있다는 느낌을 만든다. 입력 중 표시와 읽음 표시가 그 느낌을 떠받치는 장치다. 상대가 쓰고 있다는 사실과 읽었다는 사실은 상대가 실재한다는 증거가 되지만, 상대가 누구인지는 알려 주지 않는다. 아사야스가 읽음 표시를 유령과 연결한 것은 이 어긋남을 짚은 말로 들린다.[^7] 교령회에서 탁자 두드리는 소리가 영혼의 존재를 입증하듯 입력 중 점도 상대의 존재를 입증한다. 마지막 장면의 두드림이 같은 규칙으로 쓰이는 것도 우연으로 보기 어렵다. 한 번은 '예'이고, 소리가 났다는 사실만으로는 누가 낸 소리인지 모른다.
+문자가 만드는 현전(現前)의 감각이 여기서 중요하다. 문자는 상대의 몸 없이도 상대가 지금 여기 있다는 느낌을 만든다. 입력 중 표시와 읽음 표시가 그 느낌을 떠받치는 장치다. 상대가 쓰고 있다는 사실과 읽었다는 사실은 상대가 실재한다는 증거가 되지만, 상대가 누구인지는 알려 주지 않는다. 교령회에서 탁자 두드리는 소리가 영혼의 존재를 입증하듯 입력 중 점도 상대의 존재를 입증한다. 마지막 장면의 두드림이 같은 규칙으로 쓰이는 것도 우연으로 보기 어렵다. 한 번은 '예'이고, 소리가 났다는 사실만으로는 누가 낸 소리인지 모른다.
 
 다만 영화를 지금의 웹 담론에 억지로 끼워 맞추지 않는 편이 낫다. 영화 속 문자는 스마트폰 안에서만 오가고, 소셜 미디어의 추천 알고리듬이나 공개 계정의 확산은 나오지 않는다. 영화가 붙드는 것은 한 사람이 화면을 들여다보며 기다리는 동안 몸에 생기는 일이다. 그래서 이 영화는 웹이 사회를 바꾸는 방식보다 웹에서 쓰는 기기가 기다림에 주는 모양을 보여 준다.
 
@@ -204,11 +204,11 @@ date: 2026-11-18
 
 > [질문] 지금 이 영화를 다시 보면 무엇이 달라 보이는가?
 
-칸의 첫 상영에서 박수와 야유가 엇갈린 것은 2016년이다. 지금 다시 보면 달라진 것이 있다. 입력 중 표시와 읽음 표시는 그사이 대부분의 메신저에 들어와 일상의 박자가 되었다. 영화가 몇 번이나 다시 찍으며 맞춘 점의 깜박임은 이제 관객이 자기 몸으로 아는 기다림이다. 입력 중 표시와 읽음 표시는 2016년에도 흔했다. 왓츠앱은 2014년 11월에 읽음 표시를 넣었다. 영화는 관객이 이미 손에 익힌 그 박자를 공포로 바꾼다.
+칸에서 언론 시사의 야유와 공식 상영의 기립 박수가 엇갈린 것은 2016년이다. 입력 중 표시와 읽음 표시는 그때도 흔했다. 왓츠앱은 2014년 11월에 읽음 표시를 넣었다. 지금은 대부분의 메신저에서 일상의 박자이고, 영화가 몇 번이나 다시 찍으며 맞춘 점의 깜박임은 관객이 자기 몸으로 아는 기다림이다. 영화는 관객이 이미 손에 익힌 그 박자를 공포로 바꾼다.
 
 대신 서는 사람이라는 구도도 다시 읽힌다. 남을 대신해 사고, 대신 말하고, 대신 답하는 일은 이 영화의 인물들이 하던 일인데, 지금의 웹에는 그런 역할을 하는 계정과 도구가 흔하다. 그렇다고 영화를 오늘의 담론에 그대로 겹칠 일은 아니다. 영화 안의 기기는 스마트폰 한 대이고 소셜 미디어의 확산은 나오지 않는다. 다만 보낸 이를 확인할 수 없는 글자를 받고 그 글자에 따라 몸을 움직이는 경험, 곧 상대의 존재를 습관으로 믿는 경험은 영화가 나온 때보다 지금 더 넓게 퍼져 있다.
 
-한 번 본 뒤에는 장면의 반복을 보는 편이 좋다. 유리잔이 떠올랐다가 깨지는 장면이 두 번 나오는데, 첫 번째에서는 모린이 그 자리에 없거나 물러서 있고 두 번째에서는 직접 묻는다. 엘리베이터 문이 비어 있는 곳으로 열리는 장면에서는 누가 있는지 보지 않고 문의 움직임만 본다. 문자 사이의 간격도 눈여겨볼 만하다. 점이 나타났다 사라지고 아무것도 오지 않는 몇 초가 장면의 길이를 정한다. 흑백 4대3 화면의 교령회가 에필로그에서 어떻게 돌아오는지도 다시 확인해 볼 수 있다.[^13]
+한 번 본 뒤에는 장면의 반복을 보는 편이 좋다. 유리잔이 떠올랐다가 깨지는 장면이 두 번 나오는데, 첫 번째에서는 모린이 정원에 앉아 있어 부엌의 일을 보지 못하고 두 번째에서는 직접 묻는다. 엘리베이터 문이 비어 있는 곳으로 열리는 장면에서는 누가 있는지 보지 않고 문의 움직임만 본다. 문자 사이의 간격도 눈여겨볼 만하다. 점이 나타났다 사라지고 아무것도 오지 않는 몇 초가 장면의 길이를 정한다. 흑백 4대3 화면의 교령회가 에필로그에서 어떻게 돌아오는지도 다시 확인해 볼 수 있다.[^13]
 
 처음에 야유를 낳은 기대, 곧 관습적인 결말에 대한 기대도 다시 볼 때는 다르게 느껴진다. 첫 관람에서는 문자의 정체와 살인 사건의 범인이 궁금하고, 그 답이 주는 만족을 기다린다. 두 번째에는 답이 어떤 자리에 놓이는지 보인다. 영화가 정체를 묻는 질문을 던진 뒤 점점 질문의 방향을 모린 쪽으로 돌린다는 점이 분명해진다. 애도의 영화로 읽으면 풀리지 않은 대목이 그대로 재료가 된다.
 
@@ -240,6 +240,7 @@ date: 2026-11-18
 12. Gilbey, Ryan. "In Personal Shopper, Kristen Stewart proves herself at home in European art-house cinema." *New Statesman*, 2017년 3월 16일. https://www.newstatesman.com/culture/2017/03/personal-shopper-kristen-stewart-proves-herself-home-european-art-house-cinema
 13. Swen, Ryan. 「Personal Shopper (Olivier Assayas, 2016)」. *Seattle Screen Scene*, 2017년 3월 16일. https://seattlescreenscene.com/2017/03/16/personal-shopper-olivier-assayas-2016/
 14. Fetters, Sara Michelle. 「Personal Shopper」 올리비에 아사야스 인터뷰. *MovieFreak*, 2017년 3월 22일. http://moviefreak.com/personal-shopper-2016-interview-olivier-assayas/
+15. Pretot, Julien. "Stewart and director brush off 'Personal Shopper' boos in Cannes." 로이터(Reuters), 2016년 5월 17일. AOL 게재본. https://www.aol.com/article/2016/05/17/stewart-and-director-brush-off-personal-shopper-boos-in-cannes/21378968/
 
 === en
 <p class="kw"><span>Keywords</span> Olivier Assayas, Personal Shopper, spiritism, text messages, mourning, Cannes, Kristen Stewart</p>
@@ -405,7 +406,7 @@ In terms of genre lineage, Gilbey's wording is a clue. He called the film a chil
 
 > [Question] How did critics read this film?
 
-The critics split between warmth and reserve. Stephanie Zacharek wrote in Time that it is a strange and beautifully made film and that star and director are energized by a dual mission.[^10] John Bleasdale gave three stars out of five in CineVue and regretted the predictable twists.[^6] Fiona Williams wrote for SBS that the film gives no easy answers and that the boos came from viewers expecting a conventional ending.[^11] 
+The critics split between warmth and reserve. Stephanie Zacharek wrote in Time that it is a strange and beautifully made film and that star and director are energized by a dual mission.[^10] John Bleasdale gave three stars out of five in CineVue and regretted the predictable twists.[^6] Fiona Williams wrote for SBS that the film gives no easy answers and that the boos came from viewers expecting a conventional ending.[^11]
 
 Opinions about the performance are nearly uniform. Zacharek found Stewart both laid back and ablaze, Kasman said her acting holds the film together, and Romney called it extremely restrained.[^10][^9][^3] Stewart had won a César for Clouds of Sils Maria, her earlier film with Assayas.[^10] Kasman ended by saying he was still working out what the film is attempting.[^9]
 
