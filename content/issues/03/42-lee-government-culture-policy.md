@@ -250,7 +250,7 @@ date: 2026-12-14
 | 미술진흥 기본계획(미술진흥법 제5조) | 5년 | 1차 2025~2029, 2025.4.10 수립 방향 토론회에서 7월 확정을 예고 | 법 시행(2024.7.26) 뒤 1년 8개월 지난 2026년 3월에도 하위법령 마련 보도만 있음 | 이재명 정부 |
 | 국악진흥기본계획(국악진흥법 제5조) | 5년 | 1차 2025~2029, 2025.4.17 수립 방향 논의 | 법 시행(2024.7.26)에서 8개월 반 만에 수립 방향을 논의했고 확정 발표 없이 2026년 국악방송과 전통공연예술진흥재단 통합 추진 | 이재명 정부 |
 
-<p class="src">자료: 문체부 보도자료,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] 서울신문,[^52] 국가법령정보센터.[^53] 기간과 발표일은 보도자료 기준이고, 법정 주기는 각 법 조문이다. 콘텐츠산업 진흥 기본계획의 법정 주기와 수립 이력은 위원회 개최 시점과 계획 차수로 확인했고, 국악진흥법 제5조는 기본계획을 5년마다, 시행계획을 해마다 세우도록 정하고 있으며, 1차 계획은 수립 방향 논의 보도까지만 확인되어 그 단계까지 적었다.</p>
+<p class="src">자료: 문체부 보도자료,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] 서울신문,[^52] 국가법령정보센터.[^53] 기간과 발표일은 보도자료 기준이고, 법정 주기는 각 법 조문이다. 콘텐츠산업 진흥 기본계획의 법정 주기와 수립 이력은 위원회 개최 시점과 계획 차수로 확인했고, 국악진흥법 제5조는 기본계획을 5년마다, 시행계획을 해마다 세우도록 정하고 있으며, 1차 기본계획(2025~2029)은 2025년 4월에 수립 방향이 논의되었다.[^51]</p>
 
 <figure class="chart" id="fig3">
 <figcaption><b>그림 3</b> 법정 계획이 비어 있던 기간 (년)</figcaption>
@@ -818,7 +818,7 @@ Table 3 lists plans whose adoption ran past the statutory cycle or broke off.
 | Art Promotion Plan (Art Promotion Act, Art. 5) | 5 years | 1st 2025–2029; a direction-setting forum on 2025.4.10 promised approval in July | In March 2026, 20 months after the act took effect (2024.7.26), only reports on subordinate rules | Lee JM |
 | Gugak Promotion Plan (Gugak Promotion Act, Art. 5) | 5 years | 1st 2025–2029; direction discussed 2025.4.17 | Direction discussed eight and a half months after the act took effect (2024.7.26); no approval announced; in 2026 a merger of the gugak broadcaster and the traditional performing arts foundation was pushed | Lee JM |
 
-<p class="src">Source: MCST press releases,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] Seoul Shinmun,[^52] National Law Information Center.[^53] Periods and dates follow the releases, and cycles follow the statutes. For the content plan, the cycle and history were confirmed from committee meeting dates and plan numbers, and Article 5 of the Gugak Promotion Act requires a basic plan every five years and an implementation plan every year, and for the first plan only the discussion of its direction is confirmed, so the table stops there.</p>
+<p class="src">Source: MCST press releases,[^41][^8][^42][^43][^44][^45][^46][^47][^48][^49][^37][^50][^51] Seoul Shinmun,[^52] National Law Information Center.[^53] Periods and dates follow the releases, and cycles follow the statutes. For the content plan, the cycle and history were confirmed from committee meeting dates and plan numbers, and Article 5 of the Gugak Promotion Act requires a basic plan every five years and an implementation plan every year, and the direction of the first basic plan (2025–2029) was discussed in April 2025.[^51]</p>
 
 <figure class="chart" id="fig3">
 <figcaption><b>Figure 3</b> Years in which a statutory plan was missing</figcaption>
