@@ -7,7 +7,7 @@ Adds
   article pages        JSON-LD (Article / ScholarlyArticle with about, mentions, citation, isPartOf), a concept block before the related list
   other pages          JSON-LD for the home page, issues and series; footer links to the index and the data
 """
-import json, math, os, re
+import html, json, math, os, re, urllib.parse
 from collections import Counter, defaultdict
 import semweb as S
 
@@ -309,6 +309,54 @@ def patch_article(h, A):
     return h
 
 
+TAGS_RX = re.compile(r'<p class="tags" lang="und">(.*?)</p>', re.S)
+TAG_IX = None
+
+
+def tag_index():
+    """every name and alias of an entry that has a page -> its id (exact, case-folded)"""
+    ix = {}
+    for eid, e in M.ents.items():
+        for k in [e.get('ko'), e.get('en'), e.get('ja'), e.get('fr')] + list(e.get('a', [])) + list(e.get('ae', [])):
+            k = (k or '').strip().casefold()
+            if k and k not in ix: ix[k] = eid
+    return ix
+
+
+def link_tags(h, P):
+    """the multilingual word block: each word goes to its concept page, or to search when it has none"""
+    global TAG_IX
+    if 'class="tags"' not in h: return h
+    if TAG_IX is None: TAG_IX = tag_index()
+
+    def look(t):
+        return TAG_IX.get(html.unescape(t).strip().casefold())
+
+    def f(m):
+        # items; an item written as "a, b" (two groups joined by a comma) is split, the comma kept as text
+        toks = []
+        for it in m.group(1).split(' <i>/</i> '):
+            parts = it.split(', ') if (', ' in it and not look(it)) else [it]
+            for j, x in enumerate(parts): toks.append([x, j < len(parts) - 1])
+        ids = [look(x) for x, _ in toks]
+        # a word of a group (ko / en / ja / fr) with no entry of its own follows the group's first words
+        for i, (x, _) in enumerate(toks):
+            if ids[i] or S.HAN.search(html.unescape(x)): continue
+            for k in range(i - 1, max(-1, i - 4), -1):
+                if ids[k]: ids[i] = ids[k]; break
+                if S.HAN.search(html.unescape(toks[k][0])): break
+        out = []
+        for (x, comma), eid in zip(toks, ids):
+            t = html.unescape(x).strip()
+            a = f'<a href="{P}concepts/{eid}/">{x}</a>' if eid else f'<a class="sq" href="{P}search/?q={urllib.parse.quote(t)}">{x}</a>'
+            out.append(a + (', ' if comma else ' <i>/</i> '))
+        return '<p class="tags tl" lang="und">' + ''.join(out)[:-len(' <i>/</i> ')] + '</p>' if out else m.group(0)
+    h = TAGS_RX.sub(f, h)
+    if 'mag/sem.css' not in h:
+        h = h.replace('</head>', f'<link rel="stylesheet" href="{P}mag/sem.css"></head>', 1)
+    return h
+
+
 def patch_simple(h, nodes, P):
     doc = {'@context': 'https://schema.org', '@graph': nodes}
     return h.replace('</head>', f'<link rel="alternate" type="application/ld+json" title="graph" href="{P}data/graph.jsonld">{ldscript(doc)}</head>', 1)
@@ -323,8 +371,9 @@ PLOOK = None
 
 def extend(pages, issues, build_mod):
     """add the semantic pages to `pages` (path -> html), patch the existing ones, return the data files to write"""
-    global B, M, PLOOK, SITE_
+    global B, M, PLOOK, SITE_, TAG_IX
     B = build_mod
+    TAG_IX = None
     if getattr(build_mod, 'SITE', None):
         S.SITE = SITE_ = build_mod.SITE.rstrip('/') + '/'
     M = S.build(issues, B)
@@ -366,6 +415,7 @@ def extend(pages, issues, build_mod):
                     sl = m.group(1)
                     sn = [s for s in S.series_nodes(M) if s['@id'] == S.iri_series(sl)]
                     h = patch_simple(h, sn + [mini_article(A) for A in M.arts if A['fm'].get('series_ko') and B.series_slug(A['fm']) == sl], '../../')
+        h = link_tags(h, '../' * p.count('/'))
         pages[p] = patch_footer(h)
     out = {f'data/{fn}': v for fn, (v, _, _) in data.items()}
     out['mag/sem.css'] = CSS
@@ -375,6 +425,10 @@ def extend(pages, issues, build_mod):
 
 # ------------------------------------------------------------------ CSS and JS
 CSS = r'''
+.tags.tl{background:linear-gradient(100deg,#1f9d55 0%,#7fae2e 38%,var(--a) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.tags.tl i{-webkit-text-fill-color:transparent}
+.tags.tl a{color:inherit;text-decoration:none;-webkit-text-fill-color:inherit}
+.tags.tl a:hover,.tags.tl a:focus-visible{-webkit-text-fill-color:#1b1b19;color:#1b1b19;text-decoration:underline;text-decoration-color:var(--a);text-underline-offset:2px;outline:none}
 .sxh h1{font-size:clamp(34px,6.4vw,96px);line-height:1.02;overflow-wrap:anywhere}
 .sx-names{margin:0 0 18px;font-size:14px;color:var(--m)}.sx-names i{font-style:normal;margin:0 8px;color:var(--a)}
 .sx-f{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px 36px;margin:26px 0 0;max-width:980px}.sx-f>div{border-top:1px solid var(--k);padding-top:8px}
