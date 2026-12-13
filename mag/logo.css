@@ -27,7 +27,7 @@
 
 .abt-colo{margin:72px 0 0;font:12px/1.7 var(--mono,monospace);color:#6d6c66;max-width:640px}
 .abt-colo a{color:inherit}
-.trk{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 0 18px;-webkit-overflow-scrolling:touch}
+.trk{display:flex;gap:20px;overflow-x:auto;padding:4px 0 18px;-webkit-overflow-scrolling:touch}
 .trk-i{flex:0 0 min(78vw,360px);scroll-snap-align:start}
 .trk-i .icover{width:100%}
 .trk-n{margin:12px 0 0;font-size:15px;line-height:1.5}
