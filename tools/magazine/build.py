@@ -521,6 +521,52 @@ def og_image(path, title, line):
     im.save(path, optimize=True)
 
 
+COVER_SRC = os.path.join(HERE, 'cover_art')  # confirmed issue covers (tools/magazine/covers.py output, adviser 12/13)
+
+
+def cover_src(issue):
+    p = os.path.join(COVER_SRC, f"cover-{issue['num']}.png")
+    return p if os.path.exists(p) else None
+
+
+def bi_attr(issue):
+    return esc(f"{int(issue['num'])}호 표지, " + issue['fm'].get('name_ko', '').replace(';', ':'))
+
+
+def cover_url(B, issue):
+    return f"{B}mag/img/cover-{issue['num']}.png" if cover_src(issue) else ''
+
+
+def cover_files(issue):
+    """Web cover (bleed trimmed to 210x275) and a 1200x630 share image, from the confirmed cover."""
+    from PIL import Image, ImageDraw, ImageFont
+    src = cover_src(issue)
+    if not src: return
+    im = Image.open(src).convert('RGB')
+    bx, by = round(im.width * 3 / 216), round(im.height * 3 / 281)
+    im = im.crop((bx, by, im.width - bx, im.height - by))
+    im.save(os.path.join(ROOT, 'mag', 'img', f"cover-{issue['num']}.png"), optimize=True)
+    W, H = 1200, 630
+    ink = issue_ink(issue)
+    og = Image.new('RGB', (W, H), tuple(int(ink[i:i + 2], 16) for i in (1, 3, 5)))
+    ch = H - 80; cw = round(im.width * ch / im.height)
+    og.paste(im.resize((cw, ch), Image.LANCZOS), (W - 60 - cw, 40))
+    d = ImageDraw.Draw(og)
+    f = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 46)
+    fs = ImageFont.truetype(os.path.join(HERE, 'fonts-src', 'Galmuri11-Bold.ttf'), 24)
+    lg = Image.open(os.path.join(HERE, 'logo', 'webwobble_wordmark_color.png')).convert('RGBA')
+    lg = lg.resize((480, int(lg.height * 480 / lg.width)), Image.LANCZOS)
+    d.rectangle((60, 40, 60 + 480 + 40, 40 + lg.height + 36), fill=(247, 246, 243))
+    og.paste(lg, (80, 58), lg)
+    name, _, sub = issue['fm'].get('name_ko', '').partition(';')
+    y = H - 40 - 150
+    d.rectangle((60, y, W - 60 - cw - 30, H - 40), fill=(11, 11, 11))
+    d.text((84, y + 24), f"{int(issue['num'])}호", font=fs, fill=(247, 243, 234))
+    d.text((84, y + 58), name.strip(), font=f, fill=(247, 243, 234))
+    if sub.strip(): d.text((84, y + 112), sub.strip(), font=fs, fill=(247, 243, 234))
+    og.save(os.path.join(ROOT, 'mag', 'img', f"og-issue-{issue['num']}.png"), optimize=True)
+
+
 def masthead(B, deck_en, deck_ko, tags, seed, foot_l, foot_r):
     return f"""<section class="wmast"><div class="in"><h1 class="mx wm" aria-label=".webwobble">{WM}</h1><div class="mrule"></div>
 <p class="mdeck">{bi(esc(deck_en), esc(deck_ko))}</p>{tags_html(tags)}{asc_html(seed, 'flow', FLOW_FILL, True)}
@@ -641,6 +687,8 @@ def rows(issue, base):
 
 def cover_card(B, issue, href):
     fm = issue['fm']
+    if cover_src(issue):
+        return f'<a class="icover icover-img" href="{href}" aria-label="Issue {int(issue["num"]):02d}"><img src="{cover_url(B, issue)}" alt="{bi_attr(issue)}" width="1586" height="2078" loading="lazy"></a>'
     color = fm.get('color', '#EB4A2D')
     ink = '#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'
     lines = ''.join(f'<li><b>{i:02d}</b>{bi(esc(art_cover(a, "en")), esc(art_cover(a, "ko")))}</li>' for i, a in enumerate(issue['arts'][:6], 1))
@@ -773,7 +821,11 @@ def page_archive(issues, B='../'):
         for i in issues:
             fm = i['fm']
             de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-            items += f'''<a class="iss" href="{B}issues/{i['num']}/"><div class="cvr" style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(issue_parts(fm, 'en')[1]), esc(issue_parts(fm, 'ko')[1]))}</em></div>
+            if cover_src(i):
+                cv = f'<div class="cvr cvr-img"><img src="{cover_url(B, i)}" alt="{bi_attr(i)}" width="1586" height="2078" loading="lazy"></div>'
+            else:
+                cv = ''
+            items += f'''<a class="iss" href="{B}issues/{i['num']}/">{cv}<div class="cvr" {'hidden ' if cv else ''}style="background:{fm.get('color', '#EB4A2D')};color:{'#101010' if fm.get('cover_text') == 'dark' else '#F7F3EA'}"><b>{int(i['num']):02d}</b><em>{bi(esc(issue_parts(fm, 'en')[1]), esc(issue_parts(fm, 'ko')[1]))}</em></div>
 <div class="tx"><div class="kick">{bi(esc(de), esc(dk))}</div><h2 class="hdf">{ihd(fm)}</h2>
 <p>{bi(esc(g(fm, 'lede', 'en') or g(fm, 'desc', 'en')), esc(g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko')))}</p><span class="btn">{bi('Read', '읽기')} →</span></div></a>'''
     else:
@@ -793,9 +845,10 @@ def printlink(issue, B):
 
 def page_issue(issue, B='../../'):
     fm = issue['fm']
-    h = head(B, issue_name(fm, 'en'), issue_name(fm, 'ko'), g(fm, 'lede', 'en') or g(fm, 'desc', 'en'), g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko'))
+    h = head(B, issue_name(fm, 'en'), issue_name(fm, 'ko'), g(fm, 'lede', 'en') or g(fm, 'desc', 'en'), g(fm, 'lede', 'ko') or g(fm, 'desc', 'ko'), f"mag/img/og-issue-{issue['num']}.png" if cover_src(issue) else None)
     de, dk = g(fm, 'date_full', 'en') or fm.get('date', ''), g(fm, 'date_full', 'ko') or fm.get('date', '')
-    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}" style="--ic:{esc(fm.get('ink') or fm.get('color') or '#FF3D00')}"><div class="in"><div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{ihd(fm)}</h1>
+    cimg = f'<figure class="ihd-cv"><img src="{cover_url(B, issue)}" alt="{bi_attr(issue)}" width="1586" height="2078"></figure>' if cover_src(issue) else ''
+    body = f'''{nav(B)}<main><section class="pagehd shaft-open {'dk' if fm.get('cover_text','light')=='dark' else 'lt'}{' has-cv' if cimg else ''}" style="--ic:{esc(fm.get('ink') or fm.get('color') or '#FF3D00')}"><div class="in">{cimg}<div class="kick">{bi('Issue', '호')} {int(issue['num']):02d} · {bi(esc(de), esc(dk))}</div><h1 class="hdf">{ihd(fm)}</h1>
 <p class="lede">{bi(esc(g(fm, 'lede', 'en')), esc(g(fm, 'lede', 'ko')))}</p>{printlink(issue, B)}</div></section>
 <section class="sec"><div class="in">{rows(issue, '')}</div></section></main>{foot(B)}'''
     return inked(fix(h + body, B), issue)
@@ -1039,6 +1092,7 @@ def main():
     os.makedirs(os.path.join(ROOT, 'mag', 'img'), exist_ok=True)
     pixelsort(os.path.join(ROOT, 'mag', 'img', 'ps.png'))
     og_image(os.path.join(ROOT, 'mag', 'img', 'og.png'), 'Things that wobble on the web', '웹에서 흔들리는 것들 / .webwobble')
+    for iss in issues: cover_files(iss)
     for iss in issues:
         for a in iss['arts']:
             og_image(os.path.join(ROOT, 'mag', 'img', f"og-{iss['num']}-{a['slug']}.png"), art_title(a, 'en'), f"No.{int(iss['num']):02d}  {a['fm'].get('date', '')}")
