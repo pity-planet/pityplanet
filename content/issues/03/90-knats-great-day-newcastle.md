@@ -21,7 +21,7 @@ summary_ko: 영국 뉴캐슬의 재즈 팀 냇츠가 2026년 5월 1일에 낸 �
 summary_en: This piece reads Knats' second album, A Great Day in Newcastle, released on 1 May 2026 by the Newcastle jazz group. The album has nine tracks, Geordie Greep produced it, and the poet Cooper Robson's spoken verse runs through the record. The article follows how the group formed, how the poetry changed the shape of the songs, the layout and instrumentation of the nine tracks, the Messiaen-based Wor Jackie, and the divided critical response. Statements about musical structure are limited to what the published credits, track lengths and remarks by players and critics support.
 tags: 냇츠 / Knats / ナッツ / Knats / 게오르디 재즈 / Geordie jazz / ジョーディ・ジャズ / jazz geordie / 낭독 시 / spoken word / 詩の朗読 / poésie parlée / 메시앙 선법 / Messiaen's modes / メシアンの旋法 / modes de Messiaen / 머큐리 프라이즈 / Mercury Prize / マーキュリー賞 / Mercury Prize / 뉴캐슬 / Newcastle / ニューカッスル / Newcastle / 탄광 / coal mining / 炭鉱 / mine de charbon
 video_urls: https://www.youtube.com/watch?v=HZfD2EjD04k, https://www.youtube.com/watch?v=49ksAtJFVdg
-date: 2027-01-09
+date: 2026-12-09
 ---
 === ko
 <p class="kw"><span>주제어</span> 냇츠, 게오르디 재즈, 낭독 시, 메시앙 선법, 머큐리 프라이즈, 뉴캐슬</p>

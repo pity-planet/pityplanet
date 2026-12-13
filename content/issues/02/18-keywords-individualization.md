@@ -18,7 +18,7 @@ author: 에디터 @yhk
 summary_ko: 개인화는 1980년대 중반 울리히 벡이 제도가 집단이 아닌 개인을 단위로 짜이는 변화를 가리키려고 쓴 말인데, 한국에서는 선택의 자유가 늘어난다는 뜻과 책임이 개인에게 옮겨 간다는 뜻이 한 단어에 겹쳐 쓰인다. 이 글은 개인화를 제도, 신념, 규범의 층으로 나누어 읽고, 같은 현상이 선택으로도 사정으로도 설명되는 까닭을 밝히고자 한다.\n벡, 바우만, 기든스, 로즈의 계보를 따라 개념을 정리하고, 장경섭의 압축적 근대론이 한국의 개인화를 가족의 책임이 먼저 무너지고 개인을 존중하는 제도가 늦게 오는 순서로 설명한 대목을 살핀다. 심리학에서는 통제 소재, 선택의 부담, 자율성의 욕구, 치료와 자기계발의 언어, 관계의 결핍과 건강의 연관을 차례로 다룬다.\n현황으로는 2024년 1인 가구 36.1%와 이들의 외로움 48.9%, 청년의 번아웃 32.2%, 고독사 3,924명, 2026년 5월 정부가 사회적 고립 전담 차관을 둔 일을 든다. 이 통계는 집계 자료여서 개인화가 원인이라는 주장을 증명하지 못하며, 이 글은 그 한계와 개인화가 자유의 확장이기도 하다는 반례를 함께 짚는다.\n끝으로 선택과 사정을 나누어 말하고, 어떤 문제가 개인의 몫으로 말해질 때 그 몫의 경계를 함께 묻자는 제안으로 논의를 맺는다.
 summary_en: Individualization was coined in the mid-1980s by Ulrich Beck for institutions that are built around individuals rather than groups. In Korea one word carries both a wider freedom of choice and a transfer of responsibility to the individual. This study separates institution, belief and norm, using one-person households (36.1% in 2024), loneliness (48.9%), youth burnout (32.2%) and 3,924 lonely deaths.
 tags: 개인화 / individualization / 個人化 / individualisation / 자기 책임 / self-responsibility / 自己責任 / responsabilité individuelle / 압축적 근대 / compressed modernity / 圧縮された近代 / modernité comprimée / 사회적 고립 / social isolation / 社会的孤立 / isolement social / 통제 소재 / locus of control / 統制の所在 / lieu de contrôle
-date: 2026-12-12
+date: 2026-11-12
 ---
 === ko
 <p class="kw"><span>주제어</span> 개인화, 개인주의, 자기 책임, 성찰적 근대, 압축적 근대, 1인 가구, 사회적 고립, 통제 소재</p>
