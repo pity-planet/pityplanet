@@ -16,7 +16,7 @@ category: net
 order: 13
 author: 에디터 @yhk
 summary_en: Since June 2025 the music service Deezer has tagged albums that contain fully AI-generated tracks and has dropped those tracks from recommendations, and in October 2026 it announced a switch to hide them from search. This note reads Deezer's public documents beside the policies of Spotify, YouTube, Apple Music and Bandcamp and asks what a label settles and what it does not. The label began as the service's own sorting tool against fraudulent streaming and catalogue overload, and only later became information for listeners. A detector's label speaks only for what the detector caught, and the absence of a label means something different on each service. Research suggests the label itself changes how a song is heard. For a label to be useful, services need to say who decided, what the object was, what absence means and who corrects an error.
-summary_ko: 디저는 완전히 AI가 만든 곡이 들어 있는 앨범에 표시를 붙여 추천에서 빼고 있고, 2026년 10월에는 이용자가 검색 결과에서도 이런 곡을 숨길 수 있게 하겠다고 밝혔다. 이 글은 디저가 공개한 자료를 기준으로 스포티파이, 유튜브, 애플뮤직, 밴드캠프의 방침을 견주어, 그 표시가 듣는 사람에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 본다.\n디저의 표시는 가짜 재생과 과잉 업로드를 정리하려는 서비스 쪽 필요에서 먼저 생겼고, 듣는 사람에게 알리는 구실은 그 뒤에 붙었다. 탐지기가 붙이는 표시는 탐지기가 잡아낸 곡만 가리키며, 표시가 없을 때의 뜻은 서비스마다 다르다. 연구에서는 AI 표시만으로도 곡을 듣는 방식이 달라졌다.\n표시가 쓸모 있으려면 누가 판정했는지, 무엇을 대상으로 했는지, 표시가 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다.
+summary_ko: 디저는 완전히 AI가 만든 곡이 들어 있는 앨범에 표시를 붙여 추천에서 빼고 있고, 2026년 10월에는 이용자가 검색 결과에서도 이런 곡을 숨길 수 있게 하겠다고 밝혔다. 이 글은 디저가 공개한 자료를 기준으로 스포티파이, 유튜브, 애플뮤직, 밴드캠프의 방침을 견주어, 그 표시가 듣는 사람에게 실제로 알려 주는 것과 알려 주지 않는 것을 가려 본다.\n디저의 표시가 먼저 한 일은 가짜 재생과 과잉 업로드를 정리하는 운영 조치였고, 청취자가 직접 쓸 장치는 그 뒤에 붙었다. 탐지기가 붙이는 표시는 탐지기가 잡아낸 곡만 가리키며, 표시가 없을 때의 뜻은 서비스마다 다르다. 연구에서는 AI 표시만으로도 곡을 듣는 방식이 달라졌다.\n표시가 쓸모 있으려면 누가 판정했는지, 무엇을 대상으로 했는지, 표시가 없으면 무슨 뜻인지, 틀렸을 때 누가 고치는지를 서비스가 밝혀야 한다.
 tags: AI 음악 라벨 / AI music label / AI音楽ラベル / étiquette musique IA / 탐지 / detection / 検出 / détection / 스트리밍 / streaming / ストリーミング / streaming / 추천 / recommendation / レコメンド / recommandation / 투명성 / transparency / 透明性 / transparence / 디저 / Deezer / ディーザー / Deezer
 date: 2026-11-27
 ---
@@ -51,7 +51,7 @@ date: 2026-11-27
 
 > [질문] 탐지기는 얼마나 정확하며 그 수치는 어디까지 믿을 수 있는가?
 
-디저는 탐지기의 정확도가 99.8%이고, 사람이 만든 곡을 AI로 잘못 보는 비율은 0.01%에 못 미친다고 밝힌다. AI 곡을 놓치는 비율은 따로 공개되지 않았다. 정확도를 그대로 대입하면 1천 곡에 두 곡 안팎이지만 어림일 따름이다.[^3] 사람을 AI로 잘못 보는 것을 오탐, AI를 놓치는 것을 미탐이라 부른다. 이 비율을 하루 유입량에 대 보면 규모가 잡힌다. 완전 AI 곡이 절반을 넘는 날에 사람이 만든 곡이 8만 곡, AI 곡이 9만 곡 들어온다고 하면 오탐은 80,000 × (1/10,000) = 8곡 아래이고 미탐은 90,000 × 0.002 = 180곡이다. 오탐으로 표시를 받은 앨범은 추천에서 빠지므로 그 음악가는 이유를 모른 채 노출을 잃을 수 있다. 디저의 공개 문서에는 이의 신청 절차가 명시되어 있지 않다.
+디저는 탐지기의 정확도가 99.8%이고, 사람이 만든 곡을 AI로 잘못 보는 비율은 0.01%에 못 미친다고 밝힌다. AI 곡을 놓치는 비율은 따로 공개되지 않았다. 정확도를 그대로 대입하면 1천 곡에 두 곡 안팎이지만 어림일 따름이다.[^3] 사람을 AI로 잘못 보는 것을 오탐, AI를 놓치는 것을 미탐이라 부른다. 이 비율을 하루 유입량에 대 보면 규모가 잡힌다. 완전 AI 곡이 절반을 넘는 날에 사람이 만든 곡이 8만 곡, AI 곡이 9만 곡 들어온다고 하면 오탐은 80,000 × (1/10,000) = 8곡 아래이고 미탐은 어림으로 90,000 × 0.002 = 180곡 안팎이다. 오탐으로 표시를 받은 앨범은 추천에서 빠지므로 그 음악가는 이유를 모른 채 노출을 잃을 수 있다. 디저의 공개 문서에는 이의 신청 절차가 명시되어 있지 않다.
 
 탐지기의 한계는 디저 연구진이 먼저 썼다. 디저 연구진은 2025년 국제 음향·음성·신호처리 학술대회(International Conference on Acoustics, Speech and Signal Processing, ICASSP)에 낸 논문에서 연구용 탐지기가 99.8%의 정확도를 냈다고 쓰면서 곧바로 점수만으로는 충분하지 않다고 경고했다. 음높이를 옮기거나 백색 잡음을 얹거나 MP3 같은 형식으로 다시 저장하면 성능이 크게 떨어졌다. 학습에 쓰지 않은 MusicGen 곡은 99.9% 맞혔지만, 학습한 것과 계열이 다른 오토인코더의 소리 앞에서는 점수가 0 가까이 내려갔다. 저자들은 모델이 특정 생성 방식의 흔적을 찾고 흔적이 없으면 사람의 곡으로 분류하는 쪽으로 기운다고 해석했다. 일부러 피하려는 사용자가 있을 것이고 새 모델이 계속 나오므로 탐지기를 백신처럼 꾸준히 고쳐야 한다고도 썼다. 상용 탐지기 대부분이 소스를 공개하지 않고 논문도 없어서 엄밀한 검증이 어렵다는 지적이 같은 글에 있다.[^6]
 
@@ -63,11 +63,11 @@ date: 2026-11-27
 
 서비스마다 방식이 다른 까닭은 곡이 어떻게 만들어졌는지 누가 아는지를 보면 짐작이 간다. 서비스는 완성된 음원 파일을 받을 뿐 제작 과정을 보지 못하고, 그 과정을 아는 쪽은 아티스트와 음반사, 유통사다. 스포티파이는 자신이 음악을 만들거나 소유하지 않는다고 밝혔고,[^7] 이 정보를 유통사가 업계 공통 형식으로 올리게 하는 길을 골랐다. 애플뮤직도 같은 공급 경로에 표시를 맡겼다. 유튜브는 영상을 올리는 사람에게 직접 묻고, 디저는 정보가 오지 않는 곡이 많다는 전제에서 음원 자체를 분석했으며, 밴드캠프는 신고와 삭제 권한으로 허용 여부를 정했다. 신고에 기대는 방식은 모으는 비용이 낮은 대신 신고가 빠지면 비어 있고, 탐지에 기대는 방식은 올라온 곡을 빠짐없이 훑을 수 있는 대신 탐지기가 아는 범위로 한정된다. 아래 문단들의 '없음'이 서로 다른 뜻이 되는 것은 이 차이에서 나온다.
 
-(문장 삭제) 단락을 "2025년 9월 25일 스포티파이는"으로 바로 시작한다. 2025년 9월 25일 스포티파이는 음반사와 유통사, 서비스가 곡 정보를 주고받는 공통 형식인 DDEX(Digital Data Exchange)에 AI 사용 공개 항목을 넣는 표준을 지원하겠다고 발표했다. 같은 발표에서 음성 복제 등 허락 없는 모방을 금지하고 스팸 필터를 내놓겠다고도 했다.[^7] 2026년 4월 16일에는 베타로 곡 크레딧에 AI 표기를 띄우기 시작했다. 공개는 아티스트가 음반사나 유통사에 요청해 선택하고, 표기는 가사·보컬·연주·제작처럼 역할별로 붙는다. 스포티파이가 직접 밝혔듯 AI 크레딧이 없다고 AI를 쓰지 않았다는 뜻은 아니다.[^8]
+2025년 9월 25일 스포티파이는 음반사와 유통사, 서비스가 곡 정보를 주고받는 공통 형식인 DDEX(Digital Data Exchange)에 AI 사용 공개 항목을 넣는 표준을 지원하겠다고 발표했다. 같은 발표에서 음성 복제 등 허락 없는 모방을 금지하고 스팸 필터를 내놓겠다고도 했다.[^7] 2026년 4월 16일에는 베타로 곡 크레딧에 AI 표기를 띄우기 시작했다. 공개는 아티스트가 음반사나 유통사에 요청해 선택하고, 표기는 가사·보컬·연주·제작처럼 역할별로 붙는다. 스포티파이가 직접 밝혔듯 AI 크레딧이 없다고 AI를 쓰지 않았다는 뜻은 아니다.[^8]
 
 <aside class="term"><b>DDEX (Digital Data Exchange)</b> 음반사와 유통사, 스트리밍 서비스가 곡 정보를 주고받을 때 쓰는 업계 공통 형식. 곡 제목과 참여자, 저작권 정보가 이 형식의 파일로 서비스에 전달된다. AI 사용 항목을 이 형식에 넣으면 유통사가 올린 정보가 곧바로 서비스의 크레딧 화면에 나타날 수 있다.</aside>
 
-애플뮤직은 2026년 3월 업계에 보낸 안내문에서 음반사와 유통사가 작품 이미지·트랙·작곡·뮤직비디오 네 항목에 AI 사용을 표시하게 했다. 지금은 선택이지만 앞으로 신규 납품에서 필수가 될 예정이고, 표시를 달지 않으면 AI 사용이 없다고 가정한다. 3월 보도는 애플이 탐지를 하지 않는다고 전했지만, 애플뮤직 부사장은 4월에 사내 탐지 시스템이 있다고 말했다. 8월에는 AI를 실질적으로 쓴 곡에 태그를 의무로 달게 하고 모든 이용자에게 'Made With AI' 라벨을 보이겠다고 업계에 알렸다.[^9] 같은 '없음'이 디저에서는 탐지기가 못 잡았다는 뜻에 가깝고, 스포티파이에서는 알 수 없다는 뜻이다. 애플은 없다고 보겠다는 입장이다.
+애플뮤직은 2026년 3월 업계에 보낸 안내문에서 음반사와 유통사가 작품 이미지·트랙·작곡·뮤직비디오 네 항목에 AI 사용을 표시하게 했다. 처음에는 선택이었고 앞으로 신규 납품에서 필수로 바꿀 예정이라 했으며, 표시를 달지 않으면 AI 사용이 없다고 가정한다고 했다. 3월 보도는 애플이 탐지를 하지 않는다고 전했지만, 애플뮤직 부사장은 4월에 사내 탐지 시스템이 있다고 말했다. 8월에는 AI를 실질적으로 쓴 곡에 태그를 의무로 달게 하고 모든 이용자에게 'Made With AI' 라벨을 보이겠다고 업계에 알렸다.[^9] 같은 '없음'이 디저에서는 탐지기가 못 잡았다는 뜻에 가깝고, 스포티파이에서는 알 수 없다는 뜻이다. 애플은 없다고 보겠다는 입장이다.
 
 유튜브는 올리는 사람에게 묻는 쪽이다. 도움말에 따르면 AI가 만든 음악이 영상의 중심이면 공개해야 하고, 공개를 계속 어기면 영상 삭제나 파트너 프로그램 정지를 받을 수 있다. 공개했다는 이유만으로 수익이 제한되지는 않는다.[^10] 2026년 10월 14일에는 유튜브 뮤직이 생성형 AI로 주로 만든 곡의 재생 화면에 'AI' 라벨을 띄우기 시작했다. 누르면 제작 방식을 알려 주는 창이 열리고, 음악 파트너의 협조와 자체 탐지 도구로 곡을 가려낸다.[^11][^12] 밴드캠프는 2026년 1월 13일 전부 또는 상당 부분을 생성형 AI로 만든 음악을 금지했다. '상당 부분'의 뜻은 공지에 적혀 있지 않고, 서비스는 AI로 의심되면 삭제할 권리를 갖는다고 했다.[^13]
 
@@ -93,18 +93,18 @@ date: 2026-11-27
 
 뉴스 헤드라인 실험에서는 AI 표시를 본 독자가 글을 덜 믿었다. 알테이와 길라르디는 미국과 영국의 4,976명을 대상으로 한 두 실험에서, 같은 헤드라인에 AI가 만들었다는 표시를 붙이자 참이든 거짓이든 사람이 썼든 AI가 썼든 정확하다고 느끼는 정도와 공유하려는 뜻이 함께 내려갔다고 보고했다. 내려간 폭은 2.66%포인트로, '거짓'이라는 표시가 낳은 9.33%포인트보다 훨씬 작았다. 연구진은 독자가 AI 표시를 보면 주제를 고르고 글을 쓰는 일을 AI가 전부 했다고 받아들이기 때문이라고 풀이했고, AI가 가볍게 고쳤을 뿐이라는 정의를 함께 주자 표시가 불신을 낳지 않았다.[^17] 이 연구가 다룬 것은 뉴스 헤드라인이다. 그래도 표시 하나에 무엇이 담겼는지를 읽는 사람이 스스로 채운다는 결과는 음악 표시에도 비춰 볼 만하다.
 
-음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록* 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI(Musical Instrument Digital Interface, 연주 정보를 기호로 담은 파일 형식, 이하 MIDI) 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다. 
+음악을 직접 다룬 연구도 나왔다. 스탠퍼드의 사라 우와 리드칼리지의 케빈 홈스는 2026년 3월 논문에서 미국 성인 399명을 대상으로 한 사전 등록* 실험 두 건을 보고했다. 첫 실험(분석 99명)에서는 표시 없이 사람이 작곡한 곡의 MIDI(Musical Instrument Digital Interface, 연주 정보를 기호로 담은 파일 형식, 이하 MIDI) 연주를 들려주었는데, 참가자가 컴퓨터가 만든 곡 같다고 믿을수록 이야기를 덜 떠올렸고 떠올린 이야기도 덜 몰입적이었다.
 
 [*] 실험을 하기 전에 계획을 공개해 두는 방식이다. 결과를 본 뒤 분석을 바꾸는 일을 막는다.
 
-둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA(Artificial Intelligence Virtual Artist)로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18] 
+둘째 실험(분석 300명)은 60초 길이의 곡 여덟 편을 '사람 작곡' 또는 'AI 작곡'이라는 표시와 함께 들려주었다. 곡 넷은 사람이 작곡한 것이고 넷은 AI 작곡 소프트웨어 AIVA(Artificial Intelligence Virtual Artist)로 만든 대응곡이었다. 'AI'라고 표시된 곡에서는 이야기를 떠올린 비율이 0.50, '사람'으로 표시된 곡에서는 0.57이었고, 이야기의 몰입도는 6점 척도 안에서 3.23과 3.42였다. 실제 작곡자와 표시가 어긋나도 같은 방향이었다.[^18]
 
-차이는 작다. 몰입도 차이의 효과 크기는 편상관 제곱* .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준**에 못 미쳤다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 'AI' 표시를 본 참가자가 곡에 전하려는 뜻이 없다고 추론했다고 보았다. 실제 AI 곡에서 효과가 명목상 더 컸으니 소리의 단서도 거들었을 수 있다고 덧붙였다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았다.
+몰입도 차이는 작다. 효과 크기가 편상관 제곱* .01이고, 표시와 실제 작곡자의 상호작용은 유의 수준**에 못 미쳤다. 이야기를 떠올린 비율의 차이는 효과 크기가 .67로 컸다. 곡은 MIDI를 렌더링한 기악곡이고 참가자는 온라인 모집이었다. 연구진은 'AI' 표시를 본 참가자가 곡에 전하려는 뜻이 없다고 추론했다고 보았다. 실제 AI 곡에서 효과가 명목상 더 컸으니 소리의 단서도 거들었을 수 있다고 덧붙였다. 사람이 쓰고 AI가 일부를 거든 곡에 붙는 표시가 같은 효과를 내는지는 이 연구가 다루지 않았다.
 
 [*] 편상관 제곱: 표시 하나가 점수의 흔들림 가운데 얼마를 설명하는지 보여 주는 값이다. .01은 1% 안팎이어서 영향이 아주 작다.
 [**] 유의 수준: 차이가 우연히 나왔다고 보기 어려운지를 가르는 통계 기준이다.
 
-두 연구만 놓고 보면 표시를 본 사람이 곡을 낮게 볼 수 있다. 다만 효과는 작았고, 정의를 곁들이자 사라졌으며, 팝 음악에서는 반대 결과도 나왔다. 표시가 맞으면 정보가 전달되지만, 오탐이거나 판정 범위를 모른 채 읽히면 곡이 까닭 없이 깎인다.
+두 연구만 놓고 보면 표시를 본 사람이 곡을 낮게 볼 수 있다. 다만 몰입도와 신뢰도에 미친 효과는 작았고, 정의를 곁들이자 사라졌으며, 팝 음악에서는 반대 결과도 나왔다. 표시가 맞으면 정보가 전달되지만, 오탐이거나 판정 범위를 모른 채 읽히면 곡이 까닭 없이 깎인다.
 
 ## 표시가 알려 주지 않는 것
 
@@ -114,7 +114,7 @@ date: 2026-11-27
 
 학습 자료로 쓰인 음악에 대한 동의 여부도 표시로는 알 수 없다. 같은 입소스 조사에서 65%가 저작권이 있는 음악을 AI 학습에 쓰면 안 된다고 답했고 69%는 AI 곡의 수익 배분이 사람의 곡보다 낮아야 한다고 답했다.[^16] 완전 AI라는 표시는 곡이 누구의 음악으로 학습했는지와 그 음악가가 동의했는지를 알리지 않는다.
 
-한국에서는 2026년 1월 22일 시행된 인공지능기본법이 생성형 AI 결과물의 표시를 요구하지만, 음악 서비스 화면의 표시는 아직 없다. 멜론과 플로, 벅스는 2026년 10월 보도 시점까지 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2] 어디까지를 AI 곡으로 볼지 정해지지 않으면 표시를 붙일 대상이 정해지지 않고, AI가 얼마나 관여한 곡까지 저작물로 등록하고 정산할지 정해지지 않으면 표시가 권리와 수익에 미칠 영향도 가늠할 수 없기 때문이다. 협회는 국회의 문제 제기와 문화체육관광부의 공론화 권고가 나오자 22일 만에 방침을 거둬들였다.
+한국에서는 2026년 1월 22일 시행된 인공지능기본법이 생성형 AI 결과물의 표시를 요구하지만, 음악 서비스 화면의 표시는 아직 없다. 멜론과 플로, 벅스는 2026년 10월 보도 시점까지 AI 표시를 도입하지 않았다. 업계는 분류 기준이 없고 저작권의 인정 범위도 불분명하다는 점을 이유로 든다. 한국음악저작권협회에 들어온 생성형 AI 곡의 등록 신청은 2025년 한 해 133건에서 2026년 9월까지 759건으로 늘었다. 협회는 8월에 AI 곡 중 사람이 만든 부분의 신탁 등록을 허용했다가 22일 만에 철회했다.[^2] 국회의 문제 제기와 문화체육관광부의 공론화 권고가 나온 뒤였다. 어디까지를 AI 곡으로 볼지 정해지지 않으면 표시를 붙일 대상이 정해지지 않고, AI가 얼마나 관여한 곡까지 저작물로 등록하고 정산할지 정해지지 않으면 표시가 권리와 수익에 미칠 영향도 가늠할 수 없다.
 
 유럽연합 AI법은 표시를 법으로 요구한다. 제50조는 음성·이미지·영상·글을 만드는 AI 시스템의 제공자가 결과물에 기계가 읽을 수 있는 표시를 해서 인공적으로 만들어졌음을 탐지할 수 있게 하라고 요구하고, 딥페이크를 만드는 이용자에게는 그 사실의 공개를 요구한다. 분명히 예술적이거나 창작적인 작품이면 공개 의무가 작품의 감상을 해치지 않는 적절한 방식으로 존재를 알리는 데 그친다.[^19] 표시의 책임은 생성 도구를 만든 쪽에 있고 재생 서비스에는 없다. 서비스가 나중에 탐지기로 잡아내는 지금의 방식과는 출발점이 다르고, 생성 단계에 넣는 워터마크도 완전하지 않다고 앞서 본 논문은 적었다.[^6]
 
@@ -130,7 +130,7 @@ date: 2026-11-27
 
 ## 이 글의 한계
 
-이 글의 비교는 서비스가 공개한 발표문과 도움말, 보도에 근거하며 앱 화면에 실제로 표시되는 방식은 다루지 않았다. 회사 수치는 모두 회사가 직접 집계해 발표한 것으로 독립된 검증이 없고, 디저 탐지기의 정확도 99.8%는 서비스 FAQ에 적힌 값이고, 평가 방법과 표본은 공개되지 않았다. 디저 연구진 논문의 연구용 모델도 같은 99.8%를 냈다. 디저 연구진의 논문과 우와·홈스의 실험은 연구용 모델과 MIDI 렌더링 기악곡에 기반하므로 서비스 현장의 탐지와 실제 음원 감상으로 일반화하는 데 한계가 있다. 'AI 곡'의 정의가 서비스마다 달라 표의 비교는 대략적이며, 한국 서비스의 현황은 2026년 10월 보도 한 건에 근거한다.
+이 글의 비교는 서비스가 공개한 발표문과 도움말, 보도에 근거하며 앱 화면에 실제로 표시되는 방식은 다루지 않았다. 회사 수치는 모두 회사가 직접 집계해 발표한 것으로 독립된 검증이 없다. 디저 탐지기의 정확도 99.8%는 서비스 FAQ에 적힌 값이고, 평가 방법과 표본은 공개되지 않았다. 디저 연구진 논문의 연구용 모델도 같은 99.8%를 냈다. 디저 연구진의 논문과 우와·홈스의 실험은 연구용 모델과 MIDI 렌더링 기악곡에 기반하므로 서비스 현장의 탐지와 실제 음원 감상으로 일반화하는 데 한계가 있다. 'AI 곡'의 정의가 서비스마다 달라 표의 비교는 대략적이며, 한국 서비스의 현황은 2026년 10월 보도 한 건에 근거한다.
 
 ## 참고문헌
 
@@ -142,7 +142,7 @@ date: 2026-11-27
 6. Afchar, Darius, Gabriel Meseguer-Brocal, and Romain Hennequin. "AI-Generated Music Detection and its Challenges." *ICASSP 2025*. arXiv:2501.10111.
 7. Spotify. 「Spotify Strengthens AI Protections for Artists, Songwriters, and Producers」, Spotify Newsroom, 2025. 9. 25. newsroom.spotify.com/2025-09-25/spotify-strengthens-ai-protections/
 8. Dalugdug, Mandy. "Spotify to show AI tags in Song Credits, where artists have chosen to disclose through their label or distributor." *Music Business Worldwide*, 2026. 4. 23.
-9. "Apple Music Rolling Out Disclosure Tags for AI-Made Songs." *MacRumors*, 2026. 3. 5. (Apple의 업계 안내문 보도)
+9. "Apple Music Rolling Out Disclosure Tags for AI-Made Songs." *MacRumors*, 2026. 3. 5. (Apple의 업계 안내문 보도); Clover, Juli. "Apple Music to Label AI-Generated Songs." *MacRumors*, 2026. 8. 20. (Apple의 업계 이메일 보도, 4월 빌보드 인터뷰의 부사장 발언 인용)
 10. YouTube 고객센터. 변경·합성 콘텐츠 공개 안내(AI 사용 표시). support.google.com/youtube/answer/14328491
 11. YouTube. 「YouTube Music AI labels」, YouTube 공식 블로그, 2026. 10. 14. blog.youtube/news-and-events/youtube-music-ai-labels/
 12. "YouTube Music AI label." *9to5Google*, 2026. 10. 14. 9to5google.com/2026/10/14/youtube-music-ai-label/
@@ -231,7 +231,7 @@ Music has now been studied directly. In a March 2026 paper, Sarah Wu of Stanford
 
 [*] Preregistered: the plan and the method of analysis are published before the experiment is run, which prevents the analysis from being changed after the results are seen.
 
-In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18] 
+In the second (300 analyzed), people heard eight 60-second pieces, each labeled "Human" or "AI" as the composer. Four pieces were human-composed and four were counterparts made with the AI composition software AIVA. For pieces labeled "AI," the share of listeners imagining a story was 0.50, against 0.57 for pieces labeled "Human," and the engagement of the story was 3.23 against 3.42 on a six-point scale. The direction held whichever composer was actually behind the piece.[^18]
 
 The differences are small. The effect size for engagement was a partial eta squared* of .01, and the interaction between label and actual composer fell short of significance**. The pieces were rendered from MIDI, all instrumental, and the participants were recruited online. The authors read the label as prompting an inference that the music has no intended message, and since the effect was nominally larger for the real AI pieces, they allowed that acoustic cues also played a part. Whether a label on a human track with some AI help has the same effect was not studied there.
 

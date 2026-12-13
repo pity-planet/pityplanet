@@ -73,7 +73,6 @@ date: 2026-12-12
 
 이 질문을 열 가지 예술에서 따져 보려면 먼저 무엇을 문법이라 부를지 정해야 한다.
 
-
 ## Ⅱ. 열 가지 예술의 분류
 
 > [질문] 열 가지 예술의 분류는 무엇을 견주는 틀로 쓸 수 있고, 스타일과 기법, 문법과 미학은 어떻게 갈리는가?
@@ -88,7 +87,7 @@ date: 2026-12-12
 
 프랑스어권에서는 예술의 역사를 설명할 때 ‘제7예술(Septième art)’이라는 표현을 자주 사용한다. 이는 영화를 가리킨다. 영화가 독자적인 예술 형식임을 주장하려고 만든 명칭이다.
 
-이 표현의 역사에는 이탈리아 출신의 영화 이론가 리치오토 카누도(Ricciotto Canudo)가 있다. 그는 1911년 「영화라는 여섯 번째 예술의 탄생」이라는 글을 발표했고, 이후 영화가 공간예술과 시간예술을 결합하는 종합예술이라는 관점을 발전시켰다. 그는 1911년 글에서 영화를 '여섯 번째 예술'이라 불렀다가 나중에 춤을 더해 일곱 번째 자리로 옮겼고, 이 생각을 1923년 「일곱 예술 선언(Manifeste des sept arts)」으로 정리했다.[^4]
+이 표현의 역사에는 이탈리아 출신의 영화 이론가 리치오토 카누도(Ricciotto Canudo)가 있다. 그는 1911년 「영화라는 여섯 번째 예술의 탄생」에서 영화를 '여섯 번째 예술'이라 불렀고, 이후 영화가 공간예술과 시간예술을 결합하는 종합예술이라는 관점을 발전시켰다. 나중에 춤을 더해 영화를 일곱 번째 자리로 옮겼고, 이 생각을 1923년 「일곱 예술 선언(Manifeste des sept arts)」으로 정리했다.[^4]
 
 카누도에게 영화는 기존 예술을 단순히 기록하거나 재현하는 기술이 아니었다. 건축·조각·회화의 공간 예술과 음악·시·춤의 리듬 예술을 한데 묶는 형식이었다. 영화는 움직이는 이미지와 시간의 배열로 기존 예술의 표현 방식을 통합하면서도 그 자체로 새로운 언어를 만들어 냈다.[^5]
 
@@ -156,7 +155,6 @@ date: 2026-12-12
 
 건축과 조각에서는 재료의 무게와 공간이 곧바로 문법의 조건이 된다.
 
-
 ## Ⅲ. 건축과 조각
 
 > [질문] 건축과 조각에서 창작자는 재료와 공간의 조건을 어떻게 문법으로 바꾸었는가?
@@ -179,7 +177,7 @@ date: 2026-12-12
 
 #### 2. 라카통과 바살
 
-프랑스 건축가 안 라카통(Anne Lacaton)과 장필리프 바살(Jean-Philippe Vassal)은 건축의 독창성을 새로운 건물을 만드는 데서 찾지 않았다.
+프랑스 건축가 안 라카통(Anne Lacaton)과 장필리프 바살(Jean-Philippe Vassal)은 건축의 독창성을 새로운 건물을 만드는 데서 찾지 않았다. 두 사람은 2021년 프리츠커상을 받았다.
 
 이들은 기존 건축물을 철거하고 새롭게 짓는 방식에 의문을 제기했다. 이미 존재하는 건물과 거주자의 생활을 유지하면서 공간의 성능과 가능성을 확장하는 방향을 택했다.
 
@@ -193,13 +191,13 @@ date: 2026-12-12
 
 야마모토의 건축에서 주거는 단순히 개인이 외부로부터 보호받는 공간이 아니다. 이웃과 마주치고, 공동체의 일원으로 살아가는 공간이다. 그는 전통적인 마치야의 구조와 현대 주거의 조건을 함께 고려하면서, 건축이 사람들 사이의 관계를 형성할 수 있다고 보았다.
 
-프리츠커상 심사위원단은 그의 건축이 사적 영역과 공적 영역 사이의 경계를 재구성하고, 우연한 만남과 공동체의 활동을 가능하게 한다는 점을 강조했다.[^7] (삭제하고, 라카통과 바살 절 첫머리에 "두 사람은 2021년 프리츠커상을 받았다"를 넣는다.)
+프리츠커상 심사위원단은 그의 건축이 사적 영역과 공적 영역 사이의 경계를 재구성하고, 우연한 만남과 공동체의 활동을 가능하게 한다는 점을 강조했다.[^7]
 
 야마모토의 사례에서 주목할 점은 독자적인 건축 문법이 특정한 외형으로 환원되지 않는다는 사실이다. 그의 건축을 알아보게 만드는 것은 하나의 반복되는 형태라기보다, 공간으로 사람들의 관계를 어떻게 조정할 것인가에 관한 일관된 질문이다.
 
 #### 4. 한국의 용주 이건축사사무소
 
-한국의 젊은 건축가 가운데 주목할 만한 사례로 용주 이건축사사무소(Yong Ju Lee Architecture)를 들 수 있다.
+한국의 젊은 건축가 가운데 주목할 만한 사례로 용주 이건축사사무소(Yong Ju Lee Architecture)를 들 수 있다. 2025년 ArchDaily의 Next Practices Awards에서 일본의 IGArchitects, 프랑스의 Géométral 등과 함께 소개된 사무소다.
 
 이들의 작업은 계산 기반 설계와 재료 실험, 생태적 순환을 결합한다. 대표작인 루트 벤치(Root Bench)는 알고리즘을 활용해 공원의 지형과 식물의 뿌리처럼 이어지는 유기적인 형태의 휴식 공간을 만든 프로젝트다. 마춤하우스에서는 한국의 전통적인 목구조와 결구 방식을 현대적인 로봇 가공 기술과 결합했다.
 
@@ -211,7 +209,7 @@ date: 2026-12-12
 
 어셈블의 작업은 건축을 완성된 결과물보다 공동의 제작 과정으로 이해한다. 건축가의 역할도 설계자의 권한을 행사하는 데서 주민과 함께 공간의 가능성을 발견하는 일로 이동한다.
 
-어셈블은 2015년 건축 집단으로는 처음 터너상을 받았다. 리버풀 그랜비 지역의 빈집 열 채를 주민 신탁과 함께 고친 작업이었다. IGArchitects는 구조와 빛, 비례를 최소한의 요소로 조직하고, 건물의 일부를 사용자가 변화시킬 수 있는 여지를 남긴다. Géométral은 장소의 이야기와 재료, 풍경을 건축의 구성 원리로 삼는다.[^10][^11]
+어셈블은 2015년 건축 집단으로는 처음 터너상을 받았다. 리버풀 그랜비 지역의 빈집 열 채를 주민 신탁과 함께 고친 작업이었다.
 
 건축에서 창작 문법의 핵심은 새로운 형태를 얼마나 독특하게 만들었는가에 있지 않다. 공간으로 사람과 환경의 관계를 어떻게 다시 짰는가에 있다.
 
@@ -267,7 +265,6 @@ date: 2026-12-12
 
 조각에서 주목할 만한 변화는 작품의 중심이 물체에서 관계로 이동한다는 점이다. 물체와 관객, 재료와 환경, 소리와 움직임이 서로 영향을 주는 구조가 작품의 문법이 된다.
 
-
 #### AI와의 관계
 
 조각의 문법은 재료의 무게와 표면, 관람자가 작품 주위를 도는 신체의 경험에 묶여 있다. 이미지 생성 도구는 조각의 모습을 그릴 수 있어도 재료가 놓인 공간에서 일어나는 일을 만들지는 못한다. 권오상이 사진의 표면성을 입체로 옮긴 방식을 화면 속 이미지로만 따라 하면 그 옮기는 과정이 빠진다. 형태를 탐색하는 단계에서는 AI가 쓸모 있을 수 있다. 그때 작가의 몫은 어느 형태를 실제 재료로 옮길지 정하는 쪽으로 이동한다.
@@ -287,14 +284,14 @@ date: 2026-12-12
 9. Kéré Architecture, 「About Us」. 프란시스 케레의 건축과 사회적 실천.
 10. ArchDaily, 「20 Practices Shaping the Future of Architecture: Winners of the ArchDaily 2025 Next Practices Awards」. 일본 IGArchitects 등 신진 건축사무소.
 11. ArchDaily, 같은 자료 중 한국 Yong Ju Lee Architecture 및 프랑스 Géométral 소개. 한국·프랑스 신진 건축 실천 사례.
-12. Rosalind Krauss, 「Sculpture in the Expanded Field」, October 8, 1979, pp. 31–44. 현대 조각이 풍경과 건축을 끌어들여 영역을 넓힌 과정을 논한 글.
+12. Rosalind Krauss, 「Sculpture in the Expanded Field」, October 8, 1979, pp. 30–44. 조각이 '풍경이 아닌 것'과 '건축이 아닌 것'이라는 부정형으로 남고, 작업이 매체 대신 논리적 위치로 규정되는 확장된 장을 논한 글.
 13. Tate, 「Louise Bourgeois」 전시 안내와 《Maman》(1999) 소장 보도자료. 작품의 제목과 작가의 설명.
 14. Japan Foundation, 「Yuko Mohri: Compose」, 제60회 베네치아 비엔날레 일본관, 2024. 모리 유코의 《Moré Moré (Leaky)》와 《Decomposition》 설명.
 15. Frieze, 「Osang Gwon」 인터뷰, 그리고 Arario Gallery의 작가 인터뷰. 권오상의 ‘데오도란트 타입’ 제작 방식과 의도.
 16. Royal Society of Sculptors, 「Seongeun Lee」. 이성은 작가의 작품 및 전시 이력.
 17. Whitney Museum of American Art, 「Lotus L. Kang: In Cascades」, 2023–2024. 로터스 L. 강의 설치작품과 재료 실험.
 18. Whitney Museum of American Art, 「Whitney Biennial 2024: Even Better Than the Real Thing」. 휘트니 비엔날레 작가 및 작품 정보.
-19. ArtReview, 「Young In Hong: Look But Don’t Touch」, 2025. 영홍의 소리 기반 조각 작업 비평.
+19. ArtReview, 「Young In Hong: Look But Don’t Touch」, 2025. 홍영인의 소리 기반 조각 작업 비평.
 
 === en
 ## I. Introduction
@@ -346,7 +343,6 @@ Now that generative AI is quickly changing how creative work is produced, the SH
 To seek an answer, this essay takes as its starting point the classification of the "ten arts" widely used in the French-speaking world. It then looks at creators who built new grammars in each art, and compares cases from Japan, Korea and the English-speaking world. Finally, it examines what an original grammar means when generative AI changes the conditions of creation.
 
 To test this question across ten arts, we first have to settle what to call a grammar.
-
 
 ## II. The Classification of the Ten Arts
 
@@ -539,7 +535,6 @@ The Korean-Canadian artist Lotus L. Kang makes installations that change over ti
 Young In Hong, who works between Britain and Seoul, combines sound and sculpture. Using bells, chimes and woven structures, she makes sound arise from the viewer's movement or from the wind. It translates sound into colour, texture and form without confining it to the auditory result.[^19]
 
 The notable shift in sculpture is that the centre of the work moves from object to relation. A structure in which object and viewer, material and environment, sound and movement affect one another becomes the grammar of the work.
-
 
 #### Where this art meets AI
 
