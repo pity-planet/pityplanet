@@ -20,12 +20,12 @@
     "mentions": 3
    },
    {
-    "id": "regret-of-the-era",
+    "id": "funeral",
     "kind": "about",
     "mentions": 2
    },
    {
-    "id": "funeral",
+    "id": "regret-of-the-era",
     "kind": "about",
     "mentions": 2
    },
@@ -78,12 +78,12 @@
     "mentions": 18
    },
    {
-    "id": "meme",
+    "id": "non-ideology",
     "kind": "about",
     "mentions": 8
    },
    {
-    "id": "non-ideology",
+    "id": "meme",
     "kind": "about",
     "mentions": 8
    },
@@ -93,22 +93,22 @@
     "mentions": 5
    },
    {
-    "id": "meritocracy",
-    "kind": "about",
-    "mentions": 4
-   },
-   {
     "id": "relational-density",
     "kind": "about",
     "mentions": 4
    },
    {
-    "id": "algorithm",
+    "id": "meritocracy",
+    "kind": "about",
+    "mentions": 4
+   },
+   {
+    "id": "political-disaffection",
     "kind": "about",
     "mentions": 3
    },
    {
-    "id": "political-disaffection",
+    "id": "algorithm",
     "kind": "about",
     "mentions": 3
    },
@@ -186,12 +186,12 @@
     "mentions": 4
    },
    {
-    "id": "aesthetics",
+    "id": "originality",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "originality",
+    "id": "aesthetics",
     "kind": "about",
     "mentions": 1
    },
@@ -201,12 +201,12 @@
     "mentions": 0
    },
    {
-    "id": "emerging-creators",
+    "id": "technique",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "technique",
+    "id": "emerging-creators",
     "kind": "about",
     "mentions": 0
    },
@@ -244,7 +244,7 @@
     "mentions": 11
    },
    {
-    "id": "gilles-deleuze",
+    "id": "authority",
     "kind": "about",
     "mentions": 3
    },
@@ -259,7 +259,7 @@
     "mentions": 3
    },
    {
-    "id": "authority",
+    "id": "gilles-deleuze",
     "kind": "about",
     "mentions": 3
    },
@@ -269,12 +269,12 @@
     "mentions": 0
    },
    {
-    "id": "artwork",
+    "id": "thought-experiment",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "thought-experiment",
+    "id": "artwork",
     "kind": "about",
     "mentions": 0
    },
@@ -284,12 +284,12 @@
     "mentions": 5
    },
    {
-    "id": "taste",
+    "id": "byung-chul-han",
     "kind": "mention",
     "mentions": 3
    },
    {
-    "id": "byung-chul-han",
+    "id": "taste",
     "kind": "mention",
     "mentions": 3
    },
@@ -765,12 +765,12 @@
     "mentions": 5
    },
    {
-    "id": "richard-peterson",
+    "id": "autonomy",
     "kind": "about",
     "mentions": 4
    },
    {
-    "id": "autonomy",
+    "id": "richard-peterson",
     "kind": "about",
     "mentions": 4
    },
@@ -823,22 +823,22 @@
     "mentions": 6
    },
    {
-    "id": "mark-hollis",
-    "kind": "about",
-    "mentions": 1
-   },
-   {
     "id": "improvisation",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "dynamic-range",
+    "id": "mark-hollis",
+    "kind": "about",
+    "mentions": 1
+   },
+   {
+    "id": "distance-miking",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "distance-miking",
+    "id": "dynamic-range",
     "kind": "about",
     "mentions": 0
    },
@@ -853,12 +853,12 @@
     "mentions": 4
    },
    {
-    "id": "bark-psychosis",
+    "id": "paris",
     "kind": "mention",
     "mentions": 3
    },
    {
-    "id": "paris",
+    "id": "bark-psychosis",
     "kind": "mention",
     "mentions": 3
    }
@@ -1102,12 +1102,12 @@
     "mentions": 2
    },
    {
-    "id": "trace",
+    "id": "names",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "names",
+    "id": "trace",
     "kind": "about",
     "mentions": 0
    },
@@ -1140,19 +1140,14 @@
     "mentions": 6
    },
    {
-    "id": "ai-music",
-    "kind": "about",
-    "mentions": 1
-   },
-   {
     "id": "ai-framework-act",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "ticket-scalping",
+    "id": "ai-music",
     "kind": "about",
-    "mentions": 0
+    "mentions": 1
    },
    {
     "id": "issue-timeline",
@@ -1160,7 +1155,7 @@
     "mentions": 0
    },
    {
-    "id": "jeonnam-gwangju",
+    "id": "arts-budget",
     "kind": "about",
     "mentions": 0
    },
@@ -1170,7 +1165,12 @@
     "mentions": 0
    },
    {
-    "id": "arts-budget",
+    "id": "jeonnam-gwangju",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "ticket-scalping",
     "kind": "about",
     "mentions": 0
    },
@@ -1228,12 +1228,12 @@
     "mentions": 13
    },
    {
-    "id": "national-assembly",
+    "id": "nabo",
     "kind": "about",
     "mentions": 13
    },
    {
-    "id": "nabo",
+    "id": "national-assembly",
     "kind": "about",
     "mentions": 13
    },
@@ -1248,12 +1248,12 @@
     "mentions": 7
    },
    {
-    "id": "arm-s-length-principle",
+    "id": "culture-budget",
     "kind": "about",
     "mentions": 5
    },
    {
-    "id": "culture-budget",
+    "id": "arm-s-length-principle",
     "kind": "about",
     "mentions": 5
    },
@@ -1263,12 +1263,12 @@
     "mentions": 2
    },
    {
-    "id": "mcst",
+    "id": "future-response-fund",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "future-response-fund",
+    "id": "mcst",
     "kind": "about",
     "mentions": 1
    },
@@ -1331,12 +1331,12 @@
     "mentions": 27
    },
    {
-    "id": "intellectual-property",
+    "id": "kcti",
     "kind": "about",
     "mentions": 17
    },
    {
-    "id": "kcti",
+    "id": "intellectual-property",
     "kind": "about",
     "mentions": 17
    },
@@ -1346,12 +1346,12 @@
     "mentions": 15
    },
    {
-    "id": "content-ip",
+    "id": "policy-finance",
     "kind": "about",
     "mentions": 13
    },
    {
-    "id": "policy-finance",
+    "id": "content-ip",
     "kind": "about",
     "mentions": 13
    },
@@ -1366,17 +1366,17 @@
     "mentions": 11
    },
    {
+    "id": "kocca",
+    "kind": "mention",
+    "mentions": 6
+   },
+   {
     "id": "content-industry-promotion-act",
     "kind": "mention",
     "mentions": 6
    },
    {
     "id": "national-assembly",
-    "kind": "mention",
-    "mentions": 6
-   },
-   {
-    "id": "kocca",
     "kind": "mention",
     "mentions": 6
    },
@@ -1444,12 +1444,12 @@
     "mentions": 1
    },
    {
-    "id": "sourcebook",
+    "id": "administrative-merger",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "administrative-merger",
+    "id": "sourcebook",
     "kind": "about",
     "mentions": 0
    },
@@ -1469,17 +1469,17 @@
     "mentions": 5
    },
    {
-    "id": "incheon",
-    "kind": "mention",
-    "mentions": 4
-   },
-   {
     "id": "content-industry-promotion-act",
     "kind": "mention",
     "mentions": 4
    },
    {
     "id": "culture-framework-act",
+    "kind": "mention",
+    "mentions": 4
+   },
+   {
+    "id": "incheon",
     "kind": "mention",
     "mentions": 4
    },
@@ -1592,17 +1592,7 @@
     "mentions": 5
    },
    {
-    "id": "statistics-korea",
-    "kind": "mention",
-    "mentions": 3
-   },
-   {
     "id": "daejeon",
-    "kind": "mention",
-    "mentions": 3
-   },
-   {
-    "id": "busan",
     "kind": "mention",
     "mentions": 3
    },
@@ -1613,6 +1603,16 @@
    },
    {
     "id": "daegu",
+    "kind": "mention",
+    "mentions": 3
+   },
+   {
+    "id": "busan",
+    "kind": "mention",
+    "mentions": 3
+   },
+   {
+    "id": "statistics-korea",
     "kind": "mention",
     "mentions": 3
    },
@@ -1675,17 +1675,17 @@
     "mentions": 3
    },
    {
+    "id": "archive",
+    "kind": "about",
+    "mentions": 1
+   },
+   {
     "id": "artificial-intelligence",
     "kind": "about",
     "mentions": 1
    },
    {
     "id": "artists-income",
-    "kind": "about",
-    "mentions": 1
-   },
-   {
-    "id": "archive",
     "kind": "about",
     "mentions": 1
    },
@@ -1743,22 +1743,22 @@
     "mentions": 23
    },
    {
-    "id": "small-but-certain-happiness",
-    "kind": "about",
-    "mentions": 2
-   },
-   {
     "id": "satisficing",
     "kind": "about",
     "mentions": 2
    },
    {
-    "id": "nonsense",
+    "id": "small-but-certain-happiness",
+    "kind": "about",
+    "mentions": 2
+   },
+   {
+    "id": "meaning",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "meaning",
+    "id": "nonsense",
     "kind": "about",
     "mentions": 0
    }
@@ -1781,11 +1781,6 @@
   "words": 280,
   "concepts": [
    {
-    "id": "onstage",
-    "kind": "about",
-    "mentions": 1
-   },
-   {
     "id": "archive",
     "kind": "about",
     "mentions": 1
@@ -1796,17 +1791,22 @@
     "mentions": 1
    },
    {
+    "id": "onstage",
+    "kind": "about",
+    "mentions": 1
+   },
+   {
     "id": "vanishing-web",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "performing-arts",
+    "id": "venue",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "venue",
+    "id": "performing-arts",
     "kind": "about",
     "mentions": 0
    }
@@ -1859,22 +1859,22 @@
     "mentions": 8
    },
    {
-    "id": "narrative-identity",
-    "kind": "about",
-    "mentions": 3
-   },
-   {
     "id": "self-improvement",
     "kind": "about",
     "mentions": 3
    },
    {
-    "id": "wu-wei",
+    "id": "narrative-identity",
+    "kind": "about",
+    "mentions": 3
+   },
+   {
+    "id": "algorithm",
     "kind": "about",
     "mentions": 2
    },
    {
-    "id": "algorithm",
+    "id": "wu-wei",
     "kind": "about",
     "mentions": 2
    },
@@ -1884,12 +1884,12 @@
     "mentions": 1
    },
    {
-    "id": "everyday-life",
+    "id": "action",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "action",
+    "id": "everyday-life",
     "kind": "about",
     "mentions": 0
    },
@@ -1977,12 +1977,12 @@
     "mentions": 12
    },
    {
-    "id": "artists-income",
+    "id": "art-market",
     "kind": "about",
     "mentions": 7
    },
    {
-    "id": "art-market",
+    "id": "artists-income",
     "kind": "about",
     "mentions": 7
    },
@@ -1997,12 +1997,12 @@
     "mentions": 4
    },
    {
-    "id": "arts-market",
+    "id": "ticket-sales",
     "kind": "about",
     "mentions": 3
    },
    {
-    "id": "ticket-sales",
+    "id": "arts-market",
     "kind": "about",
     "mentions": 3
    },
@@ -2027,12 +2027,12 @@
     "mentions": 10
    },
    {
-    "id": "kams",
+    "id": "kcti",
     "kind": "mention",
     "mentions": 8
    },
    {
-    "id": "kcti",
+    "id": "kams",
     "kind": "mention",
     "mentions": 8
    },
@@ -2047,19 +2047,14 @@
     "mentions": 5
    },
    {
-    "id": "covid-19",
-    "kind": "mention",
-    "mentions": 4
-   },
-   {
     "id": "venue-rental",
     "kind": "mention",
     "mentions": 4
    },
    {
-    "id": "kofic",
+    "id": "covid-19",
     "kind": "mention",
-    "mentions": 3
+    "mentions": 4
    },
    {
     "id": "daejeon",
@@ -2068,6 +2063,11 @@
    },
    {
     "id": "daegu",
+    "kind": "mention",
+    "mentions": 3
+   },
+   {
+    "id": "kofic",
     "kind": "mention",
     "mentions": 3
    },
@@ -2125,12 +2125,12 @@
     "mentions": 3
    },
    {
-    "id": "free-admission",
+    "id": "ticket-prices",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "ticket-prices",
+    "id": "free-admission",
     "kind": "about",
     "mentions": 0
    },
@@ -2188,22 +2188,17 @@
     "mentions": 1
    },
    {
-    "id": "aesthetics",
-    "kind": "about",
-    "mentions": 1
-   },
-   {
     "id": "generative-ai",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "style",
+    "id": "aesthetics",
     "kind": "about",
-    "mentions": 0
+    "mentions": 1
    },
    {
-    "id": "creative-grammar",
+    "id": "style",
     "kind": "about",
     "mentions": 0
    },
@@ -2214,6 +2209,11 @@
    },
    {
     "id": "originality",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "creative-grammar",
     "kind": "about",
     "mentions": 0
    },
@@ -2251,7 +2251,7 @@
     "mentions": 4
    },
    {
-    "id": "gilles-deleuze",
+    "id": "authority",
     "kind": "about",
     "mentions": 2
    },
@@ -2261,7 +2261,7 @@
     "mentions": 2
    },
    {
-    "id": "authority",
+    "id": "gilles-deleuze",
     "kind": "about",
     "mentions": 2
    },
@@ -2271,12 +2271,12 @@
     "mentions": 0
    },
    {
-    "id": "artwork",
+    "id": "thought-experiment",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "thought-experiment",
+    "id": "artwork",
     "kind": "about",
     "mentions": 0
    },
@@ -2339,12 +2339,12 @@
     "mentions": 2
    },
    {
-    "id": "fairness",
+    "id": "attribution",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "attribution",
+    "id": "fairness",
     "kind": "about",
     "mentions": 0
    },
@@ -2402,12 +2402,12 @@
     "mentions": 2
    },
    {
-    "id": "meritocracy",
+    "id": "autonomy",
     "kind": "mention",
     "mentions": 11
    },
    {
-    "id": "autonomy",
+    "id": "meritocracy",
     "kind": "mention",
     "mentions": 11
    },
@@ -2422,12 +2422,12 @@
     "mentions": 6
    },
    {
-    "id": "anthony-giddens",
+    "id": "byung-chul-han",
     "kind": "mention",
     "mentions": 5
    },
    {
-    "id": "byung-chul-han",
+    "id": "anthony-giddens",
     "kind": "mention",
     "mentions": 5
    },
@@ -2437,12 +2437,12 @@
     "mentions": 4
    },
    {
-    "id": "god-saeng",
+    "id": "choice-overload",
     "kind": "mention",
     "mentions": 3
    },
    {
-    "id": "choice-overload",
+    "id": "god-saeng",
     "kind": "mention",
     "mentions": 3
    }
@@ -2500,12 +2500,12 @@
     "mentions": 4
    },
    {
-    "id": "consumption",
+    "id": "display",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "display",
+    "id": "consumption",
     "kind": "about",
     "mentions": 0
    },
@@ -2568,7 +2568,7 @@
     "mentions": 2
    },
    {
-    "id": "letters",
+    "id": "translation-reception",
     "kind": "about",
     "mentions": 0
    },
@@ -2578,7 +2578,7 @@
     "mentions": 0
    },
    {
-    "id": "translation-reception",
+    "id": "letters",
     "kind": "about",
     "mentions": 0
    },
@@ -2621,12 +2621,12 @@
     "mentions": 30
    },
    {
-    "id": "bass-guitar",
+    "id": "knats",
     "kind": "about",
     "mentions": 19
    },
    {
-    "id": "knats",
+    "id": "bass-guitar",
     "kind": "about",
     "mentions": 19
    },
@@ -2734,12 +2734,12 @@
     "mentions": 7
    },
    {
-    "id": "bass-guitar",
+    "id": "new-york",
     "kind": "mention",
     "mentions": 5
    },
    {
-    "id": "new-york",
+    "id": "bass-guitar",
     "kind": "mention",
     "mentions": 5
    },
@@ -2749,7 +2749,7 @@
     "mentions": 3
    },
    {
-    "id": "incheon",
+    "id": "tokyo",
     "kind": "mention",
     "mentions": 3
    },
@@ -2759,7 +2759,7 @@
     "mentions": 3
    },
    {
-    "id": "tokyo",
+    "id": "incheon",
     "kind": "mention",
     "mentions": 3
    }
@@ -2817,12 +2817,12 @@
     "mentions": 5
    },
    {
-    "id": "ai-slop",
+    "id": "recommendation-feed",
     "kind": "about",
     "mentions": 4
    },
    {
-    "id": "recommendation-feed",
+    "id": "ai-slop",
     "kind": "about",
     "mentions": 4
    },
@@ -2872,12 +2872,12 @@
     "mentions": 3
    },
    {
-    "id": "mcst",
+    "id": "kocca",
     "kind": "cited",
     "mentions": 1
    },
    {
-    "id": "kocca",
+    "id": "mcst",
     "kind": "cited",
     "mentions": 1
    }
@@ -2900,12 +2900,12 @@
   "words": 5783,
   "concepts": [
    {
-    "id": "weverse",
+    "id": "threads",
     "kind": "about",
     "mentions": 20
    },
    {
-    "id": "threads",
+    "id": "weverse",
     "kind": "about",
     "mentions": 20
    },
@@ -2930,12 +2930,12 @@
     "mentions": 2
    },
    {
-    "id": "online-community",
+    "id": "platform-migration",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "platform-migration",
+    "id": "online-community",
     "kind": "about",
     "mentions": 1
    },
@@ -3033,12 +3033,12 @@
     "mentions": 2
    },
    {
-    "id": "vanishing-web",
+    "id": "digital-preservation",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "digital-preservation",
+    "id": "vanishing-web",
     "kind": "about",
     "mentions": 0
    },
@@ -3106,12 +3106,12 @@
     "mentions": 0
    },
    {
-    "id": "korean-music-awards",
+    "id": "performing-arts",
     "kind": "mention",
     "mentions": 8
    },
    {
-    "id": "performing-arts",
+    "id": "korean-music-awards",
     "kind": "mention",
     "mentions": 8
    },
@@ -3131,12 +3131,12 @@
     "mentions": 3
    },
    {
-    "id": "covid-19",
+    "id": "kuchu-camp",
     "kind": "cited",
     "mentions": 2
    },
    {
-    "id": "kuchu-camp",
+    "id": "covid-19",
     "kind": "cited",
     "mentions": 2
    },
@@ -3224,12 +3224,12 @@
     "mentions": 1
    },
    {
-    "id": "live-performance",
+    "id": "distribution",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "distribution",
+    "id": "live-performance",
     "kind": "about",
     "mentions": 0
    },
@@ -3254,14 +3254,19 @@
     "mentions": 7
    },
    {
+    "id": "artificial-intelligence",
+    "kind": "mention",
+    "mentions": 6
+   },
+   {
     "id": "naver",
     "kind": "mention",
     "mentions": 6
    },
    {
-    "id": "artificial-intelligence",
+    "id": "melon",
     "kind": "mention",
-    "mentions": 6
+    "mentions": 5
    },
    {
     "id": "taste",
@@ -3274,9 +3279,14 @@
     "mentions": 5
    },
    {
-    "id": "melon",
+    "id": "kocca",
     "kind": "mention",
-    "mentions": 5
+    "mentions": 4
+   },
+   {
+    "id": "short-form-video",
+    "kind": "mention",
+    "mentions": 4
    },
    {
     "id": "kopis",
@@ -3289,22 +3299,7 @@
     "mentions": 4
    },
    {
-    "id": "kocca",
-    "kind": "mention",
-    "mentions": 4
-   },
-   {
-    "id": "short-form-video",
-    "kind": "mention",
-    "mentions": 4
-   },
-   {
-    "id": "korean-indie",
-    "kind": "mention",
-    "mentions": 3
-   },
-   {
-    "id": "covid-19",
+    "id": "busan",
     "kind": "mention",
     "mentions": 3
    },
@@ -3314,12 +3309,17 @@
     "mentions": 3
    },
    {
-    "id": "busan",
+    "id": "covid-19",
     "kind": "mention",
     "mentions": 3
    },
    {
     "id": "user-centric",
+    "kind": "mention",
+    "mentions": 3
+   },
+   {
+    "id": "korean-indie",
     "kind": "mention",
     "mentions": 3
    }
@@ -3395,12 +3395,12 @@
     "mentions": 1
    },
    {
-    "id": "dataism",
+    "id": "artificial-intelligence",
     "kind": "about",
     "mentions": 1
    },
    {
-    "id": "artificial-intelligence",
+    "id": "dataism",
     "kind": "about",
     "mentions": 1
    },
@@ -3478,32 +3478,7 @@
     "mentions": 1
    },
    {
-    "id": "generation",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
-    "id": "affect",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
-    "id": "preservation",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
     "id": "attention",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
-    "id": "reproduction",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
-    "id": "aura",
     "kind": "about",
     "mentions": 0
    },
@@ -3513,7 +3488,7 @@
     "mentions": 0
    },
    {
-    "id": "object",
+    "id": "affect",
     "kind": "about",
     "mentions": 0
    },
@@ -3523,7 +3498,32 @@
     "mentions": 0
    },
    {
+    "id": "preservation",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "object",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "aura",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
     "id": "memory",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "generation",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "reproduction",
     "kind": "about",
     "mentions": 0
    },
@@ -3626,12 +3626,12 @@
     "mentions": 4
    },
    {
-    "id": "axial-age",
+    "id": "cultural-attractor",
     "kind": "about",
     "mentions": 2
    },
    {
-    "id": "cultural-attractor",
+    "id": "axial-age",
     "kind": "about",
     "mentions": 2
    },
@@ -3694,12 +3694,12 @@
     "mentions": 5
    },
    {
-    "id": "aesthetics",
+    "id": "generative-ai",
     "kind": "about",
     "mentions": 4
    },
    {
-    "id": "generative-ai",
+    "id": "aesthetics",
     "kind": "about",
     "mentions": 4
    },
@@ -3719,12 +3719,12 @@
     "mentions": 0
    },
    {
-    "id": "emerging-creators",
+    "id": "technique",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "technique",
+    "id": "emerging-creators",
     "kind": "about",
     "mentions": 0
    }
@@ -3772,12 +3772,12 @@
     "mentions": 3
    },
    {
-    "id": "thought-experiment",
+    "id": "subculture",
     "kind": "about",
     "mentions": 0
    },
    {
-    "id": "subculture",
+    "id": "thought-experiment",
     "kind": "about",
     "mentions": 0
    },
@@ -4001,6 +4001,11 @@
     "mentions": 6
    },
    {
+    "id": "pierre-bourdieu",
+    "kind": "mention",
+    "mentions": 4
+   },
+   {
     "id": "algorithm",
     "kind": "mention",
     "mentions": 4
@@ -4011,17 +4016,12 @@
     "mentions": 4
    },
    {
-    "id": "pierre-bourdieu",
-    "kind": "mention",
-    "mentions": 4
-   },
-   {
-    "id": "leon-festinger",
+    "id": "matthew-salganik",
     "kind": "mention",
     "mentions": 3
    },
    {
-    "id": "matthew-salganik",
+    "id": "leon-festinger",
     "kind": "mention",
     "mentions": 3
    },
@@ -4059,14 +4059,19 @@
     "mentions": 70
    },
    {
+    "id": "barnum-effect",
+    "kind": "about",
+    "mentions": 3
+   },
+   {
     "id": "personality-type",
     "kind": "about",
     "mentions": 3
    },
    {
-    "id": "barnum-effect",
+    "id": "social-categorization",
     "kind": "about",
-    "mentions": 3
+    "mentions": 0
    },
    {
     "id": "saju",
@@ -4075,11 +4080,6 @@
    },
    {
     "id": "hiring",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
-    "id": "social-categorization",
     "kind": "about",
     "mentions": 0
    },
@@ -4094,17 +4094,17 @@
     "mentions": 6
    },
    {
+    "id": "authority",
+    "kind": "mention",
+    "mentions": 3
+   },
+   {
     "id": "covid-19",
     "kind": "mention",
     "mentions": 3
    },
    {
     "id": "embrain",
-    "kind": "mention",
-    "mentions": 3
-   },
-   {
-    "id": "authority",
     "kind": "mention",
     "mentions": 3
    }
@@ -4233,12 +4233,12 @@
     "mentions": 17
    },
    {
-    "id": "internet-novel",
+    "id": "shunji-iwai",
     "kind": "about",
     "mentions": 4
    },
    {
-    "id": "shunji-iwai",
+    "id": "internet-novel",
     "kind": "about",
     "mentions": 4
    },
@@ -4379,17 +4379,17 @@
     "mentions": 3
    },
    {
-    "id": "transparency",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
     "id": "detection",
     "kind": "about",
     "mentions": 0
    },
    {
     "id": "ai-music-label",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "transparency",
     "kind": "about",
     "mentions": 0
    },
@@ -4414,12 +4414,12 @@
     "mentions": 3
    },
    {
-    "id": "flow",
+    "id": "apple",
     "kind": "mention",
     "mentions": 3
    },
    {
-    "id": "apple",
+    "id": "flow",
     "kind": "mention",
     "mentions": 3
    }
@@ -4452,12 +4452,12 @@
     "mentions": 3
    },
    {
-    "id": "small-web",
+    "id": "bitmap-font",
     "kind": "about",
     "mentions": 2
    },
    {
-    "id": "bitmap-font",
+    "id": "small-web",
     "kind": "about",
     "mentions": 2
    },
@@ -4563,17 +4563,17 @@
     "mentions": 45
    },
    {
-    "id": "nonsense",
-    "kind": "about",
-    "mentions": 0
-   },
-   {
     "id": "preference",
     "kind": "about",
     "mentions": 0
    },
    {
     "id": "choice-overload",
+    "kind": "about",
+    "mentions": 0
+   },
+   {
+    "id": "nonsense",
     "kind": "about",
     "mentions": 0
    },
