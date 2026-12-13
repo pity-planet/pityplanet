@@ -409,20 +409,20 @@ AI가 움직임을 만들어 영상으로 보여 줄 수는 있어도, 그 시�
 8. Aichi Triennale 2025, 「Kwon Byungjun」. 권병준의 사운드 설치와 공간음향 작업.
 9. Holly Herndon and Mat Dryhurst, 「Holly+」, 2021. 목소리 모델의 공동 관리에 관한 작가 설명.
 10. The Guardian, 「Alpha Maid: Is This a Queue review」, 2025. 영국 실험음악의 최근 사례.
-11. The Japan Times, 「Akutagawa Prize winner Rie Kudan says about 5% of her novel quotes ChatGPT」, 2024년 1월 19일 보도. 구단 리에의 수상 기자회견 발언.
+11. The Japan Times, 「Akutagawa Prize winner Rie Kudan says about 5% of her novel quotes ChatGPT」, 2024.1.19 보도. 구단 리에의 수상 기자회견 발언.
 12. The Guardian, 「The best new novelists for 2025」. 영국·아일랜드 신진 소설가와 데뷔작.
 13. The Guardian, 「Lucy Steeds wins Waterstones debut fiction prize for The Artist」, 2025. 루시 스티즈의 데뷔작과 수상 정보.
 14. Hans-Thies Lehmann, 『Postdramatisches Theater』, Frankfurt: Verlag der Autoren, 1999. 대사와 줄거리보다 몸과 시간, 이미지가 앞서는 무대를 논한 저작.
 15. Praemium Imperiale, 「Pina Bausch」 수상자 소개 및 탄츠테아터 관련 해설. 바우슈의 작업 관점.
 16. Holland Festival, 「Gisèle Vienne」 작가 소개. 비엔의 학력과 작업.
-17. Tokyo Art Beat, 「Instructing Audiences: A Theater Text Like a Pill」, 2010년 2월 20일. 오카다 도시키 인터뷰.
+17. Tokyo Art Beat, 「Instructing Audiences: A Theater Text Like a Pill」, 2010.2.20. 오카다 도시키 인터뷰.
 18. La Biennale di Venezia, 「Geumhyung Jeong」, 제59회 국제미술전, 2022. 《Toy Prototype》 설명.
 19. Walker Art Center, 「Program Notes for Jaha Koo: Cuckoo」. 《쿠쿠》의 구성과 배경.
 20. Studio Wayne McGregor, 「Living Archive: An AI Performance Experiment」, 2019. 도구와 공연 설명.
 21. Michel Chion, 『L'Audio-vision: Son et image au cinéma』, Paris: Nathan, 1990. 영화에서 소리와 이미지가 서로의 의미를 바꾸는 방식을 논한 저작.
 22. Sergei Eisenstein, 『Film Form: Essays in Film Theory』, ed. Jay Leyda, New York: Harcourt, 1949. 몽타주 이론의 영어판 논문 모음.
 23. Richard Raskin, 「The Art of Film Editing」, P.O.V. 6, Aarhus University. 고다르의 불연속 편집 동기를 둘러싼 가설들.
-24. Anime News Network, 「Satoshi Kon」 인터뷰, 2008년 8월 21일. 곤의 영화 작업 방식에 관한 발언.
+24. Anime News Network, 「Satoshi Kon」 인터뷰, 2008.8.21. 곤의 영화 작업 방식에 관한 발언.
 25. Akiyuki Shinbo & Naoyuki Tatsuwa, 「Interview on Soredemo Machi wa Mawatteiru」, 원 인터뷰 Akiyuki Shinbo × SHAFT Chronicle, 2019 재수록. 신보 아키유키의 컷 구성과 연출 방식에 관한 인터뷰.
 26. MUBI Notebook, 「An Interview with Hong Sang-soo」. 홍상수의 작업 방식에 관한 발언.
 27. Festival de Cannes, 「Park Chan-wook」. 박찬욱 감독의 영화적 특징과 작품 이력.
