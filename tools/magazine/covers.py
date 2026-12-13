@@ -96,6 +96,7 @@ for _k, _v in (x.split(':') for x in os.environ.get('WW_COVER_ART', '').split(',
         ARTS[_k] = (lambda f: (lambda iss: f()))(dict(coverart.VARIANTS[_k])[_v])
 A3 = float(os.environ.get('WW_ART03', '1.6'))
 MODE = {'01': 'paper', '02': 'flood', '03': 'paper'}
+H1 = {'03': 12.6}  # headline size in mm; long names get a smaller size
 
 
 def cover(iss):
@@ -107,7 +108,7 @@ def cover(iss):
     for a in iss['arts']:
         c = B.art_title(a, 'ko').strip()  # cover lines are the real article titles
         if c and not B.is_draft(a['fm']): lines.append((a.get('num', ''), c, a['fm'].get('category_ko', '')))
-    pick = lines[:6]
+    pick = lines  # every published article, full current title
     tags = []
     for a in iss['arts']:
         for x in (a['fm'].get('tags', '') or '').split('/'):
@@ -116,6 +117,8 @@ def cover(iss):
     tg = ' <i>/</i> '.join(esc(x) for x in tags[:60])
     flood = MODE[num] == 'flood'
     bg, fg, acc = (ink, BLACK, PAPER) if flood else (PAPER, BLACK, ink)
+    n = len(pick)
+    ncol, fs = (2, 3.0) if n <= 8 else (3, 2.5) if n <= 14 else (3, 2.2)
     cl = ''.join(f'<li><b>{esc(str(n))}</b> {esc(c)}</li>' for n, c, _ in pick)
     return f'''<!doctype html><meta charset="utf-8"><style>
 @font-face{{font-family:Px;src:url({FS}/Galmuri11.ttf)}}@font-face{{font-family:Px;font-weight:700;src:url({FS}/Galmuri11-Bold.ttf)}}
@@ -128,12 +131,13 @@ html,body{{margin:0}}
 .mh{{position:absolute;left:11mm;right:11mm;top:43mm;display:flex;justify-content:space-between;font:700 3.1mm/1 Px;letter-spacing:.12em;border-top:.5mm solid {fg};padding-top:2.2mm}}
 .tg{{position:absolute;left:11mm;width:112mm;top:52mm;font:400 2.15mm/3.2mm Px;text-align:justify;overflow:hidden;max-height:22.4mm}} .tg i{{font-style:normal;color:{acc}}}
 .no{{position:absolute;right:5mm;top:60mm;font:700 72mm/.8 Px;letter-spacing:-.04em;color:{acc};transform:rotate(-7deg);transform-origin:80% 90%}}
-.ti{{position:absolute;left:11mm;right:11mm;bottom:58mm;}}
-.ti h1{{margin:0;font:700 21mm/1.02 Px;letter-spacing:-.03em;word-break:keep-all}}
+.bt{{position:absolute;left:11mm;right:11mm;bottom:13mm}}
+.ti{{margin:0 0 6mm}}
+.ti h1{{margin:0;font:700 {H1.get(num, 21)}mm/1.02 Px;letter-spacing:-.03em;word-break:keep-all}}
 .ti h2{{margin:3mm 0 0;font:700 6.2mm/1.2 Px;color:{acc}}}
 .art{{position:absolute;left:11mm;right:88mm;top:80mm;}}
-ul{{position:absolute;left:11mm;right:11mm;bottom:13mm;margin:0;padding:3mm 0 0;list-style:none;border-top:.5mm solid {fg};columns:2;column-gap:8mm;font:400 3mm/1.45 Px}}
-ul li{{break-inside:avoid;margin-bottom:1.2mm}} ul b{{color:{acc};margin-right:1.4mm}}
+ul{{margin:0;padding:3mm 0 0;list-style:none;border-top:.5mm solid {fg};columns:{ncol};column-gap:6mm;font:400 {fs}mm/1.4 Px}}
+ul li{{break-inside:avoid;margin-bottom:{fs * .45:.2f}mm}} ul b{{color:{acc};margin-right:1.2mm}}
 .ft{{position:absolute;left:11mm;right:11mm;bottom:7mm;display:flex;justify-content:space-between;font:700 2.4mm/1 Px;letter-spacing:.12em}}
 pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i{{font-style:normal}} pre .hi,pre .cur{{color:{acc}}}
 .spec{{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm 4mm}}
@@ -148,8 +152,8 @@ pre{{margin:0;font-family:PxM,monospace;white-space:pre;letter-spacing:0}} pre i
 <div class="tg" lang="und">{tg}</div>
 <div class="no">{num}</div>
 <div class="art"{' style="right:11mm"' if num == '03' and A3 != 1 else ''}>{ARTS[num](iss)}</div>
-<div class="ti"><h1>{esc(t.strip())}</h1><h2>{esc(sub.strip())}</h2></div>
-<ul>{cl}</ul>
+<div class="bt"><div class="ti"><h1>{esc(t.strip())}</h1><h2>{esc(sub.strip())}</h2></div>
+<ul>{cl}</ul></div>
 <div class="ft"><span>{num}호 {esc(fm.get('date_full_ko', ''))}</span><span>웹에서 흔들리는 것들</span></div>
 </div>'''
 

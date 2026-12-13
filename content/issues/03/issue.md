@@ -1,8 +1,8 @@
 ---
 title_en: Issue 03
 title_ko: 3호
-name_ko: 장례식; 전략적 시대유감
-name_en: Funeral; Strategic Regret for the Times
+name_ko: 우리가 사랑한 도시의 장례식; 전략적 시대유감
+name_en: The Funeral of the City We Loved; Strategic Regret for the Times
 theme_en: Names and Institutions
 theme_ko: 이름과 제도
 date: 2027.01
@@ -13,8 +13,8 @@ ink: #C8102E
 cover_text: light
 lede_en: In July 2026 the name Gwangju Metropolitan City disappeared from the law. Issue 03 asks how the work done under that name can continue and be recorded, through the culture budget, statutory culture plans, and the roles of young people and arts institutions. It also reads how one British jazz album wrote down a city.
 lede_ko: 2026년 7월 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 없어진 뒤에도 그 이름으로 해 온 일을 어떻게 이어 가고 기록할지를 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관의 역할에서 따져 본다. 영국 재즈 앨범 한 장이 한 도시를 적은 방식도 함께 읽는다.
-desc_en: Issue 03, Funeral. How does the work done under a vanished name go on?
-desc_ko: 3호 「장례식」. 광주광역시라는 이름이 없어진 뒤 그 이름으로 해 온 일을 어떻게 이을지 묻는다.
+desc_en: Issue 03, The Funeral of the City We Loved. How does the work done under a vanished name go on?
+desc_ko: 3호 「우리가 사랑한 도시의 장례식」. 광주광역시라는 이름이 없어진 뒤 그 이름으로 해 온 일을 어떻게 이을지 묻는다.
 line_철학: 감정과 원형 같은 오래된 개념을 오늘의 자료로 다시 읽는다.
 line_문화: 공연과 음악, 창작이 어떻게 만들어지고 퍼지는지.
 line_인터넷문화: 웹에서 퍼졌다가 사라지는 것들.
