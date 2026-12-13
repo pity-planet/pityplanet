@@ -421,63 +421,63 @@ LoveFrom은 OpenAI와 별개로 하드웨어 디자인을 제공하고 제작은
 
 ## 참고문헌
 
-1. CNBC. 「Liquid Glass design executive Alan Dye is leaving Apple」. 2025년 12월 3일. https://www.cnbc.com/2025/12/03/liquid-glass-alan-dye-leaving-apple.html
-2. OpenAI. 「Sam & Jony」. 2025년 5월 21일(2025년 7월 9일 갱신). https://openai.com/sam-and-jony/
-3. 9to5Mac. 「Jony Ive's AI hardware is delayed to 2027 and won't be called io」. 2026년 2월 10일(와이어드 보도 인용). https://9to5mac.com/2026/02/10/jony-ives-ai-hardware-is-delayed-to-2027-and-wont-be-called-io/
-4. 위키백과. 「Apple Industrial Design Group」. https://en.wikipedia.org/wiki/Apple_Industrial_Design_Group (2026년 12월 12일 열람)
-5. 위키백과. 「Hartmut Esslinger」. https://en.wikipedia.org/wiki/Hartmut_Esslinger (2026년 12월 12일 열람)
-6. 위키백과. 「Snow White design language」. 이 항목이 근거로 든 Esslinger, Hartmut, 「Keep It Simple」(2013), Kahney, Leander, 『Inside Steve's Brain』(2008), Kunkel, Paul, 『AppleDesign』(1997)을 함께 참고. https://en.wikipedia.org/wiki/Snow_White_design_language (2026년 12월 12일 열람)
-7. 위키백과. 「Dieter Rams」. 이 항목이 근거로 든 Zuber, 『Die Zeit』 2010년 10월 22일자, Lovell·Klemp·Ive, 『Dieter Rams: As Little Design as Possible』(Phaidon, 2011), 영화 〈Objectified〉(2009)를 함께 참고. https://en.wikipedia.org/wiki/Dieter_Rams (2026년 12월 12일 열람)
-8. 위키백과. 「Jony Ive」. 이 항목이 근거로 든 Kahney, Leander, 『Jony Ive: The Genius Behind Apple's Greatest Products』(2013)와 Isaacson, Walter, 『Steve Jobs』(2011)를 함께 참고. https://en.wikipedia.org/wiki/Jony_Ive (2026년 12월 12일 열람)
-9. Apple. 「Apple Unveils iMac」(보도자료), 1998년 5월 6일. MacTech 게재본. https://www.mactech.com/1998/05/06/md1-apples-imac/
-10. 위키백과. 「iMac G3」. 이 항목이 근거로 든 Kahney(2013), Isaacson(2011), Gore·Epler, 「The iMac cometh」, 『Macworld』 1998년 7월호를 함께 참고. https://en.wikipedia.org/wiki/IMac_G3 (2026년 12월 12일 열람)
-11. 위키백과. 「MacBook Pro (Intel-based)」. https://en.wikipedia.org/wiki/MacBook_Pro_(Intel-based) (2026년 12월 12일 열람)
-12. 위키백과. 「Apple Inc. design motifs」. https://en.wikipedia.org/wiki/Apple_Inc._design_motifs (2026년 12월 12일 열람)
-13. 위키백과. 「iBook」. https://en.wikipedia.org/wiki/IBook (2026년 12월 12일 열람)
-14. Apple. 「Apple Introduces Revolutionary Power Mac G4 Cube」(보도자료), 2000년 7월 19일. https://www.apple.com/newsroom/2000/07/19Apple-Introduces-Revolutionary/
-15. 위키백과. 「Power Mac G4 Cube」. https://en.wikipedia.org/wiki/Power_Mac_G4_Cube (2026년 12월 12일 열람)
-16. 위키백과. 「Mac Pro」. https://en.wikipedia.org/wiki/Mac_Pro (2026년 12월 12일 열람)
-17. Apple. 「Apple Presents iPod」(보도자료), 2001년 10월 23일. https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/
-18. Apple. 「Apple Reinvents the Phone with iPhone」(보도자료), 2007년 1월 9일. https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/
-19. Apple. 「New MacBook Family Redefines Notebook Design」(보도자료), 2008년 10월 14일. https://www.apple.com/newsroom/2008/10/14New-MacBook-Family-Redefines-Notebook-Design/
-20. Apple. 「Apple Launches iPad」(보도자료), 2010년 1월 27일. https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/
-21. Apple. 「Apple Presents iPhone 4」(보도자료), 2010년 6월 7일. https://www.apple.com/newsroom/2010/06/07Apple-Presents-iPhone-4/
-22. 위키백과. 「iPod」. https://en.wikipedia.org/wiki/IPod (2026년 12월 12일 열람)
-23. Apple. 「Apple Unveils One-Inch Thick Titanium PowerBook G4」(보도자료), 2001년 1월 9일. https://www.apple.com/newsroom/2001/01/09Apple-Unveils-One-Inch-Thick-Titanium-PowerBook-G4/
-24. 위키백과. 「PowerBook G4」. https://en.wikipedia.org/wiki/PowerBook_G4 (2026년 12월 12일 열람)
-25. Apple. 「Apple Introduces MacBook Air, The World's Thinnest Notebook」(보도자료), 2008년 1월 15일. https://www.apple.com/newsroom/2008/01/15Apple-Introduces-MacBook-Air-The-Worlds-Thinnest-Notebook/
-26. 위키백과. 「MacBook Air」. https://en.wikipedia.org/wiki/MacBook_Air (2026년 12월 12일 열람)
-27. 위키백과. 「iMac」. https://en.wikipedia.org/wiki/IMac (2026년 12월 12일 열람)
-28. MacRumors. 「Apple Announces Redesigned iMac With M1 Chip and Seven Color Options」. 2021년 4월 20일. https://www.macrumors.com/2021/04/20/apple-announces-redesigned-imac/
-29. 위키백과. 「iPhone 4」. https://en.wikipedia.org/wiki/IPhone_4 (2026년 12월 12일 열람)
-30. 위키백과. 「iPhone 6」. https://en.wikipedia.org/wiki/IPhone_6 (2026년 12월 12일 열람)
-31. Apple. 「Apple Announces iPhone 6 & iPhone 6 Plus」(보도자료), 2014년 9월 9일. https://www.apple.com/newsroom/2014/09/09Apple-Announces-iPhone-6-iPhone-6-Plus-The-Biggest-Advancements-in-iPhone-History/
-32. Apple. 「Apple Introduces iPhone 5c—The Most Colorful iPhone Yet」(보도자료), 2013년 9월 10일. https://www.apple.com/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/ (소재·색·출시일). 무게와 판매 결과는 위키백과. 「iPhone 5C」. https://en.wikipedia.org/wiki/IPhone_5C (2026년 12월 12일 열람)
-33. 위키백과. 「iOS 7」. https://en.wikipedia.org/wiki/IOS_7 (2026년 12월 12일 열람)
-34. Apple. 「Apple Unveils Apple Watch—Apple's Most Personal Device Ever」(보도자료), 2014년 9월 9일. https://www.apple.com/newsroom/2014/09/09Apple-Unveils-Apple-Watch-Apples-Most-Personal-Device-Ever/ ; 위키백과. 「Apple Watch」. https://en.wikipedia.org/wiki/Apple_Watch (2026년 12월 12일 열람)
-35. 위키백과. 「Apple Park」. https://en.wikipedia.org/wiki/Apple_Park (2026년 12월 12일 열람)
-36. 위키백과. 「MacBook (12-inch)」. https://en.wikipedia.org/wiki/MacBook_(12-inch) (2026년 12월 12일 열람)
-37. Apple. 「Apple Introduces 16-inch MacBook Pro」(보도자료), 2019년 11월 13일. https://www.apple.com/newsroom/2019/11/apple-introduces-16-inch-macbook-pro-the-worlds-best-pro-notebook/
-38. Apple. 「Apple Introduces iPhone 7 & iPhone 7 Plus」(보도자료), 2016년 9월 7일. https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/
-39. 위키백과. 「AirPods」. https://en.wikipedia.org/wiki/AirPods (2026년 12월 12일 열람)
-40. Apple. 「The future is here: iPhone X」(보도자료), 2017년 9월 12일. https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/ (스테인리스 스틸·유리·IP67·5.8인치 OLED·페이스 ID·999달러·11월 3일 판매). 그 밖의 서술은 위키백과. 「iPhone X」. https://en.wikipedia.org/wiki/IPhone_X (2026년 12월 12일 열람)
-41. 위키백과. 「Apple Store」. https://en.wikipedia.org/wiki/Apple_Store (2026년 12월 12일 열람)
-42. Apple. 「Introducing Apple Card, a new kind of credit card created by Apple」(보도자료), 2019년 3월 25일. https://www.apple.com/newsroom/2019/03/introducing-apple-card-a-new-kind-of-credit-card-created-by-apple/ (티타늄 카드·번호 미표기·골드만삭스·마스터카드). 그 밖의 서술은 위키백과. 「Apple Card」. https://en.wikipedia.org/wiki/Apple_Card (2026년 12월 12일 열람)
-43. 미국 연방대법원. Samsung Electronics Co. v. Apple Inc., No. 15-777 (2016년 12월 6일). https://www.supremecourt.gov/opinions/16pdf/15-777_7lho.pdf
+1. CNBC. 「Liquid Glass design executive Alan Dye is leaving Apple」. 2025.12.3. https://www.cnbc.com/2025/12/03/liquid-glass-alan-dye-leaving-apple.html
+2. OpenAI. 「Sam & Jony」. 2025.5.21(2025.7.9 갱신). https://openai.com/sam-and-jony/
+3. 9to5Mac. 「Jony Ive's AI hardware is delayed to 2027 and won't be called io」. 2026.2.10(와이어드 보도 인용). https://9to5mac.com/2026/02/10/jony-ives-ai-hardware-is-delayed-to-2027-and-wont-be-called-io/
+4. 위키백과. 「Apple Industrial Design Group」. https://en.wikipedia.org/wiki/Apple_Industrial_Design_Group (2026.12.12 열람)
+5. 위키백과. 「Hartmut Esslinger」. https://en.wikipedia.org/wiki/Hartmut_Esslinger (2026.12.12 열람)
+6. 위키백과. 「Snow White design language」. 이 항목이 근거로 든 Esslinger, Hartmut, 「Keep It Simple」(2013), Kahney, Leander, 『Inside Steve's Brain』(2008), Kunkel, Paul, 『AppleDesign』(1997)을 함께 참고. https://en.wikipedia.org/wiki/Snow_White_design_language (2026.12.12 열람)
+7. 위키백과. 「Dieter Rams」. 이 항목이 근거로 든 Zuber, 『Die Zeit』 2010.10.22자, Lovell·Klemp·Ive, 『Dieter Rams: As Little Design as Possible』(Phaidon, 2011), 영화 〈Objectified〉(2009)를 함께 참고. https://en.wikipedia.org/wiki/Dieter_Rams (2026.12.12 열람)
+8. 위키백과. 「Jony Ive」. 이 항목이 근거로 든 Kahney, Leander, 『Jony Ive: The Genius Behind Apple's Greatest Products』(2013)와 Isaacson, Walter, 『Steve Jobs』(2011)를 함께 참고. https://en.wikipedia.org/wiki/Jony_Ive (2026.12.12 열람)
+9. Apple. 「Apple Unveils iMac」(보도자료), 1998.5.6. MacTech 게재본. https://www.mactech.com/1998/05/06/md1-apples-imac/
+10. 위키백과. 「iMac G3」. 이 항목이 근거로 든 Kahney(2013), Isaacson(2011), Gore·Epler, 「The iMac cometh」, 『Macworld』 1998년 7월호를 함께 참고. https://en.wikipedia.org/wiki/IMac_G3 (2026.12.12 열람)
+11. 위키백과. 「MacBook Pro (Intel-based)」. https://en.wikipedia.org/wiki/MacBook_Pro_(Intel-based) (2026.12.12 열람)
+12. 위키백과. 「Apple Inc. design motifs」. https://en.wikipedia.org/wiki/Apple_Inc._design_motifs (2026.12.12 열람)
+13. 위키백과. 「iBook」. https://en.wikipedia.org/wiki/IBook (2026.12.12 열람)
+14. Apple. 「Apple Introduces Revolutionary Power Mac G4 Cube」(보도자료), 2000.7.19. https://www.apple.com/newsroom/2000/07/19Apple-Introduces-Revolutionary/
+15. 위키백과. 「Power Mac G4 Cube」. https://en.wikipedia.org/wiki/Power_Mac_G4_Cube (2026.12.12 열람)
+16. 위키백과. 「Mac Pro」. https://en.wikipedia.org/wiki/Mac_Pro (2026.12.12 열람)
+17. Apple. 「Apple Presents iPod」(보도자료), 2001.10.23. https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/
+18. Apple. 「Apple Reinvents the Phone with iPhone」(보도자료), 2007.1.9. https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/
+19. Apple. 「New MacBook Family Redefines Notebook Design」(보도자료), 2008.10.14. https://www.apple.com/newsroom/2008/10/14New-MacBook-Family-Redefines-Notebook-Design/
+20. Apple. 「Apple Launches iPad」(보도자료), 2010.1.27. https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/
+21. Apple. 「Apple Presents iPhone 4」(보도자료), 2010.6.7. https://www.apple.com/newsroom/2010/06/07Apple-Presents-iPhone-4/
+22. 위키백과. 「iPod」. https://en.wikipedia.org/wiki/IPod (2026.12.12 열람)
+23. Apple. 「Apple Unveils One-Inch Thick Titanium PowerBook G4」(보도자료), 2001.1.9. https://www.apple.com/newsroom/2001/01/09Apple-Unveils-One-Inch-Thick-Titanium-PowerBook-G4/
+24. 위키백과. 「PowerBook G4」. https://en.wikipedia.org/wiki/PowerBook_G4 (2026.12.12 열람)
+25. Apple. 「Apple Introduces MacBook Air, The World's Thinnest Notebook」(보도자료), 2008.1.15. https://www.apple.com/newsroom/2008/01/15Apple-Introduces-MacBook-Air-The-Worlds-Thinnest-Notebook/
+26. 위키백과. 「MacBook Air」. https://en.wikipedia.org/wiki/MacBook_Air (2026.12.12 열람)
+27. 위키백과. 「iMac」. https://en.wikipedia.org/wiki/IMac (2026.12.12 열람)
+28. MacRumors. 「Apple Announces Redesigned iMac With M1 Chip and Seven Color Options」. 2021.4.20. https://www.macrumors.com/2021/04/20/apple-announces-redesigned-imac/
+29. 위키백과. 「iPhone 4」. https://en.wikipedia.org/wiki/IPhone_4 (2026.12.12 열람)
+30. 위키백과. 「iPhone 6」. https://en.wikipedia.org/wiki/IPhone_6 (2026.12.12 열람)
+31. Apple. 「Apple Announces iPhone 6 & iPhone 6 Plus」(보도자료), 2014.9.9. https://www.apple.com/newsroom/2014/09/09Apple-Announces-iPhone-6-iPhone-6-Plus-The-Biggest-Advancements-in-iPhone-History/
+32. Apple. 「Apple Introduces iPhone 5c—The Most Colorful iPhone Yet」(보도자료), 2013.9.10. https://www.apple.com/newsroom/2013/09/10Apple-Introduces-iPhone-5c-The-Most-Colorful-iPhone-Yet/ (소재·색·출시일). 무게와 판매 결과는 위키백과. 「iPhone 5C」. https://en.wikipedia.org/wiki/IPhone_5C (2026.12.12 열람)
+33. 위키백과. 「iOS 7」. https://en.wikipedia.org/wiki/IOS_7 (2026.12.12 열람)
+34. Apple. 「Apple Unveils Apple Watch—Apple's Most Personal Device Ever」(보도자료), 2014.9.9. https://www.apple.com/newsroom/2014/09/09Apple-Unveils-Apple-Watch-Apples-Most-Personal-Device-Ever/ ; 위키백과. 「Apple Watch」. https://en.wikipedia.org/wiki/Apple_Watch (2026.12.12 열람)
+35. 위키백과. 「Apple Park」. https://en.wikipedia.org/wiki/Apple_Park (2026.12.12 열람)
+36. 위키백과. 「MacBook (12-inch)」. https://en.wikipedia.org/wiki/MacBook_(12-inch) (2026.12.12 열람)
+37. Apple. 「Apple Introduces 16-inch MacBook Pro」(보도자료), 2019.11.13. https://www.apple.com/newsroom/2019/11/apple-introduces-16-inch-macbook-pro-the-worlds-best-pro-notebook/
+38. Apple. 「Apple Introduces iPhone 7 & iPhone 7 Plus」(보도자료), 2016.9.7. https://www.apple.com/newsroom/2016/09/apple-introduces-iphone-7-iphone-7-plus/
+39. 위키백과. 「AirPods」. https://en.wikipedia.org/wiki/AirPods (2026.12.12 열람)
+40. Apple. 「The future is here: iPhone X」(보도자료), 2017.9.12. https://www.apple.com/newsroom/2017/09/the-future-is-here-iphone-x/ (스테인리스 스틸·유리·IP67·5.8인치 OLED·페이스 ID·999달러·11월 3일 판매). 그 밖의 서술은 위키백과. 「iPhone X」. https://en.wikipedia.org/wiki/IPhone_X (2026.12.12 열람)
+41. 위키백과. 「Apple Store」. https://en.wikipedia.org/wiki/Apple_Store (2026.12.12 열람)
+42. Apple. 「Introducing Apple Card, a new kind of credit card created by Apple」(보도자료), 2019.3.25. https://www.apple.com/newsroom/2019/03/introducing-apple-card-a-new-kind-of-credit-card-created-by-apple/ (티타늄 카드·번호 미표기·골드만삭스·마스터카드). 그 밖의 서술은 위키백과. 「Apple Card」. https://en.wikipedia.org/wiki/Apple_Card (2026.12.12 열람)
+43. 미국 연방대법원. Samsung Electronics Co. v. Apple Inc., No. 15-777 (2016.12.6). https://www.supremecourt.gov/opinions/16pdf/15-777_7lho.pdf
 44. Forensis Group. 「Apple v. Samsung: 2018 $539 Million Patent Damages Verdict」. https://www.forensisgroup.com/resources/expert-legal-witness-blog/patent-infringement-in-focus-apple-s-539-m-infringement-lawsuit-against-samsung-electronics
-45. Apple. 「Jony Ive to form independent design company with Apple as a client」(보도자료), 2019년 6월 27일. https://www.apple.com/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/
+45. Apple. 「Jony Ive to form independent design company with Apple as a client」(보도자료), 2019.6.27. https://www.apple.com/newsroom/2019/06/jony-ive-to-form-independent-design-company-with-apple-as-client/
 46. Zetlin, Minda. 「Jony Ive Left Apple After Inattention From Tim Cook, Report Says」. Inc.(월스트리트저널 보도 인용). https://www.inc.com/minda-zetlin/jony-ive-leaving-apple-tim-cook-leadership-lesson-design-studio.html
-47. AppleInsider. 「Jony Ive's exit from Apple caused by company culture changes and growing frustration」. 2022년 5월 1일(Tripp Mickle, 『After Steve』 소개). https://appleinsider.com/articles/22/05/01/jony-ives-exit-from-apple-caused-by-company-culture-changes-and-growing-frustration
-48. TidBITS. 「Apple Announces Service Program for Butterfly-Switch Keyboards」. 2018년 6월 25일. https://tidbits.com/2018/06/25/apple-announces-service-program-for-butterfly-switch-keyboards/ ; MacRumors. 「MacBook Pro / Air Butterfly Keyboard Issues」. https://www.macrumors.com/guide/butterfly-keyboard-issues/
-49. Apple. 「Apple unveils game-changing MacBook Pro」(보도자료), 2021년 10월 18일. https://www.apple.com/newsroom/2021/10/apple-unveils-game-changing-macbook-pro/ ; 9to5Mac. 2021년 10월 18일. https://9to5mac.com/2021/10/18/apple-announces-new-m1-pro-macbook-pro/
-50. 위키백과. 「Vision Pro」. https://en.wikipedia.org/wiki/Vision_Pro (2026년 12월 12일 열람)
-51. Apple. 「Apple Unveils Powerful All-New Mac Pro and Groundbreaking Pro Display XDR」(보도자료), 2019년 6월 3일. https://www.apple.com/newsroom/2019/06/apple-unveils-powerful-all-new-mac-pro-and-groundbreaking-pro-display-xdr/
-52. 위키백과. 「Mac Mini」. https://en.wikipedia.org/wiki/Mac_Mini (2026년 12월 12일 열람)
-53. Apple. 「Apple unveils all-new Mac Studio and Studio Display」(보도자료), 2022년 3월 8일. https://www.apple.com/newsroom/2022/03/apple-unveils-all-new-mac-studio-and-studio-display/ (알루미늄 압출 케이스·가격·성능 주장·스튜디오 디스플레이 사양·배송일). 그 밖의 서술은 위키백과. 「Mac Studio」. https://en.wikipedia.org/wiki/Mac_Studio (2026년 12월 12일 열람)
-54. Apple. 「Apple introduces a delightful and elegant new software design」(보도자료), 2025년 6월 9일. https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
-55. Apple. 「Apple unveils iPhone 15 Pro and iPhone 15 Pro Max」(보도자료), 2023년 9월 12일. https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/ (티타늄·USB-C·액션 버튼). 무게와 테두리 수치는 위키백과. 「iPhone 15 Pro」. https://en.wikipedia.org/wiki/IPhone_15_Pro (2026년 12월 12일 열람)
-56. Apple. 「Introducing iPhone Air」(보도자료), 2025년 9월 9일. https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/
-57. MacRumors. 「Jony Ive's First OpenAI Device Will Be Smart Speaker With Camera, 2027 Launch Planned」. 2026년 2월 20일(The Information 보도 인용). https://www.macrumors.com/2026/02/20/jony-ive-openai-smart-speaker-2027/
+47. AppleInsider. 「Jony Ive's exit from Apple caused by company culture changes and growing frustration」. 2022.5.1(Tripp Mickle, 『After Steve』 소개). https://appleinsider.com/articles/22/05/01/jony-ives-exit-from-apple-caused-by-company-culture-changes-and-growing-frustration
+48. TidBITS. 「Apple Announces Service Program for Butterfly-Switch Keyboards」. 2018.6.25. https://tidbits.com/2018/06/25/apple-announces-service-program-for-butterfly-switch-keyboards/ ; MacRumors. 「MacBook Pro / Air Butterfly Keyboard Issues」. https://www.macrumors.com/guide/butterfly-keyboard-issues/
+49. Apple. 「Apple unveils game-changing MacBook Pro」(보도자료), 2021.10.18. https://www.apple.com/newsroom/2021/10/apple-unveils-game-changing-macbook-pro/ ; 9to5Mac. 2021.10.18. https://9to5mac.com/2021/10/18/apple-announces-new-m1-pro-macbook-pro/
+50. 위키백과. 「Vision Pro」. https://en.wikipedia.org/wiki/Vision_Pro (2026.12.12 열람)
+51. Apple. 「Apple Unveils Powerful All-New Mac Pro and Groundbreaking Pro Display XDR」(보도자료), 2019.6.3. https://www.apple.com/newsroom/2019/06/apple-unveils-powerful-all-new-mac-pro-and-groundbreaking-pro-display-xdr/
+52. 위키백과. 「Mac Mini」. https://en.wikipedia.org/wiki/Mac_Mini (2026.12.12 열람)
+53. Apple. 「Apple unveils all-new Mac Studio and Studio Display」(보도자료), 2022.3.8. https://www.apple.com/newsroom/2022/03/apple-unveils-all-new-mac-studio-and-studio-display/ (알루미늄 압출 케이스·가격·성능 주장·스튜디오 디스플레이 사양·배송일). 그 밖의 서술은 위키백과. 「Mac Studio」. https://en.wikipedia.org/wiki/Mac_Studio (2026.12.12 열람)
+54. Apple. 「Apple introduces a delightful and elegant new software design」(보도자료), 2025.6.9. https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
+55. Apple. 「Apple unveils iPhone 15 Pro and iPhone 15 Pro Max」(보도자료), 2023.9.12. https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/ (티타늄·USB-C·액션 버튼). 무게와 테두리 수치는 위키백과. 「iPhone 15 Pro」. https://en.wikipedia.org/wiki/IPhone_15_Pro (2026.12.12 열람)
+56. Apple. 「Introducing iPhone Air」(보도자료), 2025.9.9. https://www.apple.com/newsroom/2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/
+57. MacRumors. 「Jony Ive's First OpenAI Device Will Be Smart Speaker With Camera, 2027 Launch Planned」. 2026.2.20(The Information 보도 인용). https://www.macrumors.com/2026/02/20/jony-ive-openai-smart-speaker-2027/
 
 === en
 <p class="kw"><span>Keywords</span> Apple, industrial design, Snow White, Jony Ive, Dieter Rams, iMac, unibody, Liquid Glass, LoveFrom, design patents</p>
