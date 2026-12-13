@@ -631,8 +631,20 @@ def ticker_html(issues):
     return f'<div class="tkr" role="marquee" aria-label=".webwobble"><div class="tk">{one}{one}</div></div>'
 
 
+def duo_defs():
+    """issue-colour duotone (ink-black -> issue ink -> paper) as SVG filters for card and opener photos of issues 02 and 03"""
+    out = ''
+    for iss in ISSUES_ALL:
+        if iss['num'] == '01': continue
+        h = issue_ink(iss).lstrip('#'); c = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+        k = (0.067, 0.067, 0.067); w = (0.965, 0.949, 0.918)
+        ch = ''.join(f'<feFunc{n} type="table" tableValues="{k[j]:.3f} {c[j]:.3f} {w[j]:.3f}"/>' for j, n in enumerate('RGB'))
+        out += f'<filter id="duo-{iss["num"]}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".33 .59 .11 0 0 .33 .59 .11 0 0 .33 .59 .11 0 0 0 0 0 1 0"/><feComponentTransfer>{ch}</feComponentTransfer></filter>'
+    return f'<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>{out}</defs></svg>' if out else ''
+
+
 def foot(B):
-    return f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
+    return duo_defs() + f'''<footer class="ft"><div class="in"><div class="fw wm" aria-hidden="true">{WM}</div>
 <p class="ftl">{bi(TAG_EN, TAG_KO)}</p><div class="cols"><div><h4>{bi('Magazine', '매거진')}</h4><a href="{B}">{bi('Home', '처음')}</a><a href="{B}issues/">{bi('All issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}opening/">{bi('Opening', '오프닝')}</a></div>
 <div><h4>{bi('Editor', '에디터')}</h4><p class="sm">@yhk</p></div>
 <div><h4>{bi('Family sites', '패밀리 사이트')}</h4><a href="{B}planet/">pityplanet ↗</a></div>
@@ -1233,7 +1245,7 @@ def page_article(issue, i, B='../../../'):
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     h = head(B, en, ko, g(fm, 'dek', 'en'), g(fm, 'dek', 'ko'), og=(f"issues/{issue['num']}/files/{fm['image']}" if fm.get('image') else f"mag/img/og-{issue['num']}-{a['slug']}.png"))
     ccap = bi(esc(fm.get('image_credit_en', '')), esc(fm.get('image_credit_ko', ''))) if fm.get('image_credit_en') or fm.get('image_credit_ko') else ''
-    cover = f'<figure class="art-cover"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt="{esc(fm.get("image_alt", ""))}">' + (f'<figcaption>{ccap}</figcaption>' if ccap else '') + '</figure>' if fm.get('image') else ''
+    cover = f'<figure class="art-cover i{issue["num"]}"><img src="@@B@@issues/{issue["num"]}/files/{esc(fm["image"])}" alt="{esc(fm.get("image_alt", ""))}">' + (f'<figcaption>{ccap}</figcaption>' if ccap else '') + '</figure>' if fm.get('image') else ''
     if not cover:
         try:
             import webplates
@@ -1384,6 +1396,7 @@ def fonts(body_text=''):
 def main():
     global TICK, COLO, FLOW_FILL
     issues = load()
+    ISSUES_ALL[:] = issues
     if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
