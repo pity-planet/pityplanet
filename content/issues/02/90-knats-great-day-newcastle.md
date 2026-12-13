@@ -207,6 +207,20 @@ date: 2026-12-03
 
 공연 쪽 증언은 대조를 이룬다. 노이즈멜트의 필자는 영국 서퍽의 한 페스티벌에서 약 두 시간에 걸친 냇츠의 무대를 보았고, 우드워드와 엘레치의 연주가 평생 함께 연주한 사람들만이 낼 수 있는 확신과 호흡으로 구조가 무너지기 직전까지 즉흥으로 나아가다가 정확하게 착지한다고 묘사했다. 앨범은 그 무대보다 훨씬 절제되어 있고 치밀한 작곡으로 짜여 있으며, **불꽃은 살아 있지만 소리의 영혼은 세부에 있다는 것이 같은 필자의 비교다**.[^19] 무대에서는 즉흥으로, 음반에서는 설계로 간다는 이 증언은 작곡을 먼저 굳힌 뒤 녹음했다는 앞의 이야기와 맞아떨어진다.
 
+## 말이 들어간 곡과 들어가지 않은 곡
+
+> [질문] 가사가 있는 곡은 몇 곡이고, 무슨 말을 할까?
+
+아홉 곡 가운데 말이 들어가는 곡은 셋으로 읽힌다. 첫 곡 〈7 Bridges to Burn〉은 롭슨의 낭독이 이끌고, 〈Wor Jackie〉는 낭독으로 열리며, 마지막 〈Farewell Johnny Miner〉는 광부 노래를 다시 만든 곡이다.[^7][^13][^22] 나머지 여섯 곡은 연주곡이므로 가사가 없고, 말 구실은 제목이 한다. 이 장이 인용하는 구절은 평자들이 지면에 옮긴 것에 한정하며, 해석은 필자의 것이다.
+
+첫 곡의 낭독은 말놀이로 짜였다. 롭슨은 처음에 뉴캐슬을 칭찬하는 시를 썼다가 우드워드가 장점과 단점을 함께 다루자고 하자 운과 말장난으로 반쯤 서사를 이루는 시로 고쳐 썼다고 한다.[^12] 마셜 구는 이 시가 아서(Arthur), 스트라바(Strava), 차바(charva), 발라클라바(ballet-clava) 같은 낱말로 운을 맞춘다고 옮겼다.[^13] 이름과 달리기 앱, 영국 북동부에서 젊은 남성을 얕잡아 부르는 속어, 발라클라바 모자에 발레를 붙인 합성어가 한 줄의 운으로 묶인다. 필자의 해석으로 이 운은 뉴캐슬의 계층과 취향을 한꺼번에 불러내는 장치다. 클래시가 이 곡을 성미 급한 인물 하나를 그린 곡으로, 팔 아웃이 동네 청년의 우스운 일화로 읽은 것과 맞는다.[^6][^7] 호른과 현이 달콤하게 받치는 반주 위에서 속어가 이어지므로, 말의 거친 결과 소리의 부드러움이 한 곡 안에서 어긋난다.
+
+〈Wor Jackie〉의 낭독은 영웅을 부르는 말투를 뒤집는다. 마셜 구는 낭독이 재키 밀번을 설명하며 시작한다고 쓰고 "Sinews punch as pistons"라는 구절을 옮겼다.[^13] 근육이 피스톤처럼 친다는 이 구절은 선수이자 광부였던 몸을 기계로 그린다. 조엘 뉴먼은 같은 곡에서 "What is the grafter's prize, Wor Jackie? Asbestos in his lungs."라는 줄을 옮겼다.[^8] 그래프터는 묵묵히 일하는 사람을 뜻하는 영국 구어이고, 질문은 일한 사람이 받는 상을 묻는데 답은 폐에 쌓인 석면이다. 구단의 전설을 기리는 곡이 광부의 몸에 남은 병을 대답으로 내놓는 것이다. 뉴먼은 곡의 끝에서 목소리와 말이 삶에 짓눌리며 비명이 악기처럼 울린다고 적었다.[^8] 말이 의미를 전하다가 소리로 넘어가는 이 변화는 가사가 있는 곡이 적은 이 앨범에서 말의 구실이 어디까지 가는지 보여 준다.
+
+마지막 곡의 노랫말은 앨범 밖에서 왔다. 〈Farewell Johnny Miner〉는 광부의 아들 에드 피크퍼드가 1967년 무렵에 쓴 노래이고, 음반 해설은 이 노래가 국유화 이전의 임금 방식인 슬라이딩 스케일을 가리킨다고 적었다.[^30] 1976년에 이 노래를 부른 톰 길펠런(Tom Gilfellon)은 존을 지난 시대의 유물로 볼 수 없다고 했고, 1977년 딕 가헌(Dick Gaughan)은 노래의 뜻이 1980년대의 대량 폐광에서 비로소 분명해졌다고 했다.[^30] 길펠런은 존이 다른 탄층을 일구러 떠난다는 뜻으로 노래를 소개했으니, 노래는 탄광을 떠나는 광부를 보내는 형식이다.[^30] 라인 오브 베스트 핏은 냇츠의 곡이 1960년대 BBC가 더럼 광부들과 한 인터뷰를 끌어 쓴다고 전했다.[^3] 팔 아웃은 앨범의 마지막 낭독이 조상들에게 건네는 작별이며 기억하겠다는 말이라고 읽었다.[^7] 롭슨은 이 작별이 마지막 낱말에 있다고 설명했다.[^12] 롭슨이 말한 대로 앨범이 인사로 시작해 작별로 끝난다면, 처음의 동네 청년과 끝의 광부는 같은 도시의 아래위 세대를 맡은 두 사람으로 읽힌다. 이 연결은 필자의 해석이다.
+
+연주곡의 제목은 낭독과 노래가 하지 않는 말을 맡는다. 〈Wor Jackie〉의 워는 우리라는 뜻의 게오르디 낱말이고, 〈Bigg Market Scrappa〉는 도심 술집 거리의 이름에 사람을 가리키는 방언풍의 말을 붙였으며, 〈Never Gonna Be A Boxer〉는 단지에서 싸우고 체육관에서 권투를 하는 젊은이의 이야기를 가리킨다.[^6][^3] 가사가 없는 곡에서도 청자는 제목의 방언과 지명으로 어느 도시의 말을 듣고 있는지 알게 된다. 앞서 본 낭독의 문턱, 곧 시의 재미가 지역어에 기대어 있다는 점은 제목에도 똑같이 걸려 있다.
+
 ## 이 계보에 더한 것
 
 > [질문] 이 앨범은 계보에 무엇을 더했을까?
@@ -280,6 +294,7 @@ date: 2026-12-03
 27. 「Little Simz wins the 2022 Mercury Prize for 'Sometimes I Might Be Introvert'」(영어). NME. https://www.nme.com/news/music/little-simz-wins-the-2022-mercury-prize-for-sometimes-i-might-be-introvert-3331258
 28. All Music Magazine. 「Knats share new festive single ‘Coal For Christmas’ following Mercury Prize shortlisting」(영어). 2026.11.20. https://www.allmusicmagazine.co.uk/post/knats-share-new-festive-single-coal-for-christmas-following-mercury-prize-shortlisting
 29. BBC Music. 「Knats – Wor Jackie (ft. Cooper Robson) | Mercury Prize 2026」(영어). YouTube. https://www.youtube.com/watch?v=48YiuaY2FqY
+30. 「Farewell Johnny Miner」(영어). Mainly Norfolk. 작사·작곡 에드 피크퍼드, 1970년 음반 해설과 후대 가수들의 소개말. https://mainlynorfolk.info/folk/songs/farewelljohnnyminer.html
 
 === en
 <p class="kw"><span>Keywords</span> Knats, Geordie jazz, spoken word, Messiaen's modes, Mercury Prize, Newcastle</p>
