@@ -905,64 +905,64 @@ Deezer에서는 AI 곡이 하루 업로드의 절반을 넘었지만 전체 재�
 
 ## 참고문헌
 
-1. Jung, C. G. "The Archetypes and the Collective Unconscious." *Collected Works*, vol. 9, part 1. Princeton University Press, 1959.
+1. Jung, C. G. 「The Archetypes and the Collective Unconscious」. *Collected Works*, vol. 9, part 1. Princeton University Press, 1959.
 2. Hegel, G. W. F. *Grundlinien der Philosophie des Rechts*. Berlin, 1820; *Vorlesungen über die Philosophie der Geschichte*. Hg. Eduard Gans. Berlin, 1837.
-3. TechCrunch. OpenAI DevDay 보도, 2025. 10. 6. (ChatGPT 주간 이용자 8억 명, 회사 발표 수치).
+3. TechCrunch. OpenAI DevDay 보도, 2025.10.6. (ChatGPT 주간 이용자 8억 명, 회사 발표 수치).
 4. Pew Research Center. 미국 성인의 ChatGPT 및 AI 챗봇 이용 조사, 2025. 2.~3.과 2026. 2.
-5. 과학기술정보통신부. 「2025 인터넷이용실태조사」. 2026. 3. 31. 발표.
+5. 과학기술정보통신부. 「2025 인터넷이용실태조사」. 2026.3.31. 발표.
 6. Deezer. 일일 업로드 중 AI 생성 곡 비중에 관한 발표, 2025. 1.~2026. 7. Engadget, DJ Mag 보도.
-7. Graphite. 새로 올라온 영어 웹 기사 중 AI 작성 비중 분석. Axios 보도, 2026. 5. 15.
-8. Merriam-Webster. 2025 올해의 단어 "slop". 2025. 12.
-9. 대한민국. 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(2026. 1. 22. 시행).
-10. European Union. Regulation (EU) 2024/1689 (AI Act) 제50조. AI 생성물 투명성 행동강령, 첫 초안 2025. 12. 17., 최종본 2026. 6. 10., 집행위원회 적합 의견 2026. 7. 8.
-11. Spotify. 아티스트와 청취자를 위한 AI 보호 조치 발표, 2025. 9. 25.
-12. Bartz v. Anthropic PBC, No. 3:24-cv-05417 (N.D. Cal.), 공정 이용 판단(2025. 6.) 및 합의안 예비 승인 결정(2025. 9. 25.).
-13. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 잉글랜드·웨일스 고등법원, 2025. 11. 4.
-14. 법률신문. 「"AI학습에 왜 우리 기사 쓰나" 방송사들 네이버에 소송」. 2025. 1. 18. lawtimes.co.kr/news/articleViewAmp.html?idxno=204853
-15. 뉴스토마토. 「AI시대 저작권 두고 법적 공방…지상파 "뉴스는 저작물" VS. 네이버 "보호 대상 아냐"」. 2025. 9. 18. newstomato.com/ReadNews.aspx?no=1275381
-16. Shumailov, Ilia, et al. "AI models collapse when trained on recursively generated data." *Nature* 631, 2024, pp. 755–759.
-17. Gerstgrasser, Matthias, et al. "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data." arXiv:2404.01413 사전 공개본, 2024.
-18. Hintze, Arend, Frida Proschinger Åström, and Jory Schossau. "Autonomous language-image generation loops converge to generic visual motifs." *Patterns*, 2025. 12. 19. 게재. doi:10.1016/j.patter.2025.101451
+7. Graphite. 새로 올라온 영어 웹 기사 중 AI 작성 비중 분석. Axios 보도, 2026.5.15.
+8. Merriam-Webster. 2025 올해의 단어 「slop」. 2025. 12.
+9. 대한민국. 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(2026.1.22. 시행).
+10. European Union. Regulation (EU) 2024/1689 (AI Act) 제50조. AI 생성물 투명성 행동강령, 첫 초안 2025.12.17., 최종본 2026.6.10., 집행위원회 적합 의견 2026.7.8.
+11. Spotify. 아티스트와 청취자를 위한 AI 보호 조치 발표, 2025.9.25.
+12. Bartz v. Anthropic PBC, No. 3:24-cv-05417 (N.D. Cal.), 공정 이용 판단(2025. 6.) 및 합의안 예비 승인 결정(2025.9.25.).
+13. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 잉글랜드·웨일스 고등법원, 2025.11.4.
+14. 법률신문. 「'AI학습에 왜 우리 기사 쓰나' 방송사들 네이버에 소송」. 2025.1.18. lawtimes.co.kr/news/articleViewAmp.html?idxno=204853
+15. 뉴스토마토. 「AI시대 저작권 두고 법적 공방…지상파 '뉴스는 저작물' VS. 네이버 '보호 대상 아냐'」. 2025.9.18. newstomato.com/ReadNews.aspx?no=1275381
+16. Shumailov, Ilia, et al. 「AI models collapse when trained on recursively generated data」. *Nature* 631, 2024, pp. 755–759.
+17. Gerstgrasser, Matthias, et al. 「Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data」. arXiv:2404.01413 사전 공개본, 2024.
+18. Hintze, Arend, Frida Proschinger Åström, and Jory Schossau. 「Autonomous language-image generation loops converge to generic visual motifs」. *Patterns*, 2025.12.19. 게재. doi:10.1016/j.patter.2025.101451
 19. Bastian, Adolf. *Der Mensch in der Geschichte*. Leipzig: Otto Wigand, 1860.
 20. Campbell, Joseph. *The Hero with a Thousand Faces*. Pantheon Books, 1949.
 21. Lévi-Strauss, Claude. *Le Cru et le cuit*. Paris: Plon, 1964.
 22. Boyer, Pascal. *Religion Explained: The Evolutionary Origins of Religious Thought*. Basic Books, 2001.
-23. Barrett, Justin L., and Melanie A. Nyhof. "Spreading Non-natural Concepts: The Role of Intuitive Conceptual Structures in Memory and Transmission of Cultural Materials." *Journal of Cognition and Culture* 1(1), 2001, pp. 69–100.
+23. Barrett, Justin L., and Melanie A. Nyhof. 「Spreading Non-natural Concepts: The Role of Intuitive Conceptual Structures in Memory and Transmission of Cultural Materials」. *Journal of Cognition and Culture* 1(1), 2001, pp. 69–100.
 24. Brown, Donald E. *Human Universals*. McGraw-Hill, 1991.
-25. Mehr, Samuel A., et al. "Universality and diversity in human song." *Science* 366(6468), 2019, eaax0868.
-26. Ćwiek, Aleksandra, et al. "The bouba/kiki effect is robust across cultures and writing systems." *Philosophical Transactions of the Royal Society B* 377(1841), 2022, 20200390.
+25. Mehr, Samuel A., et al. 「Universality and diversity in human song」. *Science* 366(6468), 2019, eaax0868.
+26. Ćwiek, Aleksandra, et al. 「The bouba/kiki effect is robust across cultures and writing systems」. *Philosophical Transactions of the Royal Society B* 377(1841), 2022, 20200390.
 27. Jaspers, Karl. *Vom Ursprung und Ziel der Geschichte*. Zürich: Artemis, 1949.
-28. Mullins, Daniel Austin, et al. "A systematic assessment of 'Axial Age' proposals using global comparative historical evidence." *American Sociological Review* 83(3), 2018, pp. 596–626.
-29. Merton, Robert K. "Singletons and Multiples in Scientific Discovery." *Proceedings of the American Philosophical Society* 105(5), 1961, pp. 470–486.
-30. Ogburn, William F., and Dorothy S. Thomas. "Are Inventions Inevitable? A Note on Social Evolution." *Political Science Quarterly* 37(1), 1922, pp. 83–98.
+28. Mullins, Daniel Austin, et al. 「A systematic assessment of 'Axial Age' proposals using global comparative historical evidence」. *American Sociological Review* 83(3), 2018, pp. 596–626.
+29. Merton, Robert K. 「Singletons and Multiples in Scientific Discovery」. *Proceedings of the American Philosophical Society* 105(5), 1961, pp. 470–486.
+30. Ogburn, William F., and Dorothy S. Thomas. 「Are Inventions Inevitable? A Note on Social Evolution」. *Political Science Quarterly* 37(1), 1922, pp. 83–98.
 31. Sperber, Dan. *Explaining Culture: A Naturalistic Approach*. Oxford: Blackwell, 1996.
-32. Kirby, Simon, Hannah Cornish, and Kenny Smith. "Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language." *PNAS* 105(31), 2008, pp. 10681–10686.
+32. Kirby, Simon, Hannah Cornish, and Kenny Smith. 「Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language」. *PNAS* 105(31), 2008, pp. 10681–10686.
 33. Sheldrake, Rupert. *A New Science of Life*. London: Blond & Briggs, 1981.
-34. Maddox, John. "A book for burning?" *Nature* 293, 1981, p. 245.
-35. Huh, Minyoung, Brian Cheung, Tongzhou Wang, and Phillip Isola. "Position: The Platonic Representation Hypothesis." *Proceedings of the 41st International Conference on Machine Learning*, PMLR 235, 2024. arXiv:2405.07987
-36. Xu, Weijia, et al. "Echoes in AI: Quantifying lack of plot diversity in LLM outputs." *PNAS* 122(35), 2025, e2504966122.
-37. Acerbi, Alberto, and Joseph M. Stubbersfield. "Large language models show human-like content biases in transmission chain experiments." *PNAS* 120(44), 2023, e2313790120.
-38. Perez, Jérémy, et al. "When LLMs Play the Telephone Game: Cultural Attractors as Conceptual Tools to Evaluate LLMs in Multi-turn Settings." *ICLR 2025*. arXiv:2407.04503
-39. Bianchi, Federico, et al. "Easily Accessible Text-to-Image Generation Amplifies Demographic Stereotypes at Large Scale." *FAccT '23*, 2023, pp. 1493–1504. doi:10.1145/3593013.3594095
-40. Atari, Mohammad, Mona J. Xue, Peter S. Park, Damián E. Blasi, and Joseph Henrich. "Which Humans?" PsyArXiv 사전 공개본, 2023.
-41. Henrich, Joseph, Steven J. Heine, and Ara Norenzayan. "The weirdest people in the world?" *Behavioral and Brain Sciences* 33(2–3), 2010, pp. 61–83.
-42. Bender, Emily M., Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell. "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?" *FAccT '21*, 2021, pp. 610–623.
-43. Doshi, Anil R., and Oliver P. Hauser. "Generative AI enhances individual creativity but reduces the collective diversity of novel content." *Science Advances* 10(28), 2024, eadn5290.
-44. Padmakumar, Vishakh, and He He. "Does Writing with Language Models Reduce Content Diversity?" *ICLR 2024*. arXiv:2309.05196
-45. Kirk, Robert, et al. "Understanding the Effects of RLHF on LLM Generalisation and Diversity." *ICLR 2024*. arXiv:2310.06452
-46. Agarwal, Dhruv, Mor Naaman, and Aditya Vashistha. "AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances." *CHI '25*, 2025. doi:10.1145/3706598.3713564
-47. Jiang, Liwei, et al. "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)." *NeurIPS 2025*, Datasets and Benchmarks Track. arXiv:2510.22954
-48. Kobak, Dmitry, et al. "Delving into LLM-assisted writing in biomedical publications through excess vocabulary." *Science Advances*, 2025, eadt3813. doi:10.1126/sciadv.adt3813
-49. Liang, Weixin, et al. "Quantifying large language model usage in scientific papers." *Nature Human Behaviour*, 2025. doi:10.1038/s41562-025-02273-8
-50. Yakura, Hiromu, et al. "Empirical evidence of Large Language Model's influence on human spoken communication." arXiv:2409.01754, 2024 사전 공개본.
-51. Chaney, Allison J. B., Brandon M. Stewart, and Barbara E. Engelhardt. "How Algorithmic Confounding in Recommendation Systems Increases Homogeneity and Decreases Utility." *RecSys '18*, 2018. doi:10.1145/3240323.3240370
-52. Anderson, Ashton, Lucas Maystre, Ian Anderson, Rishabh Mehrotra, and Mounia Lalmas. "Algorithmic Effects on the Diversity of Consumption on Spotify." *WWW '20*, 2020, pp. 2155–2165. doi:10.1145/3366423.3380281
-53. Bommasani, Rishi, Kathleen A. Creel, Ananya Kumar, Dan Jurafsky, and Percy Liang. "Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?" *NeurIPS 2022*. arXiv:2211.13972
-54. Sourati, Zhivar, Alireza S. Ziabari, and Morteza Dehghani. "The Homogenizing Effect of Large Language Models on Human Expression and Thought." arXiv:2508.01491, 2025 (의견 논문, *Trends in Cognitive Sciences*, 2026).
-55. Sohl-Dickstein, Jascha, et al. "Deep Unsupervised Learning using Nonequilibrium Thermodynamics." *ICML 2015*, PMLR 37, 2015, pp. 2256–2265.
-56. Song, Yang, and Stefano Ermon. "Generative Modeling by Estimating Gradients of the Data Distribution." *Advances in Neural Information Processing Systems* 32, 2019.
-57. Ho, Jonathan, Ajay Jain, and Pieter Abbeel. "Denoising Diffusion Probabilistic Models." *Advances in Neural Information Processing Systems* 33, 2020, pp. 6840–6851.
-58. Song, Yang, et al. "Score-Based Generative Modeling through Stochastic Differential Equations." *ICLR 2021*. arXiv:2011.13456
-59. Rombach, Robin, et al. "High-Resolution Image Synthesis with Latent Diffusion Models." *CVPR 2022*. arXiv:2112.10752
-60. Ramesh, Aditya, et al. "Hierarchical Text-Conditional Image Generation with CLIP Latents." arXiv:2204.06125, 2022.
-61. Saharia, Chitwan, et al. "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding." arXiv:2205.11487, 2022.
+34. Maddox, John. 「A book for burning?」 *Nature* 293, 1981, p. 245.
+35. Huh, Minyoung, Brian Cheung, Tongzhou Wang, and Phillip Isola. 「Position: The Platonic Representation Hypothesis」. *Proceedings of the 41st International Conference on Machine Learning*, PMLR 235, 2024. arXiv:2405.07987
+36. Xu, Weijia, et al. 「Echoes in AI: Quantifying lack of plot diversity in LLM outputs」. *PNAS* 122(35), 2025, e2504966122.
+37. Acerbi, Alberto, and Joseph M. Stubbersfield. 「Large language models show human-like content biases in transmission chain experiments」. *PNAS* 120(44), 2023, e2313790120.
+38. Perez, Jérémy, et al. 「When LLMs Play the Telephone Game: Cultural Attractors as Conceptual Tools to Evaluate LLMs in Multi-turn Settings」. *ICLR 2025*. arXiv:2407.04503
+39. Bianchi, Federico, et al. 「Easily Accessible Text-to-Image Generation Amplifies Demographic Stereotypes at Large Scale」. *FAccT '23*, 2023, pp. 1493–1504. doi:10.1145/3593013.3594095
+40. Atari, Mohammad, Mona J. Xue, Peter S. Park, Damián E. Blasi, and Joseph Henrich. 「Which Humans?」 PsyArXiv 사전 공개본, 2023.
+41. Henrich, Joseph, Steven J. Heine, and Ara Norenzayan. 「The weirdest people in the world?」 *Behavioral and Brain Sciences* 33(2–3), 2010, pp. 61–83.
+42. Bender, Emily M., Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell. 「On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?」 *FAccT '21*, 2021, pp. 610–623.
+43. Doshi, Anil R., and Oliver P. Hauser. 「Generative AI enhances individual creativity but reduces the collective diversity of novel content」. *Science Advances* 10(28), 2024, eadn5290.
+44. Padmakumar, Vishakh, and He He. 「Does Writing with Language Models Reduce Content Diversity?」 *ICLR 2024*. arXiv:2309.05196
+45. Kirk, Robert, et al. 「Understanding the Effects of RLHF on LLM Generalisation and Diversity」. *ICLR 2024*. arXiv:2310.06452
+46. Agarwal, Dhruv, Mor Naaman, and Aditya Vashistha. 「AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances」. *CHI '25*, 2025. doi:10.1145/3706598.3713564
+47. Jiang, Liwei, et al. 「Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)」. *NeurIPS 2025*, Datasets and Benchmarks Track. arXiv:2510.22954
+48. Kobak, Dmitry, et al. 「Delving into LLM-assisted writing in biomedical publications through excess vocabulary」. *Science Advances*, 2025, eadt3813. doi:10.1126/sciadv.adt3813
+49. Liang, Weixin, et al. 「Quantifying large language model usage in scientific papers」. *Nature Human Behaviour*, 2025. doi:10.1038/s41562-025-02273-8
+50. Yakura, Hiromu, et al. 「Empirical evidence of Large Language Model's influence on human spoken communication」. arXiv:2409.01754, 2024 사전 공개본.
+51. Chaney, Allison J. B., Brandon M. Stewart, and Barbara E. Engelhardt. 「How Algorithmic Confounding in Recommendation Systems Increases Homogeneity and Decreases Utility」. *RecSys '18*, 2018. doi:10.1145/3240323.3240370
+52. Anderson, Ashton, Lucas Maystre, Ian Anderson, Rishabh Mehrotra, and Mounia Lalmas. 「Algorithmic Effects on the Diversity of Consumption on Spotify」. *WWW '20*, 2020, pp. 2155–2165. doi:10.1145/3366423.3380281
+53. Bommasani, Rishi, Kathleen A. Creel, Ananya Kumar, Dan Jurafsky, and Percy Liang. 「Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?」 *NeurIPS 2022*. arXiv:2211.13972
+54. Sourati, Zhivar, Alireza S. Ziabari, and Morteza Dehghani. 「The Homogenizing Effect of Large Language Models on Human Expression and Thought」. arXiv:2508.01491, 2025 (의견 논문, *Trends in Cognitive Sciences*, 2026).
+55. Sohl-Dickstein, Jascha, et al. 「Deep Unsupervised Learning using Nonequilibrium Thermodynamics」. *ICML 2015*, PMLR 37, 2015, pp. 2256–2265.
+56. Song, Yang, and Stefano Ermon. 「Generative Modeling by Estimating Gradients of the Data Distribution」. *Advances in Neural Information Processing Systems* 32, 2019.
+57. Ho, Jonathan, Ajay Jain, and Pieter Abbeel. 「Denoising Diffusion Probabilistic Models」. *Advances in Neural Information Processing Systems* 33, 2020, pp. 6840–6851.
+58. Song, Yang, et al. 「Score-Based Generative Modeling through Stochastic Differential Equations」. *ICLR 2021*. arXiv:2011.13456
+59. Rombach, Robin, et al. 「High-Resolution Image Synthesis with Latent Diffusion Models」. *CVPR 2022*. arXiv:2112.10752
+60. Ramesh, Aditya, et al. 「Hierarchical Text-Conditional Image Generation with CLIP Latents」. arXiv:2204.06125, 2022.
+61. Saharia, Chitwan, et al. 「Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding」. arXiv:2205.11487, 2022.
