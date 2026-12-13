@@ -241,6 +241,8 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 <p class="src">자료: 광주연구원 인구영향평가 연구용역.[^16] 점선은 광주 전체 인구의 순이동률 -0.6%다.</p>
 </figure>
 
+같은 연구의 2024년 순유출 6,005명을 2025년 9월 포럼에서 소개된 광주의 청년 인구 36만 9,000명으로 나누면 1.63%여서 청년 순이동률 -1.63%와 맞아떨어진다(필자 계산). 두 값이 같은 연령 구간에서 나온 것으로 보인다. 2015년 이후의 누적 순유출 4만 6,396명은 이 인구의 12.6%에 해당하는 크기이므로(필자 계산), 해마다 몇천 명씩 빠지는 일이 쌓여 청년 열 명 가운데 한 명을 넘는 규모가 되었다.
+
 비교 도시 가운데 청년이 순유입인 곳은 인천(+1.39%), 서울(+0.37%), 대전(+0.02%) 셋이고 울산(-0.47%), 대구(-1.03%), 부산(-1.13%)은 순유출이다. 광주의 값은 대구와 부산보다도 낮다. 광주연구원은 2050년 광주의 인구를 120만 명 안팎으로 내다본다.[^16]
 
 떠나는 이유는 직업이 가장 크다. 광주 청년의 전출 사유는 직업(취업·이직) 46.9%, 가족(결혼·동거) 24.8%, 교육 12.4%, 주택 7.7%다(그림 3).[^16] 합이 91.8%이고 나머지 8.2%는 그 밖의 사유다. 위 전국 값과 대상이 달라 맞대어 비교하지는 않는다.
@@ -299,7 +301,7 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 
 연령을 나누지 않은 실업률로 보면 2025년 12월 광주가 5.9%로 17개 시도 가운데 세 번째로 높았고 전남이 6.4%로 두 번째였으며, 전국 평균은 4.1%였다. 같은 해 전 연령 고용률은 광주 66.5%로 대구 다음으로 낮았고 전남은 70.4%로 높은 편이었다.[^28]
 
-한 광역 숫자 안에 큰 차이가 들어 있다. 국가데이터처의 2025년 하반기 지역별고용조사에서 15~29세 고용률은 광주 서구 41.8%, 남구 34.3%이고 전남 완도 62.7%, 담양 19.0%였다(그림 5).[^29] 같은 도시 안의 구 사이가 7.5%포인트, 같은 도에서 시군 사이가 3.3배다. 고용률로는 일자리의 질을 알 수 없어서, 농어촌 군의 높은 고용률이 청년에게 원하던 일자리가 있다는 뜻인지도 가릴 수 없다.
+한 광역 숫자 안에 큰 차이가 들어 있다. 국가데이터처의 2025년 하반기 지역별고용조사에서 15~29세 고용률은 광주 서구 41.8%, 남구 34.3%이고 전남 완도 62.7%, 담양 19.0%였다(그림 5).[^29] 같은 도시 안의 구 사이가 7.5%포인트, 같은 도에서 시군 사이가 3.3배다. 고용률로는 일자리의 질을 알 수 없어서, 농어촌 군의 높은 고용률이 청년에게 원하던 일자리가 있다는 뜻인지도 가릴 수 없다. 고용률은 15~29세 인구 전체를 분모로 하므로 학업 중인 사람이 많은 곳에서는 낮게 나올 수 있고, 대학 진학으로 청년이 도시로 빠져나간 군에서는 남은 청년 가운데 일하는 사람의 비중이 높게 나올 수 있다. 구와 군 사이의 격차를 일자리의 격차로 바로 옮겨 읽지 않고 학업 중인 청년의 비중과 함께 보아야 하는 까닭이 여기에 있다. 이 글이 가진 값에는 재학 비율이 없어서 격차의 크기만 적고 원인은 가르지 않는다.
 
 <figure class="chart" id="fig5">
 <figcaption><b>그림 5</b> 15~29세 고용률, 2025년 하반기 (%)</figcaption>
@@ -498,6 +500,8 @@ MZ라는 이름을 두고도 같은 비판이 나왔다. 성균관대 구정우 
 </figure>
 
 2024년에 영화가 제외되어 있던 첫해에는 지역 차이가 작았다. 뮤지컬 이용 비중이 수도권 40.9%, 비수도권 41.1%였다.[^40] 영화가 들어오고 비수도권의 횟수 상한이 수도권의 두 배로 열린 2026년에는 지역 차이가 커졌다. 이 비중이 청년의 취향에서 나왔는지 제도가 영화를 열어 준 데서 나왔는지는 결제 자료만으로 가를 수 없다. 서울청년문화패스 참여자 990명을 설문한 조윤정과 백선혜는 관람 빈도와 관심도 같은 문항으로 이용자를 저관심형, 관심형, 매니아형으로 나누었다. 사업 효과의 수치는 매니아형이 가장 컸지만, 사업 전후 공연 관심도와 친숙도의 변화는 저관심형에서 더 크게 나타났다.[^42] 어디에 얼마를 썼는지만으로는 그 돈이 청년을 어디로 움직였는지 알 수 없다. 통합특별시의 패스 결제도 이용 구성에 더해 이용자 유형별 변화를 재야 한다.
+
+앞에서 본 전국 20대의 평소 관람 구성과 겹쳐 읽을 수 있다. 20대의 평균 관람 4.8회 가운데 영화가 3.7회이므로 영화의 몫은 약 77%이고(필자 계산), 광주의 패스 결제에서 영화 비중 77.5%는 이 값과 거의 같다. 서울의 64.2%는 이보다 낮다. 패스 결제가 평소의 관람 구성을 따라간다면 패스는 이미 하던 소비를 지원하는 쪽에 가깝고, 서울의 낮은 값은 영화 밖 공연으로 옮겨 간 몫이 서울에서 더 크다는 뜻일 수 있다. 다만 패스의 2026년 대상은 19~20세이고 조사의 20대는 20~29세이며, 패스에는 영화 횟수의 상한이 있으므로 두 값은 방향을 가늠하는 데만 쓴다.
 
 패스에 들어가는 돈은 곧 커진다. 문체부는 2027년 예산을 확정하며 패스를 361억 원에서 6,855억 원으로 늘렸다. 정부안은 7,925억 원이었고, 대상을 19~34세로 넓혀 매년 지급하며 수혜 인원을 약 28만 명에서 643만 명으로 늘리고 1인당 지원액을 수도권 10만 원, 비수도권 15만 원으로 두었다.[^13][^8] 정부안 산출내역의 비수도권 1인당 15만 원을 통합특별시의 19~34세 52만 9,719명 전원에게 곱하면 약 795억 원이다(필자 계산). 패스는 공연 말고 영화와 도서, 전시에도 쓰이고 이 도시 안에서만 쓰이지도 않으며 신청하지 않는 청년도 있으므로 이 곱셈은 크기를 가늠하는 눈금으로만 쓴다.
 
@@ -881,6 +885,8 @@ A population impact assessment* study published by the Gwangju Institute in Dece
 <p class="src">Source: Gwangju Research Institute, population impact assessment.[^16] The dashed line marks the all-age net migration rate of Gwangju, -0.6%.</p>
 </figure>
 
+Dividing the same study’s 2024 net outflow of 6,005 by the 369,000 young people in Gwangju reported at the September 2025 forum gives 1.63%, which matches the youth net migration rate of -1.63% (author’s calculation). The two values appear to come from the same age range. The cumulative net outflow of 46,396 since 2015 equals 12.6% of that population (author’s calculation), so a few thousand people leaving every year has added up to more than one young person in ten.
+
 Among the comparison cities, those with a youth net inflow are three: Incheon (+1.39%), Seoul (+0.37%) and Daejeon (+0.02%); Ulsan (-0.47%), Daegu (-1.03%) and Busan (-1.13%) have a net outflow. Gwangju's value is lower than those of Daegu and Busan. The Gwangju Institute projects Gwangju's population in 2050 at around 1.2 million.[^16]
 
 The largest reason for leaving is work. Among the reasons Gwangju's young people gave for moving out, work (employment and job change) was 46.9%, family (marriage and cohabitation) 24.8%, education 12.4% and housing 7.7% (Figure 3).[^16] These add up to 91.8%, and the other 8.2% is other reasons. The target differs from the national values above, so the two are not compared directly.
@@ -941,7 +947,7 @@ The youth employment rate published by the labor offices is normally the share o
 
 On the unemployment rate, in December 2025 Gwangju's 5.9% was third among the 17 and Jeonnam's 6.4% second, against a national average of 4.1%. The employment rate for all ages that year was 66.5% in Gwangju, the lowest after Daegu, while Jeonnam's 70.4% was on the high side.[^28]
 
-Large differences sit inside a single metropolitan figure. In the Ministry of Data and Statistics' Regional Employment Survey for the second half of 2025, the employment rate for ages 15 to 29 was 41.8% in Gwangju's Seo District and 34.3% in Nam District, and 62.7% in Jeonnam's Wando and 19.0% in Damyang (Figure 5).[^29] Between districts in the same city the gap is 7.5 percentage points, and between counties in the same province it is 3.3-fold. An employment rate cannot tell the quality of the jobs. Whether a high employment rate in a rural county means young people have the jobs they wanted cannot be known from this value alone.
+Large differences sit inside a single metropolitan figure. In the Ministry of Data and Statistics' Regional Employment Survey for the second half of 2025, the employment rate for ages 15 to 29 was 41.8% in Gwangju's Seo District and 34.3% in Nam District, and 62.7% in Jeonnam's Wando and 19.0% in Damyang (Figure 5).[^29] Between districts in the same city the gap is 7.5 percentage points, and between counties in the same province it is 3.3-fold. An employment rate cannot tell the quality of the jobs. It also takes everyone aged 15 to 29 as its denominator, so it can come out low where many people are studying and high in counties where young people have left for university and those who remain are more often at work. That is why gaps between districts and counties should not be read straight as gaps in jobs but alongside the share of young people in education. The values in this study include no enrollment ratio, so only the size of the gap is stated and its cause is left open. Whether a high employment rate in a rural county means young people have the jobs they wanted cannot be known from this value alone.
 
 <figure class="chart" id="fig5">
 <figcaption><b>Figure 5</b> Employment rate aged 15–29, second half of 2025 (%)</figcaption>
@@ -1138,6 +1144,8 @@ According to an announcement by a lawmaker's office that analyzed ARKO data, of 
 </figure>
 
 In the first year, 2024, when film was excluded, regional differences were small. The share of musical use was 40.9% in the capital region and 41.1% outside it.[^40] In 2026, when film came in and the cap on bookings outside the capital region opened to twice that of the capital region, regional differences grew. Whether this share came from young people's taste or from the system opening film to them cannot be decided from payment data alone. Jo Yun-jeong and Baek Seon-hye surveyed 990 participants in the Seoul Youth Culture Pass and sorted users into low-interest, interested and enthusiast types by items such as attendance frequency and interest. The program’s effect was largest in numbers among enthusiasts, but the change in interest in and familiarity with performance before and after the program was larger among the low-interest type.[^42] Where the money was spent and where it moved young people are different questions. That is why Pass payments in the Special City need to be measured by change among types of users as well as by the makeup of use.
+
+This can be read against the usual viewing pattern of people in their twenties nationwide. Of their 4.8 average visits, 3.7 are to the cinema, so film’s share is about 77% (author’s calculation), and the film share of 77.5% in Gwangju’s Pass payments is almost the same. Seoul’s 64.2% is lower. If Pass payments follow the usual makeup of attendance, the Pass is closer to supporting what young people already do, and Seoul’s lower value may mean that a larger share moved to performances other than film there. But the 2026 Pass covers 19- and 20-year-olds while the survey’s twenties are 20 to 29, and the Pass caps film bookings, so the two values are used only to gauge direction.
 
 The size of the money is about to grow. When it finalized the 2027 budget, the Ministry of Culture raised the Pass from 36.1 billion to 685.5 billion won. The government proposal was 792.5 billion won, extended the target to ages 19 to 34 with annual payments, raised the number of beneficiaries from about 280,000 to 6.43 million, and set the support per person at 100,000 won in the capital region and 150,000 won outside it.[^13][^8] Multiplying the 150,000 won per person outside the capital region in the government proposal's breakdown by all 529,719 people aged 19 to 34 in the Special City gives about 79.5 billion won (author's calculation). That is 2.8 times Gwangju's 2025 performance ticket sales of 28.3725 billion won.[^37] The Pass is also used for films, books and exhibitions, not only performances, it is not spent only within this city, and some young people will not apply, so this multiplication is used only as a scale for gauging size.
 
