@@ -1,12 +1,12 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 5"
-title_ko: "하위문화와 문화행정, 그리고 답"
+title_ko: "AI 예술은 하위문화일까?"
 series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
 series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
 series_no: 5
 series_of: 5
 dek_en: A serial in Korean on when work made with AI becomes art.
-dek_ko: AI 예술은 하위문화인가, 행정은 무엇을 해야 하는가, 두 조건이 함께 충족된 예는 있는가.
+dek_ko: 행정은 AI 예술을 어떻게 다뤄야 할까. 두 조건이 함께 충족된 예가 있는지도 묻고 연재를 맺는다.
 cover_en: Nano Banana and the taped banana, Part 5
 cover_ko: 하위문화인가, 행정은 무엇을 하나
 tag_en: Contribution

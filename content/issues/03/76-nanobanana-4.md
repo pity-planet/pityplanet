@@ -1,6 +1,6 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 4"
-title_ko: "윤리와 미적 판단, 열한 번째 예술"
+title_ko: "AI 예술은 열한 번째 예술이 될 수 있을까?"
 series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
 series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
 series_no: 4

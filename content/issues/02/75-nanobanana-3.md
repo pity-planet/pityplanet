@@ -1,6 +1,6 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 3"
-title_ko: "AI 예술은 누가 갖고, 누가 답하는가"
+title_ko: "AI 예술, 소유권과 책임"
 series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
 series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
 series_no: 3

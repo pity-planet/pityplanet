@@ -1,10 +1,10 @@
 ---
 title_en: "A Place to See a Name Off"
-title_ko: "광주광역시라는 이름을 보내며"
+title_ko: "사라진 이름 광주광역시, 헤집어 적기"
 dek_en: Opening letter for Issue 3.
-dek_ko: 법에서 사라진 이름과 제도를 읽는 태도, 그리고 3호 「장례식」.
+dek_ko: 광주광역시라는 이름이 법에서 사라진 뒤, 그 이름 아래 쌓인 일을 어디에 적어 둘지 묻는다.
 cover_en: A Place to See a Name Off
-cover_ko: 광주광역시라는 이름을 보내며
+cover_ko: 사라진 이름 광주광역시, 헤집어 적기
 tag_en: Opening
 tag_ko: 여는 글
 section: 여는 글
