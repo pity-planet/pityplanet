@@ -406,8 +406,8 @@ AI 시대의 새 창작자에게도 같은 기준을 댈 수 있다. 2회에서 
 27. Weixin Liang et al., 「Quantifying large language model usage in scientific papers」, Nature Human Behaviour, 2025. 논문과 프리프린트 분석.
 28. Ahmed Elgammal et al., 「CAN: Creative Adversarial Networks, Generating ‘Art’ by Learning About Styles and Deviating from Style Norms」, ICCC 2017. 기존 화풍에서 벗어나도록 조정한 생성 신경망 연구.
 29. Akiyuki Shinbo, 《마법소녀 마도카☆마기카》 극장판 관련 인터뷰 재수록. 신보의 장르 관습에 대한 태도와 이누카레의 협업.
-30. 「ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns」, 2025년 3월 28일자 보도(통신 기사 재게재). 지브리풍 이미지 유행과 저작권 논의. CBC Kids News 등도 같은 시기에 보도했다.
-31. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 영국 고등법원, 2025년 11월 4일 판결.
+30. 「ChatGPT's viral Studio Ghibli-style images highlight AI copyright concerns」, 2025.3.28자 보도(통신 기사 재게재). 지브리풍 이미지 유행과 저작권 논의. CBC Kids News 등도 같은 시기에 보도했다.
+31. Getty Images (US) Inc. v Stability AI Ltd [2025] EWHC 2863 (Ch), 영국 고등법원, 2025.11.4 판결.
 32. D. Bondy Valdovinos Kaye, Kylie Pappalardo, Joanne Gray, 「In the style of: exploring industry, creator and legal implications of copying style through generative AI」, 2025. 생성형 AI의 스타일 모방과 창작자 권리 연구.
 33. Daisuke Okabe et al., 「Analysis of narratives related to authorship of experts confronted with image generation AI」, Cognitive Studies, 2025. 이미지 생성 AI와 창작자의 저자성 인식 연구.
 34. Ziv Epstein et al., 「Art and the science of generative AI」, Science 380(6650), 2023, pp. 1110–1111. 생성형 AI와 창작을 둘러싼 질문의 정리.
