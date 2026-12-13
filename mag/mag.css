@@ -542,3 +542,8 @@ main button[data-pal],main button[data-save],main button[data-share],.btn{font-f
 .vtabs a{font-family:'MagPx','MagKR',sans-serif}
 
 .ix .row .g,.ix .row .n{font-family:'MagPx','MagKR',sans-serif}
+
+html[lang=ko] .art-text :is(p,li,aside,figcaption,blockquote,td,th,.tcap,.src,.gloss),
+html[lang=ko] .summary .sb,html[lang=ko] .summary .sp,html[lang=ko] .prose p,
+html[lang=ko] :is(.fc-d,.row .d,.dek,.lede,.cat-l){word-break:normal;line-break:strict;overflow-wrap:break-word;text-justify:inter-character}
+html[lang=en] :is(.art-text aside,.art-text figcaption,.art-text blockquote,.art-text .gloss,.summary .sp,.prose p,.fc-d,.row .d,.dek,.lede){word-break:normal;hyphens:auto;-webkit-hyphens:auto}
