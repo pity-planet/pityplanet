@@ -13,13 +13,12 @@ topic: 인터넷문화
 category_ko: 인터넷문화
 category_en: Internet Culture
 category: net
-order: 8
+order: 9
 author: 에디터 @yhk
 summary_ko: 2026년 5월부터 8월까지 5·18 기념일의 상품 프로모션, 개표방송 안내 영상, 고교야구 경기장의 구호, 통합특별시의 약칭이 인터넷에서 광주와 전남의 이름을 서로 다른 모양으로 불러냈다. 이 글은 그 이름을 밖에서 붙은 이름, 지역이 안에서 붙인 이름, 제도가 붙인 이름의 세 층으로 나누어 학술 연구와 공개된 조사, 수사·판결 보도로 읽는다.\n5·18기념재단의 온라인 모니터링에서 2025년 2~11월 왜곡·폄훼 게시물은 5,182건으로 전년 같은 기간의 세 배였고, 디시인사이드가 가장 많았으며 유튜브는 34건에서 217건으로 늘었다. 네이버 뉴스 댓글에서는 지역 혐오가 가장 큰 분류였다. 2026년에는 같은 기호가 상품, 구호, 공공 영상, 생성형 AI로 만든 가짜 신문 지면의 형식으로 옮겨 다녔다.\n5·18 특별법과 플랫폼의 대응은 글이 올라온 뒤에 시작되어 이 속도를 따라가지 못했다. 네이버 댓글의 82.38%는 이용자 신고로 지워졌고 자동 필터가 가린 것은 8.48%였으며, 법 집행도 사건 하나씩 이루어졌다. 한편 노잼도시와 동리단길, 지자체 숏폼은 지역이 이름을 되받거나 다시 쓰는 방법이었고, 통합특별시의 약칭과 누리집 주소는 이름을 문자열로 바꾸어 구역 개편 논쟁으로 이어졌다.\n이 글은 기념일 전에 쓸 점검 질문, 맥락을 앞세운 콘텐츠, 집행 통계의 공개를 제안하고 2027년에 볼 일정과 지표를 정리한다. 건수와 비율은 재단과 연구진의 기준에 따른 값이며, 수사 중인 사건은 의도와 책임을 판단하지 않았다.
 summary_en: From May to August 2026 a product promotion on the May 18 anniversary, a vote-counting guide video, a chant at a high-school baseball game and the short name of the integrated city called up the names of Gwangju and Jeonnam in different ways. The article reads those names in three layers, names put on from outside, names the region gives itself, and names set by institutions, using research papers, published surveys and reports on investigations and rulings.\nIn the May 18 Memorial Foundation's online monitoring, posts distorting or disparaging the uprising from February to November 2025 numbered 5,182, three times the same months a year before. DCinside had the most, and YouTube rose from 34 to 217. In Naver News comments, regional hatred was the largest category. In 2026 the same signs moved through product promotions, chants, public videos and a fake newspaper page made with generative AI.\nThe special act on May 18 and the platforms' responses start after a post is up and have not kept pace. In Naver comments 82.38% were removed by user reports and 8.48% by the automatic filter, and enforcement proceeds one case at a time. The "no-jam city" label, the Dongni-dan-gil street name and municipal short videos were ways for the region to answer or rewrite its names, while the integrated city's short name and web address turned a name into a string and led into the dispute over redrawing districts.\nThe article proposes check questions for anniversaries, content that puts context first, and published enforcement statistics, and lists the dates and indicators to watch in 2027. Counts and ratios follow the criteria of the Foundation and the researchers, and no judgment is made on intent or responsibility in cases under investigation.
 tags: 전남광주 / Jeonnam-Gwangju / 全南光州 / Jeonnam-Gwangju / 5·18 왜곡 / 5·18 distortion / 5·18歪曲 / distorsion du 5·18 / 노잼도시 / no-jam city / ノジェム都市 / ville ennuyeuse / 밈 / meme / ミーム / mème / 생성형 AI / generative AI / 生成AI / IA générative / 플랫폼 책임 / platform liability / プラットフォーム責任 / responsabilité des plateformes / 지역 이름 / place names / 地域名 / noms de lieux
 date: 2026-12-24
-draft: true
 ---
 === ko
 <p class="kw"><span>주제어</span> 전남광주, 인터넷 문화, 지역 낙인, 5·18 왜곡, 노잼도시, 밈, 생성형 AI, 플랫폼 책임, 행정통합, 지역 이름</p>
@@ -206,7 +205,7 @@ draft: true
 
 광주경찰청 사이버범죄수사대는 5월 24일 5·18 특별법 위반과 명예훼손, 업무방해 혐의로, 5월 21일 새벽 이 이미지를 자신의 계정에 올린 50대 여성을 입건했다.[^31] 7월 6일에는 같은 수사대가 이 이미지를 5월 18일 오전 처음 게시한 20대 남성을 검거했다고 밝혔다. 그는 생성형 AI 프로그램으로 지면 이미지를 만들었고, 5·18이 북한 지령을 받은 간첩의 소행이라는 점을 사람들이 믿게 하고 싶었다고 진술했다. 이미지를 다시 올린 5명도 같은 혐의로 함께 검거되었는데 50대 여성이 여기에 들어 있다.[^32] 이미지에는 AI로 만들었다는 표시가 있었다.[^30] 원글은 경찰 수사가 시작되자 삭제되었지만 다시 가공된 게시물이 계속 퍼졌다.[^21]
 
-경찰청은 허위정보 유포 단속 태스크포스를 통해 5·18 관련 허위 사실을 퍼뜨린 계정 74개를 수사했고 9명을 검거해 3명을 검찰에 넘겼다고 7월 6일 밝혔다.[^33] 이런 형식은 처음이 아니다. 2024년 5월에는 로블록스에 올라온 이용자 제작 게임 '그날의 광주'가 누적 이용자 1만 5,000명을 넘겼는데, 게임머니로 아이템을 사면 북한군이 될 수 있고 게임 안의 땅굴을 따라가면 인공기와 북한 노래가 나와 북한군 개입설을 그대로 되풀이했다. 한 초등학생이 제보해 알려졌고 로블록스는 사과하며 게임을 내렸으며, 재단은 추가 법적 대응은 하지 않되 감시를 강화하겠다고 밝혔다.[^34] 호남대의 김덕모 교수는 신문과 같은 매스미디어의 형식을 빌린 허위 정보가 더 쉽게 믿어진다고 지적했다.[^21]
+경찰청은 허위정보 유포 단속 태스크포스를 꾸려 5·18 관련 허위 사실을 퍼뜨린 계정 74개를 수사했고 9명을 검거해 3명을 검찰에 넘겼다고 7월 6일 밝혔다.[^33] 이런 형식은 처음이 아니다. 2024년 5월에는 로블록스에 올라온 이용자 제작 게임 '그날의 광주'가 누적 이용자 1만 5,000명을 넘겼는데, 게임머니로 아이템을 사면 북한군이 될 수 있고 게임 안의 땅굴을 따라가면 인공기와 북한 노래가 나와 북한군 개입설을 그대로 되풀이했다. 한 초등학생이 제보해 알려졌고 로블록스는 사과하며 게임을 내렸으며, 재단은 추가 법적 대응은 하지 않되 감시를 강화하겠다고 밝혔다.[^34] 호남대의 김덕모 교수는 신문과 같은 매스미디어의 형식을 빌린 허위 정보가 더 쉽게 믿어진다고 지적했다.[^21]
 
 ### 5. 달라진 인식
 
