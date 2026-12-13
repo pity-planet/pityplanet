@@ -19,7 +19,6 @@ summary_ko: "〈Spirit of Eden〉이 발매 당시 외면받다가 뒤늦게 발
 summary_en: "The popular story that Spirit of Eden was ignored on release and rediscovered later does not fit the evidence: most 1988 British reviews were favourable. Its autonomy rested on earlier hit albums, cross-subsidy inside EMI, and the labour of the producer and seventeen musicians. The 1981 option contract and the 1989 Court of Appeal's counting of dates shaped the band's legal position. The album's later standing was built by compilations, lists, the genre name post-rock, reissues and the author's withdrawal, and it fits today's catalogue-driven market. The reading uses Bourdieu, Becker and the production-of-culture perspective."
 tags: 토크 토크 / Talk Talk / トーク・トーク / Talk Talk / 스피릿 오브 에덴 / Spirit of Eden / スピリット・オブ・エデン / Spirit of Eden / 마크 홀리스 / Mark Hollis / マーク・ホリス / Mark Hollis / 포스트록 / post-rock / ポストロック / post-rock / 문화생산의 장 / field of cultural production / 文化生産の場 / champ de production culturelle / 옵션 조항 / option clause / オプション条項 / clause d'option
 video_urls: https://www.youtube.com/watch?v=AFQETve1wS0, https://www.youtube.com/watch?v=AD8M_HVauls, https://www.youtube.com/watch?v=1EbnS4KqeAo, https://www.youtube.com/watch?v=8hJwVIQsAWU
-draft: true
 date: 2026-12-12
 ---
 === ko
