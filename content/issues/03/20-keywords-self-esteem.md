@@ -87,7 +87,7 @@ draft: true
 2. 한국청소년상담복지개발원. 「2025 청소년 마음기록」. 2025.3.27. (뉴시스 보도 https://www.newsis.com/view/NISX20250327_0003115507)
 3. James, William. 『The Principles of Psychology』. New York: Henry Holt. 1890.
 4. Rosenberg, Morris. 『Society and the Adolescent Self-Image』. Princeton: Princeton University Press. 1965.
-5. Schmitt, David P., and Jüri Allik. “Simultaneous Administration of the Rosenberg Self-Esteem Scale in 53 Nations.” 『Journal of Personality and Social Psychology』 89(4). 2005. pp. 623–642.
+5. Schmitt, David P., and Jüri Allik. 「Simultaneous Administration of the Rosenberg Self-Esteem Scale in 53 Nations」. 『Journal of Personality and Social Psychology』 89(4). 2005. pp. 623–642.
 6. California Task Force to Promote Self-Esteem and Personal and Social Responsibility. 『Toward a State of Esteem』. Sacramento: California State Department of Education. 1990.
-7. Baumeister, Roy F., Jennifer D. Campbell, Joachim I. Krueger, and Kathleen D. Vohs. “Does High Self-Esteem Cause Better Performance, Interpersonal Success, Happiness, or Healthier Lifestyles?” 『Psychological Science in the Public Interest』 4(1). 2003. pp. 1–44.
-8. Orth, Ulrich, and Richard W. Robins. “The Benefits of Self-Esteem: Reply to Krueger et al. (2022) and Brummelman (2022).” 『American Psychologist』 77(1). 2022. pp. 23–25.
+7. Baumeister, Roy F., Jennifer D. Campbell, Joachim I. Krueger, and Kathleen D. Vohs. 「Does High Self-Esteem Cause Better Performance, Interpersonal Success, Happiness, or Healthier Lifestyles?」 『Psychological Science in the Public Interest』 4(1). 2003. pp. 1–44.
+8. Orth, Ulrich, and Richard W. Robins. 「The Benefits of Self-Esteem: Reply to Krueger et al. (2022) and Brummelman (2022)」. 『American Psychologist』 77(1). 2022. pp. 23–25.
