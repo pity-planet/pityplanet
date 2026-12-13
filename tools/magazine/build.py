@@ -810,6 +810,7 @@ def home_issues(issues, B):
 <span class="fc-b"><span class="fc-cat">{cat_label(c) if c else ''}</span>{series_chip(a)}<strong class="hdf fc-t">{hd(art_title(a, 'en'), art_title(a, 'ko'))}</strong><span class="fc-d">{bi(esc(one_en), esc(one_ko))}</span><span class="fc-a">{esc(au)}</span></span></a></li>''')
     finder = f'''<section class="sec finder" aria-labelledby="fd-h"><div class="in"><div class="kick" id="fd-h">{bi('Find a piece', '글 찾기')}</div>
 <div class="fts" role="group" aria-label="Issue / 호">{itabs}</div><div class="fts" role="group" aria-label="Category / 분류">{ctabs}</div>
+<form class="sf" role="search" action="{B}search/" method="get"><input class="sq" type="search" name="q" autocomplete="off" aria-label="Search / 검색" placeholder="Search / 검색"><button class="sb2" type="submit">{bi("Search", "검색")}</button></form>
 <div class="fd-bar"><p class="fd-n" aria-live="polite"></p><div class="vw" role="group" aria-label="View / 보기"><button type="button" class="fb vb" data-view="list" aria-pressed="false">{bi("List", "목록 보기")}</button><button type="button" class="fb vb on" data-view="cards" aria-pressed="true">{bi("Cards", "카드 보기")}</button></div></div>
 <div class="ix fl" hidden>{''.join(lrows)}</div><ul class="fcs">{''.join(cards)}</ul></div></section>'''
     return banner + finder
@@ -950,6 +951,79 @@ def page_category(issues, B='../../'):
         sec += f'<div class="cat"><h2 class="cat-h">{cat_label(c)}</h2><p class="cat-l">{bi(esc(nbl(c["line_en"])), esc(nbl(c["line_ko"])))}</p></div>' + ''.join(flat_row(B, i, a) for i, a in its)
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Archive', '아카이브')}</div><h1 class="hdf">{hd('By category', '분류별 보기')}</h1>{vtabs(B, 'category')}</div></section>
 <section class="sec"><div class="in"><div class="ix">{sec}</div></div></section></main>{foot(B)}'''
+    return fix(h + body, B)
+
+
+
+def md_plain(t):
+    """검색용 본문: 마크다운·표·그림·각주 표지를 걷어 낸 평문"""
+    t = re.sub(r'<svg.*?</svg>|<style.*?</style>|<script.*?</script>', ' ', t or '', flags=re.S)
+    t = re.sub(r'!\[[^\]]*\]\([^)]*\)', ' ', t)
+    t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', t)
+    t = re.sub(r'\[\^[^\]]+\]:?', ' ', t)
+    t = re.sub(r'<[^>]+>', ' ', t)
+    t = re.sub(r'^\s*(?:[-:| ]{3,}|\|)\s*$', ' ', t, flags=re.M)
+    t = re.sub(r'[#>*_`|\\]+', ' ', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def build_search(issues):
+    meta, body = [], []
+    for iss in issues:
+        col = str(iss['fm'].get('ink') or iss['fm'].get('color') or '#FF3D00')
+        for a in iss['arts']:
+            fm = a['fm']; c = cat_of(fm) or {}
+            ser = ' '.join(str(fm.get(k, '')) for k in ('series_ko', 'series_en'))
+            summ_ko = ' '.join(sum_paras(fm.get('summary_ko', ''))).replace('\u2060', '').replace('\u00a0', ' ')
+            summ_en = ' '.join(sum_paras(fm.get('summary_en', ''))).replace('\u2060', '').replace('\u00a0', ' ')
+            clean = lambda x: str(x or '').replace('\u2060', '').replace('\u00a0', ' ')
+            meta.append({'u': f"issues/{iss['num']}/{a['slug']}/", 'n': int(iss['num']), 'k': col,
+                         'tk': art_title(a, 'ko'), 'te': art_title(a, 'en'),
+                         'dk': clean(g(fm, 'dek', 'ko')), 'de': clean(g(fm, 'dek', 'en')),
+                         'sk': summ_ko, 'se': summ_en,
+                         'g': clean(fm.get('tags', '')) + ' ' + clean(fm.get('tag_ko', '')) + ' ' + clean(fm.get('tag_en', '')),
+                         'a': clean(fm.get('author', '')) or '에디터 @yhk',
+                         'c': c.get('slug', ''), 'ck': c.get('ko', ''), 'ce': c.get('en', ''), 'sr': ser.strip()})
+            body.append(md_plain(a['ko']))
+    write('mag/search.json', json.dumps(meta, ensure_ascii=False, separators=(',', ':')))
+    write('mag/search-body.json', json.dumps(body, ensure_ascii=False, separators=(',', ':')))
+
+
+SEARCHJS = r"""(function(){
+var L=function(){return document.documentElement.lang==='ko'?'ko':'en'};
+var q=document.getElementById('sq'),out=document.getElementById('sres'),note=document.getElementById('sn');
+if(!q)return;var base=document.getElementById('sres').dataset.b;
+var M=null,Bd=null,loading=0;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function rx(t){return new RegExp(t.split('').map(function(c){return c.replace(/[.*+?^${}()|[\]\\/]/g,'\$&')}).join('\s*'),'i')}
+function hl(s,rs){var spans=[];rs.forEach(function(r){var g=new RegExp(r.source,'gi'),m;while((m=g.exec(s))&&m[0].length){spans.push([m.index,m.index+m[0].length])}});spans.sort(function(a,b){return a[0]-b[0]});var o='',p=0;spans.forEach(function(x){if(x[0]<p)return;o+=esc(s.slice(p,x[0]))+'<mark>'+esc(s.slice(x[0],x[1]))+'</mark>';p=x[1]});return o+esc(s.slice(p))}
+function snip(txt,rs){var best=-1;for(var i=0;i<rs.length;i++){var m=rs[i].exec(txt);if(m&&(best<0||m.index<best))best=m.index}if(best<0)return null;var a=Math.max(0,best-40),z=Math.min(txt.length,best+110);return(a>0?'…':'')+txt.slice(a,z)+(z<txt.length?'…':'')}
+function run(){
+ var v=q.value.trim();
+ try{history.replaceState(null,'',v?'?q='+encodeURIComponent(v):location.pathname)}catch(e){}
+ if(!v){out.innerHTML='';note.textContent='';return}
+ if(!M){if(!loading){loading=1;Promise.all([fetch(base+'mag/search.json').then(function(r){return r.json()}),fetch(base+'mag/search-body.json').then(function(r){return r.json()})]).then(function(r){M=r[0];Bd=r[1];run()}).catch(function(){note.textContent=L()==='ko'?'색인을 불러오지 못했다.':'Could not load the index.'})}note.textContent=L()==='ko'?'색인을 불러오는 중':'Loading';return}
+ var terms=v.toLowerCase().split(/\s+/).filter(Boolean),rs=terms.map(rx),lang=L(),res=[];
+ M.forEach(function(m,i){
+  var ti=lang==='ko'?m.tk:m.te,de=lang==='ko'?m.dk:m.de,su=lang==='ko'?m.sk:m.se;
+  var fields=[[m.tk+' '+m.te,10],[m.dk+' '+m.de,4],[m.sk+' '+m.se,4],[m.g+' '+m.a+' '+m.ck+' '+m.ce+' '+m.c+' '+m.sr,6],[Bd[i],1]],sc=0;
+  for(var t=0;t<rs.length;t++){var hit=0;for(var f=0;f<fields.length;f++){if(rs[t].test(fields[f][0])){hit=Math.max(hit,fields[f][1])}}if(!hit)return;sc+=hit}
+  var ex=snip(su,rs)||snip(de,rs)||snip(Bd[i],rs)||(su||de).slice(0,120);
+  res.push({m:m,sc:sc,ti:ti,ex:ex})});
+ res.sort(function(a,b){return b.sc-a.sc||b.m.n-a.m.n});
+ note.textContent=lang==='ko'?res.length+'편':res.length+(res.length===1?' article':' articles');
+ out.innerHTML=res.slice(0,60).map(function(r){var m=r.m;return '<li class="sh" style="--ic:'+m.k+'"><a href="'+base+m.u+'"><span class="sh-n">'+(lang==='ko'?m.n+'호':'No.'+m.n)+'</span><span class="sh-c">'+esc(lang==='ko'?m.ck:m.ce)+'</span><span class="sh-t hdf">'+hl(r.ti,rs)+'</span><span class="sh-x">'+hl(r.ex,rs)+'</span></a></li>'}).join('')||'<li class="sh-0">'+(lang==='ko'?'일치하는 글이 없다.':'No matching article.')+'</li>'}
+q.addEventListener('input',run);
+document.getElementById('sform').addEventListener('submit',function(e){e.preventDefault();run()});
+new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+var m=location.search.match(/[?&]q=([^&]*)/);if(m){q.value=decodeURIComponent(m[1].replace(/\+/g,' '))}run();
+})();"""
+
+
+def page_search(B='../'):
+    h = head(B, 'Search', '검색', 'Search every article.', '모든 글에서 찾는다.')
+    body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('Search', '검색')}</div><h1 class="hdf">{hd('Search', '글 검색')}</h1></div></section>
+<section class="sec"><div class="in"><form id="sform" class="sf sfl" role="search" action="" method="get"><input id="sq" class="sq" type="search" name="q" autocomplete="off" autofocus aria-label="Search / 검색" placeholder="Search / 검색"></form><p id="sn" class="sn" aria-live="polite"></p><ol id="sres" class="shs" data-b="{B}"></ol></div></section></main>{foot(B)}<script src="{B}mag/search.js" defer></script>'''
     return fix(h + body, B)
 
 
@@ -1230,12 +1304,14 @@ def main():
     if issues: FLOW_FILL = ' / '.join(g(a['fm'], 'cover', 'en') for a in issues[0]['arts'] if g(a['fm'], 'cover', 'en'))
     TICK = ticker_html(issues)
     if issues: COLO = f".webwobble / No.{int(issues[0]['num']):02d} / {issues[0]['fm'].get('date', '')}"
-    for old in ('issues', 'about', 'projects', 'series'):
+    for old in ('issues', 'about', 'projects', 'series', 'search'):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
     SERIES.clear(); SERIES.update(build_series(issues))
     pages = {'index.html': page_home(issues), 'issues/index.html': page_archive(issues), 'issues/category/index.html': page_category(issues), 'issues/all/index.html': page_all(issues),
              'about/index.html': page_about()}
     pages['series/index.html'] = page_series_index()
+    pages['search/index.html'] = page_search()
+    build_search(issues); write('mag/search.js', SEARCHJS)
     for sl in SERIES: pages[f'series/{sl}/index.html'] = page_series(sl)
     for iss in issues:
         pages[f"issues/{iss['num']}/index.html"] = page_issue(iss)
