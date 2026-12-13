@@ -749,7 +749,7 @@ def page_all(issues, B='../../'):
 
 
 def page_archive(issues, B='../'):
-    h = head(B, 'Issues', '호 목록', 'Every issue of .webwobble, newest first.', '.webwobble의 모든 호. 최신 호부터.')
+    h = head(B, 'Issues', '호 목록', 'Every issue of .webwobble, newest first.', '.webwobble에서 낸 호를 최신 호부터 모았다.')
     if issues:
         items = ''
         for i in issues:
@@ -770,7 +770,7 @@ def printlink(issue, B):
     n = issue['num']
     if not os.path.exists(os.path.join(ROOT, 'print', f'webwobble-{n}.pdf')): return ''
     return (f'<p class="printlink"><a href="{B}print/webwobble-{n}.pdf">{bi("Print edition (PDF)", "인쇄판 PDF")}</a>'
-            f'<span>{bi("The issue as it goes to paper: 210 × 275 mm, trim size.", "종이로 묶는 1호를 판형 그대로 읽는다. 210 × 275mm, 재단 크기.")}</span></p>')
+            f'<span>{bi("The issue as it goes to paper: 210 × 275 mm, trim size.", "종이에 찍히는 판형 그대로 본다. 210 × 275mm, 재단 크기.")}</span></p>')
 
 
 def page_issue(issue, B='../../'):
@@ -902,15 +902,15 @@ def page_about(B='../'):
     body = f'''{nav(B)}<main><section class="pagehd"><div class="in"><div class="kick">{bi('About', '소개')}</div><h1 class="hdf">{hd('About .webwobble', '.webwobble 소개')}</h1></div></section>
 <section class="sec"><div class="in prose">
 <p class="first">{bi(DESC_EN, DESC_KO)}</p>
-<p>{bi('A recommendation feed starts choosing what we like. A service shuts down and the records kept there go with it. An administrative merger redraws the map and an old place name drops out of documents. Each looks small, yet each changes a person\'s daily life or a region\'s memory. .webwobble does not report these as news. It reads the papers and primary documents behind them, follows the scenes where they happen, and works the question out slowly.', '추천 피드가 취향을 대신 고르기 시작했다. 서비스가 문을 닫으면 거기 쌓아 둔 기록도 함께 사라진다. 행정구역이 합쳐지면 오래 쓰던 지명이 문서에서 빠진다. 하나하나는 작아 보여도 한 사람의 일상과 한 지역의 기억을 바꾸는 일이다. .webwobble은 이런 변화를 뉴스로 전하지 않는다. 그 뒤에 놓인 논문과 1차 자료를 읽고, 변화가 일어나는 장면을 따라가며, 질문을 천천히 풀어 간다.')}</p>
+<p>{bi('A recommendation feed starts choosing what we like. A service shuts down and the records kept there go with it. An administrative merger redraws the map and an old place name drops out of documents. Each looks small, yet each changes a person\'s daily life or a region\'s memory. .webwobble does not report these as news. It reads the papers and primary documents behind them, follows the scenes where they happen, and works the question out slowly.', '추천 피드가 취향을 대신 고르기 시작했다. 서비스가 문을 닫으면 거기 쌓아 둔 기록도 함께 사라진다. 행정구역이 합쳐지면 오래 쓰던 지명이 문서에서 빠진다. 하나하나는 작아 보여도 한 사람의 일상과 한 지역의 기억을 바꾸는 일이다. .webwobble은 이런 변화를 뉴스로 전하지 않는다. 그 뒤에 놓인 논문과 1차 자료를 읽고, 변화가 일어나는 자리까지 가서 오래 붙들고 있는다.')}</p>
 <h2 class="hdf">{hd('The name', '이름의 뜻')}</h2>
-<p>{bi('.web is the web, and wobble is the shake of a spinning top just before it falls. Nobody yet knows which way the web\'s changes will tip over, so this magazine takes the shaking itself as its subject.', '.web은 웹이고 wobble은 팽이가 쓰러지기 직전에 떠는 모양이다. 웹에서 일어나는 변화는 아직 어느 쪽으로 쓰러질지 정해지지 않았다. 이 매거진은 그 떨림을 다룬다. 읽는 방법은 길게, 자료에 기대어, 쉬운 말로 쓰는 것이다.')}</p>
+<p>{bi('.web is the web, and wobble is the shake of a spinning top just before it falls. Nobody yet knows which way the web\'s changes will tip over, so this magazine takes the shaking itself as its subject.', '.web은 웹이고 wobble은 팽이가 쓰러지기 직전에 떠는 모양이다. 웹에서 일어나는 변화는 아직 어느 쪽으로 쓰러질지 정해지지 않았다. 이 매거진은 그 떨림을 자료에 기대어 길게 읽고, 쉬운 말로 쓴다.')}</p>
 <h2 class="hdf">{hd('What it reads', '무엇을 읽는가')}</h2>
-<p>{bi('Pieces are sorted by subject into eight labels. .think takes philosophy, .culture takes culture, .play introduces music, film and genres, .net covers internet culture, .report holds special reports, .policy covers cultural policy, and .local covers regions. .nonsense is a column that closes every issue. Taste, platforms, archives, institutions and place names run through all of them.', '글은 주제에 따라 여덟 가지 이름으로 나눈다. .think는 철학, .culture는 문화, .play는 음악과 영상, 장르를 소개하는 글, .net은 인터넷 문화, .report는 기획기사, .policy는 문화정책, .local은 지역을 다룬다. .nonsense는 매 호 맨 끝에 실리는 연재 「헛소리」다. 취향과 플랫폼, 보존, 제도, 지명이 이 분류를 가로지르며 반복해서 나온다.')}</p>
+<p>{bi('Pieces are sorted by subject into eight labels. .think takes philosophy, .culture takes culture, .play introduces music, film and genres, .net covers internet culture, .report holds special reports, .policy covers cultural policy, and .local covers regions. .nonsense is a column that closes every issue. Taste, platforms, archives, institutions and place names run through all of them.', '글은 주제에 따라 여덟 가지 이름으로 나눈다. .think는 철학, .culture는 문화, .play는 음악과 영상, 장르를 소개하는 글, .net은 인터넷 문화, .report는 기획기사, .policy는 문화정책, .local은 지역을 다룬다. .nonsense는 매 호 맨 끝에 실리는 연재 「헛소리」다. 분류가 달라도 취향과 플랫폼, 보존, 제도, 지명 이야기가 자꾸 겹친다.')}</p>
 <p>{bi('Beyond the subject labels, each piece carries a form label. A Feature opens an issue, Research follows a question through academic sources and figures, a Record gathers dates and numbers, a Note reads one fact briefly, a Contribution is a piece sent in, a Proposal sets out what to do next, a Sourcebook lists official documents, and an Index closes the issue with numbers, a glossary and sources.', '주제 이름과 별도로 글에는 형식 이름이 붙는다. 특집은 한 주제를 길게 따라가며 호를 열고, 연구는 학술 문헌과 수치로 질문을 따진다. 기록은 연표와 수치를 한자리에 모으고, 노트는 사실 하나를 짧게 읽는다. 기고는 투고로 들어온 글이고, 제안은 읽은 것을 바탕으로 앞으로 할 일을 적는다. 자료는 공식 문서를 항목별로 모으고, 색인은 숫자와 용어, 출처로 호를 닫는다.')}</p>
 <h2 class="hdf">{hd('The issues', '호 구성')}</h2>
 <p>{bi('An issue has one name and one question. No.01 \u201cWhims of the Age; Can an Algorithm Become Taste?\u201d (November 2026) asks whether being recommended things can turn into liking them. No.02 \u201cDigital Archive Moving Day; The Vanishing Web\u201d (December 2026) follows records that disappear when a service closes. No.03 \u201cFuneral; Strategic Regret for the Times\u201d (January 2027) opens with a feature on Gwangju\u2019s place names and also carries cultural policy, young people and politics, intellectual property, criticism, and the series on taste and keywords.', '한 호에는 이름 하나와 질문 하나가 있다. 1호 「시대의 변덕; 알고리즘은 취향이 될 수 있을까」(2026년 11월)는 추천받는 일이 좋아하는 마음으로 바뀔 수 있는지 묻는다. 2호 「디지털 아카이브 이삿짐; 사라지는 웹」(2026년 12월)은 서비스가 문을 닫을 때 함께 없어지는 기록을 따라간다. 3호 「장례식; 전략적 시대유감」(2027년 1월)은 광주의 지명을 다룬 특집을 비롯해 문화정책, 청년과 정치, 지식재산, 평론, 취향과 키워드 연재를 함께 싣는다.')}</p>
-<p>{bi('Every issue comes out on the web and in print at the same time, with the same pieces. Each piece opens with a summary, so a reader knows the argument before reading on. Every page has an English and a Korean version, and the button at the top right switches between them.', '한 호는 웹과 인쇄본으로 같은 글을 함께 낸다. 글마다 맨 위에 요약문이 있어서 읽기 전에 글의 줄거리를 알 수 있다. 모든 페이지에 영어판과 한국어판이 있고, 오른쪽 위 버튼으로 바꾼다.')}</p>
+<p>{bi('Every issue comes out on the web and in print at the same time, with the same pieces. Each piece opens with a summary, so a reader knows the argument before reading on. Every page has an English and a Korean version, and the button at the top right switches between them.', '한 호는 웹과 인쇄본으로 같은 글을 함께 낸다. 글마다 맨 위에 요약이 있어 본문에 들어가기 전에 줄거리를 먼저 볼 수 있다. 모든 페이지에 영어판과 한국어판이 있고, 오른쪽 위 버튼으로 바꾼다.')}</p>
 <p>{bi('Editor: @yhk. Artwork and merchandise live on the family site, pityplanet.', '에디터는 @yhk다. 그림과 굿즈는 패밀리 사이트 pityplanet에서 만날 수 있다.')}</p>
 <p><a class="btn" href="{B}issues/">{bi('All issues', '호 목록')} →</a></p>
 <h2 class="hdf" id="fonts">{hd('Fonts', '글꼴')}</h2>
