@@ -219,7 +219,7 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 CSS += """
 /* widows/orphans: balanced dek, pretty body-ish text; last two words are bound by NBSP at build time */
 .dek,.lede,.row .d,.fc-d,.cat-l{text-wrap:pretty}
-.dek{text-wrap:balance}
+.dek{text-wrap:pretty;text-align:justify;text-justify:inter-character}
 .summary .sb .sp,.sr-d{text-wrap:pretty}
 """
 
@@ -248,9 +248,9 @@ CSS += """
 
 CSS += """
 .catchip a,.byline a.au{color:inherit;text-decoration:none}.catchip a:hover,.byline a.au:hover{text-decoration:underline}
-.art-text h2 .hl{font-family:'MagPx','MagKR',sans-serif;font-size:.5em;margin-left:.5em;border:0;background:none;color:var(--ic,#FF3D00);cursor:pointer;opacity:0;vertical-align:middle;padding:0 .3em}
-.art-text h2:hover .hl,.art-text h2 .hl:focus{opacity:1}
-@media(hover:none){.art-text h2 .hl{opacity:.6}}
+.art-text h2 .hl,.art-text h3 .hl{font-family:'MagPx','MagKR',sans-serif;font-size:.5em;margin-left:.5em;border:0;background:none;color:var(--ic,#FF3D00);cursor:pointer;opacity:.4;vertical-align:middle;padding:0 .3em}
+.art-text h2:hover .hl,.art-text h3:hover .hl,.hl:focus{opacity:1}
+@media(hover:none){.art-text h2 .hl,.art-text h3 .hl{opacity:.6}}
 .shr{display:flex;gap:.5rem;margin:.6rem 0 0}
 .shb{font-family:'MagPx','MagKR',sans-serif;font-size:.78rem;border:1px solid currentColor;background:none;color:inherit;padding:.25rem .6rem;cursor:pointer}
 .shb:hover{background:#101010;color:#f7f3ea}
