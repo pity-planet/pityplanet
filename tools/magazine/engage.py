@@ -72,9 +72,10 @@ def bar(B, issue_num, a, title_en, title_ko, kind, comments=False, esc=html.esca
     msg = '<p class="act-msg" role="status" aria-live="polite"></p>'
     label = f'role="group" aria-label="Share and save / 공유와 저장"'
     if kind == 'top':
-        return f'<div class="act act-top" {label} {attrs}>{like}{save}{copy_}{native}{sns}{cm}{msg}</div>'
+        return (f'<div class="act act-top" {label} {attrs}><div class="ag ag-a">{like}{save}</div><div class="ag ag-b">{copy_}{native}{cm}</div>'
+                f'<div class="ag ag-s">{sns}</div>{msg}</div>')
     return (f'<section class="act act-end" {label} {attrs}><p class="kick">{_bi("Share and save", "공유와 저장")}</p>'
-            f'<div class="act-row">{like}{save}{saved}{cm}</div><div class="act-row">{copy_}{native}{sns}</div>{msg}</section>')
+            f'<div class="act-row ag ag-a">{like}{save}{saved}{cm}</div><div class="act-row ag ag-s">{copy_}{native}{sns}</div>{msg}</section>')
 
 
 def saved_main(B, esc=html.escape):

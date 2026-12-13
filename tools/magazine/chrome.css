@@ -1,0 +1,115 @@
+/* header chrome: menu button + logo lock-up, menu panel, search / language cells, and the share / like / save bar.
+   Pixel type (MagPx), 1px ink lines, square corners, one spot colour (var(--a)). No animation beyond colour changes. */
+
+/* ---------- header, shared ---------- */
+.top .in{gap:16px}
+.lock{display:flex;align-items:center;flex:none;position:relative}
+#mbtn{flex:none;display:flex;align-items:center;justify-content:center;margin:0;padding:0;border:0;border-radius:0;cursor:pointer;color:inherit;background:none;-webkit-tap-highlight-color:transparent}
+#mbtn svg{display:block}
+#mbtn .mi-close{display:none}
+#mbtn[aria-expanded=true] .mi-open{display:none}
+#mbtn[aria-expanded=true] .mi-close{display:block}
+#mbtn:focus-visible,#sbtn:focus-visible,#lg:focus-visible,#mpanel a:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.lock .brand.wm{flex:none;display:flex;align-items:center;min-height:0!important;height:100%;box-sizing:border-box}
+.top nav{margin-left:auto}
+.tools{display:flex;align-items:center;flex:none;margin-left:8px}
+#sbtn,#lg{display:inline-flex;align-items:center;justify-content:center;height:34px;margin:0;border:1px solid var(--k);border-radius:0;background:transparent;color:var(--k);font:700 11px/1 'MagPx','MagKR',sans-serif;letter-spacing:0;cursor:pointer;text-decoration:none;transition:background .15s,color .15s}
+#sbtn{width:34px;padding:0}
+#lg{min-width:44px;padding:0 10px;margin-left:-1px}
+#sbtn:hover,#lg:hover,#sbtn:focus-visible,#lg:focus-visible{background:var(--k);color:var(--p)}
+#sbtn svg{display:block}
+
+/* ---------- menu panel, shared structure ---------- */
+#mpanel[hidden]{display:none}
+#mpanel{display:block;margin:0;position:absolute;left:0;right:0;top:100%;z-index:60;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
+#mpanel .in{display:grid;align-items:start;align-content:start;gap:0;height:auto!important;min-height:0!important}
+#mpanel .mg{display:contents}
+#mpanel .mh{display:none}
+#mpanel a{position:relative;display:grid;text-decoration:none;color:inherit;font-family:'MagPx','MagKR',sans-serif;letter-spacing:0;transition:background .12s,color .12s}
+#mpanel .mn{font-style:normal;font-weight:700}
+#mpanel .ml{font-weight:700}
+#mpanel .mt{font-weight:400}
+#mpanel .ma{font-style:normal;opacity:0}
+#mpanel a:hover .ma,#mpanel a:focus-visible .ma{opacity:1}
+#mpanel .mf{margin:0;display:flex;align-items:center;gap:20px;grid-column:1/-1;font:400 11px/1 'MagPx','MagKR',sans-serif}
+#mpanel .mf-s{flex:1;min-width:0;overflow:hidden;white-space:nowrap;letter-spacing:.35em}
+#mpanel .mf-t{flex:none}
+@media(prefers-reduced-motion:reduce){#mpanel a,#sbtn,#lg{transition:none}}
+
+/* ---------- lock-up (menu button + logo in one outlined box) and cream index card ---------- */
+.lock{height:34px;border:1px solid var(--k)}
+#mbtn{width:32px;height:32px;border-right:1px solid var(--k);transition:background .12s}
+#mbtn:hover,#mbtn[aria-expanded=true]{background:var(--a);color:var(--af,#0B0B0B)}
+.lock .brand.wm{width:151px;padding:0 12px 0 11px}
+#mpanel{background:var(--p);border-top:1px solid var(--k);border-bottom:1px solid var(--k);box-shadow:0 7px 0 var(--a)}
+#mpanel .in{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:0 56px;padding-top:26px;padding-bottom:0}
+#mpanel .mg{display:block}
+#mpanel .mh{display:flex;align-items:baseline;gap:10px;margin:0 0 12px;padding-bottom:10px;border-bottom:2px solid var(--k);font-size:14px;line-height:1}
+#mpanel .mh small{font:400 11px/1 'MagPx','MagKR',sans-serif;color:var(--m)}
+#mpanel .mh .cl{font-size:16px}
+#mpanel .mh .cl i{font-style:normal;color:var(--a)}
+#mpanel a{grid-template-columns:2.4em minmax(0,1fr) auto;grid-template-areas:"n l a" ". t t";column-gap:0;align-items:baseline;margin:0 -10px;padding:13px 10px 12px;border-bottom:1px solid var(--l)}
+#mpanel .mn{grid-area:n;font-size:11px;color:var(--m)}
+#mpanel .ml{grid-area:l;font-size:20px;line-height:1.2;word-break:keep-all}
+#mpanel .mt{grid-area:t;margin-top:5px;font-size:11px;line-height:1.4;color:var(--m)}
+#mpanel .ma{grid-area:a;font-size:16px}
+#mpanel a:hover,#mpanel a:focus-visible{background:var(--k);color:var(--p)}
+#mpanel a:hover .mn,#mpanel a:hover .mt,#mpanel a:focus-visible .mn,#mpanel a:focus-visible .mt{color:rgba(247,246,243,.65)}
+#mpanel a[aria-current=page] .mn{color:var(--a)}
+#mpanel a[aria-current=page] .ml:before{content:'';display:inline-block;width:8px;height:8px;background:var(--a);margin-right:8px}
+#mpanel .mf{padding:18px 0 16px;color:var(--m)}
+#mpanel .mf-s{color:var(--a)}
+
+/* ---------- small screens ---------- */
+@media(max-width:600px){
+ .top .in{gap:8px}
+ .tools{margin-left:4px}
+ #sbtn{width:32px;height:32px}
+ #lg{height:32px;min-width:40px;padding:0 8px}
+ .lock{height:32px}
+ #mbtn{width:30px;height:30px}
+ .lock .brand.wm{width:130px;padding:0 10px}
+ #mpanel{max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px)}
+ #mpanel .in{grid-template-columns:minmax(0,1fr);gap:0;padding-top:16px}
+ #mpanel .mg{margin-bottom:14px}
+ #mpanel .ml{font-size:20px}
+ #mpanel a{padding:12px 10px 11px;grid-template-areas:"n l a"}
+ #mpanel .mt{display:none}
+ #mpanel .mh{margin-bottom:4px}
+}
+
+/* =====================================================================
+   share / like / save bar
+   ===================================================================== */
+.act{gap:10px 14px}
+.act .ag{display:flex;flex-wrap:wrap;align-items:stretch;min-width:0}
+.act .ab{box-sizing:border-box;height:40px;padding:0 14px;font:700 13px/1 'MagPx','MagKR',sans-serif;border-radius:0;white-space:nowrap;transition:background .12s,color .12s,box-shadow .12s}
+.act .ab .tx{display:inline-block}
+.act .ab .pi{width:18px}
+.act-top{margin:1rem 0 0}
+.act-end{margin:72px 0 0;padding:0;border:0}
+.act-end .kick{display:flex;align-items:center;gap:12px;margin:0 0 14px;font:700 13px/1 'MagPx','MagKR',sans-serif;letter-spacing:0;text-transform:none;color:var(--k)}
+.act-end .kick:before{content:'/ / /';color:var(--a);letter-spacing:.2em}
+.act-end .kick:after{content:'';flex:1;height:1px;background:var(--k)}
+.act-end .act-row{flex:1 0 100%;margin:0 0 10px}
+.act-end .ab .pi{width:24px}
+.act-end .ag-a .ab{height:72px;flex:1 1 0;flex-direction:column;gap:8px;font-size:13px}
+.act-end .ag-s{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
+.act-end .ag-s .ab{width:100%}
+@media(hover:hover){.ab:hover{background:var(--k);color:var(--p)}}
+.ab:focus-visible{background:var(--k);color:var(--p)}
+@media(max-width:560px){
+ .act-top .ag{flex:1 1 100%}
+ .act-top .ag .ab{flex:1 1 0}
+ .act-top .ag-s{display:none}
+ .act-end .ag-a .ab{flex:1 1 0}
+ .act-end .ag-s{display:flex;flex-wrap:wrap;gap:0 8px}
+ .act-end .ag-s .ab{width:auto;flex:1 1 calc(50% - 4px);margin-bottom:8px}
+}
+
+/* buttons: square stickers with a hard shadow; pressed like / save take the issue colour */
+.act .ag{gap:8px}
+.act .ab{background:var(--p);border:1px solid var(--k);color:var(--k);box-shadow:3px 3px 0 var(--k);margin-bottom:3px}
+.act .ab:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--k)}
+.act .ab[aria-pressed=true]{background:var(--a);color:var(--af,#0B0B0B)}
+.act .ab[aria-pressed=true] .pi{color:var(--af,#0B0B0B)}

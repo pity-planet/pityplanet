@@ -615,17 +615,61 @@ def head(B, t_en, t_ko, d_en, d_ko, og=None):
 <title>{esc(t)}</title><meta name="description" content="{esc(d_en)}">
 <meta property="og:title" content="{esc(t)}"><meta property="og:description" content="{esc(d_en)}"><meta property="og:type" content="website"><meta property="og:site_name" content=".webwobble"><meta property="og:url" content="@@CANON@@"><link rel="canonical" href="@@CANON@@"><meta name="theme-color" content="#F7F6F3">{ogm}
 <link rel="alternate" type="application/rss+xml" title=".webwobble" href="{B}feed.xml"><link rel="icon" type="image/svg+xml" href="{B}mag/img/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="{B}mag/img/favicon_32.png"><link rel="apple-touch-icon" href="{B}mag/img/favicon_192.png">
-<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"><link rel="stylesheet" href="{B}mag/grid.css"><link rel="stylesheet" href="{B}mag/responsive.css"><link rel="stylesheet" href="{B}mag/cards.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
+<link rel="stylesheet" href="{B}mag/mag.css"><link rel="stylesheet" href="{B}mag/webgen.css"><link rel="stylesheet" href="{B}mag/logo.css"><link rel="stylesheet" href="{B}mag/ticker.css"><link rel="stylesheet" href="{B}mag/figure.css"><link rel="stylesheet" href="{B}mag/shaft.css"><link rel="stylesheet" href="{B}mag/grid.css"><link rel="stylesheet" href="{B}mag/responsive.css"><link rel="stylesheet" href="{B}mag/cards.css"><link rel="stylesheet" href="{B}mag/chrome.css"></head><body id="top"><a class="skip" href="#main">Skip to content / 본문으로</a>'''+WM_SYMBOL
+
+
+MENU_ICON = ['XXXXXXXXXX....', 'XXXXXXXXXX....', '............', '............', '....XXXXXXXXXX', '....XXXXXXXXXX', '............', '............', 'XXXXXXXXXX....', 'XXXXXXXXXX....']
+CLOSE_ICON = ['XX........XX', 'XXX......XXX', '.XXX....XXX.', '..XXX..XXX..', '...XXXXXX...', '....XXXX....', '...XXXXXX...', '..XXX..XXX..', '.XXX....XXX.', 'XXX......XXX', 'XX........XX']
+FIND_ICON = ['...XXXXXX......', '..XXXXXXXX.....', '.XXX....XXX....', 'XXX......XXX...', 'XX........XX...', 'XX........XX...', 'XX........XX...', 'XXX......XXX...', '.XXX....XXX....', '..XXXXXXXXX....', '...XXXXXXXXX...', '..........XXX..', '...........XXX.', '............XX.']
+
+
+def nav_icon(rows, cls, scale=2):
+    f, _o = engage._px(rows)
+    w, h = len(rows[0]), len(rows)
+    return f'<svg class="{cls}" viewBox="0 0 {w} {h}" width="{w * scale}" height="{h * scale}" fill="currentColor" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><path d="{f}"/></svg>'
+
+
+# menu panel: (group label en/ko, group tag, [(href, label en, label ko, tags en-mode, tags ko-mode)])
+MENU_GROUPS = [
+    ('read', 'Read', '읽기', [
+        ('issues/', 'Issues', '호 목록', '호 목록 / 号一覧 / numéros', 'issues / 号一覧 / numéros'),
+        ('issues/all/', 'All articles', '전체 글', '전체 글 / 全記事 / tous les articles', 'all articles / 全記事 / tous les articles'),
+        ('issues/category/', 'Categories', '분류', '분류 / 分類 / catégories', 'categories / 分類 / catégories'),
+        ('series/', 'Series', '연재', '연재 / 連載 / séries', 'series / 連載 / séries')]),
+    ('find', 'Find', '찾기', [
+        ('concepts/', 'Concept index', '개념 색인', '개념 색인 / 概念索引 / index des concepts', 'concept index / 概念索引 / index des concepts'),
+        ('search/', 'Search', '검색', '검색 / 検索 / recherche', 'search / 検索 / recherche')]),
+    ('about', 'About', '매거진', [
+        ('about/', 'About', '소개', '소개 / 紹介 / à propos', 'about / 紹介 / à propos'),
+        ('data/', 'Data', '데이터', '데이터 / データ / données', 'data / データ / données')]),
+]
+
+
+def menu_panel(B):
+    n = 0; groups = []
+    for cls, g_en, g_ko, items in MENU_GROUPS:
+        rows = ''
+        for href, l_en, l_ko, t_en, t_ko in items:
+            n += 1
+            rows += f'<a href="{B}{href}"><i class="mn">{n:02d}</i><span class="ml">{bi(l_en, l_ko)}</span><span class="mt">{bi(t_en, t_ko)}</span><i class="ma" aria-hidden="true">&rarr;</i></a>'
+        groups.append(f'<div class="mg mg-{cls}"><p class="mh"><span class="cl"><i>.</i>{cls}</span><small>{bi(g_en, g_ko)}</small></p>{rows}</div>')
+    foot = f'<p class="mf" aria-hidden="true"><span class="mf-s">{"/ " * 40}</span><span class="mf-t">{bi(esc(TAG_EN), esc(TAG_KO))}</span></p>'
+    return f'<nav id="mpanel" aria-label="Menu / 메뉴" hidden><div class="in">{"".join(groups)}{foot}</div></nav>'
 
 
 def nav(B):
     return f'''<header class="top"><div class="in">
-<button id="mbtn" type="button" aria-label="Menu / 메뉴" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a>
-<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a><a id="sbtn" href="{B}search/" aria-label="Search / 검색" title="Search / 검색"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><circle cx="10" cy="10" r="6.2"/><path d="M15 15l6 6"/></svg></a></nav><script src="{B}mag/random.js" defer></script>
-<button id="lg" type="button" aria-label="language"></button></div>
-<div id="mpanel" hidden><div class="in"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}issues/all/">{bi('All articles', '전체 글')}</a><a href="{B}issues/category/">{bi('Categories', '분류')}</a><a href="{B}series/">{bi('Series', '연재')}</a><a href="{B}concepts/">{bi('Concept index', '개념 색인')}</a><a href="{B}search/">{bi('Search', '검색')}</a><a href="{B}about/">{bi('About', '소개')}</a><a href="{B}data/">{bi('Data', '데이터')}</a></div></div></header>
-<script>(function(){{var b=document.getElementById('mbtn'),p=document.getElementById('mpanel');if(!b||!p)return;function c(){{p.hidden=true;b.setAttribute('aria-expanded','false')}}b.addEventListener('click',function(e){{e.stopPropagation();var o=p.hidden;p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false')}});document.addEventListener('click',function(e){{if(!p.contains(e.target))c()}});document.addEventListener('keydown',function(e){{if(e.key==='Escape')c()}})}})()</script>'''
+<div class="lock"><button id="mbtn" type="button" aria-label="Menu / 메뉴" aria-expanded="false" aria-controls="mpanel">{nav_icon(MENU_ICON, 'mi-open')}{nav_icon(CLOSE_ICON, 'mi-close')}</button><a class="brand wm" href="{B}" aria-label=".webwobble">{WM}</a></div>
+<nav aria-label="Main"><a href="{B}issues/">{bi('Issues', '호 목록')}</a><a href="{B}about/">{bi('About', '소개')}</a><a id="rnd" href="{B}issues/all/">{bi('Random', '랜덤')}</a></nav><script src="{B}mag/random.js" defer></script>
+<div class="tools"><a id="sbtn" href="{B}search/" aria-label="Search / 검색" title="Search / 검색">{nav_icon(FIND_ICON, 'si', 1)}</a><button id="lg" type="button" aria-label="language"></button></div></div>
+{menu_panel(B)}</header>
+<script>(function(){{var b=document.getElementById('mbtn'),p=document.getElementById('mpanel');if(!b||!p)return;
+function here(){{var m=location.pathname.replace('index.html','');[].forEach.call(p.querySelectorAll('a'),function(a){{var u=a.pathname.replace('index.html','');if(u===m)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}})}}
+function shut(f){{if(p.hidden)return;p.hidden=true;b.setAttribute('aria-expanded','false');document.documentElement.classList.remove('mopen');if(f)b.focus()}}
+b.addEventListener('click',function(e){{e.stopPropagation();if(p.hidden){{here();p.hidden=false;b.setAttribute('aria-expanded','true');document.documentElement.classList.add('mopen');if(e.detail===0){{var f=p.querySelector('a');if(f)f.focus()}}}}else shut(false)}});
+document.addEventListener('click',function(e){{if(!p.hidden&&!p.contains(e.target))shut(false)}});
+document.addEventListener('keydown',function(e){{if(e.key==='Escape')shut(true)}});
+p.addEventListener('focusout',function(e){{if(!p.hidden&&e.relatedTarget&&!p.contains(e.relatedTarget)&&e.relatedTarget!==b)shut(false)}})}})()</script>'''
 
 
 TICK = ''
@@ -757,13 +801,21 @@ def issue_ink(issue):
     return (issue['fm'].get('ink') or BRAND_INK).strip()
 
 
+def ink_fg(ink):
+    """text colour that reads on the issue colour (black on orange, cream on blue and red)"""
+    h = ink.lstrip('#'); r, g, b = (int(h[i:i + 2], 16) / 255 for i in (0, 2, 4))
+    lin = lambda c: c / 12.92 if c <= .03928 else ((c + .055) / 1.055) ** 2.4
+    L = .2126 * lin(r) + .7152 * lin(g) + .0722 * lin(b)
+    return '#0B0B0B' if (L + .05) / .0525 >= 5.5 else '#F7F6F3'
+
+
 def inked(page, issue):
     ink = issue_ink(issue)
     if ink.upper() == BRAND_INK: return page
     i = page.find('<body id="top"')
     head_, rest = page[:i], page[i:]
     rest = re.sub(BRAND_INK, ink, rest, flags=re.I)  # inline svg charts and drawings
-    return head_ + rest.replace('<body id="top"', f'<body id="top" style="--a:{ink}" data-ink="{ink}"', 1)
+    return head_ + rest.replace('<body id="top"', f'<body id="top" style="--a:{ink};--af:{ink_fg(ink)}" data-ink="{ink}"', 1)
 
 
 # ---------------------------------------------------------------- pages
@@ -1520,6 +1572,7 @@ def main():
     write('mag/mag.css', open(os.path.join(HERE, 'style.css'), encoding='utf-8').read() + webplates.CSS + engage.CSS)
     write('mag/shaft.css', open(os.path.join(HERE, 'shaft.css'), encoding='utf-8').read())
     write('mag/cards.css', open(os.path.join(HERE, 'cards.css'), encoding='utf-8').read())
+    write('mag/chrome.css', open(os.path.join(HERE, 'chrome.css'), encoding='utf-8').read())
     write('mag/shaft.js', open(os.path.join(HERE, 'shaft.js'), encoding='utf-8').read())
     write('mag/tocrail.js', open(os.path.join(HERE, 'tocrail.js'), encoding='utf-8').read())
     write('mag/responsive.css', open(os.path.join(HERE, 'responsive.css'), encoding='utf-8').read())
