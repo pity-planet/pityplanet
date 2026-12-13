@@ -759,6 +759,33 @@ def addressbar():
     return cv.pre('adr')
 
 
+# ------------------------------------------------------------------ 92 Woo Huijun
+def bassneck():
+    """Four strings for the four releases, one 'O' per track; the winning song of the Korean Music Awards marked."""
+    rows = [('정규 1집', 9, '38:47'), ('EP 1', 6, '22:59'), ('EP 2', 5, '23:11'), ('정규 2집', 15, '48:28')]
+    cv = Cv(62, 13)
+    for i, (name, n, t) in enumerate(rows):
+        y = 2 + i * 2
+        cv.put(0, y, name)
+        cv.put(9, y, '|')
+        x = 10
+        for j in range(n):
+            if i == 3 and j == 7:
+                cv.put(x, y, ' '); x += 2
+            mark = 'O'
+            k = ''
+            if i == 0 and j == 6:
+                mark, k = '@', HI
+            cv.put(x, y, '-' + mark, k)
+            x += 2
+        cv.put(x, y, '-' * max(0, 41 - x))
+        cv.put(44, y, '%d곡 %s' % (n, t))
+    cv.put(10, 10, '4장 35곡 133:25')
+    cv.put(10, 12, '@', HI)
+    cv.put(12, 12, '넓은 집, 최우수 얼터너티브 록 노래', HI)
+    return cv.pre('bsn')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
@@ -772,6 +799,7 @@ FUNCS = {
     'grammar-ai-creation': tiles, 'grammar-ai-creation-2': filmstrip, 'grammar-ai-creation-3': drift, 'keywords-meritocracy': balance,
     'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
     'internet-culture-jeonnam-gwangju': addressbar,
+    'woo-huijun-rookie': bassneck,
     'nonsense-1': nametag, 'nonsense-2': hammock, 'nonsense-3': level,
 }
 
@@ -839,6 +867,8 @@ CAP = {
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
                                 '그림: 계획 넷의 기간을 2011~2030년 한 축에 놓았다. 주황 빗금은 계획이 없던 해로, 문화진흥 2020~2022년, 지역문화 2025년, 콘텐츠산업 2017~2023년, 공예문화 2023~2025년이다.'),
+    'woo-huijun-rookie': ('Drawing: four strings for four releases, one O for each track: 9, 6, 5 and 15 tracks, 133 minutes 25 seconds in all. The second album is split in two discs of 7 and 8. The @ is Spacious House, the song that won Best Alternative Rock Song.',
+                          '그림: 앨범 네 장을 현 네 줄로 놓고 곡마다 O 하나를 찍었다. 9곡, 6곡, 5곡, 15곡이고 모두 133분 25초다. 〈선모〉는 7곡과 8곡의 두 장으로 나뉜다. @는 최우수 얼터너티브 록 노래를 받은 〈넓은 집〉이다.'),
     'nonsense-1': ('Drawing: a name tag, filled in.', '그림: 이름표. 칸을 채웠다.'),
     'nonsense-2': ('Drawing: a hammock between two trees.', '그림: 나무 두 그루 사이에 건 해먹.'),
     'nonsense-3': ('Drawing: a spirit level. The bubble is off the centre marks and inside the outer ones.', '그림: 수평계. 기포는 가운데 눈금에서 벗어났지만 바깥 눈금 안에 있다.'),
