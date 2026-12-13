@@ -579,3 +579,5 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 .dek,.lede,.row .d,.fc-d,.cat-l{text-wrap:pretty}
 .dek{text-wrap:balance}
 .summary .sb .sp,.sr-d{text-wrap:pretty}
+
+.isub,.cat-l,.lede,.fc-d,.row .d,.summary .sb .sp{text-wrap:pretty}
