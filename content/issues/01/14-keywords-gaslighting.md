@@ -48,6 +48,12 @@ date: 2026-10-16
 
 > [질문] 한 편의 희곡에서 시작한 말이 어떤 경로로 임상 용어, 사회학 개념, 일상어가 되었으며, 각 단계에서 정의는 어떻게 달라졌을까?
 
+<figure class="plate" id="ph1">
+<img src="img/14-gaslamp.jpg" data-print="photo/issue01/print/14-gaslamp_print_gray.jpg" alt="푸른 기둥 위에 유리 등이 달린 거리의 가스등" loading="lazy">
+<figcaption><b>사진 1</b> 거리의 가스등. 2013년 3월.</figcaption>
+<p class="src">사진: Mick Knapton, 2013년 3월 29일. 출처: Wikimedia Commons, ‘Sewer Gas Lamp, Oakland Rd.jpg’. CC BY-SA 3.0. 흑백으로 바꾼 판본은 같은 조건(CC BY-SA 3.0)으로 공개한다.</p>
+</figure>
+
 ### 1. 희곡과 영화
 
 가스라이팅의 출발점은 영국 극작가 패트릭 해밀턴이 1938년에 쓴 희곡 『가스등(Gas Light)』이다.[^3] 줄거리는 단순하다. 남편은 위층에 살다 살해된 노부인의 보석을 찾으려고 밤마다 빈 위층을 뒤지고, 집 안의 물건을 몰래 치운 뒤 아내가 잃어버렸다고 몰아세운다. 남편이 위층에서 몰래 불을 켜면 아래층 가스등이 어두워지는데, 아내가 불빛이 흐려졌다고 말하면 남편은 그런 일은 없다고 잘라 말한다. 아내는 점차 자기 감각을 믿지 못하게 되고, 남편은 아내가 정신이 온전치 않다는 소문을 낸다.
@@ -584,6 +590,12 @@ The scope is limited to academic literature, reports of court decisions, and gov
 ## II. A Genealogy of Gaslighting
 
 > [Question] By what route did a word from a play become a clinical term, a sociological concept, and an everyday word, and how did the definition change at each stage?
+
+<figure class="plate" id="ph1">
+<img src="img/14-gaslamp.jpg" data-print="photo/issue01/print/14-gaslamp_print_gray.jpg" alt="A gas street lamp with a glass lantern on a blue post" loading="lazy">
+<figcaption><b>Photo 1</b> A gas street lamp, March 2013.</figcaption>
+<p class="src">Photo: Mick Knapton, 29 March 2013. Source: Wikimedia Commons, “Sewer Gas Lamp, Oakland Rd.jpg”. CC BY-SA 3.0. The black-and-white version is shared under the same licence (CC BY-SA 3.0).</p>
+</figure>
 
 ### 1. The play and the film
 
