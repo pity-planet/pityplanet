@@ -493,59 +493,59 @@ Ujun Jeong 등은 트위터의 주인이 바뀐 뒤 첫 10주 동안 마스토�
 
 ## 참고문헌
 
-1. Zia, Haris Bin, Jiahui He, Aravindh Raman, Ignacio Castro, Nishanth Sastry, and Gareth Tyson. "Flocking to Mastodon: Tracking the Great Twitter Migration." arXiv:2302.14294, 2023. https://arxiv.org/abs/2302.14294
-2. "Threads Usage Overtakes X on Mobile." MacRumors, 2026년 1월 19일(시밀러웹 자료 인용). https://www.macrumors.com/2026/01/19/threads-usage-overtakes-x-on-mobile/
-3. "Bluesky's active user base is shrinking as its focus expands beyond the app." TechCrunch, 2026년 8월 11일(시밀러웹 자료 인용). https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/
-4. 아시아경제 영문판. "YouTube and KakaoTalk Solidify SNS Dominance This Year... Instagram and TikTok Also Surge." 2025년 12월 28일(아이지에이웍스 모바일인덱스 자료 인용). https://www.asiae.co.kr/en/article/2025122810393519563
-5. 한국경제. "카톡 '친구목록' 원상 복구…사용자들 비판에 4분기 내 개편." 2025년 9월 29일. https://www.hankyung.com/article/202509295479g
-6. 뉴시스. "이용자 반발에 방향 선회…이용자 '친구'·'소식' 탭 중 선택 가능." 2025년 12월 16일. https://mobile.newsis.com/view/NISX20251216_0003442706
-7. "Discord delays global rollout of age verification after backlash." TechCrunch, 2026년 2월 24일. https://techcrunch.com/2026/02/24/discord-delays-global-rollout-of-age-verification-after-backlash/
+1. Zia, Haris Bin 외. 「Flocking to Mastodon: Tracking the Great Twitter Migration」. arXiv:2302.14294, 2023. https://arxiv.org/abs/2302.14294
+2. 「Threads Usage Overtakes X on Mobile」. MacRumors, 2026년 1월 19일(시밀러웹 자료 인용). https://www.macrumors.com/2026/01/19/threads-usage-overtakes-x-on-mobile/
+3. 「Bluesky's active user base is shrinking as its focus expands beyond the app」. TechCrunch, 2026년 8월 11일(시밀러웹 자료 인용). https://techcrunch.com/2026/08/11/blueskys-active-user-base-is-shrinking-as-its-focus-expands-beyond-the-app/
+4. 「YouTube and KakaoTalk Solidify SNS Dominance This Year... Instagram and TikTok Also Surge」. 아시아경제 영문판, 2025년 12월 28일(아이지에이웍스 모바일인덱스 자료 인용). https://www.asiae.co.kr/en/article/2025122810393519563
+5. 「카톡 '친구목록' 원상 복구…사용자들 비판에 4분기 내 개편」. 한국경제, 2025년 9월 29일. https://www.hankyung.com/article/202509295479g
+6. 「이용자 반발에 방향 선회…이용자 '친구'·'소식' 탭 중 선택 가능」. 뉴시스, 2025년 12월 16일. https://mobile.newsis.com/view/NISX20251216_0003442706
+7. 「Discord delays global rollout of age verification after backlash」. TechCrunch, 2026년 2월 24일. https://techcrunch.com/2026/02/24/discord-delays-global-rollout-of-age-verification-after-backlash/
 8. 이기훈. 「하이브(352820) 기업분석 Earnings Review」. 하나증권, 2026년 4월 30일. https://stock.pstatic.net/stock-research/company/57/20260430_company_639851000.pdf
-9. 뉴시스. "아이유, 역시 '팬사랑 1등'답네…카카오엔터 팬 플랫폼 '베리즈' 입증." 2026년 3월 25일. https://mobile.newsis.com/view/NISX20260325_0003562657
-10. PC Gamer. "Digg, which just relaunched in January, lays off staff and shuts down, but promises it's going to rebuild with a completely reimagined angle of attack." 2026년 3월. https://www.pcgamer.com/games/digg-which-just-relaunched-in-january-lays-off-staff-and-shuts-down-but-promises-its-going-to-rebuild-with-a-completely-reimagined-angle-of-attack
-11. "Digg cuts jobs after facing AI bot surge." The Star(로이터 배포), 2026년 3월 14일. https://www.thestar.com.my/tech/tech-news/2026/03/14/digg-cuts-jobs-after-facing-ai-bot-surge
-12. Katz, Michael L., and Carl Shapiro. "Network Externalities, Competition, and Compatibility." *American Economic Review* 75(3), 1985, pp. 424–440.
-13. Farrell, Joseph, and Paul Klemperer. "Coordination and Lock-In: Competition with Switching Costs and Network Effects." In *Handbook of Industrial Organization*, vol. 3, ed. Mark Armstrong and Robert Porter. Elsevier, 2007, pp. 1967–2072. https://doi.org/10.1016/S1573-448X(06)03031-7
-14. Rochet, Jean-Charles, and Jean Tirole. "Platform Competition in Two-Sided Markets." *Journal of the European Economic Association* 1(4), 2003, pp. 990–1029.
-15. Fiesler, Casey, and Brianna Dym. "Moving Across Lands: Online Platform Migration in Fandom Communities." *Proceedings of the ACM on Human-Computer Interaction* 4(CSCW1), Article 42, 2020.
-16. Hirschman, Albert O. *Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States.* Harvard University Press, 1970.
-17. Newell, Edward, David Jurgens, Haji Mohammad Saleem, Hardik Vala, Jad Sassine, Caitrin Armstrong, and Derek Ruths. "User Migration in Online Social Networks: A Case Study on Reddit During a Period of Community Unrest." *Proceedings of the International AAAI Conference on Web and Social Media* 10(1), 2016, pp. 279–288. https://doi.org/10.1609/icwsm.v10i1.14750
-18. Solomonik, Artur, and Hendrik Heuer. "Social Media Journeys – Mapping Platform Migration." *CHI EA '25*, 2025. arXiv:2503.12924. https://arxiv.org/abs/2503.12924
-19. Centola, Damon, and Michael Macy. "Complex Contagions and the Weakness of Long Ties." *American Journal of Sociology* 113(3), 2007, pp. 702–734.
-20. Quelle, Dorian, Frederic Denker, Prashant Garg, and Alexandre Bovet. "Simple contagion drives population-scale platform migration." arXiv:2505.24801v2, 2026. https://arxiv.org/abs/2505.24801
-21. Granovetter, Mark. "Threshold Models of Collective Behavior." *American Journal of Sociology* 83(6), 1978, pp. 1420–1443. https://doi.org/10.1086/226707
-22. Ugander, Johan, Lars Backstrom, Cameron Marlow, and Jon Kleinberg. "Structural Diversity in Social Contagion." *Proceedings of the National Academy of Sciences* 109(16), 2012, pp. 5962–5966. https://doi.org/10.1073/pnas.1116502109
-23. Chandrasekharan, Eshwar, et al. "You Can't Stay Here: The Efficacy of Reddit's 2015 Ban Examined Through Hate Speech." *Proceedings of the ACM on Human-Computer Interaction* 1(CSCW), 2017.
-24. Horta Ribeiro, Manoel, et al. "Do Platform Migrations Compromise Content Moderation? Evidence from r/The_Donald and r/Incels." *Proceedings of the ACM on Human-Computer Interaction* 5(CSCW2), 2021. arXiv:2010.10397. https://arxiv.org/abs/2010.10397
-25. Jeong, Ujun, Paras Sheth, Anique Tahir, Faisal Alatawi, H. Russell Bernard, and Huan Liu. "Exploring Platform Migration Patterns between Twitter and Mastodon: A User Behavior Study." *Proceedings of the International AAAI Conference on Web and Social Media* 18(1), 2024, pp. 738–750. arXiv:2305.09196
-26. La Cava, Lucio, Luca Maria Aiello, and Andrea Tagarelli. "Drivers of social influence in the Twitter migration to Mastodon." *Scientific Reports* 13, 21626, 2023. https://doi.org/10.1038/s41598-023-48200-7
-27. "Tumblr traffic dropped by nearly 100M the month after it banned porn." The Next Web, 2019년 3월 14일(시밀러웹 자료 인용). https://thenextweb.com/news/tumblr-traffic-dropped-by-nearly-100m-the-month-after-it-banned-porn
-28. YTN. "우울증 갤러리 폐쇄하면 해결?…'근본적 원인 살펴야'." 2023년 5월 14일. https://www.ytn.co.kr/_ln/0103_202305140610173821
-29. 아주경제. "방심위 '텔레그램, 딥페이크 외 음란·마약·도박 정보 삭제에도 적극 협력키로'." 2024년 9월 30일. https://www.ajunews.com/view/20240930105354932
-30. 메트로서울. "방심위, '딥페이크 음란물' 등 불법정보 차단 위해 '텔레그램'과 협력." 2024년 12월 2일. https://www.metroseoul.co.kr/article/20241202500424
-31. 류지윤. "[D:이슈] 위버스 VS 버블, 삼파전에서 양강 구도…유료 콘텐츠 강화에 엇갈린 팬덤." 데일리안, 2023년 1월 31일. https://www.dailian.co.kr/news/view/1196969/
-32. "SM's fan club platform Kwangya Club to end services on Sept. 11." Korea Daily, 2023년 6월 8일. https://en.koreadaily.com/?p=23348
-33. 김평화. "BTS·아이브 팬들 지갑 열렸다…연 8조 '팬덤 머니' 전쟁터된 이곳." 머니투데이, 2026년 2월 3일. https://www.mt.co.kr/tech/2026/02/03/2026020309292639852
-34. "Hundreds of subreddits plan to go dark indefinitely after Reddit CEO's internal memo." TechCrunch, 2023년 6월 14일. https://techcrunch.com/2023/06/14/hundreds-of-subreddits-plan-to-go-dark-indefinitely-after-reddit-ceos-internal-memo
-35. "Official Minecraft wiki editors so furious at Fandom's degraded functionality and popups they're overwhelmingly voting to leave the site." PC Gamer, 2023년 7월 10일. https://pcgamer.com/official-minecraft-wiki-editors-so-furious-at-fandoms-degraded-functionality-and-popups-theyre-overwhelmingly-voting-to-leave-the-site
-36. 이주현. "하이브 '위버스' MAU 970만명." 한국경제, 2025년 1월 30일. https://www.hankyung.com/article/2025013043131
-37. 김주환. "[게임위드인] '네이버 카페보다 낫네' 디스코드 몰려가는 게임업계." 연합뉴스, 2025년 9월 6일. https://v.daum.net/v/20250906110131633
-38. 디지털데일리. "'기술적으로 롤백 불가' 카카오 밝혔지만…친구탭, 비공식 복원 성공." 2025년 10월 27일. https://www.ddaily.co.kr/page/view/2025102715141865651
-39. 머니투데이. "국민 10명 중 4.4명 '생성형 AI, 나도 써봤다'." 2026년 3월 31일(과학기술정보통신부 2025 인터넷이용실태조사 결과). https://www.mt.co.kr/tech/2026/03/31/2026033111234563860
-40. 파이낸셜뉴스. "2030은 소통, 기업은 마케팅…'스레드' 유저 두배로 늘었다." 2025년 7월 8일(아이지에이웍스 모바일인덱스 자료 인용). https://www.fnnews.com/news/202507081830288400
-41. "Discord rolls out global age checks that sort most users automatically." The Next Web, 2026년 9월 27일. https://thenextweb.com/news/discord-global-age-checks-teen-default
-42. 천윤혜. "디어유는 전진 중...이광수 효과 타고 신사업까지 [엔터코노미]." MTN, 2026년 11월 6일. https://news.mtn.co.kr/article/2026110610553762778
-43. 카카오. "다음 카페, 오픈 10주년 맞아 '카페 더넥스트'로 전면 개편." 보도자료, 2009년 6월 4일. https://www.kakaocorp.com/page/detail/6292
-44. 아주경제. "온라인 뉴스 순위 보니…1위는 언론사 아닌 네이버 뉴스, 에펨코리아·동아일보 2·3위." 2026년(시밀러웹 2026년 3월 집계와 한국언론진흥재단 조사 인용). https://v.daum.net/v/3DHTMPWISY
-45. 아시아경제 영문판. "Short-form Black Hole... Instagram and TikTok Hit All-time Highs in Korean Users and Usage Time." 2026년 2월 24일(와이즈앱·리테일·굿즈 자료 인용). https://www.asiae.co.kr/en/article/2026022410420859286
-46. 김서영. "'메갈리아' 성향 따라 워마드·레디즘 등으로 분화." 경향신문, 2016년 7월 8일. https://khan.co.kr/article/201607082152005
-47. 바이라인네트워크. "카카오엔터, 글로벌 K컬처 팬덤 플랫폼 '베리즈(Berriz)' 공식 출시." 2025년 3월 25일. https://byline.network/2025/03/25_kakaoent/
-48. 뉴시스. "하이브, 올해 2분기 매출 7056억…'해당 분기 역대 최고'." 2025년 8월 6일. https://www.newsis.com/view/NISX20250806_0003281178
-49. 유영하·김영재. 「자생력 기반의 팬덤 생태계 연구: 국내 BTS 팬덤의 위버스 이용동기를 중심으로」. 『인문콘텐츠』 73, 2024, pp. 203–225. https://doi.org/10.18658/humancon.2024.06.203
-50. 신윤희. 「'수치화'된 진정성(Authenticity): '팬덤 플랫폼'은 팬 주체성을 어떻게 구성하는가」. 『미디어, 젠더 & 문화』 39(2), 2024, pp. 161–204. https://doi.org/10.38196/mgc.2024.06.39.2.161
+9. 「아이유, 역시 '팬사랑 1등'답네…카카오엔터 팬 플랫폼 '베리즈' 입증」. 뉴시스, 2026년 3월 25일. https://mobile.newsis.com/view/NISX20260325_0003562657
+10. 「Digg, which just relaunched in January, lays off staff and shuts down, but promises it's going to rebuild with a completely reimagined angle of attack」. PC Gamer, 2026년 3월. https://www.pcgamer.com/games/digg-which-just-relaunched-in-january-lays-off-staff-and-shuts-down-but-promises-its-going-to-rebuild-with-a-completely-reimagined-angle-of-attack
+11. 「Digg cuts jobs after facing AI bot surge」. The Star(로이터 배포), 2026년 3월 14일. https://www.thestar.com.my/tech/tech-news/2026/03/14/digg-cuts-jobs-after-facing-ai-bot-surge
+12. Katz, Michael L.·Shapiro, Carl. 「Network Externalities, Competition, and Compatibility」. 『American Economic Review』 75(3), 1985, 424–440쪽.
+13. Farrell, Joseph·Klemperer, Paul. 「Coordination and Lock-In: Competition with Switching Costs and Network Effects」. Armstrong, Mark·Porter, Robert 편, 『Handbook of Industrial Organization』 3권. Elsevier, 2007, 1967–2072쪽. https://doi.org/10.1016/S1573-448X(06)03031-7
+14. Rochet, Jean-Charles·Tirole, Jean. 「Platform Competition in Two-Sided Markets」. 『Journal of the European Economic Association』 1(4), 2003, 990–1029쪽.
+15. Fiesler, Casey·Dym, Brianna. 「Moving Across Lands: Online Platform Migration in Fandom Communities」. 『Proceedings of the ACM on Human-Computer Interaction』 4(CSCW1), Article 42, 2020.
+16. Hirschman, Albert O. 『Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States』. Harvard University Press, 1970.
+17. Newell, Edward 외. 「User Migration in Online Social Networks: A Case Study on Reddit During a Period of Community Unrest」. 『Proceedings of the International AAAI Conference on Web and Social Media』 10(1), 2016, 279–288쪽. https://doi.org/10.1609/icwsm.v10i1.14750
+18. Solomonik, Artur·Heuer, Hendrik. 「Social Media Journeys – Mapping Platform Migration」. 『CHI EA '25』, 2025. arXiv:2503.12924. https://arxiv.org/abs/2503.12924
+19. Centola, Damon·Macy, Michael. 「Complex Contagions and the Weakness of Long Ties」. 『American Journal of Sociology』 113(3), 2007, 702–734쪽.
+20. Quelle, Dorian 외. 「Simple contagion drives population-scale platform migration」. arXiv:2505.24801v2, 2026. https://arxiv.org/abs/2505.24801
+21. Granovetter, Mark. 「Threshold Models of Collective Behavior」. 『American Journal of Sociology』 83(6), 1978, 1420–1443쪽. https://doi.org/10.1086/226707
+22. Ugander, Johan 외. 「Structural Diversity in Social Contagion」. 『Proceedings of the National Academy of Sciences』 109(16), 2012, 5962–5966쪽. https://doi.org/10.1073/pnas.1116502109
+23. Chandrasekharan, Eshwar 외. 「You Can't Stay Here: The Efficacy of Reddit's 2015 Ban Examined Through Hate Speech」. 『Proceedings of the ACM on Human-Computer Interaction』 1(CSCW), 2017.
+24. Horta Ribeiro, Manoel 외. 「Do Platform Migrations Compromise Content Moderation? Evidence from r/The_Donald and r/Incels」. 『Proceedings of the ACM on Human-Computer Interaction』 5(CSCW2), 2021. arXiv:2010.10397. https://arxiv.org/abs/2010.10397
+25. Jeong, Ujun 외. 「Exploring Platform Migration Patterns between Twitter and Mastodon: A User Behavior Study」. 『Proceedings of the International AAAI Conference on Web and Social Media』 18(1), 2024, 738–750쪽. arXiv:2305.09196
+26. La Cava, Lucio 외. 「Drivers of social influence in the Twitter migration to Mastodon」. 『Scientific Reports』 13, 21626, 2023. https://doi.org/10.1038/s41598-023-48200-7
+27. 「Tumblr traffic dropped by nearly 100M the month after it banned porn」. The Next Web, 2019년 3월 14일(시밀러웹 자료 인용). https://thenextweb.com/news/tumblr-traffic-dropped-by-nearly-100m-the-month-after-it-banned-porn
+28. 「우울증 갤러리 폐쇄하면 해결?…'근본적 원인 살펴야'」. YTN, 2023년 5월 14일. https://www.ytn.co.kr/_ln/0103_202305140610173821
+29. 「방심위 '텔레그램, 딥페이크 외 음란·마약·도박 정보 삭제에도 적극 협력키로'」. 아주경제, 2024년 9월 30일. https://www.ajunews.com/view/20240930105354932
+30. 「방심위, '딥페이크 음란물' 등 불법정보 차단 위해 '텔레그램'과 협력」. 메트로서울, 2024년 12월 2일. https://www.metroseoul.co.kr/article/20241202500424
+31. 류지윤. 「[D:이슈] 위버스 VS 버블, 삼파전에서 양강 구도…유료 콘텐츠 강화에 엇갈린 팬덤」. 데일리안, 2023년 1월 31일. https://www.dailian.co.kr/news/view/1196969/
+32. 「SM's fan club platform Kwangya Club to end services on Sept. 11」. Korea Daily, 2023년 6월 8일. https://en.koreadaily.com/?p=23348
+33. 김평화. 「BTS·아이브 팬들 지갑 열렸다…연 8조 '팬덤 머니' 전쟁터된 이곳」. 머니투데이, 2026년 2월 3일. https://www.mt.co.kr/tech/2026/02/03/2026020309292639852
+34. 「Hundreds of subreddits plan to go dark indefinitely after Reddit CEO's internal memo」. TechCrunch, 2023년 6월 14일. https://techcrunch.com/2023/06/14/hundreds-of-subreddits-plan-to-go-dark-indefinitely-after-reddit-ceos-internal-memo
+35. 「Official Minecraft wiki editors so furious at Fandom's degraded functionality and popups they're overwhelmingly voting to leave the site」. PC Gamer, 2023년 7월 10일. https://pcgamer.com/official-minecraft-wiki-editors-so-furious-at-fandoms-degraded-functionality-and-popups-theyre-overwhelmingly-voting-to-leave-the-site
+36. 이주현. 「하이브 '위버스' MAU 970만명」. 한국경제, 2025년 1월 30일. https://www.hankyung.com/article/2025013043131
+37. 김주환. 「[게임위드인] '네이버 카페보다 낫네' 디스코드 몰려가는 게임업계」. 연합뉴스, 2025년 9월 6일. https://v.daum.net/v/20250906110131633
+38. 「'기술적으로 롤백 불가' 카카오 밝혔지만…친구탭, 비공식 복원 성공」. 디지털데일리, 2025년 10월 27일. https://www.ddaily.co.kr/page/view/2025102715141865651
+39. 「국민 10명 중 4.4명 '생성형 AI, 나도 써봤다'」. 머니투데이, 2026년 3월 31일(과학기술정보통신부 2025 인터넷이용실태조사 결과). https://www.mt.co.kr/tech/2026/03/31/2026033111234563860
+40. 「2030은 소통, 기업은 마케팅…'스레드' 유저 두배로 늘었다」. 파이낸셜뉴스, 2025년 7월 8일(아이지에이웍스 모바일인덱스 자료 인용). https://www.fnnews.com/news/202507081830288400
+41. 「Discord rolls out global age checks that sort most users automatically」. The Next Web, 2026년 9월 27일. https://thenextweb.com/news/discord-global-age-checks-teen-default
+42. 천윤혜. 「디어유는 전진 중...이광수 효과 타고 신사업까지 [엔터코노미]」. MTN, 2026년 11월 6일. https://news.mtn.co.kr/article/2026110610553762778
+43. 「다음 카페, 오픈 10주년 맞아 '카페 더넥스트'로 전면 개편」. 카카오, 보도자료, 2009년 6월 4일. https://www.kakaocorp.com/page/detail/6292
+44. 「온라인 뉴스 순위 보니…1위는 언론사 아닌 네이버 뉴스, 에펨코리아·동아일보 2·3위」. 아주경제, 2026년(시밀러웹 2026년 3월 집계와 한국언론진흥재단 조사 인용). https://v.daum.net/v/3DHTMPWISY
+45. 「Short-form Black Hole... Instagram and TikTok Hit All-time Highs in Korean Users and Usage Time」. 아시아경제 영문판, 2026년 2월 24일(와이즈앱·리테일·굿즈 자료 인용). https://www.asiae.co.kr/en/article/2026022410420859286
+46. 김서영. 「'메갈리아' 성향 따라 워마드·레디즘 등으로 분화」. 경향신문, 2016년 7월 8일. https://khan.co.kr/article/201607082152005
+47. 「카카오엔터, 글로벌 K컬처 팬덤 플랫폼 '베리즈(Berriz)' 공식 출시」. 바이라인네트워크, 2025년 3월 25일. https://byline.network/2025/03/25_kakaoent/
+48. 「하이브, 올해 2분기 매출 7056억…'해당 분기 역대 최고'」. 뉴시스, 2025년 8월 6일. https://www.newsis.com/view/NISX20250806_0003281178
+49. 유영하·김영재. 「자생력 기반의 팬덤 생태계 연구: 국내 BTS 팬덤의 위버스 이용동기를 중심으로」. 『인문콘텐츠』 73, 2024, 203–225쪽. https://doi.org/10.18658/humancon.2024.06.203
+50. 신윤희. 「'수치화'된 진정성(Authenticity): '팬덤 플랫폼'은 팬 주체성을 어떻게 구성하는가」. 『미디어, 젠더 & 문화』 39(2), 2024, 161–204쪽. https://doi.org/10.38196/mgc.2024.06.39.2.161
 51. 홍서윤·김승인. 「미디어 엔터테인먼트 산업에서 팬덤 플랫폼 애플리케이션의 사용자 경험 연구: 위버스와 유니버스 중심으로」. 『디지털예술공학멀티미디어논문지』 9(4), 2022, 451–460쪽.
-52. "Chat Platform Discord Is Said to File Confidentially for IPO." Bloomberg Law, 2026년 1월. https://news.bloomberglaw.com/securities-law/chat-platform-discord-is-said-to-file-confidentially-for-ipo
-53. Balduf, Leonhard, Saidu Sokoto, Onur Ascigil, Gareth Tyson, Björn Scheuermann, Maciej Korczyński, Ignacio Castro, and Michał Król. "Looking AT the Blue Skies of Bluesky." *Proceedings of the 2024 ACM Internet Measurement Conference (IMC '24)*, 2024, pp. 76–91. https://doi.org/10.1145/3646547.3688407
+52. 「Chat Platform Discord Is Said to File Confidentially for IPO」. Bloomberg Law, 2026년 1월. https://news.bloomberglaw.com/securities-law/chat-platform-discord-is-said-to-file-confidentially-for-ipo
+53. Balduf, Leonhard 외. 「Looking AT the Blue Skies of Bluesky」. 『Proceedings of the 2024 ACM Internet Measurement Conference (IMC '24)』, 2024, 76–91쪽. https://doi.org/10.1145/3646547.3688407
 
 === en
 <p class="kw"><span>Keywords</span> platform migration, online community, fandom platform, network effect, multi-homing, Weverse, Threads, Discord</p>
