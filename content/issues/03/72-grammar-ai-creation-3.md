@@ -29,6 +29,12 @@ date: 2026-12-12
 
 > [질문] 만화와 비디오게임은 읽기와 행동의 규칙을 어떻게 설계하는가?
 
+<figure class="plate" id="ph1">
+<img src="img/71-nes.jpg" data-print="photo/issue01/print/71-nes_print_gray.jpg" alt="회색과 검은색 줄무늬가 있는 가정용 게임기 본체" loading="lazy">
+<figcaption><b>사진 1</b> 닌텐도 패미컴의 북미판 NES 본체. 1985년 출시된 가정용 게임기다.</figcaption>
+<p class="src">사진: Evan-Amos, 2016년 7월 27일. 출처: Wikimedia Commons, ‘Nintendo-Entertainment-System-NES-Console-FL.jpg’. 퍼블릭 도메인.</p>
+</figure>
+
 1회와 2회는 샤프트 사례와 여덟 예술의 문법을 확인했다. 3회는 만화와 비디오게임으로 마지막 사례를 더한 뒤 열 가지 사례의 공통점을 뽑고, 그 공통점을 생성형 AI 시대의 창작 문법과 새 창작자를 알아보는 기준으로 이어 연재를 맺는다.
 
 ### 제9예술 만화
@@ -416,6 +422,12 @@ AI 시대의 새 창작자에게도 같은 기준을 댈 수 있다. 2회에서 
 ## VII. Comics and Video Games
 
 > [Question] How do comics and video games design the rules of reading and of action?
+
+<figure class="plate" id="ph1">
+<img src="img/71-nes.jpg" data-print="photo/issue01/print/71-nes_print_gray.jpg" alt="A grey home game console with black stripes" loading="lazy">
+<figcaption><b>Photo 1</b> The North American Nintendo Entertainment System console, released in 1985.</figcaption>
+<p class="src">Photo: Evan-Amos, 27 July 2016. Source: Wikimedia Commons, “Nintendo-Entertainment-System-NES-Console-FL.jpg”. Public domain.</p>
+</figure>
 
 Parts 1 and 2 confirmed the SHAFT case and the grammar of eight arts. Part 3 adds the last cases, comics and video games, draws the shared features out of ten cases, and carries them into the creative grammar of the age of generative AI and criteria for recognising new creators, closing the series.
 

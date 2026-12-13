@@ -298,6 +298,12 @@ date: 2026-12-20
 
 > [질문] 누군가 이것이 좋다고 말할 때, 그 말이 자기 취향의 표현이 되려면 무엇이 갖춰져야 하는가?
 
+<figure class="plate" id="ph1">
+<img src="img/12-kant.jpg" data-print="photo/issue01/print/12-kant_print_gray.jpg" alt="가발을 쓰고 갈색 외투를 입은 임마누엘 칸트의 초상화" loading="lazy">
+<figcaption><b>사진 1</b> 임마누엘 칸트. 요한 크리스토프 프리슈가 그린 초상이다.</figcaption>
+<p class="src">그림: Johann Christoph Frisch, 18세기. 출처: Wikimedia Commons, ‘Immanuel Kant by Johann Christoph Frisch.jpg’. 퍼블릭 도메인.</p>
+</figure>
+
 ### 1. 쾌적한 것과 아름다운 것
 
 취향에 관한 가장 오래된 체계적 논의 가운데 하나는 이마누엘 칸트의 『판단력비판』(1790)에 있다. 칸트는 여기서 취미판단, 곧 어떤 대상이 아름답다고 판정하는 판단의 성격을 분석했다. 그가 처음 세우는 구분은 쾌적한 것과 아름다운 것이다. 쾌적한 것은 나의 감각을 즐겁게 하는 것이어서, 사람마다 다른 것이 당연하다. 칸트는 쾌적한 것은 사람마다 자기 취향이 있다고 말하는 것이 옳다고 보았다. 반면 아름다운 것을 두고 누구에게나 각자의 취향이 있다고 말하는 것은 우스운 일이라고 했다. 아름답다는 판단은 자기만의 느낌을 말하면서도 다른 사람에게도 같은 판단을 요구하기 때문이다.[^22]
@@ -632,6 +638,12 @@ The three needs also collide. If one fits one's taste to win recognition in a co
 ## VI. What Kant Said of the Judgment of Taste
 
 > [Question] When someone says "this is good," what must be in place for the statement to be an expression of their own taste?
+
+<figure class="plate" id="ph1">
+<img src="img/12-kant.jpg" data-print="photo/issue01/print/12-kant_print_gray.jpg" alt="A portrait of Immanuel Kant in a wig and brown coat" loading="lazy">
+<figcaption><b>Photo 1</b> Immanuel Kant, portrait by Johann Christoph Frisch.</figcaption>
+<p class="src">Painting: Johann Christoph Frisch, eighteenth century. Source: Wikimedia Commons, “Immanuel Kant by Johann Christoph Frisch.jpg”. Public domain.</p>
+</figure>
 
 ### 1. The Agreeable and the Beautiful
 
