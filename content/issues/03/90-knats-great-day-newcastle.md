@@ -220,7 +220,9 @@ date: 2026-12-09
 
 선법은 〈Wor Jackie〉에서 광부들의 행진곡이라는 구상과 직접 이어져 있어서, 곡의 내용과 작곡 재료가 같은 자리에서 정해진 사례로 읽힌다. 낭독은 첫 곡과 〈Wor Jackie〉에서 확인되고, 대편성의 편곡은 크레디트상 우드워드와 킬즈비가 맡았으며 오토 캄파가 지휘했다. 팔 아웃은 이 앨범을 리틀 심즈(Little Simz)의 〈Sometimes I Might Be Introvert〉와 같은 방식의 접근으로 읽으면서, 냇츠가 겨냥하는 것은 개인의 내면보다 공동체라고 덧붙였다.[^7] 피치포크는 이 팀이 누 재즈를 하면서 선배들에게 경의를 표하고, 작곡은 영국 재즈의 범위를 넘어선다고 평했다.[^1] 두 평을 겹쳐 읽으면, 이 팀은 새로운 소리를 내기보다 이미 있는 소리를 지역의 서사에 맞추어 배치하는 데서 새로움을 얻는다.
 
-이 해석에는 한계가 있다. 낭독의 내용을 따라가지 못하는 필자가 서사의 짜임을 온전히 판단하기는 어렵고, 선법이 곡의 실제 화성에서 어떻게 작동하는지는 연주자의 악보와 해설이 공개되어야 확인된다.
+같은 계열의 음악과 나란히 놓으면 이 앨범이 선례에서 가져온 것이 구분된다. 클래시는 팀의 영향원이 마일스와 밍거스에서 시카고의 토터스, 드럼 앤 베이스 프로그래밍으로 이어진다고 요약했다.[^14] 필자의 해석으로 이 세 계통은 각각 다른 자리에 놓인다. 밍거스 쪽에서는 대편성의 합주와 사람 이야기를 한 곡 안에 놓는 방식이, 토터스 쪽에서는 연주자들이 합주로 만든 구조를 음반 단계에서 다시 짜는 태도가, 드럼 앤 베이스 쪽에서는 우드워드가 아버지의 음반을 통해 접한 샘플 재즈의 기억이 이어진다.[^14] 이 세 갈래가 아홉 곡 안에서 동시에 읽히기 때문에 평자들은 이 앨범을 하나의 이름으로 부르지 못하고 비교 대상을 여러 개 댔다. 이 연결은 클래시의 요약과 팀의 발언에서 출발한 해석이고, 곡별 근거는 크레디트와 길이에 있다.
+
+수용의 폭도 숫자로 읽을 수 있다. 앞의 환산 점수 다섯 개, 곧 100과 90, 80, 80, 77의 평균은 85.4이고, 뉴스레터를 거쳐 전해진 다운비트의 40까지 여섯 개를 평균하면 77.8로 내려간다.[^7][^6][^1][^20][^8] 여섯 개 가운데 다섯 개가 77 이상이라는 사실은 평가가 호의적으로 모였다는 뜻이고, 하나만 떨어져 있다는 사실은 이 앨범이 재즈 전문 매체와 영국 음악 매체에서 다르게 읽힌 가능성을 남긴다. 다만 한 개의 재인용 평점으로 매체 사이의 차이를 단정할 수는 없다.
 
 ## 엇갈린 평가와 남는 질문
 
@@ -257,8 +259,8 @@ date: 2026-12-09
 1. Nick Loss-Eaton Media. 「Following Their SXSW Debut, Knats Release 2nd Album A Great Day in Newcastle, Out Today Via Fontana…」(영어). 2026년 5월 1일. 곡 목록, 크레디트, 평 발췌. https://nicklosseatonmedia.com/following-their-sxsw-debut-knats-release-2nd-album-a-great-day-in-newcastle-out-today-via-fontana-to-raves-from-pitchfork-npr-music-guardian-line-of-best-fit-mojo-etc/
 2. The Line of Best Fit. 「Knats announce Geordie Greep-produced album, A Great Day In Newcastle」(영어). 2026년 1월 9일. https://www.thelineofbestfit.com/news/knats-announce-geordie-greep-produced-album-a-great-day-in-newcastle
 3. The Line of Best Fit. 「Knats sign to Fontana, reveal new release date for Geordie Greep-produced album」(영어). https://www.thelineofbestfit.com/news/knats-detail-geordie-greep-produced-lp-a-great-day-in-newcastle-sign-to-fontana
-4. Radio X. 「Mercury Prize 2026 shortlist revealed: See the 12 nominated albums」(영어). https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/
-5. Official Charts. 「RAYE announced as winner of 2026 Mercury Prize」(영어). https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/
+4. Radio X. 2026년 7월 30일. 「Mercury Prize 2026 shortlist revealed: See the 12 nominated albums」(영어). https://www.radiox.co.uk/news/mercury-prize/mercury-prize-2026-shortlist-revealed-12-albums/
+5. Official Charts. 2026년 10월 22일. 「RAYE announced as winner of 2026 Mercury Prize」(영어). https://www.officialcharts.com/chart-news/raye-announced-as-winner-of-2026-mercury-prize/
 6. Nick Roseblade. 「Knats – A Great Day In Newcastle」(영어). Clash. 2026년 5월 1일. https://www.clashmusic.com/reviews/knats-a-great-day-in-newcastle/
 7. Maddi Fearn. 「Knats – A Great Day in Newcastle」(영어). Far Out. 2026년 5월 7일. https://faroutmagazine.co.uk/knats-a-great-day-in-newcastle-album-review/
 8. Joel Newman. 「A Great Day in Newcastle」(영어). Amplify: Journeys in Jazz. 2026년 5월 27일. https://joelnewman971826.substack.com/p/a-great-day-in-newcastle

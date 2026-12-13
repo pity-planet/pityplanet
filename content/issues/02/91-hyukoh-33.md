@@ -124,6 +124,8 @@ date: 2026-12-26
 
 이 배치를 필자는 세 장의 짧은 앨범을 이어 붙인 구성으로 읽는다. 첫 덩어리는 외부 참여자가 몰린 협업의 구간이고, 가운데는 혁오 이름만 달린 곡이 많은 밴드의 구간이며, 마지막은 김민기의 곡을 불러온 뒤 사투리로 끝나는 구간이다. 이 읽기는 크레디트와 곡 길이에서 끌어낸 해석이고, 밴드가 이런 구분을 밝힌 적은 없다. 73분이 넉넉한 길이로 받아들여지는 이유도 이 덩어리 구분에서 찾을 수 있다. 한 덩어리가 앨범 한 장에 가까운 24분 안팎이어서, 듣는 이가 덩어리마다 숨을 고를 수 있다.
 
+앨범의 뒷부분도 같은 눈으로 보면 배치의 모양이 읽힌다. 〈big nothing〉 뒤에 놓인 세 곡은 합쳐 14분 36초로 평균 4분 52초이고, 마지막 〈이겨라!두리안〉은 4분 5초로 그 평균보다 짧다.[^4] 8분이 넘는 곡을 지나 평균보다 짧은 곡으로 끝나는 모양은 앞쪽에서 〈KoK〉(8분 27초) 뒤에 4분 38초의 〈Weight of Denial〉이 오는 모양과 같은 방향이다. 긴 곡 뒤에 짧은 곡이 오는 순서가 앨범 안에서 두 번 나타나고, 이 순서가 73분을 듣는 동안 긴장을 풀어 주는 장치로 작동했다는 읽기가 가능하다. 이는 곡 길이에서 끌어낸 필자의 해석이다.
+
 ## 함께한 사람들
 
 > [질문] 누가 함께했는가?
@@ -278,13 +280,13 @@ date: 2026-12-26
 ## 참고문헌
 
 1. 벅스. 「33 / 혁오(HYUKOH)」 앨범 정보, 수록곡 작곡·작사·편곡 크레디트. 2026년 11월 25일. https://music.bugs.co.kr/album/41152639
-2. 롤링스톤 코리아. 「혁오(HYUKOH), 오늘(25일) 6년 만의 정규 앨범 〈33〉 발매」. https://rollingstone.co.kr/main/$/24958
+2. 롤링스톤 코리아. 2026년 11월 25일. 「혁오(HYUKOH), 오늘(25일) 6년 만의 정규 앨범 〈33〉 발매」. https://rollingstone.co.kr/main/$/24958
 3. 신효은. 「기다림은 6년, 음악은 73분...혁오가 돌아왔다」. ㅍㅍㅅㅅ. 2026년 11월 25일. https://www.ppss.kr/news/articleView.html?idxno=322900
 4. Apple Music. 「33」, 곡 목록과 곡 길이, 곡별 참여 표기. 2026년. https://itunes.apple.com/lookup?id=6830586251&entity=song&country=us
 5. 이현파. 「돌아온 혁오, 73분 동안 노래한 33살의 감성」. 오마이스타. 2026년 11월 27일. https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003288909
 6. 한국일보. 「혁오, YG 산하 하이그라운드와 전속계약」 보도. 2015년 7월 21일. https://www.hankookilbo.com/news/article/201507211757076634
 7. 「Hyukoh」(영어). Wikipedia. https://en.wikipedia.org/wiki/Hyukoh
-8. 한국대중음악상. 「혁오 〈Tomboy〉」 수상 정보. https://koreanmusicawards.com/project/혁오-tomboy-2/
+8. 한국대중음악상. 2018년 2월 28일. 「혁오 〈Tomboy〉」 수상 정보. https://koreanmusicawards.com/project/혁오-tomboy-2/
 9. iDownloadBlog. Apple iPhone X Animoji ad with Hyukoh's Citizen Kane(영어). 2018년 5월 21일. https://www.idownloadblog.com/2018/05/21/apple-ad-hyukoh/
 10. 네이트 뉴스. 혁오 임동건 입대 보도. 2021년 4월 22일. https://news.nate.com/view/20210422n20722
 11. 「HYUKOH accept the sorrows of life」(영어). The FADER. 2026년 11월 25일. https://www.thefader.com/2026/11/25/hyukoh-33-album-interview
