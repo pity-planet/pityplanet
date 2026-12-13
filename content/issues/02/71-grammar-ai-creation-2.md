@@ -18,7 +18,7 @@ author: 에디터 @yhk
 summary_ko: 1회가 샤프트 사례와 건축, 조각의 문법을 확인한 데 이어, 2회는 시각예술과 음악, 문학과 공연예술, 영화와 미디어예술에서 문법을 바꾼 창작자를 같은 방식으로 견준다.\n그림과 소리, 말과 몸, 편집과 기술이 차례로 문법의 재료가 되는 과정을 따라가며, 각 창작자가 어떤 규칙을 어기고 어떤 제약을 새 규칙으로 삼았는지 기관 자료와 작가 본인의 발언, 공개된 해설로 확인한다.\n만화와 비디오게임, 열 가지 예술의 공통점은 3회에서 이어진다.
 summary_en: Following Part 1, which checked the SHAFT case and the grammar of architecture and sculpture, Part 2 compares creators who changed grammar in visual art and music, literature and the performing arts, and film and media art in the same way.\nIt follows how picture and sound, word and body, and editing and technology become the material of grammar in turn, and checks from institutional material, the artists' own remarks and published commentary which rules each creator broke and which constraints became new rules.\nComics and video games, and what the ten arts share, continue in Part 3.
 tags: 창작 문법 / creative grammar / 創作文法 / grammaire créative / 생성형 AI / generative AI / 生成AI / IA générative / 샤프트 / SHAFT / シャフト / SHAFT / 열 가지 예술 / ten arts / 十の芸術 / dix arts / 스타일 / style / スタイル / style / 기법 / technique / 技法 / technique / 미학 / aesthetics / 美学 / esthétique / 신진 창작자 / emerging creators / 新進クリエイター / créateurs émergents / 독창성 / originality / 独創性 / originalité / 관객 / audience / 観客 / public
-date: 2026-11-18
+date: 2026-12-18
 ---
 === ko
 ## Ⅳ. 시각예술과 음악

@@ -22,7 +22,7 @@ image: img/03-caudieux.jpg
 image_alt: 무대 위에서 팔을 들어 올린 가수를 그린 석판화
 image_credit_en: Henri de Toulouse-Lautrec, Caudieux at the Petit Casino, from Le Café Concert, 1893, lithograph. The Metropolitan Museum of Art, 23.30.3.8, Harris Brisbane Dick Fund, 1923. CC0 public domain. Source: metmuseum.org/art/collection/search/333861. Duotone by .webwobble.
 image_credit_ko: 앙리 드 툴루즈로트레크, 〈프티 카지노의 코디외〉(《카페 콩세르》 연작), 1893년, 석판화. 메트로폴리탄미술관 23.30.3.8, Harris Brisbane Dick Fund, 1923. 퍼블릭 도메인(CC0). 출처: metmuseum.org/art/collection/search/333861. 듀오톤 처리 .webwobble.
-date: 2026-11-28
+date: 2026-12-28
 ---
 === ko
 <p class="kw"><span>주제어</span> 온스테이지, 인디 음악, 라이브 클럽, 라이브 음악 생태계, 플랫폼화, 세션 채널, 스트리밍 정산, 공연 지원, 아카이브</p>
