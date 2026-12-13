@@ -126,7 +126,7 @@ def pixelsort_bg(path, ink, seed):
 
 PHOTO = {  # adviser 12/13: issue 01 keeps the pixel-sort ground, 02 and 03 use @yhk's own Lightroom photos (photo/issue01/rights.csv)
     '02': ('photo/issue01/original/35-stage.jpg', .5, .4, .62),
-    '03': ('photo/issue01/original/85-hangul-sculpture.jpg', .62, .55, .42),
+    '03': ('photo/issue01/original/22-shutter-text.jpg', .5, 1.0, .5),
 }
 
 
