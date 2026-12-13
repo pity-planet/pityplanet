@@ -1207,8 +1207,24 @@ def svg_ids(h, lang):
     return h
 
 
+def ptwrap(h):
+    """본문 사진: 흑백 바탕에 호 색을 사진의 한 부분(포인트)에만 얹는다. 위치는 img의 data-pt="x,y,rx,ry"(%)로 지정, 기본은 가운데"""
+    def f(m):
+        im = m.group(2)
+        pt = re.search(r'data-pt="([^"]+)"', im)
+        st = ''
+        if pt:
+            try:
+                x, y, rx, ry = [float(v) for v in pt.group(1).split(',')]
+                st = f' style="--px:{x}%;--py:{y}%;--rx:{rx}%;--ry:{ry}%"'
+            except Exception: pass
+        return f'{m.group(1)}<span class="ptw"{st}>{im}<i class="pt" aria-hidden="true"></i></span>'
+    return re.sub(r'(<figure class="plate"[^>]*>\s*)(<img [^>]*>)', f, h)
+
+
 def anchor(h, lang):
     h = svg_ids(h, lang)
+    h = ptwrap(h)
     k = [0]
     def f(m):
         k[0] += 1

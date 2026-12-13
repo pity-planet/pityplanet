@@ -282,3 +282,11 @@ CSS += """
 CSS += """
 .fc .ser,.row .ser{background:var(--ic,var(--a,#FF3D00))}
 """
+
+CSS += """
+/* body photos: grey base, the issue colour only as a spot on part of the picture (data-pt="x,y,rx,ry" in %) */
+.art-text .ptw{position:relative;display:block;border-top:2px solid var(--k)}
+.art-text .plate .ptw img{border-top:0;filter:grayscale(1) contrast(1.04)}
+.art-text .ptw .pt{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;background:radial-gradient(ellipse var(--rx,34%) var(--ry,42%) at var(--px,50%) var(--py,50%),var(--a) 0,var(--a) 62%,transparent 100%)}
+@media print{.art-text .ptw .pt{display:none}}
+"""
