@@ -1,6 +1,6 @@
 ---
 title_en: Where Taste Is Put on Display
-title_ko: "취향이 진열되는 곳"
+title_ko: "팝업스토어에서 취향은 어떻게 진열되고 팔리나"
 series_ko: "취향에 관한 소고"
 series_en: "On Taste"
 series_no: 2

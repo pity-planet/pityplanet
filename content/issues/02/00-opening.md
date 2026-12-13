@@ -1,10 +1,10 @@
 ---
 title_en: "What Does Not Fit in the Box"
-title_ko: 상자에 들어가지 않는 것
+title_ko: "서비스가 닫혀도 상자에 담기지 않는 것"
 dek_en: Opening letter for Issue 2.
 dek_ko: 닫힌 창구와 상자에 들어가지 않는 것, 그리고 2호 「디지털 아카이브 이삿짐」.
 cover_en: What Does Not Fit in the Box
-cover_ko: 상자에 들어가지 않는 것
+cover_ko: 서비스가 닫혀도 상자에 담기지 않는 것
 tag_en: Opening
 tag_ko: 여는 글
 section: 여는 글

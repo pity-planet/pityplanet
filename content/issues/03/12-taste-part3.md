@@ -1,6 +1,6 @@
 ---
 title_en: When Taste Is Chosen for You
-title_ko: "취향이 대신 골라질 때"
+title_ko: "추천과 유행이 골라 줄 때 취향은 누구의 판단인가"
 series_ko: "취향에 관한 소고"
 series_en: "On Taste"
 series_no: 3
