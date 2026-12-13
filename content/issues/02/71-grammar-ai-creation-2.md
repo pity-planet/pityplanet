@@ -1,6 +1,6 @@
 ---
 title_en: Creative Grammar in the Age of AI; A Genre-Centred Analysis 2
-title_ko: "시간 예술과 복합 예술에서 AI의 문법을 따진다"
+title_ko: "시간 예술과 복합 예술에서 AI의 문법은 어떤 모습일까?"
 series_ko: "AI 시대의 창작 문법; 장르 중심 분석"
 series_en: "Creative Grammar in the Age of AI"
 series_no: 2
