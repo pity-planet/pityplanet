@@ -541,8 +541,8 @@
     a schema:Article ;
         schema:url "https://pity-planet.github.io/pityplanet/issues/02/opening/" ;
         schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/02/opening/" ;
-        schema:headline "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는 걸까?"@ko, "What Does Not Fit in the Box"@en ;
-        schema:name "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는 걸까?"@ko, "What Does Not Fit in the Box"@en ;
+        schema:headline "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?"@ko, "What Does Not Fit in the Box"@en ;
+        schema:name "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?"@ko, "What Does Not Fit in the Box"@en ;
         schema:alternativeHeadline "온스테이지 같은 서비스가 문을 닫으면 그동안 올린 영상과 댓글, 함께하던 사람들은 어디로 가는지 살펴본다."@ko, "Opening letter for Issue 2."@en ;
         schema:abstract "서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아옵니다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않습니다. 그래서 편집부는 기록을 누가 어디에 어떻게 보관해야 하는지를 2호의 물음으로 삼았습니다. 온스테이지 같은 서비스가 닫힌 뒤의 인디 공연 유통, 공연장과 시장의 기록, 사라지는 웹 페이지를 이 물음으로 이어 읽자고 제안합니다."@ko, "An opening letter on why Issue 2 is named for moving boxes: the export file is all a closing service leaves behind, and neighbors do not move with the belongings."@en ;
         schema:datePublished "2026-11-01" ;
@@ -1113,8 +1113,8 @@
     a schema:ScholarlyArticle ;
         schema:url "https://pity-planet.github.io/pityplanet/issues/01/taste-part1/" ;
         schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/01/taste-part1/" ;
-        schema:headline "취향은 어떻게 만들어지고, 나를 어떻게 드러내나"@ko, "A Person Explained by What They Like"@en ;
-        schema:name "취향은 어떻게 만들어지고, 나를 어떻게 드러내나"@ko, "A Person Explained by What They Like"@en ;
+        schema:headline "취향은 어떻게 만들어지고, 나를 어떻게 수식하나"@ko, "A Person Explained by What They Like"@en ;
+        schema:name "취향은 어떻게 만들어지고, 나를 어떻게 수식하나"@ko, "A Person Explained by What They Like"@en ;
         schema:alternativeHeadline "「취향에 관한 소고」 1부. 2026년 조사에서 응답자의 78.8%는 많은 사람이 좋아하는 것보다 자신이 진짜 좋아하는 것에 돈을 쓰겠다고 답했다. 취향이 어떻게 만들어지고, 어쩌다 나를 설명하는 말이 되었는지 따져 본다."@ko, "Essays on Taste, Part 1. In 2026, 78.8% of Koreans surveyed said they would rather spend on what they truly like than on what many people like. This essay asks how taste is formed and why it became the language of identity."@en ;
         schema:abstract "「취향에 관한 소고」 첫째 편의 주장은 취향이 노출과 사회적 영향, 직접 해 보는 경험이 쌓여 만들어지며, 나를 증명하라고 요구하는 사회에서 가장 쉬운 자기소개가 되었다는 것이다. 응답자의 78.8%가 남들이 좋아하는 것보다 진짜 좋아하는 것에 돈을 쓰겠다고 답하는 시대에, 그 '진짜'가 어디서 왔는지 되묻게 한다. 글은 취향이 발견인지 연출인지를 가르지 않고, 한 사람 안에서 두 가지가 어떻게 섞이는지를 보여 준다. 내 취향을 말하는 일이 쉬워진 만큼 그 말이 나를 어떻게 규정하는지 생각해 보고 싶은 독자에게 권한다."@ko, "This is the first of three essays on taste and contemporary life. It asks how taste is found and formed, and what that shows about the demands society now places on individuals. The starting point is a survey of late July 2026 in which 78.8% said they would rather spend on what they truly like than on what many people like, and a government analysis of late 2025 that recorded more mentions of authenticity and self-determination. The method is a literature study that reads psychology, sociology and philosophy against recent survey data. It reaches three conclusions. First, taste is not a finished inner possession waiting to be discovered. It is the outcome of an activity shaped by exposure and repetition, other people's choices, and bodies, tools and gatherings. Second, taste became evidence of identity because, in a society that asks people to explain themselves, taste is the easiest answer to hand over; the spread of MBTI and the self-improving search for taste are examples. Third, taste communities satisfy two opposed needs, belonging and differentiation, at once, yet the same arrangement strengthens the habit of confirming oneself through other people's taste. The diagnosis leads to Part 2, on how taste is displayed and consumed, and Part 3, on how far choices are still one's own."@en ;
         schema:datePublished "2026-10-12" ;
