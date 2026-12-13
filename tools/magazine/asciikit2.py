@@ -810,15 +810,8 @@ def _mog_caption(n):
             '그림: 연표 %d건을 달(2025·2026년)과 분야로 나눈 격자. 동그라미는 그달 한 건, 네모는 두 건 이상이다.' % n)
 
 
-OPEN = {'변덕의 몫': (slider, 'Drawing: a slider from the making side to the choosing side, the knob well over to choosing.', '그림: 만드는 쪽에서 고르는 쪽으로 가는 조절 막대. 손잡이가 고르는 쪽으로 많이 넘어가 있다.'),
-        '상자에 들어가지 않는 것': (movingbox, 'Drawing: a moving box with things that did not fit sticking out above it.', '그림: 이삿짐 상자. 들어가지 않은 것들이 위로 삐져나와 있다.'),
-        '이름을 보내며': (lantern, 'Drawing: a lantern rising with a name tag tied underneath.', '그림: 이름표를 매단 등이 떠오른다.')}
-
-
 def for_article(slug, a):
-    if slug == 'opening':
-        o = OPEN.get(str((a.get('fm') or {}).get('title_ko', '')).strip('"'))
-        return (o[0](), o[1], o[2]) if o else None
+    if slug == 'opening': return None  # opening letters carry no drawing (editor's instruction)
     if slug == 'record-timeline-2025-2026':
         pre, n = monthgrid(a.get('ko', ''))
         return (pre,) + _mog_caption(n)
