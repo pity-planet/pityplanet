@@ -569,7 +569,7 @@ def x_gantt(h, ko):
             b.append(f'<rect x="{x(a):.1f}" y="{y + 4}" width="{x(e) - x(a):.1f}" height="16" fill="{O if k == 1 else K}"/>')
     H = 34 + rh * 3
     cap = '세 팀의 활동 기간' if ko else 'When the three bands were active'
-    src = ('자료: 표 1. 첫 음반에서 활동 중단까지를 칠했고, 끊긴 자리는 비웠다. 플리퍼스 기타는 1991년 말까지로 그렸다.' if ko else
+    src = ('자료: 표 1. 첫 음반에서 활동 중단까지를 칠했고, 끊긴 구간은 비웠다. 플리퍼스 기타는 1991년 말까지로 그렸다.' if ko else
            'Source: Table 1. Bars run from the first record to the end of activity; gaps are left open. Flipper\'s Guitar is drawn to the end of 1991.')
     fig = _fig(1, cap, ''.join(b), H, 'x77g', cap, src, ko)
     return h[:m.end()] + fig + h[m.end():]
