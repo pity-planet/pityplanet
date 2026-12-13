@@ -9,7 +9,7 @@ tag_en: Record
 tag_ko: 기록
 section: 연구
 kind: record
-topic: 문화정책
+topic: 기획기사
 category_ko: 기획기사
 category_en: Special Report
 category: report

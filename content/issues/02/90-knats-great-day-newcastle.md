@@ -12,7 +12,6 @@ kind: review
 topic: 소개
 category_ko: 소개
 category_en: Reviews
-category_ko: 소개
 category_en: Reviews
 category: play
 order: 10

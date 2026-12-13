@@ -13,7 +13,7 @@ tag_en: Research
 tag_ko: 연구
 section: 연구
 kind: article
-topic: 철학
+topic: 문화
 category_ko: 문화
 category_en: Culture
 category: culture
