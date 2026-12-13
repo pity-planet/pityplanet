@@ -635,3 +635,22 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 @media print{.art-text .ptw .pt{display:none}}
 
 .fb[hidden]{display:none}
+
+.ab-tag{margin:0 0 2.2rem}
+.ab-te{font-size:clamp(1.9rem,4.6vw,3.4rem);line-height:1.1;margin:0;letter-spacing:-.04em}
+.ab-tk{font-family:'MagPx','MagKR',sans-serif;font-size:1.15rem;margin:.7rem 0 0;color:var(--a)}
+.ab-intro{margin:0 0 3rem;max-width:44rem}
+.ab-lead{font-size:1.4rem;line-height:1.7;margin:0 0 1.2rem;text-indent:0}
+.ab-p{font-size:1.05rem;line-height:1.95;margin:0 0 1rem;text-align:justify;word-break:normal;line-break:strict;text-indent:1em}
+.ab-sec{border-top:2px solid #101010;padding:1.4rem 0 .6rem;margin:0 0 2.2rem;max-width:44rem}
+.ab-h{margin:0 0 1rem;font-size:1.5rem;display:flex;align-items:baseline;gap:.5rem}
+.ab-hn{font-family:'MagPx','MagKR',sans-serif;color:var(--a)}
+.ab-he{font-family:'MagPx','MagKR',sans-serif;font-size:.9rem}
+.ab-st{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.4;margin:0 0 1.1rem;letter-spacing:-.03em}
+.ab-ms{list-style:none;margin:0;padding:0}
+.ab-ms li{display:grid;grid-template-columns:3rem 1fr;gap:.2rem 1rem;padding:1rem 0;border-top:1px solid #101010}
+.ab-ms li:first-child{border-top:0}
+.ab-n{font-family:'MagPx','MagKR',sans-serif;color:var(--a)}
+.ab-t{display:block;font-size:1.1rem;margin:0 0 .3rem}
+.ab-ms p{margin:0;font-size:1rem;line-height:1.85;text-align:justify;word-break:normal;line-break:strict;text-indent:0}
+@media(max-width:640px){.ab-ms li{grid-template-columns:2.4rem 1fr}}
