@@ -637,12 +637,102 @@ def filmstrip():
     return cv.pre('flm')
 
 
+# ------------------------------------------------------------------ 73-77 nanobanana series
+def wall_label():
+    cv = Cv(48, 12)
+    cv.box(0, 0, 48, 12, '', 'sharp')
+    cv.put(4, 2, '작가'); cv.put(12, 2, '_' * 20)
+    cv.put(4, 3, '제목'); cv.put(12, 3, '_' * 20)
+    cv.put(4, 4, '재료'); cv.put(12, 4, '_' * 20)
+    cv.put(4, 6, '[ ]', HI); cv.put(10, 6, '예술이 되는 조건')
+    cv.put(4, 8, '[ ]', HI); cv.put(10, 8, '예술로 받아들여지는 조건')
+    return cv.pre('wlb')
+
+
+def promptflow():
+    cv = Cv(60, 9)
+    cv.put(2, 3, '프롬프트'); cv.put(16, 3, '───▶' if False else '─' * 3 + '▶')
+    cv.box(26, 2, 14, 3, '', 'round'); cv.put(29, 3, '모델')
+    cv.put(41, 3, '─' * 3 + '▶'); cv.put(51, 3, '결과물')
+    for x in (3, 29, 52): cv.put(x, 1, '?', HI)
+    cv.put(2, 6, '작품은 어디에 있는가', HI)
+    cv.put(26, 7, '무엇을 본뜨는가')
+    return cv.pre('pfl')
+
+
+def tugrope():
+    cv = Cv(60, 7)
+    cv.put(0, 2, 'o'); cv.put(58, 2, 'o')
+    cv.put(2, 2, '=' * 20 + '+' + '=' * 14, '')
+    cv.put(2, 2, '=' * 55)
+    cv.put(28, 1, '▼', HI); cv.put(28, 2, '+', HI)
+    cv.put(0, 4, '갖는 쪽'); cv.put(46, 4, '답하는 쪽')
+    cv.put(23, 5, '한 사람인가?', HI)
+    return cv.pre('tug')
+
+
+def stairs11():
+    cv = Cv(60, 13)
+    for i in range(10):
+        x = 2 + i * 5
+        h = i + 1
+        for r in range(h): cv.put(x, 11 - r, '▓▓')
+        cv.put(x, 12, f'{i + 1:>2}')
+    x = 2 + 10 * 5
+    for r in range(11): cv.put(x, 11 - r, '░░' if r in (0, 10) else '┆', HI)
+    cv.put(x, 12, '11', HI)
+    cv.put(x - 2, 0, '?', HI)
+    return cv.pre('st11')
+
+
+def venn():
+    cv = Cv(60, 13)
+    for t in range(0, 360, 2):
+        a = math.radians(t)
+        cv.put(int(round(23 + 20 * math.cos(a))), int(round(6 + 5.6 * math.sin(a))), '·')
+        cv.put(int(round(37 + 20 * math.cos(a))), int(round(6 + 5.6 * math.sin(a))), '·')
+    cv.put(6, 6, '하위문화'); cv.put(46, 6, '문화행정')
+    cv.put(30, 6, '답?', HI)
+    return cv.pre('vnn')
+
+
+# ------------------------------------------------------------------ openings
+def slider():
+    cv = Cv(60, 5)
+    cv.put(0, 1, '만드는 쪽'); cv.put(51, 1, '고르는 쪽')
+    cv.put(10, 1, '━' * 20)
+    cv.put(11, 2, '|'.join([''] * 1)); 
+    for i in range(0, 40, 4): cv.put(10 + i, 3, '|')
+    cv.put(38, 1, '●', HI)
+    return cv.pre('sld')
+
+
+def movingbox():
+    cv = Cv(46, 9)
+    cv.put(8, 0, '○'); cv.put(16, 1, '△'); cv.put(26, 0, '◇'); cv.put(34, 2, '□')
+    cv.put(6, 3, '╱' if False else '/'); cv.put(24, 3, '\\')
+    cv.box(4, 4, 26, 5, '', 'sharp')
+    cv.put(8, 6, '이삿짐', '')
+    cv.put(40, 5, '▲', HI)
+    return cv.pre('mvb')
+
+
+def lantern():
+    cv = Cv(30, 11)
+    cv.put(10, 0, '.-"""-.'); cv.put(8, 1, '/       \\'); cv.put(8, 2, '|       |'); cv.put(9, 3, '\\     /'); cv.put(11, 4, "'-...-'")
+    for r in range(5, 7): cv.put(14, r, '|')
+    cv.box(8, 7, 12, 3, HI, 'sharp'); cv.put(11, 8, '이름', HI)
+    return cv.pre('ltn')
+
+
 FUNCS = {
     'digital-transition': lot, 'taste-part1': idcard, 'taste-part2': vitrine, 'taste-part3': funnel,
     'keywords-mbti': mbtigrid, 'keywords-gaslighting': gaslamps, 'politics-without-politics': ring,
     'living-without-story': flatday, 'apple-industrial-design': slabs, 'indie-distribution': rig,
     'lee-government-culture-policy': steps, 'ip-state-obsession': chain, 'korean-arts-market': ticket,
     'mz-generation-jeonnam-gwangju': flap, 'streaming-payouts': splitbar, 'venue-year': seats,
+    'nanobanana-1': wall_label, 'nanobanana-2': promptflow, 'nanobanana-3': tugrope, 'nanobanana-4': stairs11,
+    'nanobanana-5': venn,
     'archetypes-zeitgeist-ai': ruler245, 'gwangju-names': signboard,
     'grammar-ai-creation': tiles, 'grammar-ai-creation-2': filmstrip, 'grammar-ai-creation-3': drift, 'keywords-meritocracy': balance,
     'keywords-individualization': nightblock, 'keywords-trauma': dotfield, 'ai-era-institutions': temple, 'statutory-culture-plans': gantt,
@@ -695,6 +785,16 @@ CAP = {
                                    '그림: 밤의 아파트 창 100개 가운데 36개에 불이 켜졌다. 2024년 1인 가구 36.1%다.'),
     'keywords-trauma': ('Drawing: a hundred dots. In a 2023 Seoul survey 98.8% had been through a potentially traumatic event; after assessment about 9% were judged likely to have a disorder, the nine large dots.',
                         '그림: 점 백 개. 2023년 서울 시민 조사에서 외상 사건을 겪은 사람은 98.8%였고, 평가를 거쳐 장애 가능성이 있다고 본 사람은 약 9%였다. 큰 점 아홉 개다.'),
+    'nanobanana-1': ('Drawing: a wall label with its fields left empty and two boxes unticked: the condition for being art, and the condition for being accepted as art.',
+                     '그림: 칸을 비워 둔 작품 설명판. 예술이 되는 조건과 예술로 받아들여지는 조건에 표시할 칸이 둘 있다.'),
+    'nanobanana-2': ('Drawing: prompt, model, result, with a question mark over each: where the work is, and what it copies.',
+                     '그림: 프롬프트, 모델, 결과물을 이은 흐름. 각각 위에 물음표를 달았다. 작품은 어디에 있는가, 무엇을 본뜨는가.'),
+    'nanobanana-3': ('Drawing: a tug of rope between the one who holds and the one who answers. The marker sits in the middle.',
+                     '그림: 갖는 쪽과 답하는 쪽이 당기는 줄. 표지가 가운데에 있다.'),
+    'nanobanana-4': ('Drawing: ten steps for the ten arts and an eleventh, dotted, still open.',
+                     '그림: 열 가지 예술의 계단 열 칸과 점선으로 남은 열한 번째 칸.'),
+    'nanobanana-5': ('Drawing: two circles, subculture and cultural administration, and the question of whether anything stands where they overlap.',
+                     '그림: 하위문화와 문화행정의 두 원. 겹치는 자리에 서 있는 것이 있는가를 묻는다.'),
     'ai-era-institutions': ('Drawing: a temple front with ten columns, one for each project of the proposal (2027 to 2030). The pediment carries the three words of chapter V: memory, judgment, meeting.',
                             '그림: 기둥이 열 개인 신전. 제안서의 열 개 사업(2027~2030년)이 기둥 하나씩이다. 지붕에는 Ⅴ장의 세 낱말, 기억, 판단, 만남이 적혀 있다.'),
     'statutory-culture-plans': ('Drawing: the periods of four plans on one axis, 2011 to 2030. Orange hatching is a year with no plan in force: culture promotion 2020 to 2022, regional culture 2025, content industry 2017 to 2023, crafts 2023 to 2025.',
@@ -710,7 +810,15 @@ def _mog_caption(n):
             '그림: 연표 %d건을 달(2025·2026년)과 분야로 나눈 격자. 동그라미는 그달 한 건, 네모는 두 건 이상이다.' % n)
 
 
+OPEN = {'변덕의 몫': (slider, 'Drawing: a slider from the making side to the choosing side, the knob well over to choosing.', '그림: 만드는 쪽에서 고르는 쪽으로 가는 조절 막대. 손잡이가 고르는 쪽으로 많이 넘어가 있다.'),
+        '상자에 들어가지 않는 것': (movingbox, 'Drawing: a moving box with things that did not fit sticking out above it.', '그림: 이삿짐 상자. 들어가지 않은 것들이 위로 삐져나와 있다.'),
+        '이름을 보내며': (lantern, 'Drawing: a lantern rising with a name tag tied underneath.', '그림: 이름표를 매단 등이 떠오른다.')}
+
+
 def for_article(slug, a):
+    if slug == 'opening':
+        o = OPEN.get(str((a.get('fm') or {}).get('title_ko', '')).strip('"'))
+        return (o[0](), o[1], o[2]) if o else None
     if slug == 'record-timeline-2025-2026':
         pre, n = monthgrid(a.get('ko', ''))
         return (pre,) + _mog_caption(n)
