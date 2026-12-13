@@ -10,9 +10,9 @@ tag_ko: 소개
 section: 소개
 kind: review
 topic: 소개
-category_ko: 소개
-category_en: Reviews
-category: play
+category_ko: 기획기사
+category_en: Special Report
+category: report
 author: @yhk
 order: 9
 summary_ko: 한국 포스트록에는 공식 분류가 없으나 웹진 연재와 시상 기록, 공연장과 레이블의 이력을 맞추면 전자음, 기타, 혼합의 세 줄기로 계보를 그릴 수 있다는 것이 이 글의 제안이다. 1996년의 스플릿 음반에서 잠비나이의 해외 진출, 2020년대 슈게이징 쪽 신진까지를 따라간다.\n이 계보를 받친 홍대 라이브클럽이 2026년 11월 법적 지위 문제에 놓여 있어, 마지막 장에서 무대가 줄어든 현실을 다룬다. 한국 포스트록이 어떻게 이어져 왔는지 한 번에 알고 싶은 독자에게 권한다.
@@ -41,6 +41,13 @@ date: 2026-11-17
 
 **『Our Nation 1』은 필자가 "가장 역사적인 음반"으로 꼽는, '인디'라는 체제 안에서 처음 나온 음반이다**.[^1] 크라잉넛의 「말달리자」 첫 버전이 실렸기 때문에 이 음반은 주로 펑크의 기록으로 기억되지만, 두 팀이 한 장을 나눠 쓰는 스플릿 음반이고 다른 반쪽을 채운 팀이 옐로우키친(Yellow Kitchen)이다.[^1] 나원영은 이 팀을 한국 포스트록의 시초로 보고, 그 근거로 노이즈 낀 기타로 채운 「Fuzzy Sorrows」를 든다.[^1]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/POIwfO-HG6M" title="Crying Nut Let's Ride the Horse 1997 Drug live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 1</b> 크라잉넛, 「말달리자」(1997년 드럭 공연). 밴드 공식 채널(크라잉넛 / CRYING NUT Official Channel)의 영상. https://www.youtube.com/watch?v=POIwfO-HG6M</figcaption>
+</figure>
+
 **옐로우키친의 이후 이력은 짧고 빠르게 방향을 바꾼다**. 필자에 따르면 이듬해 이 팀은 성기완이 몸담았던 밴드 99와 스플릿 음반 『99 and Yellow Kitchen』을 내면서 기타 노이즈에 IDM*과 앰비언트 같은 전자음악을 들였다. 1998년 첫 정규작 『Mushroom, Echoway, Kleidose』에서 노이즈와 전자음, 슈게이징을 한데 모았다.[^1] 팀은 2002년 마지막 정규작 『Random Elements '60』을 낸 뒤 활동을 접었고, 정규 음반의 음원은 막혀 있으며 음반은 오래전에 절판되었다고 필자는 적는다.[^1] 99의 성기완은 이후 3호선 버터플라이를 결성한다.[^1] 3호선 버터플라이는 2013년 한국대중음악상에서 『Dreamtalk』로 올해의 음반을 받은 모던록 밴드이고, 이 글에서는 옆줄기로 둔다.
 
 [*] IDM: 'Intelligent Dance Music'의 줄임말이다. 춤추기보다 듣기에 맞춘 실험적인 전자음악을 가리킨다.
@@ -57,9 +64,23 @@ date: 2026-11-17
 
 **연재 필자는 2006년을 클래식 록의 1967년 같은 해라고 부른다**. 1996년에 시작된 포스트록이 10년 동안 쌓은 것이 한 번에 터져 나온 해라는 뜻이고, 그해를 대표하는 두 작품으로 속옷밴드의 1집과 불싸조의 2집을 꼽는다.[^3] 연재 1회에서 필자가 2011년께 공연장에서 만난 외국인 관객에게 한국의 포스트록 밴드로 꼽아 준 이름도 속옷밴드, 로로스, 불싸조, 비둘기우유, 아폴로18, 할로우 잰, 데이드림이었다.[^1]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/2bJaKE0Zb9Y" title="Onstage 76 Vidulgi OoyoO Infinity" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 2</b> 비둘기우유, 「Infinity」. 네이버 온스테이지(온스테이지ONSTAGE) 공식 채널의 공연 영상. https://www.youtube.com/watch?v=2bJaKE0Zb9Y</figcaption>
+</figure>
+
 속옷밴드(우리는 속옷도 생겼고 여자도 늘었다네)는 2003년 EP 『사랑의 유람선』과 2006년 정규 1집으로 활동하다 해체했고, 필자는 이 팀이 옐로우키친이 만들고 잠이 닦은 기틀 위에 큰 기반을 쌓았다고 평한다.[^4] 같은 2006년에 할로우 잰(Hollow Jan)이 첫 정규작 『Rough Draft In Progress』를 냈다.[^5]
 
 이 시기에 공연과 음반의 중심에 있던 곳이 클럽 '빵'이다. 빵은 1994년 이화여대 후문 근처에서 문을 열었고 2004년 홍대 앞 지금의 위치로 옮겼으며, 김영등 대표가 운영해 왔다.[^6][^7] 빵에서 공연한 팀들의 음반 『빵 컴필레이션 3』(2007)에는 로로스와 프렌지의 초기 곡과 데이드림의 첫 곡이 실렸다.[^8][^9][^10] 이듬해 열린 제5회 한국대중음악상은 이 음반에 선정위원회 특별상을 주며 구원투수라는 말로 평했다.[^6] 프렌지는 2002년 결성해 인스트루멘탈 밴드로 활동했고 2010년 『Nein Songs』를 마지막 음반으로 남겼다.[^8] 로로스(Loro's)는 2005년 빵에서 처음 공연했고 2008년 첫 정규작 『Pax』, 2009년 EP 『Dream(s)』, 2014년 『W.A.N.D.Y』를 냈다.[^6][^9]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/r5du2p_SmyU" title="Daydream at Club Bbang" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 3</b> 데이드림, 클럽 빵 공연 영상. 클럽 빵 공식 채널(BBANG 빵-홍대 ROCK클럽)의 영상. https://www.youtube.com/watch?v=r5du2p_SmyU</figcaption>
+</figure>
 
 2009년에는 하드코어 펑크 전문 레이블 GMC 레코드에서 아폴로18(Apollo 18)의 데뷔 EP가 나왔다.[^11] 나원영은 이 팀을 포스트록과 하드코어, 사이키델릭 록을 잇는 장르 혼합의 선두로 보고, 이후 색 이름을 붙인 음반 연작을 낸 것을 그 증거로 든다.[^11] 하드코어 레이블에서 데뷔 EP를 낸 데서 보듯 포스트록은 인디 안의 다른 장르와 레이블을 나눠 쓰고 있었다.
 
@@ -74,6 +95,13 @@ date: 2026-11-17
 이 음반에서 불싸조는 고전 한국 영화에서 따온 듯한 옛 대사를 채집해 연주 위에 얹는 음성 샘플링을 들였다. 필자는 이 샘플링이 잼 형식의 연주에 잘 맞고, 노이즈 팝 특유의 잘게 쪼갠 박자와 훅이 전작보다 강해졌다고 평하며, 이 음반이 불싸조를 '기묘한 포스트록'의 영역에 올려놓았다고 쓴다.[^3]
 
 2011년에는 카세트테이프로만 3집 『뱅쿠오: 오늘밤 비가 내릴 모양이구나 / 첫번째 암살자: 운명을 받아 들여라』가 나왔다. 필자는 이 음반을 『Furious Five』의 연주와 『잠언』의 샘플링을 5년 동안 연마한 결과물로 보고, 샘플링이 곁들임을 넘어 음악을 이루는 요소로 쓰였다고 평한다.[^3] 2016년 4집 『한(국힙)합』은 90년대 한국 힙합을 주제로 삼았고, 샘플링과 개러지한 슈게이징으로 되돌아간 음반으로 읽힌다.[^3] 이 음반의 선공개곡 「Why Hip Hop Still Sucks in '16」의 뮤직비디오는 장선우 감독의 영화 「나쁜 영화」를 편집해 만들었다.[^3]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/UAUpZzdTFls" title="Bulssazo Why Hip Hop Still Sucks in '16" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 4</b> 불싸조, 「Why Hip Hop Still Sucks in '16」(『한(국힙)합』, 2016). 밴드 공식 채널(Bulssazo)의 영상. https://www.youtube.com/watch?v=UAUpZzdTFls</figcaption>
+</figure>
 
 계보에서 불싸조의 위치는 두 겹이다. 하나는 방법의 위치다. 필자는 연재 15회에서 옐로우키친의 전자음악과 불싸조의 샘플링은 선배 포스트록 팀들이 록의 바깥에서 다른 장르를 끌어온 사례라고 본다. 또 아폴로18과 모즈다이브, 로만티카처럼 록의 안쪽에서 다른 장르를 끌어오는 경우가 뒤에 늘었다고 정리한다.[^13] 다른 하나는 기타 연주의 위치다.
 
@@ -151,7 +179,28 @@ date: 2026-11-17
 
 **테이프를 넣는 소리 다음에 곧바로 꽉 찬 서정적 연주가 나오는 「안녕」이 이 팀이 노이즈를 잔잔하게 되풀이하는 단계를 넘어섰음을 알린다**. 대표곡으로 꼽히는 「멕시코행 고속열차」에서는 첫 번째 기타가 중심 리프를 되풀이하고 두 번째 기타가 노이즈를 덮은 다음 세 번째 기타가 주 멜로디로 들어온다.[^4] 기타 세 대가 각자 하는 일이 정해져 있고 들어오는 순서가 곧 곡의 전개가 된다. 필자는 이 음반 전체가 기승전결을 따르며 「멕시코행 고속열차」가 그중 '전'에 놓이고, 마지막 곡 「Bluemoon」이 반복 리프에서 시작해 「안녕」과 「멕시코행 고속열차」의 절정으로 음반을 닫는다고 정리한다.[^4] 곡이 쌓이다 터지는 이 문법을 필자는 갓스피드 유! 블랙 엠퍼러의 「Storm」이나 20분 동안 소리를 쌓고 부수는 「Mladic」이 주는 카타르시스와 같은 방식으로 읽는다.[^4]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/h2iTudkNUiw" title="Onstage 248 Underwear Band Express Train to Mexico" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 5</b> 속옷밴드, 「멕시코행 고속열차」(정규 1집, 2006). 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=h2iTudkNUiw</figcaption>
+</figure>
+
 할로우 잰은 같은 문법을 짧고 밀도 높게 줄인 쪽이다. 필자는 포스트록의 긴 호흡을 줄이고 그 안에 감정을 더 빽빽하게 넣으면 어떻게 되는가를 물은 뒤, 그 답이 스크리모만은 아니지만 하드코어 펑크 계열이 대개 짧은 곡 길이와 격정적 표현을 쓴다는 점에서 두 장르가 만난다고 쓴다.[^5] 2006년 『Rough Draft In Progress』의 첫 세 곡 「Dvaita」, 「Spotless」, 「Nachthexen」은 시작과 끝이 이어져 10분이 넘는 한 호흡이 된다.[^5] 대표곡 「Empty」는 반복되는 드럼 비트가 끓어오르고, 보컬이 들어오며 연주 전체가 넓어지고, 인스트루멘탈 구간을 한 번 지난 뒤 코러스가 더해지고, 정점에서 트레몰로를 몰아치며 끝난다.[^5] 포스트록의 점층 구조에 스크리밍 보컬을 얹은 곡이다.
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/0eH76NqwlL4" title="Onstage 88 Hollow Jan Empty" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 6</b> 할로우 잰, 「Empty」(『Rough Draft In Progress』, 2006). 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=0eH76NqwlL4</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/um0j5WmEurk" title="EBS Space Gonggam Hollow Jan Dvaita Spotless" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 7</b> 할로우 잰, 「Dvaita」와 「Spotless」(『Rough Draft In Progress』, 2006). EBS 교양(EBSCulture) 공식 채널의 스페이스 공감 영상. https://www.youtube.com/watch?v=um0j5WmEurk</figcaption>
+</figure>
 
 레이첼스(Rachel's)의 원곡을 다시 연주한 「Water From The Same Source」는 후반부에 거문고 소리가 낮게 들어와 이 음반의 다른 곡에서는 듣기 어려운 결을 낸다.[^5] 2014년 『Day Off』는 죽음을 주제로 하루씩 번호를 단 곡들로 짜인 음반이다. 「Day 4 - Invitation Of The Wind」는 스크리모나 포스트록의 폭발 없이 기타, 효과음, 드럼 비트, 현악기만으로 5분 정도 분위기를 유지한다.[^5] 필자는 이 곡과 효과음의 비중이 더 큰 「Day 6 - Return To Universe」를 들어 이 음반에서 엔비와의 유사성이 서서히 떨어져 나간다고 본다.[^5]
 
@@ -161,7 +210,21 @@ date: 2026-11-17
 
 필자는 12분 동안 기타와 첼로, 건반, 드럼이 천천히 소리를 쌓는 1부, 기타 노이즈와 사이렌 같은 소리가 따뜻함을 뒤집는 2부, 건반이 돌아와 1부의 온기에 2부의 차가움을 일부 섞는 3부를 차례로 짚는다. 그러면서 이 음반이 노랫말을 버리고 오로지 구성과 서사만으로 포스트록에 접근했다고 평한다.[^9] 2014년 『W.A.N.D.Y』에서는 반대로 노랫말의 비중이 커지고, 「Undercurrent」처럼 폭발 없이 정교한 박자에 집중하는 곡이 음반 한가운데서 포스트록의 일반적 어법을 거부한다.[^9]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/6S7bIDeWbdw" title="Onstage 63 Loro's Dream(S) 1" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 8</b> 로로스, 「Dream(S) 1」(EP 『Dream(s)』, 2009). 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=6S7bIDeWbdw</figcaption>
+</figure>
+
 **아폴로18의 구성은 한 음반 안에서 곡마다 장르가 바뀐다는 데 있다**. 2009년 데뷔 EP 『The Red Album』은 천둥소리로 시작해 9분 가까이 서정적으로 쌓이는 「Warm」 다음에 2분 남짓 질주하며 소리를 지르는 「End」를 놓는다. 필자는 앞의 두 곡이 이 팀의 두 얼굴을 미리 알리는 복선이라고 읽는다.[^11]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/tsEuCyaamZ4" title="Onstage 127 Apollo 18 Warm" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 9</b> 아폴로18, 「Warm」(EP 『The Red Album』, 2009). 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=tsEuCyaamZ4</figcaption>
+</figure>
 
 파도 소리로 시작하는 정규 『The Blue Album』은 43분 동안 곡들이 유기적으로 이어진다. 하드코어와 스크리모, 사이키델릭 잼 사이를 오가다가 음반 한가운데의 「Orbis」에서 포스트록의 성향을 크게 키운 다음 다시 앞의 스타일로 돌아가면서 세 가지 성향이 서로 섞인다.[^11] 2010년 『The Violet Album』은 박자를 잘게 쪼개는 매쓰 록을 들여오지만 연주곡이 네 곡뿐이어서 싱겁게 끝난다는 아쉬움이 따른다.[^11] 이 팀은 한 곡을 길게 쌓기보다 음반 하나에 여러 장르를 어떤 순서로 놓을지를 짠다.
 
@@ -169,9 +232,23 @@ date: 2026-11-17
 
 두 번째 곡 「Icarus」는 잔잔한 데서 천천히 절정까지 올라 모든 것을 뒤집는 정석적인 구성이다. 「Apollo 11」은 반복되는 리프로 우주를 떠도는 듯한 느낌을 만들다가 두 대의 기타가 솟구치는 연주로 이어지며, 이 곡의 첫 버전은 『빵 컴필레이션 3』에 실렸다.[^8] 필자는 심사위원이 연주 밴드는 파트별 솔로가 있어야 임팩트가 있다고 평했던 일을 들며, 프렌지는 솔로 없이도 임팩트를 내는 팀이라고 반박한다.[^8]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/lU-4lopxaeE" title="Onstage 16 Frenzy Apollo 11 Icarus" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 10</b> 프렌지, 「Apollo 11」과 「Icarus」(『Nein Songs』, 2010). 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=lU-4lopxaeE</figcaption>
+</figure>
+
 노 리스펙트 포 뷰티는 같은 기타 중심의 계보에서 편성을 줄였다. **기타, 베이스, 드럼의 3인조로 7인조에 기타 세 대인 GBF와 달리 소리를 겹치지 않고 세 악기의 균형으로 밀도를 만든다**. 필자는 베이스가 아주 묵직하면서도 기타를 잡아먹지 않고, 드럼이 기타 리프의 빈칸에 들어가 박자를 두 배로 느끼게 한다고 적는다.[^12] 『Why Perish』(2012)의 진행에서 이 팀이 다른 팀과 나뉘는 점은 긴장을 터뜨리는 시점이다.
 
 아폴로18의 「Warm」이나 로로스의 「Babel」, 해일의 「세계관」이 한 곡 안에서 반복과 변주로 긴장을 크게 터뜨린다면, 이 팀은 절정 직전에 드럼이 빠져 긴장을 유보한 다음 다시 쌓아 올린다. 「Owls On The Ground」가 절정에서 몇 초 동안 기타 리프만 낮게 남긴다. 「Summit Collision」은 한 곡 안에 절정을 세 번 둔다. 마지막 곡 「I Am A Shadow」는 드럼이 사라진 구간을 트레몰로 노이즈로 1분쯤 메운 뒤 완전한 소리로 돌아온다. 이 대목들이 그 예다.[^12] 같은 3인조인 아폴로18이 뜨거운 연주를 한다면 이 팀은 차가운 쪽이라는 것이 필자의 비교다.[^12]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/5Sojwq23stM" title="Onstage 202 No Respect For Beauty I Am A Shadow" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 11</b> 노 리스펙트 포 뷰티, 「I Am A Shadow」(『Why Perish』, 2012). 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=5Sojwq23stM</figcaption>
+</figure>
 
 **속옷밴드에서 시작한 쌓는 문법을 가장 엄밀하게 밀어붙인 쪽은 GBF다**. 필자는 이 팀의 포스트록이 세밀하게 짜인 구성과 구조에 집중하며 기타 연주의 진화가 한 번 더 도약했다고 쓴다.[^14] 첫 EP의 첫 곡 「0」은 7분 동안 베이스 리프로 시작해 디스토션 노이즈의 기타가 쌓이고 맑은 기타가 그 위에 얹힌 다음, 앞쪽 절반에서 소리의 공간을 만들고 다시 베이스 리프만 흐르는 처음으로 돌아간다.[^14] 곡마다 번호만 붙은 이 EP에서 「1」은 갓스피드 유! 블랙 엠퍼러의 『F# A# ∞』와 『Slow Riot for New Zerø Kanada』를 닮은 스산한 분위기에 소리를 하나씩 더하는 곡이다.[^14] 2014년 정규 『Untitled』는 EP의 「3」을 「3-1」, 「3-2」, 「3-3」으로 다시 짓고 「4」를 다시 녹음한다.
 
@@ -261,6 +338,20 @@ date: 2026-11-17
 
 팝 쪽으로 기운 갈래도 있다. 푸른새벽은 연재 4회에서 포스트록의 방식을 팝과 모던록에 더한 시도로 다뤄진다. 필자는 포스트록의 출발점인 토크 토크도 뉴웨이브에서 시작해 팝의 느낌을 지녔고, 시규어 로스와 바크 사이코시스가 모던록이나 드림 팝과 포스트록을 이었다는 점을 이 시도의 선례로 든다.[^16] 조월은 속옷밴드의 기타리스트이면서 드림 팝과 포크트로니카, 노이즈 팝으로 넓게 활동했고, 연재 10회는 그의 음악을 '서정적인 소음'이라 부르며 포스트록과의 교집합을 짚는다.[^17]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/4MJPngraVNw" title="Bluedawn When the spring comes Official Audio" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 12</b> 푸른새벽, 「보옴이 오면」. 레이블 채널(PASTEL TV)의 오디오 영상. https://www.youtube.com/watch?v=4MJPngraVNw</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/m2FqKNrDqp0" title="Jowall Worst-fated Official Audio" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 13</b> 조월, 「악연」. 조월 공식 채널(Jowall)의 오디오 영상. https://www.youtube.com/watch?v=m2FqKNrDqp0</figcaption>
+</figure>
+
 <p class="tcap" id="tab1"><b>표 1</b> 연재가 한국 팀 곁에 놓은 해외 음악과 팀 사이의 선후</p>
 
 | 한국 팀 | 곁에 놓인 해외 음악 | 연재가 짚은 한국 팀 사이의 연결 | 연재 회차 |
@@ -282,6 +373,27 @@ date: 2026-11-17
 
 나원영은 2010년대에 들어서면서 신인 포스트록 밴드가 '3세대'라 부를 만큼 한꺼번에 늘었다고 쓴다.[^15] 연재 14회가 2010~2013년의 주목할 음반으로 꼽는 것은 니나이안의 『For A Little Cruise』, 스위밍돌의 『8wimmingdoll』, 더 히치하이커의 『Insatiable Curiosity』다. 극초단파의 『ULTRAHIGHFREQUENCY』, 꿈에 카메라를 가져올걸의 『소실』, 잠비나이의 『차연』, 모즈다이브의 『The Stasis of Humanity』, 티어파크의 『Tierpark』도 같은 목록에 든다.[^15]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/lqy7kt7KUsM" title="UHF Annyeong Tokyo SSF 2012" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 14</b> 극초단파, 「안녕도쿄」(2012 쌈지사운드페스티벌 숨은고수 무대). 쌈지사운드페스티벌 공식 채널의 영상. https://www.youtube.com/watch?v=lqy7kt7KUsM</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/xdU8sxQR3ng" title="Onstage 150 Modsdive" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 15</b> 모즈다이브, 공연 전체 영상. 네이버 온스테이지 공식 채널의 공연 영상. https://www.youtube.com/watch?v=xdU8sxQR3ng</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/N6CwFR1xf1I" title="Tierpark Shimmer Official Music Video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 16</b> 티어파크, 「Shimmer」. 레이블 채널(POCLANOS)의 뮤직비디오. https://www.youtube.com/watch?v=N6CwFR1xf1I</figcaption>
+</figure>
+
 이 가운데 스위밍돌은 연재가 옐로우키친의 『Random Elements '60』을 연상시키는 전자음과 슈게이징의 조합이라고 평한 팀이어서, 1990년대의 전자음 줄기가 2010년에 다시 나타난 사례로 읽힌다.[^15] 더 히치하이커는 고딕과 다크 앰비언트, 드론 노이즈, 로블랙 메탈을 포스트록에 합친 시리즈에서 가장 어둡고 실험적인 음악으로 소개된다.[^15]
 
 연재는 이와 별도로 글리터링 블랙니스, 폴(GBF)을 2010년대 한국 포스트록의 가장 앞줄에 둔다. 2010년 EP와 2014년 정규 음반이 모두 『Untitled』이고, 속옷밴드-불싸조-프렌지의 계보를 이은 정석적인 포스트록이라는 평이다.[^14] 노 리스펙트 포 뷰티는 2010년 데뷔해 2012년 정규 1집 『Why Perish』를 냈다.[^12] 2014년과 2015년에는 로만티카(『Revenge』), 루흐(『Escape From Reality』), 아이러닉 휴(『For Melting Steel』), 해오(『Structure』), 썸머 네버 컴즈(『Black Out』), 이사히(『Thanatos』), 포프X포프, 해일(『세계관』)이 음반을 냈다. 필자는 2006년 전후와 2009년 전후, 2014년 전후를 한국 포스트록이 앞으로 나아간 세 번의 때로 꼽는다.[^13]
@@ -292,7 +404,7 @@ date: 2026-11-17
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/lDB2tnMH9to" title="Hail 해일 Weltanschauung 세계관 M/V" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 1</b> 해일, 「세계관」(첫 정규작 『세계관』, 2015). 미러볼 뮤직(Mirrorball Music) 공식 채널의 뮤직비디오. https://www.youtube.com/watch?v=lDB2tnMH9to</figcaption>
+<figcaption><b>영상 17</b> 해일, 「세계관」(첫 정규작 『세계관』, 2015). 미러볼 뮤직(Mirrorball Music) 공식 채널의 뮤직비디오. https://www.youtube.com/watch?v=lDB2tnMH9to</figcaption>
 </figure>
 
 이상의날개(Wings of the ISANG)는 문정민이 2011년에 결성한 4인조이고, 2016년 9월 첫 정규작 『의식의 흐름』을 냈다.[^19] 이 음반으로 2017년 2월 한국대중음악상 최우수 모던록 음반상을 받았고,[^19] 2022년 3월 1일 열린 제19회 시상식에서 두 번째 정규 음반 『희망과 절망의 경계』로 같은 상을 다시 받았다.[^20] 이 팀은 모던록 부문에서 상을 받았지만, 나원영은 『의식의 흐름』을 포스트록의 성취로 읽는다.[^13] 한국대중음악상에는 포스트록 부문이 따로 없으니, 이 팀이 모던록으로 상을 받은 것은 시상 제도가 마련한 칸을 따른 결과다.
@@ -301,7 +413,7 @@ date: 2026-11-17
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/sGpOqu4Pz3w" title="Wings of the ISANG Stream of Consciousness M/V" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 2</b> 이상의날개, 「의식의흐름」(첫 정규작 『의식의 흐름』, 2016). 밴드 공식 채널(Wings of the ISANG)의 뮤직비디오. https://www.youtube.com/watch?v=sGpOqu4Pz3w</figcaption>
+<figcaption><b>영상 18</b> 이상의날개, 「의식의흐름」(첫 정규작 『의식의 흐름』, 2016). 밴드 공식 채널(Wings of the ISANG)의 뮤직비디오. https://www.youtube.com/watch?v=sGpOqu4Pz3w</figcaption>
 </figure>
 
 그림 3은 이 글에서 다룬 팀을 공연장, 레이블, 플랫폼과 이은 것이다. 로로스와 프렌지, 데이드림은 모두 빵을 거쳤다. 잠비나이는 하드코어 레이블의 첫 EP에서 출발해 국내 시상과 방송 무대를 지나 해외 레이블에 닿았고, 파란노을은 밴드캠프에 혼자 올린 음반이 같은 해 다른 레이블의 실물 음반과 스트리밍으로 다시 나왔다.
@@ -389,16 +501,23 @@ date: 2026-11-17
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/wje_Uij4aBA" title="JAMBINAI Time of Extinction" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 19</b> 잠비나이, 「Time of Extinction(소멸의 시간)」. 밴드 공식 채널(JAMBINAI Official)의 영상. https://www.youtube.com/watch?v=wje_Uij4aBA</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/mpmtnLLZPcg" title="JAMBINAI Connection" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 3</b> 잠비나이, 「Connection」(『차연』). 밴드 공식 채널(JAMBINAI Official)의 영상. https://www.youtube.com/watch?v=mpmtnLLZPcg</figcaption>
+<figcaption><b>영상 20</b> 잠비나이, 「Connection」(『차연』). 밴드 공식 채널(JAMBINAI Official)의 영상. https://www.youtube.com/watch?v=mpmtnLLZPcg</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/Z71tKxrztC4" title="JAMBINAI ONDA" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>영상 4</b> 잠비나이, 「ONDA(온다)」(『ONDA』, 2019). 밴드 공식 채널(JAMBINAI Official)의 영상. https://www.youtube.com/watch?v=Z71tKxrztC4</figcaption>
+<figcaption><b>영상 21</b> 잠비나이, 「ONDA(온다)」(『ONDA』, 2019). 밴드 공식 채널(JAMBINAI Official)의 영상. https://www.youtube.com/watch?v=Z71tKxrztC4</figcaption>
 </figure>
 
 **잠비나이의 이력은 앞선 세대와 경로가 다르다**. 옐로우키친과 속옷밴드가 국내 클럽과 컴필레이션에서 이름을 쌓았다면, 잠비나이는 국내 시상과 해외 레이블, 국가 행사의 무대를 차례로 거쳤다. 계보는 이 지점에서 세 줄기로 나뉜다. 옐로우키친에서 시작한 전자음 중심의 줄기, 속옷밴드에서 불싸조와 프렌지, GBF로 이어진 기타 중심의 줄기, 그리고 불싸조의 샘플링과 아폴로18의 하드코어, 잠비나이의 국악기로 이어지는 혼합의 줄기다. 혼합의 줄기라는 이름은 이 글이 붙인 것이고, 연재는 잠비나이를 앞 세대의 어느 팀과도 직접 잇지 않는다.
@@ -519,11 +638,25 @@ date: 2026-11-17
 
 잠비나이는 2020년의 록 부문 수상 이후에도 수상 기록을 이었다. 2023년 3월 5일 열린 제20회 시상식에서 「지워진 곳에서」(선우정아 참여)로 최우수 록 노래를 받았고,[^27] 이 곡은 EP 『발현』에 실려 있다.[^28] 2013년에는 크로스오버 음반 부문에서, 2020년과 2023년에는 록 부문에서 상을 받았다. **부문이 바뀐 까닭이 음악의 변화인지 심사 쪽 분류의 변화인지는 음반을 직접 들어 봐야 가릴 수 있다**.
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/PkrMh0tmymU" title="JAMBINAI From the Place Been Erased feat. Sunwoo Jung-a" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 22</b> 잠비나이, 「지워진 곳에서」(선우정아 참여, EP 『발현』, 2022). 밴드 공식 채널(JAMBINAI Official)의 영상. https://www.youtube.com/watch?v=PkrMh0tmymU</figcaption>
+</figure>
+
 2025년 3월 15일에는 부산문화회관 중극장에서 공연했고,[^29] 2026년 2월에는 창작산실 올해의 신작으로 선정된 『적벽』을 무대에 올렸다.[^30] 이상의날개는 2022년에 두 번째 모던록 음반상을 받았다.[^20] 나원영은 2019년과 2020년에 위브에서 「우리의 포스트록을 찾아서+」라는 이름으로 퓨어디지털사일런스와 잠, 조월을 다시 다루었다.[^31]
 
 새로 눈에 띄는 이름은 슈게이징 쪽에서 나왔다. 파란노을(Parannoul)은 서울에서 활동하는 익명의 슈게이징 음악가이다. 밴드캠프에는 『Let's Walk on the Path of a Blue Cat』, 『To See the Next Part of the Dream』, 『After the Magic』 등이 올라 있다.[^32]
 
 『To See the Next Part of the Dream』은 2021년 2월 23일 밴드캠프로만 발표되었고, 코로나19 시기에 청취자들이 밴드캠프에 머무는 시간이 늘면서 인디, 에모, 슈게이징 커뮤니티로 퍼졌다.[^33] 『컨시퀀스』는 이 음반의 장르를 슈게이징과 포스트록으로 적고, 슬로우다이브와 라이드, 마이 블러디 발렌타인을 90년대 기준점으로 든다.[^33] 이쪽은 앞 세대가 이름을 쌓은 클럽과 컴필레이션을 거치지 않고, 음원 공유 사이트와 해외 청취자 커뮤니티에서 이름이 알려졌다.
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/W7Ds5bLxmhA" title="Parannoul To See the Next Part of the Dream" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>영상 23</b> 파란노을, 「To See the Next Part of the Dream」(『To See the Next Part of the Dream』, 2021). 아티스트 공식 채널(파란노을 (Parannoul))의 영상. https://www.youtube.com/watch?v=W7Ds5bLxmhA</figcaption>
+</figure>
 
 연재 4회가 포스트록은 바로 옆의 슈게이징이나 드림 팝과 접점을 끊임없이 찾아 온 장르라고 써 두었으므로,[^16] 이 계보를 따라온 사람에게 이 이름은 가까운 이웃이다.
 
@@ -601,6 +734,13 @@ The series dates the start to 1996. The author takes that year as the real begin
 
 The author calls *Our Nation 1* "the most historic record," the first to come out under the system called "indie."[^1] Because it carries the first version of Crying Nut's "Let's Ride the Horse" it is mostly remembered as a punk document, but it is a split record*, two bands sharing one disc, and the other half is Yellow Kitchen.[^1] Na takes this band as the starting point of Korean post-rock and cites tracks filled with experimental noise guitar, such as "Fuzzy Sorrows," as proof.[^1]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/POIwfO-HG6M" title="Crying Nut Let's Ride the Horse 1997 Drug live" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 1</b> Crying Nut, "Let's Ride the Horse" (1997 performance at Drug). Video on the band's official channel (CRYING NUT Official Channel). https://www.youtube.com/watch?v=POIwfO-HG6M</figcaption>
+</figure>
+
 [*] Split record: a record that two acts fill together. Often one act takes the A side and the other the B side.
 
 Yellow Kitchen's later career turns quickly. According to the author, the next year the band issued a split record with 99, the band Sung Ki-wan belonged to, called *99 and Yellow Kitchen*, bringing electronic music such as IDM* and ambient into the guitar noise. Their 1998 first full-length *Mushroom, Echoway, Kleidose* gathered noise, electronics and shoegaze together.[^1] The band was active from 1996 to 2002, and the author notes that the streaming files for the album are blocked and the record has long been out of print.[^1] Sung Ki-wan of 99 later formed 3호선 버터플라이 (Line 3 Butterfly).[^1] That band, which Sung led as a modern-rock group until 2016, is a side branch in this lineage.
@@ -619,9 +759,23 @@ The guitar became the center in the early 2000s. Zzzaam released *Nap* in 2000, 
 
 The series' author calls 2006 the 1967 of classic rock. It was the year when what post-rock had built over the ten years since 1996 broke out at once, and he names two works as its emblems, the first album by Underwear Band (Sogot Baendeu) and the second album by Bulssajo.[^3] In part one, the names he says he gave a foreign listener around 2011 as Korean post-rock bands were Underwear Band, Loro's, Bulssajo, Dove Milk, Apollo 18, Hollow Jan and Daydream.[^1]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/2bJaKE0Zb9Y" title="Onstage 76 Vidulgi OoyoO Infinity" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 2</b> Vidulgi OoyoO, "Infinity." Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=2bJaKE0Zb9Y</figcaption>
+</figure>
+
 Underwear Band ("We Got Underwear and More Women Too") was active with the 2003 EP *Love Cruise* and the 2006 first full-length before it dissolved, and the author judges that it laid a large foundation on the base Yellow Kitchen made and Zzzaam cleared.[^4] In the same year, 2006, Hollow Jan released the first full-length *Rough Draft In Progress*.[^5] Bulssajo needs separate treatment and has the next chapter.
 
 The place at the center of performances and records in this period was the club Bbang. Bbang opened in 1994 near the back gate of Ewha Womans University, moved to its present spot in front of Hongdae in 2004, and has been run by its owner Kim Young-deung.[^6][^7] The compilation *Bbang Compilation 3* (2007), made by bands that played at Bbang, carries early songs by Loro's and Frenzy and the first song by Daydream,[^8][^9][^10] and the Korean Music Awards gave it a special prize, calling it the "relief pitcher bringing the freshest energy into Korean popular music."[^6] Frenzy formed in 2002, worked as an instrumental band and left *Nein Songs* (2010) as its last record.[^8] Loro's first performed at Bbang in 2005 and released the first full-length *Pax* in 2008, the EP *Dream(s)* in 2009 and *W.A.N.D.Y* in 2014.[^6][^9]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/r5du2p_SmyU" title="Daydream at Club Bbang" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 3</b> Daydream, live at Club Bbang. Video on the club's official channel (BBANG 빵-홍대 ROCK클럽). https://www.youtube.com/watch?v=r5du2p_SmyU</figcaption>
+</figure>
 
 In 2009 the debut EP of Apollo 18 came out on GMC Records, a label that specialized in hardcore punk.[^11] Na treats this band as the front of a genre mixture joining post-rock, hardcore and psychedelic rock, and offers its later series of records named after colors as the proof.[^11] That the debut EP came from a hardcore label shows post-rock sharing labels and genres with other parts of indie.
 
@@ -634,6 +788,13 @@ Bulssajo is a trio,[^12] and it is known as much for the writing of its frontman
 The first record, *Furious Five* (2005), was made as one long piece of 18 tracks and 45 minutes without gaps, and the distorted, crushed guitar noise became the core of the band's music for more than ten years.[^3] The noise recalls shoegaze but also carries the edge of garage rock and post-punk, so rather than being defined as one genre it became the band's own music, the author judges.[^3] What split the lineage was the second album of 2006, *When Your Calamity Comes I Will Laugh, and Mock When Terror Strikes You (Proverbs 1:26)*. On this record Bulssajo brought in voice sampling, collecting old lines that sound like classic Korean films and laying them over the playing. The author says the sampling suits the jam form, that the chopped-up beats and hooks of noise pop are stronger than on the first album, and that the record put Bulssajo in the territory of "strange post-rock."[^3]
 
 The third album, *Banquo: Looks Like Rain Tonight / First Murderer: Accept Your Fate*, came out in 2011 on cassette only. The author reads it as the result of five years of refining the playing of *Furious Five* and the sampling of *Proverbs*, with sampling used as a component of the music rather than a garnish.[^3] The fourth album, *Han(guk-hip)hap* (2016), took 1990s Korean hip-hop as its subject and reads as a return to sampling and garage shoegaze.[^3] The music video for its advance single "Why Hip Hop Still Sucks in '16" was made by editing the film *A Road Movie of Bad Taste* by the director Jang Sun-woo.[^3]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/UAUpZzdTFls" title="Bulssazo Why Hip Hop Still Sucks in '16" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 4</b> Bulssajo, "Why Hip Hop Still Sucks in '16" (*Han(guk-hip)hap*, 2016). Video on the band's official channel (Bulssazo). https://www.youtube.com/watch?v=UAUpZzdTFls</figcaption>
+</figure>
 
 Bulssajo's place in the lineage has two layers. One is a place of method. In part fifteen the author sorts the matter this way. Yellow Kitchen's electronics and Bulssajo's sampling are cases in which the senior post-rock acts drew other genres in from outside rock, and later it became more common for acts such as Apollo 18, Mozdive and Romantica to draw other genres in from inside rock.[^13] The other is a place on the guitar line. The series writes that post-rock guitar playing began with Underwear Band (and Jo Wol), passed through Bulssajo and reached Frenzy, and that Glittering Blackness, Pole (GBF) carried this line forward and made it leap once more.[^14] Mozdive, the author says, followed the line of Bulssajo and Apollo 18 and grafted rough, edgy punk onto it, unlike the refined post-rock that runs from Underwear Band through Frenzy to No Respect for Beauty.[^15] Without Bulssajo this lineage would read as a single guitar story running from Underwear Band to GBF, and the side road toward sampling and garage would disappear from view.
 
@@ -707,15 +868,64 @@ The lineage chart shows who came before whom but not how the sound differs. Foll
 
 Start with Underwear Band, whose construction begins with three of its five members playing guitar. The guitars of Jo Wol, Park Hyun-min and Jeong Seung-ho pile up layers, and Jang Yun-young's bass and Jeong Ji-wan's drums add weight.[^4] The 2003 EP *Love Cruise* opens with the nine-minute "Downpour," repeating quiet guitar noise, and bursts only once, in "My Favorite Tunnel." The author finds the first half of this EP somewhat slack but reads the repetition as a device that supports the varied construction of the later songs, and notes that the last song, "It's Not Your Fault," returns to the mood of the opening so that the record has a ring shape.[^4] On the 2006 first album things change. After the sound of a tape being inserted, "Hello" goes straight into full, lyrical playing and announces that the band has moved past quietly repeating noise, and in the signature song "Express Train to Mexico" the first guitar repeats a central riff, the second covers it with noise, and the third enters with the main melody.[^4] Each of the three guitars has a fixed job, and the order of entry becomes the development of the song. The author sums up the record as following the four-part rise-and-fall pattern, with "Express Train to Mexico" in the third position, and with the last song, "Bluemoon," starting from a repeated riff and closing on the lyrical peaks of "Hello" and "Express Train to Mexico."[^4] This grammar of piling up and bursting is read in the same way as the catharsis of Godspeed You! Black Emperor's "Storm" and of "Mladic," which stacks and breaks sound for twenty minutes.[^4]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/h2iTudkNUiw" title="Onstage 248 Underwear Band Express Train to Mexico" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 5</b> Underwear Band, "Express Train to Mexico" (first full-length, 2006). Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=h2iTudkNUiw</figcaption>
+</figure>
+
 Hollow Jan shortens the same grammar and packs it tighter. The author asks what happens if post-rock's long breath is cut short and emotion is packed in more densely, and answers that screamo is not the only possible result but that hardcore punk subgenres usually have short songs and intense expression, which is where the two genres meet.[^5] The first three songs of *Rough Draft In Progress* (2006), "Dvaita," "Spotless" and "Nachthexen," are joined at their ends into a single large breath of more than ten minutes.[^5] The signature song "Empty" starts with a repeated drum beat that boils up, widens the whole playing when the vocal enters, passes an instrumental break, adds a chorus, and ends in a flood of tremolo at the peak.[^5] It is a song that puts a screaming vocal on post-rock's gradual build. "Water From The Same Source," a reworking of a Rachel's original, brings in a low geomungo late in the song and gives the record a texture hard to find elsewhere on it.[^5] *Day Off* (2014) is a record about death built from songs numbered by day, and "Day 4 - Invitation Of The Wind" keeps its mood for about five minutes with only guitar, effects, drum beat and strings, without any screamo or post-rock eruption.[^5] The author sees the resemblance to Envy gradually falling away on this record, together with "Day 6 - Return To Universe," which gives still more space to effects.[^5]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/0eH76NqwlL4" title="Onstage 88 Hollow Jan Empty" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 6</b> Hollow Jan, "Empty" (*Rough Draft In Progress*, 2006). Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=0eH76NqwlL4</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/um0j5WmEurk" title="EBS Space Gonggam Hollow Jan Dvaita Spotless" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 7</b> Hollow Jan, "Dvaita" and "Spotless" (*Rough Draft In Progress*, 2006). EBS Space Gonggam video on the official channel EBSCulture. https://www.youtube.com/watch?v=um0j5WmEurk</figcaption>
+</figure>
 
 Loro's differs from the two earlier acts less in construction than in instrumentation. According to the author, Loro's post-rock starts from emotional playing with keyboards and guitar at the center and a cello added, unlike the guitar-centered post-rock of Underwear Band, Bulssajo and Frenzy.[^9] On *Pax* (2008), "I Say," which follows an electronic intro, and the title song "Pax" play out the typical development of post-rock, while "It's Raining" splits a song that would normally run seven or eight minutes into two parts. Part one sets the mood for two minutes and cuts off just before its peak, going back like a repeat sign into part two, which sidesteps the burst the listener expects.[^9] "Doremi" is an oriental, dreamlike song with incantatory recitation and warped guitar, showing within the same record that the range opens toward psychedelic rock and modern rock.[^9] *Dream(s)* (2009) is called an EP but is one thirty-minute piece divided into three parts. The author goes through part one, in which guitar, cello, keyboards and drums slowly build sound for twelve minutes, part two, in which guitar noise and siren-like sounds overturn the warmth, and part three, in which the keyboards return and mix part two's coldness partly into part one's warmth, and judges that the record approaches post-rock through construction and narrative alone, giving up lyrics.[^9] On *W.A.N.D.Y* (2014), by contrast, lyrics weigh more, and songs like "Undercurrent," which concentrate on precise rhythm without any burst, refuse post-rock's usual idiom at the middle of the record.[^9]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/6S7bIDeWbdw" title="Onstage 63 Loro's Dream(S) 1" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 8</b> Loro's, "Dream(S) 1" (EP *Dream(s)*, 2009). Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=6S7bIDeWbdw</figcaption>
+</figure>
+
 Apollo 18 builds by changing genre from song to song within one record. The 2009 debut EP *The Red Album* opens with thunder and places "Warm," which builds lyrically for nearly nine minutes, before "End," which races for just over two minutes with shouted vocals. The author reads these two songs as foreshadowing the band's two faces.[^11] The full-length *The Blue Album*, which begins with the sound of waves, joins its songs organically for 43 minutes, moves among hardcore, screamo and psychedelic jam, raises its post-rock side sharply at "Orbis" in the middle, and returns to the earlier styles so that the three tendencies mix.[^11] *The Violet Album* (2010) brings in math rock that chops the beat finely, but with only four real songs it ends rather thinly, which the author finds disappointing.[^11] The band's construction lies in designing the arrangement of genres across a record instead of building one song for a long time, and it did with hardcore and psychedelia what Bulssajo did with sampling.
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/tsEuCyaamZ4" title="Onstage 127 Apollo 18 Warm" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 9</b> Apollo 18, "Warm" (EP *The Red Album*, 2009). Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=tsEuCyaamZ4</figcaption>
+</figure>
 
 Frenzy pushed Underwear Band's construction toward technique. The author writes that the band builds songs by moving between irregular noise and dissonance on one side and regular structure and technique on the other, and sometimes brings the built sound down and builds it again. Its way of unfolding a song is closest to the less ambient songs of Underwear Band, "Express Train to Mexico" and "Hello."[^8] The last record, *Nein Songs* (2010), opens with the heavy drums and noisy guitar of "Vanishing Night (Part.1)" and closes with the bright noise of "Sundance," so that the whole record is shaped like one large piece with its own rise and fall.[^8] The second song, "Icarus," is an orthodox build from a calm place up to a peak that overturns everything, while "Apollo 11" makes a feeling of drifting in space with a repeated riff and then moves on to playing in which two guitars soar, and the first version of this song was on *Bbang Compilation 3*.[^8] Recalling a judge's remark that an instrumental band needs a solo for each part to have impact, the author replies that Frenzy gives impact without solos.[^8]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/lU-4lopxaeE" title="Onstage 16 Frenzy Apollo 11 Icarus" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 10</b> Frenzy, "Apollo 11" and "Icarus" (*Nein Songs*, 2010). Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=lU-4lopxaeE</figcaption>
+</figure>
+
 No Respect for Beauty cut down the instrumentation in the same guitar-centered lineage. It is a three-piece of guitar, bass and drums, and unlike GBF, a seven-piece with three guitars, it makes density from the balance of three instruments rather than from layering. The author writes that the bass is very heavy but never swallows the guitar, and that the drums slip into the gaps of the guitar riffs so that the beat is felt twice over.[^12] What sets this band apart on *Why Perish* (2012) is the timing of the release of tension. If Apollo 18's "Warm," Loro's "Babel" and Hail's "Worldview" release tension greatly within one song through repetition and variation, this band holds the tension back by dropping the drums just before a peak and then builds it again. "Owls On The Ground" leaves only a quiet guitar riff for a few seconds at its peak, "Summit Collision" places three peaks in one song, and the last song, "I Am A Shadow," fills the space where the drums disappeared with tremolo noise for about a minute before the full sound returns.[^12] The author's comparison is that Apollo 18, also a trio, plays hot, while this band plays cold.[^12]
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/5Sojwq23stM" title="Onstage 202 No Respect For Beauty I Am A Shadow" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 11</b> No Respect for Beauty, "I Am A Shadow" (*Why Perish*, 2012). Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=5Sojwq23stM</figcaption>
+</figure>
 
 GBF pushed the piling-up grammar that began with Underwear Band the most rigorously. The author writes that the band's post-rock concentrates on finely woven construction and structure, and that the evolution of post-rock guitar playing made another leap.[^14] The first song of the first EP, "0," starts with a bass riff for seven minutes, adds guitars with distortion noise and lays a clearer guitar over them, makes the space of the sound in its front half, and then returns to the beginning, where only the bass riff remains.[^14] On this EP, where songs carry only numbers, "1" adds sound one piece at a time in a bleak mood resembling Godspeed You! Black Emperor's *F# A# ∞* and *Slow Riot for New Zerø Kanada*.[^14] The 2014 full-length *Untitled* rebuilds the EP's "3" as "3-1," "3-2" and "3-3" and re-records "4." "3-2" turns inward with ambient keyboard sound, "3-3" runs outward at speed from the start, and the two contrast on melodies of the same riff family.[^14] The EP's "4" left a quiet stroke after its peak of noise, but the full-length's "4" runs straight into "5" and cuts off the afterglow.[^14] The author calls this repetition, variation and contrast a process of dismantling and rebuilding the world the EP had set up.[^14]
 
@@ -797,6 +1007,20 @@ Some acts touch the sound of Japan. In part six, Hollow Jan's resemblance to the
 
 There is also a branch leaning toward pop. Part four treats Blue Dawn (Pureun Saebyeok) as an attempt to add post-rock's methods to pop and modern rock. The author cites Talk Talk, the starting point of post-rock, which began in new wave and had a pop feel, and Sigur Rós and Bark Psychosis, who linked modern rock and dream pop to post-rock, as precedents.[^16] Jo Wol, a guitarist of Underwear Band who also worked widely in dream pop, folktronica and noise pop, is described in part ten as making "lyrical noise," and the piece points to where this overlaps post-rock.[^17]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/4MJPngraVNw" title="Bluedawn When the spring comes Official Audio" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 12</b> Blue Dawn (Pureun Saebyeok), "When the Spring Comes." Audio video on the label channel PASTEL TV. https://www.youtube.com/watch?v=4MJPngraVNw</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/m2FqKNrDqp0" title="Jowall Worst-fated Official Audio" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 13</b> Jo Wol, "Worst-Fated" ("Akyeon"). Audio video on his official channel (Jowall). https://www.youtube.com/watch?v=m2FqKNrDqp0</figcaption>
+</figure>
+
 <p class="tcap" id="tab1"><b>Table 1</b> Overseas music placed beside Korean acts in the series, and the order among Korean acts</p>
 
 | Korean act | Overseas music placed beside it | Link among Korean acts noted by the series | Part |
@@ -818,6 +1042,27 @@ The comparisons in the table come from one author's listening, and they are not 
 
 Na writes that with the start of the 2010s new post-rock bands increased so fast that he calls them a "third generation."[^15] The records part fourteen singles out for 2010 to 2013 are Ninaian's *For A Little Cruise*, Swimmingdoll's *8wimmingdoll*, The Hitchhiker's *Insatiable Curiosity*, Ultrahigh Frequency's *ULTRAHIGHFREQUENCY*, Should've Brought a Camera to the Dream's *Loss*, Jambinai's *Differance*, Mozdive's *The Stasis of Humanity* and Tierpark's *Tierpark*.[^15] Of these, Swimmingdoll is described as a combination of electronics and shoegaze that recalls Yellow Kitchen's *Random Elements '60*, so it reads as the 1990s electronic line showing up again in 2010.[^15] The Hitchhiker is introduced as the darkest and most experimental music in the series, joining gothic, dark ambient, drone noise and lo-black metal to post-rock.[^15]
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/lqy7kt7KUsM" title="UHF Annyeong Tokyo SSF 2012" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 14</b> UHF (Geukchodanpa), "Annyeong Tokyo" (2012 Ssamzie Sound Festival, Hidden Masters stage). Video on the festival's official channel. https://www.youtube.com/watch?v=lqy7kt7KUsM</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/xdU8sxQR3ng" title="Onstage 150 Modsdive" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 15</b> Mozdive, full performance. Performance video on the official channel of Naver Onstage. https://www.youtube.com/watch?v=xdU8sxQR3ng</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/N6CwFR1xf1I" title="Tierpark Shimmer Official Music Video" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 16</b> Tierpark, "Shimmer." Music video on the label channel POCLANOS. https://www.youtube.com/watch?v=N6CwFR1xf1I</figcaption>
+</figure>
+
 Separately, the series puts Glittering Blackness, Pole (GBF) at the front of 2010s Korean post-rock. Both the 2010 EP and the 2014 full-length are titled *Untitled*, and the judgment is that it is orthodox post-rock that continues the Underwear Band–Bulssajo–Frenzy line.[^14] No Respect for Beauty debuted in 2010 and released the first full-length *Why Perish* in 2012.[^12] In 2014 and 2015, Romantica (*Revenge*), Ruach (*Escape From Reality*), Ironic Hue (*For Melting Steel*), Haeo (*Structure*), Summer Never Comes (*Black Out*), Isahi (*Thanatos*), Pope X Pope and Hail (*Worldview*) released records, and the author names the years around 2006, 2009 and 2014 as the three times Korean post-rock moved forward.[^13]
 
 Within this flow Hail released the first full-length *Worldview* in 2015, and part fifteen discusses it.[^13] Hail appeared in "Night Cruising" vol. 4, held by Kuchu-Camp in January 2016.[^18] Kuchu-Camp is the fan group of Fishmans, the subject of "Fishmans and Polaris at the Edge of Shibuya-kei" in Issue 1, so a single space becomes a case of gathering listeners of different genres.
@@ -826,7 +1071,7 @@ Within this flow Hail released the first full-length *Worldview* in 2015, and pa
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/lDB2tnMH9to" title="Hail Worldview M/V" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 1</b> Hail, "Worldview" (first full-length *Worldview*, 2015). Music video on the official channel of Mirrorball Music. https://www.youtube.com/watch?v=lDB2tnMH9to</figcaption>
+<figcaption><b>Video 17</b> Hail, "Worldview" (first full-length *Worldview*, 2015). Music video on the official channel of Mirrorball Music. https://www.youtube.com/watch?v=lDB2tnMH9to</figcaption>
 </figure>
 
 Wings of the ISANG is a four-piece Moon Jeong-min formed in 2011, and it released the first full-length *Stream of Consciousness* in September 2016.[^19] The record won Best Modern Rock Album at the Korean Music Awards in February 2017,[^19] and at the 19th ceremony, held on 1 March 2022, the second full-length *The Border Between Hope and Despair* won the same prize again.[^20] The band won in the modern rock category, but Na reads *Stream of Consciousness* as a post-rock achievement.[^13] The name of the award category and the name in the genre writing are different.
@@ -835,7 +1080,7 @@ Wings of the ISANG is a four-piece Moon Jeong-min formed in 2011, and it release
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/sGpOqu4Pz3w" title="Wings of the ISANG Stream of Consciousness M/V" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 2</b> Wings of the ISANG, "Stream of Consciousness" (first full-length *Stream of Consciousness*, 2016). Music video on the band's official channel. https://www.youtube.com/watch?v=sGpOqu4Pz3w</figcaption>
+<figcaption><b>Video 18</b> Wings of the ISANG, "Stream of Consciousness" (first full-length *Stream of Consciousness*, 2016). Music video on the band's official channel. https://www.youtube.com/watch?v=sGpOqu4Pz3w</figcaption>
 </figure>
 
 Figure 3 links the acts in this essay to venues, labels and platforms. That Loro's, Frenzy and Daydream all came out of Bbang stands out first, and Jambinai shows the only route that went from domestic prizes and broadcast stages to an overseas label. Parannoul connects to Bandcamp alone.
@@ -925,16 +1170,23 @@ In March 2014, on the recommendation of Naver Onstage, it took part in SXSW, the
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/wje_Uij4aBA" title="JAMBINAI Time of Extinction" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 19</b> Jambinai, "Time of Extinction." Video on the band's official channel (JAMBINAI Official). https://www.youtube.com/watch?v=wje_Uij4aBA</figcaption>
+</figure>
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/mpmtnLLZPcg" title="JAMBINAI Connection" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 3</b> Jambinai, "Connection" (*Differance*). Video on the band's official channel, JAMBINAI Official. https://www.youtube.com/watch?v=mpmtnLLZPcg</figcaption>
+<figcaption><b>Video 20</b> Jambinai, "Connection" (*Differance*). Video on the band's official channel, JAMBINAI Official. https://www.youtube.com/watch?v=mpmtnLLZPcg</figcaption>
 </figure>
 
 <figure class="video">
 <div style="position:relative;aspect-ratio:16/9;background:#000">
 <iframe src="https://www.youtube-nocookie.com/embed/Z71tKxrztC4" title="JAMBINAI ONDA" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
-<figcaption><b>Video 4</b> Jambinai, "ONDA" (*ONDA*, 2019). Video on the band's official channel, JAMBINAI Official. https://www.youtube.com/watch?v=Z71tKxrztC4</figcaption>
+<figcaption><b>Video 21</b> Jambinai, "ONDA" (*ONDA*, 2019). Video on the band's official channel, JAMBINAI Official. https://www.youtube.com/watch?v=Z71tKxrztC4</figcaption>
 </figure>
 
 Jambinai's career took a different route from the earlier generations. If Yellow Kitchen and Underwear Band built their names in domestic clubs and on compilations, Jambinai passed in turn through domestic awards, an overseas label and a stage at a national event. At this point the lineage no longer runs in one line but splits. There is the electronics-centered branch that began with Yellow Kitchen, the guitar-centered branch that ran from Underwear Band through Bulssajo and Frenzy to GBF, and the mixing branch that runs through Bulssajo's sampling, Apollo 18's hardcore and Jambinai's traditional instruments. The mixing branch differs in method, but it is tied together in one line by drawing other genres in, whether from outside rock or from within it.
@@ -1055,7 +1307,21 @@ Figure 4 puts the years confirmed so far on one sheet. The left column holds rec
 
 Jambinai kept adding to its awards after the 2020 rock prize. At the 20th ceremony, held on 5 March 2023, it won Best Rock Song for "From the Place Been Erased" (featuring Sunwoo Jung-a),[^27] a track on the EP *Manifestation*.[^28] In 2013 it won in the jazz/crossover category, and in 2020 and 2023 in the rock category, so the same band was called by the name of a different category in each period. On 15 March 2025 it performed at the Busan Cultural Center's medium hall,[^29] and in February 2026 it staged *Red Cliff*, chosen as one of the Creative Studio's New Works of the Year.[^30] Wings of the ISANG won its second modern rock award in 2022.[^20] In 2019 and 2020 *Weiv* revisited Pure Digital Silence, Zzzaam and Jo Wol under the name "Looking for Our Post-Rock+,"[^31] and that a piece rereading older acts appears means there are listeners who want to trace the lineage backward.
 
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/PkrMh0tmymU" title="JAMBINAI From the Place Been Erased feat. Sunwoo Jung-a" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 22</b> Jambinai, "From the Place Been Erased" (featuring Sunwoo Jung-a, EP *Apparition*, 2022). Video on the band's official channel (JAMBINAI Official). https://www.youtube.com/watch?v=PkrMh0tmymU</figcaption>
+</figure>
+
 New names that caught the eye came from the shoegaze side. Parannoul is an anonymous shoegaze artist working in Seoul, and Bandcamp lists *Let's Walk on the Path of a Blue Cat*, *To See the Next Part of the Dream*, *After the Magic* and others.[^32] *To See the Next Part of the Dream* was released on Bandcamp alone on 23 February 2021, and as listeners spent more time on Bandcamp during the Covid-19 period it spread across indie, emo and shoegaze communities.[^33] *Consequence* lists the genre of this record as shoegaze and post-rock and names Slowdive, Ride and My Bloody Valentine as its 1990s touchstones.[^33] If the earlier generations built their names in clubs and on compilations, this one became known through file-sharing sites and overseas listener communities. Since part four of the series wrote that post-rock is a genre that keeps seeking contact with the shoegaze and dream pop next to it,[^16] this name is a near neighbor for anyone who has followed this lineage.
+
+<figure class="video">
+<div style="position:relative;aspect-ratio:16/9;background:#000">
+<iframe src="https://www.youtube-nocookie.com/embed/W7Ds5bLxmhA" title="Parannoul To See the Next Part of the Dream" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><b>Video 23</b> Parannoul, "To See the Next Part of the Dream" (*To See the Next Part of the Dream*, 2021). Video on the artist's official channel (파란노을 (Parannoul)). https://www.youtube.com/watch?v=W7Ds5bLxmhA</figcaption>
+</figure>
 
 ## The 2020s, where the stages shrank
 
