@@ -518,22 +518,22 @@ date: 2026-12-12
 4. Bauman, Zygmunt. 『Liquid Modernity』. Cambridge: Polity Press. 2000.
 5. Giddens, Anthony. 『Modernity and Self-Identity: Self and Society in the Late Modern Age』. Cambridge: Polity Press. 1991.
 6. Rose, Nikolas. 『Powers of Freedom: Reframing Political Thought』. Cambridge: Cambridge University Press. 1999.
-7. Chang, Kyung-Sup. “The Second Modern Condition? Compressed Modernity as Internalized Reflexive Cosmopolitization.” 『The British Journal of Sociology』 61(3). 2010. pp. 444–464.
-8. Chang, Kyung-Sup, and Min-Young Song. “The Stranded Individualizer under Compressed Modernity: South Korean Women in Individualization without Individualism.” 『The British Journal of Sociology』 61(3). 2010. pp. 540–565.
+7. Chang, Kyung-Sup. 「The Second Modern Condition? Compressed Modernity as Internalized Reflexive Cosmopolitization」. 『The British Journal of Sociology』 61(3). 2010. pp. 444–464.
+8. Chang, Kyung-Sup, and Min-Young Song. 「The Stranded Individualizer under Compressed Modernity: South Korean Women in Individualization without Individualism」. 『The British Journal of Sociology』 61(3). 2010. pp. 540–565.
 9. 한병철. 『피로사회』. 김태환 옮김. 문학과지성사. 2012. (Han, Byung-Chul. 『Müdigkeitsgesellschaft』. Berlin: Matthes & Seitz. 2010.)
 10. 「‘외로운 죽음’ 고독사, 작년 3924명…10명 중 8명 남성」(보건복지부 2024년 고독사 실태조사 보도). 뉴시스. 2025.11.27. https://www.newsis.com/view/NISX20251127_0003419323
-11. Rotter, Julian B. “Generalized Expectancies for Internal versus External Control of Reinforcement.” 『Psychological Monographs: General and Applied』 80(1). 1966. pp. 1–28.
-12. Ross, L. “The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process.” L. Berkowitz 편. 『Advances in Experimental Social Psychology』 10. New York: Academic Press. 1977. pp. 173–220.
-13. Iyengar, Sheena S., and Mark R. Lepper. “When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?” 『Journal of Personality and Social Psychology』 79(6). 2000. pp. 995–1006.
-14. Deci, Edward L., and Richard M. Ryan. “Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being.” 『American Psychologist』 55(1). 2000. pp. 68–78.
+11. Rotter, Julian B. 「Generalized Expectancies for Internal versus External Control of Reinforcement」. 『Psychological Monographs: General and Applied』 80(1). 1966. pp. 1–28.
+12. Ross, L. 「The Intuitive Psychologist and His Shortcomings: Distortions in the Attribution Process」. L. Berkowitz 편. 『Advances in Experimental Social Psychology』 10. New York: Academic Press. 1977. pp. 173–220.
+13. Iyengar, Sheena S., and Mark R. Lepper. 「When Choice Is Demotivating: Can One Desire Too Much of a Good Thing?」 『Journal of Personality and Social Psychology』 79(6). 2000. pp. 995–1006.
+14. Deci, Edward L., and Richard M. Ryan. 「Self-Determination Theory and the Facilitation of Intrinsic Motivation, Social Development, and Well-Being」. 『American Psychologist』 55(1). 2000. pp. 68–78.
 15. Illouz, Eva. 『Saving the Modern Soul: Therapy, Emotions, and the Culture of Self-Help』. Berkeley: University of California Press. 2008.
 16. Cabanas, Edgar, and Eva Illouz. 『Manufacturing Happy Citizens: How the Science and Industry of Happiness Control Our Lives』. Cambridge: Polity Press. 2019.
-17. Rimke, Heidi Marie. “Governing Citizens through Self-Help Literature.” 『Cultural Studies』 14(1). 2000. pp. 61–78.
-18. Holt-Lunstad, Julianne, Timothy B. Smith, and J. Bradley Layton. “Social Relationships and Mortality Risk: A Meta-analytic Review.” 『PLoS Medicine』 7(7): e1000316. 2010.
+17. Rimke, Heidi Marie. 「Governing Citizens through Self-Help Literature」. 『Cultural Studies』 14(1). 2000. pp. 61–78.
+18. Holt-Lunstad, Julianne, Timothy B. Smith, and J. Bradley Layton. 「Social Relationships and Mortality Risk: A Meta-analytic Review」. 『PLoS Medicine』 7(7): e1000316. 2010.
 19. Schwartz, Barry. 『The Paradox of Choice: Why More Is Less』. New York: Ecco. 2004.
 20. 「청년 10명 중 3명은 ‘번아웃’ 경험…청년층 삶 만족도 OECD 31위」(국가데이터처 「청년 삶의 질 2025 보고서」 보도). 머니투데이. 2025.12.16. https://www.mt.co.kr/economy/2025/12/16/2025121608560074376
-21. “Suicide Now Number One Cause of Death among S. Koreans in Their 40s.” The Star (The Korea Herald/ANN). 26 September 2025. https://www.thestar.com.my/aseanplus/aseanplus-news/2025/09/26/suicide-now-number-one-cause-of-death-among-s-koreans-in-their-40s
+21. 「Suicide Now Number One Cause of Death among S. Koreans in Their 40s」. The Star (The Korea Herald/ANN). 26 September 2025. https://www.thestar.com.my/aseanplus/aseanplus-news/2025/09/26/suicide-now-number-one-cause-of-death-among-s-koreans-in-their-40s
 22. Durkheim, Émile. 『Le Suicide: Étude de sociologie』. Paris: Félix Alcan. 1897.
 23. 김지효. 「‘고독사·은둔’ 등 사회적 고립, 국가가 관리한다」. 매일신문(다음 뉴스). 2026.5.14. https://v.daum.net/v/20260514160016074
 24. 일본 내각부. 「고독·고립 대책 추진법」과 대책 관련 자료. https://www.cao.go.jp/kodoku_koritsu/pdf/shiryou1.pdf
-25. “39% of People Living in Japan Feel Lonely: Study.” Tribune India. https://www.tribuneindia.com/news/world/39-of-people-living-in-japan-feel-lonely-study
+25. 「39% of People Living in Japan Feel Lonely: Study」. Tribune India. https://www.tribuneindia.com/news/world/39-of-people-living-in-japan-feel-lonely-study
