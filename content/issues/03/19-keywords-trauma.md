@@ -1,6 +1,9 @@
 ---
 title_en: "Trauma: How Pain Becomes a Concept"
-title_ko: "[연재_세계를 설명하는 키워드들] 트라우마, 고통이 개념으로 팽창하는 과정"
+title_ko: "트라우마, 고통이 개념으로 팽창하는 과정"
+series_ko: "세계를 설명하는 키워드들"
+series_en: "Keywords That Explain the World"
+series_no: 5
 dek_en: In a 2023 Seoul survey 98.8% reported a potentially traumatic event, but only about 9% were judged likely to have PTSD.
 dek_ko: 2023년 서울 시민 조사에서 외상 사건을 겪은 사람은 98.8%였으나 평가를 거친 뒤 장애 가능성이 있는 사람은 약 9%였다.
 cover_en: 98.8% to 9%

@@ -1,6 +1,10 @@
 ---
 title_en: Where Taste Is Put on Display
-title_ko: "[연재_취향에 관한 소고] 취향이 진열되는 곳"
+title_ko: "취향이 진열되는 곳"
+series_ko: "취향에 관한 소고"
+series_en: "On Taste"
+series_no: 2
+series_of: 3
 dek_en: Essays on Taste, Part 2. Popup stores opened 3,077 times in Korea from January to November 2025 and 2,130 times in the first half of 2026. This essay asks what happens to taste once it is shown and sold.
 dek_ko: 「취향에 관한 소고」 2부. 팝업스토어는 2025년 1~11월에 3,077건, 2026년 상반기에 2,130건 열렸다. 취향이 전시되고 팔리는 현장에서 취향에 어떤 일이 생기는지 따져 본다.
 cover_en: Popup stores, 2,130 in the first half of 2026

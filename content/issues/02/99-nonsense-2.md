@@ -1,6 +1,10 @@
 ---
 title_en: The Art of Doing Nothing
-title_ko: "[연재_헛소리에 관한 소고] 아무것도 안 하는 기술"
+title_ko: "아무것도 안 하는 기술"
+series_ko: "헛소리에 관한 소고"
+series_en: "On Nonsense"
+series_no: 2
+series_of: 3
 dek_en: "Small Thoughts on Nonsense, Part 2. Why resting does not feel like rest, why guilt follows unproductive hours, and what happens when even a hobby has to be done well."
 dek_ko: 《헛소리에 관한 소고》 2부. 쉬어도 쉰 것 같지 않은 이유, 생산적이지 않은 시간에 따라붙는 죄책감, 취미마저 잘해야 하는 사정을 따져 본다.
 cover_en: Seoul Plaza, 27 October 2014

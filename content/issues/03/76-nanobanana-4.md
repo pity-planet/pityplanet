@@ -1,6 +1,10 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 4"
-title_ko: "[연재_나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까] 4회, 윤리와 미적 판단, 열한 번째 예술"
+title_ko: "윤리와 미적 판단, 열한 번째 예술"
+series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
+series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
+series_no: 4
+series_of: 5
 dek_en: A serial in Korean on when work made with AI becomes art.
 dek_ko: 정당성의 최소 조건, 대중이 AI 결과물을 깎아 보는 이유, 열한 번째 예술의 가능성.
 cover_en: Nano Banana and the taped banana, Part 4

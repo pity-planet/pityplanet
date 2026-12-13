@@ -1,6 +1,10 @@
 ---
 title_en: Creative Grammar in the Age of AI; A Genre-Centred Analysis 3
-title_ko: "[연재_AI 시대의 창작 문법; 장르 중심 분석] 3회, 대중 서사 장르와 AI 시대의 문법"
+title_ko: "대중 서사 장르와 AI 시대의 문법"
+series_ko: "AI 시대의 창작 문법; 장르 중심 분석"
+series_en: "Creative Grammar in the Age of AI"
+series_no: 3
+series_of: 3
 dek_en: When anyone can make things, who builds a language of their own?
 dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
 cover_en: Where does a creator's distinctiveness remain in front of generative AI?

@@ -643,6 +643,16 @@ def band(items):
 
 
 def art_title(a, l): return g(a['fm'], 'title', l)
+
+
+def series_chip(a, big=False):
+    """Series sticker above a title (adviser 12/13: no '[연재_...]' in titles). Front matter series_ko/en, series_no, series_of."""
+    fm = a['fm']
+    if not fm.get('series_ko'): return ''
+    n, of = fm.get('series_no', ''), fm.get('series_of', '')
+    ko = f"{fm['series_ko']} · " + (f"{n}/{of}" if of else f"{n}회")
+    en = f"{fm.get('series_en') or fm['series_ko']} · " + (f"{n}/{of}" if of else f"Part {n}")
+    return f'<span class="ser{" ser-l" if big else ""}">{bi(esc(en), esc(ko))}</span>'
 def art_cover(a, l): return g(a['fm'], 'cover', l) or art_title(a, l)
 TAG_EN = 'Things that wobble on the web.'
 TAG_KO = '웹에서 흔들리는 것들.'
@@ -686,7 +696,7 @@ def rows(issue, base):
                 src = f"@@B@@issues/{issue['num']}/files/{fm['image']}"
                 pv = f' data-pv="{src}" data-pv-ko="{src}"'
             out.append(f'''<a class="row" href="{base}{a['slug']}/"{pv}>
-<span class="n">{i:02d}</span><span class="t hdf">{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</span><span class="ar">→</span></a>''')
+<span class="n">{i:02d}</span><span class="t hdf">{series_chip(a)}{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{bi(esc(g(fm, 'tag', 'en')), esc(g(fm, 'tag', 'ko')))}</span><span class="ar">→</span></a>''')
     return '<div class="ix">' + ''.join(out) + '</div>'
 
 
@@ -785,7 +795,7 @@ def flat_row(B, iss, a):
     en, ko = art_title(a, 'en'), art_title(a, 'ko')
     col = iss['fm'].get('color', '#EB4A2D')
     return f'''<a class="row" href="{B}issues/{iss['num']}/{a['slug']}/">
-<span class="n" style="color:{col}">{bi(f'No.{num}', f'{num}호')}</span><span class="t hdf">{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{esc(str(fm.get('date', '')))}</span><span class="ar">→</span></a>'''
+<span class="n" style="color:{col}">{bi(f'No.{num}', f'{num}호')}</span><span class="t hdf">{series_chip(a)}{hd(en, ko)}</span><span class="d">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</span><span class="g">{esc(str(fm.get('date', '')))}</span><span class="ar">→</span></a>'''
 
 
 def all_arts(issues):
@@ -966,7 +976,7 @@ def page_article(issue, i, B='../../../'):
     if fm.get('author'): ld['author'] = {'@type': 'Person', 'name': fm['author']}
     ldj = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     body = f'''{nav(B)}{ldj}<main><article data-edit="{issue['num']}/{a['slug']}" data-admin="{B}admin/">
-<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div><h1 class="hdf">{hd(en, ko)}</h1>
+<header class="art-head"><div class="in"><div class="folio"><span>.webwobble</span><span>No.{int(issue['num']):02d}</span><span>{esc(fm.get('date', ''))}</span></div>{series_chip(issue['arts'][i], True)}<h1 class="hdf">{hd(en, ko)}</h1>
 <p class="dek">{bi(esc(g(fm, 'dek', 'en')), esc(g(fm, 'dek', 'ko')))}</p>{byline}{idx(a)}{tags_html(fm.get('tags', ''))}{asc_html(7 + int(issue['num']) + i, a['slug'], asciiart.words(fm.get('tags', '')), True) if a['slug'] in ASCII_ONCE else ''}{xmap_html() if a['slug'] == 'gwangju-names' else ''}{kit_html(a)}</div></header>{cover}
 <div class="in art-body"><div class="art-text">{summ}<div class="fsz" role="group" aria-label="{'Text size / 글자 크기'}"><span class="fl">{bi('Text size', '글자 크기')}</span><button type="button" data-fs="1" aria-label="{'Size 1 of 4 / 글자 크기 1단계'}">{bi('A', '가')}</button><button type="button" data-fs="2" aria-label="{'Size 2 of 4 / 글자 크기 2단계'}">{bi('A', '가')}</button><button type="button" data-fs="3" aria-label="{'Size 3 of 4 / 글자 크기 3단계'}">{bi('A', '가')}</button><button type="button" data-fs="4" aria-label="{'Size 4 of 4 / 글자 크기 4단계'}">{bi('A', '가')}</button></div><div class="en">{note}{anchor(notes(md(a['en'], issue['num']), 'en'), 'en')}</div><div class="ko">{anchor(notes(md(a['ko'], issue['num']), 'ko'), 'ko')}</div>{comments_html()}</div></div>
 {nxt}</article></main>{foot(B)}'''

@@ -1,6 +1,9 @@
 ---
 title_en: "Meritocracy: The Language That Explains Inequality"
-title_ko: "[연재_세계를 설명하는 키워드들] 능력주의, 불평등을 설명하는 말"
+title_ko: "능력주의, 불평등을 설명하는 말"
+series_ko: "세계를 설명하는 키워드들"
+series_en: "Keywords That Explain the World"
+series_no: 3
 dek_en: Respondents who think effort leads to success were 21.3% in 2022, yet 77.5% in 2025 said pay should follow ability regardless of origin.
 dek_ko: 2022년 조사에서 부모의 지원 없이도 노력한 만큼 성공할 수 있다는 데 동의한 사람은 21.3%였고, 2025년 조사에서 출신과 무관하게 능력으로 보상받아야 한다는 데는 77.5%가 동의했다.
 cover_en: 21.3% vs 77.5%

@@ -143,6 +143,7 @@ def build_html(iss, pages):
     for i, a in enumerate(arts, 1):
         f = a['fm']
         title = B.g(f, 'title', 'ko'); dek = B.g(f, 'dek', 'ko'); tag = B.g(f, 'tag', 'ko')
+        ser = (f'<span class="ser">{esc(f["series_ko"])} · ' + (f'{f.get("series_no", "")}/{f["series_of"]}' if f.get('series_of') else f'{f.get("series_no", "")}회') + '</span>') if f.get('series_ko') else ''
         author = f.get('author', '').strip() or '에디터 @yhk'
         summ = f.get('summary_ko', '')
         chs = article_chapters(a)
@@ -174,12 +175,12 @@ def build_html(iss, pages):
         nhead = ''
         if kind in ('record', 'interview', 'column'):
             lab_ = {'record': '기록 · RECORD', 'interview': '대화 · CONVERSATION', 'column': esc(tag)}[kind]
-            nhead = (f'<header class="bhead {kind}"><div class="bh-lab">{lab_}</div><div class="bh-mid"><h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>'
+            nhead = (f'<header class="bhead {kind}"><div class="bh-lab">{lab_}</div><div class="bh-mid">{ser}<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>'
                      f'<p class="oby">{num}호 · {esc(author)} · ARTICLE {i:02d}</p></div>'
                      f'<div class="osum"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div></header>')
         if kind == 'note':
             nhead = (f'<header class="nhead"><div class="otop"><span class="olab">ARTICLE {i:02d}</span><span class="otag">{esc(tag)}</span></div>'
-                     f'<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>'
+                     f'{ser}<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>'
                      f'<div class="osum"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div></header>')
         sect = f'<section class="abody{" L note" if kind in ("note", "record", "interview", "column") else ""}{" k-" + (kind or "article")}{" g1" if f.get("grid") == "1" else ""}" style="page:a{i}"{f' data-fill="{i - 1}"' if kind in ("note", "record", "interview", "column") else ""}>{nhead}{endmark(sect, i)}</section>'
         ql = re.search(r'<blockquote[^>]*>(.*?)</blockquote>', sect, re.S)
@@ -189,8 +190,8 @@ def build_html(iss, pages):
             mq = re.search(r'^1\.\s*(.+\?)\s*$', a['ko'], re.M)
             if mq: q_r = f'<p class="q">{esc(mq.group(1))}</p><p class="qsrc">연구 질문 1</p>'
         vis_r = P.spread_visual(a['slug'], a, i, 'R', ctx)
-        mid = (q_r + f'<div class="dr-mid"><h1 style="font-size:20pt">{esc(title)}</h1><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p></div>') if q_r else f"""
-    <div class="dr-mid"><h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>
+        mid = (q_r + f'<div class="dr-mid">{ser}<h1 style="font-size:20pt">{esc(title)}</h1><p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p></div>') if q_r else f"""
+    <div class="dr-mid">{ser}<h1>{esc(title)}</h1><p class="odek">{esc(dek)}</p>
     <p class="oby">{date_dots(f.get("date", date))} · {num}호 · {esc(tag)} · {esc(author)}</p>
     <div class="osum" style="margin-top:8mm"><span class="slab">요약</span>{''.join('<p>' + esc(x) + '</p>' for x in B.sum_paras(summ))}</div></div>"""
         if q_r:
@@ -204,7 +205,7 @@ def build_html(iss, pages):
         if kind in ('note', 'record', 'interview', 'column'): dob = ''
         units[i] = dict(form=B.g(f, 'tag', 'ko') if not f.get('section') else f['section'], html=dob + sect + endp, quote=quote, title=title, dek=dek, author=author, summ=summ, chs=chs)
         rows = ''.join(f'<li><span class="cn">{c["roman"] or "·"}</span><span class="cname">{c["name"]}</span><span class="cpg">{pages.get((i, k), "00")}</span></li>' for k, c in enumerate(chs, 1))
-        toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt"><b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
+        toc.append((i, f'<li class="ta1"><div class="trow"><span class="tn">{i:02d}</span><div class="tt">{ser}<b>{esc(title)}</b><em>{esc(dek)}</em><span class="ta">{esc(tag)} · {esc(author)}</span></div><span class="tp">{pages.get(("dob", i), "00")}</span></div></li>', rows))
 
     # ---- front matter (flat plan pages 1-12)
     cover_list = ''.join(f'<li><b>{k:02d}</b>{esc(B.g(a["fm"], "title", "ko"))}</li>' for k, a in enumerate(arts, 1))
@@ -529,6 +530,9 @@ body{font:9.2pt/1.8 Ser,Mj,serif}
 .abody blockquote.rq{border-left:0;padding:3.2mm 0 3.6mm;margin:1.6em 0;border-top:1.6pt solid var(--o);border-bottom:.6pt solid #000;font:700 11pt/1.6 Px;break-inside:avoid;column-span:none}
 .abody blockquote.rq:before{content:'\2192';display:block;color:var(--o);font:700 13pt/1 Px;margin-bottom:1.6mm}
 .abody blockquote{border-left:2pt solid var(--o);padding:.1em 0 .1em 4mm;margin:1.2em 0;font:10.6pt/1.7 Mj}
+/* series sticker (adviser 12/13), same as the web */
+.ser{display:inline-block;margin:0 0 2.2mm;padding:1.1mm 2mm .9mm;background:var(--o);color:#F7F3EA;font:700 8.5pt/1.25 Px;transform:rotate(-1.6deg);transform-origin:left center;box-shadow:.6mm .6mm 0 #0B0B0B}
+.tt .ser{font-size:6.5pt;margin:0 0 1mm;padding:.7mm 1.4mm .5mm;display:table}
 /* opener: wide air on top, drawing, title */
 .opener{justify-content:flex-start}
 .otop{border-bottom:0;padding-bottom:0;margin-bottom:22mm;font:700 9pt Px}

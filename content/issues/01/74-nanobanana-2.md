@@ -1,6 +1,10 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 2"
-title_ko: "[연재_나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까] 2회, 작품은 어디에 있고 무엇을 본뜨는가"
+title_ko: "작품은 어디에 있고 무엇을 본뜨는가"
+series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
+series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
+series_no: 2
+series_of: 5
 dek_en: A serial in Korean on when work made with AI becomes art.
 dek_ko: 프롬프트와 결과물 가운데 작품은 어디에 있고, 생성 모델은 무엇을 본뜨는가.
 cover_en: Nano Banana and the taped banana, Part 2

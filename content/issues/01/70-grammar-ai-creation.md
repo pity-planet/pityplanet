@@ -1,6 +1,10 @@
 ---
 title_en: Creative Grammar in the Age of AI; A Genre-Centred Analysis 1
-title_ko: "[연재_AI 시대의 창작 문법; 장르 중심 분석] 1회, 분류와 조형 예술"
+title_ko: "분류와 조형 예술"
+series_ko: "AI 시대의 창작 문법; 장르 중심 분석"
+series_en: "Creative Grammar in the Age of AI"
+series_no: 1
+series_of: 3
 dek_en: When anyone can make things, who builds a language of their own?
 dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
 cover_en: How SHAFT-style direction became convention

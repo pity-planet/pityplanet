@@ -1,6 +1,9 @@
 ---
 title_en: "Self-Esteem: How Self-Evaluation Became a Concept"
 title_ko: "자존감, 자기 평가가 개념이 되는 과정"
+series_ko: "세계를 설명하는 키워드들"
+series_en: "Keywords That Explain the World"
+series_no: 6
 dek_en: A word for how one evaluates oneself became a word for explaining and fixing oneself. This partial draft covers the introduction and the genealogy.
 dek_ko: 자기를 평가하는 방식을 가리키던 말이 자기를 설명하고 고치는 말로 바뀐 과정을 따진다. 현재는 서론과 계보까지만 쓴 미완성 초고다.
 cover_en: Success over pretensions

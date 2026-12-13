@@ -1,6 +1,10 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 1"
-title_ko: "[연재_나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까] 1회, 개념예술의 후예인가"
+title_ko: "개념예술의 후예인가"
+series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
+series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
+series_no: 1
+series_of: 5
 dek_en: A serial in Korean on when work made with AI becomes art.
 dek_ko: AI로 만든 그림은 개념예술의 후예일까. 예술이 되는 조건과 예술로 받아들여지는 조건을 나눠 묻는다.
 cover_en: Nano Banana and the taped banana, Part 1

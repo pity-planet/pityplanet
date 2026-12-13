@@ -1,6 +1,10 @@
 ---
 title_en: Creative Grammar in the Age of AI; A Genre-Centred Analysis 2
-title_ko: "[연재_AI 시대의 창작 문법; 장르 중심 분석] 2회, 시간 예술과 복합 예술"
+title_ko: "시간 예술과 복합 예술"
+series_ko: "AI 시대의 창작 문법; 장르 중심 분석"
+series_en: "Creative Grammar in the Age of AI"
+series_no: 2
+series_of: 3
 dek_en: When anyone can make things, who builds a language of their own?
 dek_ko: 모두가 만들 수 있는 시대에, 자기만의 언어를 만드는 사람들이 있다.
 cover_en: How picture and sound, word and body, and editing and technology became grammar

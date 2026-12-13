@@ -1,6 +1,9 @@
 ---
 title_en: "Individualization: The Language That Explains Social Structure"
-title_ko: "[연재_세계를 설명하는 키워드들] 개인화, 사회구조를 설명하는 말"
+title_ko: "개인화, 사회구조를 설명하는 말"
+series_ko: "세계를 설명하는 키워드들"
+series_en: "Keywords That Explain the World"
+series_no: 4
 dek_en: One in three households in Korea is now a one-person household, and nearly half of them say they feel lonely at least sometimes.
 dek_ko: 2024년 1인 가구는 804만을 넘어 전체의 36.1%가 되었고, 그 절반 가까이가 자주 또는 가끔 외롭다고 답했다.
 cover_en: 36.1% live alone

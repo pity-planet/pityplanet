@@ -1,6 +1,10 @@
 ---
 title_en: "A Person Explained by What They Like"
-title_ko: "[연재_취향에 관한 소고] 좋아하는 것으로 설명되는 사람"
+title_ko: "좋아하는 것으로 설명되는 사람"
+series_ko: "취향에 관한 소고"
+series_en: "On Taste"
+series_no: 1
+series_of: 3
 dek_en: Essays on Taste, Part 1. In 2026, 78.8% of Koreans surveyed said they would rather spend on what they truly like than on what many people like. This essay asks how taste is formed and why it became the language of identity.
 dek_ko: 「취향에 관한 소고」 1부. 2026년 조사에서 응답자의 78.8%는 많은 사람이 좋아하는 것보다 자신이 진짜 좋아하는 것에 돈을 쓰겠다고 답했다. 취향은 어떻게 만들어지고, 왜 자신을 설명하는 언어가 되었는지 따져 본다.
 cover_en: 78.8% would rather spend on what they truly like
