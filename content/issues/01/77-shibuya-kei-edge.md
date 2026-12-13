@@ -582,28 +582,28 @@ SNC 시리즈에서 피쉬만즈의 이름이 붙은 회차는 2010년 SNC.10 �
 
 ## 참고문헌
 
-1. Marx, W. David. "The Legacy of Shibuya-Kei Part Two." *Néojaponisme*, 2004년 11월 16일. https://neojaponisme.com/2004/11/16/the-legacy-of-shibuya-kei-part-two/
-2. Marx, W. David. "The Legacy of Shibuya-Kei Part One." *Néojaponisme*, 2004년 11월 15일. https://neojaponisme.com/2004/11/15/the-legacy-of-shibuya-kei-part-one/
-3. 「BIOGRAPHY」. 『フィッシュマンズ公式サイト』. https://www.fishmans.jp/biography/ (2026년 12월 12일 접속)
-4. 「フィッシュマンズ佐藤伸治の27歳～心のガードを取り去って生まれた名曲「いかれたBaby」」. *TAP the POP*, 2026년 3월 15일. https://www.tapthepop.net/story/90984
-5. 「Neo Yankee's Holiday / 3rd Album」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=4&genre=disc (2026년 12월 12일 접속)
-6. 「DISCOGRAPHY」. 『フィッシュマンズ公式サイト』. https://www.fishmans.jp/discography/ (2026년 12월 12일 접속)
-7. 「空中キャンプ / 6th Album」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=9&genre=disc (2026년 12월 12일 접속)
-8. 「LONG SEASON / One Track 7th Album」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=10&genre=disc (2026년 12월 12일 접속)
-9. 「宇宙 日本 世田谷」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=11&genre=disc (2026년 12월 12일 접속)
-10. 「Lee『101』とPolaris - "光"を放ち続けるデビュー20周年のアーティストが語るスタンダード」. *Mastered*, 2020년 2월 26일. https://mastered.jp/feature/lee-101-standard-22-polaris/
-11. 「オオヤユウスケ、自身初となるソロ・カヴァーアルバム『STEREO』を限定リリース。」. 『Polaris 公式サイト』. https://polaris-web.com/news/5923 (2026년 12월 12일 접속)
-12. 「BIOGRAPHY」. 『Polaris 公式サイト』. https://polaris-web.com/biography (2026년 12월 12일 접속)
-13. 「フィッシュマンズ、「宇宙 日本 世田谷」発売から30年の2027年！2年ぶりの東京ワンマンライブ」, 2026년 9월 29일. 『フィッシュマンズ公式サイト』 NEWS. https://www.fishmans.jp/news/
-14. 뮤직카로마. 「시부야케이의 전설 '피쉬만즈'를 잇는 또 하나의 전설, Polaris(폴라리스)!」. 지니 매거진(게재일 미표기). https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367 (2026년 12월 12일 접속)
-15. 「Family」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/4335 (2026년 12월 12일 접속)
-16. 「深呼吸 / コスモス (7inch edit)」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/4231 (2026년 12월 12일 접속)
-17. 「SEASON / 光と影」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/4773 (2026년 12월 12일 접속)
-18. 「天体」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/5286 (2026년 12월 12일 접속)
-19. 「光 EP」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/6512 (2026년 12월 12일 접속)
-20. 공중캠프. 「공중캠프 소개」. https://kuchu-camp.net/xe/page_about (2026년 12월 12일 접속)
-21. 공중캠프. 「간략한 역사(Herstory)」. http://kuchu-camp.net/xe/page_history (2026년 12월 12일 접속)
-22. 공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016년 1월 15일. https://kuchu-camp.net/xe/board_free/60410
+1. Marx, W. David. 「The Legacy of Shibuya-Kei Part Two」. *Néojaponisme*, 2004.11.16. https://neojaponisme.com/2004/11/16/the-legacy-of-shibuya-kei-part-two/
+2. Marx, W. David. 「The Legacy of Shibuya-Kei Part One」. *Néojaponisme*, 2004.11.15. https://neojaponisme.com/2004/11/15/the-legacy-of-shibuya-kei-part-one/
+3. 「BIOGRAPHY」. 『フィッシュマンズ公式サイト』. https://www.fishmans.jp/biography/ (2026.12.12 접속)
+4. 「フィッシュマンズ佐藤伸治の27歳～心のガードを取り去って生まれた名曲「いかれたBaby」」. *TAP the POP*, 2026.3.15. https://www.tapthepop.net/story/90984
+5. 「Neo Yankee's Holiday / 3rd Album」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=4&genre=disc (2026.12.12 접속)
+6. 「DISCOGRAPHY」. 『フィッシュマンズ公式サイト』. https://www.fishmans.jp/discography/ (2026.12.12 접속)
+7. 「空中キャンプ / 6th Album」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=9&genre=disc (2026.12.12 접속)
+8. 「LONG SEASON / One Track 7th Album」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=10&genre=disc (2026.12.12 접속)
+9. 「宇宙 日本 世田谷」. 『フィッシュマンズ公式サイト』 DISCOGRAPHY. https://www.fishmans.jp/discography/detail.php?id=11&genre=disc (2026.12.12 접속)
+10. 「Lee『101』とPolaris - '光'を放ち続けるデビュー20周年のアーティストが語るスタンダード」. *Mastered*, 2020.2.26. https://mastered.jp/feature/lee-101-standard-22-polaris/
+11. 「オオヤユウスケ、自身初となるソロ・カヴァーアルバム『STEREO』を限定リリース。」. 『Polaris 公式サイト』. https://polaris-web.com/news/5923 (2026.12.12 접속)
+12. 「BIOGRAPHY」. 『Polaris 公式サイト』. https://polaris-web.com/biography (2026.12.12 접속)
+13. 「フィッシュマンズ、「宇宙 日本 世田谷」発売から30年の2027年！2年ぶりの東京ワンマンライブ」, 2026.9.29. 『フィッシュマンズ公式サイト』 NEWS. https://www.fishmans.jp/news/
+14. 뮤직카로마. 「시부야케이의 전설 '피쉬만즈'를 잇는 또 하나의 전설, Polaris(폴라리스)!」. 지니 매거진(게재일 미표기). https://www.genie.co.kr/magazine/subMain?ctid=1&mgz_seq=4367 (2026.12.12 접속)
+15. 「Family」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/4335 (2026.12.12 접속)
+16. 「深呼吸 / コスモス (7inch edit)」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/4231 (2026.12.12 접속)
+17. 「SEASON / 光と影」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/4773 (2026.12.12 접속)
+18. 「天体」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/5286 (2026.12.12 접속)
+19. 「光 EP」. 『Polaris 公式サイト』 DISCOGRAPHY. https://polaris-web.com/discography/6512 (2026.12.12 접속)
+20. 공중캠프. 「공중캠프 소개」. https://kuchu-camp.net/xe/page_about (2026.12.12 접속)
+21. 공중캠프. 「간략한 역사(Herstory)」. http://kuchu-camp.net/xe/page_history (2026.12.12 접속)
+22. 공중캠프. 「[공중캠프 나이트 크루징 인터뷰 vol.4.1] 해일」, 2016.1.15. https://kuchu-camp.net/xe/board_free/60410
 
 === en
 <p class="kw"><span>Keywords</span> Shibuya-kei, Fishmans, Polaris, dub pop, Kuchu-Camp, genre classification, reception</p>
