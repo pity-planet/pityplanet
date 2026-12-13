@@ -92,7 +92,7 @@
   "ja": "",
   "fr": "",
   "wikidata": "Q181529",
-  "articles": 1,
+  "articles": 2,
   "page": "https://pity-planet.github.io/pityplanet/concepts/herbert-simon/"
  },
  {
@@ -260,7 +260,7 @@
   "ja": "キム・ミンギ",
   "fr": "Kim Min-ki",
   "wikidata": "Q6409173",
-  "articles": 1,
+  "articles": 2,
   "page": "https://pity-planet.github.io/pityplanet/concepts/kim-min-ki/"
  },
  {
@@ -836,7 +836,7 @@
   "ja": "光州",
   "fr": "Gwangju",
   "wikidata": "Q41283",
-  "articles": 9,
+  "articles": 10,
   "page": "https://pity-planet.github.io/pityplanet/concepts/gwangju/"
  },
  {
@@ -968,7 +968,7 @@
   "ja": "",
   "fr": "",
   "wikidata": "Q90",
-  "articles": 1,
+  "articles": 2,
   "page": "https://pity-planet.github.io/pityplanet/concepts/paris/"
  },
  {
@@ -2132,7 +2132,7 @@
   "ja": "観客",
   "fr": "public",
   "wikidata": "Q211198",
-  "articles": 12,
+  "articles": 13,
   "page": "https://pity-planet.github.io/pityplanet/concepts/audience/"
  },
  {
@@ -2900,7 +2900,7 @@
   "ja": "公演",
   "fr": "spectacle vivant",
   "wikidata": "Q184485",
-  "articles": 15,
+  "articles": 16,
   "page": "https://pity-planet.github.io/pityplanet/concepts/performing-arts/"
  },
  {
@@ -3068,7 +3068,7 @@
   "ja": "公演会場",
   "fr": "salle de spectacle",
   "wikidata": "Q20780028",
-  "articles": 6,
+  "articles": 7,
   "page": "https://pity-planet.github.io/pityplanet/concepts/venue/"
  },
  {
@@ -3140,7 +3140,7 @@
   "ja": "ポストロック",
   "fr": "post-rock",
   "wikidata": "Q209137",
-  "articles": 4,
+  "articles": 5,
   "page": "https://pity-planet.github.io/pityplanet/concepts/post-rock/"
  },
  {
@@ -3984,6 +3984,90 @@
   "page": "https://pity-planet.github.io/pityplanet/concepts/meaning/"
  },
  {
+  "id": "morning-dew",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/morning-dew/#thing",
+  "type": "Concept",
+  "ko": "아침이슬",
+  "en": "Morning Dew",
+  "ja": "朝露",
+  "fr": "Rosée du matin",
+  "wikidata": null,
+  "articles": 2,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/morning-dew/"
+ },
+ {
+  "id": "korean-folk",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/korean-folk/#thing",
+  "type": "Concept",
+  "ko": "한국 포크",
+  "en": "Korean folk",
+  "ja": "韓国フォーク",
+  "fr": "folk coréen",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/korean-folk/"
+ },
+ {
+  "id": "adapted-folk",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/adapted-folk/#thing",
+  "type": "Concept",
+  "ko": "번안 포크",
+  "en": "adapted folk",
+  "ja": "翻案フォーク",
+  "fr": "folk adapté",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/adapted-folk/"
+ },
+ {
+  "id": "lights-of-the-factory",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/lights-of-the-factory/#thing",
+  "type": "Concept",
+  "ko": "공장의 불빛",
+  "en": "Lights of the Factory",
+  "ja": "工場の灯り",
+  "fr": "Lumières de l'usine",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/lights-of-the-factory/"
+ },
+ {
+  "id": "song-gut",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/song-gut/#thing",
+  "type": "Concept",
+  "ko": "노래굿",
+  "en": "song-gut",
+  "ja": "ノレクッ",
+  "fr": "chant-gut",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/song-gut/"
+ },
+ {
+  "id": "hakjeon",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/hakjeon/#thing",
+  "type": "Concept",
+  "ko": "학전",
+  "en": "Hakjeon",
+  "ja": "ハクチョン",
+  "fr": "Hakjeon",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/hakjeon/"
+ },
+ {
+  "id": "the-one-behind",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/the-one-behind/#thing",
+  "type": "Concept",
+  "ko": "뒷것",
+  "en": "the one behind",
+  "ja": "裏方",
+  "fr": "celui de l'arrière",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/the-one-behind/"
+ },
+ {
   "id": "woo-huijun",
   "iri": "https://pity-planet.github.io/pityplanet/concepts/woo-huijun/#thing",
   "type": "Concept",
@@ -4052,7 +4136,7 @@
   "ja": "ベース",
   "fr": "basse",
   "wikidata": null,
-  "articles": 5,
+  "articles": 6,
   "page": "https://pity-planet.github.io/pityplanet/concepts/bass-guitar/"
  },
  {
@@ -4076,7 +4160,7 @@
   "ja": "トーク・トーク",
   "fr": "Talk Talk",
   "wikidata": null,
-  "articles": 2,
+  "articles": 3,
   "page": "https://pity-planet.github.io/pityplanet/concepts/talk-talk/"
  },
  {
@@ -4100,7 +4184,7 @@
   "ja": "マーク・ホリス",
   "fr": "Mark Hollis",
   "wikidata": null,
-  "articles": 1,
+  "articles": 2,
   "page": "https://pity-planet.github.io/pityplanet/concepts/mark-hollis/"
  },
  {
@@ -4126,5 +4210,53 @@
   "wikidata": null,
   "articles": 1,
   "page": "https://pity-planet.github.io/pityplanet/concepts/option-clause/"
+ },
+ {
+  "id": "distance-miking",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/distance-miking/#thing",
+  "type": "Concept",
+  "ko": "거리 마이킹",
+  "en": "distance miking",
+  "ja": "離れたマイク録音",
+  "fr": "prise de son à distance",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/distance-miking/"
+ },
+ {
+  "id": "improvisation",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/improvisation/#thing",
+  "type": "Concept",
+  "ko": "즉흥 연주",
+  "en": "improvisation",
+  "ja": "即興演奏",
+  "fr": "improvisation",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/improvisation/"
+ },
+ {
+  "id": "verve-records",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/verve-records/#thing",
+  "type": "Concept",
+  "ko": "버브 레코드",
+  "en": "Verve Records",
+  "ja": "ヴァーヴ・レコード",
+  "fr": "Verve Records",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/verve-records/"
+ },
+ {
+  "id": "dynamic-range",
+  "iri": "https://pity-planet.github.io/pityplanet/concepts/dynamic-range/#thing",
+  "type": "Concept",
+  "ko": "다이내믹 레인지",
+  "en": "dynamic range",
+  "ja": "ダイナミックレンジ",
+  "fr": "dynamique",
+  "wikidata": null,
+  "articles": 1,
+  "page": "https://pity-planet.github.io/pityplanet/concepts/dynamic-range/"
  }
 ]

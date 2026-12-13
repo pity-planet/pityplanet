@@ -138,7 +138,7 @@
         schema:issueNumber 3 ;
         schema:name "3호 〈장례식〉"@ko, "Issue 03 “Funeral”"@en ;
         schema:isPartOf <https://pity-planet.github.io/pityplanet/#magazine> ;
-        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
+        schema:hasPart <https://pity-planet.github.io/pityplanet/issues/03/opening/#article>, <https://pity-planet.github.io/pityplanet/issues/03/politics-without-politics/#article>, <https://pity-planet.github.io/pityplanet/issues/03/grammar-ai-creation-3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-4/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nanobanana-5/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-trauma/#article>, <https://pity-planet.github.io/pityplanet/issues/03/keywords-self-esteem/#article>, <https://pity-planet.github.io/pityplanet/issues/03/taste-part3/#article>, <https://pity-planet.github.io/pityplanet/issues/03/kim-min-gi/#article>, <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-spirit-of-eden/#article>, <https://pity-planet.github.io/pityplanet/issues/03/talk-talk-laughing-stock/#article>, <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/gwangju-names/#article>, <https://pity-planet.github.io/pityplanet/issues/03/record-timeline-2025-2026/#article>, <https://pity-planet.github.io/pityplanet/issues/03/lee-government-culture-policy/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ip-state-obsession/#article>, <https://pity-planet.github.io/pityplanet/issues/03/statutory-culture-plans/#article>, <https://pity-planet.github.io/pityplanet/issues/03/mz-generation-jeonnam-gwangju/#article>, <https://pity-planet.github.io/pityplanet/issues/03/ai-era-institutions/#article>, <https://pity-planet.github.io/pityplanet/issues/03/nonsense-3/#article> ;
         schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
         schema:datePublished "2027-01" ;
         schema:description "2026년 7월 광주광역시라는 이름이 법에서 사라졌다. 3호는 이름이 없어진 뒤에도 그 이름으로 해 온 일을 어떻게 이어 가고 기록할지를 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관의 역할에서 따져 본다. 영국 재즈 앨범 한 장이 한 도시를 적은 방식도 함께 읽는다."@ko, "In July 2026 the name Gwangju Metropolitan City disappeared from the law. Issue 03 asks how the work done under that name can continue and be recorded, through the culture budget, statutory culture plans, and the roles of young people and arts institutions. It also reads how one British jazz album wrote down a city."@en ;
@@ -330,6 +330,29 @@
         schema:timeRequired "PT47M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-taste-part3.png" .
 
+<https://pity-planet.github.io/pityplanet/issues/03/kim-min-gi/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/03/kim-min-gi/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/03/kim-min-gi/" ;
+        schema:headline "〈아침이슬〉의 김민기는 왜 극장을 열었을까? 번안 포크에서 학전까지, 노래가 이어진 길"@ko, "Kim Min-ki: Why the Singer of 'Morning Dew' Opened a Theatre, from Adapted Folk to Hakjeon"@en ;
+        schema:name "〈아침이슬〉의 김민기는 왜 극장을 열었을까? 번안 포크에서 학전까지, 노래가 이어진 길"@ko, "Kim Min-ki: Why the Singer of 'Morning Dew' Opened a Theatre, from Adapted Folk to Hakjeon"@en ;
+        schema:alternativeHeadline "김민기는 번안 포크가 시장을 채우던 때 자작곡 앨범으로 흐름을 바꾸었고, 금지된 노래의 쓰임을 카세트테이프와 노래굿과 극장으로 옮겼으며, 그 어느 일에서도 자기 이름을 앞세우지 않았다."@ko, "Kim Min-ki changed the course of Korean folk with an album of his own songs when adapted folk filled the market, moved banned songs onto cassettes, song-gut and the stage, and never put his own name first."@en ;
+        schema:abstract "김민기를 〈아침이슬〉 한 곡의 가수로만 읽으면 놓치는 것이 많다는 것이 이 글의 읽기이다. 번안 포크가 시장을 채우던 1971년에 열 곡 가운데 여덟 곡이 자작곡인 앨범을 내서 한국 포크의 흐름을 바꾸었고, 노래가 방송과 음반에서 막히자 쓰임을 대학 노래패와 카세트테이프와 노래굿으로 옮겼으며, 1991년에는 학전을 열어 노래하는 사람과 연기하는 사람을 길렀다. 그 모든 일에서 김민기의 이름은 앞에 서지 않았다. 〈아침이슬〉은 양희은의 음반으로 먼저 나왔고, 〈늙은 군인의 노래〉는 다른 사람의 이름으로 심의를 넘었으며, 학전은 문을 닫기 전에 자기 이름을 쓰지 말라고 요구했다. 이름이 물러난 뒤에도 일이 이어지도록 일의 짜임을 먼저 정해 두었다는 점이 그의 계보를 오래 가게 했다고 이 글은 본다."@ko, "This piece reads Kim Min-ki as more than the singer of one song, Morning Dew. In 1971, when adapted folk filled the Korean market, he released an album in which eight of ten songs were his own, and the share of original songs on folk albums rose from 35.1 percent that year to 62.4 percent the next. When his songs were banned from radio and records, he moved their use to student song groups, cassette tapes and the song-gut Lights of the Factory, and in 1991 he opened the Hakjeon theatre. Across all of it his own name stayed behind, and the article argues that this is why the work outlasted the name. Relations confirmed by the people involved, credits or reports are drawn as solid lines in the genealogy, and the author's interpretations as dashed ones."@en ;
+        schema:datePublished "2026-12-13" ;
+        schema:inLanguage "ko" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/03/#issue> ;
+        schema:articleSection "소개"@ko, "Reviews"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
+        schema:keywords "김민기", "아침이슬", "한국 포크", "번안 포크", "공장의 불빛", "노래굿", "학전", "뒷것", "Kim Min-ki", "Morning Dew", "Korean folk", "adapted folk", "Lights of the Factory", "song-gut", "Hakjeon", "the one behind" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/kim-min-ki/#thing>, <https://pity-planet.github.io/pityplanet/concepts/hakjeon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/morning-dew/#thing>, <https://pity-planet.github.io/pityplanet/concepts/lights-of-the-factory/#thing>, <https://pity-planet.github.io/pityplanet/concepts/adapted-folk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/song-gut/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-folk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/the-one-behind/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/gwangju/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/audience/#thing>, <https://pity-planet.github.io/pityplanet/concepts/venue/#thing> ;
+        schema:citation <https://www.hankookilbo.com/News/Read/A2024072210040001243>, <https://news.tf.co.kr/read/ogmeta/2117895.htm>, <https://www.pn.or.kr/news/articleView.html?idxno=31328>, <https://www.newsis.com/view/NISX20241210_0002991671>, <https://www.hankyung.com/article/2025070838987>, <https://www.asiae.co.kr/article/2025070414485978907>, <https://www.newsis.com/view/NISX20260105_0003465980>, <https://www.mindlenews.com/news/articleView.html?idxno=19005>, <https://www.mindlenews.com/news/articleView.html?idxno=19663>, <http://archive-k.com/bbs/board.php?bo_table=intervw&wr_id=137>, <https://doi.org/10.32611/jgcc.2018.6.34.115>, <https://www.newsis.com/view/NISX20240722_0002820834>, <https://koreascience.kr/article/CFKO201130533388816.pdf>, <https://programs.sbs.co.kr/programTemplate/amp/vod/sbsspecial/22000527355>, <https://www.mindlenews.com/news/articleView.html?idxno=22145>, <https://www.mindlenews.com/news/articleView.html?idxno=22352>, <https://www.mindlenews.com/news/articleView.html?idxno=21934>, <https://www.mindlenews.com/news/articleView.html?idxno=22249>, <https://www.mindlenews.com/news/articleView.html?idxno=22463>, <https://www.mindlenews.com/news/articleView.html?idxno=22549>, <https://www.imaeil.com/page/view/2004101308534600870>, <https://www.mindlenews.com/news/articleView.html?idxno=23064>, <https://www.mindlenews.com/news/articleView.html?idxno=21714>, <https://pressian.com/pages/articles/8458>, <https://www.mindlenews.com/news/articleView.html?idxno=23128>, <https://weekly.khan.co.kr/article/201810081508131>, <https://seoul.co.kr/news/life/2011/02/22/20110222021010>, <https://pressian.com/pages/articles/8113>, <https://www.khan.co.kr/article/202402221708001>, <https://www.khan.co.kr/article/200803121754515>, <https://www.mt.co.kr/culture/2024/07/22/2024072214002789269>, <https://m.pressian.com/pages/articles/2025120609375206540> ;
+        schema:wordCount 4661 ;
+        schema:timeRequired "PT31M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-kim-min-gi.png" .
+
 <https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/#article>
     a schema:ScholarlyArticle ;
         schema:url "https://pity-planet.github.io/pityplanet/issues/03/woo-huijun-rookie/" ;
@@ -375,6 +398,29 @@
         schema:wordCount 5114 ;
         schema:timeRequired "PT34M" ;
         schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-talk-talk-spirit-of-eden.png" .
+
+<https://pity-planet.github.io/pityplanet/issues/03/talk-talk-laughing-stock/#article>
+    a schema:ScholarlyArticle ;
+        schema:url "https://pity-planet.github.io/pityplanet/issues/03/talk-talk-laughing-stock/" ;
+        schema:mainEntityOfPage "https://pity-planet.github.io/pityplanet/issues/03/talk-talk-laughing-stock/" ;
+        schema:headline "Talk Talk(토크 토크) 〈Laughing Stock〉, 파티에서 틀면 안 되는 앨범은 어떻게 만들어졌을까?"@ko, "Talk Talk, Laughing Stock: How Was an Album You Shouldn't Play at a Party Made?"@en ;
+        schema:name "Talk Talk(토크 토크) 〈Laughing Stock〉, 파티에서 틀면 안 되는 앨범은 어떻게 만들어졌을까?"@ko, "Talk Talk, Laughing Stock: How Was an Album You Shouldn't Play at a Party Made?"@en ;
+        schema:alternativeHeadline "컨시퀀스가 포스트록 앨범 가운데 파티에서 틀면 안 되는 4위로 꼽은 이 앨범의 근거를 만든 방식에서 찾는다. 불을 끈 스튜디오의 일곱 달, 먼 마이크, 곡 사이 10.87dB의 음량 차이, 4/10에서 10/10으로 옮겨 간 점수를 따라간다."@ko, "Consequence ranked Talk Talk's 1991 album fourth among post-rock records not to play at a party. This piece traces the reasons to how it was made, a dark studio for seven months, microphones set far from the sound, a 10.87 dB swing between tracks, and to how the scores moved from 4/10 to 10/10."@en ;
+        schema:abstract "컨시퀀스가 2023년에 파티에서 틀면 안 되는 포스트록 앨범 4위로 꼽은 토크 토크의 〈Laughing Stock〉(1991)은 목록이 든 이유보다 앨범이 만들어진 방식에서 그 근거가 드러난다. 이 앨범은 시계와 창을 가린 스튜디오에서 일곱 달 동안 녹음했고, 소리를 먼 마이크로 받았으며, 녹음한 연주의 대부분을 버리고 홀리스 한 사람이 남길 소리를 골랐다. 곡 사이의 평균 음량은 10.87dB 벌어져서 볼륨을 한 번 맞춰 놓고는 대화와 감상을 함께할 수 없고, 홀리스는 흘려듣기를 싫어한다고 되풀이해 말했다. 1991년 평은 4/10에서 9/10까지 갈렸고 2011년 이후에는 만점이 나왔다. 홀리스를 체제에 맞선 예술가로 보는 이야기는 레이블 쪽 증언과 맞지 않으며, 계보는 홀리스 본인의 증언과 평자의 서술, 후대 음악가의 회고를 나누어 읽어야 한다."@ko, "Consequence ranked Talk Talk's Laughing Stock (1991) fourth on its 2023 list of post-rock albums not to play at a party. The reasons it gives fit the album only in part. This piece finds the rest in how the record was made. It was recorded over seven months in a studio with no clocks or windows, with microphones set far from the sound sources, and most of the playing was thrown away by Mark Hollis alone. The average level swings by 10.87 dB between tracks, so no single volume setting works for both talk and listening, and Hollis repeatedly said he disliked casual background listening. Scores ran from 4/10 to 9/10 in 1991 and reached full marks from 2011. The story of a lone artist against the label does not match the label side's account, and the album's lineage has to be read by separating Hollis's own statements, critics' descriptions and later musicians' recollections."@en ;
+        schema:datePublished "2026-12-13" ;
+        schema:inLanguage "ko" ;
+        schema:author <https://pity-planet.github.io/pityplanet/about/#yhk> ;
+        schema:publisher <https://pity-planet.github.io/pityplanet/#publisher> ;
+        schema:isPartOf <https://pity-planet.github.io/pityplanet/issues/03/#issue> ;
+        schema:articleSection "소개"@ko, "Reviews"@en ;
+        schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
+        schema:keywords "토크 토크", "포스트록", "마크 홀리스", "거리 마이킹", "즉흥 연주", "버브 레코드", "다이내믹 레인지", "Talk Talk", "post-rock", "Mark Hollis", "distance miking", "improvisation", "Verve Records", "dynamic range" ;
+        schema:about <https://pity-planet.github.io/pityplanet/concepts/talk-talk/#thing>, <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/improvisation/#thing>, <https://pity-planet.github.io/pityplanet/concepts/mark-hollis/#thing>, <https://pity-planet.github.io/pityplanet/concepts/distance-miking/#thing>, <https://pity-planet.github.io/pityplanet/concepts/dynamic-range/#thing>, <https://pity-planet.github.io/pityplanet/concepts/verve-records/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/herbert-simon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/paris/#thing> ;
+        schema:citation <https://consequence.net/2023/02/best-post-rock-albums/3/>, <https://en.wikipedia.org/wiki/Post-rock>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <https://en.wikipedia.org/wiki/Laughing_Stock>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://en.wikipedia.org/wiki/Talk_Talk>, <https://en.wikipedia.org/wiki/Talk_Talk_discography>, <http://www.snowinberlin.com/laughingstock.html>, <https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/>, <https://thequietus.com/?p=6963>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://dr.loudness-war.info/album/view/220287>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <http://www.snowinberlin.com/laughingstock.html>, <https://www.cdc.gov/niosh/noise/about/noise.html>, <https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports>, <https://pity-planet.github.io/pityplanet/data/#ref-e91f1666cb>, <https://en.wikipedia.org/wiki/Mark_Hollis> ;
+        schema:wordCount 3967 ;
+        schema:timeRequired "PT27M" ;
+        schema:image "https://pity-planet.github.io/pityplanet/mag/img/og-03-talk-talk-laughing-stock.png" .
 
 <https://pity-planet.github.io/pityplanet/issues/03/internet-culture-jeonnam-gwangju/#article>
     a schema:ScholarlyArticle ;
@@ -854,7 +900,7 @@
         schema:genre <https://pity-planet.github.io/pityplanet/issues/category/#c-play> ;
         schema:keywords "혁오", "33", "숫자 제목", "선셋 롤러코스터", "포스트 록", "김민기", "사투리", "Hyukoh", "number titles", "Sunset Rollercoaster", "post-rock", "Kim Min-ki", "dialect" ;
         schema:about <https://pity-planet.github.io/pityplanet/concepts/hyukoh/#thing>, <https://pity-planet.github.io/pityplanet/concepts/seoul/#thing>, <https://pity-planet.github.io/pityplanet/concepts/kim-min-ki/#thing>, <https://pity-planet.github.io/pityplanet/concepts/sunset-rollercoaster/#thing>, <https://pity-planet.github.io/pityplanet/concepts/dialect/#thing>, <https://pity-planet.github.io/pityplanet/concepts/number-titles/#thing>, <https://pity-planet.github.io/pityplanet/concepts/post-rock/#thing>, <https://pity-planet.github.io/pityplanet/concepts/album-33/#thing> ;
-        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/apple/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/new-york/#thing>, <https://pity-planet.github.io/pityplanet/concepts/incheon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing>, <https://pity-planet.github.io/pityplanet/concepts/tokyo/#thing> ;
+        schema:mentions <https://pity-planet.github.io/pityplanet/concepts/apple/#thing>, <https://pity-planet.github.io/pityplanet/concepts/performing-arts/#thing>, <https://pity-planet.github.io/pityplanet/concepts/bass-guitar/#thing>, <https://pity-planet.github.io/pityplanet/concepts/new-york/#thing>, <https://pity-planet.github.io/pityplanet/concepts/incheon/#thing>, <https://pity-planet.github.io/pityplanet/concepts/korean-indie/#thing>, <https://pity-planet.github.io/pityplanet/concepts/morning-dew/#thing>, <https://pity-planet.github.io/pityplanet/concepts/tokyo/#thing> ;
         schema:citation <https://music.bugs.co.kr/album/41152639>, <https://rollingstone.co.kr/main/$/24958>, <https://www.ppss.kr/news/articleView.html?idxno=322900>, <https://itunes.apple.com/lookup?id=6830586251&entity=song&country=us>, <https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003288909>, <https://www.hankookilbo.com/news/article/201507211757076634>, <https://en.wikipedia.org/wiki/Hyukoh>, <https://koreanmusicawards.com/project/혁오-tomboy-2/>, <https://www.idownloadblog.com/2018/05/21/apple-ad-hyukoh/>, <https://news.nate.com/view/20210422n20722>, <https://www.thefader.com/2026/11/25/hyukoh-33-album-interview>, <https://en.wikipedia.org/wiki/Sunset_Rollercoaster>, <https://m.news.nate.com/view/20261125n31567>, <https://itunes.apple.com/lookup?id=1450778313&entity=song&country=us>, <https://www.nme.com/features/music-interviews/hyukoh-33-interview-3976768>, <https://www.wonderlandmagazine.com/2026/11/26/interview-hyukoh/>, <https://www.ftoday.co.kr/news/articleView.html?idxno=369060>, <https://en.wikipedia.org/wiki/Oh_Hyuk>, <https://www.hankookilbo.com/News/Read/A2024072210040001243>, <https://en.wikipedia.org/wiki/Korean_indie>, <https://en.wikipedia.org/wiki/The_Black_Skirts>, <https://en.wikipedia.org/wiki/The_Whitest_Boy_Alive>, <https://en.wikipedia.org/wiki/Tropic%C3%A1lia>, <https://en.wikipedia.org/wiki/Arthur_Verocai>, <https://en.wikipedia.org/wiki/Black_Messiah_(album>, <https://en.wikipedia.org/wiki/Yaeji>, <https://realworldstudios.com/>, <https://www.nongmin.com/article/20240722500318>, <https://www.koreadaily.com/article/20261128140851729> ;
         schema:wordCount 4183 ;
         schema:timeRequired "PT28M" ;
@@ -3873,6 +3919,55 @@
         schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
         schema:termCode "meaning" .
 
+<https://pity-planet.github.io/pityplanet/concepts/morning-dew/#thing>
+    a schema:DefinedTerm ;
+        schema:name "아침이슬"@ko, "Morning Dew"@en, "朝露"@ja, "Rosée du matin"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/morning-dew/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "morning-dew" .
+
+<https://pity-planet.github.io/pityplanet/concepts/korean-folk/#thing>
+    a schema:DefinedTerm ;
+        schema:name "한국 포크"@ko, "Korean folk"@en, "韓国フォーク"@ja, "folk coréen"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/korean-folk/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "korean-folk" .
+
+<https://pity-planet.github.io/pityplanet/concepts/adapted-folk/#thing>
+    a schema:DefinedTerm ;
+        schema:name "번안 포크"@ko, "adapted folk"@en, "翻案フォーク"@ja, "folk adapté"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/adapted-folk/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "adapted-folk" .
+
+<https://pity-planet.github.io/pityplanet/concepts/lights-of-the-factory/#thing>
+    a schema:DefinedTerm ;
+        schema:name "공장의 불빛"@ko, "Lights of the Factory"@en, "工場の灯り"@ja, "Lumières de l'usine"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/lights-of-the-factory/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "lights-of-the-factory" .
+
+<https://pity-planet.github.io/pityplanet/concepts/song-gut/#thing>
+    a schema:DefinedTerm ;
+        schema:name "노래굿"@ko, "song-gut"@en, "ノレクッ"@ja, "chant-gut"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/song-gut/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "song-gut" .
+
+<https://pity-planet.github.io/pityplanet/concepts/hakjeon/#thing>
+    a schema:DefinedTerm ;
+        schema:name "학전"@ko, "Hakjeon"@en, "ハクチョン"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/hakjeon/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "hakjeon" .
+
+<https://pity-planet.github.io/pityplanet/concepts/the-one-behind/#thing>
+    a schema:DefinedTerm ;
+        schema:name "뒷것"@ko, "the one behind"@en, "裏方"@ja, "celui de l'arrière"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/the-one-behind/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "the-one-behind" .
+
 <https://pity-planet.github.io/pityplanet/concepts/woo-huijun/#thing>
     a schema:DefinedTerm ;
         schema:name "우희준"@ko, "Woo Huijun"@en, "ウ・ヒジュン"@ja ;
@@ -3956,6 +4051,34 @@
         schema:url "https://pity-planet.github.io/pityplanet/concepts/option-clause/" ;
         schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
         schema:termCode "option-clause" .
+
+<https://pity-planet.github.io/pityplanet/concepts/distance-miking/#thing>
+    a schema:DefinedTerm ;
+        schema:name "거리 마이킹"@ko, "distance miking"@en, "離れたマイク録音"@ja, "prise de son à distance"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/distance-miking/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "distance-miking" .
+
+<https://pity-planet.github.io/pityplanet/concepts/improvisation/#thing>
+    a schema:DefinedTerm ;
+        schema:name "즉흥 연주"@ko, "improvisation"@en, "即興演奏"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/improvisation/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "improvisation" .
+
+<https://pity-planet.github.io/pityplanet/concepts/verve-records/#thing>
+    a schema:DefinedTerm ;
+        schema:name "버브 레코드"@ko, "Verve Records"@en, "ヴァーヴ・レコード"@ja ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/verve-records/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "verve-records" .
+
+<https://pity-planet.github.io/pityplanet/concepts/dynamic-range/#thing>
+    a schema:DefinedTerm ;
+        schema:name "다이내믹 레인지"@ko, "dynamic range"@en, "ダイナミックレンジ"@ja, "dynamique"@fr ;
+        schema:url "https://pity-planet.github.io/pityplanet/concepts/dynamic-range/" ;
+        schema:inDefinedTermSet <https://pity-planet.github.io/pityplanet/concepts/#terms> ;
+        schema:termCode "dynamic-range" .
 
 <https://www.ytn.co.kr/_ln/0103_202501211912005758>
     a schema:CreativeWork ;
@@ -5290,6 +5413,230 @@
         schema:publisher [ a schema:Organization ; schema:name "American Psychological Association (APA)" ] ;
         schema:description "Gilovich, Thomas, Victoria Husted Medvec, and Kenneth Savitsky. 「The Spotlight Effect in Social Judgment: An Egocentric Bias in Estimates of the Salience of One's Own Actions and Appearance」. Journal of Personality and Social Psychology 78(2) (2000): 211–222. https://doi.org/10.1037/0022-3514.78.2.211" .
 
+<https://www.hankookilbo.com/News/Read/A2024072210040001243>
+    a schema:CreativeWork ;
+        schema:name "'아침이슬'의 김민기 별세…대학로 소극장 '학전' 이끈 '영원한 뒷것'" ;
+        schema:url "https://www.hankookilbo.com/News/Read/A2024072210040001243" ;
+        schema:datePublished "2024" ;
+        schema:description "고경석. 「'아침이슬'의 김민기 별세…대학로 소극장 '학전' 이끈 '영원한 뒷것'」. 한국일보. 2024.7.22. https://www.hankookilbo.com/News/Read/A2024072210040001243" .
+
+<https://news.tf.co.kr/read/ogmeta/2117895.htm>
+    a schema:CreativeWork ;
+        schema:name "김민기 마지막 말은 \"고맙다, 할 만큼 다 했다\"" ;
+        schema:url "https://news.tf.co.kr/read/ogmeta/2117895.htm" ;
+        schema:datePublished "2024" ;
+        schema:description "더팩트. 「김민기 마지막 말은 \"고맙다, 할 만큼 다 했다\"」. 2024.7.22. https://news.tf.co.kr/read/ogmeta/2117895.htm" .
+
+<https://www.pn.or.kr/news/articleView.html?idxno=31328>
+    a schema:CreativeWork ;
+        schema:name "대구 촛불, '아침이슬' 부르며 국힘 당사로…\"내란에 동조 말고, 탄핵안 동참하라\"" ;
+        schema:url "https://www.pn.or.kr/news/articleView.html?idxno=31328" ;
+        schema:datePublished "2024" ;
+        schema:description "평화뉴스. 「대구 촛불, '아침이슬' 부르며 국힘 당사로…\"내란에 동조 말고, 탄핵안 동참하라\"」. 2024.12.5. https://www.pn.or.kr/news/articleView.html?idxno=31328" .
+
+<https://www.newsis.com/view/NISX20241210_0002991671>
+    a schema:CreativeWork ;
+        schema:name "'탄핵이 답' 캐럴 랩·'아침이슬' 떼창…MZ 탄핵 챌린지 확산" ;
+        schema:url "https://www.newsis.com/view/NISX20241210_0002991671" ;
+        schema:datePublished "2024" ;
+        schema:description "뉴시스. 「'탄핵이 답' 캐럴 랩·'아침이슬' 떼창…MZ 탄핵 챌린지 확산」. 2024.12.10. https://www.newsis.com/view/NISX20241210_0002991671" .
+
+<https://www.hankyung.com/article/2025070838987>
+    a schema:CreativeWork ;
+        schema:name "학전, 故 김민기 대표의 1주기 추모 위해…앨범 발매·재단 설립 예고" ;
+        schema:url "https://www.hankyung.com/article/2025070838987" ;
+        schema:datePublished "2025" ;
+        schema:description "한국경제. 「학전, 故 김민기 대표의 1주기 추모 위해…앨범 발매·재단 설립 예고」. 2025.7.8. https://www.hankyung.com/article/2025070838987" .
+
+<https://www.asiae.co.kr/article/2025070414485978907>
+    a schema:CreativeWork ;
+        schema:name "아르코꿈밭극장 재개관…정병국 위원장 \"김민기 선생님 뜻 잘 살리겠다\"" ;
+        schema:url "https://www.asiae.co.kr/article/2025070414485978907" ;
+        schema:datePublished "2025" ;
+        schema:description "아시아경제. 「아르코꿈밭극장 재개관…정병국 위원장 \"김민기 선생님 뜻 잘 살리겠다\"」. 2025.7.4. https://www.asiae.co.kr/article/2025070414485978907" .
+
+<https://www.newsis.com/view/NISX20260105_0003465980>
+    a schema:CreativeWork ;
+        schema:name "가객 김광석 오늘 30주기…나는 왜 이렇게 긴 긴 밤을 또 잊지 못해 새울까" ;
+        schema:url "https://www.newsis.com/view/NISX20260105_0003465980" ;
+        schema:datePublished "2026" ;
+        schema:description "뉴시스. 「가객 김광석 오늘 30주기…나는 왜 이렇게 긴 긴 밤을 또 잊지 못해 새울까」. 2026.1.5. https://www.newsis.com/view/NISX20260105_0003465980" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=19005>
+    a schema:CreativeWork ;
+        schema:name "허황한 거리에서 부르는 '우리'의 노래, 아침이슬" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=19005" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「허황한 거리에서 부르는 '우리'의 노래, 아침이슬」. 「청년 김민기」 연재, 민들레. 2026.3.11. https://www.mindlenews.com/news/articleView.html?idxno=19005" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=19663>
+    a schema:CreativeWork ;
+        schema:name "앨범 '김민기', 한국 포크의 역사가 되다" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=19663" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「앨범 '김민기', 한국 포크의 역사가 되다」. 「청년 김민기」 연재, 민들레. 2026.4.15. https://www.mindlenews.com/news/articleView.html?idxno=19663" .
+
+<http://archive-k.com/bbs/board.php?bo_table=intervw&wr_id=137>
+    a schema:CreativeWork ;
+        schema:name "김민기가 남긴 '대한민국 청년문화'라는 유산" ;
+        schema:url "http://archive-k.com/bbs/board.php?bo_table=intervw&wr_id=137" ;
+        schema:datePublished "2024" ;
+        schema:description "우정호 편집. 「김민기가 남긴 '대한민국 청년문화'라는 유산」(김민기 인터뷰). 아카이브K. 2024.1.22. http://archive-k.com/bbs/board.php?bo_table=intervw&wr_id=137" .
+
+<https://doi.org/10.32611/jgcc.2018.6.34.115>
+    a schema:CreativeWork ;
+        schema:name "초기 한국 모던포크의 외래음악 수용 양상과 그 의미에 관한 고찰" ;
+        schema:identifier "https://doi.org/10.32611/jgcc.2018.6.34.115" ;
+        schema:sameAs <https://doi.org/10.32611/jgcc.2018.6.34.115> ;
+        schema:datePublished "2018" ;
+        schema:description "이주원·홍성규. 「초기 한국 모던포크의 외래음악 수용 양상과 그 의미에 관한 고찰」. 글로벌문화콘텐츠 34호, 2018.6, 115–132쪽. https://doi.org/10.32611/jgcc.2018.6.34.115" .
+
+<https://www.newsis.com/view/NISX20240722_0002820834>
+    a schema:CreativeWork ;
+        schema:name "김민기 '아침이슬'·'상록수'·'공장의 불빛'…노래가 아닌 시대였다" ;
+        schema:url "https://www.newsis.com/view/NISX20240722_0002820834" ;
+        schema:datePublished "2024" ;
+        schema:description "이재훈. 「김민기 '아침이슬'·'상록수'·'공장의 불빛'…노래가 아닌 시대였다」. 뉴시스. 2024.7.22. https://www.newsis.com/view/NISX20240722_0002820834" .
+
+<https://koreascience.kr/article/CFKO201130533388816.pdf>
+    a schema:CreativeWork ;
+        schema:name "한국 포크음악의 발전을 이끌어 낸 번안가요" ;
+        schema:url "https://koreascience.kr/article/CFKO201130533388816.pdf" ;
+        schema:datePublished "2011" ;
+        schema:description "원재웅·조태선. 「한국 포크음악의 발전을 이끌어 낸 번안가요」. 2011 한국산학기술학회 추계학술발표논문집, 43–45쪽. https://koreascience.kr/article/CFKO201130533388816.pdf" .
+
+<https://programs.sbs.co.kr/programTemplate/amp/vod/sbsspecial/22000527355>
+    a schema:WebPage ;
+        schema:url "https://programs.sbs.co.kr/programTemplate/amp/vod/sbsspecial/22000527355" ;
+        schema:datePublished "2024" ;
+        schema:description "SBS. 〈SBS 스페셜: 학전 그리고 뒷것 김민기〉 3부작. 2024.4.21~5.5 방송(4월 28일 방송분). https://programs.sbs.co.kr/programTemplate/amp/vod/sbsspecial/22000527355" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=22145>
+    a schema:CreativeWork ;
+        schema:name "'K팝의 뿌리'를 뽑아버린 1975년 가요 대학살" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=22145" ;
+        schema:datePublished "1975" ;
+        schema:description "곽병찬. 「'K팝의 뿌리'를 뽑아버린 1975년 가요 대학살」. 「청년 김민기」 연재, 민들레. 2026.9.2. https://www.mindlenews.com/news/articleView.html?idxno=22145" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=22352>
+    a schema:CreativeWork ;
+        schema:name "\"돌보는 사람도 하나 없는데...\" 상록수의 탄생" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=22352" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「\"돌보는 사람도 하나 없는데...\" 상록수의 탄생」. 「청년 김민기」 연재, 민들레. 2026.9.16. https://www.mindlenews.com/news/articleView.html?idxno=22352" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=21934>
+    a schema:CreativeWork ;
+        schema:name "김민기 '어찌 갈거나'…대상 응시에서 일체로 전환" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=21934" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「김민기 '어찌 갈거나'…대상 응시에서 일체로 전환」. 「청년 김민기」 연재, 민들레. 2026.8.19. https://www.mindlenews.com/news/articleView.html?idxno=21934" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=22249>
+    a schema:CreativeWork ;
+        schema:name "푸른옷에 실려간…'늙은 군인의 노래'" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=22249" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「푸른옷에 실려간…'늙은 군인의 노래'」. 「청년 김민기」 연재, 민들레. 2026.9.9. https://www.mindlenews.com/news/articleView.html?idxno=22249" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=22463>
+    a schema:CreativeWork ;
+        schema:name "딴따라·민중음악 노래패 연대로 탄생한 '공장의 불빛'" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=22463" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「딴따라·민중음악 노래패 연대로 탄생한 '공장의 불빛'」. 「청년 김민기」 연재, 민들레. 2026.9.23. https://www.mindlenews.com/news/articleView.html?idxno=22463" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=22549>
+    a schema:CreativeWork ;
+        schema:name "반주 하룻밤, 보컬 녹음 반나절…'공장의 불빛' 21곡 완성" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=22549" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「반주 하룻밤, 보컬 녹음 반나절…'공장의 불빛' 21곡 완성」. 「청년 김민기」 연재, 민들레. 2026.9.30. https://www.mindlenews.com/news/articleView.html?idxno=22549" .
+
+<https://www.imaeil.com/page/view/2004101308534600870>
+    a schema:CreativeWork ;
+        schema:name "음악인생 정리 앨범 낸 김민기" ;
+        schema:url "https://www.imaeil.com/page/view/2004101308534600870" ;
+        schema:datePublished "2004" ;
+        schema:description "연합뉴스. 「음악인생 정리 앨범 낸 김민기」. 매일신문 게재. 2004.10.13. https://www.imaeil.com/page/view/2004101308534600870" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=23064>
+    a schema:CreativeWork ;
+        schema:name "내사랑 광주…김민기와 광주의 짧지만 뜨거운 인연" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=23064" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「내사랑 광주…김민기와 광주의 짧지만 뜨거운 인연」. 「청년 김민기」 연재, 민들레. 2026.11.5. https://www.mindlenews.com/news/articleView.html?idxno=23064" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=21714>
+    a schema:CreativeWork ;
+        schema:name "'진오귀굿' 거쳐 김민기 '소리굿 아구'로 완성된 마당극" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=21714" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「'진오귀굿' 거쳐 김민기 '소리굿 아구'로 완성된 마당극」. 「청년 김민기」 연재, 민들레. 2026.8.5. https://www.mindlenews.com/news/articleView.html?idxno=21714" .
+
+<https://pressian.com/pages/articles/8458>
+    a schema:CreativeWork ;
+        schema:name "2천회 공연 앞둔 〈지하철 1호선〉" ;
+        schema:url "https://pressian.com/pages/articles/8458" ;
+        schema:datePublished "2003" ;
+        schema:description "프레시안. 「2천회 공연 앞둔 〈지하철 1호선〉」(김민기·폴커 루드비히 인터뷰). 2003.9.27. https://pressian.com/pages/articles/8458" .
+
+<https://www.mindlenews.com/news/articleView.html?idxno=23128>
+    a schema:CreativeWork ;
+        schema:name "광주로 향했던 발길 막히자 동학혁명을 소환" ;
+        schema:url "https://www.mindlenews.com/news/articleView.html?idxno=23128" ;
+        schema:datePublished "2026" ;
+        schema:description "곽병찬. 「광주로 향했던 발길 막히자 동학혁명을 소환」. 「청년 김민기」 연재, 민들레. 2026.11.11. https://www.mindlenews.com/news/articleView.html?idxno=23128" .
+
+<https://weekly.khan.co.kr/article/201810081508131>
+    a schema:CreativeWork ;
+        schema:name "내 인생의 노래: 〈늙은 군인의 노래〉" ;
+        schema:url "https://weekly.khan.co.kr/article/201810081508131" ;
+        schema:datePublished "2018" ;
+        schema:description "주간경향. 「내 인생의 노래: 〈늙은 군인의 노래〉」. 2018.10.8. https://weekly.khan.co.kr/article/201810081508131" .
+
+<https://seoul.co.kr/news/life/2011/02/22/20110222021010>
+    a schema:CreativeWork ;
+        schema:name "20주년 맞은 극단 '학전' 김민기 대표" ;
+        schema:url "https://seoul.co.kr/news/life/2011/02/22/20110222021010" ;
+        schema:datePublished "2011" ;
+        schema:description "서울신문. 「20주년 맞은 극단 '학전' 김민기 대표」. 2011.2.22. https://seoul.co.kr/news/life/2011/02/22/20110222021010" .
+
+<https://pressian.com/pages/articles/8113>
+    a schema:CreativeWork ;
+        schema:name "\"김민기는 나의 컴플렉스이자 우상\"" ;
+        schema:url "https://pressian.com/pages/articles/8113" ;
+        schema:datePublished "2003" ;
+        schema:description "손봉석. 「\"김민기는 나의 컴플렉스이자 우상\"」(전인권 인터뷰). 프레시안. 2003.2.21. https://pressian.com/pages/articles/8113" .
+
+<https://www.khan.co.kr/article/202402221708001>
+    a schema:CreativeWork ;
+        schema:name "대학로 소극장 상징 '학전', 개관 33주년에 끝내 문 닫는다" ;
+        schema:url "https://www.khan.co.kr/article/202402221708001" ;
+        schema:datePublished "2024" ;
+        schema:description "경향신문. 「대학로 소극장 상징 '학전', 개관 33주년에 끝내 문 닫는다」. 2024.2.22. https://www.khan.co.kr/article/202402221708001" .
+
+<https://www.khan.co.kr/article/200803121754515>
+    a schema:CreativeWork ;
+        schema:name "김민기 학전대표 '지하철 1호선' 새 버전 만든다" ;
+        schema:url "https://www.khan.co.kr/article/200803121754515" ;
+        schema:datePublished "2008" ;
+        schema:description "경향신문. 「김민기 학전대표 '지하철 1호선' 새 버전 만든다」. 2008.3.12. https://www.khan.co.kr/article/200803121754515" .
+
+<https://www.mt.co.kr/culture/2024/07/22/2024072214002789269>
+    a schema:CreativeWork ;
+        schema:name "김민기는 떠났지만 '학전'은 '아르코꿈밭극장'으로 새출발" ;
+        schema:url "https://www.mt.co.kr/culture/2024/07/22/2024072214002789269" ;
+        schema:datePublished "2024" ;
+        schema:description "머니투데이. 「김민기는 떠났지만 '학전'은 '아르코꿈밭극장'으로 새출발」. 2024.7.22. https://www.mt.co.kr/culture/2024/07/22/2024072214002789269" .
+
+<https://m.pressian.com/pages/articles/2025120609375206540>
+    a schema:CreativeWork ;
+        schema:name "윤석열 계엄으로 갈라진 한국에서, 김민기를 기억하는 법" ;
+        schema:url "https://m.pressian.com/pages/articles/2025120609375206540" ;
+        schema:datePublished "2025" ;
+        schema:description "프레시안. 「윤석열 계엄으로 갈라진 한국에서, 김민기를 기억하는 법」. 2025.12.6. https://m.pressian.com/pages/articles/2025120609375206540" .
+
 <https://poclanos.com/album/%EC%84%A0%EB%AA%A8/>
     a schema:CreativeWork ;
         schema:name "선모" ;
@@ -5705,6 +6052,82 @@
         schema:url "https://www.thefader.com/2022/05/24/halsey-viral-tiktok" ;
         schema:datePublished "2022" ;
         schema:description "Tatiana Tenreyro. 「Halsey says their label won't let them release a new song unless they make a viral TikTok」(영어). The FADER. 2022.5.24. https://www.thefader.com/2022/05/24/halsey-viral-tiktok" .
+
+<https://consequence.net/2023/02/best-post-rock-albums/3/>
+    a schema:CreativeWork ;
+        schema:name "10 Albums You Definitely Shouldn't Play at a Party" ;
+        schema:url "https://consequence.net/2023/02/best-post-rock-albums/3/" ;
+        schema:datePublished "2023" ;
+        schema:description "Jonah Krueger, Abby Jones. 「10 Albums You Definitely Shouldn't Play at a Party」(영어). Consequence. 2023.2.9. https://consequence.net/2023/02/best-post-rock-albums/3/" .
+
+<https://en.wikipedia.org/wiki/Post-rock>
+    a schema:CreativeWork ;
+        schema:name "Post-rock" ;
+        schema:url "https://en.wikipedia.org/wiki/Post-rock" ;
+        schema:description "위키백과. 「Post-rock」(영어). https://en.wikipedia.org/wiki/Post-rock" .
+
+<https://en.wikipedia.org/wiki/Laughing_Stock>
+    a schema:CreativeWork ;
+        schema:name "Laughing Stock" ;
+        schema:url "https://en.wikipedia.org/wiki/Laughing_Stock" ;
+        schema:description "위키백과. 「Laughing Stock」(영어). 곡 목록, 크레딧, 녹음 기간, 평점 표. https://en.wikipedia.org/wiki/Laughing_Stock" .
+
+<http://www.snowinberlin.com/laughingstock.html>
+    a schema:CreativeWork ;
+        schema:name "Cryptic" ;
+        schema:url "http://www.snowinberlin.com/laughingstock.html" ;
+        schema:datePublished "1991" ;
+        schema:description "Ian Cranna. 「Cryptic」(영어, 앨범 평). Q. 1991.9. 전사본: http://www.snowinberlin.com/laughingstock.html" .
+
+<https://en.wikipedia.org/wiki/Talk_Talk>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk" ;
+        schema:url "https://en.wikipedia.org/wiki/Talk_Talk" ;
+        schema:description "위키백과. 「Talk Talk」(영어). https://en.wikipedia.org/wiki/Talk_Talk" .
+
+<https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk: Laughing Stock" ;
+        schema:url "https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/" ;
+        schema:datePublished "2011" ;
+        schema:description "Jess Harvell. 「Talk Talk: Laughing Stock」(영어). Pitchfork. 2011.10.21. https://pitchfork.com/reviews/albums/15957-laughing-stock-mark-hollis/" .
+
+<https://thequietus.com/?p=6963>
+    a schema:CreativeWork ;
+        schema:name "After the Flood: Talk Talk's Laughing Stock" ;
+        schema:url "https://thequietus.com/?p=6963" ;
+        schema:datePublished "2011" ;
+        schema:description "Wyndham Wallace. 「After the Flood: Talk Talk's Laughing Stock」(영어). The Quietus. 2011.9.12 최초 게재(원제 「Laugh? I Nearly Died」), 이후 재게재. https://thequietus.com/?p=6963" .
+
+<https://dr.loudness-war.info/album/view/220287>
+    a schema:CreativeWork ;
+        schema:name "Talk Talk – Laughing Stock" ;
+        schema:url "https://dr.loudness-war.info/album/view/220287" ;
+        schema:description "Dynamic Range Database. 「Talk Talk – Laughing Stock」(Polydor 847 717-2, 영국 초판 CD)(영어). https://dr.loudness-war.info/album/view/220287" .
+
+<https://www.cdc.gov/niosh/noise/about/noise.html>
+    a schema:WebPage ;
+        schema:url "https://www.cdc.gov/niosh/noise/about/noise.html" ;
+        schema:description "미국 질병통제예방센터 국립산업안전보건연구원(NIOSH). 소음 안내 페이지(영어). https://www.cdc.gov/niosh/noise/about/noise.html" .
+
+<https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports>
+    a schema:CreativeWork ;
+        schema:name "Ambient 1: Music for Airports" ;
+        schema:url "https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports" ;
+        schema:datePublished "1978" ;
+        schema:description "Brian Eno. 『Ambient 1: Music for Airports』 해설(1978)(영어). 위키백과 「Ambient 1: Music for Airports」가 인용. https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports" .
+
+<https://pity-planet.github.io/pityplanet/data/#ref-e91f1666cb>
+    a schema:CreativeWork ;
+        schema:name "Top 100 Albums of the 1990s" ;
+        schema:datePublished "1990" ;
+        schema:description "Pitchfork Staff. 「Top 100 Albums of the 1990s」(영어). Pitchfork. 2003.11.17." .
+
+<https://en.wikipedia.org/wiki/Mark_Hollis>
+    a schema:CreativeWork ;
+        schema:name "Mark Hollis" ;
+        schema:url "https://en.wikipedia.org/wiki/Mark_Hollis" ;
+        schema:description "위키백과. 「Mark Hollis」(영어). https://en.wikipedia.org/wiki/Mark_Hollis" .
 
 <https://www.ytn.co.kr/_ln/0102_202605182255568619>
     a schema:CreativeWork ;
@@ -10498,13 +10921,6 @@
         schema:name "Oh Hyuk" ;
         schema:url "https://en.wikipedia.org/wiki/Oh_Hyuk" ;
         schema:description "「Oh Hyuk」(영어). Wikipedia. https://en.wikipedia.org/wiki/Oh_Hyuk" .
-
-<https://www.hankookilbo.com/News/Read/A2024072210040001243>
-    a schema:CreativeWork ;
-        schema:name "김민기 별세" ;
-        schema:url "https://www.hankookilbo.com/News/Read/A2024072210040001243" ;
-        schema:datePublished "2024" ;
-        schema:description "한국일보. 「김민기 별세」 부고 기사. 2024.7.22. https://www.hankookilbo.com/News/Read/A2024072210040001243" .
 
 <https://en.wikipedia.org/wiki/Korean_indie>
     a schema:CreativeWork ;
