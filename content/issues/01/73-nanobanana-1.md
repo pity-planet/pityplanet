@@ -1,6 +1,6 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 1"
-title_ko: "개념예술의 후예인가"
+title_ko: "AI로 만든 작업은 개념예술의 후예인가"
 series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
 series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
 series_no: 1

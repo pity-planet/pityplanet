@@ -1,6 +1,6 @@
 ---
 title_en: "Can a Nano Banana Taste Better Than a Taped Banana? Part 2"
-title_ko: "작품은 어디에 있고 무엇을 본뜨는가"
+title_ko: "AI 작업의 작품은 어디에 있고 무엇을 본뜨는가"
 series_ko: "나노바나나는 테이프로 붙인 바나나보다 맛있을 수 있을까"
 series_en: "Can a Nano Banana Taste Better Than a Taped Banana?"
 series_no: 2
