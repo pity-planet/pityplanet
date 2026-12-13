@@ -5,7 +5,7 @@
  "01/gwangju-names": "03/gwangju-names",
  "01/hyukoh-33": "02/hyukoh-33",
  "01/indie-distribution": "02/indie-distribution",
- "01/knats-great-day-newcastle": "03/knats-great-day-newcastle",
+ "01/knats-great-day-newcastle": "02/knats-great-day-newcastle",
  "01/korean-arts-market": "02/korean-arts-market",
  "01/korean-post-rock": "02/korean-post-rock",
  "01/lee-government-culture-policy": "03/lee-government-culture-policy",
@@ -18,5 +18,6 @@
  "01/short-form-meme-circulation": "02/short-form-meme-circulation",
  "01/statutory-culture-plans": "03/statutory-culture-plans",
  "01/venue-year": "02/venue-year",
- "02/onstage-record": "02/indie-distribution"
+ "02/onstage-record": "02/indie-distribution",
+ "03/knats-great-day-newcastle": "02/knats-great-day-newcastle"
 }

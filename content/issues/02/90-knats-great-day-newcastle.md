@@ -1,6 +1,6 @@
 ---
 title_en: Knats, A Great Day in Newcastle: Writing Newcastle in Nine Tracks
-title_ko: 냇츠 〈A Great Day in Newcastle〉, 뉴캐슬을 아홉 곡으로 적는 법
+title_ko: Knats(냇츠) 〈A Great Day in Newcastle〉, 뉴캐슬을 아홉 곡으로 적는 법
 dek_en: Knats' second album, A Great Day in Newcastle, ties spoken verse, a two-dozen-player band and Messiaen's modes to one city's stories, and it reached the 2026 Mercury Prize shortlist.
 dek_ko: 냇츠의 두 번째 앨범 〈A Great Day in Newcastle〉은 낭독 시, 스무 명 남짓한 연주자, 메시앙의 선법을 한 도시의 이야기에 묶었고 2026년 머큐리 프라이즈 최종 후보에 올랐다.
 cover_en: A Geordie jazz album on the Mercury shortlist
@@ -15,7 +15,7 @@ category_en: Reviews
 category_ko: 소개
 category_en: Reviews
 category: play
-order: 8
+order: 11
 author: @yhk
 summary_ko: 냇츠의 〈A Great Day in Newcastle〉은 낭독 시와 메시앙의 선법, 스무 명 남짓한 연주자를 한 도시의 이야기에 묶어 아홉 곡으로 뉴캐슬을 적은 앨범이라는 것이 이 글의 읽기이다. 2026년 머큐리 프라이즈 최종 후보에 올랐다.\n팀의 경위와 선배 음악과의 계보에서 출발해 낭독 시가 곡의 짜임을 바꾼 과정, 아홉 곡의 구성과 악기, 평단의 엇갈린 반응을 다룬다. 서술은 공개된 크레디트와 곡 길이, 발언에서 확인되는 범위로 한정했다. 도시를 앨범으로 적는 방법이 궁금한 독자에게 권한다.
 summary_en: This piece reads Knats' second album, A Great Day in Newcastle, released on 1 May 2026 by the Newcastle jazz group. The album has nine tracks, Geordie Greep produced it, and the poet Cooper Robson's spoken verse runs through the record. The article follows how the group formed, how the poetry changed the shape of the songs, the layout and instrumentation of the nine tracks, the Messiaen-based Wor Jackie, and the divided critical response. Statements about musical structure are limited to what the published credits, track lengths and remarks by players and critics support.
