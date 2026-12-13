@@ -532,3 +532,6 @@ sup.fn a[aria-expanded=true]{background:var(--a);color:#fff}
 
 html[lang=ko] .art-text li:not(.refl li){text-align:justify;word-break:normal}
 html[lang=ko] .art-text ol.refl li{text-align:left}
+
+.fb,.vtabs a,.fc-a,.fc-no,.fd-n,.row .g,.bn-ctl button{font-family:'MagPx','MagKR',sans-serif}
+.dek,.lede,.cat-l,.fc-d,.row .d{text-align:justify;word-break:normal}
