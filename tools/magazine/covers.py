@@ -12,6 +12,7 @@ cover lines from the articles' own cover_ko, and one ASCII drawing that belongs 
 Static images, nothing invented: every word on the cover comes from issue.md or an article's front matter.
 """
 import html, os, re, sys
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -123,6 +124,40 @@ def pixelsort_bg(path, ink, seed):
     Image.fromarray(img.astype('uint8')).resize((w * 4, h * 4), Image.NEAREST).save(path, optimize=True)
 
 
+PHOTO = {  # adviser 12/13: issue 01 keeps the pixel-sort ground, 02 and 03 use @yhk's own Lightroom photos (photo/issue01/rights.csv)
+    '02': ('photo/issue01/original/35-stage.jpg', .5, .4, .62),
+    '03': ('photo/issue01/original/85-hangul-sculpture.jpg', .62, .55, .42),
+}
+
+
+def photo_bg(path, src, fx, fy, k, ink):
+    """Photo ground with a Lightroom-style grade: lifted blacks, soft S-curve, split tone toward the issue ink."""
+    import numpy as np
+    from PIL import Image
+    im = Image.open(os.path.join(ROOT, src)).convert('RGB')
+    W, H = im.size; ar = 216 / 281
+    if W / H > ar:
+        cw, ch = int(H * ar), H
+    else:
+        cw, ch = W, int(W / ar)
+    x0 = int(min(max(fx * W - cw / 2, 0), W - cw)); y0 = int(min(max(fy * H - ch / 2, 0), H - ch))
+    im = im.crop((x0, y0, x0 + cw, y0 + ch)).resize((2552, int(2552 / ar)), Image.LANCZOS)
+    a = np.asarray(im, float) / 255
+    lum = a @ np.array([.2126, .7152, .0722])
+    s = lum[..., None]
+    curve = lambda v: np.clip(.06 + .9 * (v + .35 * v * (1 - v) * (2 * v - 1) * -1), 0, 1)
+    gray = curve(lum)[..., None]
+    c = np.array([int(ink[i:i + 2], 16) for i in (1, 3, 5)], float) / 255
+    dark = np.array([11, 11, 11]) / 255; paper = np.array([247, 243, 234]) / 255
+    sh = np.clip(1 - gray * 2, 0, 1); hl = np.clip(gray * 2 - 1, 0, 1); md = 1 - sh - hl
+    toned = sh * (dark * .55 + c * .45 * gray * 2) + md * (c * (1 - abs(gray - .5) * 2) + gray) / 1.4 + hl * (c * .15 + paper * .85) * gray
+    toned = toned / np.maximum(toned.max(), 1e-6) * np.clip(gray.max() / toned.max() if toned.max() else 1, .9, 1.1)
+    desat = a * .35 + s * .65
+    out = np.clip(toned * k + desat * (1 - k), 0, 1)
+    out = np.clip((out - .5) * 1.12 + .5, 0, 1) ** 1.08  # a touch more contrast, deeper shadows
+    Image.fromarray((out * 255).astype('uint8')).save(path, quality=92)
+
+
 ARTS = {'01': art_01, '02': art_02, '03': art_03}
 MODE = {'01': 'sort', '02': 'sort', '03': 'sort'}  # adviser 12/13: back to the original pixel-sort ground
 
@@ -151,7 +186,7 @@ def cover(iss):
 @font-face{{font-family:PxM;src:url({FS}/GalmuriMono11.ttf)}}
 @page{{size:216mm 281mm;margin:0}}
 html,body{{margin:0}}
-.cv{{position:relative;width:216mm;height:281mm;overflow:hidden;background:{BLACK} url(bg-{num}.png) center/cover no-repeat;image-rendering:pixelated;color:{fg};font-family:Px,sans-serif;-webkit-font-smoothing:none}}
+.cv{{position:relative;width:216mm;height:281mm;overflow:hidden;background:{BLACK} url(bg-{num}.png) center/cover no-repeat;{'image-rendering:pixelated;' if num not in PHOTO else ''}color:{fg};font-family:Px,sans-serif;-webkit-font-smoothing:none}}
 .trim{{position:absolute;inset:3mm;}}
 .lgw{{position:absolute;left:8mm;right:8mm;top:9mm;background:{BLACK};padding:4mm 4mm 3mm}} .lg{{width:100%;height:auto;display:block}}
 .mh{{position:absolute;left:8mm;right:8mm;top:42mm;display:flex;justify-content:space-between;font:700 3.1mm/1 Px;letter-spacing:.12em;background:{BLACK};color:{PAPER};padding:2.4mm 4mm}}
@@ -192,7 +227,11 @@ def main():
         iss['arts'] = [a for a in iss['arts'] if not B.is_draft(a['fm'])]
         for a in iss['arts']:
             a['num'] = a.get('order', '')
-        pixelsort_bg(os.path.join(out, f'bg-{iss["num"]}.png'), (iss['fm'].get('ink') or '#FF3D00').strip(), 11 + int(iss['num']))
+        ink = (iss['fm'].get('ink') or '#FF3D00').strip()
+        if iss['num'] in PHOTO:
+            photo_bg(os.path.join(out, f'bg-{iss["num"]}.png'), *PHOTO[iss['num']], ink=ink)
+        else:
+            pixelsort_bg(os.path.join(out, f'bg-{iss["num"]}.png'), ink, 11 + int(iss['num']))
         open(os.path.join(out, f'cover-{iss["num"]}.html'), 'w', encoding='utf-8').write(cover(iss))
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
