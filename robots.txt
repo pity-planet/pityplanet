@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pity-planet.github.io/pityplanet/sitemap.xml
