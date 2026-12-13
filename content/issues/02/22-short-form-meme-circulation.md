@@ -222,6 +222,8 @@ Salles는 2025년 논문에서 틱톡의 성공이 예측의 정확도와 뜻밖
 
 알고리즘은 이용자에게 낯설기만 한 대상도 아니다. Taylor와 Chen은 사전 등록한 두 연구, 곧 설문과 2주간의 일기 조사에서 포유 피드가 자신의 정체성과 닿는 긍정적 콘텐츠를 자주 보여 준다고 느낄수록 알고리즘이 자기 반응에 응답한다는 인식이 높고, 그 인식이 높을수록 사회적 연결감도 높다는 결과를 얻었다.[^31] 알고리즘이 사회적 연결을 해친다는 통념과 다른 결과다. Kang과 Lou의 인터뷰 연구에서도 이용자들은 개인화를 받아들이면서 알고리즘이 자기 취향에 맞도록 의도적으로 영향을 주고 있었다.[^32]
 
+이 연구들을 밈의 확산에 겹쳐 읽으면 이용자와 알고리즘 사이에 되먹임이 있다는 점이 눈에 들어온다. 이용자는 알고리즘이 반응을 본다고 믿고 반응을 얻기 쉬운 형식으로 영상을 만들며, 알고리즘은 그 반응을 신호로 삼아 같은 형식을 더 널리 보여 준다. 이 순환이 한 번 돌 때마다 반응이 많은 형식이 늘고 그렇지 않은 형식은 줄어든다. 모방 공중이 같은 형식을 따라 하는 행동으로 모인다는 앞의 설명과 이어 보면, 밈의 형식이 빨리 굳는 까닭 하나는 모방의 설계에만 있지 않고 이 순환에도 있다. 반면 Taylor와 Chen의 결과는 이 순환이 이용자에게 늘 해롭게만 느껴지지는 않는다는 점을 보여 준다. 알고리즘이 자기 반응에 응답한다고 느낄수록 사회적 연결감도 높았기 때문이다. 같은 순환이 형식을 좁히면서 동시에 이용자에게 소속감을 줄 수 있다는 뜻이고, 밈이 퍼지는 구조를 평가할 때 획일화와 연결감을 따로 떼어 볼 수 없는 이유가 여기에 있다. 두 결과는 대상과 문항이 달라 한 모형으로 묶을 수는 없으며, 하나의 순환이 두 방향의 효과를 낳을 수 있다는 가능성만 읽는다.
+
 ### 4. 재가공이 만드는 두 번째 유통
 
 한국의 숏폼에서는 이미 있는 방송과 영화를 잘라 다시 엮은 영상이 많다. 앞서 본 대로 예능·오락 편집본이 62.1%, 드라마 편집본이 38.1%였다.[^4] 이런 재가공 영상이 원본과 어떤 관계인지를 다룬 연구가 두 편 있다.
@@ -695,6 +697,8 @@ Awareness of the algorithm changes language as well. In 2023 Daniel Klug and col
 Users make videos while guessing how the algorithm moves. In 2021 Klug and colleagues interviewed 28 TikTok users and found that they believed reactions to a video, posting time and piling up hashtags decide exposure. They then analysed 300,617 videos from the trending section. More comments, likes and shares raised the chance of reaching the trending section, and so did posting at certain times. The belief that piling up trending hashtags helps was not supported.[^30] Some of what users believe is right and some is wrong, and both circulate.
 
 The algorithm is not only alien to users. In two preregistered studies, a survey and a two-week diary, Samuel Hardman Taylor and Yuchi Anthony Chen found that the more users felt the For You feed showed them positive content tied to their identity, the higher their sense that the algorithm responds to them, and the higher that sense, the higher their social connectedness.[^31] The result runs against the common view that algorithms damage connection. In interviews by Hyunjin Kang and Chen Lou, users accepted personalisation while deliberately steering the algorithm toward their own tastes.[^32]
+
+Read against meme spread, these studies bring out a feedback loop between users and the algorithm. Users believe the algorithm watches reactions and make videos in forms that draw reactions easily, and the algorithm takes those reactions as signals and shows the same forms more widely. Each turn of the loop adds forms that draw reactions and removes those that do not. Joined to the earlier point that imitation publics gather around the act of copying one form, one reason meme forms set quickly may lie in this loop and not only in the design of imitation. Taylor and Chen's results, on the other hand, show that the loop does not always feel harmful to users, since the more people felt the algorithm responded to them, the higher their sense of social connection. The same loop may narrow forms while also giving users a feeling of belonging, which is why uniformity and connection cannot be assessed apart when judging how memes spread. The two results differ in sample and items and cannot be fitted into one model, so only the possibility that one loop produces effects in two directions is read.
 
 ### 4. A second circulation through re-editing
 
