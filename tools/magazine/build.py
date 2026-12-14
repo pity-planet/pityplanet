@@ -14,7 +14,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, 'content', 'issues')
 PL = os.path.join(ROOT, 'planet')
-SITE = 'https://pity-planet.github.io/pityplanet/'
+SITE = 'https://webwobble.kr/'
 IG = 'https://www.instagram.com/pityplanet/'
 KO_HD = set('.webwobble메뉴분류연재개념색인호목록소개랜덤검색닫기전체글데이터')
 
@@ -1495,7 +1495,7 @@ var old=__OLD__;
 if(old.indexOf(top)>-1&&top!==''){location.replace(base+'planet/'+rest+location.search+location.hash);return}
 document.addEventListener('DOMContentLoaded',function(){document.body.hidden=false})})();
 </script><style>body{font:18px/1.6 monospace;background:#F7F6F3;color:#101010;margin:0;padding:60px 24px;text-align:center}a{color:#101010}</style></head>
-<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/pityplanet/">.webwobble</a></p></body></html>'''
+<body hidden><p>This page does not exist. 이 페이지는 없다.</p><p><a href="/">.webwobble</a></p></body></html>'''
 
 
 def write(path, s):

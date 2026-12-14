@@ -1,6 +1,6 @@
 # 외부 필진 계정 안내 (운영진용)
 
-필진은 독자와 별개로 GitHub 계정과 접근 토큰으로 /admin/에 들어와 글을 올립니다. 사이트 독자 화면에는 관리 기능이 보이지 않고, 주소(pity-planet.github.io/pityplanet/admin/)를 알고 토큰이 있는 사람만 들어올 수 있습니다.
+필진은 독자와 별개로 GitHub 계정과 접근 토큰으로 /admin/에 들어와 글을 올립니다. 사이트 독자 화면에는 관리 기능이 보이지 않고, 주소(webwobble.kr/admin/)를 알고 토큰이 있는 사람만 들어올 수 있습니다.
 
 ## 고문이 하는 일 (필진 한 명당 1분)
 
@@ -16,7 +16,7 @@
 2. github.com, 오른쪽 위 프로필, Settings, 맨 아래 Developer settings, Personal access tokens, Tokens (classic), Generate new token (classic)을 차례로 누릅니다.
 3. Note에 webwobble라고 쓰고 Expiration은 90일로 둡니다. 체크 칸은 public_repo 하나만 켭니다.
 4. Generate token을 누르면 ghp_로 시작하는 글자가 나옵니다. 이 화면을 나가면 다시 볼 수 없으니 바로 복사합니다.
-5. pity-planet.github.io/pityplanet/admin/ 에서 그 글자를 붙여 넣고 로그인합니다. 한 번 하면 그 기기에 저장됩니다.
+5. webwobble.kr/admin/ 에서 그 글자를 붙여 넣고 로그인합니다. 한 번 하면 그 기기에 저장됩니다.
 6. 새 글을 누르면 필자 칸에 본인 이름이 이미 들어 있습니다. 쓰고 저장하면 1~2분 뒤 사이트에 나타납니다.
 
 ## 알아 둘 점
