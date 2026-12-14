@@ -151,7 +151,7 @@
         schema:headline "사라진 이름 광주광역시, 헤집어 적기"@ko, "A Place to See a Name Off"@en ;
         schema:name "사라진 이름 광주광역시, 헤집어 적기"@ko, "A Place to See a Name Off"@en ;
         schema:alternativeHeadline "광주광역시라는 이름이 법에서 없어진 뒤, 그 이름으로 해 온 일의 기록을 어디에 남길지 묻는다."@ko, "Opening letter for Issue 3."@en ;
-        schema:abstract "2026년 7월 1일 전라남도와 광주광역시라는 이름이 법에서 사라졌습니다. 이름이 없어져도 그 이름으로 해 온 일은 계속되므로, 편집부는 그 기록을 어디에 어떻게 남길지를 3호의 물음으로 삼았습니다. 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관이 맡을 일을 이 물음 아래에서 읽자고 제안합니다."@ko, "An opening letter on what the names Funeral and Strategic Regret of the Era refer to, written after Gwangju Metropolitan City disappeared from law on 1 July 2026."@en ;
+        schema:abstract "2026년 7월 1일 전라남도와 광주광역시라는 이름이 법에서 사라졌습니다. 이름이 없어져도 그 이름으로 해 온 일은 계속되니, 3호는 그 기록을 어디에 어떻게 남길지 묻습니다. 문화예산, 법이 정한 문화 계획, 청년과 문화예술 기관이 맡을 일을 이 물음 아래에서 읽자고 제안합니다."@ko, "An opening letter on what the names Funeral and Strategic Regret of the Era refer to, written after Gwangju Metropolitan City disappeared from law on 1 July 2026."@en ;
         schema:datePublished "2026-12-01" ;
         schema:inLanguage "ko" ;
         schema:author <https://webwobble.kr/about/#yhk> ;
@@ -659,7 +659,7 @@
         schema:headline "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?"@ko, "What Does Not Fit in the Box"@en ;
         schema:name "서비스 공급자가 망하면, 내 기록과 이웃은 사라지는걸까?"@ko, "What Does Not Fit in the Box"@en ;
         schema:alternativeHeadline "온스테이지 같은 서비스가 문을 닫으면 그동안 올린 영상과 댓글, 함께하던 사람들은 어디로 가는지 살펴본다."@ko, "Opening letter for Issue 2."@en ;
-        schema:abstract "서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아옵니다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않습니다. 그래서 편집부는 기록을 누가 어디에 어떻게 보관해야 하는지를 2호의 물음으로 삼았습니다. 온스테이지 같은 서비스가 닫힌 뒤의 인디 공연 유통, 공연장과 시장의 기록, 사라지는 웹 페이지를 이 물음으로 이어 읽자고 제안합니다."@ko, "An opening letter on why Issue 2 is named for moving boxes: the export file is all a closing service leaves behind, and neighbors do not move with the belongings."@en ;
+        schema:abstract "서비스가 문을 닫으면 이용자에게는 압축 파일 하나가 돌아옵니다. 올려 둔 기록은 받아 갈 수 있어도 함께하던 사람들은 따라오지 않습니다. 그래서 2호는 기록을 누가 어디에 어떻게 보관해야 하는지 묻습니다. 온스테이지 같은 서비스가 닫힌 뒤의 인디 공연 유통, 공연장과 시장의 기록, 사라지는 웹 페이지를 이 물음으로 이어 읽자고 제안합니다."@ko, "An opening letter on why Issue 2 is named for moving boxes: the export file is all a closing service leaves behind, and neighbors do not move with the belongings."@en ;
         schema:datePublished "2026-11-01" ;
         schema:inLanguage "ko" ;
         schema:author <https://webwobble.kr/about/#yhk> ;
@@ -1074,7 +1074,7 @@
         schema:headline "유튜브 추천 알고리즘 속, 내 취향은 얼마만큼 반영되었을까?"@ko, "A Share of Whim"@en ;
         schema:name "유튜브 추천 알고리즘 속, 내 취향은 얼마만큼 반영되었을까?"@ko, "A Share of Whim"@en ;
         schema:alternativeHeadline "하루 5만 곡의 AI 곡이 쏟아지는 시대에, 추천 목록에서 내가 고른 곡과 건네받은 곡을 가려 본다."@ko, "Opening letter for Issue 1."@en ;
-        schema:abstract "하루 5만 곡씩 쏟아지는 인공지능 곡은 대부분 추천 목록을 거쳐 우리 귀에 닿습니다. 추천은 내가 들은 기록으로 다음 곡을 고르고 그 곡을 듣는 기록이 다시 추천이 되기 때문에, 몇 바퀴만 돌아도 내가 좋아한 곡과 자주 보여 준 곡을 구분하기 어려워집니다. 그래도 편집부는 취향이 다 계산되지는 않는다고 봅니다. 즐겨 듣던 노래가 이유 없이 싫어지고, 아무도 권하지 않은 옛 음반을 굳이 찾아 듣는 변덕은 추천이 맞히지 못합니다. 알고리즘을 신처럼 따르는 시대에, 1호는 그 변덕에서 내 취향을 찾아보자고 제안합니다."@ko, "An opening letter on why Issue 1 carries the word whim in its name, and how the issue moved from machine-made tracks to the question of whose taste a recommendation loop is."@en ;
+        schema:abstract "하루 5만 곡씩 쏟아지는 인공지능 곡은 대부분 추천 목록을 거쳐 우리 귀에 닿습니다. 추천은 내가 들은 기록으로 다음 곡을 고르고 그 곡을 듣는 기록이 다시 추천이 되기 때문에, 몇 바퀴만 돌아도 내가 좋아한 곡과 자주 보여 준 곡을 구분하기 어려워집니다. 그래도 취향이 다 계산되지는 않는다고 봅니다. 즐겨 듣던 노래가 이유 없이 싫어지고, 아무도 권하지 않은 옛 음반을 굳이 찾아 듣는 변덕은 추천이 맞히지 못합니다. 알고리즘을 신처럼 따르는 시대에, 1호는 그 변덕에서 내 취향을 찾아보자고 제안합니다."@ko, "An opening letter on why Issue 1 carries the word whim in its name, and how the issue moved from machine-made tracks to the question of whose taste a recommendation loop is."@en ;
         schema:datePublished "2026-10-01" ;
         schema:inLanguage "ko" ;
         schema:author <https://webwobble.kr/about/#yhk> ;
