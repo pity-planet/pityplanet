@@ -190,7 +190,7 @@ def graph_page():
 
 
 # ------------------------------------------------------------------ how the links were made
-METHOD_KO = ['항목은 글마다 붙은 주제어에서 시작했고, 편집부가 따로 정리한 사람, 기관, 작품, 장소 이름을 더했다. 주제어로 달린 항목이나 제목, 부제, 요약에 나오는 항목은 그 글의 주제로 묶었다. 본문에만 나오는 항목은 열두 번 이상 나오면 주제로, 세 번에서 열한 번 사이면 언급으로 보았다. 두 번 이하로 지나가는 이름은 잇지 않았고, 참고문헌에만 이름이 있는 항목은 그래프에서 빼고 항목 페이지에만 적었다.',
+METHOD_KO = ['항목은 글마다 붙은 주제어에서 시작했고, 따로 정리한 사람, 기관, 작품, 장소 이름을 더했다. 주제어로 달린 항목이나 제목, 부제, 요약에 나오는 항목은 그 글의 주제로 묶었다. 본문에만 나오는 항목은 열두 번 이상 나오면 주제로, 세 번에서 열한 번 사이면 언급으로 보았다. 두 번 이하로 지나가는 이름은 잇지 않았고, 참고문헌에만 이름이 있는 항목은 그래프에서 빼고 항목 페이지에만 적었다.',
              '위키데이터 번호는 위키백과 문서를 읽어 보고 같은 대상이 맞을 때만 붙였다. 동명이인이 있거나 뜻이 여럿으로 갈리는 말에는 번호를 붙이지 않았다. 참고문헌의 DOI는 등록 기관의 기록과 맞춰 보았고, 제목과 저자는 그 기록을 따랐다.']
 METHOD_EN = ['Entries start from the keywords each article carries, plus names of people, organizations, works and places the editors listed. An entry that is a keyword of an article, or appears in its title, deck or summary, counts as a subject of that article. An entry found only in the body counts as a subject when it appears twelve times or more, and as a mention when it appears three to eleven times. Names that pass once or twice are not linked, and entries that appear only in a reference list are kept off the graph and listed on their own pages.',
              'A Wikidata number was added only after reading the Wikipedia article and finding that it is the same thing. Names shared by several people or words with several senses have none. DOIs in the references were checked against the record of the agency that registered them, and titles and authors follow that record.']
