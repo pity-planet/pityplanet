@@ -2,14 +2,9 @@ name: build-print
 
 # 인쇄용 PDF(약 10MB)는 빌드 때마다 새 파일로 쌓이므로 글 푸시마다 만들지 않는다.
 # 실행 시점: 수동 실행(Actions 탭 > build-print > Run workflow), print.py 수정 푸시, 매일 03:00(KST).
+# 12/14 고문 지시: 인쇄본 작업 정지. 자동 실행(print.py 푸시, 매일 03시)을 껐고, 다시 요청할 때까지 수동 실행만 남긴다.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'tools/magazine/print.py'
-  schedule:
-    - cron: '0 18 * * *'
 
 permissions:
   contents: write

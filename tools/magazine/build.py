@@ -1258,6 +1258,7 @@ def page_archive(issues, B='../'):
 def printlink(issue, B):
     # print edition PDF (built by print.py); linked only when the file exists in the repo
     n = issue['num']
+    return ''  # 고문 12/14: 인쇄본 비공개, 다시 요청할 때까지 링크를 내보내지 않는다
     if not os.path.exists(os.path.join(ROOT, 'print', f'webwobble-{n}.pdf')): return ''
     return (f'<p class="printlink"><a href="{B}print/webwobble-{n}.pdf">{bi("Print edition (PDF)", "인쇄판 PDF")}</a>'
             f'<span>{bi("The issue as it goes to paper: 210 × 275 mm, trim size.", "종이에 찍히는 판형 그대로 본다. 210 × 275mm, 재단 크기.")}</span></p>')
