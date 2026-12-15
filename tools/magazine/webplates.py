@@ -280,6 +280,13 @@ CSS += """
 """
 
 CSS += """
+/* card photos follow the body-photo grammar: grey base, the issue colour only as a spot (data-pt of the same photo) */
+.fc .fc-pw{position:absolute;inset:0;display:block}
+.fc[data-i] .fc-pw .fc-i{filter:grayscale(1) contrast(1.04)}
+.fc .fc-pw .pt{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;background:radial-gradient(ellipse var(--rx,34%) var(--ry,42%) at var(--px,50%) var(--py,50%),var(--ic,var(--a)) 0,var(--ic,var(--a)) 62%,transparent 100%)}
+"""
+
+CSS += """
 .fc .ser,.row .ser{background:var(--ic,var(--a,#FF3D00))}
 """
 

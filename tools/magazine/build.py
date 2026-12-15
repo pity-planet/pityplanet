@@ -851,7 +851,16 @@ def card_media(it, a):
         m = re.search(r'img/[A-Za-z0-9_./-]+\.(?:jpg|jpeg|png|webp)', (a.get('ko') or '') + (a.get('en') or ''))
         img = m.group(0) if m and os.path.exists(os.path.join(it['dir'], m.group(0))) else ''
     if img and os.path.exists(os.path.join(it['dir'], img)):
-        return f'<img class="fc-i" loading="lazy" src="@@B@@issues/{num}/files/{img}" alt="">'
+        tag = f'<img class="fc-i" loading="lazy" src="@@B@@issues/{num}/files/{img}" alt="">'
+        # 본문 사진과 같은 문법: 흑백 바탕에 호 색을 손으로 정한 한 부분(data-pt)에만 얹는다
+        pt = re.search(r'<img [^>]*src="' + re.escape(img) + r'"[^>]*data-pt="([^"]+)"', (a.get('ko') or '') + (a.get('en') or ''))
+        if pt:
+            try:
+                x, y, rx, ry = [float(v) for v in pt.group(1).split(',')]
+                return f'<span class="ptw fc-pw" style="--px:{x}%;--py:{y}%;--rx:{rx}%;--ry:{ry}%">{tag}<i class="pt" aria-hidden="true"></i></span>'
+            except Exception:
+                pass
+        return tag
     try:
         k = asciikit2.for_article(a['slug'], a) or asciikit.for_article(a['slug'], a)
     except Exception:
