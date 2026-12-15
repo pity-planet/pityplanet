@@ -61,3 +61,6 @@ var hold=false,dir=1,acc=0;['mouseenter','touchstart','focusin','pointerdown'].f
 ['mouseleave','touchend','focusout','pointerup'].forEach(function(e){t.addEventListener(e,function(){setTimeout(function(){hold=false},2500)})});
 setInterval(function(){if(hold||document.hidden)return;var m=t.scrollWidth-t.clientWidth;if(m<=0)return;acc+=dir*0.5;if(Math.abs(acc)>=1){t.scrollLeft+=Math.trunc(acc);acc-=Math.trunc(acc)}
 if(t.scrollLeft>=m-1)dir=-1;else if(t.scrollLeft<=0)dir=1},30)})();
+(function(){var b=document.createElement('button');b.type='button';b.className='totop';b.setAttribute('aria-label','맨 위로');b.title='맨 위로';b.textContent='↑';document.body.appendChild(b);
+var f=function(){b.classList.toggle('on',window.scrollY>600)};window.addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',function(){var r=matchMedia('(prefers-reduced-motion:reduce)').matches;window.scrollTo({top:0,behavior:r?'auto':'smooth'});var t=document.getElementById('top');if(t){t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}})})();
