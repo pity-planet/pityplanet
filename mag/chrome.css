@@ -113,3 +113,12 @@
 .act .ab:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--k)}
 .act .ab[aria-pressed=true]{background:var(--a);color:var(--af,#0B0B0B)}
 .act .ab[aria-pressed=true] .pi{color:var(--af,#0B0B0B)}
+
+/* back-to-top: appears after scrolling, bottom-right, same hard-shadow look as .act .ab */
+.totop{position:fixed;right:16px;bottom:16px;z-index:60;width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:var(--p);color:var(--k);border:1px solid var(--k);box-shadow:3px 3px 0 var(--k);font:700 18px/1 'MagPx','MagKR',sans-serif;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--a);color:var(--af,#0B0B0B)}
+.totop:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--k)}
+.totop:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+@media print{.totop{display:none}}
+@media(prefers-reduced-motion:reduce){.totop{transition:none;transform:none}}
