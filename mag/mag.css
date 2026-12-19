@@ -634,6 +634,11 @@ html[lang=en] .art-text strong,html[lang=en] .summary strong{font-weight:700}
 .fc[data-i="02"] .fc-i,.art-cover.i02 img{filter:url(#duo-02)}
 .fc[data-i="03"] .fc-i,.art-cover.i03 img{filter:url(#duo-03)}
 
+/* card photos follow the body-photo grammar: grey base, the issue colour only as a spot (data-pt of the same photo) */
+.fc .fc-pw{position:absolute;inset:0;display:block}
+.fc[data-i] .fc-pw .fc-i{filter:grayscale(1) contrast(1.04)}
+.fc .fc-pw .pt{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;background:radial-gradient(ellipse var(--rx,34%) var(--ry,42%) at var(--px,50%) var(--py,50%),var(--ic,var(--a)) 0,var(--ic,var(--a)) 62%,transparent 100%)}
+
 .fc .ser,.row .ser{background:var(--ic,var(--a,#FF3D00))}
 
 /* body photos: grey base, the issue colour only as a spot on part of the picture (data-pt="x,y,rx,ry" in %) */
