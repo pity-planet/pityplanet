@@ -854,6 +854,7 @@ def card_media(it, a):
         tag = f'<img class="fc-i" loading="lazy" src="@@B@@issues/{num}/files/{img}" alt="">'
         # 본문 사진과 같은 문법: 흑백 바탕에 호 색을 손으로 정한 한 부분(data-pt)에만 얹는다
         pt = re.search(r'<img [^>]*src="' + re.escape(img) + r'"[^>]*data-pt="([^"]+)"', (a.get('ko') or '') + (a.get('en') or ''))
+        if pt and pt.group(1) == 'off': return f'<span class="ptw fc-pw">{tag}</span>'
         if pt:
             try:
                 x, y, rx, ry = [float(v) for v in pt.group(1).split(',')]
@@ -1328,11 +1329,12 @@ def svg_ids(h, lang):
 
 
 def ptwrap(h):
-    """본문 사진: 흑백 바탕에 호 색을 사진의 한 부분(포인트)에만 얹는다. 위치는 img의 data-pt="x,y,rx,ry"(%)로 지정, 기본은 가운데"""
+    """본문 사진: 흑백 바탕에 호 색을 사진의 한 부분(포인트)에만 얹는다. 위치는 img의 data-pt="x,y,rx,ry"(%)로 지정, 기본은 가운데, data-pt="off"는 색 없이 흑백만"""
     def f(m):
         im = m.group(2)
         pt = re.search(r'data-pt="([^"]+)"', im)
         st = ''
+        if pt and pt.group(1) == 'off': return f'{m.group(1)}<span class="ptw">{im}</span>'
         if pt:
             try:
                 x, y, rx, ry = [float(v) for v in pt.group(1).split(',')]

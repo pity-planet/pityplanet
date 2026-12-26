@@ -34,9 +34,32 @@
   function parseArticle(text) {
     const { fm, body } = parseFront(text);
     const t = splitLang(body);
-    const draft = ['true', 'yes', '1'].includes(String(fm.draft || '').toLowerCase());
+    const draft = isDraft(fm.draft);
     delete fm.draft;
     return { fm, en: t.en, ko: t.ko, draft };
+  }
+
+  // 고친 자리만 원래 파일에 바꿔 넣는다. ch = { fm: {항목: 값}, ko, en, draft } 가운데 바뀐 것만 담는다.
+  const isDraft = (v) => ['true', 'yes', '1'].includes(String(v || '').toLowerCase());
+  function patchArticle(raw, ch) {
+    const m = raw.match(/^(---\s*\n)([\s\S]*?)(\n---\s*\n?)([\s\S]*)$/); if (!m) throw new Error('글 정보 부분을 읽지 못했다');
+    const L = m[2].split('\n'), key = (l) => { const i = l.indexOf(':'); return i > 0 && !l.trim().startsWith('#') ? l.slice(0, i).trim() : null; };
+    const put = (k, v) => { const i = L.findIndex((l) => key(l) === k); v = one(v); if (!v) { if (i >= 0) L.splice(i, 1); return; } if (i < 0) { L.push(k + ': ' + v); return; } const old = L[i].slice(L[i].indexOf(':') + 1).trim(), q = /^".*"$/.test(old) || /^"|"$/.test(v) ? '"' : ''; L[i] = L[i].match(/^[^:]*:\s*/)[0].replace(/:$/, ': ') + q + v + q; };
+    Object.keys(ch.fm || {}).forEach((k) => put(k, ch.fm[k]));
+    if (ch.draft != null) put('draft', ch.draft ? 'true' : '');
+    let body = m[4];
+    for (const g of ['en', 'ko']) {
+      if (ch[g] == null) continue; const v = ch[g].trim(), re = /^===[ \t]*(en|ko)[ \t]*$/gm, M = []; let x; while ((x = re.exec(body))) M.push([x[1], x.index, re.lastIndex]);
+      if (!M.length) { if (g === 'ko') { const a = body.length - body.trimStart().length, z = body.trimEnd().length; body = body.slice(0, a) + v + (body.slice(Math.max(a, z)) || '\n'); } else if (v) body = '=== en\n' + v + '\n\n=== ko\n' + body; continue; }
+      const i = M.findIndex((y) => y[0] === g);
+      if (i < 0) { if (v) body = g === 'en' ? body.slice(0, M[0][1]) + '=== en\n' + v + '\n\n' + body.slice(M[0][1]) : body.trimEnd() + '\n\n=== ko\n' + v + '\n'; continue; }
+      const a0 = M[i][2], z0 = i + 1 < M.length ? M[i + 1][1] : body.length, s = body.slice(a0, z0), a = a0 + s.length - s.trimStart().length, z = a0 + s.trimEnd().length;
+      body = s.trim() ? body.slice(0, a) + v + body.slice(z) : body.slice(0, a0) + '\n' + v + '\n' + (i + 1 < M.length ? '\n' : '') + body.slice(z0);
+    }
+    const out = m[1] + L.join('\n') + m[3] + body, back = parseArticle(out);
+    for (const g of ['en', 'ko']) if (ch[g] != null && back[g] !== ch[g].trim()) throw new Error('본문을 다시 읽어 보니 고친 글과 달랐다. 저장하지 않았다');
+    for (const k in ch.fm || {}) if (one(back.fm[k]) !== one(ch.fm[k])) throw new Error(k + ' 항목을 다시 읽어 보니 적은 값과 달랐다. 저장하지 않았다');
+    return out;
   }
   const ISSUE_KEYS = ['title_en', 'title_ko', 'theme_en', 'theme_ko', 'date', 'date_full_en', 'date_full_ko', 'color', 'cover_text', 'cover_image', 'lede_en', 'lede_ko', 'desc_en', 'desc_ko', 'draft'];
   function serializeIssue(i) { const fm = Object.assign({}, i.fm); if (i.draft) fm.draft = 'true'; else delete fm.draft; return front(fm, ISSUE_KEYS); }
@@ -114,6 +137,6 @@
     return api;
   }
 
-  root.WW = { REPO, DIR, Api, parseArticle, serializeArticle, parseIssue, serializeIssue, organize, slugify, b64enc, b64dec };
+  root.WW = { REPO, DIR, Api, parseArticle, serializeArticle, patchArticle, parseIssue, serializeIssue, organize, slugify, b64enc, b64dec };
   if (typeof module !== 'undefined') module.exports = root.WW;
 })(typeof window !== 'undefined' ? window : globalThis);
