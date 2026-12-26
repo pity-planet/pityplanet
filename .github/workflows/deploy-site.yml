@@ -1,0 +1,50 @@
+name: deploy-site
+
+# 사이트 파일만 골라 공개 저장소(pity-planet/webwobble)로 보낸다. webwobble.kr은 그 저장소의 Pages에서 열린다.
+# 원고와 도구는 이 저장소에만 남는다. 고르는 기준은 tools/magazine/export_site.py에 있다.
+on:
+  workflow_run:
+    workflows: [build-magazine]
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - 'admin/**'
+      - 'opening/**'
+      - 'planet/**'
+      - 'photo/**'
+      - 'data/**'
+      - '.github/workflows/deploy-site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      SITE_REPO: pity-planet/webwobble
+      SITE_TOKEN: ${{ secrets.SITE_TOKEN }}
+    steps:
+      - name: Check token
+        id: token
+        run: |
+          if [ -n "$SITE_TOKEN" ]; then echo "ready=yes" >> "$GITHUB_OUTPUT"
+          else echo "::warning::SITE_TOKEN이 아직 없어서 사이트를 보내지 않는다"; fi
+      - uses: actions/checkout@v4
+        if: steps.token.outputs.ready == 'yes'
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Export and push site
+        if: steps.token.outputs.ready == 'yes'
+        run: |
+          python3 tools/magazine/export_site.py "$RUNNER_TEMP/site"
+          bash tools/magazine/push_site.sh "$RUNNER_TEMP/site" "https://github.com/$SITE_REPO.git"

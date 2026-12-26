@@ -90,6 +90,8 @@
         return m;
       },
       async blob(sha) { const b = await gh(`/repos/${REPO}/git/blobs/${sha}`); return b64dec(b.content); },
+      // 저장소가 비공개여도 보이도록 사진은 토큰으로 받아 이 화면에서만 쓰는 주소를 만든다.
+      async image(sha, type) { const b = await gh(`/repos/${REPO}/git/blobs/${sha}`); const s = atob(b.content.replace(/\s/g, '')), u = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i); return URL.createObjectURL(new Blob([u], { type })); },
       // changes: [{path, text} | {path, b64} | {path, del:true}]
       async commit(message, changes) {
         for (let attempt = 0; attempt < 3; attempt++) {

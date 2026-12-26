@@ -35,6 +35,14 @@
 - build-print: 인쇄 PDF(약 10MB 두 개)는 빌드 때마다 새 파일로 쌓이므로 글 푸시마다 만들지 않는다. 수동 실행(Actions 탭), print.py 수정, 매일 03:00(KST)에 만든다. 인쇄본을 바로 확인하려면 수동 실행.
 - 두 작업은 같은 대기열(concurrency main-writes)을 쓴다. 동시에 main에 쓰지 않고, 대기 중인 실행은 최신 하나만 남는다. 취소(cancelled)로 보이는 실행은 그래서 생긴 것이고 실패가 아니다.
 
+## 사이트 배포
+
+- 원고와 도구는 이 저장소(비공개), 독자가 보는 사이트는 공개 저장소 `pity-planet/webwobble`에 있다. webwobble.kr은 뒤의 저장소에서 열린다.
+- deploy-site: 빌드가 끝나거나 admin/, opening/, planet/, photo/ 가 푸시되면 `tools/magazine/export_site.py`가 사이트 파일만 골라 공개 저장소로 보낸다. content/, tools/, docs/, editorial/, brand/, 사진 원본은 나가지 않는다.
+- 공개 저장소는 매번 커밋 하나로 덮어쓴다. 내린 글이 기록에 남지 않게 하려는 것이니 그 저장소를 손으로 고치지 않는다.
+- 보내는 데 쓰는 토큰은 이 저장소 Settings > Secrets and variables > Actions의 `SITE_TOKEN`이다(webwobble 저장소 하나, Contents 읽기·쓰기). 만료되면 배포가 실패로 뜬다.
+- 새 최상위 폴더를 사이트에 내보내려면 export_site.py의 `SITE_DIRS`에 더한다.
+
 ## 큰 파일
 
 - 한 파일 10MB 이하로 유지한다. 인쇄용 고해상도 이미지는 필요한 크기까지만 줄여 올린다.

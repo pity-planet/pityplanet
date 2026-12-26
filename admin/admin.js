@@ -20,13 +20,13 @@
 <details><summary>토큰은 어디서 받나 (운영진 필진)</summary><ol class="hint">
 <li>고문이 보낸 저장소 초대 메일을 열어 수락한다. 본인 GitHub 계정이 필요하다.</li>
 <li>github.com → 오른쪽 위 프로필 → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic).</li>
-<li>Note에 webwobble, Expiration은 90일로 둔다. 체크 칸은 public_repo 하나만 켠다.</li>
+<li>Note에 webwobble, Expiration은 90일로 둔다. 체크 칸은 repo를 켠다. 원고 저장소가 비공개라 public_repo만으로는 들어가지 못한다.</li>
 <li>Generate token을 누르고 나온 ghp_로 시작하는 글자를 복사해 위 칸에 붙여 넣는다. 이 화면을 나가면 다시 볼 수 없다.</li></ol></details>
 <details><summary>토큰은 어디서 받나 (고문 계정)</summary><ol class="hint">
 <li>github.com 에 pity-planet 계정으로 로그인한다.</li>
 <li>Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token.</li>
 <li>Repository access는 Only select repositories에서 pityplanet 하나만 고른다.</li>
-<li>Permissions → Repository permissions → Contents를 Read and write로 둔다. 만료는 1년으로 한다.</li>
+<li>Permissions → Repository permissions → Contents를 Read and write로, Actions를 Read-only로 둔다. 만료는 1년으로 한다.</li>
 <li>만든 토큰을 복사해서 위 칸에 붙여 넣는다.</li></ol></details></div>`;
     $('#go').onclick = async () => {
       const tk = $('#tk').value.trim(); if (!tk) return;
@@ -40,7 +40,7 @@
   // ---------- data
   async function load() {
     const tree = await api.tree();
-    state.issues = W.organize(tree);
+    state.tree = tree; state.issues = W.organize(tree);
     const jobs = [];
     state.arts = [];
     state.issues.forEach((it) => {
@@ -107,11 +107,18 @@ ${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</bu
     const url = c.toDataURL('image/jpeg', 0.86);
     return { name: `img-${stamp}.jpg`, b64: url.split(',')[1], url };
   }
-  const rawUrl = (num, name) => `https://raw.githubusercontent.com/${W.REPO}/main/content/issues/${num}/${name}?v=${Date.now() >> 16}`;
+  // 저장된 사진: <img data-raw="호/파일"> 로 넣어 두고 fillRaw가 받아서 채운다.
+  const MIME = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', gif: 'image/gif', svg: 'image/svg+xml' }, rawCache = {};
+  async function rawImage(key) {
+    const sha = (state.tree || {})[W.DIR + '/' + decodeURI(key)];
+    if (!sha) return Promise.reject(new Error('없는 사진: ' + key));
+    return rawCache[sha] || (rawCache[sha] = api.image(sha, MIME[(key.match(/\.(\w+)$/) || [, ''])[1].toLowerCase()] || 'application/octet-stream').catch((e) => { delete rawCache[sha]; throw e; }));
+  }
+  function fillRaw(doc) { doc.querySelectorAll('img[data-raw]').forEach((im) => { const k = im.dataset.raw; im.removeAttribute('data-raw'); rawImage(k).then((u) => { im.src = u; }, () => { im.alt = im.alt || '사진을 불러오지 못했다'; }); }); }
 
   // ---------- tiny markdown preview
   function mdPrev(t, num, pend) {
-    const inl = (s) => esc(s).replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, a, u) => { const p = pend.find((x) => x.name === u); return `<img alt="${a}" src="${p ? p.url : /^https?:/.test(u) ? u : rawUrl(num, u)}">`; })
+    const inl = (s) => esc(s).replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (m, a, u) => { const p = pend.find((x) => x.name === u); return `<img alt="${a}" ${p ? `src="${p.url}"` : /^https?:/.test(u) ? `src="${u}"` : `data-raw="${num}/${u}"`}>`; })
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/\*([^*]+)\*/g, '<i>$1</i>');
     return t.split(/\n{2,}/).map((b) => { b = b.trim(); if (!b) return ''; let m;
       if ((m = b.match(/^(#{1,4})\s+(.*)$/s))) return `<h${m[1].length + 1}>${inl(m[2])}</h${m[1].length + 1}>`;
@@ -160,15 +167,15 @@ ${f !== 'all' ? `<div class="bar"><button id="ei">이 호 정보·표지 색</bu
     function preview() {
       const pl = A.ko ? 'ko' : 'en', num = $('#is').value;
       const doc = `<!doctype html><html lang="${pl}" class="js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${SITE}"><link rel="stylesheet" href="mag/mag.css"></head><body><main><article><header class="art-head"><div class="in"><h1 class="hdf">${esc($('#tk').value || $('#te').value)}</h1><p class="dek">${esc($('#dk').value)}</p><p class="byline">${esc($('#dt').value.replace(/-/g, '.'))} · ${esc($('#gk').value)}${$('#au').value ? ' · ' + esc($('#au').value) : ''}</p></div></header><div class="in art-body"><div class="art-text"><div class="${pl}">${mdPrev(A[pl], num, pend)}</div></div></div></article></main></body></html>`;
-      $('#pv').innerHTML = '<iframe style="width:100%;height:70vh;border:0;background:#fff"></iframe>'; $('#pv').firstChild.srcdoc = doc;
+      $('#pv').innerHTML = '<iframe style="width:100%;height:70vh;border:0;background:#fff"></iframe>'; const fr = $('#pv').firstChild; fr.onload = () => fillRaw(fr.contentDocument); fr.srcdoc = doc;
     }
     document.querySelectorAll('.chips [data-l]').forEach((b) => b.onclick = () => showLang(b.dataset.l));
     bd.value = A.ko;
 
     function tray() {
       const num = $('#is').value, it = issue();
-      const files = it.files.filter((f) => isImg(f.name) && !del.has(f.name)).map((f) => ({ name: f.name, url: rawUrl(num, f.name) })).concat(pend.map((p) => ({ name: p.name, url: p.url })));
-      $('#tray').innerHTML = files.map((f) => `<div class="th ${A.fm.image === f.name ? 'cov' : ''}" data-n="${esc(f.name)}"><img src="${esc(f.url)}" alt=""><div class="nm">${esc(f.name)}</div><div class="bt"><button data-a="ins">본문에</button><button data-a="cov">${A.fm.image === f.name ? '대표 해제' : '대표로'}</button><button data-a="del">지움</button></div></div>`).join('') || '<span class="hint">올린 사진이 없다.</span>';
+      const files = it.files.filter((f) => isImg(f.name) && !del.has(f.name)).map((f) => ({ name: f.name, raw: num + '/' + f.name })).concat(pend.map((p) => ({ name: p.name, url: p.url })));
+      $('#tray').innerHTML = files.map((f) => `<div class="th ${A.fm.image === f.name ? 'cov' : ''}" data-n="${esc(f.name)}"><img ${f.raw ? `data-raw="${esc(f.raw)}"` : `src="${esc(f.url)}"`} alt=""><div class="nm">${esc(f.name)}</div><div class="bt"><button data-a="ins">본문에</button><button data-a="cov">${A.fm.image === f.name ? '대표 해제' : '대표로'}</button><button data-a="del">지움</button></div></div>`).join('') || '<span class="hint">올린 사진이 없다.</span>'; fillRaw($('#tray'));
       document.querySelectorAll('.th button').forEach((b) => b.onclick = () => { const n = b.closest('.th').dataset.n, k = b.dataset.a;
         if (k === 'ins') { if (lang === 'pv') showLang('ko'); const s = bd.selectionStart || bd.value.length, v = bd.value; bd.value = v.slice(0, s) + `\n\n![](${n})\n\n` + v.slice(s); toast('본문에 넣었다'); }
         if (k === 'cov') A.fm.image = A.fm.image === n ? '' : n;

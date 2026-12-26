@@ -23,7 +23,9 @@
 
 ## 댓글: giscus
 
-1. 저장소 Discussions는 이미 켜져 있다.
-2. https://github.com/apps/giscus 에서 Install > Only select repositories > `pity-planet/pityplanet`.
-3. 설치 뒤 `https://giscus.app/api/discussions/categories?repo=pity-planet/pityplanet` 에서 카테고리 id를 읽어 `tools/magazine/giscus.json`의 `category`, `category_id`에 넣는다(Announcements 유형 권장).
+giscus는 공개 저장소에만 붙는다. 원고 저장소(pityplanet)가 비공개이므로 댓글은 사이트 저장소 `pity-planet/webwobble`에 붙인다. `giscus.json`의 `repo`와 `repo_id`도 그 저장소 값으로 바꾼다.
+
+1. `pity-planet/webwobble` 저장소 Settings에서 Discussions를 켠다.
+2. https://github.com/apps/giscus 에서 Install > Only select repositories > `pity-planet/webwobble`.
+3. 설치 뒤 `https://giscus.app/api/discussions/categories?repo=pity-planet/webwobble` 에서 카테고리 id를 읽어 `tools/magazine/giscus.json`의 `category`, `category_id`에 넣는다(Announcements 유형 권장).
 4. 빌드하면 글 끝에 "댓글 열기" 버튼이 생기고, 버튼 줄에도 "댓글"이 나온다. 댓글을 쓰려면 독자가 GitHub 계정으로 로그인해야 한다.
